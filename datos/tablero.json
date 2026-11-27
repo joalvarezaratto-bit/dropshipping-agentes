@@ -423,7 +423,7 @@
    "evidencia": "Easy Chile lista modelo 3 niveles a $19.990; ML 'MÁS VENDIDO' (4,3/5, 3.436 calif.). Voluminoso, categoría llena.",
    "url": "https://www.easy.cl/tendedero-ropa-colgador-pechero-plegable-3-niveles-mkqfob6ux4/p",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -461,7 +461,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.5,
+    "motivo": "Competencia real más barata (Sodimac $8.550), precio solo iguala a Easy, voluminoso y pesado desde China.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -472,6 +477,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Competencia real más barata (Sodimac $8.550), precio solo iguala a Easy, voluminoso y pesado desde China."
     }
    ]
   },
@@ -488,7 +498,7 @@
    "evidencia": "Ripley Chile vende una (Flamingo Chile), sin precio visible. Precio estimado por alarmas de auto en ML ($14.000-28.000). Pesa ~2 kg; necesita mayorista local.",
    "url": "https://simple.ripley.cl/traba-volante-antirrobo-acero-tranca-candado-autocars-mpm10000991580",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -526,7 +536,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.0,
+    "motivo": "Competencia y marketplaces en 3 o menos; legal en riesgo; precio sobre el retail real ($9.490-16.990).",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -537,6 +552,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Competencia y marketplaces en 3 o menos; legal en riesgo; precio sobre el retail real ($9.490-16.990)."
     }
    ]
   },
@@ -673,7 +693,7 @@
    "evidencia": "Sin fuente de ventas; CNC vía Emol: gasto en accesorios de mascotas sube de 4,9% a 7,8% de hogares. Precio estimado.",
    "url": "https://www.emol.com/noticias/Economia/2026/08/24/1209361/chile-mercado-de-mascotas.html",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -711,7 +731,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.1,
+    "motivo": "Retail mucho más barato (Sodimac $6.290-7.990) y riesgo de caída del gato por ventosas.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -722,6 +747,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Retail mucho más barato (Sodimac $6.290-7.990) y riesgo de caída del gato por ventosas."
     }
    ]
   },
@@ -818,7 +848,7 @@
    "evidencia": "Ámbito y T13 hablan de la tendencia; sin ventas ML. Precio estimado. Pesado.",
    "url": "https://www.ambito.com/lifestyle/por-que-ya-no-se-usan-los-escritorios-tradicionales-y-cual-es-la-tendencia-que-cambio-las-oficinas-casa-n6304447",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -856,7 +886,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.3,
+    "motivo": "Pesado, riesgo alto de devolución por instalación en pared, legal en riesgo, sin holgura frente a Falabella.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -867,6 +902,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Pesado, riesgo alto de devolución por instalación en pared, legal en riesgo, sin holgura frente a Falabella."
     }
    ]
   },
@@ -883,7 +923,7 @@
    "evidencia": "Guías de ML Chile y T13; sin ventas verificadas. Precio estimado.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -921,7 +961,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.1,
+    "motivo": "Categoría saturada; precio sobre Sodimac ($23.990-27.990); sin diferencia.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -932,6 +977,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Categoría saturada; precio sobre Sodimac ($23.990-27.990); sin diferencia."
     }
    ]
   },
@@ -948,7 +998,7 @@
    "evidencia": "Guía del blog de ML Chile; sin ventas. Precio estimado. Voluminoso y pesado.",
    "url": "https://www.mercadolibre.cl/blog/hogar-y-muebles/15",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -986,7 +1036,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.5,
+    "motivo": "Único con holgura de precio frente al retail ($66.990-99.990 vs $39.990 estimado). Condición: costo puesto con flete real debe dejar margen; priorizar bodega en Chile.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "proveedores"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -997,6 +1052,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Redactor: Único con holgura de precio frente al retail ($66.990-99.990 vs $39.990 estimado). Condición: costo puesto con flete real debe dejar margen; priorizar bodega en Chile."
     }
    ]
   },
@@ -1013,7 +1073,7 @@
    "evidencia": "Meganoticias, BioBio y U. de Chile hablan del problema; sin ventas. Precio estimado. Temporada abril-julio.",
    "url": "https://www.meganoticias.cl/calidad-de-vida/486461-como-evitar-condensacion-ventanas-transpiren-invierno-26-05-2025.html",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1051,7 +1111,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.9,
+    "motivo": "Liviano, mejor promedio del lote, consumible de temporada. Pedir antes del 1-abril-2027. Debe dejar margen frente a Shein ($8.290).",
+    "recompra": "media (consumible de temporada)",
+    "siguiente_estado": "proveedores"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -1062,6 +1127,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Redactor: Liviano, mejor promedio del lote, consumible de temporada. Pedir antes del 1-abril-2027. Debe dejar margen frente a Shein ($8.290)."
     }
    ]
   },
@@ -1078,7 +1148,7 @@
    "evidencia": "Sin ventas verificadas; T13 orden como prioridad. Precio estimado. Voluminoso.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1116,7 +1186,12 @@
      "nota": "Checklist de muestra generada por el analista (acero/tubo, carga, uniones, etc.)"
     }
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.0,
+    "motivo": "Mismo precio que Easy/Paris ($19.990), saturado, sin diferenciación.",
+    "recompra": "baja (compra única, estimado)",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -1127,6 +1202,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Mismo precio que Easy/Paris ($19.990), saturado, sin diferenciación."
     }
    ]
   },
