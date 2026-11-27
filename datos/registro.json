@@ -1,1 +1,46 @@
-{"turnos":[]}
+{
+ "turnos": [
+  {
+   "inicio": "2026-11-27T22:12:10Z",
+   "fin": "2026-11-27T22:18:35Z",
+   "acciones": [
+    "Cazador (problemas_cotidianos_chile): 15 candidatos P-025 a P-039",
+    "Legal: 15 filtrados (8 pasa, 7 en_riesgo, 0 no_pasa)",
+    "Analistas sobre 8 productos; Redactor: 6 descartados, 2 a proveedores (P-035, P-036)",
+    "Buscador de proveedores: 4 proveedores por producto, sin precios de costo"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores"
+   ],
+   "fallas": [
+    "MercadoLibre no accesible (DNS/host no permitido): sin ventas ni vendedores de ML en ningún producto",
+    "Meta Ad Library y TikTok no consultables: anuncios_activos no verificado",
+    "Sin Google Trends: demanda estimada",
+    "Sin precios de costo reales de proveedores; verificador, cotizador y finanzas no se ejecutaron para P-035/P-036 (quedan en proveedores)",
+    "Juez no corrió: nada en etapa juez"
+   ],
+   "busquedas_aprox": 58,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 7,
+    "proveedores": 2,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 2,
+    "KILL": 22,
+    "descartado": 6
+   },
+   "resumen": "Turno de cola vacía: el Cazador trajo 15 productos nuevos, todos pasaron Legal. De 8 analizados, 6 se descartaron por competencia más barata en retail; quedan el biombo (P-035) y el kit de film térmico (P-036) buscando proveedor, aún sin costo real. ML no se pudo consultar."
+  }
+ ]
+}

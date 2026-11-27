@@ -1,1 +1,75 @@
-{"proveedores":[]}
+{
+ "proveedores": [
+  {
+   "nombre": "Metinca SpA (marca Lumax)",
+   "tipo": "local",
+   "url": "https://www.falabella.com/falabella-cl/product/120940502/Biombo-Decoracion-y-Separador-de-Ambientes-Beige/120940503",
+   "productos": [
+    "P-035"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Importador/vendedor en Falabella y Sodimac; sin precio mayorista; pedir cotización."
+  },
+  {
+   "nombre": "Biombo Diseños Creer Des Chile SpA",
+   "tipo": "local",
+   "url": "https://www.mercadolibre.cl/pagina/biomboscreerdes",
+   "productos": [
+    "P-035"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Tienda de biombos en ML Chile; sin precio visible."
+  },
+  {
+   "nombre": "Alibaba (categoría room divider)",
+   "tipo": "china",
+   "url": "https://alibaba.com/showroom/room-divider.html",
+   "productos": [
+    "P-035"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Pedido mínimo ~100 unidades; flete caro."
+  },
+  {
+   "nombre": "CJ Dropshipping",
+   "tipo": "china",
+   "url": "https://cjdropshipping.com",
+   "productos": [
+    "P-035",
+    "P-036"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Sin listado encontrado; buscar a mano."
+  },
+  {
+   "nombre": "Kit 3M aislante de ventana (vendedor ML Chile)",
+   "tipo": "local",
+   "url": "https://articulo.mercadolibre.cl/MLC-1498643043-aislamiento-de-ventana-interior-3m-kit-aislante-para-1-vent-_JM",
+   "productos": [
+    "P-036"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Minorista y competidor; sirve de referencia de precio."
+  },
+  {
+   "nombre": "Tesa Thermo Cover (Paris/Easy)",
+   "tipo": "local",
+   "url": "https://www.paris.cl/aislante-termico-thermo-cover-transparente-170x150-cm-EA6E2Q6HRS.html",
+   "productos": [
+    "P-036"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Referencia retail $4.790-6.790 (por confirmar); no es mayorista."
+  },
+  {
+   "nombre": "AliExpress (kits aislación ventana)",
+   "tipo": "china",
+   "url": "https://www.aliexpress.com/s/wiki-ssr/article/window-insulation-kit",
+   "productos": [
+    "P-036"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Sin listado con precio; buscar a mano."
+  }
+ ]
+}
