@@ -98,7 +98,7 @@ a{color:var(--teal)}
  <p id="upd">Cargando…</p>
 </div></header>
 <nav><div class="wrap">
- <a href="#director">Director</a><a href="#equipo">Equipo</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
+ <a href="#director">Director</a><a href="#equipo">Equipo</a><a href="#mentores">Mentores</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
 </div></nav>
 <main><div class="wrap">
 
@@ -134,6 +134,12 @@ a{color:var(--teal)}
  <div id="agentes"></div>
 </section>
 
+<section id="mentores"><h2>Consejo de mentores <small id="mesub"></small></h2>
+ <p class="muted" style="margin:-6px 0 12px;font-size:14px">Bots que razonan con lo que enseñan en público tutores reales de dropshipping. <b>No son esas personas</b>: opinan sobre los productos antes del Juez y tú puedes conversar con cualquiera. La letra es la credibilidad de su información: <b>A</b> verificada por terceros, <b>B</b> entrevistas o notas propias, <b>C</b> autodeclarada.</p>
+ <div class="grid" id="mentbox"></div>
+ <div class="card" style="margin-top:12px"><h3 style="font-size:15px;margin:0 0 6px">Últimas opiniones del consejo</h3><div id="mentops"></div></div>
+</section>
+
 <section id="embudo"><h2>Embudo <small>cuántos productos hay en cada etapa</small></h2>
  <div class="grid">
   <div class="card"><div class="funnel" id="funnel"></div></div>
@@ -156,7 +162,7 @@ a{color:var(--teal)}
 
 <section id="caja"><h2>Caja <small>la edita solo el dueño</small></h2><div class="grid" id="cajabox"></div></section>
 
-<section id="cambios"><h2>Mejoras sugeridas <small>del Escritor de SOPs, para tu aprobación</small></h2><div id="cambiosbox"></div></section>
+<section id="cambios"><h2>Mejoras sugeridas <small>del Escritor de SOPs y del estudio de tutores, para tu aprobación</small></h2><div id="cambiosbox"></div></section>
 
 <p class="muted" style="font-size:13px">Para cargar precios de Dropi, respuestas de proveedores o el resultado de una muestra, edita <code>datos/entradas_dueno.json</code> en GitHub. Los agentes lo leen en el turno siguiente.</p>
 </div></main>
@@ -174,6 +180,8 @@ let P=[],filtro="todos",q="";
 function responder(b){const t=`/director Decido ${b.dataset.id}: ${b.dataset.o}`;
  const done=()=>{const el=document.getElementById("toast");el.innerHTML=`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`;el.style.display="block";setTimeout(()=>el.style.display="none",9000);window.open("https://claude.ai/code","_blank","noopener")};
  navigator.clipboard?.writeText(t).then(done,done)||done()}
+function hablar(t){const done=()=>{const el=document.getElementById("toast");el.innerHTML=`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`;el.style.display="block";setTimeout(()=>el.style.display="none",9000);window.open("https://claude.ai/code","_blank","noopener")};
+ navigator.clipboard?.writeText(t).then(done,done)||done()}
 function kv(o){if(!o||typeof o!=="object"||!Object.keys(o).length)return"";
  return '<div class="kv">'+Object.entries(o).filter(([k])=>k!=="agente").map(([k,v])=>`<b>${esc(k.replace(/_/g," "))}</b><span>${fmt(v)}</span>`).join("")+"</div>"}
 function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeof x==="object"?kv(x):(String(x).startsWith("http")?`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>`:esc(x))).join("<br>");
@@ -187,6 +195,7 @@ function prodHTML(p){
  <div class="body">${p.resumen?`<p>${esc(p.resumen)}</p>`:""}${p.descripcion?`<p class="muted">${esc(p.descripcion)}</p>`:""}
  ${kv(Object.fromEntries(Object.entries({problema:p.problema,precio_estimado:p.precio_estimado_clp?clp(p.precio_estimado_clp):null,fuente:p.fuente,evidencia:p.evidencia,url:p.url,falta:p.falta,revisar_en:p.revisar_en}).filter(([,v])=>v)))}
  ${bloques}
+ ${p.mentores?.length?`<h4 style="margin:14px 0 2px">Consejo de mentores</h4>`+p.mentores.map(m=>`<div style="font-size:13px;margin:4px 0"><b>${esc(m.mentor)}</b> · ${esc(m.veredicto)}${m.nota_0_10!=null?" · "+esc(m.nota_0_10)+"/10":""}<br><span class="muted">${esc((m.por_que||[]).join(" · "))}</span>${m.cambios?.length?`<br><span class="muted">Cambiaría: ${esc(m.cambios.join(" · "))}</span>`:""}</div>`).join(""):""}
  ${p.historial?.length?`<h4 style="margin:14px 0 2px">Historial</h4>`+p.historial.map(h=>`<div class="muted" style="font-size:13px">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}
  </div></details>`}
 
@@ -247,6 +256,13 @@ function pintarTablero(){
   <p>${esc(a.que_hace)}</p>
   <div class="stats"><span><b>${s2.veces}</b>turnos</span><span><b>${s2.productos}</b>productos</span><span><b>${s2.fallas}</b>fallas</span><span><b style="font-size:13px;padding-top:3px">${s2.ultima?fecha(s2.ultima):"—"}</b>última vez</span></div>
   <div class="more"><p style="margin:0"><b>Entrega:</b> ${esc(a.entrega)}</p>${s2.notas.length?`<p style="margin:8px 0 2px"><b>Últimos trabajos</b></p>`+s2.notas.slice(0,5).map(x=>`<div class="muted" style="font-size:12px;margin:2px 0">${fecha(x.f)} · ${x.r==="falla"?"⚠️ ":""}${esc(x.n)}</div>`).join(""):'<p class="empty" style="margin:8px 0 0">Todavía no tiene trabajos registrados.</p>'}</div></div>`}).join("")+`</div>`).join("");
+ // mentores
+ const MT=(await get("mentores.json"))?.mentores||[];
+ const REPO="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/mentores/";
+ document.getElementById("mesub").textContent=MT.length?MT.length+" mentores":"";
+ document.getElementById("mentbox").innerHTML=MT.length?MT.map(m=>`<div class="card"><div style="display:flex;gap:10px;align-items:center"><div style="font-size:26px">${esc(m.icono||"🎓")}</div><div><h3 style="margin:0;font-size:16px">${esc(m.nombre)} <span class="chip">${esc(m.credibilidad)}</span></h3><div class="muted" style="font-size:12px">${esc(m.pais||"")} · ${esc(m.especialidad||"")}</div></div></div><p style="font-size:14px;margin:8px 0">${esc(m.una_frase||"")}</p><p class="muted" style="font-size:12px;margin:0 0 8px">Mejor para: ${(m.mejor_para||[]).map(esc).join(", ")}</p><div class="opts" style="margin:0"><button class="opt rec" onclick="hablar('/mentor ${esc(m.slug)} ')">Hablar con este mentor</button><a class="opt" href="${REPO+esc(m.slug)}.md" target="_blank" rel="noopener">Ver lo que sabe</a></div></div>`).join(""):'<p class="empty">Los mentores se están preparando.</p>';
+ const OP=P.filter(p=>p.mentores?.length).slice(0,6);
+ document.getElementById("mentops").innerHTML=OP.length?OP.map(p=>`<p style="margin:0 0 6px;font-size:14px"><span class="id">${esc(p.id)}</span> <b>${esc(p.nombre)}</b>: ${p.mentores.map(m=>esc(m.mentor)+" "+(m.veredicto==="lo probaría"?"👍":m.veredicto==="no lo probaría"?"👎":m.veredicto==="no es mi área"?"·":"✋")).join(" · ")}</p>`).join("")+'<p class="muted" style="font-size:12px;margin:6px 0 0">👍 lo probaría · ✋ con cambios · 👎 no lo probaría. Abre el producto en el Tablero para ver sus razones. Para reunir al consejo sobre un producto: <code>/mentor consejo P-NNN</code>.</p>':'<p class="empty" style="margin:0;font-size:14px">Todavía no opinan sobre ningún producto. Lo hacen en el turno del Juez (20:00) o cuando escribes <code>/mentor consejo P-NNN</code>.</p>';
  // TEST/HOLD
  const th=P.filter(p=>p.estado==="TEST"||p.estado==="HOLD");
  document.getElementById("tests").innerHTML=th.length?th.map(p=>`<div class="card ${p.estado==="TEST"?"test-card":""}"><span class="chip ${p.estado}">${p.estado}</span> <span class="id">${esc(p.id)}</span><h3 style="margin:6px 0 4px;font-size:16px">${esc(p.nombre)}</h3><p style="margin:0 0 6px;font-size:14px">${esc(p.resumen||p.juez?.razones||"")}</p>${(p.falta||p.juez?.falta)?`<p class="muted" style="margin:0;font-size:13px"><b>Falta:</b> ${esc(p.falta||p.juez?.falta)}</p>`:""}${(p.revisar_en||p.juez?.revisar_en)?`<p class="muted" style="margin:4px 0 0;font-size:13px"><b>Revisar:</b> ${esc(p.revisar_en||p.juez?.revisar_en)}</p>`:""}</div>`).join(""):'<p class="empty">Todavía no hay productos en TEST ni en HOLD.</p>';
@@ -271,7 +287,7 @@ function pintarTablero(){
   `<div class="card"><p class="muted" style="margin:0 0 6px">Último informe del Tesorero</p>${ci?kv(ci):'<p class="empty" style="margin:0">Sin informe todavía (se hace los domingos o cuando hay un TEST).</p>'}</div>`;
  // cambios
  const CS=camb?.cambios||[];
- document.getElementById("cambiosbox").innerHTML=CS.length?`<div class="tscroll"><table><tr><th>Fecha</th><th>Agente</th><th>Cambio</th><th>Por qué</th><th>Estado</th></tr>${CS.map(x=>`<tr><td>${esc(x.fecha)}</td><td>${esc(x.agente)}</td><td>${esc(x.cambio)}</td><td>${esc(x.por_que)}</td><td>${esc(x.estado||"pendiente")}</td></tr>`).join("")}</table></div>`:'<p class="empty">Sin mejoras sugeridas todavía (el Escritor de SOPs revisa los domingos).</p>';
+ document.getElementById("cambiosbox").innerHTML=CS.length?CS.map(x=>`<div class="card dec" style="margin-bottom:10px"><p class="muted" style="margin:0;font-size:12px">${esc(x.id||"")} · ${esc(x.fecha)} · agente <b>${esc(x.agente)}</b>${x.origen?" · "+esc(x.origen):""}${x.impacto?" · impacto "+esc(x.impacto):""} · <b>${esc(x.estado||"pendiente")}</b></p><p style="margin:4px 0;font-weight:600">${esc(x.titulo||x.cambio)}</p><p style="margin:0;font-size:14px">${esc(x.por_que||"")}</p>${x.respaldo?.length?`<p class="muted" style="margin:4px 0 0;font-size:12px">Lo respaldan: ${x.respaldo.map(esc).join(" · ")}</p>`:""}<details style="margin-top:6px"><summary class="muted" style="font-size:13px;cursor:pointer">Ver el cambio exacto</summary><pre>${esc(x.cambio)}</pre></details>${(x.estado||"pendiente")==="pendiente"&&x.id?`<div class="opts"><button class="opt rec" onclick="hablar('/director Apruebo el cambio ${esc(x.id)}')">Aprobar</button><button class="opt" onclick="hablar('/director Rechazo el cambio ${esc(x.id)}')">Rechazar</button></div>`:""}</div>`).join(""):'<p class="empty">Sin mejoras sugeridas todavía (el Escritor de SOPs revisa los domingos).</p>';
 })();
 </script>
 </body>

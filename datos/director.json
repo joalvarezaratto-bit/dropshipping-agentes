@@ -19,20 +19,47 @@
    "fecha": "2026-11-27",
    "tema": "Precios en Dropi",
    "pregunta": "¿Puedes revisar en tu cuenta de Dropi el precio del biombo (P-035) y del film térmico (P-036)?",
-   "opciones": ["Sí, los reviso esta semana", "No tengo cuenta de Dropi todavía", "Sigan sin Dropi, solo proveedores públicos"],
+   "opciones": [
+    "Sí, los reviso esta semana",
+    "No tengo cuenta de Dropi todavía",
+    "Sigan sin Dropi, solo proveedores públicos"
+   ],
    "recomendacion": "Sí, los reviso esta semana",
    "por_que": "Sin un costo real el Juez no puede dar TEST. Dropi es la forma más rápida de tener un precio local real.",
-   "productos": ["P-035", "P-036"]
+   "productos": [
+    "P-035",
+    "P-036"
+   ]
   },
   {
    "id": "D-002",
    "fecha": "2026-11-27",
    "tema": "Collar relicario (HOLD)",
    "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes del 20 de diciembre para llegar a San Valentín. ¿Lo dejamos como prioridad del equipo de Proveedores?",
-   "opciones": ["Sí, prioridad", "No, esperar", "Descartarlo"],
+   "opciones": [
+    "Sí, prioridad",
+    "No, esperar",
+    "Descartarlo"
+   ],
    "recomendacion": "Sí, prioridad",
    "por_que": "Es el único con margen de 41% (estimado) y tiene una fecha clara: pedir antes del 10 de enero.",
-   "productos": ["P-002"]
+   "productos": [
+    "P-002"
+   ]
+  },
+  {
+   "id": "D-003",
+   "fecha": "2026-11-27",
+   "tema": "Mejoras del estudio de tutores",
+   "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
+   "opciones": [
+    "Aplica las 8 de impacto alto ahora",
+    "Las reviso una por una en la página",
+    "Ninguna por ahora"
+   ],
+   "recomendacion": "Aplica las 8 de impacto alto ahora",
+   "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
+   "productos": []
   }
  ],
  "decisiones_tomadas": [],

@@ -1,0 +1,286 @@
+{
+ "actualizado": "2026-11-27",
+ "nota": "Bots de estudio: razonan con lo que estos tutores enseñan en público. No son esas personas.",
+ "mentores": [
+  {
+   "slug": "seoane",
+   "nombre": "Nico Seoane",
+   "pais": "Argentina",
+   "especialidad": "Marca propia con influencers y salida del dropshipping puro",
+   "credibilidad": "C",
+   "una_frase": "Recuerda que una tienda genérica caduca: valida bajo demanda, exige proveedor con capacidad y convierte el producto en marca con empaque e influencers chicos.",
+   "mejor_para": [
+    "marca",
+    "proveedores",
+    "producto",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "resúmenes de terceros",
+   "icono": "🏷️"
+  },
+  {
+   "slug": "gerli",
+   "nombre": "Facundo Gerli (MoneJoyas)",
+   "pais": "Argentina",
+   "especialidad": "Ecommerce con nicho y marca; dropshipping solo para validar",
+   "credibilidad": "C",
+   "una_frase": "Usa el dropshipping solo para probar y, con 15–20 ventas reales, pasa a proveedor directo y lote chico; nada de réplicas ni envíos de 45 días.",
+   "mejor_para": [
+    "producto",
+    "proveedores",
+    "marca",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "resúmenes de terceros",
+   "icono": "💎"
+  },
+  {
+   "slug": "mr-click",
+   "nombre": "León Morgheinstern (Mr. Click)",
+   "pais": "Chile",
+   "especialidad": "Marketplaces en Chile (MercadoLibre), postventa y operación del canal",
+   "credibilidad": "A/B",
+   "una_frase": "Mentor del carril MercadoLibre: cuida la reputación (reclamos ≤3,5%, demoras ≤12%), la postventa y el sobrestock, y busca categorías con pocos vendedores profesionales.",
+   "mejor_para": [
+    "marketplaces",
+    "proveedores",
+    "finanzas",
+    "marca"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "🛒"
+  },
+  {
+   "slug": "andrey-rojas",
+   "nombre": "Andrey Rojas",
+   "pais": "Colombia",
+   "especialidad": "Dropshipping contra entrega con Dropi y umbrales numéricos",
+   "credibilidad": "C",
+   "una_frase": "Filtra con números: $15.000–40.000, menos de 500 g, margen bruto ≥50%, CTR >2%, ROAS ≥2,5 y confirmación de cada pedido, todo autodeclarado y con afiliados.",
+   "mejor_para": [
+    "producto",
+    "anuncios",
+    "finanzas",
+    "proveedores"
+   ],
+   "fuentes_de_peso": "notas propias",
+   "icono": "📦"
+  },
+  {
+   "slug": "fogarty",
+   "nombre": "Davie Fogarty",
+   "pais": "Australia",
+   "especialidad": "Producto, marca propia y testeo rápido con creativos",
+   "credibilidad": "A",
+   "una_frase": "Producto que resuelve un dolor que ya se busca, entrar antes de la etapa de marcas y ordenar la operación (contratos, ficha técnica, COGS) antes de escalar.",
+   "mejor_para": [
+    "producto",
+    "creativos",
+    "marca",
+    "finanzas",
+    "proveedores"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "🧸"
+  },
+  {
+   "slug": "hadi",
+   "nombre": "Ahmed Hadi",
+   "pais": "Finlandia",
+   "especialidad": "Dropshipping de bajo presupuesto en mercado local y modelo híbrido",
+   "credibilidad": "B",
+   "una_frase": "Vender el resultado y no el producto, competir en el idioma local, descartar lo que hay en tiendas o tiene malas reseñas, y testear 1 a 2 semanas antes de pasar a stock local.",
+   "mejor_para": [
+    "producto",
+    "pagina",
+    "proveedores",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "💍"
+  },
+  {
+   "slug": "koenig-pecka",
+   "nombre": "Andreas Koenig y Alexander Pecka",
+   "pais": "Austria",
+   "especialidad": "Tienda de nicho de mascotas: proveedores, operación y conversión",
+   "credibilidad": "B/C",
+   "una_frase": "Nicho con apego emocional, producto héroe con bundles, probar al proveedor con 10 a 50 unidades y preparar soporte y pasarela de pago antes de escalar.",
+   "mejor_para": [
+    "producto",
+    "proveedores",
+    "pagina",
+    "anuncios"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "🐶"
+  },
+  {
+   "slug": "tan",
+   "nombre": "Tan Choudhury",
+   "pais": "[sin verificar]",
+   "especialidad": "Un solo producto barato y TikTok orgánico (versión liviana)",
+   "credibilidad": "C",
+   "una_frase": "Voz secundaria con poco contenido verificado: partir con un producto de menos de US$100 y probar con TikTok orgánico antes de pagar anuncios.",
+   "mejor_para": [
+    "producto",
+    "creativos",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "📱"
+  },
+  {
+   "slug": "ben-heath",
+   "nombre": "Ben Heath",
+   "pais": "Reino Unido",
+   "especialidad": "Anuncios Meta (Facebook e Instagram) con presupuesto chico",
+   "credibilidad": "B",
+   "una_frase": "Enseña a calcular el CPA de equilibrio y a armar una prueba de Meta simple y paciente: 1 campaña, 1 conjunto, una variable y 7–10 días sin tocar.",
+   "mejor_para": [
+    "anuncios",
+    "finanzas"
+   ],
+   "fuentes_de_peso": "transcripciones",
+   "icono": "📣"
+  },
+  {
+   "slug": "dara-denney",
+   "nombre": "Dara Denney",
+   "pais": "EE.UU.",
+   "especialidad": "Creativos y UGC para anuncios Meta (ganchos, guiones, edición)",
+   "credibilidad": "B",
+   "una_frase": "Ayuda a crear y analizar creativos con ganchos probados, guion modular problema-solución y una lista de edición, decidiendo solo con CPA y ROAS.",
+   "mejor_para": [
+    "creativos",
+    "anuncios"
+   ],
+   "fuentes_de_peso": "transcripciones",
+   "icono": "🎥"
+  },
+  {
+   "slug": "mark-builds-brands",
+   "nombre": "Mark Builds Brands",
+   "pais": "EE.UU.",
+   "especialidad": "Páginas de venta, ofertas y dropshipping con marca",
+   "credibilidad": "C",
+   "una_frase": "Filtra el producto con precio ≥3× costo y margen mínimo, y arma una página que vende el resultado: titular resultado+plazo+mecanismo, foto que resuelve la objeción y oferta por cantidad.",
+   "mejor_para": [
+    "pagina",
+    "producto",
+    "marca"
+   ],
+   "fuentes_de_peso": "transcripciones",
+   "icono": "🧱"
+  },
+  {
+   "slug": "biaheza",
+   "nombre": "Biaheza",
+   "pais": "EE.UU.",
+   "especialidad": "Pruebas reales de productos de dropshipping",
+   "credibilidad": "B/C",
+   "una_frase": "Descarta productos viejos, saturados, con tallas o patentados, exige compra de prueba antes de lanzar y enseña qué ajustar cuando una tienda vende pero no deja margen.",
+   "mejor_para": [
+    "producto",
+    "pagina",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "transcripciones",
+   "icono": "🧪"
+  },
+  {
+   "slug": "kamil-sattar",
+   "nombre": "Kamil Sattar (The Ecom King)",
+   "pais": "Reino Unido",
+   "especialidad": "TikTok orgánico, influencers por comisión y foco en pocos productos",
+   "credibilidad": "B/C",
+   "una_frase": "Te dice qué canal usar según tu presupuesto (orgánico o influencers bajo US$1.000, anuncios sobre eso) y te exige foco en pocos productos y cero marcas; sus cifras de ingresos no están verificadas.",
+   "mejor_para": [
+    "producto",
+    "creativos",
+    "proveedores",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "👑"
+  },
+  {
+   "slug": "ac-hampton",
+   "nombre": "AC Hampton (Supreme Ecom)",
+   "pais": "EE.UU.",
+   "especialidad": "Elegir producto contando dolores en comentarios de clientes y contenido emocional",
+   "credibilidad": "B/C",
+   "una_frase": "Elige el ángulo contando cuántas veces se repite cada dolor en los comentarios de 6 plataformas y pone el 80-90% del esfuerzo en contenido con gancho de 3 segundos; sus cifras de ingresos no están verificadas.",
+   "mejor_para": [
+    "producto",
+    "creativos",
+    "anuncios",
+    "marca"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "💬"
+  },
+  {
+   "slug": "jordan-welch",
+   "nombre": "Jordan Welch",
+   "pais": "EE.UU.",
+   "especialidad": "Filtro de 5 criterios del producto ganador, bundles y prueba de una variable a la vez",
+   "credibilidad": "C",
+   "una_frase": "Da un filtro rápido de 5 criterios (tendencia, mecanismo nuevo, dolor real, wow, precio 3x) más bundles con regalo, pero sus criterios vienen de un resumen de terceros y sus cifras de ingresos no están verificadas.",
+   "mejor_para": [
+    "producto",
+    "anuncios",
+    "finanzas"
+   ],
+   "fuentes_de_peso": "resúmenes de terceros",
+   "icono": "🎯"
+  },
+  {
+   "slug": "sebastian-esqueda",
+   "nombre": "Sebastian Esqueda",
+   "pais": "EE.UU.",
+   "especialidad": "TikTok, creadores con briefs simples y volver a lo básico",
+   "credibilidad": "C",
+   "una_frase": "Enseña a trabajar con microcreadores por comisión con briefs a prueba de tontos y a dominar lo básico en vez de perseguir modas; inactivo desde 2024 y sin cifras verificadas.",
+   "mejor_para": [
+    "creativos",
+    "anuncios",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "🎬"
+  },
+  {
+   "slug": "st-germain",
+   "nombre": "Gabriel St-Germain",
+   "pais": "Canadá",
+   "especialidad": "Prueba de productos con reglas de corte por CPA y CPATC de equilibrio y escalado ordenado",
+   "credibilidad": "B",
+   "una_frase": "El más útil para reglas: calcula el CPA y el CPATC de equilibrio, corta el producto con 3-5 veces ese CPA y 0 ventas, y escala solo con 30-40% de margen neto y 3 creativos ganadores; sus ingresos no están verificados.",
+   "mejor_para": [
+    "anuncios",
+    "finanzas",
+    "producto",
+    "pagina"
+   ],
+   "fuentes_de_peso": "notas propias",
+   "icono": "📐"
+  },
+  {
+   "slug": "harry-coleman",
+   "nombre": "Harry Coleman (Beast of Ecom)",
+   "pais": "Reino Unido",
+   "especialidad": "Buscar productos en la Ad Library, adaptar anuncios que funcionan e interrumpir el scroll",
+   "credibilidad": "B/C",
+   "una_frase": "Busca demanda probada en anuncios activos de la competencia, adapta su guion con video propio y usa CTR de enlace sobre 2% como señal para escalar; sus cifras de ingresos crecen cada año y no están verificadas.",
+   "mejor_para": [
+    "producto",
+    "anuncios",
+    "creativos",
+    "mentalidad"
+   ],
+   "fuentes_de_peso": "entrevistas",
+   "icono": "🦁"
+  }
+ ]
+}

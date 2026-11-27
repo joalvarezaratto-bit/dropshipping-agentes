@@ -24,6 +24,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `director.json` | Informe del Director, decisiones pendientes y tomadas, indicaciones del dueño |
 | `pendientes_dueno.json` | Mensajes para proveedores, órdenes de muestra, lista para Dropi, planes de prueba |
 | `cambios_sugeridos.json` | Mejoras propuestas por el Escritor de SOPs |
+| `mentores.json` | Lista del consejo de mentores (bots de tutores reales) |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
 
@@ -31,3 +32,6 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 `index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
 
 El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conversar con el dueño: `.claude/commands/director.md` (`/director`).
+
+## Consejo de mentores
+En `mentores/` hay una base de conocimiento por cada tutor estudiado (Fogarty, St-Germain, Mr. Click, Ben Heath, etc.) y en `.claude/agents/mentor-*.md` un bot que razona con sus criterios públicos. Opinan sobre los productos antes del Juez y el dueño puede hablar con ellos con `/mentor <nombre>` o reunirlos con `/mentor consejo P-NNN`. **Los mentores opinan, no deciden**, y no son las personas reales.

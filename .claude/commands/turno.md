@@ -20,7 +20,7 @@ Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripci�
 ```json
 {"id":"P-025","nombre":"","descripcion":"","problema":"","nicho":"","publico":"","precio_estimado_clp":0,"carril":"anuncios|mercadolibre|ambos","fuente":"","evidencia":"","url":"","estado":"cola","creado":"AAAA-MM-DD",
  "legal":{}, "analisis":{"demanda":{},"anuncios":{},"marketplaces":{},"resenas":{},"materiales":{}}, "ficha":{},
- "proveedores":[], "cotizacion":{}, "costo_puesto":{}, "margen":{}, "precio":{}, "juez":{}, "abogado":{}, "muestra":{},
+ "proveedores":[], "cotizacion":{}, "costo_puesto":{}, "margen":{}, "precio":{}, "mentores":[], "juez":{}, "abogado":{}, "muestra":{},
  "historial":[{"fecha":"","etapa":"","nota":""}]}
 ```
 Ids correlativos: siguiente número después del mayor `P-NNN` existente.
@@ -56,8 +56,9 @@ En orden (cada uno usa lo del anterior): `calculadora-de-costo-puesto` (tope 3) 
 ## 6. Juez (solo en el turno de las `turno_juez_utc` UTC = 20:00 Chile)
 Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últimas 24 h según `registro.json`):
 - Lote: productos en `juez` + productos `HOLD` cuya fecha `revisar_en` ya pasó o que tienen datos nuevos en `entradas_dueno.json`.
-- `juez-go-no-go` (tope 4) → guarda en `juez` y fija el estado.
-- Para cada TEST propuesto: `abogado-del-diablo` (tope 8). Si `sobrevive` → queda `TEST`, guarda el plan en `abogado` y en `pendientes_dueno.planes_de_prueba`; luego `coordinador-de-muestras` (tope 2) → `pendientes_dueno.ordenes_muestra`; luego `tesorero` (tope 3) con `datos/caja.json` → guarda en `caja.json.ultimo_informe`. Si no sobrevive → `HOLD` con el ataque como `falta`.
+- **Consejo de mentores** (antes del Juez; máximo 3 productos por turno, los que no tengan `mentores`): por cada producto, lanza en paralelo 4 agentes `mentor-<slug>` en modo consejo, elegidos con `datos/mentores.json` (`mejor_para`): uno de producto (rota entre st-germain, fogarty, ac-hampton, jordan-welch, hadi), `mr-click` si el carril es mercadolibre o ambos, uno de anuncios (rota entre ben-heath, kamil-sattar, biaheza) si el carril es anuncios o ambos, y uno latinoamericano (rota entre seoane, gerli, andrey-rojas). Sin búsquedas web para ellos (tope 0): opinan con la ficha. Guarda sus JSON en `mentores` del producto (con fecha) y anota cada uno en `detalle_agentes`. Los mentores **no deciden**: el Juez los lee como una opinión más.
+- `juez-go-no-go` (tope 4), pasándole también `mentores` de cada producto → guarda en `juez` y fija el estado.
+- Para cada TEST propuesto: `abogado-del-diablo` (tope 8). Si `sobrevive` → queda `TEST`, guarda el plan en `abogado` y en `pendientes_dueno.planes_de_prueba`; pídele a `mentor-dara-denney` y `mentor-mark-builds-brands` (en paralelo, tope 0, modo consejo) que revisen ese plan de prueba (creativos y página) y agrega sus `cambios` al plan como `sugerencias_mentores`; luego `coordinador-de-muestras` (tope 2) → `pendientes_dueno.ordenes_muestra`; luego `tesorero` (tope 3) con `datos/caja.json` → guarda en `caja.json.ultimo_informe`. Si no sobrevive → `HOLD` con el ataque como `falta`.
 
 ## 7. Semanal (domingo, turno del Juez)
 - `vigia-normativo` (tope 12): si `hubo_cambios`, reemplaza `datos/reglas_legales.md` con `reglas_legales_nuevas` y anótalo.
