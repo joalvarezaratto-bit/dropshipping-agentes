@@ -42,7 +42,7 @@ Luego `redactor-de-fichas` con todo lo anterior (tope 3) → guarda en `ficha`; 
 Si MercadoLibre falló, anótalo en `fallas` (no inventes datos de ML).
 
 ## 4. Proveedores (hasta 5 productos por turno)
-Para productos en `proveedores`:
+Para productos en `proveedores`. **Retoma donde quedó:** si el producto ya tiene `proveedores`, no vuelvas a buscarlos; sigue con el paso que falte (verificar, cotizar, negociar). Que no haya precios publicados NO detiene la etapa: el Cotizador marca `falta_cotizar`, el Negociador redacta el mensaje y el producto pasa igual a `finanzas` marcado como estimado.
 1. `buscador-de-proveedores` (tope 12): guarda en `proveedores` del producto y agrega a `datos/proveedores.json` los nuevos (nombre, tipo, url, productos). Agrega `para_revisar_en_dropi` a `pendientes_dueno.revisar_en_dropi` (sin duplicar).
 2. `verificador-de-proveedores` (tope 8) sobre los encontrados: guarda el veredicto en el producto y en `proveedores.json`.
 3. `cotizador-y-comparador` (tope 8) con los confiables/dudosos y lo que haya en `entradas_dueno.json` para ese id: guarda en `cotizacion`.
