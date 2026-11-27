@@ -1,0 +1,414 @@
+{
+ "actualizado": "2026-11-27T22:00:00Z",
+ "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
+ "productos": [
+  {
+   "id": "P-001",
+   "nombre": "Billetera tarjetero con protección RFID",
+   "estado": "HOLD",
+   "puntaje": 54,
+   "carril": "mercadolibre",
+   "resumen": "#2 en Bolsos de ML (+5mil vendidos). Plan: lote chico de 10-15 unidades traído a Chile, publicar a $24.990 (~$4.590 por venta en ML). Apuesta fuerte: Día del Padre jun-2027.",
+   "falta": "Costo real en CJ/AliExpress ≤ $11.000 puesto en Chile (corta si > $12.100). Confirmar reglas de plazo en ML.",
+   "revisar_en": "2027-01-15",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "HOLD 54 — sobrevivió al abogado del diablo con condiciones"
+    }
+   ]
+  },
+  {
+   "id": "P-002",
+   "nombre": "Collar relicario en forma de sobre",
+   "estado": "HOLD",
+   "puntaje": 50,
+   "carril": "anuncios",
+   "resumen": "Margen 41% desde China (estimado), CPA máx $8.191 vs ~$7.000. Venta por Instagram/Meta con cierre por WhatsApp a $19.990 (pack de 2 a $34.990). Precio mínimo $17.990.",
+   "falta": "Costo real en CJ (estimado ~$6.600 puesto). Pedir antes del 10-ene-2027 para San Valentín.",
+   "revisar_en": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "HOLD 50 — sobrevivió al abogado del diablo con condiciones"
+    }
+   ]
+  },
+  {
+   "id": "P-003",
+   "nombre": "Funda cubre asiento trasero para perros",
+   "estado": "KILL",
+   "puntaje": 34,
+   "carril": "",
+   "resumen": "Desde China pierde (-16,5%) por ~1 kg. Los $3.581 en ML salen de un costo local inventado. Solo se reabre con un mayorista chileno bajo ~$10.000",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 34"
+    }
+   ]
+  },
+  {
+   "id": "P-004",
+   "nombre": "Set de moldes para empanadas/kuchen",
+   "estado": "KILL",
+   "puntaje": 32,
+   "carril": "",
+   "resumen": "Desde China deja 6,8%. Fuera de temporada (el peak es septiembre). Revisar en jul-2027 si aparece un proveedor local",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 32"
+    }
+   ]
+  },
+  {
+   "id": "P-005",
+   "nombre": "Cubos organizadores de maleta",
+   "estado": "KILL",
+   "puntaje": 31,
+   "carril": "",
+   "resumen": "En ML deja ~$2.108 (<$3.000). En Dropi cuesta $20.900, más que el precio de venta",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 31"
+    }
+   ]
+  },
+  {
+   "id": "P-006",
+   "nombre": "Bandeja de cables bajo escritorio",
+   "estado": "KILL",
+   "puntaje": 30,
+   "carril": "",
+   "resumen": "Desde China -134% por el peso. Sodimac la vende a $10.990",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 30"
+    }
+   ]
+  },
+  {
+   "id": "P-007",
+   "nombre": "Cabezal de ducha turbo 4 en 1",
+   "estado": "KILL",
+   "puntaje": 28,
+   "carril": "",
+   "resumen": "Guerra de precios ($3.900-7.000). Desde China -22,8%. Nota 4,2 por decepción",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 28"
+    }
+   ]
+  },
+  {
+   "id": "P-008",
+   "nombre": "Calcetines con soporte de arco",
+   "estado": "KILL",
+   "puntaje": 27,
+   "carril": "",
+   "resumen": "Desde China 18,1%. La demanda es \"fascitis plantar\", una promesa de salud que no se puede anunciar. Tiene tallas",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 27"
+    }
+   ]
+  },
+  {
+   "id": "P-009",
+   "nombre": "Correa para perro 8 en 1",
+   "estado": "KILL",
+   "puntaje": 26,
+   "carril": "",
+   "resumen": "En ML pierde ~$494 por venta. Riesgo con mosquetones y perros grandes",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 26"
+    }
+   ]
+  },
+  {
+   "id": "P-010",
+   "nombre": "Joyero de 2 capas tipo maleta",
+   "estado": "KILL",
+   "puntaje": 24,
+   "carril": "",
+   "resumen": "~$2.109 en ML con un costo supuesto. Compite con Temu/Shein",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 24"
+    }
+   ]
+  },
+  {
+   "id": "P-011",
+   "nombre": "Kit de brochas de detailing + microfibras",
+   "estado": "KILL",
+   "puntaje": 23,
+   "carril": "",
+   "resumen": "~$1.488 en ML. El kit de 18 piezas de BELAIRGO domina",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 23"
+    }
+   ]
+  },
+  {
+   "id": "P-012",
+   "nombre": "Cubre parabrisas magnético sol/escarcha",
+   "estado": "KILL",
+   "puntaje": 20,
+   "carril": "",
+   "resumen": "Desde China -25,9%. Los imanes pueden rayar la pintura (reclamo en SERNAC)",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 20"
+    }
+   ]
+  },
+  {
+   "id": "P-013",
+   "nombre": "Prensa para galletas navideña",
+   "estado": "KILL",
+   "puntaje": 18,
+   "carril": "",
+   "resumen": "Desde China -61,7% y no llega para Navidad",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 18"
+    }
+   ]
+  },
+  {
+   "id": "P-014",
+   "nombre": "Bastones de trekking (par)",
+   "estado": "KILL",
+   "puntaje": 18,
+   "carril": "",
+   "resumen": "~$241 en ML. Lider los vende a $13.000-20.000. El \"7075\" puede ser falso",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 18"
+    }
+   ]
+  },
+  {
+   "id": "P-015",
+   "nombre": "Soporte plegable para notebook",
+   "estado": "KILL",
+   "puntaje": 16,
+   "carril": "",
+   "resumen": "~$2.351 en ML. Categoría saturada (desde $3.591)",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 16"
+    }
+   ]
+  },
+  {
+   "id": "P-016",
+   "nombre": "Cortina mosquitera magnética",
+   "estado": "KILL",
+   "puntaje": 16,
+   "carril": "",
+   "resumen": "~$1.401 en ML. Paris la vende a $5.990. Una malla con insecticida requiere registro en el ISP",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 16"
+    }
+   ]
+  },
+  {
+   "id": "P-017",
+   "nombre": "Parasol de parabrisas tipo paraguas",
+   "estado": "KILL",
+   "puntaje": 15,
+   "carril": "",
+   "resumen": "~$1.911 en ML. Guerra de precios, quemado desde 2022-23",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 15"
+    }
+   ]
+  },
+  {
+   "id": "P-018",
+   "nombre": "Pack 100 porta credenciales",
+   "estado": "KILL",
+   "puntaje": 14,
+   "carril": "",
+   "resumen": "Desde China -61% por el peso. Commodity B2B sin video",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 14"
+    }
+   ]
+  },
+  {
+   "id": "P-019",
+   "nombre": "Ajedrez magnético 39x39",
+   "estado": "KILL",
+   "puntaje": 13,
+   "carril": "",
+   "resumen": "~$1.121 en ML. Desde China -75,7%. La marca Nación Ajedrez es fuerte",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 13"
+    }
+   ]
+  },
+  {
+   "id": "P-020",
+   "nombre": "Ducha bidet de mano",
+   "estado": "KILL",
+   "puntaje": 12,
+   "carril": "",
+   "resumen": "~$401 en ML. Riesgo de fugas y anuncios restringidos",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 12"
+    }
+   ]
+  },
+  {
+   "id": "P-021",
+   "nombre": "Set de 3 esquineros de ducha",
+   "estado": "KILL",
+   "puntaje": 12,
+   "carril": "",
+   "resumen": "En ML pierde ~$3.000 por venta. Solo se reabre si Builder Commerce da menos de $8.000",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 12"
+    }
+   ]
+  },
+  {
+   "id": "P-022",
+   "nombre": "Lámina espejada de privacidad",
+   "estado": "KILL",
+   "puntaje": 10,
+   "carril": "",
+   "resumen": "El precio real es $6.399 (los $19.890 eran el precio tachado). Margen de 3,9%",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 10"
+    }
+   ]
+  },
+  {
+   "id": "P-023",
+   "nombre": "Toallas de microfibra (set de 3)",
+   "estado": "KILL",
+   "puntaje": 9,
+   "carril": "",
+   "resumen": "En ML pierde ~$6.539 por venta. Hiper saturado",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 9"
+    }
+   ]
+  },
+  {
+   "id": "P-024",
+   "nombre": "Set de 4 eslingas con rachet",
+   "estado": "KILL",
+   "puntaje": 8,
+   "carril": "",
+   "resumen": "En ML pierde ~$13.179 por venta. Es un producto de seguridad y compite con Blacksmith",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "juez",
+     "nota": "KILL 8"
+    }
+   ]
+  }
+ ]
+}

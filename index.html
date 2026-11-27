@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agencia de dropshipping — tablero en vivo</title>
+<style>
+:root{--dark:#12232E;--light:#F3F5F2;--accent:#E8A33D;--teal:#2C7C89;--ink:#1d2b33;--muted:#5d6b72;--line:#dde3e0;--card:#fff;--red:#b5473a;--green:#2f7d4f}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--light);color:var(--ink)}
+header{background:var(--dark);color:var(--light);padding:28px 20px 22px}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+h1{margin:0;font-size:24px;letter-spacing:-.01em}
+header p{margin:4px 0 0;color:#b9c6cc;font-size:14px}
+.wrap{max-width:1150px;margin:0 auto}
+main{padding:20px}
+nav{position:sticky;top:0;z-index:5;background:var(--light);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 20px}
+nav a{color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px;white-space:nowrap}
+nav a:hover{background:#e6ebe8}
+section{margin:0 0 34px}
+h2{font-size:18px;margin:0 0 12px;display:flex;gap:8px;align-items:baseline}
+h2 small{font-weight:400;color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.funnel{display:grid;gap:6px}
+.frow{display:grid;grid-template-columns:120px 1fr 40px;gap:10px;align-items:center;font-size:14px}
+.bar{height:18px;border-radius:4px;background:var(--teal);min-width:2px}
+.frow.TEST .bar{background:var(--green)}.frow.HOLD .bar{background:var(--accent)}.frow.KILL .bar,.frow.descartado .bar{background:#a9b4b0}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#e6ebe8;color:var(--ink)}
+.chip.TEST{background:#d8eedf;color:var(--green)}.chip.HOLD{background:#fbecd2;color:#8a5a0f}.chip.KILL,.chip.descartado{background:#eee;color:#666}
+.chip.real{background:#d8eedf;color:var(--green)}.chip.estimado{background:#fbecd2;color:#8a5a0f}
+.muted{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.filters button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+input[type=search]{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font:inherit;min-width:220px}
+details.prod{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 8px}
+details.prod summary{cursor:pointer;padding:11px 14px;display:grid;grid-template-columns:64px 1fr auto auto;gap:10px;align-items:center;list-style:none}
+details.prod summary::-webkit-details-marker{display:none}
+details.prod .body{padding:4px 16px 14px;border-top:1px solid var(--line);font-size:14px}
+.id{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:10px 0}
+.kv b{font-weight:600;color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--muted);background:#f8faf9}
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px;margin:6px 0}
+.test-card{border-left:4px solid var(--green)}
+.empty{color:var(--muted);font-style:italic}
+.big{font-size:30px;font-weight:700;letter-spacing:-.02em}
+a{color:var(--teal)}
+.copy{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
+@media(max-width:600px){details.prod summary{grid-template-columns:52px 1fr auto}.hide-sm{display:none}.kv{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div><h1>Agencia de dropshipping · Chile</h1><p>22 agentes buscan, filtran y validan productos cada 4 horas. Nadie gasta: el dueño decide.</p></div>
+ <p id="upd">Cargando…</p>
+</div></header>
+<nav><div class="wrap">
+ <a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
+</div></nav>
+<main><div class="wrap">
+
+<section id="embudo"><h2>Embudo <small>cuántos productos hay en cada etapa</small></h2>
+ <div class="grid">
+  <div class="card"><div class="funnel" id="funnel"></div></div>
+  <div class="card" id="ultimo"></div>
+ </div>
+</section>
+
+<section id="test"><h2>Productos TEST y HOLD <small>listos para que decidas, o esperando un dato</small></h2><div class="grid" id="tests"></div></section>
+
+<section id="pendientes"><h2>Tus pendientes <small>lo que solo tú puedes hacer</small></h2><div class="grid" id="pend"></div></section>
+
+<section id="tablero"><h2>Tablero <small id="ntab"></small></h2>
+ <div class="filters" id="filters"></div>
+ <div id="prods"></div>
+</section>
+
+<section id="registro"><h2>Registro de turnos <small>últimos 30</small></h2><div class="tscroll"><table id="turnos"></table></div></section>
+
+<section id="proveedores"><h2>Proveedores <small>base que usan los agentes para no buscar dos veces</small></h2><div class="tscroll"><table id="provs"></table></div></section>
+
+<section id="caja"><h2>Caja <small>la edita solo el dueño</small></h2><div class="grid" id="cajabox"></div></section>
+
+<section id="cambios"><h2>Mejoras sugeridas <small>del Escritor de SOPs, para tu aprobación</small></h2><div id="cambiosbox"></div></section>
+
+<p class="muted" style="font-size:13px">Para cargar precios de Dropi, respuestas de proveedores o el resultado de una muestra, edita <code>datos/entradas_dueno.json</code> en GitHub. Los agentes lo leen en el turno siguiente.</p>
+</div></main>
+<script>
+const ORDEN=["cola","filtrado","proveedores","finanzas","juez","TEST","HOLD","KILL","descartado"];
+const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",proveedores:"Proveedores",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const clp=n=>n||n===0?"$"+Math.round(n).toLocaleString("es-CL"):"—";
+const get=f=>fetch("datos/"+f+"?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+const fecha=s=>{if(!s)return"—";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-CL",{timeZone:"America/Santiago",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})};
+let P=[],filtro="todos",q="";
+
+function kv(o){if(!o||typeof o!=="object"||!Object.keys(o).length)return"";
+ return '<div class="kv">'+Object.entries(o).filter(([k])=>k!=="agente").map(([k,v])=>`<b>${esc(k.replace(/_/g," "))}</b><span>${fmt(v)}</span>`).join("")+"</div>"}
+function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeof x==="object"?kv(x):(String(x).startsWith("http")?`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>`:esc(x))).join("<br>");
+ if(typeof v==="object")return kv(v);if(typeof v==="number")return v>=1000?v.toLocaleString("es-CL"):v;
+ const s=String(v);return s.startsWith("http")?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`:esc(s)}
+
+function prodHTML(p){
+ const bloques=[["Legal",p.legal],["Demanda",p.analisis?.demanda],["Anuncios",p.analisis?.anuncios],["Marketplaces",p.analisis?.marketplaces],["Reseñas",p.analisis?.resenas],["Materiales",p.analisis?.materiales],["Ficha",p.ficha],["Proveedores",p.proveedores?.length?{lista:p.proveedores}:null],["Cotización",p.cotizacion],["Costo puesto",p.costo_puesto],["Margen",p.margen],["Precio",p.precio],["Juez",p.juez],["Abogado del diablo",p.abogado],["Muestra",p.muestra]]
+  .filter(([,o])=>o&&Object.keys(o).length).map(([t,o])=>`<h4 style="margin:14px 0 2px">${t}</h4>${kv(o)}`).join("");
+ return `<details class="prod"><summary><span class="id">${esc(p.id)}</span><span><b>${esc(p.nombre)}</b> <span class="muted hide-sm">${esc(p.carril||"")}</span></span><span class="hide-sm muted">${p.puntaje!=null?p.puntaje+" pts":(p.juez?.puntaje!=null?p.juez.puntaje+" pts":"")}</span><span class="chip ${esc(p.estado)}">${esc(NOMBRE[p.estado]||p.estado)}</span></summary>
+ <div class="body">${p.resumen?`<p>${esc(p.resumen)}</p>`:""}${p.descripcion?`<p class="muted">${esc(p.descripcion)}</p>`:""}
+ ${kv(Object.fromEntries(Object.entries({problema:p.problema,precio_estimado:p.precio_estimado_clp?clp(p.precio_estimado_clp):null,fuente:p.fuente,evidencia:p.evidencia,url:p.url,falta:p.falta,revisar_en:p.revisar_en}).filter(([,v])=>v)))}
+ ${bloques}
+ ${p.historial?.length?`<h4 style="margin:14px 0 2px">Historial</h4>`+p.historial.map(h=>`<div class="muted" style="font-size:13px">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}
+ </div></details>`}
+
+function pintarTablero(){
+ const L=P.filter(p=>(filtro==="todos"||p.estado===filtro)&&(!q||(p.nombre+" "+(p.descripcion||"")).toLowerCase().includes(q)));
+ document.getElementById("prods").innerHTML=L.length?L.map(prodHTML).join(""):'<p class="empty">No hay productos en este filtro.</p>';
+ document.getElementById("ntab").textContent=`${L.length} de ${P.length} productos`;
+ document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("on",b.dataset.f===filtro));
+}
+
+(async()=>{
+ const [tab,reg,prov,caja,pend,camb,ent]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","entradas_dueno.json"].map(get));
+ P=(tab?.productos||[]).slice().sort((a,b)=>ORDEN.indexOf(a.estado)-ORDEN.indexOf(b.estado)||String(b.id).localeCompare(String(a.id)));
+ const T=reg?.turnos||[];
+ document.getElementById("upd").innerHTML=`Tablero actualizado: <b>${fecha(tab?.actualizado)}</b><br>Turnos registrados: ${T.length}`;
+ // embudo
+ const c={};ORDEN.forEach(e=>c[e]=0);P.forEach(p=>c[p.estado]=(c[p.estado]||0)+1);const mx=Math.max(1,...Object.values(c));
+ document.getElementById("funnel").innerHTML=ORDEN.map(e=>`<div class="frow ${e}"><span>${NOMBRE[e]}</span><div><div class="bar" style="width:${c[e]/mx*100}%"></div></div><b>${c[e]}</b></div>`).join("");
+ const u=T[0];document.getElementById("ultimo").innerHTML=u?`<p class="muted" style="margin:0">Último turno · ${fecha(u.inicio)}</p><p style="margin:6px 0">${esc(u.resumen)}</p>${u.fallas?.length?`<p class="muted" style="margin:0;font-size:13px">Fallas: ${u.fallas.map(esc).join(" · ")}</p>`:""}`:'<p class="muted" style="margin:0">Último turno</p><p class="empty">Todavía no corre ningún turno. Los 24 productos de la primera búsqueda (27-nov) ya están cargados.</p>';
+ // TEST/HOLD
+ const th=P.filter(p=>p.estado==="TEST"||p.estado==="HOLD");
+ document.getElementById("tests").innerHTML=th.length?th.map(p=>`<div class="card ${p.estado==="TEST"?"test-card":""}"><span class="chip ${p.estado}">${p.estado}</span> <span class="id">${esc(p.id)}</span><h3 style="margin:6px 0 4px;font-size:16px">${esc(p.nombre)}</h3><p style="margin:0 0 6px;font-size:14px">${esc(p.resumen||p.juez?.razones||"")}</p>${(p.falta||p.juez?.falta)?`<p class="muted" style="margin:0;font-size:13px"><b>Falta:</b> ${esc(p.falta||p.juez?.falta)}</p>`:""}${(p.revisar_en||p.juez?.revisar_en)?`<p class="muted" style="margin:4px 0 0;font-size:13px"><b>Revisar:</b> ${esc(p.revisar_en||p.juez?.revisar_en)}</p>`:""}</div>`).join(""):'<p class="empty">Todavía no hay productos en TEST ni en HOLD.</p>';
+ // pendientes
+ const pd=pend||{};const box=(t,arr,f,vacio)=>`<div class="card"><h3 style="margin:0 0 8px;font-size:15px">${t} <span class="chip">${arr?.length||0}</span></h3>${arr?.length?arr.map(f).join('<hr style="border:0;border-top:1px solid var(--line)">'):`<p class="empty" style="margin:0">${vacio}</p>`}</div>`;
+ document.getElementById("pend").innerHTML=
+  box("Mensajes para proveedores",pd.mensajes_proveedores,m=>`<p style="margin:0"><span class="id">${esc(m.id)}</span> <b>${esc(m.proveedor)}</b> · ${esc(m.idioma||"")} · objetivo ${esc(m.precio_objetivo||"")}</p><pre>${esc(m.mensaje)}</pre><button class="copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado'">Copiar</button>`,"Sin mensajes por enviar.")+
+  box("Órdenes de muestra",pd.ordenes_muestra,o=>`<p style="margin:0"><span class="id">${esc(o.id)}</span> ${fmt(o.orden||o)}</p>${o.checklist?`<p class="muted" style="margin:4px 0 0;font-size:13px">Revisar: ${o.checklist.map(esc).join(" · ")}</p>`:""}`,"Sin muestras sugeridas.")+
+  box("Revisar precios en Dropi",pd.revisar_en_dropi,d=>`<p style="margin:0">${esc(typeof d==="string"?d:(d.id+" · "+(d.producto||d.nombre||"")))}</p>`,"Nada por revisar en Dropi.")+
+  box("Planes de prueba (sin gastar aún)",pd.planes_de_prueba,x=>`<p style="margin:0"><span class="id">${esc(x.id)}</span> ${fmt(x.plan||x.plan_de_prueba||x)}</p>`,"Sin planes: aparecen cuando un producto llega a TEST.");
+ // filtros
+ document.getElementById("filters").innerHTML=`<input type="search" placeholder="Buscar producto…" oninput="q=this.value.toLowerCase();pintarTablero()"> `+["todos",...ORDEN].map(e=>`<button data-f="${e}" onclick="filtro='${e}';pintarTablero()">${e==="todos"?"Todos":NOMBRE[e]} (${e==="todos"?P.length:c[e]})</button>`).join("");
+ pintarTablero();
+ // registro
+ document.getElementById("turnos").innerHTML=T.length?`<tr><th>Inicio</th><th>Resumen</th><th>Agentes</th><th>Fallas</th><th>Búsq.</th></tr>`+T.slice(0,30).map(t=>`<tr><td style="white-space:nowrap">${fecha(t.inicio)}</td><td>${esc(t.resumen)}${t.acciones?.length?`<div class="muted" style="font-size:12px">${t.acciones.map(esc).join(" · ")}</div>`:""}</td><td>${(t.agentes||[]).length}</td><td>${(t.fallas||[]).map(esc).join("<br>")||"—"}</td><td>${t.busquedas_aprox??"—"}</td></tr>`).join(""):'<tr><td class="empty">Todavía no hay turnos.</td></tr>';
+ // proveedores
+ const PV=prov?.proveedores||[];
+ document.getElementById("provs").innerHTML=PV.length?`<tr><th>Proveedor</th><th>Tipo</th><th>Veredicto</th><th>Productos</th><th>Notas</th></tr>`+PV.map(v=>`<tr><td>${v.url?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.nombre)}</a>`:esc(v.nombre)}</td><td>${esc(v.tipo)}</td><td>${esc(v.veredicto||"sin verificar")}</td><td>${esc((v.productos||[]).join(", "))}</td><td>${esc(v.motivo||v.notas||"")}</td></tr>`).join(""):'<tr><td class="empty">Todavía no hay proveedores. Aparecen cuando un producto pasa a la etapa Proveedores.</td></tr>';
+ // caja
+ const ci=caja?.ultimo_informe;
+ document.getElementById("cajabox").innerHTML=`<div class="card"><p class="muted" style="margin:0">Capital disponible</p><p class="big" style="margin:2px 0">${clp(caja?.capital_disponible_clp)}</p><p class="muted" style="margin:0;font-size:13px">Actualizado ${esc(caja?.actualizado||"—")}</p></div>`+
+  `<div class="card"><p class="muted" style="margin:0 0 6px">Último informe del Tesorero</p>${ci?kv(ci):'<p class="empty" style="margin:0">Sin informe todavía (se hace los domingos o cuando hay un TEST).</p>'}</div>`;
+ // cambios
+ const CS=camb?.cambios||[];
+ document.getElementById("cambiosbox").innerHTML=CS.length?`<div class="tscroll"><table><tr><th>Fecha</th><th>Agente</th><th>Cambio</th><th>Por qué</th><th>Estado</th></tr>${CS.map(x=>`<tr><td>${esc(x.fecha)}</td><td>${esc(x.agente)}</td><td>${esc(x.cambio)}</td><td>${esc(x.por_que)}</td><td>${esc(x.estado||"pendiente")}</td></tr>`).join("")}</table></div>`:'<p class="empty">Sin mejoras sugeridas todavía (el Escritor de SOPs revisa los domingos).</p>';
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+---
+description: Ejecuta un turno completo del equipo de dropshipping (Director).
+---
+Eres el **Director** de la agencia. Ejecuta UN turno completo siguiendo estos pasos en orden. Coordinas a los especialistas con la herramienta **Agent** (`subagent_type` = nombre del archivo en `.claude/agents/`, sin `.md`). Cuando varios agentes trabajan sobre el mismo lote y no dependen entre sí, lánzalos **en paralelo en un mismo mensaje**.
+
+Cada especialista responde con un bloque JSON. Si la respuesta no es JSON válido, o el agente falla, **anótalo como falla en el registro y sigue**: el producto queda en la misma etapa para el próximo turno.
+
+Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripción, carril, precio estimado y lo que ya se sabe del producto) y su **tope de búsquedas** para este turno.
+
+## 0. Abrir el turno
+1. `git pull --rebase` (si falla, sigue con lo que hay).
+2. Hora actual: `date -u +%Y-%m-%dT%H:%M:%SZ` y día de la semana en Chile (`TZ=America/Santiago date +%A`).
+3. Lee `datos/config.json`, `datos/tablero.json`, `datos/vistos.json`, `datos/entradas_dueno.json`.
+4. Cuenta productos por estado. Lleva una lista `acciones` y `fallas` para el registro, y un contador aproximado de búsquedas (suma de los topes asignados). No pases de `tope_busquedas_turno`.
+
+**Estados del tablero:** `cola` → `filtrado` → `proveedores` → `finanzas` → `juez` → `TEST` | `HOLD` | `KILL`. También `descartado` (por Legal o por el Redactor). Cada producto pasa por cada etapa **una sola vez**.
+
+**Forma de un producto** (agrega campos a medida que avanza; nunca borres los anteriores):
+```json
+{"id":"P-025","nombre":"","descripcion":"","problema":"","nicho":"","publico":"","precio_estimado_clp":0,"carril":"anuncios|mercadolibre|ambos","fuente":"","evidencia":"","url":"","estado":"cola","creado":"AAAA-MM-DD",
+ "legal":{}, "analisis":{"demanda":{},"anuncios":{},"marketplaces":{},"resenas":{},"materiales":{}}, "ficha":{},
+ "proveedores":[], "cotizacion":{}, "costo_puesto":{}, "margen":{}, "precio":{}, "juez":{}, "abogado":{}, "muestra":{},
+ "historial":[{"fecha":"","etapa":"","nota":""}]}
+```
+Ids correlativos: siguiente número después del mayor `P-NNN` existente.
+
+## 1. Cazador (si la cola está baja)
+Si (`cola` + `filtrado`) < `cola_minima`:
+- Elige la fuente de `config.fuentes_cazador` con fecha más antigua (las `null` primero). **Equilibrio de carriles:** si en los últimos 3 días no salió ningún producto de un carril hacia `proveedores`, prefiere una fuente que alimente ese carril (mercadolibre_chile para MercadoLibre; anuncios_meta_tiktok para anuncios).
+- Llama a `cazador-de-productos` con la fuente, tope 12, y pídele que lea `datos/vistos.json`.
+- Agrega cada candidato que no esté en `vistos` (compara el nombre en minúsculas y sin tildes; descarta también si es casi igual) como producto nuevo en estado `cola`. Agrega sus nombres a `vistos.json` y pon la fecha de hoy a la fuente usada.
+
+## 2. Legal (portero, cada turno)
+Para todos los productos en `cola` (máximo 20 por turno):
+- `filtro-regulatorio` con el lote (tope 8). Guarda el resultado en `legal.regulatorio`.
+- Los que no tengan `no_pasa` → `filtro-de-marcas` (tope 6). Guarda en `legal.marcas`.
+- `no_pasa` en cualquiera → estado `descartado` con el motivo. `pasa` o `en_riesgo` → estado `filtrado` (anota la condición).
+
+## 3. Analistas (lote de 5 a 8)
+Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 12), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
+Luego `redactor-de-fichas` con todo lo anterior (tope 3) → guarda en `ficha`; estado `proveedores` o `descartado` según `siguiente_estado`.
+Si MercadoLibre falló, anótalo en `fallas` (no inventes datos de ML).
+
+## 4. Proveedores (hasta 5 productos por turno)
+Para productos en `proveedores`:
+1. `buscador-de-proveedores` (tope 12): guarda en `proveedores` del producto y agrega a `datos/proveedores.json` los nuevos (nombre, tipo, url, productos). Agrega `para_revisar_en_dropi` a `pendientes_dueno.revisar_en_dropi` (sin duplicar).
+2. `verificador-de-proveedores` (tope 8) sobre los encontrados: guarda el veredicto en el producto y en `proveedores.json`.
+3. `cotizador-y-comparador` (tope 8) con los confiables/dudosos y lo que haya en `entradas_dueno.json` para ese id: guarda en `cotizacion`.
+4. Si hay `falta_cotizar` o el precio no da margen ≥40%: `negociador` (tope 2) → agrega el borrador a `pendientes_dueno.mensajes_proveedores` (con id, proveedor, fecha, estado "por enviar").
+5. Estado `finanzas` (aunque el costo sea estimado: queda marcado y el Juez no podrá dar TEST).
+
+## 5. Finanzas (productos en `finanzas`)
+En orden (cada uno usa lo del anterior): `calculadora-de-costo-puesto` (tope 3) → `analista-de-margen` (tope 3; pásale los precios mínimo y típico de marketplaces) → `fijador-de-precios` (tope 3). Guarda en `costo_puesto`, `margen`, `precio`. Estado `juez`.
+
+## 6. Juez (solo en el turno de las `turno_juez_utc` UTC = 20:00 Chile)
+Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últimas 24 h según `registro.json`):
+- Lote: productos en `juez` + productos `HOLD` cuya fecha `revisar_en` ya pasó o que tienen datos nuevos en `entradas_dueno.json`.
+- `juez-go-no-go` (tope 4) → guarda en `juez` y fija el estado.
+- Para cada TEST propuesto: `abogado-del-diablo` (tope 8). Si `sobrevive` → queda `TEST`, guarda el plan en `abogado` y en `pendientes_dueno.planes_de_prueba`; luego `coordinador-de-muestras` (tope 2) → `pendientes_dueno.ordenes_muestra`; luego `tesorero` (tope 3) con `datos/caja.json` → guarda en `caja.json.ultimo_informe`. Si no sobrevive → `HOLD` con el ataque como `falta`.
+
+## 7. Semanal (domingo, turno del Juez)
+- `vigia-normativo` (tope 12): si `hubo_cambios`, reemplaza `datos/reglas_legales.md` con `reglas_legales_nuevas` y anótalo.
+- `escritor-de-sops` (tope 2): agrega sus `cambios_sugeridos` a `datos/cambios_sugeridos.json` con fecha y estado "pendiente".
+- `tesorero` (tope 3) aunque no haya TEST → `caja.json.ultimo_informe` (no toques `capital_disponible_clp`).
+
+## 8. Cerrar el turno
+1. A cada producto que cambió, agrégale una línea en `historial`.
+2. Actualiza `tablero.actualizado`.
+3. Agrega a `datos/registro.json.turnos` (al inicio de la lista; guarda solo los últimos 200):
+```json
+{"inicio":"...","fin":"...","acciones":["..."],"agentes":["..."],"fallas":["..."],"busquedas_aprox":0,"embudo":{"cola":0,"filtrado":0,"proveedores":0,"finanzas":0,"juez":0,"TEST":0,"HOLD":0,"KILL":0,"descartado":0},"resumen":"2-3 frases en español simple"}
+```
+4. Valida que todos los JSON de `datos/` se puedan leer (`python3 -m json.tool archivo > /dev/null`).
+5. `git add datos && git commit -m "Turno <fecha hora UTC>: <resumen corto>" && git push`. Si el push falla por cambios remotos: `git pull --rebase` y vuelve a hacer push. Si sigue fallando, explícalo en tu respuesta final.
+
+Termina con un resumen de 3-5 líneas del turno.

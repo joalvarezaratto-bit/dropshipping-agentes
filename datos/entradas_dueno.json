@@ -1,0 +1,8 @@
+{
+ "nota": "Aquí el dueño carga datos reales que los agentes no pueden conseguir: precios de Dropi, respuestas de proveedores, resultado de muestras. Editar en GitHub y guardar.",
+ "precios_dropi": [],
+ "cotizaciones": [],
+ "muestras": [],
+ "aprobaciones": [],
+ "ejemplo": {"precios_dropi": [{"id": "P-001", "producto": "...", "precio_proveedor_clp": 0, "fecha": "2026-12-01"}], "cotizaciones": [{"id": "P-001", "proveedor": "...", "precio_unit": "...", "moneda": "USD", "envio": "...", "pedido_minimo": "...", "fecha": "..."}], "muestras": [{"id": "P-001", "resultado": "aprobada|rechazada", "nota": "..."}], "aprobaciones": [{"tipo": "cambio_sugerido|proveedor", "ref": "...", "decision": "si|no"}]}
+}

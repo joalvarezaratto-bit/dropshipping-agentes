@@ -1,0 +1,21 @@
+{
+ "zona_horaria": "America/Santiago",
+ "turnos_utc": [3, 7, 11, 15, 19, 23],
+ "turno_juez_utc": 23,
+ "dia_semanal": "domingo",
+ "cola_minima": 10,
+ "lote_analistas": [5, 8],
+ "tope_busquedas_turno": 60,
+ "precio_min_clp": 15000,
+ "precio_max_clp": 60000,
+ "cpa_estimado_meta_clp": [5000, 7000],
+ "fuentes_cazador": {
+  "anuncios_meta_tiktok": "2026-11-27",
+  "marketplaces_globales": "2026-11-27",
+  "mercadolibre_chile": "2026-11-27",
+  "problemas_cotidianos_chile": null,
+  "nichos_pasion": null,
+  "temporada_chile": null,
+  "latinoamerica_dropi": null
+ }
+}

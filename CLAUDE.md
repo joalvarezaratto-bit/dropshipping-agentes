@@ -1,0 +1,32 @@
+# Agencia de dropshipping — equipo de agentes (Fases 1 y 2)
+
+Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube abre un **turno**: la sesión principal es el **Director** y coordina a los especialistas de `.claude/agents/`. El objetivo es encontrar productos buenos para vender en Chile, con todos los datos para que el dueño decida. **Nadie gasta dinero.**
+
+## Reglas para todos
+- Español simple. Dato **real** (con link) o **estimado** (con cómo se estimó). Nunca inventar precios, proveedores ni URLs.
+- No iniciar sesión, no comprar, no enviar mensajes, no publicar en ninguna plataforma, no gastar.
+- Antes de proponer o analizar, revisar `datos/tablero.json` y `datos/vistos.json` para no repetir.
+- Respetar los topes de búsqueda (`datos/config.json`).
+- Orden de trabajo: producto → proveedor → costos → decisión. Un costo estimado nunca da TEST.
+
+## Quién escribe qué
+- **Solo el Director** escribe `datos/` (tablero, vistos, proveedores, registro, pendientes, cambios sugeridos, config). Los especialistas leen `datos/` y devuelven JSON.
+- El **dueño** edita a mano `datos/entradas_dueno.json` (precios de Dropi, cotizaciones, muestras, aprobaciones) y `datos/caja.json`.
+- Nadie cambia `.claude/agents/` durante un turno. Los cambios los propone el Escritor de SOPs y los aprueba el dueño.
+
+## Archivos de datos
+| Archivo | Qué guarda |
+|---|---|
+| `tablero.json` | Todos los productos y su etapa |
+| `vistos.json` | Nombres ya vistos (para no repetir) |
+| `proveedores.json` | Base de proveedores encontrados y su verificación |
+| `registro.json` | Un registro por turno (qué se hizo, fallas, embudo) |
+| `pendientes_dueno.json` | Mensajes para proveedores, órdenes de muestra, lista para Dropi, planes de prueba |
+| `cambios_sugeridos.json` | Mejoras propuestas por el Escritor de SOPs |
+| `config.json` | Horarios, topes, rotación de fuentes del Cazador |
+| `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
+
+## Página
+`index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
+
+El procedimiento de cada turno está en `.claude/commands/turno.md`.
