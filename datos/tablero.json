@@ -585,7 +585,32 @@
      "condicion": "Solo pasa sin logo o con marca propia; no dupe de Xena/Abus/Kryptonite."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 35,
+     "puntaje_video": 80,
+     "carril_recomendado": "ambos",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "precio_min_clp": 10990,
+     "precio_tipico_clp": 14990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Retail con muchos candados desde $10.990; precio $17.990 sin ventaja. Pedir pasador 10 mm acero, pila de repuesto."
+    },
+    "resumen": "Retail con muchos candados desde $10.990; precio $17.990 sin ventaja. Pedir pasador 10 mm acero, pila de repuesto."
+   },
    "ficha": {},
    "historial": [
     {
@@ -625,7 +650,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 60,
+     "puntaje_video": 65,
+     "carril_recomendado": "ambos",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 40,
+     "precio_min_clp": 7190,
+     "precio_tipico_clp": 21990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Poca competencia directa (Líder $21.990-26.990 desde EEUU); pack de 2 a $15.990 ≈ 2 unidades Sodimac. No prometer antirrobo total."
+    },
+    "resumen": "Poca competencia directa (Líder $21.990-26.990 desde EEUU); pack de 2 a $15.990 ≈ 2 unidades Sodimac. No prometer antirrobo total."
+   },
    "ficha": {},
    "historial": [
     {
@@ -665,7 +715,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 30,
+     "puntaje_video": 60,
+     "carril_recomendado": "mercadolibre",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "precio_min_clp": 14990,
+     "precio_tipico_clp": 20990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Muy copiado: Paris desde $14.990. Renombrar 'cama suave', sin 'calmante'."
+    },
+    "resumen": "Muy copiado: Paris desde $14.990. Renombrar 'cama suave', sin 'calmante'."
+   },
    "ficha": {},
    "historial": [
     {
@@ -780,7 +855,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 30,
+     "puntaje_video": 35,
+     "carril_recomendado": "mercadolibre",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "precio_min_clp": 9890,
+     "precio_tipico_clp": 21090,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Saturado ($9.890-29.990); único diferenciador: combo con manta. Pedir densidad de espuma en kg/m3."
+    },
+    "resumen": "Saturado ($9.890-29.990); único diferenciador: combo con manta. Pedir densidad de espuma en kg/m3."
+   },
    "ficha": {},
    "historial": [
     {
@@ -820,7 +920,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 40,
+     "puntaje_video": 55,
+     "carril_recomendado": "ambos",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 40,
+     "precio_min_clp": 27990,
+     "precio_tipico_clp": 47990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Retail $27.990-59.990; ventana de pedido casi cerrada para este verano; riesgo de goteo/correas."
+    },
+    "resumen": "Retail $27.990-59.990; ventana de pedido casi cerrada para este verano; riesgo de goteo/correas."
+   },
    "ficha": {},
    "historial": [
     {
@@ -1321,7 +1446,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 25,
+     "puntaje_video": 40,
+     "carril_recomendado": "mercadolibre",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "precio_min_clp": 24000,
+     "precio_tipico_clp": 29990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Falabella 6 niveles $24.000-29.990; conectores débiles, notas bajas en Paris. Precio estimado $15.990 queda bajo el mínimo (hay espacio, pero producto distinto)."
+    },
+    "resumen": "Falabella 6 niveles $24.000-29.990; conectores débiles, notas bajas en Paris. Precio estimado $15.990 queda bajo el mínimo (hay espacio, pero producto distinto)."
+   },
    "ficha": {},
    "historial": [
     {
@@ -1361,7 +1511,32 @@
      "condicion": "Sin logos ni nombres de marca; fotos propias o del proveedor."
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 25,
+     "puntaje_video": 25,
+     "carril_recomendado": "mercadolibre",
+     "ad_library": "no verificado"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "precio_min_clp": 24990,
+     "precio_tipico_clp": 24990,
+     "ml": "sin datos: MercadoLibre Chile bloqueado (403)"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "nota": "Sodimac/Falabella al mismo precio o menos; riesgo de seguridad por caídas; pedir EN 14183."
+    },
+    "resumen": "Sodimac/Falabella al mismo precio o menos; riesgo de seguridad por caídas; pedir EN 14183."
+   },
    "ficha": {},
    "historial": [
     {
@@ -1373,6 +1548,351 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    }
+   ]
+  },
+  {
+   "id": "P-040",
+   "nombre": "Molinillo de café manual con muelas cónicas de cerámica",
+   "descripcion": "Molino de mano con varios niveles de molienda.",
+   "problema": "",
+   "nicho": "café",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Lista 'más vendidos' ML (2024). Precio estimado.",
+   "url": "https://www.mercadolibre.cl/blog/mas-vendidos/molinillos-manuales-granos",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-041",
+   "nombre": "Chaleco de pesca multifuncional con muchos bolsillos",
+   "descripcion": "Chaleco de malla con bolsillos para accesorios.",
+   "problema": "",
+   "nicho": "pesca",
+   "publico": "",
+   "precio_estimado_clp": 22990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
+   "url": "https://www.mercadolibre.cl/tienda/mundoshop",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-042",
+   "nombre": "Kit de anzuelos de acero al carbono con caja organizadora (500 u)",
+   "descripcion": "Caja con cientos de anzuelos.",
+   "problema": "",
+   "nicho": "pesca",
+   "publico": "",
+   "precio_estimado_clp": 16990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Más vendido en ML México, no Chile. Estimado; margen ajustado.",
+   "url": "https://listado.mercadolibre.com.mx/anzuelos-pesca?EPU=false",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-043",
+   "nombre": "Colchón inflable de camping con inflador y almohadas (1 plaza)",
+   "descripcion": "Colchón con bomba manual y 2 almohadas.",
+   "problema": "",
+   "nicho": "camping",
+   "publico": "",
+   "precio_estimado_clp": 29990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Nota editorial ML 2024. Precio estimado.",
+   "url": "https://www.mercadolibre.cl/blog/mas-vendidos/equipamiento-camping-pesca",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-044",
+   "nombre": "Hamaca de camping ultraliviana doble con correas y mosquetones",
+   "descripcion": "Hamaca de nylon para 1-2 personas.",
+   "problema": "",
+   "nicho": "camping",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado; sin cifras de ventas en Chile.",
+   "url": "",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-045",
+   "nombre": "Set de 4 maceteros de autorriego con reserva de agua",
+   "descripcion": "Macetas con depósito y mecha.",
+   "problema": "",
+   "nicho": "jardinería",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Sueltos $10.990-15.990 en Easy/ML. Precio del set estimado.",
+   "url": "https://www.sodimac.cl/sodimac-cl/b/macetero-autorregante",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-046",
+   "nombre": "Jardinera vertical de pared con bolsillos de fieltro",
+   "descripcion": "Panel colgable con 7-18 bolsillos.",
+   "problema": "",
+   "nicho": "jardinería",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Tendencia según Sodimac. Precio estimado.",
+   "url": "https://www.sodimac.cl/sodimac-cl/category/scat923315/Maceteros-y-Accesorios",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-047",
+   "nombre": "Limpiapatas portátil para perros (vaso de silicona con cerdas)",
+   "descripcion": "Vaso con agua y cerdas suaves.",
+   "problema": "",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "anuncios",
+   "fuente": "nichos_pasion",
+   "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo.",
+   "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-048",
+   "nombre": "Peine deslanador para perros y gatos (doble cara)",
+   "descripcion": "Peine de acero que saca subpelo y nudos.",
+   "problema": "",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "anuncios",
+   "fuente": "nichos_pasion",
+   "evidencia": "Listas virales TikTok. Precio estimado, ajustado.",
+   "url": "https://news.yahoo.com/10-tiktok-viral-pet-products-123000517.html",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-049",
+   "nombre": "Prensa francesa de acero inoxidable doble pared 600 ml-1 L",
+   "descripcion": "Cafetera de émbolo de acero.",
+   "problema": "",
+   "nicho": "café",
+   "publico": "",
+   "precio_estimado_clp": 22990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
+   "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-050",
+   "nombre": "Kit para café de filtro (dripper + jarra de vidrio + filtros reutilizables)",
+   "descripcion": "Set pour-over.",
+   "problema": "",
+   "nicho": "café",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado; sin datos de ventas del kit.",
+   "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-051",
+   "nombre": "Bomba de aire manual mini para bicicleta con manómetro",
+   "descripcion": "Bomba de aluminio Presta/Schrader.",
+   "problema": "",
+   "nicho": "ciclismo",
+   "publico": "",
+   "precio_estimado_clp": 16990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "SaleHoo (no Chile). Demanda estimada.",
+   "url": "https://www.salehoo.com/trends/bike-accessories",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-052",
+   "nombre": "Bolso de cuadro para bicicleta con porta celular táctil",
+   "descripcion": "Bolso impermeable de tubo superior.",
+   "problema": "",
+   "nicho": "ciclismo",
+   "publico": "",
+   "precio_estimado_clp": 17990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
+   "url": "https://www.salehoo.com/trends/bicycle-bag",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-053",
+   "nombre": "Rodillo de espuma (foam roller) alta densidad 33 cm",
+   "descripcion": "Cilindro texturizado de masaje.",
+   "problema": "",
+   "nicho": "running y fitness",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado; sin fuente.",
+   "url": "",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
+    }
+   ]
+  },
+  {
+   "id": "P-054",
+   "nombre": "Soporte de escritorio para audífonos gamer con organizador de cables",
+   "descripcion": "Soporte metal/acrílico.",
+   "problema": "",
+   "nicho": "gamers",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado; sin ranking de ventas.",
+   "url": "https://listado.mercadolibre.cl/luces-gamer",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: nichos_pasion"
     }
    ]
   }
