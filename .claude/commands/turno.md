@@ -11,7 +11,7 @@ Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripci�
 1. `git pull --rebase` (si falla, sigue con lo que hay).
 2. Hora actual: `date -u +%Y-%m-%dT%H:%M:%SZ` y día de la semana en Chile (`TZ=America/Santiago date +%A`).
 3. Lee `datos/config.json`, `datos/tablero.json`, `datos/vistos.json`, `datos/entradas_dueno.json`.
-4. Cuenta productos por estado. Lleva una lista `acciones` y `fallas` para el registro, y un contador aproximado de búsquedas (suma de los topes asignados). No pases de `tope_busquedas_turno`.
+4. Cuenta productos por estado. Lleva una lista `acciones`, `fallas` y `detalle_agentes` (una entrada por cada llamada a un agente: su nombre de archivo, los ids que trabajó, ok/falla y una nota corta; la página la usa para mostrar cómo va cada bot) para el registro, y un contador aproximado de búsquedas (suma de los topes asignados). No pases de `tope_busquedas_turno`.
 
 **Estados del tablero:** `cola` → `filtrado` → `proveedores` → `finanzas` → `juez` → `TEST` | `HOLD` | `KILL`. También `descartado` (por Legal o por el Redactor). Cada producto pasa por cada etapa **una sola vez**.
 
@@ -68,9 +68,10 @@ Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últi
 2. Actualiza `tablero.actualizado`.
 3. Agrega a `datos/registro.json.turnos` (al inicio de la lista; guarda solo los últimos 200):
 ```json
-{"inicio":"...","fin":"...","acciones":["..."],"agentes":["..."],"fallas":["..."],"busquedas_aprox":0,"embudo":{"cola":0,"filtrado":0,"proveedores":0,"finanzas":0,"juez":0,"TEST":0,"HOLD":0,"KILL":0,"descartado":0},"resumen":"2-3 frases en español simple"}
+{"inicio":"...","fin":"...","acciones":["..."],"agentes":["..."],"detalle_agentes":[{"agente":"nombre-del-archivo-del-agente","productos":["P-..."],"resultado":"ok|falla","nota":"1 frase: qué hizo o por qué falló"}],"fallas":["..."],"busquedas_aprox":0,"embudo":{"cola":0,"filtrado":0,"proveedores":0,"finanzas":0,"juez":0,"TEST":0,"HOLD":0,"KILL":0,"descartado":0},"resumen":"2-3 frases en español simple"}
 ```
 4. Valida que todos los JSON de `datos/` se puedan leer (`python3 -m json.tool archivo > /dev/null`).
-5. `git add datos && git commit -m "Turno <fecha hora UTC>: <resumen corto>" && git push`. Si el push falla por cambios remotos: `git pull --rebase` y vuelve a hacer push. Si sigue fallando, explícalo en tu respuesta final.
+5. Si en algún momento guardas a mitad de turno, el registro se agrega igual solo al final, una vez.
+6. `git add datos && git commit -m "Turno <fecha hora UTC>: <resumen corto>" && git push`. Si el push falla por cambios remotos: `git pull --rebase` y vuelve a hacer push. Si sigue fallando, explícalo en tu respuesta final.
 
 Termina con un resumen de 3-5 líneas del turno.

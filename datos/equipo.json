@@ -1,0 +1,257 @@
+{
+ "agentes": [
+  {
+   "area": "Dirección",
+   "id": "director",
+   "nombre": "Director",
+   "icono": "🧭",
+   "cuando": "Cada turno",
+   "etapa": "todas",
+   "que_hace": "Abre y cierra cada turno, decide a quién llamar, controla el tope de búsquedas y escribe el tablero.",
+   "entrega": "Registro del turno y embudo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Dirección",
+   "id": "juez-go-no-go",
+   "nombre": "Juez go / no-go",
+   "icono": "⚖️",
+   "cuando": "Diario 20:00",
+   "etapa": "juez",
+   "que_hace": "Puntúa 0–100 con la checklist de empresarios y decide TEST, HOLD o KILL con reglas duras.",
+   "entrega": "Veredicto, puntaje y qué falta",
+   "modelo": "opus"
+  },
+  {
+   "area": "Dirección",
+   "id": "abogado-del-diablo",
+   "nombre": "Abogado del diablo",
+   "icono": "😈",
+   "cuando": "Antes de cada TEST",
+   "etapa": "juez",
+   "que_hace": "Intenta tumbar el producto con búsquedas nuevas. Si sobrevive, deja el plan de prueba.",
+   "entrega": "Sobrevive o no, y plan de prueba",
+   "modelo": "opus"
+  },
+  {
+   "area": "Dirección",
+   "id": "escritor-de-sops",
+   "nombre": "Escritor de SOPs",
+   "icono": "📝",
+   "cuando": "Domingos",
+   "etapa": "semanal",
+   "que_hace": "Revisa la semana y propone mejoras a los agentes. No cambia nada solo.",
+   "entrega": "Mejoras sugeridas",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "cazador-de-productos",
+   "nombre": "Cazador de productos",
+   "icono": "🎯",
+   "cuando": "Cuando la cola tiene < 10 ideas",
+   "etapa": "cola",
+   "que_hace": "Trae 15–20 productos nuevos rotando entre 7 fuentes (anuncios, marketplaces, problemas chilenos, nichos, temporada, Latam, MercadoLibre).",
+   "entrega": "Candidatos con evidencia y carril",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "validador-de-demanda",
+   "nombre": "Validador de demanda",
+   "icono": "📈",
+   "cuando": "Cada turno, lotes de 5–8",
+   "etapa": "filtrado",
+   "que_hace": "Revisa si se busca en Chile, la tendencia y la temporada.",
+   "entrega": "Puntaje de demanda y fecha límite",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "espia-de-anuncios",
+   "nombre": "Espía de anuncios",
+   "icono": "🕵️",
+   "cuando": "Cada turno, lotes de 5–8",
+   "etapa": "filtrado",
+   "que_hace": "Mira anuncios activos, retail chileno y potencial de video; decide el carril.",
+   "entrega": "Competencia, video y carril",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "analista-de-marketplaces",
+   "nombre": "Analista de marketplaces",
+   "icono": "🛒",
+   "cuando": "Cada turno, lotes de 5–8",
+   "etapa": "filtrado",
+   "que_hace": "Mide ventas reales y precios en MercadoLibre, Falabella y Paris.",
+   "entrega": "Vendidos, precio mínimo y típico",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "analista-de-resenas",
+   "nombre": "Analista de reseñas",
+   "icono": "💬",
+   "cuando": "Cada turno, lotes de 5–8",
+   "etapa": "filtrado",
+   "que_hace": "Lee reseñas y estima el riesgo de devolución.",
+   "entrega": "Quejas, elogios y riesgo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "analista-de-materiales",
+   "nombre": "Analista de materiales",
+   "icono": "🧵",
+   "cuando": "Cada turno, lotes de 5–8",
+   "etapa": "filtrado",
+   "que_hace": "Distingue la versión buena de la mala y arma la checklist de la muestra.",
+   "entrega": "Checklist de calidad",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Investigación de producto",
+   "id": "redactor-de-fichas",
+   "nombre": "Redactor de fichas",
+   "icono": "🗂️",
+   "cuando": "Tras los analistas",
+   "etapa": "filtrado",
+   "que_hace": "Une todo en una ficha, suma recompra y packs, y decide si pasa a Proveedores.",
+   "entrega": "Ficha completa",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Legal y cumplimiento",
+   "id": "filtro-regulatorio",
+   "nombre": "Filtro regulatorio",
+   "icono": "🛡️",
+   "cuando": "Cada turno (portero)",
+   "etapa": "cola",
+   "que_hace": "Revisa SEC, ISP, SAG, rotulado, juguetes y políticas de anuncios.",
+   "entrega": "Pasa / no pasa / en riesgo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Legal y cumplimiento",
+   "id": "filtro-de-marcas",
+   "nombre": "Filtro de marcas",
+   "icono": "™️",
+   "cuando": "Cada turno (portero)",
+   "etapa": "cola",
+   "que_hace": "Descarta réplicas, licencias, patentes y dupes.",
+   "entrega": "Pasa / no pasa / en riesgo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Legal y cumplimiento",
+   "id": "vigia-normativo",
+   "nombre": "Vigía normativo",
+   "icono": "📜",
+   "cuando": "Domingos",
+   "etapa": "semanal",
+   "que_hace": "Sigue cambios de SERNAC, SII, Aduanas y plataformas, y actualiza las reglas.",
+   "entrega": "Reglas legales al día",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Proveedores",
+   "id": "buscador-de-proveedores",
+   "nombre": "Buscador de proveedores",
+   "icono": "🔎",
+   "cuando": "Cada turno",
+   "etapa": "proveedores",
+   "que_hace": "Encuentra al menos un proveedor local y uno de China por producto.",
+   "entrega": "2–5 proveedores con link",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Proveedores",
+   "id": "verificador-de-proveedores",
+   "nombre": "Verificador",
+   "icono": "✅",
+   "cuando": "Cada turno",
+   "etapa": "proveedores",
+   "que_hace": "Revisa años, reseñas, bodega y reclamos del proveedor.",
+   "entrega": "Confiable / dudoso / descartar",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Proveedores",
+   "id": "cotizador-y-comparador",
+   "nombre": "Cotizador y comparador",
+   "icono": "🧮",
+   "cuando": "Cada turno",
+   "etapa": "proveedores",
+   "que_hace": "Arma la tabla de costo puesto en Chile y marca el mejor.",
+   "entrega": "Tabla comparativa",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Proveedores",
+   "id": "negociador",
+   "nombre": "Negociador",
+   "icono": "🤝",
+   "cuando": "Cuando falta cotizar",
+   "etapa": "proveedores",
+   "que_hace": "Redacta mensajes para pedir precio, descuento o muestra. No envía nada.",
+   "entrega": "Borrador para el dueño",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Proveedores",
+   "id": "coordinador-de-muestras",
+   "nombre": "Coordinador de muestras",
+   "icono": "📦",
+   "cuando": "Con cada TEST",
+   "etapa": "juez",
+   "que_hace": "Prepara la orden sugerida de muestra y la checklist. No compra.",
+   "entrega": "Orden lista",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Finanzas y precios",
+   "id": "calculadora-de-costo-puesto",
+   "nombre": "Calculadora de costo puesto",
+   "icono": "🧾",
+   "cuando": "Cada turno",
+   "etapa": "finanzas",
+   "que_hace": "Suma producto, envío, IVA, comisiones y despacho.",
+   "entrega": "Costo puesto desglosado",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Finanzas y precios",
+   "id": "analista-de-margen",
+   "nombre": "Analista de margen",
+   "icono": "📊",
+   "cuando": "Cada turno",
+   "etapa": "finanzas",
+   "que_hace": "Calcula margen, costo máximo por venta, ROAS y ganancia en MercadoLibre.",
+   "entrega": "Margen y holgura",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Finanzas y precios",
+   "id": "fijador-de-precios",
+   "nombre": "Fijador de precios",
+   "icono": "🏷️",
+   "cuando": "Cada turno",
+   "etapa": "finanzas",
+   "que_hace": "Propone precio y packs; avisa si no compite.",
+   "entrega": "Precio y pack",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Finanzas y precios",
+   "id": "tesorero",
+   "nombre": "Tesorero",
+   "icono": "💰",
+   "cuando": "Domingos y con cada TEST",
+   "etapa": "semanal",
+   "que_hace": "Lleva la caja y calcula cuánto cuesta cada prueba. Nunca asigna dinero.",
+   "entrega": "Estado de caja y prioridades",
+   "modelo": "sonnet"
+  }
+ ]
+}

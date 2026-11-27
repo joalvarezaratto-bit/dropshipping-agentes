@@ -52,6 +52,29 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
 .big{font-size:30px;font-weight:700;letter-spacing:-.02em}
 a{color:var(--teal)}
 .copy{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
+
+.flow{display:flex;gap:0;overflow-x:auto;padding:4px 2px 10px;align-items:stretch}
+.stage{flex:0 0 150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.stage h4{margin:0;font-size:13px}
+.stage .n{font-size:26px;font-weight:700;line-height:1}
+.stage .ic{font-size:18px;letter-spacing:2px}
+.stage.live{border-color:var(--teal);box-shadow:0 0 0 2px #2c7c8922}
+.arrow{flex:0 0 22px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:18px}
+.area{margin:18px 0 8px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.agent{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;position:relative}
+.agent:hover{border-color:#b8c4bf}
+.agent .top{display:flex;gap:10px;align-items:center}
+.agent .emo{font-size:26px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--light);border-radius:10px}
+.agent h3{margin:0;font-size:15px}
+.agent .when{font-size:12px;color:var(--muted)}
+.agent p{margin:8px 0 0;font-size:13px}
+.stats{display:flex;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
+.stats b{display:block;font-size:16px;color:var(--ink)}
+.st{position:absolute;top:12px;right:12px;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#eee;color:#666}
+.st.ok{background:#d8eedf;color:var(--green)}.st.err{background:#f6dcd8;color:var(--red)}.st.wait{background:#e6eef0;color:var(--teal)}
+.agent .more{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px;font-size:13px}
+.agent.open .more{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:0 0 6px}
 @media(max-width:600px){details.prod summary{grid-template-columns:52px 1fr auto}.hide-sm{display:none}.kv{grid-template-columns:1fr}}
 </style>
 </head>
@@ -61,9 +84,16 @@ a{color:var(--teal)}
  <p id="upd">Cargando…</p>
 </div></header>
 <nav><div class="wrap">
- <a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
+ <a href="#equipo">Equipo</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
 </div></nav>
 <main><div class="wrap">
+
+<section id="equipo"><h2>El equipo en acción <small id="eqsub"></small></h2>
+ <p class="muted" style="margin:-6px 0 12px;font-size:14px">Así viaja cada producto entre los agentes. El número es cuántos productos hay hoy en esa etapa.</p>
+ <div class="flow" id="flow"></div>
+ <div class="legend"><span><span class="st ok" style="position:static">Trabajó</span> en el último turno</span><span><span class="st wait" style="position:static">En espera</span> no le tocó</span><span><span class="st err" style="position:static">Falló</span> en el último turno</span><span><span class="st" style="position:static">Sin turnos</span> aún no trabaja</span><span>Toca un agente para ver su detalle.</span></div>
+ <div id="agentes"></div>
+</section>
 
 <section id="embudo"><h2>Embudo <small>cuántos productos hay en cada etapa</small></h2>
  <div class="grid">
@@ -132,6 +162,36 @@ function pintarTablero(){
  const c={};ORDEN.forEach(e=>c[e]=0);P.forEach(p=>c[p.estado]=(c[p.estado]||0)+1);const mx=Math.max(1,...Object.values(c));
  document.getElementById("funnel").innerHTML=ORDEN.map(e=>`<div class="frow ${e}"><span>${NOMBRE[e]}</span><div><div class="bar" style="width:${c[e]/mx*100}%"></div></div><b>${c[e]}</b></div>`).join("");
  const u=T[0];document.getElementById("ultimo").innerHTML=u?`<p class="muted" style="margin:0">Último turno · ${fecha(u.inicio)}</p><p style="margin:6px 0">${esc(u.resumen)}</p>${u.fallas?.length?`<p class="muted" style="margin:0;font-size:13px">Fallas: ${u.fallas.map(esc).join(" · ")}</p>`:""}`:'<p class="muted" style="margin:0">Último turno</p><p class="empty">Todavía no corre ningún turno. Los 24 productos de la primera búsqueda (27-nov) ya están cargados.</p>';
+
+ // equipo
+ const EQ=(await get("equipo.json"))?.agentes||[];
+ const st={};EQ.forEach(a=>st[a.id]={veces:0,productos:0,fallas:0,ultima:null,notas:[]});
+ T.slice().reverse().forEach(t=>{
+  const det=t.detalle_agentes||(t.agentes||[]).map(n=>({agente:n}));
+  const vistos=new Set();
+  det.forEach(d=>{const id=String(d.agente||"").toLowerCase().trim().replace(/\s+/g,"-");const s2=st[id];if(!s2)return;
+   if(!vistos.has(id)){s2.veces++;vistos.add(id)}s2.productos+=(d.productos||[]).length;s2.ultima=t.inicio;
+   if(d.resultado==="falla"){s2.fallas++}
+   if(d.nota)s2.notas.unshift({f:t.inicio,n:d.nota,r:d.resultado});});
+  if(st.director){st.director.veces++;st.director.ultima=t.inicio;if(t.resumen)st.director.notas.unshift({f:t.inicio,n:t.resumen})}
+ });
+ const U=T[0];const enUlt=new Set((U?.detalle_agentes||(U?.agentes||[]).map(n=>({agente:n}))).map(d=>String(d.agente||"").toLowerCase().trim().replace(/\s+/g,"-")));if(U)enUlt.add("director");
+ const falloUlt=new Set((U?.detalle_agentes||[]).filter(d=>d.resultado==="falla").map(d=>String(d.agente).toLowerCase()));
+ (U?.fallas||[]).forEach(f=>EQ.forEach(a=>{if(String(f).toLowerCase().includes(a.id))falloUlt.add(a.id)}));
+ const estado=a=>!T.length?["","Sin turnos"]:falloUlt.has(a.id)?["err","Falló"]:enUlt.has(a.id)?["ok","Trabajó"]:["wait","En espera"];
+ document.getElementById("eqsub").textContent=`${EQ.length} agentes · ${T.length?"último turno "+fecha(U.inicio):"aún sin turnos"}`;
+ const ETAPAS=[["Buscar","cola",["cazador-de-productos"]],["Legal","cola",["filtro-regulatorio","filtro-de-marcas"]],["Analizar","filtrado",["validador-de-demanda","espia-de-anuncios","analista-de-marketplaces","analista-de-resenas","analista-de-materiales","redactor-de-fichas"]],["Proveedores","proveedores",["buscador-de-proveedores","verificador-de-proveedores","cotizador-y-comparador","negociador"]],["Finanzas","finanzas",["calculadora-de-costo-puesto","analista-de-margen","fijador-de-precios"]],["Juez","juez",["juez-go-no-go","abogado-del-diablo","coordinador-de-muestras"]],["Decisión","",[]]];
+ const ico=id=>EQ.find(a=>a.id===id)?.icono||"";
+ document.getElementById("flow").innerHTML=ETAPAS.map(([t,e,ids],i)=>{
+  const n=e?c[e]:null;const live=ids.some(id=>enUlt.has(id));
+  const body=e?`<div class="n">${n}</div><div class="muted" style="font-size:12px">${NOMBRE[e]}</div>`:`<div style="font-size:13px"><span class="chip TEST">TEST ${c.TEST}</span><br><span class="chip HOLD" style="margin-top:4px">HOLD ${c.HOLD}</span><br><span class="chip KILL" style="margin-top:4px">KILL ${c.KILL+c.descartado}</span></div>`;
+  return (i?'<div class="arrow">→</div>':'')+`<div class="stage ${live?"live":""}"><h4>${t}</h4>${body}<div class="ic" title="${ids.map(id=>EQ.find(a=>a.id===id)?.nombre).join(", ")}">${ids.map(ico).join("")}</div></div>`}).join("");
+ const areas=[...new Set(EQ.map(a=>a.area))];
+ document.getElementById("agentes").innerHTML=areas.map(ar=>`<div class="area">${esc(ar)}</div><div class="grid">`+EQ.filter(a=>a.area===ar).map(a=>{const s2=st[a.id],[cl,tx]=estado(a);
+  return `<div class="agent" onclick="this.classList.toggle('open')"><span class="st ${cl}">${tx}</span><div class="top"><div class="emo">${a.icono}</div><div><h3>${esc(a.nombre)}</h3><div class="when">${esc(a.cuando)} · ${esc(a.modelo)}</div></div></div>
+  <p>${esc(a.que_hace)}</p>
+  <div class="stats"><span><b>${s2.veces}</b>turnos</span><span><b>${s2.productos}</b>productos</span><span><b>${s2.fallas}</b>fallas</span><span><b style="font-size:13px;padding-top:3px">${s2.ultima?fecha(s2.ultima):"—"}</b>última vez</span></div>
+  <div class="more"><p style="margin:0"><b>Entrega:</b> ${esc(a.entrega)}</p>${s2.notas.length?`<p style="margin:8px 0 2px"><b>Últimos trabajos</b></p>`+s2.notas.slice(0,5).map(x=>`<div class="muted" style="font-size:12px;margin:2px 0">${fecha(x.f)} · ${x.r==="falla"?"⚠️ ":""}${esc(x.n)}</div>`).join(""):'<p class="empty" style="margin:8px 0 0">Todavía no tiene trabajos registrados.</p>'}</div></div>`}).join("")+`</div>`).join("");
  // TEST/HOLD
  const th=P.filter(p=>p.estado==="TEST"||p.estado==="HOLD");
  document.getElementById("tests").innerHTML=th.length?th.map(p=>`<div class="card ${p.estado==="TEST"?"test-card":""}"><span class="chip ${p.estado}">${p.estado}</span> <span class="id">${esc(p.id)}</span><h3 style="margin:6px 0 4px;font-size:16px">${esc(p.nombre)}</h3><p style="margin:0 0 6px;font-size:14px">${esc(p.resumen||p.juez?.razones||"")}</p>${(p.falta||p.juez?.falta)?`<p class="muted" style="margin:0;font-size:13px"><b>Falta:</b> ${esc(p.falta||p.juez?.falta)}</p>`:""}${(p.revisar_en||p.juez?.revisar_en)?`<p class="muted" style="margin:4px 0 0;font-size:13px"><b>Revisar:</b> ${esc(p.revisar_en||p.juez?.revisar_en)}</p>`:""}</div>`).join(""):'<p class="empty">Todavía no hay productos en TEST ni en HOLD.</p>';
