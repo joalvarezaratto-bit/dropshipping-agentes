@@ -36,7 +36,9 @@
    "url": "https://cjdropshipping.com",
    "productos": [
     "P-035",
-    "P-036"
+    "P-036",
+    "P-028",
+    "P-038"
    ],
    "verificacion": "dudoso",
    "notas": "Sin listado encontrado; buscar a mano."
@@ -70,6 +72,66 @@
    ],
    "verificacion": "descartar",
    "notas": "Sin listado con precio; buscar a mano."
+  },
+  {
+   "nombre": "ODIS Chile (vendedor Sodimac)",
+   "tipo": "local",
+   "url": "https://www.sodimac.cl/sodimac-cl/vendedor/ODIS%20Chile",
+   "productos": [
+    "P-028"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Vendedor real de cerrojos; sin precio mayorista; pedir acero (no zinc), grosor por escrito."
+  },
+  {
+   "nombre": "Cerradura de hotel portátil (vendedor externo Sodimac)",
+   "tipo": "local",
+   "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
+   "productos": [
+    "P-028"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Minorista/competidor; referencia de precio; ficha dice solo 'metal'."
+  },
+  {
+   "nombre": "Modelos SUS304 portátiles en Walmart/eBay (referencia)",
+   "tipo": "china",
+   "url": "https://www.walmart.com/ip/Bobasndm-1PC-Portable-Door-Lock-Upgraded-Heavy-Duty-Adjustable-Travel-Security-Locks-Devices-Home-Hotel-Dorm-Additional-Safety/3622630265",
+   "productos": [
+    "P-028"
+   ],
+   "verificacion": "pendiente",
+   "notas": "USD 5-6 retail EEUU, no es proveedor; sirve para saber qué buscar."
+  },
+  {
+   "nombre": "Cleber Chile (tienda ML)",
+   "tipo": "local",
+   "url": "https://www.mercadolibre.cl/pagina/feg4nxxi",
+   "productos": [
+    "P-038"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Vende cajas plegables de 6 (parecido, no igual); minorista; pedir precio por mayor y conectores."
+  },
+  {
+   "nombre": "Chilat (mayorista de organizadores)",
+   "tipo": "china",
+   "url": "https://www.chilat.com/al-por-mayor/organizadores-y-productos-de-almacenamiento",
+   "productos": [
+    "P-038"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Intermediario sin precio visible; flete de cajas grandes resta margen."
+  },
+  {
+   "nombre": "AliExpress (zapateras modulares)",
+   "tipo": "china",
+   "url": "https://www.aliexpress.com",
+   "productos": [
+    "P-038"
+   ],
+   "verificacion": "pendiente",
+   "notas": "Sin listado concreto."
   }
  ]
 }

@@ -1,6 +1,197 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-27T23:06:18Z",
+   "fin": "2026-11-27T23:40:00Z",
+   "acciones": [
+    "Cazador nichos_pasion: 15 candidatos P-040 a P-054",
+    "Legal: 15 filtrados (0 no_pasa)",
+    "Analistas sobre 7 productos; Redactor: 5 descartados, 2 a proveedores (P-028, P-038)",
+    "Verificador, Cotizador y Negociador sobre P-035 y P-036 -> finanzas (costo estimado)",
+    "Buscador de proveedores para P-028 y P-038",
+    "Juez: sin lote (HOLD con fecha futura, nada en etapa juez); finanzas queda para el próximo turno"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "buscador-de-proveedores"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-040..P-054"
+     ],
+     "resultado": "ok",
+     "nota": "15 candidatos de nichos_pasion"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-040..P-054"
+     ],
+     "resultado": "ok",
+     "nota": "0 no_pasa; 4 en_riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-040..P-054"
+     ],
+     "resultado": "ok",
+     "nota": "6 en_riesgo; sin búsquedas web"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "Demanda estimada, sin Google Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "Meta Ad Library no verificable"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "ML Chile bloqueado 403; precios de Falabella/Paris/Sodimac"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "Riesgo estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-027",
+      "P-028",
+      "P-029",
+      "P-031",
+      "P-032",
+      "P-038",
+      "P-039"
+     ],
+     "resultado": "ok",
+     "nota": "5 descartados, 2 a proveedores"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-035",
+      "P-036"
+     ],
+     "resultado": "ok",
+     "nota": "Tesa confiable; resto dudoso o descartar"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-035",
+      "P-036"
+     ],
+     "resultado": "ok",
+     "nota": "Ambos falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-035",
+      "P-036"
+     ],
+     "resultado": "ok",
+     "nota": "3 borradores"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-028",
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "4-5 proveedores sin precio"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre Chile bloqueado (403): sin ventas reales de ML",
+    "Meta Ad Library/TikTok/Google Trends no consultables: demanda y anuncios estimados",
+    "Filtro de marcas y regulatorio sin búsquedas web"
+   ],
+   "busquedas_aprox": 115,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 15,
+    "proveedores": 2,
+    "finanzas": 2,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 2,
+    "KILL": 22,
+    "descartado": 11
+   },
+   "resumen": "Entraron 15 productos nuevos de nichos y todos pasaron Legal. De 7 analizados, 5 cayeron y 2 avanzan a proveedores. Biombo y film térmico quedaron en finanzas con costo estimado y mensajes listos para el dueño."
+  },
+  {
    "inicio": "2026-11-27T22:12:10Z",
    "fin": "2026-11-27T22:18:35Z",
    "acciones": [

@@ -1,9 +1,39 @@
 {
- "mensajes_proveedores": [],
+ "mensajes_proveedores": [
+  {
+   "id": "P-035",
+   "proveedor": "Metinca SpA (Lumax)",
+   "fecha": "2026-11-27",
+   "estado": "por enviar",
+   "asunto": "Cotización mayorista y dropshipping",
+   "mensaje": "Pedir precio mayorista (1-10, 11-50, 50+), stock, dropshipping a todo Chile, muestra de 1 unidad. Meta: costo puesto ≤ ~$20.000 para vender a $39.990.",
+   "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+  },
+  {
+   "id": "P-035",
+   "proveedor": "Diseños Creer Des Chile SpA",
+   "fecha": "2026-11-27",
+   "estado": "por enviar",
+   "asunto": "Cotización mayorista y dropshipping",
+   "mensaje": "Igual que Metinca: precio mayorista, stock/plazo, dropshipping, muestra. Meta ≤ ~$20.000 puesto.",
+   "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+  },
+  {
+   "id": "P-036",
+   "proveedor": "Tesa Tape Chile (contact.chile@tesa.com, correo sin verificar)",
+   "fecha": "2026-11-27",
+   "estado": "por enviar",
+   "asunto": "Cotización mayorista y dropshipping",
+   "mensaje": "Preguntar distribuidor oficial, precio por volumen (10/50/100 kits), dropshipping, muestra. Meta ≤ ~$9.600 puesto para vender a $15.990.",
+   "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+  }
+ ],
  "ordenes_muestra": [],
  "revisar_en_dropi": [
   "P-035 Biombo plegable 3-4 paneles (revisar precio y bodega en Chile; es voluminoso)",
-  "P-036 Kit de film térmico para ventanas (revisar precio por kit y si el vendedor despacha rápido)"
+  "P-036 Kit de film térmico para ventanas (revisar precio por kit y si el vendedor despacha rápido)",
+  "P-028 Cerrojo portátil pack de 2 (buscar 'cerrojo portátil'; acero no zinc, grosor, puertas compatibles, precio del pack)",
+  "P-038 Zapatera modular 6 cubos (precio, carga por cubo, conectores, peso del paquete)"
  ],
  "planes_de_prueba": []
 }
