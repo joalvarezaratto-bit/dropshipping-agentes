@@ -573,7 +573,7 @@
    "evidencia": "Fichas en Ripley y Sodimac Chile sin precio; precio estimado. Ojo marca/copia.",
    "url": "https://simple.ripley.cl/candado-freno-de-disco-puntostore-con-alarma-para-moto-o-bicicleta-ps-mpm00051568306",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -611,7 +611,11 @@
     },
     "resumen": "Retail con muchos candados desde $10.990; precio $17.990 sin ventaja. Pedir pasador 10 mm acero, pila de repuesto."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 3.9,
+    "motivo": "Marketplaces ≤3, precio sobre el típico sin holgura, riesgo de marca/dupe.",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -622,6 +626,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Marketplaces ≤3, precio sobre el típico sin holgura, riesgo de marca/dupe."
     }
    ]
   },
@@ -638,7 +647,7 @@
    "evidencia": "Sodimac vende uno suelto ~$7.190; pack de 2 estimado en $15.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -676,7 +685,11 @@
     },
     "resumen": "Poca competencia directa (Líder $21.990-26.990 desde EEUU); pack de 2 a $15.990 ≈ 2 unidades Sodimac. No prometer antirrobo total."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 5.0,
+    "motivo": "Único con competencia ≥6 y sin puntajes ≤3; holgura frente a Líder ($21.990-26.990). Margen vs Sodimac justo; no prometer antirrobo.",
+    "siguiente_estado": "proveedores"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -687,6 +700,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Redactor: Único con competencia ≥6 y sin puntajes ≤3; holgura frente a Líder ($21.990-26.990). Margen vs Sodimac justo; no prometer antirrobo."
     }
    ]
   },
@@ -703,7 +721,7 @@
    "evidencia": "Lista Tiendanube 2026 de más vendidos en Amazon/ML (no Chile). Precio estimado. Voluminosa.",
    "url": "https://www.tiendanube.com/blog/productos-para-mascotas/",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -741,7 +759,11 @@
     },
     "resumen": "Muy copiado: Paris desde $14.990. Renombrar 'cama suave', sin 'calmante'."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.1,
+    "motivo": "Competencia ≤3 y precio sobre el mercado (Paris desde $14.990); envío voluminoso.",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -752,6 +774,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Competencia ≤3 y precio sobre el mercado (Paris desde $14.990); envío voluminoso."
     }
    ]
   },
@@ -843,7 +870,7 @@
    "evidencia": "Guías de viaje la recomiendan; demanda ML no verificada. Muchos vendedores. Precio estimado.",
    "url": "https://www.galgo.com/blog/autos/viaje-en-auto",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -881,7 +908,11 @@
     },
     "resumen": "Saturado ($9.890-29.990); único diferenciador: combo con manta. Pedir densidad de espuma en kg/m3."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 3.9,
+    "motivo": "Competencia ≤3 y devolución alta (7/10).",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -892,6 +923,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Competencia ≤3 y devolución alta (7/10)."
     }
    ]
   },
@@ -908,7 +944,7 @@
    "evidencia": "Notas de La Tercera/DF sobre road trips; sin datos de ventas. Precio estimado. Riesgo de seguridad si se instala mal.",
    "url": "https://www.latercera.com/noticia/road-trips-la-carretera-no-pasa-moda/",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -946,7 +982,11 @@
     },
     "resumen": "Retail $27.990-59.990; ventana de pedido casi cerrada para este verano; riesgo de goteo/correas."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.3,
+    "motivo": "Sin holgura clara, ventana estacional casi cerrada, riesgo de goteo/correas. Reevaluar próxima temporada.",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -957,6 +997,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Sin holgura clara, ventana estacional casi cerrada, riesgo de goteo/correas. Reevaluar próxima temporada."
     }
    ]
   },
@@ -1187,6 +1232,11 @@
      "fecha": "2026-11-27",
      "etapa": "proveedores",
      "nota": "Buscador: 4 proveedores sin precio de costo. Verificación y cotización pendientes (próximo turno / dueño)."
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Verificador: ver veredictos"
     }
    ],
    "proveedores": [
@@ -1196,7 +1246,7 @@
      "url": "https://www.falabella.com/falabella-cl/product/120940502/Biombo-Decoracion-y-Separador-de-Ambientes-Beige/120940503",
      "notas": "Importador/vendedor en Falabella y Sodimac; sin precio mayorista; pedir cotización.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Biombo Diseños Creer Des Chile SpA",
@@ -1204,7 +1254,7 @@
      "url": "https://www.mercadolibre.cl/pagina/biomboscreerdes",
      "notas": "Tienda de biombos en ML Chile; sin precio visible.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Alibaba (categoría room divider)",
@@ -1212,7 +1262,7 @@
      "url": "https://alibaba.com/showroom/room-divider.html",
      "notas": "Pedido mínimo ~100 unidades; flete caro.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "descartar"
     },
     {
      "nombre": "CJ Dropshipping",
@@ -1220,7 +1270,7 @@
      "url": "https://cjdropshipping.com",
      "notas": "Sin listado encontrado; buscar a mano.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
    ],
    "cotizacion": {
@@ -1305,6 +1355,11 @@
      "fecha": "2026-11-27",
      "etapa": "proveedores",
      "nota": "Buscador: 4 proveedores sin precio de costo. Verificación y cotización pendientes (próximo turno / dueño)."
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Verificador: ver veredictos"
     }
    ],
    "proveedores": [
@@ -1314,15 +1369,15 @@
      "url": "https://articulo.mercadolibre.cl/MLC-1498643043-aislamiento-de-ventana-interior-3m-kit-aislante-para-1-vent-_JM",
      "notas": "Minorista y competidor; sirve de referencia de precio.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Tesa Thermo Cover (Paris/Easy)",
      "tipo": "local",
      "url": "https://www.paris.cl/aislante-termico-thermo-cover-transparente-170x150-cm-EA6E2Q6HRS.html",
-     "notas": "Referencia retail $4.790-6.790 (por confirmar); no es mayorista.",
+     "notas": "Referencia retail $4.790-6.790 (por confirmar); no es mayorista. Verificado: filial Tesa Tape Chile S.A.; kit 170x150 a $4.790 en Paris (puede estar desactualizado). Falta precio mayorista/dropshipping.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "confiable"
     },
     {
      "nombre": "AliExpress (kits aislación ventana)",
@@ -1330,7 +1385,7 @@
      "url": "https://www.aliexpress.com/s/wiki-ssr/article/window-insulation-kit",
      "notas": "Sin listado con precio; buscar a mano.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "descartar"
     },
     {
      "nombre": "CJ Dropshipping",
@@ -1338,7 +1393,7 @@
      "url": "https://cjdropshipping.com",
      "notas": "Sin listado encontrado; buscar a mano.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
    ],
    "cotizacion": {
@@ -1434,7 +1489,7 @@
    "evidencia": "Sin ventas verificadas. Precio estimado. Muchos vendedores; parecido a organizador de zapatos ya visto.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1472,7 +1527,11 @@
     },
     "resumen": "Falabella 6 niveles $24.000-29.990; conectores débiles, notas bajas en Paris. Precio estimado $15.990 queda bajo el mínimo (hay espacio, pero producto distinto)."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.5,
+    "motivo": "Holgura clara: retail $24.000-29.990 vs nuestro $15.990. Pedir muestra por conectores débiles.",
+    "siguiente_estado": "proveedores"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -1483,6 +1542,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "proveedores",
+     "nota": "Redactor: Holgura clara: retail $24.000-29.990 vs nuestro $15.990. Pedir muestra por conectores débiles."
     }
    ]
   },
@@ -1499,7 +1563,7 @@
    "evidencia": "Sin fuente; estimado por patrón de compras ML. Riesgo de seguridad/SERNAC.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1537,7 +1601,11 @@
     },
     "resumen": "Sodimac/Falabella al mismo precio o menos; riesgo de seguridad por caídas; pedir EN 14183."
    },
-   "ficha": {},
+   "ficha": {
+    "puntaje_promedio": 4.1,
+    "motivo": "Precio igual a Sodimac, dos puntajes ≤3 y riesgo de seguridad.",
+    "siguiente_estado": "descartado"
+   },
    "historial": [
     {
      "fecha": "2026-11-27",
@@ -1548,6 +1616,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "descartado",
+     "nota": "Redactor: Precio igual a Sodimac, dos puntajes ≤3 y riesgo de seguridad."
     }
    ]
   },
@@ -1564,15 +1637,30 @@
    "evidencia": "Lista 'más vendidos' ML (2024). Precio estimado.",
    "url": "https://www.mercadolibre.cl/blog/mas-vendidos/molinillos-manuales-granos",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio; no 'libre de tóxicos' sin documento."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin nombres Hario/Timemore/1Zpresso."
+    }
+   }
   },
   {
    "id": "P-041",
@@ -1587,15 +1675,30 @@
    "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
    "url": "https://www.mercadolibre.cl/tienda/mundoshop",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Etiqueta textil en español y tabla de tallas; no vender como salvavidas."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos de marca."
+    }
+   }
   },
   {
    "id": "P-042",
@@ -1610,15 +1713,30 @@
    "evidencia": "Más vendido en ML México, no Chile. Estimado; margen ajustado.",
    "url": "https://listado.mercadolibre.com.mx/anzuelos-pesca?EPU=false",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Caja cerrada y rotulada; sin imágenes de armas/caza."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin Mustad/Owner."
+    }
+   }
   },
   {
    "id": "P-043",
@@ -1633,15 +1751,30 @@
    "evidencia": "Nota editorial ML 2024. Precio estimado.",
    "url": "https://www.mercadolibre.cl/blog/mas-vendidos/equipamiento-camping-pesca",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Solo inflador manual o a pilas; si es 220V pasa a no_pasa."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin Intex/Bestway/Coleman."
+    }
+   }
   },
   {
    "id": "P-044",
@@ -1656,15 +1789,30 @@
    "evidencia": "Estimado; sin cifras de ventas en Chile.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Exigir ensayo real de carga máxima; sin certificado no se vende."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin 'ENO'/'DoubleNest'; modelo sin logo, muestra y fotos propias."
+    }
+   }
   },
   {
    "id": "P-045",
@@ -1679,15 +1827,30 @@
    "evidencia": "Sueltos $10.990-15.990 en Easy/ML. Precio del set estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/b/macetero-autorregante",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo maceteros, sin plantas ni semillas."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Fotos propias."
+    }
+   }
   },
   {
    "id": "P-046",
@@ -1702,15 +1865,30 @@
    "evidencia": "Tendencia según Sodimac. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/category/scat923315/Maceteros-y-Accesorios",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin plantas ni semillas en el kit."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin 'Woolly Pocket'; no copia exacta de modelo con marca."
+    }
+   }
   },
   {
    "id": "P-047",
@@ -1725,15 +1903,30 @@
    "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo.",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin promesas de higiene sanitaria."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Prohibido 'MudBuster'; llamarlo 'limpiapatas portátil'; diseño no idéntico."
+    }
+   }
   },
   {
    "id": "P-048",
@@ -1748,15 +1941,30 @@
    "evidencia": "Listas virales TikTok. Precio estimado, ajustado.",
    "url": "https://news.yahoo.com/10-tiktok-viral-pet-products-123000517.html",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "No decir que elimina pulgas/garrapatas."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin 'FURminator'."
+    }
+   }
   },
   {
    "id": "P-049",
@@ -1771,15 +1979,30 @@
    "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin Bodum/Espro; versión sin logo."
+    }
+   }
   },
   {
    "id": "P-050",
@@ -1794,15 +2017,30 @@
    "evidencia": "Estimado; sin datos de ventas del kit.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Grado alimenticio y borosilicato; embalaje reforzado."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin V60/Hario/Chemex; rechazar copia de la Chemex."
+    }
+   }
   },
   {
    "id": "P-051",
@@ -1817,15 +2055,30 @@
    "evidencia": "SaleHoo (no Chile). Demanda estimada.",
    "url": "https://www.salehoo.com/trends/bike-accessories",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Confirmar 100% manual."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin Topeak/Lezyne."
+    }
+   }
   },
   {
    "id": "P-052",
@@ -1840,15 +2093,30 @@
    "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
    "url": "https://www.salehoo.com/trends/bicycle-bag",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "No prometer resistencia al agua sin documento."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos."
+    }
+   }
   },
   {
    "id": "P-053",
@@ -1863,15 +2131,30 @@
    "evidencia": "Estimado; sin fuente.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo 'entrenamiento y calentamiento'; sin promesas de alivio de dolor."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin TriggerPoint/GRID; relieve común."
+    }
+   }
   },
   {
    "id": "P-054",
@@ -1886,15 +2169,30 @@
    "evidencia": "Estimado; sin ranking de ventas.",
    "url": "https://listado.mercadolibre.cl/luces-gamer",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-27",
    "historial": [
     {
      "fecha": "2026-11-27",
      "etapa": "cola",
      "nota": "Cazador: nichos_pasion"
+    },
+    {
+     "fecha": "2026-11-27",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin luz RGB ni hub USB; sin logos gamer."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos gamer ni personajes."
+    }
+   }
   }
  ]
 }
