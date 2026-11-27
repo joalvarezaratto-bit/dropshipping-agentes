@@ -409,6 +409,396 @@
      "nota": "KILL 8"
     }
    ]
+  },
+  {
+   "id": "P-025",
+   "nombre": "Tendedero de piso plegable de acero (3 niveles)",
+   "descripcion": "Tendedero plegable de piso para secar ropa en departamento.",
+   "problema": "Secar ropa sin secadora ni terraza",
+   "nicho": "Hogar / lavandería",
+   "publico": "Arrendatarios en depto chico",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Easy Chile lista modelo 3 niveles a $19.990; ML 'MÁS VENDIDO' (4,3/5, 3.436 calif.). Voluminoso, categoría llena.",
+   "url": "https://www.easy.cl/tendedero-ropa-colgador-pechero-plegable-3-niveles-mkqfob6ux4/p",
+   "dato_precio": "real",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-026",
+   "nombre": "Traba de volante antirrobo de acero (barra extensible)",
+   "descripcion": "Barra de acero con candado que bloquea el volante.",
+   "problema": "Miedo al robo de auto",
+   "nicho": "Autos / seguridad",
+   "publico": "Dueños de auto 25-55",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Ripley Chile vende una (Flamingo Chile), sin precio visible. Precio estimado por alarmas de auto en ML ($14.000-28.000). Pesa ~2 kg; necesita mayorista local.",
+   "url": "https://simple.ripley.cl/traba-volante-antirrobo-acero-tranca-candado-autocars-mpm10000991580",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-027",
+   "nombre": "Candado de disco con alarma 110 dB para moto y bicicleta",
+   "descripcion": "Candado de freno de disco con sirena.",
+   "problema": "Robo de bicis y motos",
+   "nicho": "Ciclismo / moto",
+   "publico": "Ciclistas y motoqueros",
+   "precio_estimado_clp": 17990,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Fichas en Ripley y Sodimac Chile sin precio; precio estimado. Ojo marca/copia.",
+   "url": "https://simple.ripley.cl/candado-freno-de-disco-puntostore-con-alarma-para-moto-o-bicicleta-ps-mpm00051568306",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-028",
+   "nombre": "Cerrojo de seguridad portátil para puerta (sin perforar), pack de 2",
+   "descripcion": "Cierre extra para puerta de arriendo u hotel sin taladrar.",
+   "problema": "Seguridad en arriendo",
+   "nicho": "Seguridad hogar / viajes",
+   "publico": "Arrendatarios y viajeros",
+   "precio_estimado_clp": 15990,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sodimac vende uno suelto ~$7.190; pack de 2 estimado en $15.990.",
+   "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-029",
+   "nombre": "Cama lavable tipo donut calmante para perro o gato",
+   "descripcion": "Cama redonda de felpa con funda lavable.",
+   "problema": "Mascotas con frío/inquietas",
+   "nicho": "Mascotas",
+   "publico": "Dueños de perros y gatos",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Lista Tiendanube 2026 de más vendidos en Amazon/ML (no Chile). Precio estimado. Voluminosa.",
+   "url": "https://www.tiendanube.com/blog/productos-para-mascotas/",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-030",
+   "nombre": "Hamaca de ventana para gatos con ventosas",
+   "descripcion": "Cama colgante que se pega al vidrio.",
+   "problema": "Gatos en depto sin lugar al sol",
+   "nicho": "Mascotas / depto",
+   "publico": "Dueños de gatos en depto",
+   "precio_estimado_clp": 17990,
+   "carril": "anuncios",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sin fuente de ventas; CNC vía Emol: gasto en accesorios de mascotas sube de 4,9% a 7,8% de hogares. Precio estimado.",
+   "url": "https://www.emol.com/noticias/Economia/2026/08/24/1209361/chile-mercado-de-mascotas.html",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-031",
+   "nombre": "Kit cojín viscoelástico de cuello + manta de viaje",
+   "descripcion": "Almohada de cuello y manta ligera.",
+   "problema": "Viajes largos en auto/bus",
+   "nicho": "Viajes / auto",
+   "publico": "Familias y viajeros",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Guías de viaje la recomiendan; demanda ML no verificada. Muchos vendedores. Precio estimado.",
+   "url": "https://www.galgo.com/blog/autos/viaje-en-auto",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-032",
+   "nombre": "Bolso de techo plegable impermeable para auto (300-450 L)",
+   "descripcion": "Bolso que se amarra al techo del auto.",
+   "problema": "Poco espacio en maletero en road trips",
+   "nicho": "Autos / viajes",
+   "publico": "Familias con auto sin parrilla",
+   "precio_estimado_clp": 39990,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Notas de La Tercera/DF sobre road trips; sin datos de ventas. Precio estimado. Riesgo de seguridad si se instala mal.",
+   "url": "https://www.latercera.com/noticia/road-trips-la-carretera-no-pasa-moda/",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-033",
+   "nombre": "Mesa o escritorio plegable de pared (flotante)",
+   "descripcion": "Mesa que se cuelga en la pared y se dobla.",
+   "problema": "Falta de espacio para trabajar",
+   "nicho": "Hogar / teletrabajo",
+   "publico": "Jóvenes y parejas en depto",
+   "precio_estimado_clp": 34990,
+   "carril": "anuncios",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Ámbito y T13 hablan de la tendencia; sin ventas ML. Precio estimado. Pesado.",
+   "url": "https://www.ambito.com/lifestyle/por-que-ya-no-se-usan-los-escritorios-tradicionales-y-cual-es-la-tendencia-que-cambio-las-oficinas-casa-n6304447",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-034",
+   "nombre": "Mesa plegable multiuso tipo maleta (aluminio)",
+   "descripcion": "Mesa liviana que se pliega como maleta.",
+   "problema": "Falta de mesa extra en depto/camping",
+   "nicho": "Hogar / camping",
+   "publico": "Familias, campistas",
+   "precio_estimado_clp": 29990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Guías de ML Chile y T13; sin ventas verificadas. Precio estimado.",
+   "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-035",
+   "nombre": "Separador de ambientes plegable tipo biombo (3-4 paneles)",
+   "descripcion": "Biombo plegable.",
+   "problema": "Estudios sin separación",
+   "nicho": "Hogar / decoración",
+   "publico": "Jóvenes y parejas en depto",
+   "precio_estimado_clp": 39990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Guía del blog de ML Chile; sin ventas. Precio estimado. Voluminoso y pesado.",
+   "url": "https://www.mercadolibre.cl/blog/hogar-y-muebles/15",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-036",
+   "nombre": "Kit de film térmico para ventanas",
+   "descripcion": "Plástico con cinta doble faz para aislar ventanas.",
+   "problema": "Condensación y frío en invierno",
+   "nicho": "Hogar / invierno",
+   "publico": "Arrendatarios y dueños de casas",
+   "precio_estimado_clp": 15990,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Meganoticias, BioBio y U. de Chile hablan del problema; sin ventas. Precio estimado. Temporada abril-julio.",
+   "url": "https://www.meganoticias.cl/calidad-de-vida/486461-como-evitar-condensacion-ventanas-transpiren-invierno-26-05-2025.html",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-037",
+   "nombre": "Carro auxiliar de cocina de 3 pisos con ruedas",
+   "descripcion": "Carrito delgado con ruedas.",
+   "problema": "Cocinas chicas sin guardado",
+   "nicho": "Cocina / orden",
+   "publico": "Dueñas de casa, arrendatarios",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sin ventas verificadas; T13 orden como prioridad. Precio estimado. Voluminoso.",
+   "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-038",
+   "nombre": "Zapatera apilable modular de plástico (6 cubos)",
+   "descripcion": "Cubos que se arman sin herramientas.",
+   "problema": "Zapatos tirados en el piso",
+   "nicho": "Hogar / orden",
+   "publico": "Familias y jóvenes",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sin ventas verificadas. Precio estimado. Muchos vendedores; parecido a organizador de zapatos ya visto.",
+   "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
+  },
+  {
+   "id": "P-039",
+   "nombre": "Banqueta plegable de 3 peldaños (escalerilla doméstica)",
+   "descripcion": "Escalera chica plegable.",
+   "problema": "Alcanzar repisas altas",
+   "nicho": "Hogar / herramientas",
+   "publico": "Dueñas de casa, arrendatarios",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sin fuente; estimado por patrón de compras ML. Riesgo de seguridad/SERNAC.",
+   "url": "",
+   "dato_precio": "estimado",
+   "estado": "cola",
+   "creado": "2026-11-27",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "historial": [
+    {
+     "fecha": "2026-11-27",
+     "etapa": "cola",
+     "nota": "Cazador: problemas_cotidianos_chile"
+    }
+   ]
   }
  ]
 }
