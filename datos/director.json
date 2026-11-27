@@ -1,0 +1,41 @@
+{
+ "actualizado": "2026-11-27T22:30:00Z",
+ "informe": {
+  "titulo": "Primer turno del equipo: funciona, pero todavía sin costos reales",
+  "resumen": "El equipo hizo su primer turno completo. Entraron 15 productos nuevos de problemas cotidianos en Chile; los 15 pasaron Legal. Se analizaron 8: 6 cayeron porque Sodimac, Easy o Paris los venden más barato, y 2 pasaron a buscar proveedor: el biombo separador de ambientes (P-035) y el kit de film térmico para ventanas (P-036). Quedan 7 esperando análisis.",
+  "destacados": [
+   "Biombo (P-035): en el retail chileno se vende entre $66.990 y $99.990; nosotros apuntaríamos a ~$39.990 (estimado). Es el único del lote con espacio de precio.",
+   "Film térmico (P-036): liviano y de temporada (invierno). Para venderlo en invierno hay que pedir antes del 1 de abril de 2027.",
+   "El permiso de red ya está abierto: desde el próximo turno los agentes pueden leer MercadoLibre, Falabella y Sodimac."
+  ],
+  "riesgos": [
+   "Sin precios reales de proveedores todavía: ningún producto puede llegar a TEST hasta tener uno.",
+   "La demanda de este turno quedó estimada (sin Google Trends ni biblioteca de anuncios)."
+  ]
+ },
+ "decisiones_pendientes": [
+  {
+   "id": "D-001",
+   "fecha": "2026-11-27",
+   "tema": "Precios en Dropi",
+   "pregunta": "¿Puedes revisar en tu cuenta de Dropi el precio del biombo (P-035) y del film térmico (P-036)?",
+   "opciones": ["Sí, los reviso esta semana", "No tengo cuenta de Dropi todavía", "Sigan sin Dropi, solo proveedores públicos"],
+   "recomendacion": "Sí, los reviso esta semana",
+   "por_que": "Sin un costo real el Juez no puede dar TEST. Dropi es la forma más rápida de tener un precio local real.",
+   "productos": ["P-035", "P-036"]
+  },
+  {
+   "id": "D-002",
+   "fecha": "2026-11-27",
+   "tema": "Collar relicario (HOLD)",
+   "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes del 20 de diciembre para llegar a San Valentín. ¿Lo dejamos como prioridad del equipo de Proveedores?",
+   "opciones": ["Sí, prioridad", "No, esperar", "Descartarlo"],
+   "recomendacion": "Sí, prioridad",
+   "por_que": "Es el único con margen de 41% (estimado) y tiene una fecha clara: pedir antes del 10 de enero.",
+   "productos": ["P-002"]
+  }
+ ],
+ "decisiones_tomadas": [],
+ "indicaciones_dueno": [],
+ "conversacion": []
+}

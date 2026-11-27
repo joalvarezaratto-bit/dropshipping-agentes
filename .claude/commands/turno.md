@@ -11,6 +11,7 @@ Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripci�
 1. `git pull --rebase` (si falla, sigue con lo que hay).
 2. Hora actual: `date -u +%Y-%m-%dT%H:%M:%SZ` y día de la semana en Chile (`TZ=America/Santiago date +%A`).
 3. Lee `datos/config.json`, `datos/tablero.json`, `datos/vistos.json`, `datos/entradas_dueno.json`.
+   Lee también `datos/director.json`: aplica las `decisiones_tomadas` nuevas (las que aún no tienen `"aplicada": true`; márcalas así cuando las apliques) y respeta todas las `indicaciones_dueno` vigentes durante el turno (nichos, carril, límites). Pásale al Cazador y a los analistas las indicaciones que les afecten.
 4. Cuenta productos por estado. Lleva una lista `acciones`, `fallas` y `detalle_agentes` (una entrada por cada llamada a un agente: su nombre de archivo, los ids que trabajó, ok/falla y una nota corta; la página la usa para mostrar cómo va cada bot) para el registro, y un contador aproximado de búsquedas (suma de los topes asignados). No pases de `tope_busquedas_turno`.
 
 **Estados del tablero:** `cola` → `filtrado` → `proveedores` → `finanzas` → `juez` → `TEST` | `HOLD` | `KILL`. También `descartado` (por Legal o por el Redactor). Cada producto pasa por cada etapa **una sola vez**.
@@ -64,6 +65,10 @@ Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últi
 - `tesorero` (tope 3) aunque no haya TEST → `caja.json.ultimo_informe` (no toques `capital_disponible_clp`).
 
 ## 8. Cerrar el turno
+0. **Informe al dueño** en `datos/director.json`:
+   - `informe`: `titulo` (una línea), `resumen` (3-5 frases en español simple: qué entró, qué cayó y por qué, qué avanzó), `destacados` (2-4 puntos con lo más interesante, con números) y `riesgos` (lo que bloquea).
+   - `decisiones_pendientes`: agrega una decisión **solo cuando el equipo no puede avanzar sin el dueño**: producto en TEST (¿se prueba?), HOLD con fecha límite cercana, precio que debe revisar en Dropi, mensaje a proveedor listo para enviar, muestra sugerida, mejora sugerida por el Escritor de SOPs, o falla que se repite 3 turnos. Forma: `{"id":"D-NNN","fecha","tema","pregunta","opciones":[2-3],"recomendacion","por_que","productos":[]}`. No repitas una decisión que ya está pendiente; actualízala si cambió. Quita las que ya no aplican.
+   - `actualizado` con la hora UTC.
 1. A cada producto que cambió, agrégale una línea en `historial`.
 2. Actualiza `tablero.actualizado`.
 3. Agrega a `datos/registro.json.turnos` (al inicio de la lista; guarda solo los últimos 200):

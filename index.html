@@ -75,6 +75,20 @@ a{color:var(--teal)}
 .agent .more{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px;font-size:13px}
 .agent.open .more{display:block}
 .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:0 0 6px}
+
+.dir{display:grid;gap:12px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+@media(max-width:820px){.dir{grid-template-columns:1fr}}
+.dir .card h3{margin:0 0 6px;font-size:17px}
+.dir ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.dec{border-left:4px solid var(--accent);margin-bottom:10px}
+.dec .opts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.opt{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.opt:hover{border-color:var(--dark)}
+.opt.rec{background:var(--dark);color:#fff;border-color:var(--dark)}
+.talk{background:var(--dark);color:var(--light);border:0}
+.talk a.btn,.btn{display:inline-block;background:var(--accent);color:var(--dark);font-weight:700;text-decoration:none;padding:9px 14px;border-radius:8px;margin-top:8px;border:0;cursor:pointer;font:inherit;font-weight:700}
+.talk code{background:#ffffff1a;padding:1px 6px;border-radius:4px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 16px;border-radius:10px;font-size:14px;max-width:92vw;box-shadow:0 6px 24px #0004;display:none;z-index:20}
 @media(max-width:600px){details.prod summary{grid-template-columns:52px 1fr auto}.hide-sm{display:none}.kv{grid-template-columns:1fr}}
 </style>
 </head>
@@ -84,9 +98,34 @@ a{color:var(--teal)}
  <p id="upd">Cargando…</p>
 </div></header>
 <nav><div class="wrap">
- <a href="#equipo">Equipo</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
+ <a href="#director">Director</a><a href="#equipo">Equipo</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
 </div></nav>
 <main><div class="wrap">
+
+<section id="director"><h2>Director <small id="dirsub"></small></h2>
+ <div class="dir">
+  <div>
+   <div class="card" id="informe"></div>
+   <h3 style="font-size:16px;margin:18px 0 8px">Decisiones que necesito de ti <span class="chip" id="ndec">0</span></h3>
+   <div id="decs"></div>
+  </div>
+  <div>
+   <div class="card talk">
+    <h3 style="color:#fff">Hablar con el Director</h3>
+    <p style="margin:0;font-size:14px;color:#c9d4d8">Desde el computador o el celular:</p>
+    <ol style="margin:6px 0 0;padding-left:18px;font-size:14px">
+     <li>Abre Claude Code en la web.</li>
+     <li>Elige el repositorio <b>dropshipping-agentes</b>.</li>
+     <li>Escribe <code>/director</code> y conversa: te informa, le preguntas y decides.</li>
+    </ol>
+    <p style="margin:8px 0 0;font-size:13px;color:#c9d4d8">Para responder una decisión, toca una opción: se copia la respuesta y se abre Claude. Solo pega y envía.</p>
+    <a class="btn" href="https://claude.ai/code" target="_blank" rel="noopener">Abrir Claude Code →</a>
+   </div>
+   <div class="card" style="margin-top:12px"><h3 style="font-size:15px">Tus indicaciones vigentes</h3><div id="indic"></div></div>
+   <div class="card" style="margin-top:12px"><h3 style="font-size:15px">Decisiones tomadas</h3><div id="tomadas"></div></div>
+  </div>
+ </div>
+</section>
 
 <section id="equipo"><h2>El equipo en acción <small id="eqsub"></small></h2>
  <p class="muted" style="margin:-6px 0 12px;font-size:14px">Así viaja cada producto entre los agentes. El número es cuántos productos hay hoy en esa etapa.</p>
@@ -121,6 +160,7 @@ a{color:var(--teal)}
 
 <p class="muted" style="font-size:13px">Para cargar precios de Dropi, respuestas de proveedores o el resultado de una muestra, edita <code>datos/entradas_dueno.json</code> en GitHub. Los agentes lo leen en el turno siguiente.</p>
 </div></main>
+<div class="toast" id="toast"></div>
 <script>
 const ORDEN=["cola","filtrado","proveedores","finanzas","juez","TEST","HOLD","KILL","descartado"];
 const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",proveedores:"Proveedores",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
@@ -130,6 +170,10 @@ const get=f=>fetch("datos/"+f+"?t="+Date.now()).then(r=>r.ok?r.json():null).catc
 const fecha=s=>{if(!s)return"—";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-CL",{timeZone:"America/Santiago",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})};
 let P=[],filtro="todos",q="";
 
+
+function responder(b){const t=`/director Decido ${b.dataset.id}: ${b.dataset.o}`;
+ const done=()=>{const el=document.getElementById("toast");el.innerHTML=`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`;el.style.display="block";setTimeout(()=>el.style.display="none",9000);window.open("https://claude.ai/code","_blank","noopener")};
+ navigator.clipboard?.writeText(t).then(done,done)||done()}
 function kv(o){if(!o||typeof o!=="object"||!Object.keys(o).length)return"";
  return '<div class="kv">'+Object.entries(o).filter(([k])=>k!=="agente").map(([k,v])=>`<b>${esc(k.replace(/_/g," "))}</b><span>${fmt(v)}</span>`).join("")+"</div>"}
 function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeof x==="object"?kv(x):(String(x).startsWith("http")?`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>`:esc(x))).join("<br>");
@@ -163,6 +207,17 @@ function pintarTablero(){
  document.getElementById("funnel").innerHTML=ORDEN.map(e=>`<div class="frow ${e}"><span>${NOMBRE[e]}</span><div><div class="bar" style="width:${c[e]/mx*100}%"></div></div><b>${c[e]}</b></div>`).join("");
  const u=T[0];document.getElementById("ultimo").innerHTML=u?`<p class="muted" style="margin:0">Último turno · ${fecha(u.inicio)}</p><p style="margin:6px 0">${esc(u.resumen)}</p>${u.fallas?.length?`<p class="muted" style="margin:0;font-size:13px">Fallas: ${u.fallas.map(esc).join(" · ")}</p>`:""}`:'<p class="muted" style="margin:0">Último turno</p><p class="empty">Todavía no corre ningún turno. Los 24 productos de la primera búsqueda (27-nov) ya están cargados.</p>';
 
+
+ // director
+ const DR=await get("director.json")||{};const inf=DR.informe||{};
+ document.getElementById("dirsub").textContent=DR.actualizado?"informe del "+fecha(DR.actualizado):"";
+ document.getElementById("informe").innerHTML=`<p class="muted" style="margin:0 0 4px;font-size:13px">Informe del último turno</p><h3>${esc(inf.titulo||"Sin informe todavía")}</h3><p style="margin:0;font-size:14px">${esc(inf.resumen||"")}</p>${inf.destacados?.length?`<p style="margin:10px 0 0;font-weight:600;font-size:14px">Lo destacado</p><ul>${inf.destacados.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${inf.riesgos?.length?`<p style="margin:10px 0 0;font-weight:600;font-size:14px">Lo que bloquea</p><ul>${inf.riesgos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}`;
+ const DP=DR.decisiones_pendientes||[];document.getElementById("ndec").textContent=DP.length;
+ document.getElementById("decs").innerHTML=DP.length?DP.map(d=>`<div class="card dec"><p class="muted" style="margin:0;font-size:12px">${esc(d.id)} · ${esc(d.tema||"")} · ${esc(d.fecha||"")}${(d.productos||[]).length?" · "+d.productos.map(esc).join(", "):""}</p><p style="margin:4px 0 0;font-weight:600">${esc(d.pregunta)}</p><div class="opts">${(d.opciones||[]).map(o=>`<button class="opt ${o===d.recomendacion?"rec":""}" data-id="${esc(d.id)}" data-o="${esc(o)}" onclick="responder(this)">${esc(o)}${o===d.recomendacion?" · recomendado":""}</button>`).join("")}</div>${d.por_que?`<p class="muted" style="margin:0;font-size:13px"><b>Por qué recomiendo:</b> ${esc(d.por_que)}</p>`:""}</div>`).join(""):'<p class="empty">No hay decisiones pendientes. El equipo puede seguir solo.</p>';
+ const IN=(DR.indicaciones_dueno||[]).filter(x=>x.vigente!==false);
+ document.getElementById("indic").innerHTML=IN.length?IN.map(x=>`<p style="margin:0 0 4px;font-size:14px">• ${esc(x.texto)} <span class="muted" style="font-size:12px">(${esc(x.fecha)})</span></p>`).join(""):'<p class="empty" style="margin:0;font-size:14px">Ninguna. Dile al Director qué priorizar (nicho, carril, límites) y el equipo lo aplica.</p>';
+ const DT=DR.decisiones_tomadas||[];
+ document.getElementById("tomadas").innerHTML=DT.length?DT.slice().reverse().slice(0,10).map(x=>`<p style="margin:0 0 6px;font-size:14px"><span class="id">${esc(x.id)}</span> ${esc(x.decision)}<br><span class="muted" style="font-size:12px">${esc(x.fecha)}${x.efecto?" · "+esc(x.efecto):""}</span></p>`).join(""):'<p class="empty" style="margin:0;font-size:14px">Todavía ninguna.</p>';
  // equipo
  const EQ=(await get("equipo.json"))?.agentes||[];
  const st={};EQ.forEach(a=>st[a.id]={veces:0,productos:0,fallas:0,ultima:null,notas:[]});

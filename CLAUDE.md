@@ -21,6 +21,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `vistos.json` | Nombres ya vistos (para no repetir) |
 | `proveedores.json` | Base de proveedores encontrados y su verificación |
 | `registro.json` | Un registro por turno (qué se hizo, fallas, embudo) |
+| `director.json` | Informe del Director, decisiones pendientes y tomadas, indicaciones del dueño |
 | `pendientes_dueno.json` | Mensajes para proveedores, órdenes de muestra, lista para Dropi, planes de prueba |
 | `cambios_sugeridos.json` | Mejoras propuestas por el Escritor de SOPs |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
@@ -29,4 +30,4 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 ## Página
 `index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
 
-El procedimiento de cada turno está en `.claude/commands/turno.md`.
+El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conversar con el dueño: `.claude/commands/director.md` (`/director`).
