@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T03:50:00Z",
+ "actualizado": "2026-11-28T08:00:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -1783,7 +1783,7 @@
    "evidencia": "Sin ventas verificadas. Precio estimado. Muchos vendedores; parecido a organizador de zapatos ya visto.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1856,6 +1856,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Cotizador: todo falta_cotizar. Negociador redactó mensajes a Cleber Chile y CJ. Pasa a finanzas (costo estimado)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo estimado $8.380; margen 39,1%, no compite contra líder $14.097. Pasa al Juez (no puede dar TEST: costo estimado)."
     }
    ],
    "proveedores": [
@@ -1895,6 +1900,41 @@
    "cotizacion": {
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio ni hay cotización del dueño; costo estimado → no puede dar TEST. Costo puesto objetivo ≤ $8.000 (estimado)."
+   },
+   "costo_puesto": {
+    "mejor_total_clp": 8380,
+    "dato": "estimado",
+    "por_proveedor": [
+     {
+      "proveedor": "Cleber Chile (local)",
+      "total": 10500
+     },
+     {
+      "proveedor": "CJ/AliExpress (China, ~20 días)",
+      "total": 8380
+     },
+     {
+      "proveedor": "Chilat",
+      "total": 0,
+      "nota": "sin precio"
+     }
+    ],
+    "alertas": "Todo estimado; meta ≤$8.000 no se cumple."
+   },
+   "margen": {
+    "precio_clp": 15990,
+    "margen_pct": 39.1,
+    "costo_max_venta_clp": 6251,
+    "roas_equilibrio": 2.56,
+    "holgura": "no",
+    "dato": "estimado",
+    "nota": "Con Cleber $10.500: margen 25,8%. A $14.097 (líder) ganancia ~$4.519 < CPA Meta $5.000-7.000."
+   },
+   "precio": {
+    "precio_sugerido_clp": 15990,
+    "pack": "Pack 2 a $29.990 (margen 35,6%)",
+    "compite": false,
+    "nota": "Líder ML +10mil vendidos a $14.097 con stock en Chile. Solo sirve con costo puesto ≤$6.500 confirmado por cotización real."
    }
   },
   {
@@ -2753,10 +2793,10 @@
    "precio_estimado_clp": 15990,
    "carril": "anuncios",
    "fuente": "nichos_pasion",
-   "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975",
+   "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975 | ML real (ml_chrome 2026-11-27): mediana $5.975; nuestro estimado $15.990 es 2,7x (carril anuncios, se deja).",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2783,6 +2823,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: 4 proveedores, sin precio de costo. Verificación y cotización próximo turno."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Verificador: todos dudosos o descartar. Cotizador: falta_cotizar. Negociador redacta mensajes. Pasa a finanzas con costo estimado."
     }
    ],
    "legal": {
@@ -2828,7 +2873,7 @@
      "url": "https://www.mercadolibre.cl/pagina/inversioneshaustierspa",
      "notas": "Accesorios de silicona para mascotas; preguntar si tiene limpiapatas, precio por mayor y declaración FDA/LFGB.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Mercantil (directorio de importadoras de mascotas)",
@@ -2836,7 +2881,7 @@
      "url": "https://mercantil.com/mascotas/4754",
      "notas": "Es un directorio, no un proveedor.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "descartar"
     },
     {
      "nombre": "Chilat (importación desde China)",
@@ -2844,7 +2889,7 @@
      "url": "https://www.chilat.com/al-por-mayor/importar-articulos-para-mascotas-desde-china",
      "notas": "Intermediario sin precio visible; exigir FDA/LFGB y muestra.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Referencia eBay: Dog Paw Cleaner Cup",
@@ -2852,9 +2897,14 @@
      "url": "https://ebay.com/itm/305468378806",
      "notas": "USD 13,62 retail (real, no mayorista); solo para saber qué modelo buscar en CJ/AliExpress.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "descartar"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio; costo estimado → no puede dar TEST.",
+    "referencia": "ML: mediana $5.975 (real, ml_chrome); eBay retail USD 13,62. Con precio estimado $15.990 a 2,7x el mercado ML real: carril anuncios, vender solo en pack."
+   }
   },
   {
    "id": "P-048",
@@ -3163,10 +3213,10 @@
    "precio_estimado_clp": 24990,
    "carril": "anuncios",
    "fuente": "nichos_pasion",
-   "evidencia": "Estimado; sin datos de ventas del kit.",
+   "evidencia": "Estimado; sin datos de ventas del kit. | ML real: mediana $9.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3193,6 +3243,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: 5 proveedores, sin precio de costo. Verificación y cotización próximo turno."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Verificador: todos dudosos o descartar. Cotizador: falta_cotizar. Negociador redacta mensajes. Pasa a finanzas con costo estimado."
     }
    ],
    "legal": {
@@ -3238,7 +3293,7 @@
      "url": "https://www.falabella.com/falabella-cl/seller/CAF%C3%89%20D'LARA",
      "notas": "Minorista de filtros Hario; preguntar precio por mayor.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Cabildo Café (tienda ML)",
@@ -3246,7 +3301,7 @@
      "url": "https://www.mercadolibre.cl/pagina/cabildocafe",
      "notas": "Tienda chilena de café; pedir precio por mayor y embalaje reforzado.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Global Sources: Hand Pour Over Coffee Set",
@@ -3254,7 +3309,7 @@
      "url": "https://www.globalsources.com/Auto-drip/cold-brew-coffee-maker-1236295367p.htm",
      "notas": "USD 5,81-6,50 por caja (real) pero MOQ 2.000: solo referencia de costo.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "descartar"
     },
     {
      "nombre": "Chilat (kits de café)",
@@ -3262,7 +3317,7 @@
      "url": "https://www.chilat.com/h5/al-por-mayor/cafeteras",
      "notas": "Sin precio visible; exigir acero 304 y embalaje reforzado.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "CJ Dropshipping",
@@ -3272,7 +3327,12 @@
      "precio": "no publicado",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio; costo estimado → no puede dar TEST.",
+    "referencia": "Global Sources USD 5,81-6,50 por set, MOQ 2.000 (real, solo piso de costo). Retail D'lara $33.990; ML kit comparable $19.270."
+   }
   },
   {
    "id": "P-051",
@@ -3782,12 +3842,12 @@
    "nicho": "Playa y verano",
    "publico": "Familias y parejas en playa o piscina",
    "precio_estimado_clp": 24990,
-   "carril": "ambos",
+   "carril": "mercadolibre",
    "fuente": "temporada_chile",
    "evidencia": "Real: se vende en Paris, Falabella y Sodimac a $20.000-$60.000 (Ekol 150 cm $21.350). Precio nuestro estimado.",
    "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3799,6 +3859,16 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Espía recomienda carril mercadolibre (antes ambos)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 4.75/10 → proveedores: Demanda de verano y precio bajo Paris; pedir informe UPF50+; China antes del 5-dic"
     }
    ],
    "legal": {
@@ -3808,6 +3878,40 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 7,
+     "tendencia": "estable",
+     "temporada": "verano nov-feb; China pedir antes 5-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 4,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Paris Kano UV50 con base $28.990; Easy $4.990-$5.590; Sodimac $7.990-12.990. Nuestro $24.990 sobre mercado básico. Anuncios: sin dato."
+    },
+    "marketplaces": {
+     "puntaje": 4,
+     "resumen": "Sin lectura ML; Paris $28.990",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "resumen": "Viento, espiral difícil de clavar, varillas; riesgo medio (estimado)"
+    },
+    "materiales": {
+     "resumen": "Poliéster UPF50+ con informe, varillas fibra de vidrio, mástil anticorrosión; probar en viento"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.75,
+    "siguiente_estado": "proveedores",
+    "motivo": "Demanda de verano y precio bajo Paris; pedir informe UPF50+; China antes del 5-dic",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -3823,7 +3927,7 @@
    "evidencia": "Real: Paris $29.990 (antes $59.990), Sodimac 210x140 $26.990. Mucha competencia.",
    "url": "https://www.paris.cl/piscina-inflable-familiar-200x125x50cm-fondo-antideslizante-inflador-MKIB7UKEAU.html",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3835,6 +3939,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 4.0/10 → descartado: 2 puntajes clave ≤3; precio de mercado $24.490-29.990 bajo nuestro $32.990"
     }
    ],
    "legal": {
@@ -3844,6 +3953,40 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "estable",
+     "temporada": "verano oct-feb; China antes 5-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Paris $29.990, Falabella Bestway $24.490, Sodimac $26.990. Nuestro $32.990 sobre retail."
+    },
+    "marketplaces": {
+     "puntaje": 3,
+     "resumen": "Sin lectura ML; Paris $29.990, Falabella $24.490",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 4,
+     "resumen": "Pinchazos y costuras; riesgo medio-alto (estimado)"
+    },
+    "materiales": {
+     "resumen": "PVC grueso ≥0,3 mm sin ftalatos, costuras soldadas; informe EN71; prueba 24 h de aire y agua"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.0,
+    "siguiente_estado": "descartado",
+    "motivo": "2 puntajes clave ≤3; precio de mercado $24.490-29.990 bajo nuestro $32.990",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -3896,7 +4039,7 @@
    "evidencia": "Estimado: precio chileno no confirmado; competencia genérica podría estar bajo $15.000.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3908,6 +4051,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 4.75/10 → proveedores: Solo con costo que permita vender a ~$13.990; si no, descartar"
     }
    ],
    "legal": {
@@ -3917,6 +4065,40 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "estable",
+     "temporada": "primavera-verano; China antes 10-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Paris $13.990, Falabella $9.990-13.990. Nuestro $18.990 no compite; solo cerca de $13.990."
+    },
+    "marketplaces": {
+     "puntaje": 4,
+     "resumen": "Sin lectura ML; saturado de genéricos",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "resumen": "Medida real y fondo impermeable (estimado)"
+    },
+    "materiales": {
+     "resumen": "Poliéster + capa PEVA impermeable, medir 200x200 real (estimado)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.75,
+    "siguiente_estado": "proveedores",
+    "motivo": "Solo con costo que permita vender a ~$13.990; si no, descartar",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -3932,7 +4114,7 @@
    "evidencia": "Estimado: referencia solo de ML Colombia; sin precio chileno.",
    "url": "https://articulo.mercadolibre.com.co/MCO-1789255970-oye-jugar-principiante-set-bochas-con-8-pelotas-de-bochas-_JM",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3944,6 +4126,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 3.75/10 → descartado: Sin precio ni demanda chilenos; reabrir si hay lectura ML real"
     }
    ],
    "legal": {
@@ -3953,6 +4140,40 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "estable",
+     "temporada": "verano; China antes 10-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Sin set en retail chileno; sin precio chileno ni demanda probada."
+    },
+    "marketplaces": {
+     "puntaje": 2,
+     "resumen": "Sin datos chilenos",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "resumen": "Bolas livianas, estuche (estimado)"
+    },
+    "materiales": {
+     "resumen": "Bolas ABS/PP de peso parejo, estuche reforzado (estimado)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.75,
+    "siguiente_estado": "descartado",
+    "motivo": "Sin precio ni demanda chilenos; reabrir si hay lectura ML real",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -3968,7 +4189,7 @@
    "evidencia": "Real: Lider $50.990 (1 L) y $35.990 (710 ml). Precio en ML sin confirmar.",
    "url": "https://www.lider.cl/ip/menaje-cocina/botella-hydracy-1000-ml-marcador-de-tiempo-con-infusor-de-frutas/00489708284022",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3980,6 +4201,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 4.5/10 → proveedores: Precio bajo retail Lider; pedir certificado FDA/LFGB; confirmar ML con /ml"
     }
    ],
    "legal": {
@@ -3989,6 +4215,40 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "estable",
+     "temporada": "todo el año, alza dic-feb",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 4,
+     "carril_recomendado": "ambos",
+     "resumen": "Lider $50.990 (1 L) y $35.990 (710 ml); nuestro $29.990 queda bajo retail."
+    },
+    "marketplaces": {
+     "puntaje": 3,
+     "resumen": "Sin lectura ML; Lider $35.990-50.990",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "resumen": "Fugas y olor (estimado)"
+    },
+    "materiales": {
+     "resumen": "Tritan BPA-free con certificado FDA/LFGB, tapa con sello; prueba de fuga"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.5,
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio bajo retail Lider; pedir certificado FDA/LFGB; confirmar ML con /ml",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -4004,7 +4264,7 @@
    "evidencia": "Real: packs parecidos $24.990-$29.990 en Falabella, Ripley y Lider. Voluminoso y estacional.",
    "url": "https://simple.ripley.cl/mochila-infantil-escolar-con-ruedas-set-de-3-piezas-mpm10003176350",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4016,6 +4276,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 3.75/10 → descartado: 3 puntajes clave ≤3; packs de retail más baratos; voluminoso"
     }
    ],
    "legal": {
@@ -4025,6 +4290,40 @@
     "marcas": {
      "veredicto": "en_riesgo"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "estable",
+     "temporada": "regreso a clases feb-mar 2027; China antes 5-ene",
+     "dato": "real"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 2,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Packs $24.990-29.990 en Falabella/Ripley/Lider; nuestro $32.990 sobre mercado; mercado de marcas, tarde."
+    },
+    "marketplaces": {
+     "puntaje": 3,
+     "resumen": "Sin lectura ML; packs $24.990-29.990",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 3,
+     "resumen": "Ruedas y cierres; 3 piezas; riesgo alto (estimado)"
+    },
+    "materiales": {
+     "resumen": "Poliéster 600D, ruedas de goma, manilla metálica, sin licencias; prueba de carga 6 kg"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.75,
+    "siguiente_estado": "descartado",
+    "motivo": "3 puntajes clave ≤3; packs de retail más baratos; voluminoso",
+    "recompra": "baja",
+    "dato": "estimado"
    }
   },
   {
@@ -4040,7 +4339,7 @@
    "evidencia": "Estimado: Lider vende sets de paletas sin red retráctil; sin precio.",
    "url": "https://www.lider.cl/ip/disciplinas/set-de-palas-de-ping-pong-fbsport-para-tenis-de-mesa-con-4-raquetas-y-8-pelotas/00694141809064",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4052,6 +4351,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 4.0/10 → descartado: Paris vende set a $4.990, Shein $2.290; plazo justo"
     }
    ],
    "legal": {
@@ -4061,7 +4365,305 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "temporada": "dic-feb y Navidad; China antes 1-dic (muy justo)",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 5,
+     "carril_recomendado": "ambos",
+     "resumen": "Paris set completo $4.990, Shein $2.290, Lider $42.990; nuestro $19.990 difícil de sostener."
+    },
+    "marketplaces": {
+     "puntaje": 3,
+     "resumen": "Sin lectura ML; Paris $4.990",
+     "dato": "estimado",
+     "nota": "sin lectura ML; /ml pendiente"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "resumen": "Abrazaderas y paletas (estimado)"
+    },
+    "materiales": {
+     "resumen": "Abrazaderas metálicas con goma, red tensa, paletas contrachapadas (estimado)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.0,
+    "siguiente_estado": "descartado",
+    "motivo": "Paris vende set a $4.990, Shein $2.290; plazo justo",
+    "recompra": "baja",
+    "dato": "estimado"
    }
+  },
+  {
+   "id": "P-063",
+   "nombre": "Dispensador de arroz y cereales con tapa dosificadora (10 kg)",
+   "descripcion": "Contenedor alto con tapa y botón que dosifica porciones.",
+   "problema": "",
+   "nicho": "cocina / orden",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-064",
+   "nombre": "Organizador giratorio 360° de especias y cocina (2 pisos)",
+   "descripcion": "Base giratoria de 2 niveles para frascos y aceites.",
+   "problema": "",
+   "nicho": "cocina / orden",
+   "publico": "",
+   "precio_estimado_clp": 17990,
+   "carril": "mercadolibre",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-065",
+   "nombre": "Set de 3 cajas de tela plegables con tapa y asas para closet",
+   "descripcion": "Cajas rígidas plegables con ventana transparente.",
+   "problema": "",
+   "nicho": "orden / hogar",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-066",
+   "nombre": "Estante extensible bajo lavaplatos o lavamanos (2 niveles)",
+   "descripcion": "Estante metálico de 2 pisos de ancho ajustable.",
+   "problema": "",
+   "nicho": "cocina / baño / orden",
+   "publico": "",
+   "precio_estimado_clp": 22990,
+   "carril": "ambos",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-067",
+   "nombre": "Organizador de refrigerador apilable (bandejas transparentes, set 6)",
+   "descripcion": "Bandejas transparentes con asa y divisores.",
+   "problema": "",
+   "nicho": "cocina / orden",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "anuncios",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-068",
+   "nombre": "Brazo flexible para celular o tablet para cama y escritorio (abrazadera)",
+   "descripcion": "Brazo largo flexible con pinza.",
+   "problema": "",
+   "nicho": "gadgets / hogar",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "ambos",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-069",
+   "nombre": "Cojín lumbar ergonómico de espuma viscoelástica para silla y auto",
+   "descripcion": "Respaldo lumbar con correa y funda lavable.",
+   "problema": "",
+   "nicho": "bienestar / oficina",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-070",
+   "nombre": "Tabla de cortar doble cara de acero inoxidable y trigo (con ranura de jugos)",
+   "descripcion": "Acero para carnes, trigo para verduras.",
+   "problema": "",
+   "nicho": "cocina",
+   "publico": "",
+   "precio_estimado_clp": 17990,
+   "carril": "ambos",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-071",
+   "nombre": "Set de 3 organizadores de cajón con divisores ajustables",
+   "descripcion": "Divisores expandibles para cajones.",
+   "problema": "",
+   "nicho": "orden",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-072",
+   "nombre": "Organizador colgante de puerta con 3 bolsillos (sin taladro)",
+   "descripcion": "Colgador que se engancha a la puerta.",
+   "problema": "",
+   "nicho": "orden / hogar",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-073",
+   "nombre": "Cubre grifo extensor giratorio 720° con filtro de salpicaduras",
+   "descripcion": "Extensión giratoria para la llave.",
+   "problema": "",
+   "nicho": "baño / gadgets",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "anuncios",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
+  },
+  {
+   "id": "P-074",
+   "nombre": "Set de 2 dispensadores de aceite y vinagre de vidrio antigoteo",
+   "descripcion": "Botellas de vidrio 500 ml con pico antigoteo.",
+   "problema": "",
+   "nicho": "cocina",
+   "publico": "",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "latinoamerica_dropi",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-28",
+   "historial": [
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cola",
+     "nota": "Cazador latinoamerica_dropi"
+    }
+   ]
   }
  ]
 }
