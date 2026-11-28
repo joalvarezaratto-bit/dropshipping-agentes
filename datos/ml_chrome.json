@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27",
+  "actualizado": "2026-11-28",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
@@ -2039,6 +2039,581 @@
       ],
       "dato": "real",
       "precio_mediana_con_ventas_clp": 9801
+    },
+    "P-075": {
+      "fecha": "2026-11-28",
+      "busqueda": "parrilla-portatil-plegable-maleta",
+      "url": "https://listado.mercadolibre.cl/parrilla-portatil-plegable-maleta",
+      "resultados": "156 resultados",
+      "precio_min_clp": 9518,
+      "precio_mediana_clp": 25990,
+      "precio_mediana_con_ventas_clp": 15990,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 2,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Una sola con ventas: +500 vendidos a $15.990 (tienda oficial). El resto, sin ventas visibles, entre $14.990 y $30.350. Nuestro $29.990 casi duplica el precio de lo que vende.",
+      "top10": [
+        {
+          "titulo": "Parrilla Parrillera Para Asado Plegable Portatil Negro",
+          "precio_clp": 15990,
+          "vendidos": "+500"
+        },
+        {
+          "titulo": "Parrilla Portatil A Carbon Plegable Tipo Maleta Camping",
+          "precio_clp": 14990,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Mini Parrilla A Carbón Portátil Plegable Maleta",
+          "precio_clp": 29990,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Parrilla Para Asado Plegable Portatil Negro Tipo Maleta",
+          "precio_clp": 30350,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Parrilla Eléctrica Y A Carbón Plegable Tipo Maleta",
+          "precio_clp": 25990,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-076": {
+      "fecha": "2026-11-28",
+      "busqueda": "set-matero-termo",
+      "url": "https://listado.mercadolibre.cl/set-matero-termo",
+      "resultados": "192 resultados",
+      "precio_min_clp": 13320,
+      "precio_mediana_clp": 26990,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 5,
+      "top10_internacional": 1,
+      "max_vendidos": "+50 vendidos",
+      "lectura": "Demanda no probada: lo más vendido tiene +50 (sets de $15.291 a $66.489, varios de tienda oficial como Lukout y Buffer). 8 de 10 llegan pronto. Nuestro $26.990 está en la mediana.",
+      "top10": [
+        {
+          "titulo": "Set Mate Termo Lukout Con Mochila Bombilla Acero",
+          "precio_clp": 66489,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Termo Mate Set 1 Litro Buffer Acero Inox Kit Matero",
+          "precio_clp": 26990,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Set De Mate Anymate Termo + Mate Con Bombilla + Yerbera",
+          "precio_clp": 15291,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Set Matero Termo 1 L Yerbero Bombilla",
+          "precio_clp": 46820,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-077": {
+      "fecha": "2026-11-28",
+      "busqueda": "hula-hoop-inteligente-contador",
+      "url": "https://listado.mercadolibre.cl/hula-hoop-inteligente-contador",
+      "resultados": "64 resultados",
+      "precio_min_clp": 9990,
+      "precio_mediana_clp": 58514,
+      "precio_mediana_con_ventas_clp": 9990,
+      "top10_llega_manana": 3,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 6,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Lo que vende es barato: +100 vendidos a $9.990 y +25 a $11.630. Seis de diez son internacionales caros ($39.990–94.508) sin ventas. Nuestro $24.990 es 2,5 veces lo que se vende.",
+      "top10": [
+        {
+          "titulo": "Aro Entrenador De Cintura Con Peso Intelig",
+          "precio_clp": 9990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Aro Hula Hoop Inteligente para Ejercicio",
+          "precio_clp": 11630,
+          "vendidos": "+25"
+        },
+        {
+          "titulo": "Aro Hula Hoop Inteligente Con Contador Dig",
+          "precio_clp": 39990,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Aro Hula Hoop Fitness Inteligente Masaje",
+          "precio_clp": 12890,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-078": {
+      "fecha": "2026-11-28",
+      "busqueda": "cables-pasacorriente-600a",
+      "url": "https://listado.mercadolibre.cl/cables-pasacorriente-600a",
+      "resultados": "133 resultados",
+      "precio_min_clp": 5990,
+      "precio_mediana_clp": 19215,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 4,
+      "max_vendidos": "+25 vendidos",
+      "lectura": "Demanda no probada: lo más vendido tiene +25 (cable 600A a $5.990). Precios de $5.990 a $37.490 (Iris, Total, Bulltex). Nuestro $19.990 está en la mediana.",
+      "top10": [
+        {
+          "titulo": "Cables Pasacorriente 3,5m 25mm² 600a - Iris",
+          "precio_clp": 37490,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Bulltex Safe-3500 Cables Pasacorriente",
+          "precio_clp": 26199,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Cable Puente Batería 600 Amp Auto Emergencia",
+          "precio_clp": 5990,
+          "vendidos": "+25"
+        },
+        {
+          "titulo": "Cable Para Bateria 600a 3mt Total",
+          "precio_clp": 18180,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-079": {
+      "fecha": "2026-11-28",
+      "busqueda": "barra-dominadas-puerta",
+      "url": "https://listado.mercadolibre.cl/barra-dominadas-puerta",
+      "resultados": "474 resultados",
+      "precio_min_clp": 6490,
+      "precio_mediana_clp": 12990,
+      "precio_mediana_con_ventas_clp": 12990,
+      "top10_llega_manana": 7,
+      "top10_oficial_o_lider": 7,
+      "top10_internacional": 1,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda muy probada (dos con +1000 vendidos a $6.490 y $12.881; varias +100 entre $8.590 y $24.990), casi todas tienda oficial y con llegada rápida. Nuestro $24.990 es casi el doble de lo que se vende: guerra de precios.",
+      "top10": [
+        {
+          "titulo": "Barra De Dominadas Ajustable Para Puerta",
+          "precio_clp": 18217,
+          "vendidos": "+500"
+        },
+        {
+          "titulo": "Barra Ejercicios Puerta Ajustable Clcomputer",
+          "precio_clp": 12881,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Barra De Puerta Ajustable 80-100cm",
+          "precio_clp": 6490,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Barra Ejercicios De Dominadas Ajustable",
+          "precio_clp": 12990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Barra Ejercicios Ajustable Puerta Dominada",
+          "precio_clp": 8729,
+          "vendidos": "+100"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-080": {
+      "fecha": "2026-11-28",
+      "busqueda": "set-yoga-colchoneta-bloques",
+      "url": "https://listado.mercadolibre.cl/set-yoga-colchoneta-bloques",
+      "resultados": "301 resultados",
+      "precio_min_clp": 5890,
+      "precio_mediana_clp": 28120,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 7,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 1,
+      "max_vendidos": "+25 vendidos",
+      "lectura": "Sets mat+bloques+correa (Radost) a $28.120–40.990 sin ventas visibles; lo más vendido es una colchoneta suelta a $5.890 (+25). Demanda del set no probada. Nuestro $24.990 queda bajo la mediana.",
+      "top10": [
+        {
+          "titulo": "Set De Yoga Radost Mat 2 Bloques Y Correa",
+          "precio_clp": 28120,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Kit Mat De Yoga 10 Mm + Pack 2 Bloques",
+          "precio_clp": 18990,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Colchoneta De Yoga 3mm",
+          "precio_clp": 5890,
+          "vendidos": "+25"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-081": {
+      "fecha": "2026-11-28",
+      "busqueda": "tabla-equilibrio-madera",
+      "url": "https://listado.mercadolibre.cl/tabla-equilibrio-madera",
+      "resultados": "409 resultados",
+      "precio_min_clp": 18000,
+      "precio_mediana_clp": 34990,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 1,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 0,
+      "max_vendidos": "+50 vendidos",
+      "lectura": "Demanda baja: lo máximo es +50 vendidos (Ludique a $18.990 y una balance board a $34.990). Búsqueda mezclada con tablas de picar. Nuestro $29.990 cabe en el rango.",
+      "top10": [
+        {
+          "titulo": "Ludique Tabla De Equilibrio, Balance Board",
+          "precio_clp": 18990,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Balance Board Tabla Equilibrio Madera Fitness",
+          "precio_clp": 34990,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Tabla Equilibrio Balance Board Madera Con",
+          "precio_clp": 40499,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-082": {
+      "fecha": "2026-11-28",
+      "busqueda": "soporte-pared-bicicleta",
+      "url": "https://listado.mercadolibre.cl/soporte-pared-bicicleta",
+      "resultados": "4.681 resultados",
+      "precio_min_clp": 1372,
+      "precio_mediana_clp": 8990,
+      "precio_mediana_con_ventas_clp": 6440,
+      "top10_llega_manana": 10,
+      "top10_oficial_o_lider": 7,
+      "top10_internacional": 0,
+      "max_vendidos": "+10mil vendidos",
+      "lectura": "Demanda enorme pero precio muy bajo: +10mil vendidos a $2.754 y varios +1000 entre $5.990 y $9.990, todos con llegada rápida y muchas tiendas oficiales. Nuestro $17.990 es casi 3 veces lo que se vende.",
+      "top10": [
+        {
+          "titulo": "Soporte de Pared Vertical para Bicicleta",
+          "precio_clp": 2754,
+          "vendidos": "+10mil"
+        },
+        {
+          "titulo": "Pack 3 Porta Bicicleta Pared Gancho",
+          "precio_clp": 8790,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "X2 Soporte Porta Bicicleta Para Muralla",
+          "precio_clp": 6440,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Soporte de Pared para Bicicleta Vida Buena",
+          "precio_clp": 9990,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Porta Bicicletas de Pared Vertical para 1",
+          "precio_clp": 11339,
+          "vendidos": "+500"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-083": {
+      "fecha": "2026-11-28",
+      "busqueda": "mochila-picnic-4-personas",
+      "url": "https://listado.mercadolibre.cl/mochila-picnic-4-personas",
+      "resultados": "60 resultados",
+      "precio_min_clp": 44609,
+      "precio_mediana_clp": 121057,
+      "precio_mediana_con_ventas_clp": 44609,
+      "top10_llega_manana": 2,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 6,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Poca competencia local: una con +100 vendidos a $44.609 (tienda oficial, llega pronto) y otras a $45.990–48.500; seis internacionales a $111.757–146.967. Nuestro $32.990 queda BAJO el mercado: hay espacio de precio si el costo lo permite.",
+      "top10": [
+        {
+          "titulo": "Mochila Picnic 30 Utensilios Para 4 Personas",
+          "precio_clp": 44609,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Mochila Picnic + 30 Utensilios Para 4 Pers",
+          "precio_clp": 45990,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Mochila Picnic Para 4 Personas Con Portabotella",
+          "precio_clp": 48500,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Mochila De Picnic Para 4 Personas Con Aislante",
+          "precio_clp": 121057,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-084": {
+      "fecha": "2026-11-28",
+      "busqueda": "ahumador-cocteles",
+      "url": "https://listado.mercadolibre.cl/ahumador-cocteles",
+      "resultados": "293 resultados",
+      "precio_min_clp": 8090,
+      "precio_mediana_clp": 35630,
+      "precio_mediana_con_ventas_clp": 18915,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 1,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: cuatro con +100 vendidos entre $8.305 y $27.379 (mediana $18.915); 5 de 10 llegan pronto. Nuestro $24.990 queda 1,32 veces sobre lo que vende: justo en el límite.",
+      "top10": [
+        {
+          "titulo": "Set Ahumador De Cócteles Y Whisky Kit Completo",
+          "precio_clp": 18915,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Kit Ahumador De Cócteles Y Whisky Zeal",
+          "precio_clp": 27379,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Kit Ahumador De Cócteles Con Infusor",
+          "precio_clp": 13640,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Ahumador De Cocteles Infusiones",
+          "precio_clp": 8305,
+          "vendidos": "+100"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-085": {
+      "fecha": "2026-11-28",
+      "busqueda": "set-cuchillos-soporte-madera",
+      "url": "https://listado.mercadolibre.cl/set-cuchillos-soporte-madera",
+      "resultados": "629 resultados",
+      "precio_min_clp": 4597,
+      "precio_mediana_clp": 33940,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 3,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Búsqueda mezclada: salen sobre todo soportes sueltos ($4.597–45.878) y sets de marca caros (Wüsthof, Chicago Cutlery). Lo único con +1000 vendidos es un set de 12 cuchillos de asado a $6.014 (otro producto). Falta otra búsqueda para el set con taco.",
+      "top10": [
+        {
+          "titulo": "Stand Para Cuchillos De Madera Koyam",
+          "precio_clp": 33940,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Soporte De Madera Para Cuchillos",
+          "precio_clp": 4597,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Set de 12 Cuchillos para Asado",
+          "precio_clp": 6014,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Juego Cuchillos Profesional 7 Piezas Bloque",
+          "precio_clp": 59000,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-086": {
+      "fecha": "2026-11-28",
+      "busqueda": "mochila-capsula-gato",
+      "url": "https://listado.mercadolibre.cl/mochila-capsula-gato",
+      "resultados": "188 resultados",
+      "precio_min_clp": 9990,
+      "precio_mediana_clp": 18915,
+      "precio_mediana_con_ventas_clp": 16990,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 1,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Las cápsulas transparentes se venden a $17.500–20.900 con poca venta (máx. +25); lo de +100 es una mochila de malla a $16.990. Nadie llega pronto. Nuestro $29.990 es 1,5–1,8 veces el mercado.",
+      "top10": [
+        {
+          "titulo": "Mochila Capsula Transparente Para Gatos",
+          "precio_clp": 18915,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Mochila Capsula Transparente Para Gatos",
+          "precio_clp": 19500,
+          "vendidos": "+25"
+        },
+        {
+          "titulo": "Mochila Bolso Transportes Malla Mascotas",
+          "precio_clp": 16990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Mochila de transporte para gatos con cápsula",
+          "precio_clp": 9990,
+          "vendidos": "+25"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-087": {
+      "fecha": "2026-11-28",
+      "busqueda": "tabla-planchar-mesa",
+      "url": "https://listado.mercadolibre.cl/tabla-planchar-mesa",
+      "resultados": "2.783 resultados",
+      "precio_min_clp": 9980,
+      "precio_mediana_clp": 15990,
+      "precio_mediana_con_ventas_clp": 15990,
+      "top10_llega_manana": 10,
+      "top10_oficial_o_lider": 4,
+      "top10_internacional": 0,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Demanda probada: tablas de mesa con +100 vendidos a $12.990 y $13.990, y +50 a $10.542; todas llegan pronto (stock en Chile). Ojo: el +100 a $15.990 es una funda, no tabla. Nuestro $17.990 queda sobre lo que vende la tabla de mesa.",
+      "top10": [
+        {
+          "titulo": "Tabla Mesa De Planchar De Mesa Plegable",
+          "precio_clp": 12990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Tabla De Planchar Mesa Con Colgador 76x30",
+          "precio_clp": 13990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Tabla De Planchar Mesa Plegable 73x32 Cm",
+          "precio_clp": 10542,
+          "vendidos": "+50"
+        },
+        {
+          "titulo": "Tabla De Planchar Premium Ekol",
+          "precio_clp": 49990,
+          "vendidos": "+500"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-088": {
+      "fecha": "2026-11-28",
+      "busqueda": "pelota-pilates-65-cm",
+      "url": "https://listado.mercadolibre.cl/pelota-pilates-65-cm",
+      "resultados": "588 resultados",
+      "precio_min_clp": 5090,
+      "precio_mediana_clp": 8744,
+      "precio_mediana_con_ventas_clp": 8990,
+      "top10_llega_manana": 3,
+      "top10_oficial_o_lider": 3,
+      "top10_internacional": 1,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda enorme a precio bajo: varias con +1000 vendidos entre $5.090 y $13.900 (con inflador). Nuestro $19.990 es más del doble: guerra de precios.",
+      "top10": [
+        {
+          "titulo": "Pelota Balon Pilates 65cm Fitball + Inflador",
+          "precio_clp": 8990,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Pelota Balon Pilates 65cm Fitball + Inflador",
+          "precio_clp": 5090,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Pelota Balon 65 Cm Pilates Yoga + Inflador",
+          "precio_clp": 5190,
+          "vendidos": "+1000"
+        },
+        {
+          "titulo": "Pelota Balon Pilates 65cm Fitball + Inflador",
+          "precio_clp": 13900,
+          "vendidos": "+1000"
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+    },
+    "P-089": {
+      "fecha": "2026-11-28",
+      "busqueda": "mochila-hidratacion-2-litros",
+      "url": "https://listado.mercadolibre.cl/mochila-hidratacion-2-litros",
+      "resultados": "298 resultados",
+      "precio_min_clp": 6490,
+      "precio_mediana_clp": 18169,
+      "precio_mediana_con_ventas_clp": 18990,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 0,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada media: +100 vendidos a $14.990 y $18.990 (genéricas outdoor); marcas (Camelbak, Dakine) a $57.707–67.890. Nuestro $19.990 calza con lo que se vende.",
+      "top10": [
+        {
+          "titulo": "Mochila De Hidratación Ciclismo Outdoor +",
+          "precio_clp": 18990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Mochila Hidratacion Outdoor Trekking Running",
+          "precio_clp": 14990,
+          "vendidos": "+100"
+        },
+        {
+          "titulo": "Mochila Hidratacion Trekking Ciclismo Running",
+          "precio_clp": 18169,
+          "vendidos": ""
+        },
+        {
+          "titulo": "Mochila Camelbak Hidratacion Lobo 9 2 Litros",
+          "precio_clp": 57707,
+          "vendidos": ""
+        }
+      ],
+      "dato": "real",
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
     }
   }
 }
