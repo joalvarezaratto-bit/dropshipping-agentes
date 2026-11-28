@@ -26,6 +26,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `cambios_sugeridos.json` | Mejoras propuestas por el Escritor de SOPs |
 | `mentores.json` | Lista del consejo de mentores (bots de tutores reales) |
 | `ml_chrome.json` | Lecturas reales de MercadoLibre Chile hechas con `/ml` desde el Chrome del dueño (única excepción: lo escribe una tarea programada en su Mac, no el Director) |
+| `ali_chrome.json` | Precios públicos de AliExpress (con envío a Chile) leídos desde el Chrome del dueño; costo mínimo y máximo con IVA |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
 
