@@ -59,6 +59,7 @@ Para productos en `proveedores`. **Retoma donde quedó:** si el producto ya tien
 
 ## 5. Finanzas (productos en `finanzas`)
 En orden (cada uno usa lo del anterior): `calculadora-de-costo-puesto` (tope 3) → `analista-de-margen` (tope 3; pásale los precios mínimo y típico de marketplaces) → `fijador-de-precios` (tope 3). Guarda en `costo_puesto`, `margen`, `precio`. Estado `juez`.
+**Sin atajos:** el Director nunca reemplaza al Analista de margen ni al Fijador de precios con una cuenta propia. Si no alcanzan a correr en el turno, el producto se queda en `finanzas` para el próximo. El Fijador debe usar el precio de mercado real (`precio_mediana_con_ventas_clp` de `ml_chrome.json` si existe) y no el `precio_estimado_clp` del Cazador.
 
 ## 6. Juez (solo en el turno de las `turno_juez_utc` UTC = 20:00 Chile)
 Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últimas 24 h según `registro.json`):
