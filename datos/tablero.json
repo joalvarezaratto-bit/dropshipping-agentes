@@ -719,7 +719,7 @@
      "url": "https://www.sodimac.cl/sodimac-cl/vendedor/ODIS%20Chile",
      "notas": "Vendedor real de cerrojos; sin precio mayorista; pedir acero (no zinc), grosor por escrito.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Cerradura de hotel portátil (vendedor externo Sodimac)",
@@ -727,15 +727,15 @@
      "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
      "notas": "Minorista/competidor; referencia de precio; ficha dice solo 'metal'.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Modelos SUS304 portátiles en Walmart/eBay (referencia)",
      "tipo": "china",
      "url": "https://www.walmart.com/ip/Bobasndm-1PC-Portable-Door-Lock-Upgraded-Heavy-Duty-Adjustable-Travel-Security-Locks-Devices-Home-Hotel-Dorm-Additional-Safety/3622630265",
-     "notas": "USD 5-6 retail EEUU, no es proveedor; sirve para saber qué buscar.",
+     "notas": "USD 5-6 retail EEUU, no es proveedor; sirve para saber qué buscar. | No es proveedor, solo referencia.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "no_confiable"
     },
     {
      "nombre": "CJ Dropshipping",
@@ -743,9 +743,10 @@
      "url": "https://cjdropshipping.com",
      "notas": "Sin listado; buscar 'portable door lock stainless steel'.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
-   ]
+   ],
+   "verificacion_resumen": "Ninguno confiable: ODIS vende cerrojos de embutir (no el portátil); Sodimac externo sin identificar (unidad ~$7.190); CJ sin datos de envío a Chile."
   },
   {
    "id": "P-029",
