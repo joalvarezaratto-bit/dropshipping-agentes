@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-28T13:31:10Z",
+ "actualizado": "2026-11-28T15:35:00Z",
  "informe": {
-  "titulo": "Costos de Dropi: hamaca doble queda en HOLD; zapatera y chaleco en KILL; 15 ideas nuevas entran",
-  "resumen": "Con los precios reales de Dropi pasaron por todo el equipo la hamaca, la zapatera y el chaleco. La hamaca (de algodón, no la de nylon) queda en HOLD hasta el 3-dic: hay demanda, pero a precio de mercado casi no deja margen y solo sirve con anuncios y un pack. La zapatera y el chaleco quedan en KILL: el mercado ya los vende más barato que nuestro costo, y el propio proveedor del chaleco lo vende en Falabella. Además el Cazador trajo 15 ideas nuevas que pasaron Legal y esperan análisis.",
+  "titulo": "8 ideas analizadas: la mochila de picnic (P-083) lidera; 5 caen por precio o saturación",
+  "resumen": "Se analizaron 8 ideas con los datos reales de MercadoLibre. Avanzan a proveedores la mochila de picnic con vajilla, el ahumador de cócteles y el set de yoga. Caen el set matero, el hula hoop, los cables de batería, los cuchillos y la tabla de planchar, por guerra de precios o saturación. Además 5 ideas ya habían caído antes por precio de ML y 4 productos con proveedores sin precio pasan a finanzas. Ningún TEST: no hay costo real confirmado.",
   "destacados": [
-   "P-044 hamaca: proveedor $4.900 (real, precio de rebajas), costo puesto estimado $11.889; a $23.990 el margen estimado es 41,9%, pero las de algodón en ML valen $11.999-$14.734.",
-   "P-038 zapatera: proveedor $7.990 contra un líder a $14.097 con +10 mil vendidos: pierde plata.",
-   "P-041 chaleco geólogo: Metalfer lo vende a $10.990-$13.567 en Falabella; nuestro costo puesto es $14.429.",
-   "15 candidatos nuevos (P-075 a P-089); ninguno fue descartado por Legal; 4 en riesgo por patentes (aro con contador, barra de puerta, ahumador, mochila burbuja)."
+   "P-083 mochila de picnic: ML vende a $44.609 (+100 vendidos), solo 2 de 10 llegan mañana; nuestro precio $32.990 queda bajo. Pedir a China antes del 10-dic (verano).",
+   "P-084 ahumador: 4 publicaciones con +100 vendidos en ML y sin tiendas oficiales; wow de video 9/10; ojo patente Smoking Gun.",
+   "P-077 hula hoop cae: ML vende a $9.990 y estimábamos $24.990.",
+   "Descartados por precio en ML antes del análisis: P-075, P-079, P-082, P-088, P-089."
   ],
   "riesgos": [
-   "Ningún producto tiene envío ni IVA de Dropi confirmados: sin eso no hay TEST.",
-   "Los 15 candidatos nuevos no tienen lectura de MercadoLibre (esperan /ml en el Mac).",
-   "Falabella, Easy, Lider y Paris no se pueden abrir desde los agentes: precios por extractos del buscador."
+   "Ningún proveedor publica precio mayorista: P-063, P-066, P-068, P-070 pasan a finanzas con costo estimado y no podrán ser TEST.",
+   "Meta Ad Library y TikTok no se leen por búsqueda: los datos de anuncios son estimados.",
+   "P-083, P-084 y P-080 aún no tienen proveedor; el dueño puede acelerar con /dropi y /ali."
   ]
  },
  "decisiones_pendientes": [
@@ -115,6 +115,23 @@
    "por_que": "Es el único producto con demanda real y proveedor con stock en Chile, pero el costo es estimado. Si el 10-dic no hay envío real ni ensayo de carga, pasa a KILL.",
    "productos": [
     "P-044"
+   ]
+  },
+  {
+   "id": "D-006",
+   "fecha": "2026-11-28",
+   "tema": "Leer Dropi y AliExpress para 7 productos",
+   "pregunta": "¿Puedes correr /dropi y /ali para P-080, P-083, P-084 (nuevos) y P-063, P-066, P-068, P-070? Sin esos precios no hay costo real.",
+   "opciones": [
+    "Sí, hoy",
+    "Solo P-083 y P-084",
+    "No por ahora"
+   ],
+   "recomendacion": "Solo P-083 y P-084",
+   "por_que": "P-083 es de verano y hay que pedir a China antes del 10-dic; P-084 tiene demanda probada en ML.",
+   "productos": [
+    "P-083",
+    "P-084"
    ]
   }
  ],

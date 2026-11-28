@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-28T15:36:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -4849,7 +4849,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4866,6 +4866,11 @@
      "fecha": "2026-11-28",
      "etapa": "analisis+ficha",
      "nota": "Hueco de tamaño 10 kg en retail; revisar INAPI, PP código 5 y probar sello con 10 kg. -> proveedores"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
     }
    ],
    "legal": {
@@ -5086,7 +5091,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5103,6 +5108,11 @@
      "fecha": "2026-11-28",
      "etapa": "analisis+ficha",
      "nota": "Mejor del lote: $22.990 bajo los 2 niveles de retail ($42.475-$69.990); poner medidas y probar oxidación. -> proveedores"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
     }
    ],
    "legal": {
@@ -5256,7 +5266,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5273,6 +5283,11 @@
      "fecha": "2026-11-28",
      "etapa": "analisis+ficha",
      "nota": "Pasa por poco; buen video pero precio igual al retail básico ($14.990); solo si el costo deja margen. -> proveedores"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
     }
    ],
    "legal": {
@@ -5420,7 +5435,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5437,6 +5452,11 @@
      "fecha": "2026-11-28",
      "etapa": "analisis+ficha",
      "nota": "Doble cara con trigo casi no está en retail grande; exigir certificado acero 304 y aglutinante. -> proveedores"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
     }
    ],
    "legal": {
@@ -5707,7 +5727,7 @@
    "evidencia": "Paris $22.990, Falabella 1,3 L $17.990",
    "url": "https://www.paris.cl/set-outdoor-termo-mate-premium-acero-inoxidable-MKCM8ER6AJ.html",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5724,6 +5744,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Demanda no probada en ML (máx +50), marcas instaladas en retail, sin ventaja."
     }
    ],
    "legal": {
@@ -5764,7 +5789,13 @@
      "resumen": "Interior acero 304, doble pared al vacío; exigir grado del acero y prueba de temperatura 12 h.",
      "dato": "estimado"
     }
-   }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.9,
+    "siguiente_estado": "descartado",
+    "motivo": "Demanda no probada en ML (máx +50), marcas instaladas en retail, sin ventaja."
+   },
+   "motivo_descarte": "Demanda no probada en ML (máx +50), marcas instaladas en retail, sin ventaja."
   },
   {
    "id": "P-077",
@@ -5779,7 +5810,7 @@
    "evidencia": "Falabella aros con contador $21.990-$37.990",
    "url": "https://www.falabella.com/falabella-cl/shop/hula-hoop",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5801,6 +5832,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Guerra de precios: ML vende a $9.990 y estimábamos $24.990; riesgo de patente."
     }
    ],
    "legal": {
@@ -5841,7 +5877,13 @@
      "resumen": "PP/ABS con espuma NBR/EVA, uniones firmes; probar contador; muestra sin logos.",
      "dato": "estimado"
     }
-   }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.6,
+    "siguiente_estado": "descartado",
+    "motivo": "Guerra de precios: ML vende a $9.990 y estimábamos $24.990; riesgo de patente."
+   },
+   "motivo_descarte": "Guerra de precios: ML vende a $9.990 y estimábamos $24.990; riesgo de patente."
   },
   {
    "id": "P-078",
@@ -5856,7 +5898,7 @@
    "evidencia": "Existe en Easy.cl; precio no leído (estimado)",
    "url": "https://www.easy.cl/cable-puente-600a-35-m-1237916/p",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5873,6 +5915,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: 2 puntajes ≤3 (marketplaces, devolución); Easy lo vende a $11.990; riesgo cable CCA."
     }
    ],
    "legal": {
@@ -5913,7 +5960,13 @@
      "resumen": "Exigir cobre 100% y calibre AWG; CCA es la señal de mala calidad; revisar SEC.",
      "dato": "estimado"
     }
-   }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.75,
+    "siguiente_estado": "descartado",
+    "motivo": "2 puntajes ≤3 (marketplaces, devolución); Easy lo vende a $11.990; riesgo cable CCA."
+   },
+   "motivo_descarte": "2 puntajes ≤3 (marketplaces, devolución); Easy lo vende a $11.990; riesgo cable CCA."
   },
   {
    "id": "P-079",
@@ -5973,7 +6026,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5990,6 +6043,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Legal limpio, demanda estacional; falta ver si el costo deja margen a $24.990 (retail $13-20 mil)."
     }
    ],
    "legal": {
@@ -6030,6 +6088,11 @@
      "resumen": "Colchoneta NBR/TPE sin ftalatos (OEKO-TEX); bloques EVA densos.",
      "dato": "estimado"
     }
+   },
+   "ficha": {
+    "puntaje_promedio": 5.1,
+    "siguiente_estado": "proveedores",
+    "motivo": "Legal limpio, demanda estacional; falta ver si el costo deja margen a $24.990 (retail $13-20 mil)."
    }
   },
   {
@@ -6129,7 +6192,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6146,6 +6209,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Mejor del lote: ML +100 vendidos a $44.609, poca competencia; pedir a China antes del 10-dic; exigir certificado alimentos."
     }
    ],
    "legal": {
@@ -6186,6 +6254,11 @@
      "resumen": "Poliéster 600D con forro térmico, cubiertos inox 304, vajilla PP libre de BPA; certificado LFGB/FDA.",
      "dato": "estimado"
     }
+   },
+   "ficha": {
+    "puntaje_promedio": 6.3,
+    "siguiente_estado": "proveedores",
+    "motivo": "Mejor del lote: ML +100 vendidos a $44.609, poca competencia; pedir a China antes del 10-dic; exigir certificado alimentos."
    }
   },
   {
@@ -6201,7 +6274,7 @@
    "evidencia": "Estimado; funciona a pilas (revisar Legal) | ML (real, 28-nov): se vende a $18915",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6223,6 +6296,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Wow de video 9 y demanda probada; sin marca/logo, muestra obligatoria, revisar patente Smoking Gun."
     }
    ],
    "legal": {
@@ -6263,6 +6341,11 @@
      "resumen": "Cuerpo de metal, manguera de silicona, chips naturales; riesgo de quemaduras; certificado alimentos.",
      "dato": "estimado"
     }
+   },
+   "ficha": {
+    "puntaje_promedio": 5.0,
+    "siguiente_estado": "proveedores",
+    "motivo": "Wow de video 9 y demanda probada; sin marca/logo, muestra obligatoria, revisar patente Smoking Gun."
    }
   },
   {
@@ -6278,7 +6361,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6295,6 +6378,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: 2 puntajes ≤3 (competencia, marketplaces); categoría saturada."
     }
    ],
    "legal": {
@@ -6335,7 +6423,13 @@
      "resumen": "Acero 3Cr13/440A con grado y HRC declarados; probar óxido con agua con sal 24 h.",
      "dato": "estimado"
     }
-   }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.4,
+    "siguiente_estado": "descartado",
+    "motivo": "2 puntajes ≤3 (competencia, marketplaces); categoría saturada."
+   },
+   "motivo_descarte": "2 puntajes ≤3 (competencia, marketplaces); categoría saturada."
   },
   {
    "id": "P-086",
@@ -6394,7 +6488,7 @@
    "evidencia": "ML ~ $17.900 en cuotas (no confirmado)",
    "url": "https://www.mercadolibre.cl/tienda/tivasa",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6411,6 +6505,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Pasaron los 5 analistas (turno 15Z)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Guerra de precios ($12.990-$13.990, todos con envío rápido) y margen mínimo."
     }
    ],
    "legal": {
@@ -6451,7 +6550,13 @@
      "resumen": "Patas de acero firmes, funda termorresistente; probar estabilidad y calor.",
      "dato": "estimado"
     }
-   }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.4,
+    "siguiente_estado": "descartado",
+    "motivo": "Guerra de precios ($12.990-$13.990, todos con envío rápido) y margen mínimo."
+   },
+   "motivo_descarte": "Guerra de precios ($12.990-$13.990, todos con envío rápido) y margen mínimo."
   },
   {
    "id": "P-088",

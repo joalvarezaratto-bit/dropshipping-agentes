@@ -1,6 +1,163 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T15:03:38Z",
+   "fin": "2026-11-28T15:36:00Z",
+   "acciones": [
+    "Filtro precio ML: descartados P-075, P-079, P-082, P-088, P-089; P-077 pasa a carril anuncios",
+    "Analistas sobre P-076, P-077, P-078, P-080, P-083, P-084, P-085, P-087",
+    "Redactor: P-080, P-083, P-084 a proveedores; P-076, P-077, P-078, P-085, P-087 descartados",
+    "Proveedores hallados para P-063, P-066, P-068, P-070 (sin precio); pasan a finanzas como estimado",
+    "P-071..P-074 sin lectura de ML (la tomará /ml en el Mac); no hubo turno del Juez (no es hora)",
+    "Finanzas de P-055, P-058, P-060 y P-063..P-070 queda para el próximo turno por falta de costos reales"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-075",
+      "P-077",
+      "P-079",
+      "P-082",
+      "P-084",
+      "P-086",
+      "P-088",
+      "P-089"
+     ],
+     "resultado": "ok",
+     "nota": "5 descartados, 1 cambia a anuncios, 2 anotados"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "Sin series de Trends; puntajes estimados"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no legibles; anuncios sin dato"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "Usó lecturas reales de ml_chrome.json"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "Casi sin reseñas reales; puntajes estimados"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra listas"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-076",
+      "P-077",
+      "P-078",
+      "P-080",
+      "P-083",
+      "P-084",
+      "P-085",
+      "P-087"
+     ],
+     "resultado": "ok",
+     "nota": "3 avanzan, 5 descartados"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070"
+     ],
+     "resultado": "ok",
+     "nota": "Sin precios mayoristas; solo retail de competidores"
+    }
+   ],
+   "fallas": [
+    "Meta Ad Library y TikTok no se pueden leer por búsqueda web: anuncios estimados",
+    "Verificador, cotizador y negociador no corrieron: sin precios que cotizar; P-063/066/068/070 pasan a finanzas como estimado",
+    "Finanzas (costo puesto, margen, precio) de 7 productos quedó pendiente para el próximo turno"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 3,
+    "descartado": 39,
+    "juez": 2,
+    "finanzas": 7,
+    "filtrado": 6,
+    "proveedores": 3,
+    "cola": 0,
+    "TEST": 0
+   },
+   "resumen": "Se analizaron 8 ideas: 3 avanzan a proveedores (mochila de picnic, ahumador, set de yoga) y 5 caen por precio o saturación. Otros 5 productos cayeron antes por precio de MercadoLibre. 4 productos con proveedores sin precio pasan a finanzas como estimado. Ningún TEST."
+  },
+  {
    "inicio": "2026-11-28T13:21:08Z",
    "fin": "2026-11-28T13:31:10Z",
    "acciones": [
