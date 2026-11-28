@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T12:00:00Z",
+ "actualizado": "2026-11-28T03:50:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -1783,7 +1783,7 @@
    "evidencia": "Sin ventas verificadas. Precio estimado. Muchos vendedores; parecido a organizador de zapatos ya visto.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1851,6 +1851,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Verificador: 4 proveedores dudosos (sin capacidad ni reembolso por escrito). ML: líder a $14.097 con +10mil vendidos y stock en Chile."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Cotizador: todo falta_cotizar. Negociador redactó mensajes a Cleber Chile y CJ. Pasa a finanzas (costo estimado)."
     }
    ],
    "proveedores": [
@@ -1886,7 +1891,11 @@
      "precio": "no publicado",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio ni hay cotización del dueño; costo estimado → no puede dar TEST. Costo puesto objetivo ≤ $8.000 (estimado)."
+   }
   },
   {
    "id": "P-039",
@@ -2769,6 +2778,11 @@
      "fecha": "2026-11-28",
      "etapa": "fichas",
      "nota": "Ficha 6.0/10 → proveedores: Mejor video y bajo riesgo; solo sirve en pack o precio $9.990-11.990 si el costo es bajo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: 4 proveedores, sin precio de costo. Verificación y cotización próximo turno."
     }
    ],
    "legal": {
@@ -2806,7 +2820,41 @@
     "puntaje_promedio": 6.0,
     "motivo": "Mejor video y bajo riesgo; solo sirve en pack o precio $9.990-11.990 si el costo es bajo",
     "siguiente_estado": "proveedores"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Inversiones Haustier SpA (tienda ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/pagina/inversioneshaustierspa",
+     "notas": "Accesorios de silicona para mascotas; preguntar si tiene limpiapatas, precio por mayor y declaración FDA/LFGB.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Mercantil (directorio de importadoras de mascotas)",
+     "tipo": "local",
+     "url": "https://mercantil.com/mascotas/4754",
+     "notas": "Es un directorio, no un proveedor.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Chilat (importación desde China)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/al-por-mayor/importar-articulos-para-mascotas-desde-china",
+     "notas": "Intermediario sin precio visible; exigir FDA/LFGB y muestra.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Referencia eBay: Dog Paw Cleaner Cup",
+     "tipo": "china",
+     "url": "https://ebay.com/itm/305468378806",
+     "notas": "USD 13,62 retail (real, no mayorista); solo para saber qué modelo buscar en CJ/AliExpress.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-048",
@@ -3140,6 +3188,11 @@
      "fecha": "2026-11-28",
      "etapa": "fichas",
      "nota": "Ficha 5.2/10 → proveedores: Precio de mercado $19.270-33.990 cae en rango; pedir borosilicato y reposición por rotura"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: 5 proveedores, sin precio de costo. Verificación y cotización próximo turno."
     }
    ],
    "legal": {
@@ -3177,7 +3230,49 @@
     "puntaje_promedio": 5.2,
     "motivo": "Precio de mercado $19.270-33.990 cae en rango; pedir borosilicato y reposición por rotura",
     "siguiente_estado": "proveedores"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Café D'lara (vendedor Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/seller/CAF%C3%89%20D'LARA",
+     "notas": "Minorista de filtros Hario; preguntar precio por mayor.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Cabildo Café (tienda ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/pagina/cabildocafe",
+     "notas": "Tienda chilena de café; pedir precio por mayor y embalaje reforzado.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Global Sources: Hand Pour Over Coffee Set",
+     "tipo": "china",
+     "url": "https://www.globalsources.com/Auto-drip/cold-brew-coffee-maker-1236295367p.htm",
+     "notas": "USD 5,81-6,50 por caja (real) pero MOQ 2.000: solo referencia de costo.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Chilat (kits de café)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/h5/al-por-mayor/cafeteras",
+     "notas": "Sin precio visible; exigir acero 304 y embalaje reforzado.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "notas": "Sin listado del kit; buscar a mano 'pour over coffee set glass server stainless filter'.",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-051",

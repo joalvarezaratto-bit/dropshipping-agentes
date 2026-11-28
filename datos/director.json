@@ -1,19 +1,17 @@
 {
- "actualizado": "2026-11-28T12:00:00Z",
+ "actualizado": "2026-11-28T03:55:00Z",
  "informe": {
-  "titulo": "Turno especial con datos reales de ML y AliExpress: 0 TEST, 8 productos al KILL",
-  "resumen": "Con las lecturas reales de MercadoLibre descarté 4 productos por guerra de precios y pasé 8 por todo el equipo. Con los costos reales de AliExpress casi ninguno deja margen: el Juez mató P-001, P-028, P-035, P-036, P-041, P-044, P-049 y P-052. P-002 (collar relicario) sigue en HOLD hasta el 15-dic. Nada llegó a TEST porque ningún proveedor local publica precio mayorista y los mensajes siguen sin enviar.",
+  "titulo": "8 productos de temporada nuevos; limpiapatas y kit de café avanzan, sin precios de proveedor",
+  "resumen": "El Cazador trajo 8 ideas de verano y regreso a clases; el sofá inflable tipo Lamzac cayó por copiar un diseño protegido y los otros 7 esperan análisis. De los 3 que se analizaron, la jardinera vertical se descartó porque en ML se vende a $6.990 y los otros dos pasaron a buscar proveedores. La zapatera P-038 sigue sin costo real: todos los proveedores son dudosos y los mensajes están listos para enviar.",
   "destacados": [
-   "P-044 hamaca: demanda real (+500 a $13.579) pero costo real $11.305-31.197 vs venta $19.990; solo se reabre con cotización CJ ≤ $11.000 de una hamaca doble con kN.",
-   "P-052 bolso de bici: líder en ML a $4.690 (+1000 vendidos); solo se reabre si ONWHEELS (fabricante chileno) cotiza ≤ $7.200 puesto.",
-   "P-028 cerrojo: costo real $2.780-8.404 el pack, margen 7% prudente / 43% optimista; ML sin demanda probada (+50).",
-   "P-001 billetera pasó de HOLD a KILL: 9 de 10 en ML son tiendas oficiales."
+   "P-050 kit de café: ML vende un kit parecido a $19.270 (+50 vendidos), nuestro precio estimado $24.990; riesgo devolución medio 8-12%.",
+   "P-047 limpiapatas: video 8/10 pero en ML cuesta $3.500-5.975; solo sirve en pack o a $9.990-11.990.",
+   "P-038 zapatera: el líder en ML vende un set a $14.097 con +10 mil vendidos; hace falta costo puesto ≤ $8.000."
   ],
   "riesgos": [
-   "Ningún producto en TEST y ningún costo confirmado por el dueño.",
-   "Los precios de AliExpress pueden ser de oferta Black Friday (hasta el 3-dic): hay que confirmarlos con tu cuenta.",
-   "Quedan 15 días para la ventana de pedido de verano (5-dic) y no hay cotizaciones enviadas.",
-   "Cola baja: el Cazador no corrió este turno especial; correrá el próximo."
+   "Ningún producto en TEST y ningún costo confirmado.",
+   "Google Trends y Meta Ad Library no se pudieron consultar: demanda y anuncios son estimados.",
+   "Ventana de pedido de verano termina el 5-dic y no hay cotizaciones enviadas."
   ]
  },
  "decisiones_pendientes": [

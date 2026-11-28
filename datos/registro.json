@@ -1,6 +1,179 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T03:03:45Z",
+   "fin": "2026-11-28T03:55:00Z",
+   "acciones": [
+    "Cazador (temporada_chile): 8 candidatos P-055 a P-062",
+    "Legal: P-057 descartado (dupe Lamzac); 7 pasan a filtrado",
+    "Analistas P-046/047/050: P-046 descartado; P-047 y P-050 a proveedores",
+    "P-038: proveedores dudosos, sin precios, pasa a finanzas con costo estimado; mensajes redactados",
+    "Otras 8 fuentes de datos sin cambios; no es turno del Juez"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "filtro-precio-ml",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-055..P-062"
+     ],
+     "resultado": "ok",
+     "nota": "Fuente temporada_chile: 8 candidatos"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-055..P-062"
+     ],
+     "resultado": "ok",
+     "nota": "0 no_pasa, 4 en_riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-055..P-062"
+     ],
+     "resultado": "ok",
+     "nota": "P-057 no_pasa (dupe Lamzac)"
+    },
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Ya aplicado el turno anterior; sin cambios"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Google Trends: puntajes estimados"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no verificables; recomienda ML"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Usó lecturas reales de ML"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Sin reseñas de ML Chile; estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-046",
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "P-046 descartado; P-047 y P-050 a proveedores"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "9 proveedores, sin precios"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "4 proveedores dudosos"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "Todo falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "2 mensajes por enviar"
+    }
+   ],
+   "fallas": [
+    "Google Trends, Meta Ad Library y TikTok no accesibles para los agentes: demanda y anuncios quedaron como estimados",
+    "Resultado de P-055 a P-062 sin lectura de ML (esperan /ml en el Mac)"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 7,
+    "proveedores": 2,
+    "finanzas": 1,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 3,
+    "KILL": 28,
+    "descartado": 21
+   },
+   "resumen": "Entraron 8 productos de temporada y 1 cayó por copiar un diseño protegido. De los 3 analizados, la jardinera cayó por precio y limpiapatas y kit de café avanzan a proveedores. Ningún proveedor publica precio, así que nada llega a TEST."
+  },
+  {
    "inicio": "2026-11-28T01:36:16Z",
    "fin": "2026-11-28T12:00:00Z",
    "acciones": [
