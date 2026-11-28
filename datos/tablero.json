@@ -5708,6 +5708,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "Estimado supera 1,3x la mediana ML ($6757); se deja en anuncios"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -5718,6 +5723,31 @@
      "veredicto": "pasa"
     },
     "condicion": "Solo \"antisalpicaduras\": no decir filtra/purifica; certificado agua potable."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril_recomendado": "anuncios",
+     "resumen": "Lider vende uno a $37.990; ML mediana $6.757"
+    },
+    "marketplaces": {
+     "puntaje": 15,
+     "resumen": "Sin demanda probada; 7 de 10 importados $5.000-13.600"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "resumen": "Riesgo de precio más que de calidad; rosca incompatible"
+    },
+    "materiales": {
+     "resumen": "ABS/PP con junta de silicona; adaptadores M22/M24; solo \"antisalpicaduras\""
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7043,7 +7073,7 @@
    "nicho": "manualidades",
    "publico": "Mujeres 20-45, regalo",
    "precio_estimado_clp": 19990,
-   "carril": "anuncios",
+   "carril": "ambos",
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar) | ML 2026-11-28: mediana $10120 vs estimado $19990 (>1,3x), carril anuncios se mantiene.",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
@@ -7064,6 +7094,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "Estimado supera 1,3x la mediana ML ($10120); se deja en anuncios"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7075,6 +7110,31 @@
      "veredicto": "pasa",
      "nota": ""
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 6,
+     "puntaje_video": 8,
+     "carril_recomendado": "ambos",
+     "resumen": "Lider kit ganchillo $27.990; ML +100 vendidos mediana $10.120"
+    },
+    "marketplaces": {
+     "puntaje": 55,
+     "resumen": "Demanda moderada probada; $19.990 duplica el mercado; competir a $11.000-13.000"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 7,
+     "resumen": "Riesgo bajo; hilo y tutorial en español"
+    },
+    "materiales": {
+     "resumen": "Hilo acrílico/algodón, ojos con traba, Decreto 114 si es juguete"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7085,7 +7145,7 @@
    "nicho": "manualidades / regalos",
    "publico": "Adolescentes y adultos 14-50",
    "precio_estimado_clp": 29990,
-   "carril": "anuncios",
+   "carril": "ambos",
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
@@ -7101,6 +7161,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): sin marcas, 14+"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7112,6 +7177,31 @@
      "veredicto": "en_riesgo",
      "nota": "revisar cada modelo; vender genérico"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 6,
+     "puntaje_video": 9,
+     "carril_recomendado": "ambos",
+     "resumen": "Lider cajas de música DIY $30.070-31.990; Robotime en Falabella/Ripley"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "resumen": "Sin volumen claro; Robotime +50 vendidos a $19.980 en ML"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "resumen": "Piezas faltantes, mecanismo se traba; riesgo medio"
+    },
+    "materiales": {
+     "resumen": "Plywood corte láser, barniz sin formaldehído, EN 71"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7138,6 +7228,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (en_riesgo): etiquetado textil, sin licencias"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7149,6 +7244,31 @@
      "veredicto": "pasa",
      "nota": "sin licencias"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "estacional",
+     "dato": "real"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Paris pack 4 a $16.590; muy saturado"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "resumen": "+100 vendidos packs a $8.922-12.782; +9.999 resultados; ventana Navidad cierra (China ya no llega)"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "resumen": "Color/medida/tela fina"
+    },
+    "materiales": {
+     "resumen": "Poliéster, Oeko-Tex, cierre invisible"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7249,6 +7369,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (en_riesgo): ensayo de juguetes 2-6 años"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7260,6 +7385,31 @@
      "veredicto": "pasa",
      "nota": "no usar Aquadoodle"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 9,
+     "carril_recomendado": "anuncios",
+     "resumen": "Lider alfombra agua $5.590: estimado $15.990 inflado"
+    },
+    "marketplaces": {
+     "puntaje": 20,
+     "resumen": "Sin lectura ML (403); referencias $3.990-9.990"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 3,
+     "resumen": "Lápiz deja de funcionar a 3-4 usos (se repite)"
+    },
+    "materiales": {
+     "resumen": "EN 71, Decreto 114, lápiz no tóxico"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7286,6 +7436,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (en_riesgo): ensayo EN 71 y ficha de materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7297,6 +7452,31 @@
      "veredicto": "pasa",
      "nota": "no usar Kinetic Sand"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "real"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 9,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Falabella 1 kg $8.490-9.990; Kinetic Sand; tarde"
+    },
+    "marketplaces": {
+     "puntaje": 20,
+     "resumen": "Saturado; $17.990 sobre todo el mercado"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "resumen": "Se seca / cohesión"
+    },
+    "materiales": {
+     "resumen": "EN 71 + análisis de asbesto"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7323,6 +7503,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): certificado grado alimenticio"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7334,6 +7519,31 @@
      "veredicto": "pasa",
      "nota": "no copiar OXO"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 8,
+     "carril_recomendado": "anuncios",
+     "resumen": "Modelo exacto no está en retail grande; parecidos $8.490-36.000"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "resumen": "Sin lectura ML"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "resumen": "Aplasta fruta blanda"
+    },
+    "materiales": {
+     "resumen": "Acero 304, plástico apto alimentos"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -7360,6 +7570,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): rotulado químico, sin 'antibacterial'"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
     }
    ],
    "legal": {
@@ -7371,6 +7586,31 @@
      "veredicto": "pasa",
      "nota": "no usar Cyber Clean"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 9,
+     "carril_recomendado": "anuncios",
+     "resumen": "Sin equivalente en retail grande; limpiadores $25.000+"
+    },
+    "marketplaces": {
+     "puntaje": 25,
+     "resumen": "Sin lectura ML"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 7,
+     "resumen": "Se pega a manos, consumible; quejas leves"
+    },
+    "materiales": {
+     "resumen": "Gel que no derrita ni deje residuo; SDS"
+    },
+    "fecha": "2026-11-28"
    }
   },
   {
