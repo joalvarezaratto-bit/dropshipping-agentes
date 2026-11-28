@@ -17,24 +17,6 @@
  },
  "decisiones_pendientes": [
   {
-   "id": "D-001",
-   "fecha": "2026-11-28",
-   "tema": "Enviar cotizaciones a proveedores",
-   "pregunta": "¿Puedes enviar los mensajes a CJ (P-044 hamaca doble, P-028 cerrojo) y a ONWHEELS (P-052 bolso), y revisar Dropi? Están en 'Pendientes del dueño'.",
-   "opciones": [
-    "Sí, esta semana",
-    "Solo ONWHEELS (proveedor chileno)",
-    "No, seguimos con otros productos"
-   ],
-   "recomendacion": "Sí, esta semana",
-   "por_que": "Sin costo real confirmado el Juez no puede dar TEST. Los 3 productos solo se reabren con esas cotizaciones. P-035, P-036, P-041 y P-049 ya no necesitan mensaje.",
-   "productos": [
-    "P-044",
-    "P-028",
-    "P-052"
-   ]
-  },
-  {
    "id": "D-002",
    "fecha": "2026-11-27",
    "tema": "Collar relicario (HOLD)",
@@ -48,90 +30,6 @@
    "por_que": "Margen 41% estimado; ML tiene un importado igual a $8.870, así que el anuncio debe vender regalo/pack. Revisión del Juez el 15-dic.",
    "productos": [
     "P-002"
-   ]
-  },
-  {
-   "id": "D-004",
-   "fecha": "2026-11-28",
-   "tema": "Confirmar precios de AliExpress",
-   "pregunta": "Los costos de ali_chrome.json se leyeron sin sesión y pueden ser de oferta (hasta el 3-dic). ¿Puedes mirar los mismos links con tu cuenta después del 3-dic?",
-   "opciones": [
-    "Sí, después del 3-dic",
-    "No hace falta"
-   ],
-   "recomendacion": "Sí, después del 3-dic",
-   "por_que": "Si el precio de lista es el real, P-028 y P-052 quedan sin margen; si la oferta se mantiene, se podrían reabrir.",
-   "productos": [
-    "P-028",
-    "P-052",
-    "P-044"
-   ]
-  },
-  {
-   "id": "D-005",
-   "fecha": "2026-11-28",
-   "tema": "Enviar mensajes a proveedores de limpiapatas y kit de café",
-   "pregunta": "¿Puedes enviar los mensajes a Haustier SpA (P-047), Cabildo Café y Café D'lara (P-050)? Están en Pendientes del dueño.",
-   "opciones": [
-    "Sí, esta semana",
-    "Solo los proveedores chilenos",
-    "No"
-   ],
-   "recomendacion": "Solo los proveedores chilenos",
-   "por_que": "Sin costo real no hay TEST; los chilenos responden más rápido.",
-   "productos": [
-    "P-047",
-    "P-050"
-   ]
-  },
-  {
-   "id": "D-006",
-   "fecha": "2026-11-28",
-   "tema": "Mensajes para quitasol, manta y botella",
-   "pregunta": "¿Puedes enviar los 6 mensajes a Metinca, Punta Ranco, Chilat (quitasol), Global Latin Group, EKOL (manta) y BL Importaciones (botella)? Están en Pendientes del dueño.",
-   "opciones": [
-    "Sí, esta semana",
-    "Solo el quitasol (urgente por el 5-dic)",
-    "No por ahora"
-   ],
-   "recomendacion": "Solo el quitasol (urgente por el 5-dic)",
-   "por_que": "Sin costo real el Juez no puede dar TEST; el quitasol tiene fecha límite para llegar al verano.",
-   "productos": [
-    "P-055",
-    "P-058",
-    "P-060"
-   ]
-  },
-  {
-   "id": "D-007",
-   "fecha": "2026-11-28",
-   "tema": "Pedido de prueba en Dropi (hamaca P-044)",
-   "pregunta": "¿Puedes crear en Dropi (sin pagar) un pedido de prueba de la hamaca doble de Importadora Ping para ver el envío real a Santiago y regiones, si el precio $4.900 incluye IVA, y si sigue después de Black Friday?",
-   "opciones": [
-    "Sí, antes del 3-dic",
-    "No, descartar P-044"
-   ],
-   "recomendacion": "Sí, antes del 3-dic",
-   "por_que": "Es el único producto con demanda real y proveedor con stock en Chile, pero el costo es estimado. Si el 10-dic no hay envío real ni ensayo de carga, pasa a KILL.",
-   "productos": [
-    "P-044"
-   ]
-  },
-  {
-   "id": "D-006",
-   "fecha": "2026-11-28",
-   "tema": "Leer Dropi y AliExpress para 7 productos",
-   "pregunta": "¿Puedes correr /dropi y /ali para P-080, P-083, P-084 (nuevos) y P-063, P-066, P-068, P-070? Sin esos precios no hay costo real.",
-   "opciones": [
-    "Sí, hoy",
-    "Solo P-083 y P-084",
-    "No por ahora"
-   ],
-   "recomendacion": "Solo P-083 y P-084",
-   "por_que": "P-083 es de verano y hay que pedir a China antes del 10-dic; P-084 tiene demanda probada en ML.",
-   "productos": [
-    "P-083",
-    "P-084"
    ]
   }
  ],
@@ -153,6 +51,48 @@
    "fecha_decision": "2026-11-27",
    "aplicada": true,
    "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
+  },
+  {
+   "id": "D-001",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Enviar cotizaciones a proveedores",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-004",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Confirmar precios de AliExpress",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-005",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Enviar mensajes a proveedores de limpiapatas y kit de café",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-006",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Mensajes para quitasol, manta y botella",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-007",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Pedido de prueba en Dropi (hamaca P-044)",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-006",
+   "fecha": "2026-11-28",
+   "decision": "No es decisión del dueño: Leer Dropi y AliExpress para 7 productos",
+   "por": "dueño",
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
   }
  ],
  "indicaciones_dueno": [
@@ -171,6 +111,11 @@
    "una_vez": true,
    "texto": "Turno especial pedido por el dueño: costos reales de Dropi (datos/dropi_chrome.json, leídos con su sesión). Pasa por TODO el equipo, sin atajos, a P-044 hamaca doble (HOLD), P-038 zapatera (proveedores) y P-041 chaleco (reábrelo desde KILL solo para este análisis: el KILL fue con costo de China). Orden: verificador-de-proveedores (proveedores de Dropi) → cotizador-y-comparador (usa el precio de Dropi como costo real; envío de Dropi y IVA como estimados explícitos) → calculadora-de-costo-puesto → analista-de-margen → fijador-de-precios (precio de mercado de ml_chrome.json) → abogado-del-diablo → consejo de mentores → Juez, aunque no sean las 23 UTC. Respeta el campo 'parecido' de cada lectura: si el producto de Dropi es distinto al nuestro (hamaca de algodón en vez de nylon, chaleco de geólogo en vez de pesca), el Juez puede evaluar el producto de Dropi como variante nueva, dejándolo escrito. Un costo de envío estimado no da TEST: como mucho HOLD con lo que falta para confirmar. P-035 y P-049 no están en Dropi: no los toques. Al terminar marca esta indicación como vigente:false.",
    "cumplida": "2026-11-28"
+  },
+  {
+   "fecha": "2026-11-28",
+   "texto": "Yo solo decido si pongo plata al final del camino. No me pidan búsquedas, revisiones de precios ni enviar mensajes sueltos: eso lo hace el equipo (Comprador en el Mac). Si algo solo lo puedo hacer yo, va dentro de la decisión de plata.",
+   "vigente": true
   }
  ],
  "conversacion": []
