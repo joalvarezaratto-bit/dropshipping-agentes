@@ -3,17 +3,191 @@
   "fuente": "Catálogo de Dropi Chile (app.dropi.cl) leído desde el Chrome del dueño con SU sesión iniciada por él. Solo lectura: no se creó ningún pedido ni se pidió muestra.",
   "nota": "Precio proveedor = lo que Dropi cobra al dropshipper por unidad, con stock en bodega en Chile. NO incluye el envío al cliente: Dropi lo muestra solo al crear un pedido, y eso no se hizo. La página no dice si el precio incluye IVA. Algunos proveedores avisan que el precio es de liquidación o Black Friday. Antes de decidir: el dueño confirma el envío a su comuna con un pedido de prueba o preguntando al proveedor.",
   "lecturas": [
-    {"producto": "P-044", "nombre": "Hamaca Doble De Verano", "dropi_id": 93278, "url": "https://app.dropi.cl/dashboard/product-details/93278/hamaca-doble-de-verano", "proveedor": "Importadora Ping (verificado)", "bodega": "Lo Espejo", "stock": 1676, "precio_proveedor_clp": 4900, "precio_sugerido_clp": 14900, "detalle": "100% algodón, 1,8 kg, resiste 200 kg, colores rojo/azul. El proveedor dice que es precio de 'rebajas de verano' y Black Friday.", "parecido": "Parcial: es doble, pero de algodón y más pesada; no es la ultraliviana de nylon con correas y mosquetones."},
-    {"producto": "P-044", "nombre": "Hamaca Colgante Camping 75x195 Cm", "dropi_id": 32474, "url": "https://app.dropi.cl/dashboard/product-details/32474/hamaca-colgante-camping-75x195-cm", "proveedor": "N-Ofertas", "bodega": "La Granja", "stock": 94, "precio_proveedor_clp": 3500, "precio_sugerido_clp": 0, "detalle": "100% algodón, 75 x 195 cm, incluye bolso y cuerda.", "parecido": "Bajo: individual y de algodón."},
-    {"producto": "P-044", "nombre": "Hamaca Algodon Multicolor 2 Plazas 180x", "url": "https://app.dropi.cl/dashboard/search?search=hamaca&search_type=simple", "proveedor": "Importclick Chile", "stock": 300, "precio_proveedor_clp": 13990, "precio_sugerido_clp": 16990, "parecido": "Parcial: doble de algodón."},
-    {"producto": "P-044", "nota": "Buscado 'hamaca' y 'paracaidas': no hay hamaca de nylon/paracaídas en Dropi."},
-    {"producto": "P-035", "nota": "Buscado 'biombo', 'separador' y 'divisor': no hay biombo ni separador de ambientes en Dropi."},
-    {"producto": "P-038", "nombre": "Zapatera Apilable Individual De Plastico", "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple", "proveedor": "Tropi Market", "stock": 500, "precio_proveedor_clp": 3900, "precio_sugerido_clp": 7800, "detalle": "Precio por 1 cubo: 6 cubos = $23.400.", "parecido": "Alto"},
-    {"producto": "P-038", "nombre": "Zapatera Coleccionable Individual", "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple", "proveedor": "Tropi Market", "stock": 500, "precio_proveedor_clp": 1300, "precio_sugerido_clp": 2600, "detalle": "Precio por 1 caja: 6 cajas = $7.800. Confirmar tamaño y calidad (precio muy bajo).", "parecido": "Alto"},
-    {"producto": "P-038", "nombre": "Zapateras Modernas 6 niveles 2 En 1 Negro", "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple", "proveedor": "Comprafacil (verificado)", "stock": 522, "precio_proveedor_clp": 7990, "precio_sugerido_clp": 15990, "parecido": "Alto: 6 niveles apilables."},
-    {"producto": "P-038", "nombre": "Zapatera Plegable 6 Niveles Organizador", "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple", "proveedor": "Wowi (verificado)", "stock": 74, "precio_proveedor_clp": 15990, "parecido": "Medio"},
-    {"producto": "P-041", "nombre": "Chaleco Geologo Poplin (Azul M / Naranja L / Rojo)", "url": "https://app.dropi.cl/dashboard/search?search=chaleco&search_type=simple", "proveedor": "Metalfer SpA", "stock": 100, "precio_proveedor_clp": 6990, "precio_sugerido_clp": 14000, "detalle": "Chaleco multibolsillo de trabajo, por talla (cada talla es un producto aparte).", "parecido": "Medio: multibolsillo, pero de geólogo/trabajo, no de pesca. Tiene tallas."},
-    {"producto": "P-041", "nombre": "Chaleco Geologo Gabardina", "url": "https://app.dropi.cl/dashboard/search?search=chaleco&search_type=simple", "proveedor": "Metalfer SpA", "stock": 100, "precio_proveedor_clp": 10500, "precio_sugerido_clp": 23100, "detalle": "Talla M $10.500; talla XL $14.690.", "parecido": "Medio"},
-    {"producto": "P-049", "nota": "Buscado 'prensa francesa': no hay en Dropi."}
+    {
+      "producto": "P-044",
+      "nombre": "Hamaca Doble De Verano",
+      "dropi_id": 93278,
+      "url": "https://app.dropi.cl/dashboard/product-details/93278/hamaca-doble-de-verano",
+      "proveedor": "Importadora Ping (verificado)",
+      "bodega": "Lo Espejo",
+      "stock": 1676,
+      "precio_proveedor_clp": 4900,
+      "precio_sugerido_clp": 14900,
+      "detalle": "100% algodón, 1,8 kg, resiste 200 kg, colores rojo/azul. El proveedor dice que es precio de 'rebajas de verano' y Black Friday.",
+      "parecido": "Parcial: es doble, pero de algodón y más pesada; no es la ultraliviana de nylon con correas y mosquetones."
+    },
+    {
+      "producto": "P-044",
+      "nombre": "Hamaca Colgante Camping 75x195 Cm",
+      "dropi_id": 32474,
+      "url": "https://app.dropi.cl/dashboard/product-details/32474/hamaca-colgante-camping-75x195-cm",
+      "proveedor": "N-Ofertas",
+      "bodega": "La Granja",
+      "stock": 94,
+      "precio_proveedor_clp": 3500,
+      "precio_sugerido_clp": 0,
+      "detalle": "100% algodón, 75 x 195 cm, incluye bolso y cuerda.",
+      "parecido": "Bajo: individual y de algodón."
+    },
+    {
+      "producto": "P-044",
+      "nombre": "Hamaca Algodon Multicolor 2 Plazas 180x",
+      "url": "https://app.dropi.cl/dashboard/search?search=hamaca&search_type=simple",
+      "proveedor": "Importclick Chile",
+      "stock": 300,
+      "precio_proveedor_clp": 13990,
+      "precio_sugerido_clp": 16990,
+      "parecido": "Parcial: doble de algodón."
+    },
+    {
+      "producto": "P-044",
+      "nota": "Buscado 'hamaca' y 'paracaidas': no hay hamaca de nylon/paracaídas en Dropi."
+    },
+    {
+      "producto": "P-035",
+      "nota": "Buscado 'biombo', 'separador' y 'divisor': no hay biombo ni separador de ambientes en Dropi."
+    },
+    {
+      "producto": "P-038",
+      "nombre": "Zapatera Apilable Individual De Plastico",
+      "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple",
+      "proveedor": "Tropi Market",
+      "stock": 500,
+      "precio_proveedor_clp": 3900,
+      "precio_sugerido_clp": 7800,
+      "detalle": "Precio por 1 cubo: 6 cubos = $23.400.",
+      "parecido": "Alto"
+    },
+    {
+      "producto": "P-038",
+      "nombre": "Zapatera Coleccionable Individual",
+      "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple",
+      "proveedor": "Tropi Market",
+      "stock": 500,
+      "precio_proveedor_clp": 1300,
+      "precio_sugerido_clp": 2600,
+      "detalle": "Precio por 1 caja: 6 cajas = $7.800. Confirmar tamaño y calidad (precio muy bajo).",
+      "parecido": "Alto"
+    },
+    {
+      "producto": "P-038",
+      "nombre": "Zapateras Modernas 6 niveles 2 En 1 Negro",
+      "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple",
+      "proveedor": "Comprafacil (verificado)",
+      "stock": 522,
+      "precio_proveedor_clp": 7990,
+      "precio_sugerido_clp": 15990,
+      "parecido": "Alto: 6 niveles apilables."
+    },
+    {
+      "producto": "P-038",
+      "nombre": "Zapatera Plegable 6 Niveles Organizador",
+      "url": "https://app.dropi.cl/dashboard/search?search=zapatera&search_type=simple",
+      "proveedor": "Wowi (verificado)",
+      "stock": 74,
+      "precio_proveedor_clp": 15990,
+      "parecido": "Medio"
+    },
+    {
+      "producto": "P-041",
+      "nombre": "Chaleco Geologo Poplin (Azul M / Naranja L / Rojo)",
+      "url": "https://app.dropi.cl/dashboard/search?search=chaleco&search_type=simple",
+      "proveedor": "Metalfer SpA",
+      "stock": 100,
+      "precio_proveedor_clp": 6990,
+      "precio_sugerido_clp": 14000,
+      "detalle": "Chaleco multibolsillo de trabajo, por talla (cada talla es un producto aparte).",
+      "parecido": "Medio: multibolsillo, pero de geólogo/trabajo, no de pesca. Tiene tallas."
+    },
+    {
+      "producto": "P-041",
+      "nombre": "Chaleco Geologo Gabardina",
+      "url": "https://app.dropi.cl/dashboard/search?search=chaleco&search_type=simple",
+      "proveedor": "Metalfer SpA",
+      "stock": 100,
+      "precio_proveedor_clp": 10500,
+      "precio_sugerido_clp": 23100,
+      "detalle": "Talla M $10.500; talla XL $14.690.",
+      "parecido": "Medio"
+    },
+    {
+      "producto": "P-049",
+      "nota": "Buscado 'prensa francesa': no hay en Dropi."
+    },
+    {
+      "producto": "P-075",
+      "nombre": "Parrillera Plegable Portatil",
+      "url": "https://app.dropi.cl/dashboard/search?search=parrilla&search_type=simple",
+      "proveedor": "Las Dalias SpA",
+      "stock": 154,
+      "precio_proveedor_clp": 8000,
+      "precio_sugerido_clp": 1,
+      "parecido": "Por confirmar en la ficha (plegable portátil; no se vio si es tipo maleta)."
+    },
+    {
+      "producto": "P-075",
+      "nombre": "Parrilla De Carbon Portatil De Acero",
+      "url": "https://app.dropi.cl/dashboard/search?search=parrilla&search_type=simple",
+      "proveedor": "Importadora Tendenza",
+      "stock": 238,
+      "precio_proveedor_clp": 8990,
+      "precio_sugerido_clp": 15600,
+      "parecido": "Alto por nombre (carbón, portátil, acero); confirmar formato maleta."
+    },
+    {
+      "producto": "P-076",
+      "nombre": "Set Termo Matero Bazuca 1.3 L Mate",
+      "url": "https://app.dropi.cl/dashboard/search?search=matero&search_type=simple",
+      "proveedor": "Diamac",
+      "stock": 744,
+      "precio_proveedor_clp": 23800,
+      "precio_sugerido_clp": 39900,
+      "parecido": "Alto (set termo + mate)."
+    },
+    {
+      "producto": "P-080",
+      "nombre": "Mat Alfombrilla Yoga 8 mm / 10 mm (sueltos, sin set)",
+      "url": "https://app.dropi.cl/dashboard/search?search=yoga&search_type=simple",
+      "proveedor": "Importclick Chile",
+      "stock": 300,
+      "precio_proveedor_clp": 11900,
+      "precio_sugerido_clp": 13990,
+      "detalle": "8 mm $11.900; 10 mm Negro $18.990 (sugerido $22.990). Ladrillo bloque goma EVA $5.990 (otro proveedor). No hay set mat+bloques+correa.",
+      "parecido": "Bajo: hay que armar el set con 2-3 proveedores."
+    },
+    {
+      "producto": "P-089",
+      "nombre": "Mochila Hidratacion Deportes (verde/gris/azul/negro/roja)",
+      "url": "https://app.dropi.cl/dashboard/search?search=hidratacion&search_type=simple",
+      "proveedor": "Importclick Chile",
+      "stock": 300,
+      "precio_proveedor_clp": 45990,
+      "precio_sugerido_clp": 54990,
+      "parecido": "Alto, pero el costo es más del doble de lo que se vende en ML ($14.990–18.990)."
+    },
+    {
+      "producto": "P-083",
+      "nota": "Buscado 'picnic' y 'mochila picnic': no hay mochila de picnic; solo mantas ($3.500–3.900) y sets de vajilla ($8.000–12.990)."
+    },
+    {
+      "producto": "P-084",
+      "nota": "Buscado 'ahumador': no hay en Dropi."
+    },
+    {
+      "producto": "P-078",
+      "nota": "Buscado 'pasacorriente': no hay en Dropi."
+    },
+    {
+      "producto": "P-081",
+      "nota": "Buscado 'equilibrio': no hay balance board de madera."
+    },
+    {
+      "producto": "P-086",
+      "nota": "Buscado 'capsula': no hay mochila cápsula para mascotas."
+    },
+    {
+      "producto": "P-087",
+      "nota": "Buscado 'planchar': no hay tabla de planchar."
+    }
   ]
 }
