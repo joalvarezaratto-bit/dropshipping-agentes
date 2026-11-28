@@ -6847,15 +6847,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ dice +100.000 copias en TikTok Shop (sin verificar); hay juegos magnéticos similares en Paris y ML",
    "url": "https://cjdropshipping.com/blogs/winning-products/TikTok-Viral-products-2026",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Descartado por marcas: copia de Kollide (juego de marca)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "imanes: exigir ensayo de juguetes"
+    },
+    "marcas": {
+     "veredicto": "no_pasa",
+     "nota": "copia de Kollide (juego de marca)"
+    }
+   }
   },
   {
    "id": "P-091",
@@ -6869,15 +6884,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Publicación en mercadolibre.cl; sin precio ni ventas leídos",
    "url": "https://www.mercadolibre.cl/shorts/clips/91rQiS/cards-vs-gravity-juego-mesa-espanol",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Descartado por marcas: Cards vs Gravity es marca registrada (Reg. 7410736)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "nombre genérico"
+    },
+    "marcas": {
+     "veredicto": "no_pasa",
+     "nota": "Cards vs Gravity es marca registrada (Reg. 7410736)"
+    }
+   }
   },
   {
    "id": "P-092",
@@ -6891,15 +6921,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Publicación en mercadolibre.cl; sin precio leído",
    "url": "https://www.mercadolibre.cl/shorts/clips/pCkDY7/juego-interactivo-acierta-argollas",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (en_riesgo): ensayo de juguetes y rotulado"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "ensayo de juguetes y rotulado"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": ""
+    }
+   }
   },
   {
    "id": "P-093",
@@ -6913,15 +6958,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar)",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): solo adultos, etiqueta textil"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "solo adultos, etiqueta textil"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": ""
+    }
+   }
   },
   {
    "id": "P-094",
@@ -6935,15 +6995,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): sin marcas, 14+"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "sin marcas, 14+"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "revisar cada modelo; vender genérico"
+    }
+   }
   },
   {
    "id": "P-095",
@@ -6957,15 +7032,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo propone para noviembre; riesgo de guerra de precios",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (en_riesgo): etiquetado textil, sin licencias"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "etiquetado textil, sin licencias"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "sin licencias"
+    }
+   }
   },
   {
    "id": "P-096",
@@ -6979,15 +7069,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Típico de anuncios Meta de bienestar; sin verificar",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): sin promesas de salud"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "sin promesas de salud"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": ""
+    }
+   }
   },
   {
    "id": "P-097",
@@ -7001,15 +7106,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Categoría con anuncios en Meta según Trendtrack; sin cifras",
    "url": "https://www.trendtrack.io/es/blog-post/los-mejores-productos-en-meta-para-dropshipping-en-2026",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): grado alimenticio si se muestra comida"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "grado alimenticio si se muestra comida"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": ""
+    }
+   }
   },
   {
    "id": "P-098",
@@ -7023,15 +7143,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Demostración de 10 s; puede estar bajo $15.000 en ML",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (en_riesgo): ensayo de juguetes 2-6 años"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "ensayo de juguetes 2-6 años"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "no usar Aquadoodle"
+    }
+   }
   },
   {
    "id": "P-099",
@@ -7045,15 +7180,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Contenido 'satisfying' en TikTok; probable saturación",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (en_riesgo): ensayo EN 71 y ficha de materiales"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "ensayo EN 71 y ficha de materiales"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "no usar Kinetic Sand"
+    }
+   }
   },
   {
    "id": "P-100",
@@ -7067,15 +7217,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Gadget viral citado por Katie Couric; sin precio en Chile",
    "url": "https://katiecouric.com/?p=96911",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): certificado grado alimenticio"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "certificado grado alimenticio"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "no copiar OXO"
+    }
+   }
   },
   {
    "id": "P-101",
@@ -7089,19 +7254,34 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Citado por Today.com como viral en TikTok; puede estar bajo $15.000",
    "url": "https://www.today.com/shop/tiktok-products-t188025?cid=sm_npd_td_tw_ma",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): rotulado químico, sin 'antibacterial'"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "rotulado químico, sin 'antibacterial'"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "no usar Cyber Clean"
+    }
+   }
   },
   {
    "id": "P-102",
-   "nombre": "Jenga gigante de madera para jardín (54 piezas)",
+   "nombre": "Torre de bloques de madera gigante para jardín (54 piezas)",
    "descripcion": "Torre de bloques grandes para patio o playa.",
    "problema": "",
    "nicho": "juegos / verano",
@@ -7111,15 +7291,30 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Idea de temporada; pesado (+3 kg), el despacho puede quitar el margen",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok); precio estimado, sin lectura de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Pasa Legal (pasa): no usar el nombre Jenga"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "no usar el nombre Jenga"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "no usar 'Jenga' (marca registrada)"
+    }
+   }
   }
  ]
 }
