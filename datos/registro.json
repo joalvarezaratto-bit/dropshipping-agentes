@@ -1,6 +1,215 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T07:03:24Z",
+   "fin": "2026-11-28T08:20:00Z",
+   "acciones": [
+    "Cazador latinoamerica_dropi: 12 candidatos P-063..P-074",
+    "Legal pasó los 12 (P-069, P-073 en riesgo regulatorio; P-063, P-071 en riesgo marcas)",
+    "Fichas: P-055, P-058, P-060 a proveedores; P-056, P-059, P-061, P-062 descartados",
+    "P-038 a juez (costo estimado, no compite); P-047 y P-050 a finanzas con falta_cotizar",
+    "5 mensajes a proveedores por enviar",
+    "Filtro precio ML: P-047 y P-050 (anuncios) se dejan con el dato anotado",
+    "Sin Juez: ya hubo uno a las 01:36 UTC"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-063..P-074"
+     ],
+     "resultado": "ok",
+     "nota": "12 candidatos, todos estimados; fuente débil"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-063..P-074"
+     ],
+     "resultado": "ok",
+     "nota": "10 pasa, 2 en riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-063..P-074"
+     ],
+     "resultado": "ok",
+     "nota": "10 pasa, 2 en riesgo"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "ok",
+     "nota": "sin Trends; casi todo estimado"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "ok",
+     "nota": "Meta Ad Library no consultable"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "falla",
+     "nota": "sin lectura ML; precios retail reales"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "ok",
+     "nota": "sin reseñas reales, puntajes estimados"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "ok",
+     "nota": "checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-055",
+      "P-056",
+      "P-058",
+      "P-059",
+      "P-060",
+      "P-061",
+      "P-062"
+     ],
+     "resultado": "ok",
+     "nota": "3 avanzan, 4 descartados"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "todos dudosos o descartar"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "todo falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "5 borradores"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "$8.380 estimado"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "39,1%, sin holgura"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-038"
+     ],
+     "resultado": "ok",
+     "nota": "no compite"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre sin lectura real para P-055..P-062 y P-063..P-074 (la tomará /ml en el Mac)",
+    "Meta Ad Library no consultable por búsqueda web",
+    "Cazador latinoamerica_dropi: fuente débil, sin datos de Dropi"
+   ],
+   "busquedas_aprox": 58,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 12,
+    "proveedores": 3,
+    "finanzas": 2,
+    "juez": 1,
+    "TEST": 0,
+    "HOLD": 3,
+    "KILL": 28,
+    "descartado": 25
+   },
+   "resumen": "Entraron 12 ideas nuevas, todas pasaron Legal. De 7 productos de temporada, 3 avanzan a proveedores y 4 cayeron por precio de mercado. Ningún proveedor publica costo, así que no hay TEST."
+  },
+  {
    "inicio": "2026-11-28T03:03:45Z",
    "fin": "2026-11-28T03:55:00Z",
    "acciones": [

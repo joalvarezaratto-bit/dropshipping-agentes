@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T08:00:00Z",
+ "actualizado": "2026-11-28T08:20:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -2828,6 +2828,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Verificador: todos dudosos o descartar. Cotizador: falta_cotizar. Negociador redacta mensajes. Pasa a finanzas con costo estimado."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Estimado $15.990 es 2,7x la mediana ML real $5.975; carril anuncios se deja, se anota para Espía y Juez."
     }
    ],
    "legal": {
@@ -4413,15 +4418,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas en_riesgo. Marcas: patentes antiguas de dosificador de arroz; revisar INAPI."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    },
+    "condicion": "Marcas: patentes antiguas de dosificador de arroz; revisar INAPI."
+   }
   },
   {
    "id": "P-064",
@@ -4435,15 +4454,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-065",
@@ -4457,15 +4490,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-066",
@@ -4479,15 +4526,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-067",
@@ -4501,15 +4562,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-068",
@@ -4523,15 +4598,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-069",
@@ -4545,15 +4634,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio en_riesgo, marcas pasa. Solo \"cojín de comodidad\": prohibido decir dolor, lumbalgia, postura (ISP/Meta)."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": "Solo \"cojín de comodidad\": prohibido decir dolor, lumbalgia, postura (ISP/Meta)."
+   }
   },
   {
    "id": "P-070",
@@ -4567,15 +4670,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-071",
@@ -4589,15 +4706,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas en_riesgo. Marcas: disputas de patente en divisores de cajón; revisar antes de TEST."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    },
+    "condicion": "Marcas: disputas de patente en divisores de cajón; revisar antes de TEST."
+   }
   },
   {
    "id": "P-072",
@@ -4611,15 +4742,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   },
   {
    "id": "P-073",
@@ -4633,15 +4778,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio en_riesgo, marcas pasa. Solo \"antisalpicaduras\": no decir filtra/purifica; certificado agua potable."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": "Solo \"antisalpicaduras\": no decir filtra/purifica; certificado agua potable."
+   }
   },
   {
    "id": "P-074",
@@ -4655,15 +4814,29 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador latinoamerica_dropi"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa, marcas pasa. "
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    },
+    "condicion": ""
+   }
   }
  ]
 }

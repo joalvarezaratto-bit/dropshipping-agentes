@@ -1,17 +1,18 @@
 {
- "actualizado": "2026-11-28T03:55:00Z",
+ "actualizado": "2026-11-28T08:20:00Z",
  "informe": {
-  "titulo": "8 productos de temporada nuevos; limpiapatas y kit de café avanzan, sin precios de proveedor",
-  "resumen": "El Cazador trajo 8 ideas de verano y regreso a clases; el sofá inflable tipo Lamzac cayó por copiar un diseño protegido y los otros 7 esperan análisis. De los 3 que se analizaron, la jardinera vertical se descartó porque en ML se vende a $6.990 y los otros dos pasaron a buscar proveedores. La zapatera P-038 sigue sin costo real: todos los proveedores son dudosos y los mensajes están listos para enviar.",
+  "titulo": "Entraron 12 ideas nuevas; 4 cayeron y 3 avanzan, pero ningún proveedor publica precio",
+  "resumen": "Se leyeron 7 productos de temporada: 4 cayeron porque en tiendas grandes ya se venden más baratos que nuestro estimado (piscina, set de bochas, mochila escolar, ping pong) y 3 avanzan a proveedores (quitasol, manta antiarena, botella con infusor). Entraron 12 ideas nuevas de cocina y orden; todas pasaron Legal y esperan análisis. La zapatera P-038 compite mal contra un líder de $14.097 con +10 mil ventas. Sin costos reales, ningún producto puede llegar a TEST.",
   "destacados": [
-   "P-050 kit de café: ML vende un kit parecido a $19.270 (+50 vendidos), nuestro precio estimado $24.990; riesgo devolución medio 8-12%.",
-   "P-047 limpiapatas: video 8/10 pero en ML cuesta $3.500-5.975; solo sirve en pack o a $9.990-11.990.",
-   "P-038 zapatera: el líder en ML vende un set a $14.097 con +10 mil vendidos; hace falta costo puesto ≤ $8.000."
+   "Piscina, bochas, mochila y ping pong descartados: Paris vende un set de ping pong a $4.990 y nosotros estimábamos $19.990.",
+   "Zapatera P-038: costo estimado $8.380, margen 39% y el líder cobra $14.097; solo sirve si el costo real baja a $6.500.",
+   "Limpiapatas P-047: en ML se vende a ~$5.975, 2,7 veces menos que lo estimado; pedimos costo ≤$3.000.",
+   "5 mensajes a proveedores listos para enviar (P-047 y P-050)."
   ],
   "riesgos": [
-   "Ningún producto en TEST y ningún costo confirmado.",
-   "Google Trends y Meta Ad Library no se pudieron consultar: demanda y anuncios son estimados.",
-   "Ventana de pedido de verano termina el 5-dic y no hay cotizaciones enviadas."
+   "Sin precios de proveedores no hay TEST posible.",
+   "Quitasol: pedido a China debe hacerse antes del 5-dic para llegar al verano.",
+   "Ningún producto nuevo tiene lectura real de MercadoLibre (/ml pendiente)."
   ]
  },
  "decisiones_pendientes": [
@@ -64,6 +65,23 @@
     "P-028",
     "P-052",
     "P-044"
+   ]
+  },
+  {
+   "id": "D-005",
+   "fecha": "2026-11-28",
+   "tema": "Enviar mensajes a proveedores de limpiapatas y kit de café",
+   "pregunta": "¿Puedes enviar los mensajes a Haustier SpA (P-047), Cabildo Café y Café D'lara (P-050)? Están en Pendientes del dueño.",
+   "opciones": [
+    "Sí, esta semana",
+    "Solo los proveedores chilenos",
+    "No"
+   ],
+   "recomendacion": "Solo los proveedores chilenos",
+   "por_que": "Sin costo real no hay TEST; los chilenos responden más rápido.",
+   "productos": [
+    "P-047",
+    "P-050"
    ]
   }
  ],
