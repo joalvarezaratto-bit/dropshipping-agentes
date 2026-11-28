@@ -6289,6 +6289,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado->proveedores",
      "nota": "Analizado; carril cambia a mercadolibre; Redactor: avanza a proveedores"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
     }
    ],
    "legal": {
@@ -6328,7 +6333,37 @@
     "recompra": "baja",
     "packs": "tabla + tapete o banda (estimado)",
     "siguiente_estado": "proveedores"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Easy.cl disco/tabla equilibrio madera (marketplace Easy)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/disco-tabla-balance-equilibrio-de-madera-excelente-calidad-mk92g2j0gh/p",
+     "precio": "39199 CLP público (real); minorista y competidor",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Ultimate Fitness disco balance (Ripley/Paris)",
+     "tipo": "local",
+     "url": "https://simple.ripley.cl/disco-balance-ultimate-fitness-madera-equilibrio-mpm00002087072",
+     "precio": "sin precio leído",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Importadores Yes4All/ProSource en ML",
+     "tipo": "local",
+     "url": "https://articulo.mercadolibre.cl/MLC-2675032460-tabla-de-equilibrio-yes4all-basculante-profesional-para-fis-_JM",
+     "precio": "sin precio mayorista",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "sin listado; flete pesado puede comerse el margen",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-082",
@@ -7114,6 +7149,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "Avanza a proveedores. Solo proveedor con stock en Chile; costo puesto ≤ ~$5.500 para vender a $11.000-13.000"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
     }
    ],
    "legal": {
@@ -7155,7 +7195,30 @@
     "condicion": "Solo proveedor con stock en Chile; costo puesto ≤ ~$5.500 para vender a $11.000-13.000",
     "fuente": "redactor-de-fichas 2026-11-28",
     "puntaje_promedio": 6.1
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Artesanías Chilenas (vendedor Falabella, kits amigurumi)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/126560533/kit-de-Tejido-Amigurumi-Conejita-Haru/126560534",
+     "precio": "9500 CLP público (real); pedir precio por volumen",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Mini madejas Craftiss (ML)",
+     "tipo": "local",
+     "url": "https://articulo.mercadolibre.cl/MLC-2348090560-lanas-para-tejer-craftiss-mini-madejas-de-hilo-acrilico-de-3-_JM",
+     "precio": "solo lana; sin precio mayorista",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ/AliExpress",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "descartado para Navidad (no llega)",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-094",
@@ -7191,6 +7254,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "Avanza a proveedores. Solo stock en Chile, modelo genérico sin marca, carril anuncios"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
     }
    ],
    "legal": {
@@ -7232,7 +7300,30 @@
     "condicion": "Solo stock en Chile, modelo genérico sin marca, carril anuncios",
     "fuente": "redactor-de-fichas 2026-11-28",
     "puntaje_promedio": 5.4
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Vyseglobal (Falabella, ROKR)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/brand/PUZZLE",
+     "precio": "dudoso; marca ROKR, preguntar modelos sin marca",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Importadora JK Global SpA (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/150871090/juguete-puzzle-rompecabezas-didactico-15-x-15-cm-de-madera/150871091",
+     "precio": "su puzzle no tiene mecanismo; preguntar",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ/AliExpress/1688",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "descartado para Navidad",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-095",
@@ -7573,6 +7664,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "Avanza a proveedores. Leer ML con /ml; buscar en Dropi; descartar si mercado <~$9.000"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
     }
    ],
    "legal": {
@@ -7614,7 +7710,23 @@
     "condicion": "Leer ML con /ml; buscar en Dropi; descartar si mercado <~$9.000",
     "fuente": "redactor-de-fichas 2026-11-28",
     "puntaje_promedio": 4.3
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Sin proveedor local encontrado",
+     "tipo": "local",
+     "url": "",
+     "precio": "buscar en Dropi y /ml",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping (buscar a mano)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "sin listado",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-101",
@@ -7650,6 +7762,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "Avanza a proveedores. Leer ML con /ml; buscar en Dropi/mayoristas; descartar si no hay margen"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
     }
    ],
    "legal": {
@@ -7691,7 +7808,23 @@
     "condicion": "Leer ML con /ml; buscar en Dropi/mayoristas; descartar si no hay margen",
     "fuente": "redactor-de-fichas 2026-11-28",
     "puntaje_promedio": 4.6
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Accio directorio B2B geles reutilizables",
+     "tipo": "china",
+     "url": "https://es.accio.com/supplier/gel-limpiador-fabricante",
+     "precio": "0,59-0,73 USD/unidad (real, sin envío ni mínimo)",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "GS Inverclean (ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/tienda/gs-inverclean",
+     "precio": "dudoso",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-102",
