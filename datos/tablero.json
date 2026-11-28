@@ -1773,7 +1773,7 @@
    "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
    "url": "https://www.mercadolibre.cl/tienda/mundoshop",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1790,6 +1790,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Demanda probada en ML (+500 vendidos), pero 9/10 llegan mañana; costo puesto objetivo ≤ ~$9.200 (estimado precio÷2,5). Riesgo: talla y cierres."
     }
    ],
    "legal": {
@@ -1851,6 +1856,10 @@
       "Sin olor químico ni logos"
      ]
     }
+   },
+   "ficha": {
+    "resumen": "Demanda probada en ML (+500 vendidos), pero 9/10 llegan mañana; costo puesto objetivo ≤ ~$9.200 (estimado precio÷2,5). Riesgo: talla y cierres.",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -1910,7 +1919,7 @@
    "evidencia": "Nota editorial ML 2024. Precio estimado.",
    "url": "https://www.mercadolibre.cl/blog/mas-vendidos/equipamiento-camping-pesca",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1932,6 +1941,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Mercado de marcas: $9.690-14.990 reales vs nuestro $29.990; 'tarde'."
     }
    ],
    "legal": {
@@ -1991,7 +2005,12 @@
       "Sin olor químico"
      ]
     }
-   }
+   },
+   "ficha": {
+    "resumen": "Mercado de marcas: $9.690-14.990 reales vs nuestro $29.990; 'tarde'.",
+    "fuente": "redactor-de-fichas 2026-11-28"
+   },
+   "motivo_descarte": "Mercado de marcas: $9.690-14.990 reales vs nuestro $29.990; 'tarde'."
   },
   {
    "id": "P-044",
@@ -2006,7 +2025,7 @@
    "evidencia": "Estimado; sin cifras de ventas en Chile.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2023,6 +2042,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Mejor del lote: nadie llega mañana, retail Sodimac $26.990; exigir ensayo de carga y kN en mosquetones. Costo puesto objetivo ≤ ~$8.000 (estimado)."
     }
    ],
    "legal": {
@@ -2084,6 +2108,10 @@
       "Pesar y medir vs ficha"
      ]
     }
+   },
+   "ficha": {
+    "resumen": "Mejor del lote: nadie llega mañana, retail Sodimac $26.990; exigir ensayo de carga y kN en mosquetones. Costo puesto objetivo ≤ ~$8.000 (estimado).",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -2229,7 +2257,7 @@
    "evidencia": "Listas virales TikTok. Precio estimado, ajustado. | ML real: ML mediana con ventas $4.930",
    "url": "https://news.yahoo.com/10-tiktok-viral-pet-products-123000517.html",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2251,6 +2279,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Precio estimado 3x la mediana real ($4.930)."
     }
    ],
    "legal": {
@@ -2309,7 +2342,12 @@
       "Sin óxido en agua con sal"
      ]
     }
-   }
+   },
+   "ficha": {
+    "resumen": "Precio estimado 3x la mediana real ($4.930).",
+    "fuente": "redactor-de-fichas 2026-11-28"
+   },
+   "motivo_descarte": "Precio estimado 3x la mediana real ($4.930)."
   },
   {
    "id": "P-049",
@@ -2324,7 +2362,7 @@
    "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2341,6 +2379,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: El más débil de los 4: precio sobre retail ($9.890-12.990); solo vale si doble pared real y costo ≤ ~$8.000-9.200 (estimado)."
     }
    ],
    "legal": {
@@ -2401,6 +2444,10 @@
       "Noche con agua y sal sin manchas"
      ]
     }
+   },
+   "ficha": {
+    "resumen": "El más débil de los 4: precio sobre retail ($9.890-12.990); solo vale si doble pared real y costo ≤ ~$8.000-9.200 (estimado).",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -2459,7 +2506,7 @@
    "evidencia": "SaleHoo (no Chile). Demanda estimada.",
    "url": "https://www.salehoo.com/trends/bike-accessories",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2476,6 +2523,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Demanda del modelo manual casi nula en ML (+50 vendidos a $14.240); 3 puntajes clave ≤3."
     }
    ],
    "legal": {
@@ -2534,7 +2586,12 @@
       "Cabezal no pierde presión"
      ]
     }
-   }
+   },
+   "ficha": {
+    "resumen": "Demanda del modelo manual casi nula en ML (+50 vendidos a $14.240); 3 puntajes clave ≤3.",
+    "fuente": "redactor-de-fichas 2026-11-28"
+   },
+   "motivo_descarte": "Demanda del modelo manual casi nula en ML (+50 vendidos a $14.240); 3 puntajes clave ≤3."
   },
   {
    "id": "P-052",
@@ -2549,7 +2606,7 @@
    "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
    "url": "https://www.salehoo.com/trends/bicycle-bag",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2566,6 +2623,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "proveedores: Tendencia creciente (Decathlon +63% ruta) pero precios $4.690-8.000 en bolsos básicos; el costo real decide (≤ ~$7.200 estimado)."
     }
    ],
    "legal": {
@@ -2627,6 +2689,10 @@
       "Montar en bici sin roce"
      ]
     }
+   },
+   "ficha": {
+    "resumen": "Tendencia creciente (Decathlon +63% ruta) pero precios $4.690-8.000 en bolsos básicos; el costo real decide (≤ ~$7.200 estimado).",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -2642,7 +2708,7 @@
    "evidencia": "Estimado; sin fuente.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2664,6 +2730,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "descartado: Nuestro $19.990 es el doble de la mediana real $9.990; sets a $12.990."
     }
    ],
    "legal": {
@@ -2722,7 +2793,12 @@
       "Medir 33 cm"
      ]
     }
-   }
+   },
+   "ficha": {
+    "resumen": "Nuestro $19.990 es el doble de la mediana real $9.990; sets a $12.990.",
+    "fuente": "redactor-de-fichas 2026-11-28"
+   },
+   "motivo_descarte": "Nuestro $19.990 es el doble de la mediana real $9.990; sets a $12.990."
   },
   {
    "id": "P-054",
