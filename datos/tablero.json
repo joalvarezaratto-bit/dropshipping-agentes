@@ -6118,6 +6118,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Legal limpio, demanda estacional; falta ver si el costo deja margen a $24.990 (retail $13-20 mil)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador encontró proveedores; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -6163,7 +6168,21 @@
     "puntaje_promedio": 5.1,
     "siguiente_estado": "proveedores",
     "motivo": "Legal limpio, demanda estacional; falta ver si el costo deja margen a $24.990 (retail $13-20 mil)."
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Importclick Chile (Dropi) colchoneta yoga",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=yoga&search_type=simple",
+     "precio_publicado": "8 mm $11.900; 10 mm $18.990 (real, sin envío); no incluye set"
+    },
+    {
+     "nombre": "Syncee set bloques+correa",
+     "tipo": "china",
+     "url": "https://syncee.com/product/727418_83079_9677935083826/yoga-block-and-strap-set-for-stability",
+     "precio_publicado": "sin precio (requiere cuenta)"
+    }
+   ]
   },
   {
    "id": "P-081",
@@ -6284,6 +6303,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Mejor del lote: ML +100 vendidos a $44.609, poca competencia; pedir a China antes del 10-dic; exigir certificado alimentos."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador encontró proveedores; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -6329,7 +6353,39 @@
     "puntaje_promedio": 6.3,
     "siguiente_estado": "proveedores",
     "motivo": "Mejor del lote: ML +100 vendidos a $44.609, poca competencia; pedir a China antes del 10-dic; exigir certificado alimentos."
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Promoimport (importador, Santiago) D50",
+     "tipo": "local",
+     "url": "https://promoimport.cl/product/mochila-cooler-de-picnic-4-personas1/",
+     "precio_publicado": "sin precio (solo registrados)"
+    },
+    {
+     "nombre": "Brandealo (revendedor D50)",
+     "tipo": "local",
+     "url": "https://brandealo.cl/producto/mochila-de-picnic-familygo-4-personas/",
+     "precio_publicado": "$24.940 + IVA = $29.679 (techo)"
+    },
+    {
+     "nombre": "Easy Power Artículos Corporativos",
+     "tipo": "local",
+     "url": "https://www.easypower.cl/producto-etiqueta/mochila-picnic/",
+     "precio_publicado": "sin precio, mín. 25 u."
+    },
+    {
+     "nombre": "AliExpress Athletes Store",
+     "tipo": "china",
+     "url": "https://es.aliexpress.com/item/1005008189177639.html",
+     "precio_publicado": "puesto $27.727-$51.346 (oferta hasta 3-dic)"
+    },
+    {
+     "nombre": "AliExpress TodoEnUno",
+     "tipo": "china",
+     "url": "https://es.aliexpress.com/item/1005013393260618.html",
+     "precio_publicado": "puesto $58.191-$64.656"
+    }
+   ]
   },
   {
    "id": "P-084",
@@ -6371,6 +6427,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Wow de video 9 y demanda probada; sin marca/logo, muestra obligatoria, revisar patente Smoking Gun."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Buscador encontró proveedores; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -6416,7 +6477,27 @@
     "puntaje_promedio": 5.0,
     "siguiente_estado": "proveedores",
     "motivo": "Wow de video 9 y demanda probada; sin marca/logo, muestra obligatoria, revisar patente Smoking Gun."
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "A las Rocas (tienda ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/tienda/a-las-rocas",
+     "precio_publicado": "sin precio, por verificar"
+    },
+    {
+     "nombre": "AliExpress kits ahumador (categoría)",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com/w/wholesale-cocktail-smoker.html",
+     "precio_publicado": "aprox. USD 24-43 (estimado, no leído)"
+    },
+    {
+     "nombre": "Alibaba fábricas ahumador",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/showroom/cocktail-smoker-kit.html",
+     "precio_publicado": "sin precio; mínimos 10-500 u."
+    }
+   ]
   },
   {
    "id": "P-085",
