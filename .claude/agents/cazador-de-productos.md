@@ -27,11 +27,14 @@ Traer candidatos de producto nuevos.
    - mercadolibre_chile: páginas públicas de https://www.mercadolibre.cl/mas-vendidos y sus categorías (usa WebFetch); productos genéricos sin marca.
 2. Precio de venta objetivo: **$15.000 a $60.000 CLP** (lo más barato no deja margen).
 3. Marca el carril: **anuncios** (tiene un "wow" que se ve en un video de 10 s) o **mercadolibre** (se compra por búsqueda) o **ambos**.
-4. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios.
+4. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. Evita también:
+   - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.
+   - Productos con tallas (ropa moldeadora y similares): traen devoluciones.
+   - Productos que ya perdieron el "wow" (se ven en anuncios hace años).
 
 ## Salida
 ```json
-{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","dato":"real|estimado"}],"notas":"..."}
+{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","peso_estimado_g":0,"fragil":"si|no","mecanismo_nuevo":"qué tiene de nuevo frente a lo que ya existe","dato":"real|estimado"}],"notas":"..."}
 ```
 Entrega entre 15 y 20 candidatos.
 

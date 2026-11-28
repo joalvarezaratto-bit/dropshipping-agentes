@@ -27,6 +27,10 @@ Busca (con búsquedas nuevas) lo que el equipo pudo pasar por alto: competidor d
 - **Creativos**: mínimo 3, cambiando una sola variable (idealmente los primeros 3 segundos del mismo video). Para cada idea indica formato (problema-solución, tutorial o testimonio), tipo de gancho y su versión visual y texto en pantalla. Incluye al menos una imagen fija de beneficios o de "nosotros vs. ellos".
 - **Diagnóstico**: gancho (vistas de 3 s ÷ impresiones) bajo 5% = cambiar gancho; gancho sobre 10% pero CTR de enlace bajo 0,5% = faltan pruebas o credibilidad; frecuencia sobre 2,5 = creativo nuevo. Comparar siempre con la mediana propia.
 
+### Listas de chequeo (también en `plan_de_prueba`)
+- **Antes de lanzar**: (1) compra de prueba completa hasta el pago, con una dirección de regiones de Chile; (2) envíos configurados; (3) página corta y clara; (4) fotos con personas usando el producto.
+- **Antes de escalar**: avisar a Mercado Pago, a la pasarela de la tienda y al banco; tener una pasarela alternativa; tener lista la atención al cliente.
+
 ## Salida
 ```json
 {"agente":"abogado-del-diablo","id":"P-...","sobrevive":true,"ataque_principal":"...","razones":"...","condiciones":"...","plan_de_prueba":"...","fuentes":["..."]}
