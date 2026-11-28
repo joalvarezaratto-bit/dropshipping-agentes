@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T08:20:00Z",
+ "actualizado": "2026-11-28T11:20:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -2796,7 +2796,7 @@
    "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975 | ML real (ml_chrome 2026-11-27): mediana $5.975; nuestro estimado $15.990 es 2,7x (carril anuncios, se deja).",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2833,6 +2833,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "Estimado $15.990 es 2,7x la mediana ML real $5.975; carril anuncios se deja, se anota para Espía y Juez."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo estimado $26.110, margen -71,8%; no compite salvo costo ≤$3.000. -> juez"
     }
    ],
    "legal": {
@@ -2909,6 +2914,25 @@
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio; costo estimado → no puede dar TEST.",
     "referencia": "ML: mediana $5.975 (real, ml_chrome); eBay retail USD 13,62. Con precio estimado $15.990 a 2,7x el mercado ML real: carril anuncios, vender solo en pack."
+   },
+   "costo_puesto": {
+    "mejor_total_clp": 26110,
+    "dato": "estimado",
+    "nota": "Referencia eBay retail USD 13,62 + envío + IVA; no mayorista"
+   },
+   "margen": {
+    "precio_clp": 15990,
+    "margen_pct": -71.8,
+    "ganancia_ml_clp": -21831,
+    "holgura": "no",
+    "dato": "estimado"
+   },
+   "precio": {
+    "precio_sugerido_clp": 5990,
+    "pack_clp": 10490,
+    "compite": false,
+    "nota": "Solo compite si el costo real baja a ≤$3.000 (margen 41% a $5.990, mediana ML real $5.975)",
+    "dato": "estimado"
    }
   },
   {
@@ -3221,7 +3245,7 @@
    "evidencia": "Estimado; sin datos de ventas del kit. | ML real: mediana $9.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3253,6 +3277,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Verificador: todos dudosos o descartar. Cotizador: falta_cotizar. Negociador redacta mensajes. Pasa a finanzas con costo estimado."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo estimado $20.238, margen 10,5% a $24.990; no compite con margen 40%. -> juez"
     }
    ],
    "legal": {
@@ -3337,6 +3366,27 @@
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio; costo estimado → no puede dar TEST.",
     "referencia": "Global Sources USD 5,81-6,50 por set, MOQ 2.000 (real, solo piso de costo). Retail D'lara $33.990; ML kit comparable $19.270."
+   },
+   "costo_puesto": {
+    "mejor_total_clp": 20238,
+    "alto_clp": 21096,
+    "dato": "estimado",
+    "nota": "Global Sources USD 5,81-6,50, MOQ 2.000: solo piso"
+   },
+   "margen": {
+    "precio_clp": 24990,
+    "margen_pct": 10.5,
+    "costo_max_venta_clp": 2628,
+    "ganancia_ml_clp": -4859,
+    "holgura": "no",
+    "dato": "estimado"
+   },
+   "precio": {
+    "precio_sugerido_clp": 33990,
+    "pack_clp": 36990,
+    "compite": false,
+    "nota": "A $33.990 margen 29-32%; kit ML comparable $19.270 presiona; buscar costo <$17.000 o MOQ menor",
+    "dato": "estimado"
    }
   },
   {
@@ -3852,7 +3902,7 @@
    "evidencia": "Real: se vende en Paris, Falabella y Sodimac a $20.000-$60.000 (Ekol 150 cm $21.350). Precio nuestro estimado.",
    "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
    "dato_precio": "real",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -3874,6 +3924,11 @@
      "fecha": "2026-11-28",
      "etapa": "fichas",
      "nota": "Ficha 4.75/10 → proveedores: Demanda de verano y precio bajo Paris; pedir informe UPF50+; China antes del 5-dic"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
     }
    ],
    "legal": {
@@ -3916,6 +3971,41 @@
     "siguiente_estado": "proveedores",
     "motivo": "Demanda de verano y precio bajo Paris; pedir informe UPF50+; China antes del 5-dic",
     "recompra": "baja",
+    "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "MT SpA / Metinca (quitasol Sodimac)",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/126957948/Quitasol-Plegable-Altura-Ajustable-Playa-Uv-Bordo/126957949",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Punta Ranco SpA (Kano, Paris)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Chilat",
+     "tipo": "china",
+     "url": "https://www.chilat.com/al-por-mayor/botellas-deportivos",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
    }
   },
@@ -4044,7 +4134,7 @@
    "evidencia": "Estimado: precio chileno no confirmado; competencia genérica podría estar bajo $15.000.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4061,6 +4151,11 @@
      "fecha": "2026-11-28",
      "etapa": "fichas",
      "nota": "Ficha 4.75/10 → proveedores: Solo con costo que permita vender a ~$13.990; si no, descartar"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
     }
    ],
    "legal": {
@@ -4103,6 +4198,41 @@
     "siguiente_estado": "proveedores",
     "motivo": "Solo con costo que permita vender a ~$13.990; si no, descartar",
     "recompra": "baja",
+    "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "Global Latin Group (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/seller/Global%20Latin%20Group",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "EKOL (Ripley)",
+     "tipo": "local",
+     "url": "https://simple.ripley.cl/manta-ekoi-antiarena-para-playa-picnic-camping-impermeable-mpm10001275986",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Chilat (esteras)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/h5/al-por-mayor/estera-de-picnic",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
    }
   },
@@ -4194,7 +4324,7 @@
    "evidencia": "Real: Lider $50.990 (1 L) y $35.990 (710 ml). Precio en ML sin confirmar.",
    "url": "https://www.lider.cl/ip/menaje-cocina/botella-hydracy-1000-ml-marcador-de-tiempo-con-infusor-de-frutas/00489708284022",
    "dato_precio": "real",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4211,6 +4341,11 @@
      "fecha": "2026-11-28",
      "etapa": "fichas",
      "nota": "Ficha 4.5/10 → proveedores: Precio bajo retail Lider; pedir certificado FDA/LFGB; confirmar ML con /ml"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
     }
    ],
    "legal": {
@@ -4253,6 +4388,41 @@
     "siguiente_estado": "proveedores",
     "motivo": "Precio bajo retail Lider; pedir certificado FDA/LFGB; confirmar ML con /ml",
     "recompra": "baja",
+    "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "BL Importaciones (tienda ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/tienda/bl-importaciones/quienes-somos-",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Alibaba botella tritan LFGB",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/1000ml-BPA-Free-Custom-Logo-Gym_1600294830877.html",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Alibaba tritan transparente",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/1000ml-Custom-Transparent-Tritan-PP-Water_1600822243369.html",
+     "precio": "no publicado",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Chilat (botellas)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/al-por-mayor/botellas-deportivos",
+     "precio": "no publicado",
+     "verificacion": "pendiente"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
    }
   },
@@ -4418,7 +4588,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4430,6 +4600,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas en_riesgo. Marcas: patentes antiguas de dosificador de arroz; revisar INAPI."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Hueco de tamaño 10 kg en retail; revisar INAPI, PP código 5 y probar sello con 10 kg. -> proveedores"
     }
    ],
    "legal": {
@@ -4440,6 +4615,38 @@
      "veredicto": "en_riesgo"
     },
     "condicion": "Marcas: patentes antiguas de dosificador de arroz; revisar INAPI."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 40,
+     "precio_min_clp": 26990,
+     "precio_tipico_clp": 38000,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 7,
+     "carril_recomendado": "ambos",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.5,
+    "motivo": "Hueco de tamaño 10 kg en retail; revisar INAPI, PP código 5 y probar sello con 10 kg",
+    "siguiente_estado": "proveedores",
+    "dato": "estimado"
    }
   },
   {
@@ -4454,7 +4661,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4466,6 +4673,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Retail saturado y más barato (Paris $12.990, Easy $9.990); sin diferenciador. -> descartado"
     }
    ],
    "legal": {
@@ -4476,6 +4688,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "precio_min_clp": 12990,
+     "precio_tipico_clp": 23990,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.6,
+    "motivo": "Retail saturado y más barato (Paris $12.990, Easy $9.990); sin diferenciador",
+    "siguiente_estado": "descartado",
+    "dato": "estimado"
    }
   },
   {
@@ -4490,7 +4734,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4502,6 +4746,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Precio estimado muy sobre retail (Lider $7.990, Sodimac ~$14.000); poco gancho en video. -> descartado"
     }
    ],
    "legal": {
@@ -4512,6 +4761,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "precio_min_clp": 11990,
+     "precio_tipico_clp": 14500,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 4,
+     "carril_recomendado": "mercadolibre",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.4,
+    "motivo": "Precio estimado muy sobre retail (Lider $7.990, Sodimac ~$14.000); poco gancho en video",
+    "siguiente_estado": "descartado",
+    "dato": "estimado"
    }
   },
   {
@@ -4526,7 +4807,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4538,6 +4819,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Mejor del lote: $22.990 bajo los 2 niveles de retail ($42.475-$69.990); poner medidas y probar oxidación. -> proveedores"
     }
    ],
    "legal": {
@@ -4548,6 +4834,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 50,
+     "precio_min_clp": 14990,
+     "precio_tipico_clp": 43000,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 6,
+     "carril_recomendado": "ambos",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.75,
+    "motivo": "Mejor del lote: $22.990 bajo los 2 niveles de retail ($42.475-$69.990); poner medidas y probar oxidación",
+    "siguiente_estado": "proveedores",
+    "dato": "estimado"
    }
   },
   {
@@ -4562,7 +4880,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4574,6 +4892,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Competencia 3 y marketplaces 3: sets de 7 piezas a $11.690-16.990 en retail. -> descartado"
     }
    ],
    "legal": {
@@ -4584,6 +4907,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "precio_min_clp": 11690,
+     "precio_tipico_clp": 16990,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 8,
+     "carril_recomendado": "anuncios",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.25,
+    "motivo": "Competencia 3 y marketplaces 3: sets de 7 piezas a $11.690-16.990 en retail",
+    "siguiente_estado": "descartado",
+    "dato": "estimado"
    }
   },
   {
@@ -4598,7 +4953,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4610,6 +4965,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Pasa por poco; buen video pero precio igual al retail básico ($14.990); solo si el costo deja margen. -> proveedores"
     }
    ],
    "legal": {
@@ -4620,6 +4980,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 40,
+     "precio_min_clp": 6990,
+     "precio_tipico_clp": 25890,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 7,
+     "carril_recomendado": "ambos",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.25,
+    "motivo": "Pasa por poco; buen video pero precio igual al retail básico ($14.990); solo si el costo deja margen",
+    "siguiente_estado": "proveedores",
+    "dato": "estimado"
    }
   },
   {
@@ -4634,7 +5026,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4646,6 +5038,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio en_riesgo, marcas pasa. Solo \"cojín de comodidad\": prohibido decir dolor, lumbalgia, postura (ISP/Meta)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Howell instalado ($12.990), competencia 3, video 4; tarde. -> descartado"
     }
    ],
    "legal": {
@@ -4656,6 +5053,38 @@
      "veredicto": "pasa"
     },
     "condicion": "Solo \"cojín de comodidad\": prohibido decir dolor, lumbalgia, postura (ISP/Meta)."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "precio_min_clp": 5990,
+     "precio_tipico_clp": 15000,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 4,
+     "carril_recomendado": "mercadolibre",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.0,
+    "motivo": "Howell instalado ($12.990), competencia 3, video 4; tarde",
+    "siguiente_estado": "descartado",
+    "dato": "estimado"
    }
   },
   {
@@ -4670,7 +5099,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4682,6 +5111,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analisis+ficha",
+     "nota": "Doble cara con trigo casi no está en retail grande; exigir certificado acero 304 y aglutinante. -> proveedores"
     }
    ],
    "legal": {
@@ -4692,6 +5126,38 @@
      "veredicto": "pasa"
     },
     "condicion": ""
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Sin Google Trends"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "precio_min_clp": 9490,
+     "precio_tipico_clp": 10490,
+     "dato": "retail real (Falabella/Paris/Sodimac/Easy/Lider); ML no leído (403), sin lectura /ml"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 6,
+     "carril_recomendado": "ambos",
+     "dato": "estimado; Meta Ad Library no consultable"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generado por el analista (ver historial de turnos 2026-11-28 11:00Z)"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 4.4,
+    "motivo": "Doble cara con trigo casi no está en retail grande; exigir certificado acero 304 y aglutinante",
+    "siguiente_estado": "proveedores",
+    "dato": "estimado"
    }
   },
   {

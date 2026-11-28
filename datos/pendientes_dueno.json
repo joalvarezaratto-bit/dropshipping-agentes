@@ -129,6 +129,66 @@
    "estado": "por enviar",
    "asunto": "Quote pour-over coffee kit",
    "mensaje": "Hello, pour-over kit for Chile: dripper + borosilicate glass server + reusable filters (304 steel or cloth). Quote per kit for 100/300/500, MOQ, sample + shipping to Chile, borosilicate test report, reinforced packaging and 3-5% breakage replacement, lead time, intermediary fee. Target landed cost in Chile under ~CLP 11,000."
+  },
+  {
+   "id": "P-055",
+   "proveedor": "Metinca / MT SpA (Sodimac)",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos quitasol UV50 de 180 cm con base en espiral. ¿Lo venden al por mayor o con modalidad dropshipping? Por favor indíquennos: 1) precio por unidad con IVA y por volumen (10, 50 y 100 unidades), 2) pedido mínimo, 3) peso y medidas embalado, 4) plazo de entrega y stock, 5) ficha o certificación del factor UV50. Nuestro precio objetivo es $12.000 por unidad puesto en bodega, ¿es posible por volumen? También queremos comprar 1 muestra. Gracias.",
+   "precio_objetivo_clp": 12000,
+   "dato": "objetivo estimado"
+  },
+  {
+   "id": "P-055",
+   "proveedor": "Punta Ranco SpA (Kano, Paris)",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y queremos cotizar quitasol UV50 de 180 cm con base en espiral. ¿Trabajan venta al por mayor o dropshipping? Nos sirve saber: 1) precio por unidad con IVA y descuento por volumen (10, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) respaldo del factor UV50. Buscamos llegar a $12.000 por unidad puesto en bodega. Además queremos 1 muestra. Gracias.",
+   "precio_objetivo_clp": 12000,
+   "dato": "objetivo estimado"
+  },
+  {
+   "id": "P-055",
+   "proveedor": "Chilat",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Queremos importar quitasol UV50 de 180 cm con base en espiral y debemos hacer el pedido a China antes del 5 de diciembre. ¿Pueden cotizarlo? Indíquennos: 1) precio por unidad y por volumen (50, 100, 200), 2) pedido mínimo, 3) peso y medidas por unidad y caja, 4) plazo de producción y llegada a Chile, 5) costo total puesto en Chile con envío e impuestos, 6) muestra y su costo. Costo objetivo: $12.000 por unidad puesto en Chile. Gracias.",
+   "precio_objetivo_clp": 12000,
+   "dato": "objetivo estimado"
+  },
+  {
+   "id": "P-058",
+   "proveedor": "Global Latin Group",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos manta de picnic antiarena de 200x200 cm. ¿La tienen o pueden conseguirla, al por mayor o con dropshipping? Indíquennos: 1) precio por unidad con IVA y por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Necesitamos un costo de unos $6.000 por unidad puesto en bodega. ¿Podemos llegar a ese valor por volumen? Gracias.",
+   "precio_objetivo_clp": 6000,
+   "dato": "objetivo estimado"
+  },
+  {
+   "id": "P-058",
+   "proveedor": "EKOL",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Buscamos manta de picnic antiarena de 200x200 cm para vender en Chile. ¿Venden por mayor o dropshipping? Nos interesa: 1) precio por unidad con IVA y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra y su costo. Costo objetivo: $6.000 por unidad puesto en bodega. Gracias.",
+   "precio_objetivo_clp": 6000,
+   "dato": "objetivo estimado"
+  },
+  {
+   "id": "P-060",
+   "proveedor": "BL Importaciones (tienda ML)",
+   "fecha": "2026-11-28",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor/dropshipping",
+   "mensaje": "Hola, buenas tardes. Nos interesa su botella tritan de 1 litro con infusor y marcador de consumo. ¿Venden al por mayor o con dropshipping? Indíquennos: 1) precio por unidad y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Muy importante: certificado FDA o LFGB de TODA la botella (cuerpo, tapa, infusor y sellos). Costo objetivo: $9.000 por unidad puesto en bodega. Gracias.",
+   "precio_objetivo_clp": 9000,
+   "dato": "objetivo estimado"
   }
  ],
  "ordenes_muestra": [],
@@ -139,7 +199,10 @@
   "P-052 bolso cuadro bicicleta pantalla táctil; TPU, cierre sellado, sin logo, costo puesto",
   "P-047 Limpiapatas portátil para perros (silicona, pack 2-3; exigir FDA/LFGB)",
   "P-050 Kit para café de filtro (dripper + jarra borosilicato + filtro acero 304)",
-  "P-038 Zapatera apilable 6 cubos (precio por set)"
+  "P-038 Zapatera apilable 6 cubos (precio por set)",
+  "P-055 Quitasol de playa UV50 180 cm con base en espiral",
+  "P-058 Manta de picnic antiarena 200x200",
+  "P-060 Botella tritan 1 L con infusor y marcador de tiempo"
  ],
  "planes_de_prueba": []
 }

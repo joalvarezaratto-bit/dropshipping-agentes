@@ -1,6 +1,167 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T11:03:00Z",
+   "fin": "2026-11-28T11:25:00Z",
+   "acciones": [
+    "Cola+filtrado=12 ≥ mínimo: sin Cazador",
+    "Analistas sobre P-063..P-070 (sin lectura ML: la tomará /ml)",
+    "Fichas: P-063, P-066, P-068, P-070 a proveedores; P-064, P-065, P-067, P-069 descartados",
+    "P-055, P-058, P-060: proveedores buscados y verificados, a finanzas con falta_cotizar; 6 mensajes por enviar",
+    "P-047 y P-050 pasan finanzas y quedan en juez",
+    "Sin Juez: no es el turno de las 23 UTC y hubo uno hace menos de 24 h"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Trends; puntajes estimados"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "ok",
+     "nota": "Meta Ad Library no consultable; retail real"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "falla",
+     "nota": "ML 403; precios retail reales"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "ok",
+     "nota": "Sin reseñas reales; estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-063..P-070"
+     ],
+     "resultado": "ok",
+     "nota": "4 avanzan, 4 descartados"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060"
+     ],
+     "resultado": "ok",
+     "nota": "4 proveedores por producto, sin precios"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060"
+     ],
+     "resultado": "ok",
+     "nota": "Todos dudoso/pendiente; Alibaba no accesible"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060"
+     ],
+     "resultado": "ok",
+     "nota": "falta_cotizar en todos"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060"
+     ],
+     "resultado": "ok",
+     "nota": "6 borradores"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Costos estimados"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Sin holgura"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "No compiten con costo actual"
+    }
+   ],
+   "fallas": [
+    "analista-de-marketplaces: MercadoLibre devolvió 403; sin lectura en ml_chrome.json para P-063..P-070",
+    "Alibaba no accesible para el verificador"
+   ],
+   "busquedas_aprox": 80,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 4,
+    "proveedores": 4,
+    "finanzas": 3,
+    "juez": 3,
+    "TEST": 0,
+    "HOLD": 3,
+    "KILL": 28,
+    "descartado": 29
+   },
+   "resumen": "Se analizaron 8 ideas: 4 avanzan y 4 caen por precio de retail. Quitasol, manta y botella tienen proveedores pero ningún precio. P-047 y P-050 esperan al Juez sin costo real."
+  },
+  {
    "inicio": "2026-11-28T07:03:24Z",
    "fin": "2026-11-28T08:20:00Z",
    "acciones": [

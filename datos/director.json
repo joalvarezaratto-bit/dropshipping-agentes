@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-28T08:20:00Z",
+ "actualizado": "2026-11-28T11:25:00Z",
  "informe": {
-  "titulo": "Entraron 12 ideas nuevas; 4 cayeron y 3 avanzan, pero ningún proveedor publica precio",
-  "resumen": "Se leyeron 7 productos de temporada: 4 cayeron porque en tiendas grandes ya se venden más baratos que nuestro estimado (piscina, set de bochas, mochila escolar, ping pong) y 3 avanzan a proveedores (quitasol, manta antiarena, botella con infusor). Entraron 12 ideas nuevas de cocina y orden; todas pasaron Legal y esperan análisis. La zapatera P-038 compite mal contra un líder de $14.097 con +10 mil ventas. Sin costos reales, ningún producto puede llegar a TEST.",
+  "titulo": "8 ideas analizadas: 4 avanzan, 4 caen por precio; P-047 y P-050 listos para el Juez sin costo real",
+  "resumen": "Se analizaron 8 ideas de cocina y orden. Cayeron 4 (especiero, cajas de tela, organizador de refrigerador y cojín lumbar) porque en Falabella, Lider o Sodimac ya se venden más baratos que nuestro estimado. Avanzan el dispensador de arroz, el estante bajo lavaplatos (el mejor), el brazo para celular y la tabla de cortar. Quitasol, manta antiarena y botella tritan quedaron con proveedores buscados pero sin ningún precio publicado. Limpiapatas y kit de café pasaron finanzas: ambos con costo estimado y sin margen.",
   "destacados": [
-   "Piscina, bochas, mochila y ping pong descartados: Paris vende un set de ping pong a $4.990 y nosotros estimábamos $19.990.",
-   "Zapatera P-038: costo estimado $8.380, margen 39% y el líder cobra $14.097; solo sirve si el costo real baja a $6.500.",
-   "Limpiapatas P-047: en ML se vende a ~$5.975, 2,7 veces menos que lo estimado; pedimos costo ≤$3.000.",
-   "5 mensajes a proveedores listos para enviar (P-047 y P-050)."
+   "Estante bajo lavaplatos P-066: nuestro $22.990 queda bajo los modelos de 2 niveles de Falabella ($42.475-$69.990).",
+   "Limpiapatas P-047: con costo estimado $26.110 el margen es -72%; solo sirve si el costo real baja a ≤$3.000 (ML lo vende a ~$5.975).",
+   "Kit café P-050: margen 10,5% a $24.990; a $33.990 llega a ~30%, pero el único precio de China exige 2.000 unidades.",
+   "6 mensajes nuevos a proveedores listos (quitasol, manta, botella); el pedido del quitasol a China debe hacerse antes del 5-dic."
   ],
   "riesgos": [
-   "Sin precios de proveedores no hay TEST posible.",
-   "Quitasol: pedido a China debe hacerse antes del 5-dic para llegar al verano.",
-   "Ningún producto nuevo tiene lectura real de MercadoLibre (/ml pendiente)."
+   "Ningún producto tiene costo real: sin cotizaciones no hay TEST posible.",
+   "MercadoLibre devolvió 403 a los agentes: los 8 productos nuevos esperan lectura /ml en el Mac.",
+   "Meta Ad Library no se puede consultar: competencia en anuncios es estimada."
   ]
  },
  "decisiones_pendientes": [
@@ -82,6 +82,24 @@
    "productos": [
     "P-047",
     "P-050"
+   ]
+  },
+  {
+   "id": "D-006",
+   "fecha": "2026-11-28",
+   "tema": "Mensajes para quitasol, manta y botella",
+   "pregunta": "¿Puedes enviar los 6 mensajes a Metinca, Punta Ranco, Chilat (quitasol), Global Latin Group, EKOL (manta) y BL Importaciones (botella)? Están en Pendientes del dueño.",
+   "opciones": [
+    "Sí, esta semana",
+    "Solo el quitasol (urgente por el 5-dic)",
+    "No por ahora"
+   ],
+   "recomendacion": "Solo el quitasol (urgente por el 5-dic)",
+   "por_que": "Sin costo real el Juez no puede dar TEST; el quitasol tiene fecha límite para llegar al verano.",
+   "productos": [
+    "P-055",
+    "P-058",
+    "P-060"
    ]
   }
  ],
