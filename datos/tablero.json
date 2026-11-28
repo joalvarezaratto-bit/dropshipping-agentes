@@ -1846,6 +1846,11 @@
      "fecha": "2026-11-27",
      "etapa": "proveedores",
      "nota": "Buscador: 4 proveedores, sin precio de costo. Verificación y cotización próximo turno."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "Verificador: 4 proveedores dudosos (sin capacidad ni reembolso por escrito). ML: líder a $14.097 con +10mil vendidos y stock en Chile."
     }
    ],
    "proveedores": [
@@ -1855,7 +1860,7 @@
      "url": "https://www.mercadolibre.cl/pagina/feg4nxxi",
      "notas": "Vende cajas plegables de 6 (parecido, no igual); minorista; pedir precio por mayor y conectores.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Chilat (mayorista de organizadores)",
@@ -1863,7 +1868,7 @@
      "url": "https://www.chilat.com/al-por-mayor/organizadores-y-productos-de-almacenamiento",
      "notas": "Intermediario sin precio visible; flete de cajas grandes resta margen.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "CJ Dropshipping",
@@ -1871,7 +1876,7 @@
      "url": "https://cjdropshipping.com",
      "notas": "Sin listado; buscar '6 grid plastic shoe cube cabinet'.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "AliExpress (zapateras modulares)",
@@ -1879,7 +1884,7 @@
      "url": "https://www.aliexpress.com",
      "notas": "Sin listado concreto.",
      "precio": "no publicado",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
    ]
   },
@@ -2668,7 +2673,7 @@
    "evidencia": "Tendencia según Sodimac. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/category/scat923315/Maceteros-y-Accesorios",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2685,6 +2690,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML vende a $6.990 vs nuestro $19.990"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 3.8/10 → descartado: Puntajes clave <=3 y mercado real a $6.990 vs estimado $19.990"
     }
    ],
    "legal": {
@@ -2696,6 +2706,32 @@
      "veredicto": "en_riesgo",
      "condicion": "Sin 'Woolly Pocket'; no copia exacta de modelo con marca."
     }
+   },
+   "analisis": {
+    "demanda": {
+     "resumen": "Puntaje 4/10 estimado, sin Google Trends; estacional primavera-verano, ventana corta",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "resumen": "No verificado en Meta/TikTok; video 4/10, competencia 3/10; Falabella 7 bolsillos $13.490; recomienda ML",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "resumen": "ML real $6.555-6.990, 564 res., máx +100, 0 llegan mañana; guerra media",
+     "dato": "real (ML 2026-11-27)"
+    },
+    "resenas": {
+     "resumen": "Devolución media 10-15% (estimado): fieltro se estira, plantas se secan",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Fieltro PET >=2 mm, respaldo firme, ojales inoxidables"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 3.8,
+    "motivo": "Puntajes clave <=3 y mercado real a $6.990 vs estimado $19.990",
+    "siguiente_estado": "descartado"
    }
   },
   {
@@ -2711,7 +2747,7 @@
    "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2728,6 +2764,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "ML mediana con ventas $5.975"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 6.0/10 → proveedores: Mejor video y bajo riesgo; solo sirve en pack o precio $9.990-11.990 si el costo es bajo"
     }
    ],
    "legal": {
@@ -2739,6 +2780,32 @@
      "veredicto": "en_riesgo",
      "condicion": "Prohibido 'MudBuster'; llamarlo 'limpiapatas portátil'; diseño no idéntico."
     }
+   },
+   "analisis": {
+    "demanda": {
+     "resumen": "Puntaje 4/10 estimado; pico mayo-agosto",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "resumen": "Video 8/10, competencia 6/10; Easy.cl $8.990-9.900; solo con pack o $9.990-11.990",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "resumen": "ML real $3.500-5.975, 412 res., máx +100; guerra media",
+     "dato": "real (ML 2026-11-27)"
+    },
+    "resenas": {
+     "resumen": "Devolución baja 4-8% (estimado); queja: talla",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Silicona con declaración FDA/LFGB, cerdas suaves, vaso sin BPA"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 6.0,
+    "motivo": "Mejor video y bajo riesgo; solo sirve en pack o precio $9.990-11.990 si el costo es bajo",
+    "siguiente_estado": "proveedores"
    }
   },
   {
@@ -3051,7 +3118,7 @@
    "evidencia": "Estimado; sin datos de ventas del kit.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3068,6 +3135,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML vende a $9.990 vs nuestro $24.990"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "fichas",
+     "nota": "Ficha 5.2/10 → proveedores: Precio de mercado $19.270-33.990 cae en rango; pedir borosilicato y reposición por rotura"
     }
    ],
    "legal": {
@@ -3079,6 +3151,32 @@
      "veredicto": "en_riesgo",
      "condicion": "Sin V60/Hario/Chemex; rechazar copia de la Chemex."
     }
+   },
+   "analisis": {
+    "demanda": {
+     "resumen": "Puntaje 6/10 estimado; café crece ~10% al año",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "resumen": "Video 5/10, competencia 4/10; Hario domina; empezar por ML",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "resumen": "ML real kit V60 $19.270 (+50 vendidos); Falabella kit $33.990; guerra alta",
+     "dato": "real (ML 2026-11-27)"
+    },
+    "resenas": {
+     "resumen": "Devolución media 8-12% (estimado): rotura de vidrio, sedimento",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Borosilicato, acero 304, embalaje reforzado"
+    }
+   },
+   "ficha": {
+    "puntaje_promedio": 5.2,
+    "motivo": "Precio de mercado $19.270-33.990 cae en rango; pedir borosilicato y reposición por rotura",
+    "siguiente_estado": "proveedores"
    }
   },
   {
@@ -3594,15 +3692,28 @@
    "evidencia": "Real: se vende en Paris, Falabella y Sodimac a $20.000-$60.000 (Ekol 150 cm $21.350). Precio nuestro estimado.",
    "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-056",
@@ -3617,15 +3728,28 @@
    "evidencia": "Real: Paris $29.990 (antes $59.990), Sodimac 210x140 $26.990. Mucha competencia.",
    "url": "https://www.paris.cl/piscina-inflable-familiar-200x125x50cm-fondo-antideslizante-inflador-MKIB7UKEAU.html",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-057",
@@ -3640,15 +3764,29 @@
    "evidencia": "Estimado: sin precio chileno confirmado; pide lectura /ml. Producto con años en anuncios.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Descartado por Legal: dupe de diseño protegido (Fatboy/Lamzac)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "no_pasa",
+     "condicion": "Dupe de sofá Lamzac (Fatboy, patente de diseño US D764823; demandas a otros vendedores)"
+    }
+   }
   },
   {
    "id": "P-058",
@@ -3663,15 +3801,28 @@
    "evidencia": "Estimado: precio chileno no confirmado; competencia genérica podría estar bajo $15.000.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-059",
@@ -3686,15 +3837,28 @@
    "evidencia": "Estimado: referencia solo de ML Colombia; sin precio chileno.",
    "url": "https://articulo.mercadolibre.com.co/MCO-1789255970-oye-jugar-principiante-set-bochas-con-8-pelotas-de-bochas-_JM",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-060",
@@ -3709,15 +3873,28 @@
    "evidencia": "Real: Lider $50.990 (1 L) y $35.990 (710 ml). Precio en ML sin confirmar.",
    "url": "https://www.lider.cl/ip/menaje-cocina/botella-hydracy-1000-ml-marcador-de-tiempo-con-infusor-de-frutas/00489708284022",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-061",
@@ -3732,15 +3909,28 @@
    "evidencia": "Real: packs parecidos $24.990-$29.990 en Falabella, Ripley y Lider. Voluminoso y estacional.",
    "url": "https://simple.ripley.cl/mochila-infantil-escolar-con-ruedas-set-de-3-piezas-mpm10003176350",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    }
+   }
   },
   {
    "id": "P-062",
@@ -3755,15 +3945,28 @@
    "evidencia": "Estimado: Lider vende sets de paletas sin red retráctil; sin precio.",
    "url": "https://www.lider.cl/ip/disciplinas/set-de-palas-de-ping-pong-fbsport-para-tenis-de-mesa-con-4-raquetas-y-8-pelotas/00694141809064",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador: temporada_chile"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "legal",
+     "nota": "Legal: pasa/en_riesgo con condiciones (rotulado en español, sin marcas ni licencias)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa"
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   }
  ]
 }
