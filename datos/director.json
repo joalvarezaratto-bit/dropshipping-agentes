@@ -71,6 +71,14 @@
       "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
     }
   ],
-  "indicaciones_dueno": [],
+  "indicaciones_dueno": [
+    {
+      "id": "I-001",
+      "fecha": "2026-11-28",
+      "vigente": true,
+      "una_vez": true,
+      "texto": "Turno especial pedido por el dueño: pasa por todo el equipo los productos con lectura real de MercadoLibre (datos/ml_chrome.json). 1) Aplica el filtro de precio de ML a cola y filtrado. 2) Analiza los que sobreviven (prioridad: P-041 chaleco de pesca, P-044 hamaca doble, P-052 bolso de bici, P-049 prensa francesa) y llévalos lo más lejos posible (proveedores y finanzas). 3) Corre el consejo de mentores y el Juez en este turno aunque no sea las 23 UTC, sobre todo lo que esté en juez o HOLD, incluido P-035 biombo, P-036, P-028 y P-038, usando las lecturas de ML como dato real. Al terminar marca esta indicación como vigente:false."
+    }
+  ],
   "conversacion": []
 }
