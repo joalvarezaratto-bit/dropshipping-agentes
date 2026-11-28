@@ -15,10 +15,11 @@ Pedido: `$ARGUMENTS` (vacío = los productos que tocan; o ids como `P-040 P-041`
 5. Por cada producto arma 2-4 palabras clave del producto genérico (sin marca), en minúsculas, sin tildes y unidas con guiones (ej. `biombo-separador-de-ambientes`). Usa `browser_batch`: `navigate` a `https://listado.mercadolibre.cl/<palabras>` → `computer wait 3` → `javascript_tool` con el contenido de `herramientas/ml_extractor.js`.
    - Si la página dice "revisión de seguridad", espera 6 segundos y vuelve a leer. **Si aparece un captcha que pide hacer algo, no lo resuelvas**: detente, avisa al dueño que lo resuelva él en Chrome y sigue cuando diga.
    - Si no hay resultados o son de otro producto, prueba otras palabras (máximo 2 intentos).
+   - **Fotos para el Curador de diseño:** después de extraer, toma `computer zoom` de la fila de las primeras publicaciones (región bajo los filtros, que muestre fotos, títulos y precios) con `save_to_disk: true` y `scale: 0.6`, y copia el archivo a `datos/fotos/<id>/ml_1.jpg` (crea la carpeta). Una sola imagen por producto, máximo ~300 KB.
 6. Guarda en `datos/ml_chrome.json`, en `productos.<id>`:
    `{"fecha","busqueda","url","resultados","precio_min_clp","precio_mediana_clp","precio_mediana_con_ventas_clp","top10_llega_manana","top10_oficial_o_lider","top10_internacional","max_vendidos","lectura","top10":[...],"dato":"real"}`
    `precio_mediana_con_ventas_clp` = mediana de los precios de las publicaciones del top 10 con +100 vendidos o más (si no hay ninguna, 0). Compáralo con `precio_estimado_clp` del producto y dilo en la lectura. `lectura` = 2-3 frases en español simple: ¿hay demanda probada (algo con +100 vendidos o más)?, rango de precios, ¿quién domina (tiendas oficiales que llegan mañana = hace falta stock en Chile; internacionales baratos = guerra de precios)? Nunca inventes: solo lo que leíste. Actualiza `actualizado`.
-7. Valida el JSON (`python3 -m json.tool datos/ml_chrome.json > /dev/null`), luego `git add datos/ml_chrome.json && git commit -m "ML desde Chrome: <ids>" && git push` (si falla, `git pull --rebase` y reintenta).
+7. Valida el JSON (`python3 -m json.tool datos/ml_chrome.json > /dev/null`), luego `git add datos/ml_chrome.json datos/fotos && git commit -m "ML desde Chrome: <ids>" && git push` (si falla, `git pull --rebase` y reintenta).
 8. Cierra la pestaña que abriste. Termina con una tabla corta: id · más vendido · precio mín/mediana · llegan mañana · oficiales · internacionales.
 
 ## Nunca

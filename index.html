@@ -94,7 +94,7 @@ a{color:var(--teal)}
 </head>
 <body>
 <header><div class="wrap">
- <div><h1>Agencia de dropshipping · Chile</h1><p>22 agentes buscan, filtran y validan productos cada 4 horas. Nadie gasta: el dueño decide.</p></div>
+ <div><h1>Agencia de dropshipping · Chile</h1><p>23 agentes buscan, filtran y validan productos cada 4 horas. Nadie gasta: el dueño decide.</p></div>
  <p id="upd">Cargando…</p>
 </div></header>
 <nav><div class="wrap">
@@ -202,7 +202,7 @@ function prodHTML(p){
  ${kv(Object.fromEntries(Object.entries({problema:p.problema,precio_estimado:p.precio_estimado_clp?clp(p.precio_estimado_clp):null,fuente:p.fuente,evidencia:p.evidencia,url:p.url,falta:p.falta,revisar_en:p.revisar_en}).filter(([,v])=>v)))}
  ${mlHTML(ML[p.id])}
  ${bloques}
- ${p.mentores?.length?`<h4 style="margin:14px 0 2px">Consejo de mentores</h4>`+p.mentores.map(m=>`<div style="font-size:13px;margin:4px 0"><b>${esc(m.mentor)}</b> · ${esc(m.veredicto)}${m.nota_0_10!=null?" · "+esc(m.nota_0_10)+"/10":""}<br><span class="muted">${esc((m.por_que||[]).join(" · "))}</span>${m.cambios?.length?`<br><span class="muted">Cambiaría: ${esc(m.cambios.join(" · "))}</span>`:""}</div>`).join(""):""}
+ ${p.diseno?`<h4 style="margin:14px 0 2px">Diseño (Curador)</h4><div style="font-size:13px">${p.diseno.vista===false?"Sin fotos para mirar":`<b>${esc(p.diseno.nota_general)}/10</b> · se ve ${esc(p.diseno.vs_competencia||"")} que la competencia<br><span class="muted">${esc(p.diseno.resumen||"")}</span>${p.diseno.como_presentarlo?.length?`<br><span class="muted">Presentarlo: ${esc(p.diseno.como_presentarlo.join(" · "))}</span>`:""}`}</div>`:""}${p.mentores?.length?`<h4 style="margin:14px 0 2px">Consejo de mentores</h4>`+p.mentores.map(m=>`<div style="font-size:13px;margin:4px 0"><b>${esc(m.mentor)}</b> · ${esc(m.veredicto)}${m.nota_0_10!=null?" · "+esc(m.nota_0_10)+"/10":""}<br><span class="muted">${esc((m.por_que||[]).join(" · "))}</span>${m.cambios?.length?`<br><span class="muted">Cambiaría: ${esc(m.cambios.join(" · "))}</span>`:""}</div>`).join(""):""}
  ${p.historial?.length?`<h4 style="margin:14px 0 2px">Historial</h4>`+p.historial.map(h=>`<div class="muted" style="font-size:13px">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}
  </div></details>`}
 
@@ -252,7 +252,7 @@ function pintarTablero(){
  (U?.fallas||[]).forEach(f=>EQ.forEach(a=>{if(String(f).toLowerCase().includes(a.id))falloUlt.add(a.id)}));
  const estado=a=>!T.length?["","Sin turnos"]:falloUlt.has(a.id)?["err","Falló"]:enUlt.has(a.id)?["ok","Trabajó"]:["wait","En espera"];
  document.getElementById("eqsub").textContent=`${EQ.length} agentes · ${T.length?"último turno "+fecha(U.inicio):"aún sin turnos"}`;
- const ETAPAS=[["Buscar","cola",["cazador-de-productos"]],["Legal","cola",["filtro-regulatorio","filtro-de-marcas"]],["Analizar","filtrado",["validador-de-demanda","espia-de-anuncios","analista-de-marketplaces","analista-de-resenas","analista-de-materiales","redactor-de-fichas"]],["Proveedores","proveedores",["buscador-de-proveedores","verificador-de-proveedores","cotizador-y-comparador","negociador"]],["Finanzas","finanzas",["calculadora-de-costo-puesto","analista-de-margen","fijador-de-precios"]],["Juez","juez",["juez-go-no-go","abogado-del-diablo","coordinador-de-muestras"]],["Decisión","",[]]];
+ const ETAPAS=[["Buscar","cola",["cazador-de-productos"]],["Legal","cola",["filtro-regulatorio","filtro-de-marcas"]],["Analizar","filtrado",["validador-de-demanda","espia-de-anuncios","analista-de-marketplaces","analista-de-resenas","analista-de-materiales","redactor-de-fichas"]],["Proveedores","proveedores",["buscador-de-proveedores","verificador-de-proveedores","cotizador-y-comparador","negociador"]],["Finanzas","finanzas",["calculadora-de-costo-puesto","analista-de-margen","fijador-de-precios"]],["Juez","juez",["curador-de-diseno","juez-go-no-go","abogado-del-diablo","coordinador-de-muestras"]],["Decisión","",[]]];
  const ico=id=>EQ.find(a=>a.id===id)?.icono||"";
  document.getElementById("flow").innerHTML=ETAPAS.map(([t,e,ids],i)=>{
   const n=e?c[e]:null;const live=ids.some(id=>enUlt.has(id));

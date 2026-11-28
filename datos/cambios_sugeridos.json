@@ -266,6 +266,16 @@
       "impacto": "alto",
       "estado": "aplicado",
       "aprobado": "2026-11-27"
+    },
+    {
+      "id": "C-016",
+      "fecha": "2026-11-28",
+      "origen": "Pedido del dueño",
+      "agente": "curador-de-diseno (nuevo)",
+      "titulo": "Curador de diseño: ¿se ve bien y le gustará a la gente?",
+      "cambio": "Nuevo agente que mira fotos reales (datos/fotos/<id>/ desde Chrome, o imágenes públicas del proveedor) y puntúa calidad percibida, estética para Chile, atractivo en video y fotos del proveedor; compara con lo más vendido en ML. Corre en el turno del Juez antes de los mentores (máx. 4 productos). El Juez no da TEST si la nota es ≤4 o se ve peor que la competencia sin cómo mejorarlo. /ml guarda una captura del listado por producto.",
+      "estado": "aplicado",
+      "aplicado": "2026-11-28"
     }
   ]
 }
