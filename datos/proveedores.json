@@ -38,7 +38,11 @@
     "P-035",
     "P-036",
     "P-028",
-    "P-038"
+    "P-038",
+    "P-041",
+    "P-044",
+    "P-049",
+    "P-052"
    ],
    "verificacion": "dudoso",
    "notas": "Sin listado encontrado; buscar a mano."
@@ -132,6 +136,116 @@
    ],
    "verificacion": "pendiente",
    "notas": "Sin listado concreto."
+  },
+  {
+   "nombre": "Chaleco de pesca de malla (Paris.cl)",
+   "tipo": "local",
+   "url": "https://www.paris.cl/chaleco-de-pesca-ajustable-de-malla-con-mochila-talla-estandar-verde-MK8ZY5JE1K.html",
+   "productos": [
+    "P-041"
+   ],
+   "verificacion": "dudoso",
+   "notas": "minorista/competidor, sin precio mayorista"
+  },
+  {
+   "nombre": "Falabella: vendedores de chalecos (Pokee/Ekolmac, Rinfal, Vkchampion)",
+   "tipo": "local",
+   "url": "https://www.falabella.com/falabella-cl/shop/chaleco-de-pesca",
+   "productos": [
+    "P-041"
+   ],
+   "verificacion": "dudoso",
+   "notas": "retail $45.990-80.990; identificar importadores y pedir precio por mayor"
+  },
+  {
+   "nombre": "Tienda Mundoshop (ML)",
+   "tipo": "local",
+   "url": "https://www.mercadolibre.cl/tienda/mundoshop",
+   "productos": [
+    "P-041"
+   ],
+   "verificacion": "dudoso",
+   "notas": "sin revisar qué vende"
+  },
+  {
+   "nombre": "Hamaca con mosquitero 240x140 (Paris.cl, vendedor externo)",
+   "tipo": "local",
+   "url": "https://www.paris.cl/hamaca-con-mosquitero-240x140-MKEHLJTJGL.html",
+   "productos": [
+    "P-044"
+   ],
+   "verificacion": "dudoso",
+   "notas": "cifras del vendedor sin verificar"
+  },
+  {
+   "nombre": "Hamaca outdoor (Ripley)",
+   "tipo": "local",
+   "url": "https://simple.ripley.cl/hamaca-outdoor-mpm10003484717",
+   "productos": [
+    "P-044"
+   ],
+   "verificacion": "dudoso",
+   "notas": "minorista; verificar ficha"
+  },
+  {
+   "nombre": "AliExpress hamacas",
+   "tipo": "china",
+   "url": "https://www.aliexpress.com/category/37042003/hammocks.html",
+   "productos": [
+    "P-044"
+   ],
+   "verificacion": "dudoso",
+   "notas": "categoría; referencia ~USD 45 hamaca doble, sobre el objetivo"
+  },
+  {
+   "nombre": "Cuiscent 1L vendedor Centec (Paris.cl)",
+   "tipo": "local",
+   "url": "https://www.paris.cl/cafetera-francesa-premium-de-acero-inoxidable-cuiscent-1lt-MK7CQWP5IN.html",
+   "productos": [
+    "P-049"
+   ],
+   "verificacion": "dudoso",
+   "notas": "retail $26.910; vidrio+acero 304; pedir mayor a Centec"
+  },
+  {
+   "nombre": "Quality Design 1L (Easy.cl)",
+   "tipo": "local",
+   "url": "https://www.easy.cl/prensa-francesa-1-litro-quality-design-cafetera-francesa-color-blanco-mka0wnorhb/p",
+   "productos": [
+    "P-049"
+   ],
+   "verificacion": "dudoso",
+   "notas": "referencia"
+  },
+  {
+   "nombre": "Rockbros 009-4 (Easy.cl)",
+   "tipo": "local",
+   "url": "https://www.easy.cl/bolso-para-bicicleta-con-soporte-para-telefono-rockbros-009-4-mkmfdhzhvs/p",
+   "productos": [
+    "P-052"
+   ],
+   "verificacion": "dudoso",
+   "notas": "marca con logo: solo referencia"
+  },
+  {
+   "nombre": "Bolso triangular ONWHEELS (Ripley, fabricado en Chile)",
+   "tipo": "local",
+   "url": "https://simple.ripley.cl/bolso-triangulo-dos-posiciones-mpm00001564981",
+   "productos": [
+    "P-052"
+   ],
+   "verificacion": "dudoso",
+   "notas": "posible fabricante local; sin confirmar ventana táctil"
+  },
+  {
+   "nombre": "AliExpress",
+   "tipo": "china",
+   "url": "https://www.aliexpress.com",
+   "productos": [
+    "P-052"
+   ],
+   "verificacion": "dudoso",
+   "notas": "buscar 'bicycle frame bag touch screen phone'"
   }
  ]
 }

@@ -1796,6 +1796,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Demanda probada en ML (+500 vendidos), pero 9/10 llegan mañana; costo puesto objetivo ≤ ~$9.200 (estimado precio÷2,5). Riesgo: talla y cierres."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
     }
    ],
    "legal": {
@@ -1861,7 +1866,41 @@
    "ficha": {
     "resumen": "Demanda probada en ML (+500 vendidos), pero 9/10 llegan mañana; costo puesto objetivo ≤ ~$9.200 (estimado precio÷2,5). Riesgo: talla y cierres.",
     "fuente": "redactor-de-fichas 2026-11-28"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Chaleco de pesca de malla (Paris.cl)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/chaleco-de-pesca-ajustable-de-malla-con-mochila-talla-estandar-verde-MK8ZY5JE1K.html",
+     "notas": "minorista/competidor, sin precio mayorista",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Falabella: vendedores de chalecos (Pokee/Ekolmac, Rinfal, Vkchampion)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/shop/chaleco-de-pesca",
+     "notas": "retail $45.990-80.990; identificar importadores y pedir precio por mayor",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Tienda Mundoshop (ML)",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/tienda/mundoshop",
+     "notas": "sin revisar qué vende",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "notas": "buscar 'mesh fishing vest multi pockets'",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    }
+   ]
   },
   {
    "id": "P-042",
@@ -2048,6 +2087,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Mejor del lote: nadie llega mañana, retail Sodimac $26.990; exigir ensayo de carga y kN en mosquetones. Costo puesto objetivo ≤ ~$8.000 (estimado)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
     }
    ],
    "legal": {
@@ -2113,7 +2157,41 @@
    "ficha": {
     "resumen": "Mejor del lote: nadie llega mañana, retail Sodimac $26.990; exigir ensayo de carga y kN en mosquetones. Costo puesto objetivo ≤ ~$8.000 (estimado).",
     "fuente": "redactor-de-fichas 2026-11-28"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Hamaca con mosquitero 240x140 (Paris.cl, vendedor externo)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/hamaca-con-mosquitero-240x140-MKEHLJTJGL.html",
+     "notas": "cifras del vendedor sin verificar",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Hamaca outdoor (Ripley)",
+     "tipo": "local",
+     "url": "https://simple.ripley.cl/hamaca-outdoor-mpm10003484717",
+     "notas": "minorista; verificar ficha",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "AliExpress hamacas",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com/category/37042003/hammocks.html",
+     "notas": "categoría; referencia ~USD 45 hamaca doble, sobre el objetivo",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "notas": "buscar 'double camping hammock parachute nylon'",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    }
+   ]
   },
   {
    "id": "P-045",
@@ -2385,6 +2463,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: El más débil de los 4: precio sobre retail ($9.890-12.990); solo vale si doble pared real y costo ≤ ~$8.000-9.200 (estimado)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
     }
    ],
    "legal": {
@@ -2449,7 +2532,33 @@
    "ficha": {
     "resumen": "El más débil de los 4: precio sobre retail ($9.890-12.990); solo vale si doble pared real y costo ≤ ~$8.000-9.200 (estimado).",
     "fuente": "redactor-de-fichas 2026-11-28"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Cuiscent 1L vendedor Centec (Paris.cl)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/cafetera-francesa-premium-de-acero-inoxidable-cuiscent-1lt-MK7CQWP5IN.html",
+     "notas": "retail $26.910; vidrio+acero 304; pedir mayor a Centec",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Quality Design 1L (Easy.cl)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/prensa-francesa-1-litro-quality-design-cafetera-francesa-color-blanco-mka0wnorhb/p",
+     "notas": "referencia",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "notas": "buscar 'double wall 304 stainless steel french press 1000ml'",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    }
+   ]
   },
   {
    "id": "P-050",
@@ -2629,6 +2738,11 @@
      "fecha": "2026-11-28",
      "etapa": "redactor",
      "nota": "proveedores: Tendencia creciente (Decathlon +63% ruta) pero precios $4.690-8.000 en bolsos básicos; el costo real decide (≤ ~$7.200 estimado)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "proveedores",
+     "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
     }
    ],
    "legal": {
@@ -2694,7 +2808,41 @@
    "ficha": {
     "resumen": "Tendencia creciente (Decathlon +63% ruta) pero precios $4.690-8.000 en bolsos básicos; el costo real decide (≤ ~$7.200 estimado).",
     "fuente": "redactor-de-fichas 2026-11-28"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Rockbros 009-4 (Easy.cl)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/bolso-para-bicicleta-con-soporte-para-telefono-rockbros-009-4-mkmfdhzhvs/p",
+     "notas": "marca con logo: solo referencia",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Bolso triangular ONWHEELS (Ripley, fabricado en Chile)",
+     "tipo": "local",
+     "url": "https://simple.ripley.cl/bolso-triangulo-dos-posiciones-mpm00001564981",
+     "notas": "posible fabricante local; sin confirmar ventana táctil",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "notas": "buscar 'bike top tube bag TPU touch screen'",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "AliExpress",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com",
+     "notas": "buscar 'bicycle frame bag touch screen phone'",
+     "precio": "no publicado (mayorista)",
+     "verificacion": "dudoso"
+    }
+   ]
   },
   {
    "id": "P-053",
