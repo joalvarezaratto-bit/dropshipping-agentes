@@ -6096,7 +6096,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6123,6 +6123,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador encontró proveedores; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -6182,7 +6187,14 @@
      "url": "https://syncee.com/product/727418_83079_9677935083826/yoga-block-and-strap-set-for-stability",
      "precio_publicado": "sin precio (requiere cuenta)"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún proveedor sirve para el set completo con costo real. Colchoneta 8 mm Dropi $11.900 (real) + envío estimado $4.500. Armar el set con 2-3 proveedores da ~$39.970+ (sobre el precio de venta $24.990).",
+    "falta": "falta precio de set completo en AliExpress/CJ, envío real de Dropi, correa y banda",
+    "fecha": "2026-11-28"
+   }
   },
   {
    "id": "P-081",
@@ -6281,7 +6293,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6308,6 +6320,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador encontró proveedores; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -6385,7 +6402,14 @@
      "url": "https://es.aliexpress.com/item/1005013393260618.html",
      "precio_publicado": "puesto $58.191-$64.656"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Mejor referencia real: Brandealo $29.679 con IVA (techo, sin despacho). Promoimport y Easy Power (mismo modelo, mín. 25 u.) sin precio; AliExpress puesto $27.727-$125.629 sin envío, llega tarde para el verano.",
+    "falta": "falta cotizar Promoimport (mensaje listo en mayoristas_chrome.json) y Easy Power",
+    "fecha": "2026-11-28"
+   }
   },
   {
    "id": "P-084",
@@ -6400,7 +6424,7 @@
    "evidencia": "Estimado; funciona a pilas (revisar Legal) | ML (real, 28-nov): se vende a $18915",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6432,6 +6456,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador encontró proveedores; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -6497,7 +6526,14 @@
      "url": "https://www.alibaba.com/showroom/cocktail-smoker-kit.html",
      "precio_publicado": "sin precio; mínimos 10-500 u."
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Sin costo real. Referencia estimada AliExpress USD 24-43 (~$28.900-51.800 con IVA), sobre el precio real de ML $18.915. Proveedores A las Rocas y Alibaba fábricas descartados.",
+    "falta": "falta leer una ficha concreta de AliExpress con /ali y buscar mayorista chileno; revisar patente Smoking Gun",
+    "fecha": "2026-11-28"
+   }
   },
   {
    "id": "P-085",
