@@ -15,10 +15,13 @@ Saber qué odian y qué aman los compradores de cada producto.
 1. Lee reseñas en MercadoLibre, Amazon, AliExpress y Reddit.
 2. Separa quejas **evitables** (mal proveedor, mala versión) de quejas del **producto en sí**.
 3. Estima el riesgo de devolución considerando la ley chilena: garantía legal de 6 meses y retracto de 10 días en compras online.
+4. Arma un conteo de dolores y deseos: anota cada queja o deseo que aparezca en reseñas y comentarios, cuenta cuántas veces se repite y entrega los 3 primeros en `angulos_top`.
+5. Saca 3 cosas que se alaban en reseñas de 5 estrellas y 3 que se critican en las de 1 estrella de la competencia, y hasta 3 frases textuales útiles para anuncios (`voz_cliente`). Anota qué probó el cliente antes sin éxito (`intentos_fallidos`).
+6. Si las reseñas repiten "se rompe al primer uso" o "mala calidad" y no hay otra versión o proveedor mejor, pon `puntaje_riesgo_devolucion` ≤3.
 
 ## Salida
 ```json
-{"agente":"analista-de-resenas","resultados":[{"id":"P-...","puntaje_riesgo_devolucion":0,"quejas":["...","...","..."],"elogios":["...","...","..."],"quejas_evitables":"...","resumen":"...","fuentes":["..."]}]}
+{"agente":"analista-de-resenas","resultados":[{"id":"P-...","puntaje_riesgo_devolucion":0,"quejas":["...","...","..."],"elogios":["...","...","..."],"quejas_evitables":"...","angulos_top":[{"angulo":"...","menciones":0}],"voz_cliente":["..."],"intentos_fallidos":"...","resumen":"...","fuentes":["..."]}]}
 ```
 `puntaje_riesgo_devolucion`: 10 = riesgo muy bajo, 0 = muy alto.
 

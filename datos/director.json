@@ -1,71 +1,76 @@
 {
- "actualizado": "2026-11-27T23:40:00Z",
- "informe": {
-  "titulo": "Entraron 15 productos de nichos; 5 de 7 analizados cayeron y 2 avanzan a proveedores",
-  "resumen": "Se cazaron 15 productos de nichos de pasión (café, pesca, camping, mascotas, ciclismo) y los 15 pasaron Legal, 6 con condiciones. De los 7 productos que esperaban análisis, 5 cayeron (candado, cama donut, cojín de cuello, bolso de techo, banqueta) por precio sin holgura frente a Falabella, Paris y Sodimac. Avanzan a proveedores el cerrojo portátil (P-028) y la zapatera modular (P-038). El biombo (P-035) y el film térmico (P-036) tienen mensajes listos para proveedores, pero siguen sin costo real.",
-  "destacados": [
-   "Zapatera P-038: retail $24.000-29.990 vs nuestro $15.990 estimado; ojo con conectores débiles.",
-   "Biombo P-035: Metinca lo vende al público a $69.990; necesitamos costo ≤ ~$20.000 para vender a $39.990.",
-   "Film P-036: Tesa vende a $4.790-8.790 al público; difícil revender a $15.990 (Shein $8.290)."
+  "actualizado": "2026-11-28T01:08:11Z",
+  "informe": {
+    "titulo": "Entraron 15 productos de nichos; 5 de 7 analizados cayeron y 2 avanzan a proveedores",
+    "resumen": "Se cazaron 15 productos de nichos de pasión (café, pesca, camping, mascotas, ciclismo) y los 15 pasaron Legal, 6 con condiciones. De los 7 productos que esperaban análisis, 5 cayeron (candado, cama donut, cojín de cuello, bolso de techo, banqueta) por precio sin holgura frente a Falabella, Paris y Sodimac. Avanzan a proveedores el cerrojo portátil (P-028) y la zapatera modular (P-038). El biombo (P-035) y el film térmico (P-036) tienen mensajes listos para proveedores, pero siguen sin costo real.",
+    "destacados": [
+      "Zapatera P-038: retail $24.000-29.990 vs nuestro $15.990 estimado; ojo con conectores débiles.",
+      "Biombo P-035: Metinca lo vende al público a $69.990; necesitamos costo ≤ ~$20.000 para vender a $39.990.",
+      "Film P-036: Tesa vende a $4.790-8.790 al público; difícil revender a $15.990 (Shein $8.290)."
+    ],
+    "riesgos": [
+      "Ningún producto tiene costo real: nadie puede llegar a TEST.",
+      "MercadoLibre Chile sigue bloqueado (403): sin ventas reales de ML.",
+      "Hay 15 productos nuevos en cola de análisis."
+    ]
+  },
+  "decisiones_pendientes": [
+    {
+      "id": "D-001",
+      "fecha": "2026-11-27",
+      "tema": "Precios en Dropi y mensajes a proveedores",
+      "pregunta": "¿Puedes revisar en Dropi P-035, P-036, P-028 y P-038, y enviar los 3 mensajes de cotización listos en 'Pendientes del dueño'?",
+      "opciones": [
+        "Sí, esta semana",
+        "No tengo cuenta de Dropi todavía",
+        "Sigan solo con proveedores públicos"
+      ],
+      "recomendacion": "Sí, esta semana",
+      "por_que": "Sin un costo real el Juez no puede dar TEST. Tesa y Metinca son proveedores locales identificables.",
+      "productos": [
+        "P-035",
+        "P-036",
+        "P-028",
+        "P-038"
+      ]
+    },
+    {
+      "id": "D-002",
+      "fecha": "2026-11-27",
+      "tema": "Collar relicario (HOLD)",
+      "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes del 20 de diciembre para llegar a San Valentín. ¿Lo dejamos como prioridad del equipo de Proveedores?",
+      "opciones": [
+        "Sí, prioridad",
+        "No, esperar",
+        "Descartarlo"
+      ],
+      "recomendacion": "Sí, prioridad",
+      "por_que": "Es el único con margen de 41% (estimado) y tiene una fecha clara: pedir antes del 10 de enero.",
+      "productos": [
+        "P-002"
+      ]
+    }
   ],
-  "riesgos": [
-   "Ningún producto tiene costo real: nadie puede llegar a TEST.",
-   "MercadoLibre Chile sigue bloqueado (403): sin ventas reales de ML.",
-   "Hay 15 productos nuevos en cola de análisis."
-  ]
- },
- "decisiones_pendientes": [
-  {
-   "id": "D-001",
-   "fecha": "2026-11-27",
-   "tema": "Precios en Dropi y mensajes a proveedores",
-   "pregunta": "¿Puedes revisar en Dropi P-035, P-036, P-028 y P-038, y enviar los 3 mensajes de cotización listos en 'Pendientes del dueño'?",
-   "opciones": [
-    "Sí, esta semana",
-    "No tengo cuenta de Dropi todavía",
-    "Sigan solo con proveedores públicos"
-   ],
-   "recomendacion": "Sí, esta semana",
-   "por_que": "Sin un costo real el Juez no puede dar TEST. Tesa y Metinca son proveedores locales identificables.",
-   "productos": [
-    "P-035",
-    "P-036",
-    "P-028",
-    "P-038"
-   ]
-  },
-  {
-   "id": "D-002",
-   "fecha": "2026-11-27",
-   "tema": "Collar relicario (HOLD)",
-   "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes del 20 de diciembre para llegar a San Valentín. ¿Lo dejamos como prioridad del equipo de Proveedores?",
-   "opciones": [
-    "Sí, prioridad",
-    "No, esperar",
-    "Descartarlo"
-   ],
-   "recomendacion": "Sí, prioridad",
-   "por_que": "Es el único con margen de 41% (estimado) y tiene una fecha clara: pedir antes del 10 de enero.",
-   "productos": [
-    "P-002"
-   ]
-  },
-  {
-   "id": "D-003",
-   "fecha": "2026-11-27",
-   "tema": "Mejoras del estudio de tutores",
-   "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
-   "opciones": [
-    "Aplica las 8 de impacto alto ahora",
-    "Las reviso una por una en la página",
-    "Ninguna por ahora"
-   ],
-   "recomendacion": "Aplica las 8 de impacto alto ahora",
-   "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
-   "productos": []
-  }
- ],
- "decisiones_tomadas": [],
- "indicaciones_dueno": [],
- "conversacion": []
+  "decisiones_tomadas": [
+    {
+      "id": "D-003",
+      "fecha": "2026-11-27",
+      "tema": "Mejoras del estudio de tutores",
+      "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
+      "opciones": [
+        "Aplica las 8 de impacto alto ahora",
+        "Las reviso una por una en la página",
+        "Ninguna por ahora"
+      ],
+      "recomendacion": "Aplica las 8 de impacto alto ahora",
+      "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
+      "productos": [],
+      "respuesta": "Aplica las 8 de impacto alto ahora",
+      "fecha_decision": "2026-11-27",
+      "aplicada": true,
+      "nota": "Aplicadas C-001, C-002, C-003, C-004, C-005, C-007, C-009 y C-010 en los agentes. Las otras 6 (impacto medio) siguen pendientes en la página."
+    }
+  ],
+  "indicaciones_dueno": [],
+  "conversacion": []
 }

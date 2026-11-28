@@ -13,10 +13,12 @@ Con el costo puesto y el precio sugerido:
 - **Carril anuncios**: margen % = (precio − costo puesto − comisión de pago 3,5% − reserva devoluciones 5%) / precio. Costo máximo por venta en anuncios = esa ganancia en pesos. ROAS de equilibrio = 1 / margen.
 - **Carril MercadoLibre**: ganancia por venta = precio − costo − comisión ML (13-17% según categoría) − envío a cargo del vendedor (aprox.: <$9.990 ~$800; $9.990-19.989 ~$1.000; ≥$19.990 ~$3.050; valores oct-2026, verifica si puedes).
 - Compara el costo máximo por venta con el costo estimado en Meta Chile (**$5.000-$7.000** mientras no haya datos propios). Si no hay holgura (máximo < 1,3 × estimado), avisa.
+- **Múltiplo de precio** = precio / costo puesto. Si es menor a 3, avisa en `resumen`: "precio bajo 3 veces el costo".
+- **Costo máximo por carrito (CPATC de equilibrio)** = costo máximo por venta × tasa de carrito a compra. Si no hay datos propios de esa tasa, usa una estimada y márcala **estimado**. Sirve para cortar pruebas con presupuesto bajo antes de que haya compras.
 
 ## Salida
 ```json
-{"agente":"analista-de-margen","resultados":[{"id":"P-...","precio_clp":0,"margen_pct":0,"costo_max_venta_clp":0,"roas_equilibrio":0,"ganancia_ml_clp":0,"holgura":"si|no","dato":"real|estimado","resumen":"..."}]}
+{"agente":"analista-de-margen","resultados":[{"id":"P-...","precio_clp":0,"margen_pct":0,"costo_max_venta_clp":0,"roas_equilibrio":0,"ganancia_ml_clp":0,"holgura":"si|no","multiplo_precio":0,"cpatc_equilibrio_clp":0,"dato":"real|estimado","resumen":"..."}]}
 ```
 
 ## Reglas comunes (obligatorias)

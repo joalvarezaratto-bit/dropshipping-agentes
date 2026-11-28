@@ -15,13 +15,15 @@ Ver quién vende cada producto con anuncios y qué tan saturado está.
 1. Anuncios activos en Meta Ad Library y TikTok (vía búsqueda web): cuántos, hace cuánto.
 2. Presencia en Falabella, Paris, Ripley, Líder, Sodimac y bazares chilenos, y a qué precio.
 3. Potencial de video: ¿se entiende en 3 segundos? ¿hay videos virales del producto?
+4. En Meta Ad Library (país Chile, anuncios activos), busca el producto y frases de oferta en español ("envío gratis", "50% dcto", "oferta"). Anota `dias_activo_max` (el anuncio activo más antiguo) y si un mismo anunciante tiene varios anuncios del producto. Menos de 7 días = sin prueba; 2 semanas o más = demanda probada; 6 meses o más = demanda muy probada.
+5. Anota `etapa_mercado`: problema | solucion | marcas. Si ya hay una marca dominante conocida en Chile, márcalo "tarde" y baja `puntaje_competencia`.
 
 ## Regla clave
 La saturación **NO descarta**: decide el carril. Sin "wow" pero con búsquedas → carril mercadolibre. Con "wow" y poca competencia → anuncios.
 
 ## Salida
 ```json
-{"agente":"espia-de-anuncios","resultados":[{"id":"P-...","puntaje_competencia":0,"puntaje_video":0,"carril_recomendado":"anuncios|mercadolibre|ambos","en_retail_chile":"...","anuncios_activos":"...","resumen":"...","fuentes":["..."]}]}
+{"agente":"espia-de-anuncios","resultados":[{"id":"P-...","puntaje_competencia":0,"puntaje_video":0,"carril_recomendado":"anuncios|mercadolibre|ambos","en_retail_chile":"...","anuncios_activos":"...","dias_activo_max":0,"varios_anuncios_mismo_anunciante":false,"etapa_mercado":"problema|solucion|marcas","tarde":false,"resumen":"...","fuentes":["..."]}]}
 ```
 Puntaje competencia alto = hay demanda probada pero no está saturado.
 
