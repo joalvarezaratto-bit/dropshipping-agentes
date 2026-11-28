@@ -1,6 +1,176 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T19:03:23Z",
+   "fin": "2026-11-28T20:10:00Z",
+   "acciones": [
+    "Cazador (anuncios_meta_tiktok): 13 ideas nuevas P-090 a P-102",
+    "Legal: P-090 y P-091 descartadas por marcas (Kollide, Cards vs Gravity); 11 pasan a filtrado",
+    "P-080, P-083, P-084 pasan de proveedores a finanzas con costo estimado",
+    "P-055,058,060,063,066,068,070 siguen en finanzas: sin precio real de proveedor",
+    "P-081 avanza a proveedores (carril ML); P-086 descartada",
+    "Sin turno del Juez (no es la hora 23 UTC y hubo Juez hace menos de 24 h)",
+    "P-090..102 sin lectura de ML (la tomará /ml en el Mac)"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "calculadora-de-costo-puesto",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-090..P-102"
+     ],
+     "resultado": "ok",
+     "nota": "13 candidatos; sin precios ML (403)"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "proveedores reales con link; ninguno con precio mayorista"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "todos dudosos; 2 descartados en P-084"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "falta_cotizar; sin costo real firme"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060",
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070"
+     ],
+     "resultado": "ok",
+     "nota": "sin precio real; todos estimados"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-090..P-102"
+     ],
+     "resultado": "ok",
+     "nota": "sin búsquedas web, normas por confirmar"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-090..P-102"
+     ],
+     "resultado": "ok",
+     "nota": "2 no_pasa"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "sin datos de Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "anuncios estimados"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "usó lectura real de ML"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "evidencia débil"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "checklist de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-081",
+      "P-086"
+     ],
+     "resultado": "ok",
+     "nota": "P-081 avanza, P-086 descartado"
+    }
+   ],
+   "fallas": [
+    "Cazador: MercadoLibre devolvió 403 y no hay precios de mercado para P-090..P-102",
+    "Analistas de finanzas (margen y precio) no corrieron: no hay costo real de proveedor en ningún producto",
+    "Meta Ad Library y TikTok no se pueden leer: datos de anuncios estimados"
+   ],
+   "busquedas_aprox": 105,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 15,
+    "proveedores": 1,
+    "finanzas": 10,
+    "juez": 2,
+    "TEST": 0,
+    "HOLD": 3,
+    "KILL": 29,
+    "descartado": 42
+   },
+   "resumen": "Entraron 13 ideas nuevas; 2 cayeron por marca y 11 pasan a filtrado. Tres productos pasan a finanzas, pero sin costo real de proveedor no hay TEST. P-081 avanza a proveedores y P-086 cae por precio y riesgo de marca."
+  },
+  {
    "inicio": "2026-11-28T15:03:38Z",
    "fin": "2026-11-28T15:36:00Z",
    "acciones": [

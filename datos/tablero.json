@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:30:00Z",
+ "actualizado": "2026-11-28T20:10:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -6204,12 +6204,12 @@
    "nicho": "fitness / oficina",
    "publico": "",
    "precio_estimado_clp": 29990,
-   "carril": "anuncios",
+   "carril": "mercadolibre",
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6221,6 +6221,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado->proveedores",
+     "nota": "Analizado; carril cambia a mercadolibre; Redactor: avanza a proveedores"
     }
    ],
    "legal": {
@@ -6233,6 +6238,33 @@
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 5,
+     "video": 5,
+     "carril": "mercadolibre"
+    },
+    "marketplaces": {
+     "puntaje": 4,
+     "dato": "real ML +50 vendidos, mediana $34.990"
+    },
+    "resenas": {
+     "riesgo": 6
+    },
+    "materiales": {
+     "bueno": "contrachapado de abedul, rodillo corcho/TPE, topes, antideslizante"
+    }
+   },
+   "ficha": {
+    "resumen": "Tabla de equilibrio de madera; precio $29.990 bajo la mediana ML $34.990; demanda baja (+50 vendidos máx.); riesgo devolución 6.",
+    "recompra": "baja",
+    "packs": "tabla + tapete o banda (estimado)",
+    "siguiente_estado": "proveedores"
    }
   },
   {
@@ -6631,7 +6663,7 @@
    "evidencia": "Lider $28.590; Falabella lisas $12.990-$13.990 | ML (real, 28-nov): se vende a $16990",
    "url": "https://www.lider.cl/ip/accesorios/mochila-para-mascota-perro-y-gato-transportador-respirable-gris/00046014484955",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6648,6 +6680,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "ML vende a $16990; carril anuncios se mantiene"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "descartado",
+     "nota": "Redactor: precio 1,5-1,8x mercado, riesgo de marca U-Pet y calidad"
     }
    ],
    "legal": {
@@ -6660,6 +6697,29 @@
      "veredicto": "en_riesgo",
      "condicion": "Réplica de U-Pet; revisar diseños en INAPI."
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 6,
+     "video": 8,
+     "carril": "anuncios"
+    },
+    "marketplaces": {
+     "puntaje": 3,
+     "dato": "real ML cápsulas $9.990-$20.900, +25 vendidos"
+    },
+    "resenas": {
+     "riesgo": 5
+    }
+   },
+   "ficha": {
+    "resumen": "Mochila cápsula para mascota; nuestro precio 1,5-1,8x el mercado; réplica U-Pet (marcas en riesgo); burbuja se raya, calor.",
+    "siguiente_estado": "descartado",
+    "reabrir": "solo con modelo genérico y costo real que permita vender a $19.990 o menos"
    }
   },
   {
