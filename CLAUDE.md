@@ -8,6 +8,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 - Antes de proponer o analizar, revisar `datos/tablero.json` y `datos/vistos.json` para no repetir.
 - Respetar los topes de búsqueda (`datos/config.json`).
 - Orden de trabajo: producto → proveedor → costos → decisión. Un costo estimado nunca da TEST.
+- **El dueño solo decide si pone plata al final.** La búsqueda (proveedores, precios, mayoristas) la hace el equipo; en el Mac del dueño, `/comprador` (Dropi, AliExpress y mayoristas chilenos desde Chrome) y `/ml` (MercadoLibre).
 
 ## Quién escribe qué
 - **Solo el Director** escribe `datos/` (tablero, vistos, proveedores, registro, pendientes, cambios sugeridos, config). Los especialistas leen `datos/` y devuelven JSON.
