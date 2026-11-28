@@ -647,7 +647,7 @@
    "evidencia": "Sodimac vende uno suelto ~$7.190; pack de 2 estimado en $15.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -710,6 +710,11 @@
      "fecha": "2026-11-27",
      "etapa": "proveedores",
      "nota": "Buscador: 4 proveedores, sin precio de costo. Verificación y cotización próximo turno."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cotizacion",
+     "nota": "falta_cotizar: Minorista Sodimac $7.190 c/u ($14.380 por 2) ≈ precio del pack; sin margen salvo CJ."
     }
    ],
    "proveedores": [
@@ -746,7 +751,15 @@
      "verificacion": "dudoso"
     }
    ],
-   "verificacion_resumen": "Ninguno confiable: ODIS vende cerrojos de embutir (no el portátil); Sodimac externo sin identificar (unidad ~$7.190); CJ sin datos de envío a Chile."
+   "verificacion_resumen": "Ninguno confiable: ODIS vende cerrojos de embutir (no el portátil); Sodimac externo sin identificar (unidad ~$7.190); CJ sin datos de envío a Chile.",
+   "cotizacion": {
+    "fecha": "2026-11-28",
+    "falta_cotizar": true,
+    "dato": "estimado",
+    "dolar_clp_estimado": 945,
+    "nota": "Minorista Sodimac $7.190 c/u ($14.380 por 2) ≈ precio del pack; sin margen salvo CJ.",
+    "mejor": "ninguno todavía"
+   }
   },
   {
    "id": "P-029",
@@ -1774,7 +1787,7 @@
    "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
    "url": "https://www.mercadolibre.cl/tienda/mundoshop",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1801,6 +1814,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cotizacion",
+     "nota": "falta_cotizar: Ningún mayorista publica precio; minorista $45.990-80.990 supera nuestro precio. Falta cotizar."
     }
    ],
    "legal": {
@@ -1900,7 +1918,15 @@
      "precio": "no publicado (mayorista)",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-28",
+    "falta_cotizar": true,
+    "dato": "estimado",
+    "dolar_clp_estimado": 945,
+    "nota": "Ningún mayorista publica precio; minorista $45.990-80.990 supera nuestro precio. Falta cotizar.",
+    "mejor": "ninguno todavía"
+   }
   },
   {
    "id": "P-042",
@@ -2065,7 +2091,7 @@
    "evidencia": "Estimado; sin cifras de ventas en Chile.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2092,6 +2118,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cotizacion",
+     "nota": "falta_cotizar: Sin precio mayorista; referencia AliExpress ~USD 45 (≈$42.500 al dólar estimado $945) sobre el objetivo. Priorizar CJ."
     }
    ],
    "legal": {
@@ -2191,7 +2222,15 @@
      "precio": "no publicado (mayorista)",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-28",
+    "falta_cotizar": true,
+    "dato": "estimado",
+    "dolar_clp_estimado": 945,
+    "nota": "Sin precio mayorista; referencia AliExpress ~USD 45 (≈$42.500 al dólar estimado $945) sobre el objetivo. Priorizar CJ.",
+    "mejor": "ninguno todavía"
+   }
   },
   {
    "id": "P-045",
@@ -2441,7 +2480,7 @@
    "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2468,6 +2507,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cotizacion",
+     "nota": "falta_cotizar: Minorista local $26.910 > precio de venta; solo sirve un mayorista mucho menor."
     }
    ],
    "legal": {
@@ -2558,7 +2602,15 @@
      "precio": "no publicado (mayorista)",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-28",
+    "falta_cotizar": true,
+    "dato": "estimado",
+    "dolar_clp_estimado": 945,
+    "nota": "Minorista local $26.910 > precio de venta; solo sirve un mayorista mucho menor.",
+    "mejor": "ninguno todavía"
+   }
   },
   {
    "id": "P-050",
@@ -2716,7 +2768,7 @@
    "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
    "url": "https://www.salehoo.com/trends/bicycle-bag",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2743,6 +2795,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "buscador: 3-4 proveedores, todos minorista o plataforma; sin precio mayorista"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "cotizacion",
+     "nota": "falta_cotizar: Sin precio mayorista; consultar primero ONWHEELS (fabricado en Chile)."
     }
    ],
    "legal": {
@@ -2842,7 +2899,15 @@
      "precio": "no publicado (mayorista)",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-28",
+    "falta_cotizar": true,
+    "dato": "estimado",
+    "dolar_clp_estimado": 945,
+    "nota": "Sin precio mayorista; consultar primero ONWHEELS (fabricado en Chile).",
+    "mejor": "ninguno todavía"
+   }
   },
   {
    "id": "P-053",
