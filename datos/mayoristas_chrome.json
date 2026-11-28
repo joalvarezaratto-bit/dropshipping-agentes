@@ -1,39 +1,87 @@
 {
- "actualizado": "2026-11-28",
- "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
- "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
- "lecturas": [
-  {
-   "producto": "P-083",
-   "nombre": "Mochila-Cooler de Picnic 4 Personas (código D50)",
-   "proveedor": "Promoimport (importador de artículos publicitarios, Santiago)",
-   "url": "https://promoimport.cl/product/mochila-cooler-de-picnic-4-personas1/",
-   "precio_proveedor_clp": null,
-   "pedido_minimo": "sin dato (los revendedores piden 25 u.)",
-   "detalle": "Mochila 28x42x23 cm, 25 L cooler + bolso accesorios 15 L; poliéster 600D + aislante PEVA; colores negro/azul, negro/rojo, negro; 4 juegos de cubiertos inox, 4 copas y 4 platos plásticos, servilletas, salero/pimentero, sacacorchos. Precio solo para clientes registrados (no se registró). Contacto público: teléfonos 22957 6537 / 6538 / 6540, lunes a viernes 09:30–17:45. Foto: datos/fotos/P-083/mayorista_1.jpg",
-   "parecido": "Medio: mismo concepto (mochila + vajilla 4 personas + cooler), pero estilo corporativo negro/rojo con copas y platos plásticos; no es la de cuadros café que se ve en ML y AliExpress.",
-   "mensaje_sugerido": "Hola, tengo una tienda online en Chile y me interesa la Mochila-Cooler de Picnic 4 Personas (código D50), sin logo. ¿Me pueden indicar el precio unitario, el pedido mínimo, el stock disponible por color y si despachan por unidad o solo por cantidad? Gracias."
-  },
-  {
-   "producto": "P-083",
-   "nombre": "Mochila de Picnic – 4 Personas (SKU BRPID50, el mismo modelo D50)",
-   "proveedor": "Brandealo (revendedor de regalos corporativos, showroom Las Condes)",
-   "url": "https://brandealo.cl/producto/mochila-de-picnic-familygo-4-personas/",
-   "precio_proveedor_clp": 29679,
-   "precio_publicado": "$24.940 + IVA",
-   "pedido_minimo": "sin dato (es para cotización de empresas)",
-   "detalle": "Precio publicado por unidad para empresas; con IVA $29.679. Es un revendedor del mismo importador, así que el precio de Promoimport debería ser menor.",
-   "parecido": "Medio (mismo modelo D50)."
-  },
-  {
-   "producto": "P-083",
-   "nombre": "Mochila-Cooler de Picnic 4 Personas (código PI-D50)",
-   "proveedor": "Easy Power Artículos Corporativos",
-   "url": "https://www.easypower.cl/producto-etiqueta/mochila-picnic/",
-   "precio_proveedor_clp": null,
-   "pedido_minimo": "25 unidades",
-   "detalle": "Sin precio publicado (cotización por WhatsApp). También lo venden Eyes Marketing, Pro-Gift, Globo Marketing, Regalos Premium, Digital Impresión y otros: todos el mismo D50.",
-   "parecido": "Medio (mismo modelo D50)."
-  }
- ]
+  "actualizado": "2026-11-28",
+  "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
+  "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
+  "lecturas": [
+    {
+      "producto": "P-083",
+      "nombre": "Mochila-Cooler de Picnic 4 Personas (código D50)",
+      "proveedor": "Promoimport (importador de artículos publicitarios, Santiago)",
+      "url": "https://promoimport.cl/product/mochila-cooler-de-picnic-4-personas1/",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato (los revendedores piden 25 u.)",
+      "detalle": "Mochila 28x42x23 cm, 25 L cooler + bolso accesorios 15 L; poliéster 600D + aislante PEVA; colores negro/azul, negro/rojo, negro; 4 juegos de cubiertos inox, 4 copas y 4 platos plásticos, servilletas, salero/pimentero, sacacorchos. Precio solo para clientes registrados (no se registró). Contacto público: teléfonos 22957 6537 / 6538 / 6540, lunes a viernes 09:30–17:45. Foto: datos/fotos/P-083/mayorista_1.jpg",
+      "parecido": "Medio: mismo concepto (mochila + vajilla 4 personas + cooler), pero estilo corporativo negro/rojo con copas y platos plásticos; no es la de cuadros café que se ve en ML y AliExpress.",
+      "mensaje_sugerido": "Hola, tengo una tienda online en Chile y me interesa la Mochila-Cooler de Picnic 4 Personas (código D50), sin logo. ¿Me pueden indicar el precio unitario, el pedido mínimo, el stock disponible por color y si despachan por unidad o solo por cantidad? Gracias."
+    },
+    {
+      "producto": "P-083",
+      "nombre": "Mochila de Picnic – 4 Personas (SKU BRPID50, el mismo modelo D50)",
+      "proveedor": "Brandealo (revendedor de regalos corporativos, showroom Las Condes)",
+      "url": "https://brandealo.cl/producto/mochila-de-picnic-familygo-4-personas/",
+      "precio_proveedor_clp": 29679,
+      "precio_publicado": "$24.940 + IVA",
+      "pedido_minimo": "sin dato (es para cotización de empresas)",
+      "detalle": "Precio publicado por unidad para empresas; con IVA $29.679. Es un revendedor del mismo importador, así que el precio de Promoimport debería ser menor.",
+      "parecido": "Medio (mismo modelo D50)."
+    },
+    {
+      "producto": "P-083",
+      "nombre": "Mochila-Cooler de Picnic 4 Personas (código PI-D50)",
+      "proveedor": "Easy Power Artículos Corporativos",
+      "url": "https://www.easypower.cl/producto-etiqueta/mochila-picnic/",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "25 unidades",
+      "detalle": "Sin precio publicado (cotización por WhatsApp). También lo venden Eyes Marketing, Pro-Gift, Globo Marketing, Regalos Premium, Digital Impresión y otros: todos el mismo D50.",
+      "parecido": "Medio (mismo modelo D50)."
+    },
+    {
+      "producto": "P-047",
+      "nombre": "Limpiador de patas portátil para perros (vaso)",
+      "proveedor": "EstiloDomusCL y Vinipets (vendedores en Easy.cl, minoristas)",
+      "url": "https://www.easy.cl/limpiador-de-patas-portatil-para-perros-grande-mk1x2ffbl4/p",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "No se encontró importador ni mayorista chileno con precio público (2 búsquedas). Referencia minorista en Easy: vaso grande 14,5 cm EstiloDomusCL $9.900; lavapatas Vinipets $8.990 (origen China, https://www.easy.cl/lavapatas-portatil-para-perro-91x91-cm-azul-mkwku2qs2g/p). Contacto público: solo vía la tienda en Easy.cl.",
+      "parecido": "Alto (mismo vaso), pero es precio al detalle, no de proveedor.",
+      "mensaje_sugerido": "Hola, ¿me pueden dar precio unitario de el limpiador de patas portátil (vaso con cerdas de silicona) sin logo, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias.",
+      "fecha": "2026-11-28"
+    },
+    {
+      "producto": "P-050",
+      "nombre": "Kit café de filtro (dripper + jarra de vidrio)",
+      "proveedor": "Chilat (importación al por mayor desde China, chilat.com)",
+      "url": "https://www.chilat.com/h5/al-por-mayor/cafeteras",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "No se encontró importador chileno del set V60 + jarra con precio público. Chilat publica cafeteras al por mayor en USD, pero no se vio este set. Distribuidor Hario en Chile: no apareció.",
+      "parecido": "Bajo (no se vio el mismo set).",
+      "mensaje_sugerido": "Hola, ¿me pueden dar precio unitario de un set dripper de vidrio + jarra 600 ml + filtro reutilizable sin logo, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias.",
+      "fecha": "2026-11-28"
+    },
+    {
+      "producto": "P-035",
+      "nombre": "Biombo decorativo separador de ambientes (marca LUMAX)",
+      "proveedor": "Metinca SpA / Importadora y Comercializadora MT SpA",
+      "url": "https://www.falabella.com/falabella-cl/product/120940502/Biombo-Decoracion-y-Separador-de-Ambientes-Beige/120940503",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "Importador que vende biombos en Falabella y Sodimac a ~$69.990 al público; no publica precio mayorista ni contacto directo en lo leído. También aparece 'Diseños Creer Des Chile SpA' vendiendo biombos en MercadoLibre (sin dato de mayoreo).",
+      "parecido": "Medio (biombo de paneles, modelo por confirmar).",
+      "mensaje_sugerido": "Hola, ¿me pueden dar precio unitario de el biombo separador de ambientes de 3-4 paneles sin logo, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias.",
+      "fecha": "2026-11-28"
+    },
+    {
+      "producto": "P-002",
+      "nombre": "Collar relicario en forma de sobre",
+      "proveedor": "sin proveedor encontrado",
+      "url": null,
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "2 búsquedas ('por mayor Chile', 'mayorista bisutería Meiggs'): solo minoristas de relicarios de corazón/cenizas (Falabella, MercadoLibre); ningún mayorista chileno del collar sobre.",
+      "parecido": "Bajo",
+      "mensaje_sugerido": null,
+      "fecha": "2026-11-28"
+    }
+  ]
 }
