@@ -5317,15 +5317,31 @@
    "evidencia": "Sodimac parrillas portables $19.990-$26.158",
    "url": "https://sodimac.cl/sodimac-cl/lista/CATG10505/Parrillas-portables-y-de-camping/",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo carbón (si trae gas/encendedor eléctrico, no_pasa); certificado grado alimenticio; sin carbón en el kit.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-076",
@@ -5340,15 +5356,31 @@
    "evidencia": "Paris $22.990, Falabella 1,3 L $17.990",
    "url": "https://www.paris.cl/set-outdoor-termo-mate-premium-acero-inoxidable-MKCM8ER6AJ.html",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio; sin yerba; sin 'libre de tóxicos'.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-077",
@@ -5363,15 +5395,31 @@
    "evidencia": "Falabella aros con contador $21.990-$37.990",
    "url": "https://www.falabella.com/falabella-cl/shop/hula-hoop",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio en_riesgo, marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Pilas del contador: rotulado y garantía; no prometer bajar abdomen.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Patentes EE.UU. de aros con contador; revisar INAPI."
+    }
+   }
   },
   {
    "id": "P-078",
@@ -5386,15 +5434,31 @@
    "evidencia": "Existe en Easy.cl; precio no leído (estimado)",
    "url": "https://www.easy.cl/cable-puente-600a-35-m-1237916/p",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio en_riesgo, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Exigir calibre del cable y certificación real; muestra antes de vender.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-079",
@@ -5409,15 +5473,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio en_riesgo, marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Exigir carga máxima y pruebas; advertencias de instalación; muestra.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Marca Iron Gym; revisar INAPI."
+    }
+   }
   },
   {
    "id": "P-080",
@@ -5432,15 +5512,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin promesas de salud.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-081",
@@ -5455,15 +5551,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Advertencia y carga máxima.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-082",
@@ -5478,15 +5590,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Declarar carga máxima; incluir tarugos.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-083",
@@ -5501,15 +5629,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio de vajilla.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-084",
@@ -5524,15 +5668,31 @@
    "evidencia": "Estimado; funciona a pilas (revisar Legal)",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio en_riesgo, marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Pilas AA/AAA (no batería); sin chips de madera (SAG); certificado alimenticio; muestra.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Patentes de ahumadores y marca Smoking Gun; revisar INAPI."
+    }
+   }
   },
   {
    "id": "P-085",
@@ -5547,15 +5707,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio; anuncios solo uso de cocina.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-086",
@@ -5570,15 +5746,31 @@
    "evidencia": "Lider $28.590; Falabella lisas $12.990-$13.990",
    "url": "https://www.lider.cl/ip/accesorios/mochila-para-mascota-perro-y-gato-transportador-respirable-gris/00046014484955",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Declarar peso máximo y ventilación.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Réplica de U-Pet; revisar diseños en INAPI."
+    }
+   }
   },
   {
    "id": "P-087",
@@ -5593,15 +5785,31 @@
    "evidencia": "ML ~ $17.900 en cuotas (no confirmado)",
    "url": "https://www.mercadolibre.cl/tienda/tivasa",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Vender solo tabla y funda.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-088",
@@ -5616,15 +5824,31 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Inflador manual (si es eléctrico, no_pasa).",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   },
   {
    "id": "P-089",
@@ -5639,15 +5863,31 @@
    "evidencia": "Lider $12.990 (básica) a $77.990",
    "url": "https://www.lider.cl/ip/camping/mochila-de-hidratacion-2lts/00046341984620",
    "dato_precio": "real",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-28",
    "historial": [
     {
      "fecha": "2026-11-28",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtrado",
+     "nota": "Legal: regulatorio pasa, marcas pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio de la bolsa.",
+     "dato": "estimado (sin búsquedas web)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   }
   }
  ]
 }
