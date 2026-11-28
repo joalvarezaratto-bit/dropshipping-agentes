@@ -5607,7 +5607,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5619,6 +5619,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas en_riesgo. Marcas: disputas de patente en divisores de cajón; revisar antes de TEST."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Guerra de precios en ML: se vende a $6.361 y estimábamos $15.990 (https://listado.mercadolibre.cl/organizador-cajon-divisores)"
     }
    ],
    "legal": {
@@ -5629,7 +5634,8 @@
      "veredicto": "en_riesgo"
     },
     "condicion": "Marcas: disputas de patente en divisores de cajón; revisar antes de TEST."
-   }
+   },
+   "motivo_descarte": "Guerra de precios en ML: se vende a $6.361 y estimábamos $15.990 (https://listado.mercadolibre.cl/organizador-cajon-divisores)"
   },
   {
    "id": "P-072",
@@ -5643,7 +5649,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5655,6 +5661,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Guerra de precios en ML: se vende a $8.825 y estimábamos $15.990 (https://listado.mercadolibre.cl/organizador-colgante-puerta)"
     }
    ],
    "legal": {
@@ -5665,7 +5676,8 @@
      "veredicto": "pasa"
     },
     "condicion": ""
-   }
+   },
+   "motivo_descarte": "Guerra de precios en ML: se vende a $8.825 y estimábamos $15.990 (https://listado.mercadolibre.cl/organizador-colgante-puerta)"
   },
   {
    "id": "P-073",
@@ -5677,7 +5689,7 @@
    "precio_estimado_clp": 15990,
    "carril": "anuncios",
    "fuente": "latinoamerica_dropi",
-   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
+   "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado. | ML 2026-11-28: mediana $6757 vs estimado $15990 (>1,3x), carril anuncios se mantiene.",
    "url": "",
    "estado": "filtrado",
    "creado": "2026-11-28",
@@ -5691,6 +5703,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio en_riesgo, marcas pasa. Solo \"antisalpicaduras\": no decir filtra/purifica; certificado agua potable."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Estimado supera 1,3x la mediana ML ($6757); se deja en anuncios"
     }
    ],
    "legal": {
@@ -5715,7 +5732,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5727,6 +5744,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Regulatorio pasa, marcas pasa. "
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Guerra de precios en ML: se vende a $2.990 y estimábamos $15.990 (https://listado.mercadolibre.cl/dispensador-aceite-vinagre-vidrio)"
     }
    ],
    "legal": {
@@ -5737,7 +5759,8 @@
      "veredicto": "pasa"
     },
     "condicion": ""
-   }
+   },
+   "motivo_descarte": "Guerra de precios en ML: se vende a $2.990 y estimábamos $15.990 (https://listado.mercadolibre.cl/dispensador-aceite-vinagre-vidrio)"
   },
   {
    "id": "P-075",
@@ -6981,7 +7004,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Publicación en mercadolibre.cl; sin precio leído",
    "url": "https://www.mercadolibre.cl/shorts/clips/pCkDY7/juego-interactivo-acierta-argollas",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6993,6 +7016,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (en_riesgo): ensayo de juguetes y rotulado"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Guerra de precios en ML: se vende a $4.265 y estimábamos $19.990 (https://listado.mercadolibre.cl/juego-argollas-lanzar)"
     }
    ],
    "legal": {
@@ -7004,7 +7032,8 @@
      "veredicto": "pasa",
      "nota": ""
     }
-   }
+   },
+   "motivo_descarte": "Guerra de precios en ML: se vende a $4.265 y estimábamos $19.990 (https://listado.mercadolibre.cl/juego-argollas-lanzar)"
   },
   {
    "id": "P-093",
@@ -7016,7 +7045,7 @@
    "precio_estimado_clp": 19990,
    "carril": "anuncios",
    "fuente": "anuncios_meta_tiktok",
-   "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar)",
+   "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar) | ML 2026-11-28: mediana $10120 vs estimado $19990 (>1,3x), carril anuncios se mantiene.",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
    "estado": "filtrado",
    "creado": "2026-11-28",
@@ -7030,6 +7059,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): solo adultos, etiqueta textil"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "Estimado supera 1,3x la mediana ML ($10120); se deja en anuncios"
     }
    ],
    "legal": {
