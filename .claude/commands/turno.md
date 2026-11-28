@@ -38,7 +38,13 @@ Para todos los productos en `cola` (máximo 20 por turno):
 - `no_pasa` en cualquiera → estado `descartado` con el motivo. `pasa` o `en_riesgo` → estado `filtrado` (anota la condición).
 
 ## 3. Analistas (lote de 5 a 8)
-Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 12), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
+**Filtro de precio de MercadoLibre** (antes de los analistas): para cada producto en `cola` o `filtrado` con lectura en `ml_chrome.json`, compara `precio_estimado_clp` con `precio_mediana_con_ventas_clp` de la lectura (si no existe, con `precio_mediana_clp`). Si el estimado supera 1,3 veces ese precio:
+- carril `mercadolibre` → estado `descartado`, motivo "guerra de precios en ML: se vende a $X y estimábamos $Y" (con el link de la búsqueda);
+- carril `ambos` → cambia `carril` a `anuncios` y anótalo en `historial`;
+- carril `anuncios` → déjalo, pero anota el dato en `evidencia` para el Espía y el Juez.
+Anota cada caso en `acciones` y en `detalle_agentes` como agente `filtro-precio-ml`.
+
+Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles; **prefiere los que ya tienen lectura en `ml_chrome.json`**; uno de carril `mercadolibre` sin lectura puede esperar hasta 24 h a que `/ml` lo lea). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 12), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
 **MercadoLibre desde Chrome:** si el producto tiene lectura en `ml_chrome.json` de 7 días o menos, pásasela a `analista-de-marketplaces` (y al Redactor y al Juez) como dato **real**: dile que no vuelva a buscar en MercadoLibre y que use esa lectura (precio mínimo y mediana, vendidos, `top10_llega_manana` como señal de FULL/stock en Chile). Si no tiene lectura, no es falla: anota en `acciones` "P-NNN sin lectura de ML (la tomará /ml en el Mac)".
 Luego `redactor-de-fichas` con todo lo anterior (tope 3) → guarda en `ficha`; estado `proveedores` o `descartado` según `siguiente_estado`.
 Si MercadoLibre falló y no hay lectura en `ml_chrome.json`, anótalo en `fallas` (no inventes datos de ML).

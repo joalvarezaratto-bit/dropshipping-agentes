@@ -26,6 +26,9 @@ Traer candidatos de producto nuevos.
    - latinoamerica_dropi: productos que se venden con contra entrega en Colombia, México, Chile, Perú.
    - mercadolibre_chile: páginas públicas de https://www.mercadolibre.cl/mas-vendidos y sus categorías (usa WebFetch); productos genéricos sin marca.
 2. Precio de venta objetivo: **$15.000 a $60.000 CLP** (lo más barato no deja margen).
+   - **Precio anclado en Chile (obligatorio):** `precio_estimado_clp` no se inventa ni se sube para que dé margen. Sale del precio al que **ya se vende** el producto en Chile: primero `datos/ml_chrome.json` (lecturas reales de MercadoLibre; usa `precio_mediana_con_ventas_clp` si existe la búsqueda o una muy parecida), y si no hay, precios publicados en Falabella, Paris, Ripley, Sodimac o una búsqueda web `site:mercadolibre.cl`. Anota `precio_mercado_chile_clp` y `fuente_precio` (link o "ml_chrome").
+   - **Descarta tú mismo** el candidato si lo que más se vende en Chile cuesta menos de $15.000, o si tu precio quedaría más de 1,3 veces sobre ese precio de mercado: es guerra de precios. Excepción: carril `anuncios` con un "wow" claro que en Chile no se vende; dilo en `evidencia`.
+   - Si no encuentras ningún precio chileno, pon `precio_mercado_chile_clp: 0` y `fuente_precio: "sin dato"`; el Director lo mandará a leer con `/ml`.
 3. Marca el carril: **anuncios** (tiene un "wow" que se ve en un video de 10 s) o **mercadolibre** (se compra por búsqueda) o **ambos**.
 4. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. Evita también:
    - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.
@@ -34,7 +37,7 @@ Traer candidatos de producto nuevos.
 
 ## Salida
 ```json
-{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","peso_estimado_g":0,"fragil":"si|no","mecanismo_nuevo":"qué tiene de nuevo frente a lo que ya existe","dato":"real|estimado"}],"notas":"..."}
+{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"precio_mercado_chile_clp":0,"fuente_precio":"...","carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","peso_estimado_g":0,"fragil":"si|no","mecanismo_nuevo":"qué tiene de nuevo frente a lo que ya existe","dato":"real|estimado"}],"notas":"..."}
 ```
 Entrega entre 15 y 20 candidatos.
 
