@@ -1,11 +1,11 @@
 {
- "actualizado": "2026-11-27T23:40:00Z",
+ "actualizado": "2026-11-28T12:00:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
    "id": "P-001",
    "nombre": "Billetera tarjetero con protección RFID",
-   "estado": "HOLD",
+   "estado": "KILL",
    "puntaje": 54,
    "carril": "mercadolibre",
    "resumen": "#2 en Bolsos de ML (+5mil vendidos). Plan: lote chico de 10-15 unidades traído a Chile, publicar a $24.990 (~$4.590 por venta en ML). Apuesta fuerte: Día del Padre jun-2027.",
@@ -16,8 +16,23 @@
      "fecha": "2026-11-27",
      "etapa": "juez",
      "nota": "HOLD 54 — sobrevivió al abogado del diablo con condiciones"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (20/100): Mercado de marcas en ML: 9/10 tiendas oficiales que llegan mañana; Xclusive +10mil a $17.993; costo objetivo $11.000 no deja margen."
     }
-   ]
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 20,
+    "decision": "KILL",
+    "razones": [
+     "Mercado de marcas en ML: 9/10 tiendas oficiales que llegan mañana; Xclusive +10mil a $17.993; costo objetivo $11.000 no deja margen."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Mercado de marcas en ML: 9/10 tiendas oficiales que llegan mañana; Xclusive +10mil a $17.993; costo objetivo $11.000 no deja margen."
   },
   {
    "id": "P-002",
@@ -33,8 +48,22 @@
      "fecha": "2026-11-27",
      "etapa": "juez",
      "nota": "HOLD 50 — sobrevivió al abogado del diablo con condiciones"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "HOLD (45/100): Margen 41% estimado; falta costo real del collar 'sobre' y prueba de demanda del modelo exacto; hay importado igual a $8.870 en ML."
     }
-   ]
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 45,
+    "decision": "HOLD",
+    "razones": [
+     "Margen 41% estimado; falta costo real del collar 'sobre' y prueba de demanda del modelo exacto; hay importado igual a $8.870 en ML."
+    ],
+    "revisar_en": "2026-12-15"
+   }
   },
   {
    "id": "P-003",
@@ -647,7 +676,7 @@
    "evidencia": "Sodimac vende uno suelto ~$7.190; pack de 2 estimado en $15.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -725,6 +754,11 @@
      "fecha": "2026-11-28",
      "etapa": "mentores",
      "nota": "4 mentores: fogarty=no, kamil-sattar=probar_con_condiciones, gerli=no, mr-click=probar_con_condiciones"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (22/100): Margen prudente 7% con costo real máximo AliExpress $8.404 el pack; demanda no probada (+50 máx)."
     }
    ],
    "proveedores": [
@@ -839,7 +873,17 @@
       "Publicar solo 'seguridad extra'"
      ]
     }
-   ]
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 22,
+    "decision": "KILL",
+    "razones": [
+     "Margen prudente 7% con costo real máximo AliExpress $8.404 el pack; demanda no probada (+50 máx)."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Margen prudente 7% con costo real máximo AliExpress $8.404 el pack; demanda no probada (+50 máx)."
   },
   {
    "id": "P-029",
@@ -1301,7 +1345,7 @@
    "evidencia": "Guía del blog de ML Chile; sin ventas. Precio estimado. Voluminoso y pesado.",
    "url": "https://www.mercadolibre.cl/blog/hogar-y-muebles/15",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1380,6 +1424,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 56181-123998 (estima); margen optimista -65% / prudente -235%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (25/100): Costo estimado $56.181-123.998 supera el precio; voluminoso; Metinca vende al público a $69.990."
     }
    ],
    "proveedores": [
@@ -1448,7 +1497,17 @@
    "precio": {
     "precio_sugerido_clp": 39990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 25,
+    "decision": "KILL",
+    "razones": [
+     "Costo estimado $56.181-123.998 supera el precio; voluminoso; Metinca vende al público a $69.990."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo estimado $56.181-123.998 supera el precio; voluminoso; Metinca vende al público a $69.990."
   },
   {
    "id": "P-036",
@@ -1463,7 +1522,7 @@
    "evidencia": "Meganoticias, BioBio y U. de Chile hablan del problema; sin ventas. Precio estimado. Temporada abril-julio.",
    "url": "https://www.meganoticias.cl/calidad-de-vida/486461-como-evitar-condensacion-ventanas-transpiren-invierno-26-05-2025.html",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1542,6 +1601,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 5074-22033 (real (); margen optimista 28% / prudente -78%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (18/100): Costo máximo real $22.033 supera el precio $15.990; mercado a $4.790-11.000; fuera de temporada."
     }
    ],
    "proveedores": [
@@ -1610,7 +1674,17 @@
    "precio": {
     "precio_sugerido_clp": 15990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 18,
+    "decision": "KILL",
+    "razones": [
+     "Costo máximo real $22.033 supera el precio $15.990; mercado a $4.790-11.000; fuera de temporada."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo máximo real $22.033 supera el precio $15.990; mercado a $4.790-11.000; fuera de temporada."
   },
   {
    "id": "P-037",
@@ -1931,7 +2005,7 @@
    "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
    "url": "https://www.mercadolibre.cl/tienda/mundoshop",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1968,6 +2042,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 26173-36828 (real (); margen optimista -46% / prudente -93%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (22/100): Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
     }
    ],
    "legal": {
@@ -2102,7 +2181,17 @@
    "precio": {
     "precio_sugerido_clp": 22990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 22,
+    "decision": "KILL",
+    "razones": [
+     "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
   },
   {
    "id": "P-042",
@@ -2267,7 +2356,7 @@
    "evidencia": "Estimado; sin cifras de ventas en Chile.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2309,6 +2398,11 @@
      "fecha": "2026-11-28",
      "etapa": "mentores",
      "nota": "4 mentores: seoane=probar_con_condiciones, biaheza=no, mr-click=probar_con_condiciones, ac-hampton=probar_con_condiciones"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (30/100): Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga."
     }
    ],
    "legal": {
@@ -2487,7 +2581,17 @@
       "Dueño fija tope de gasto"
      ]
     }
-   ]
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 30,
+    "decision": "KILL",
+    "razones": [
+     "Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga."
   },
   {
    "id": "P-045",
@@ -2737,7 +2841,7 @@
    "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2774,6 +2878,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 20608-38646 (estima); margen optimista -22% / prudente -100%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (15/100): Costo estimado $20.608-38.646; retail acero $9.890-12.990; mercado de marcas."
     }
    ],
    "legal": {
@@ -2899,7 +3008,17 @@
    "precio": {
     "precio_sugerido_clp": 22990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 15,
+    "decision": "KILL",
+    "razones": [
+     "Costo estimado $20.608-38.646; retail acero $9.890-12.990; mercado de marcas."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo estimado $20.608-38.646; retail acero $9.890-12.990; mercado de marcas."
   },
   {
    "id": "P-050",
@@ -3057,7 +3176,7 @@
    "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
    "url": "https://www.salehoo.com/trends/bicycle-bag",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3099,6 +3218,11 @@
      "fecha": "2026-11-28",
      "etapa": "mentores",
      "nota": "4 mentores: ben-heath=no, andrey-rojas=probar_con_condiciones, mr-click=no, st-germain=no"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "KILL (25/100): Costo máximo real $16.799 vs venta $17.990; líder ML $4.690 con +1000 vendidos."
     }
    ],
    "legal": {
@@ -3278,7 +3402,17 @@
       "Reglas de corte escritas antes de gastar"
      ]
     }
-   ]
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 25,
+    "decision": "KILL",
+    "razones": [
+     "Costo máximo real $16.799 vs venta $17.990; líder ML $4.690 con +1000 vendidos."
+    ],
+    "revisar_en": ""
+   },
+   "motivo_descarte": "Costo máximo real $16.799 vs venta $17.990; líder ML $4.690 con +1000 vendidos."
   },
   {
    "id": "P-053",

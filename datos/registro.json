@@ -1,6 +1,243 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T01:36:16Z",
+   "fin": "2026-11-28T12:00:00Z",
+   "acciones": [
+    "Turno especial pedido por el dueño (I-001) con lecturas reales de ML y AliExpress",
+    "Filtro de precio ML: P-040, P-042, P-045, P-054 descartados; P-043, P-046, P-050, P-053 pasan a carril anuncios",
+    "Análisis de 8 productos; 4 al KILL por el Redactor, 4 a proveedores",
+    "5 borradores de mensajes a proveedores (no enviados)",
+    "Juez fuera de horario por indicación del dueño: 0 TEST, 8 KILL, P-002 HOLD hasta 15-dic"
+   ],
+   "agentes": [
+    "filtro-precio-ml",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto",
+    "mentores (12 llamadas)",
+    "juez-go-no-go"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-040",
+      "P-042",
+      "P-043",
+      "P-045",
+      "P-046",
+      "P-050",
+      "P-053",
+      "P-054"
+     ],
+     "resultado": "ok",
+     "nota": "4 descartados por guerra de precios en ML; 4 de 'ambos' pasan a anuncios"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Trends Chile; demanda desde ML real"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "Meta Ad Library no verificable por búsqueda"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "Usó lectura real de ML"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "Conteos estimados"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-051",
+      "P-043",
+      "P-048",
+      "P-053"
+     ],
+     "resultado": "ok",
+     "nota": "4 a proveedores, 4 descartados"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049"
+     ],
+     "resultado": "ok",
+     "nota": "Solo minoristas/plataformas, sin mayoristas"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-028"
+     ],
+     "resultado": "ok",
+     "nota": "Ninguno confiable"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-028"
+     ],
+     "resultado": "ok",
+     "nota": "falta_cotizar; se lanzó antes de que llegara ali_chrome.json"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-028"
+     ],
+     "resultado": "ok",
+     "nota": "5 borradores, no enviados"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-035",
+      "P-036",
+      "P-041",
+      "P-044",
+      "P-052",
+      "P-049",
+      "P-028"
+     ],
+     "resultado": "ok",
+     "nota": "Recalculó con ali_chrome.json"
+    },
+    {
+     "agente": "mentores (12 llamadas)",
+     "productos": [
+      "P-052",
+      "P-028",
+      "P-044"
+     ],
+     "resultado": "ok",
+     "nota": "3 mentores 'probar con condiciones' en P-044/P-028; mayoría 'no'"
+    },
+    {
+     "agente": "juez-go-no-go",
+     "productos": [
+      "P-001",
+      "P-002",
+      "P-028",
+      "P-035",
+      "P-036",
+      "P-041",
+      "P-044",
+      "P-049",
+      "P-052"
+     ],
+     "resultado": "ok",
+     "nota": "0 TEST; 8 KILL; P-002 HOLD"
+    }
+   ],
+   "fallas": [
+    "El Cazador no corrió (cola baja) por ser turno especial: correrá el próximo",
+    "El Cotizador y la Calculadora arrancaron antes de ver ali_chrome.json (llegó por git durante el turno); el Director calculó margen con esos costos reales",
+    "No se ejecutaron analista-de-margen ni fijador-de-precios: el Director calculó margen aritmético; sin costo confirmado nada podía ir a TEST",
+    "P-038 (zapatera) no avanzó: tope de 5 productos en proveedores",
+    "Meta Ad Library no verificable con búsqueda web"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 3,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 1,
+    "KILL": 30,
+    "descartado": 19
+   },
+   "resumen": "Turno especial: 8 productos analizados con datos reales de ML y AliExpress; el Juez no dio ningún TEST y mató 8 por falta de margen. Quedan en HOLD el collar relicario y en proveedores la zapatera. Hay 5 mensajes a proveedores listos para que el dueño decida."
+  },
+  {
    "inicio": "2026-11-27T23:06:18Z",
    "fin": "2026-11-27T23:40:00Z",
    "acciones": [
