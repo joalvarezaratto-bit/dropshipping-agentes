@@ -1,6 +1,194 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T23:03:54Z",
+   "fin": "2026-11-28T23:50:00Z",
+   "acciones": [
+    "Cazador no corrió (filtrado 15 ≥ cola_minima)",
+    "Legal: cola vacía",
+    "Filtro precio ML: 4 descartados",
+    "8 productos analizados; 4 descartados y 4 a proveedores",
+    "Proveedores buscados para P-081, P-093, P-094, P-100, P-101",
+    "Finanzas parcial P-080, P-083, P-084",
+    "Juez: P-047 y P-050 a HOLD"
+   ],
+   "agentes": [
+    "analista-de-margen",
+    "analista-de-marketplaces",
+    "analista-de-materiales",
+    "analista-de-resenas",
+    "buscador-de-proveedores",
+    "calculadora-de-costo-puesto",
+    "espia-de-anuncios",
+    "filtro-precio-ml",
+    "juez-go-no-go",
+    "redactor-de-fichas",
+    "validador-de-demanda"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-071",
+      "P-072",
+      "P-074",
+      "P-092",
+      "P-073",
+      "P-093"
+     ],
+     "resultado": "ok",
+     "nota": "Descartó 4 por precio ML; 2 quedan en anuncios"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Trends; usó ML y retail"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no legibles por búsqueda web"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "falla",
+     "nota": "ML 403 para P-098..P-101; el resto usó ml_chrome"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Reseñas mayormente en inglés"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-073",
+      "P-093",
+      "P-094",
+      "P-095",
+      "P-098",
+      "P-099",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "4 descartados, 4 a proveedores"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Sin precios mayoristas reales"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "Costos estimados; comisión ML 13% supuesto"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "Ninguno pasa"
+    },
+    {
+     "agente": "juez-go-no-go",
+     "productos": [
+      "P-047",
+      "P-050"
+     ],
+     "resultado": "ok",
+     "nota": "Ambos HOLD hasta 2026-12-01"
+    }
+   ],
+   "fallas": [
+    "ML bloqueó la lectura (403) para P-098..P-101",
+    "Verificador, cotizador y negociador no corrieron para los 5 en proveedores: pasan al próximo turno",
+    "Fijador de precios no corrió para P-080, P-083, P-084: siguen en finanzas",
+    "Curador de diseño y mentores omitidos: P-047 y P-050 sin fotos nuevas ni opciones de TEST"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 5,
+    "descartado": 50,
+    "finanzas": 10,
+    "proveedores": 5,
+    "filtrado": 3
+   },
+   "resumen": "Se analizaron 8 ideas: 4 cayen por precio de ML y 4 por saturación o fecha, y 4 avanzan a proveedores. Ninguna llega a TEST: falta costo real chileno. P-047 y P-050 quedan en HOLD hasta el 1-dic."
+  },
+  {
    "inicio": "2026-11-28T19:03:23Z",
    "fin": "2026-11-28T20:10:00Z",
    "acciones": [

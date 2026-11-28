@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-28T20:10:00Z",
+ "actualizado": "2026-11-28T23:50:00Z",
  "informe": {
-  "titulo": "13 ideas nuevas; 10 productos en finanzas esperan un costo real de proveedor",
-  "resumen": "Entraron 13 ideas del Cazador: 2 cayeron por marca registrada (Kollide y Cards vs Gravity) y 11 pasan a filtrado. La mochila de picnic, el ahumador y el set de yoga pasaron a finanzas, pero ningún proveedor publica precio mayorista, así que sus costos son estimados y no pueden dar TEST. La tabla de equilibrio (P-081) avanza a proveedores como carril MercadoLibre y la mochila cápsula para mascotas (P-086) cae por precio y riesgo de marca. No hubo turno del Juez.",
+  "titulo": "Turno nocturno: 4 ideas descartadas por precio, 4 avanzan a proveedores, ninguna llega a TEST",
+  "resumen": "Entraron al análisis 8 ideas con lectura de MercadoLibre. 4 cayeron por guerra de precios en ML antes de analizarse y otras 4 por saturación o ventana de Navidad cerrada. Avanzan a proveedores el kit de crochet, el kit 3D de madera, el cortador de frutas y el gel limpiador, pero sin precio real de proveedor. P-047 y P-050 quedan en HOLD: con el costo real de AliExpress no hay margen. La mochila de picnic (P-083) es la única de finanzas cercana a tener margen.",
   "destacados": [
-   "P-083 mochila de picnic: el costo real más cercano es $29.679 con IVA (Brandealo, techo) contra ML a $44.609; falta cotizar Promoimport.",
-   "P-066 estante extensible: único con una cifra parcial de costo ($9.123 sin flete) y retail $42.475-$69.990.",
-   "P-084 ahumador: ML real a $18.915, bajo cualquier costo estimado de AliExpress ($28.900+).",
-   "P-086 cae: nuestro precio era 1,5-1,8 veces el de ML."
+   "Descartados: P-071, P-072, P-074, P-092 (precio ML muy bajo) y P-073, P-095, P-098, P-099 (saturados o sin margen).",
+   "P-093 kit crochet: +100 vendidos en ML a $10.120; solo sirve con costo puesto ≤ ~$5.500 y stock en Chile.",
+   "P-083 mochila picnic: ML vende a $44.609 (+100 vendidos); con costo $32.016 daría 19,7%, hay que negociar costo.",
+   "P-047 y P-050 en HOLD hasta el 1-dic; si no hay costo en Chile (≤$3.000 y <$17.000), KILL el 4-dic."
   ],
   "riesgos": [
-   "10 productos en finanzas sin costo real de proveedor: no pueden ser TEST.",
-   "P-090..P-102 aún sin lectura de ML (la tomará /ml).",
-   "Meta Ad Library y TikTok no se leen: anuncios son estimados."
+   "Ninguna idea tiene costo real de proveedor chileno: sin eso no hay TEST.",
+   "Dropi con la sesión del dueño cerrada impidió leer P-002, P-035, P-047 y P-050.",
+   "Para P-098 a P-101 faltan lecturas de ML (bloqueado 403 en la búsqueda web)."
   ]
  },
  "decisiones_pendientes": [

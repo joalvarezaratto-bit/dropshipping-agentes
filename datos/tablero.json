@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T20:10:00Z",
+ "actualizado": "2026-11-28T23:50:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -3057,7 +3057,7 @@
    "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975 | ML real (ml_chrome 2026-11-27): mediana $5.975; nuestro estimado $15.990 es 2,7x (carril anuncios, se deja).",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3099,6 +3099,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo estimado $26.110, margen -71,8%; no compite salvo costo ≤$3.000. -> juez"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "HOLD (25/100): Costo real AliExpress $6.783-20.197 supera el precio de mercado ML $5.975; solo vive con costo en Chile ≤$3.000"
     }
    ],
    "legal": {
@@ -3194,6 +3199,17 @@
     "compite": false,
     "nota": "Solo compite si el costo real baja a ≤$3.000 (margen 41% a $5.990, mediana ML real $5.975)",
     "dato": "estimado"
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 25,
+    "decision": "HOLD",
+    "razones": [
+     "Costo real AliExpress $6.783-20.197 supera el precio de mercado ML $5.975; solo vive con costo en Chile ≤$3.000"
+    ],
+    "revisar_en": "2026-12-01",
+    "limite": "2026-12-04 sin costo en Chile => KILL",
+    "nota": "Sin curador ni mentores este turno (sin fotos/mentores; destino probable KILL)"
    }
   },
   {
@@ -3506,7 +3522,7 @@
    "evidencia": "Estimado; sin datos de ventas del kit. | ML real: mediana $9.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -3543,6 +3559,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo estimado $20.238, margen 10,5% a $24.990; no compite con margen 40%. -> juez"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "HOLD (22/100): Costo real AliExpress $22.967-71.463; kit ML $19.270; solo vive con costo en Chile <$17.000"
     }
    ],
    "legal": {
@@ -3648,6 +3669,17 @@
     "compite": false,
     "nota": "A $33.990 margen 29-32%; kit ML comparable $19.270 presiona; buscar costo <$17.000 o MOQ menor",
     "dato": "estimado"
+   },
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 22,
+    "decision": "HOLD",
+    "razones": [
+     "Costo real AliExpress $22.967-71.463; kit ML $19.270; solo vive con costo en Chile <$17.000"
+    ],
+    "revisar_en": "2026-12-01",
+    "limite": "2026-12-04 sin costo en Chile => KILL",
+    "nota": "Sin curador ni mentores este turno (sin fotos/mentores; destino probable KILL)"
    }
   },
   {
@@ -6191,6 +6223,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto y margen calculados (-37.0%); falta Fijador de precios (próximo turno)"
     }
    ],
    "legal": {
@@ -6256,6 +6293,20 @@
     "dato": "estimado",
     "nota": "Ningún proveedor sirve para el set completo con costo real. Colchoneta 8 mm Dropi $11.900 (real) + envío estimado $4.500. Armar el set con 2-3 proveedores da ~$39.970+ (sobre el precio de venta $24.990).",
     "falta": "falta precio de set completo en AliExpress/CJ, envío real de Dropi, correa y banda",
+    "fecha": "2026-11-28"
+   },
+   "costo_puesto": {
+    "minimo": 30139,
+    "tipico": 36129,
+    "maximo": 43219,
+    "dato": "estimado",
+    "fecha": "2026-11-28"
+   },
+   "margen": {
+    "precio_mercado_clp": 28120,
+    "margen_pct": -37.0,
+    "nota": "Pierde plata antes de anuncios",
+    "dato": "estimado",
     "fecha": "2026-11-28"
    }
   },
@@ -6455,6 +6506,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto y margen calculados (7.5%); falta Fijador de precios (próximo turno)"
     }
    ],
    "legal": {
@@ -6539,6 +6595,20 @@
     "nota": "Mejor referencia real: Brandealo $29.679 con IVA (techo, sin despacho). Promoimport y Easy Power (mismo modelo, mín. 25 u.) sin precio; AliExpress puesto $27.727-$125.629 sin envío, llega tarde para el verano.",
     "falta": "falta cotizar Promoimport (mensaje listo en mayoristas_chrome.json) y Easy Power",
     "fecha": "2026-11-28"
+   },
+   "costo_puesto": {
+    "minimo": 32016,
+    "tipico": 37468,
+    "maximo": 129918,
+    "dato": "estimado",
+    "fecha": "2026-11-28"
+   },
+   "margen": {
+    "precio_mercado_clp": 44609,
+    "margen_pct": 7.5,
+    "nota": "Solo con costo mínimo ~$32.000 y precio ~$44.600 da 19,7%; sin holgura frente a CPA",
+    "dato": "estimado",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -6591,6 +6661,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Proveedores verificados (todos dudosos) y comparados; sin costo real firme, pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto y margen calculados (-139.0%); falta Fijador de precios (próximo turno)"
     }
    ],
    "legal": {
@@ -6662,6 +6737,20 @@
     "dato": "estimado",
     "nota": "Sin costo real. Referencia estimada AliExpress USD 24-43 (~$28.900-51.800 con IVA), sobre el precio real de ML $18.915. Proveedores A las Rocas y Alibaba fábricas descartados.",
     "falta": "falta leer una ficha concreta de AliExpress con /ali y buscar mayorista chileno; revisar patente Smoking Gun",
+    "fecha": "2026-11-28"
+   },
+   "costo_puesto": {
+    "minimo": 32149,
+    "tipico": 43599,
+    "maximo": 55049,
+    "dato": "estimado",
+    "fecha": "2026-11-28"
+   },
+   "margen": {
+    "precio_mercado_clp": 18915,
+    "margen_pct": -139.0,
+    "nota": "Mercado vende bajo nuestro costo; todo estimado",
+    "dato": "estimado",
     "fecha": "2026-11-28"
    }
   },
