@@ -5691,7 +5691,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado. | ML 2026-11-28: mediana $6757 vs estimado $15990 (>1,3x), carril anuncios se mantiene.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5713,6 +5713,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Descartado: Demanda y competencia en 3; mercado real $6.757 vs estimado $15.990"
     }
    ],
    "legal": {
@@ -5748,6 +5753,11 @@
      "resumen": "ABS/PP con junta de silicona; adaptadores M22/M24; solo \"antisalpicaduras\""
     },
     "fecha": "2026-11-28"
+   },
+   "motivo_descarte": "Demanda y competencia en 3; mercado real $6.757 vs estimado $15.990",
+   "ficha": {
+    "motivo": "Demanda y competencia en 3; mercado real $6.757 vs estimado $15.990",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -7077,7 +7087,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar) | ML 2026-11-28: mediana $10120 vs estimado $19990 (>1,3x), carril anuncios se mantiene.",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7099,6 +7109,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Avanza a proveedores. Solo proveedor con stock en Chile; costo puesto ≤ ~$5.500 para vender a $11.000-13.000"
     }
    ],
    "legal": {
@@ -7135,6 +7150,11 @@
      "resumen": "Hilo acrílico/algodón, ojos con traba, Decreto 114 si es juguete"
     },
     "fecha": "2026-11-28"
+   },
+   "ficha": {
+    "condicion": "Solo proveedor con stock en Chile; costo puesto ≤ ~$5.500 para vender a $11.000-13.000",
+    "fuente": "redactor-de-fichas 2026-11-28",
+    "puntaje_promedio": 6.1
    }
   },
   {
@@ -7149,7 +7169,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7166,6 +7186,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Avanza a proveedores. Solo stock en Chile, modelo genérico sin marca, carril anuncios"
     }
    ],
    "legal": {
@@ -7202,6 +7227,11 @@
      "resumen": "Plywood corte láser, barniz sin formaldehído, EN 71"
     },
     "fecha": "2026-11-28"
+   },
+   "ficha": {
+    "condicion": "Solo stock en Chile, modelo genérico sin marca, carril anuncios",
+    "fuente": "redactor-de-fichas 2026-11-28",
+    "puntaje_promedio": 5.4
    }
   },
   {
@@ -7216,7 +7246,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo propone para noviembre; riesgo de guerra de precios",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7233,6 +7263,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Descartado: Ventana de Navidad cerrada (China no llega) y mercado saturado a $9.000-12.800"
     }
    ],
    "legal": {
@@ -7269,6 +7304,11 @@
      "resumen": "Poliéster, Oeko-Tex, cierre invisible"
     },
     "fecha": "2026-11-28"
+   },
+   "motivo_descarte": "Ventana de Navidad cerrada (China no llega) y mercado saturado a $9.000-12.800",
+   "ficha": {
+    "motivo": "Ventana de Navidad cerrada (China no llega) y mercado saturado a $9.000-12.800",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -7357,7 +7397,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Demostración de 10 s; puede estar bajo $15.000 en ML",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7374,6 +7414,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Descartado: Mercado paga $3.990-9.990; devolución en 3 (lápiz falla)"
     }
    ],
    "legal": {
@@ -7410,6 +7455,11 @@
      "resumen": "EN 71, Decreto 114, lápiz no tóxico"
     },
     "fecha": "2026-11-28"
+   },
+   "motivo_descarte": "Mercado paga $3.990-9.990; devolución en 3 (lápiz falla)",
+   "ficha": {
+    "motivo": "Mercado paga $3.990-9.990; devolución en 3 (lápiz falla)",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -7424,7 +7474,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Contenido 'satisfying' en TikTok; probable saturación",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7441,6 +7491,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Descartado: Saturado: retail grande a $8.490-9.990, estimado $17.990"
     }
    ],
    "legal": {
@@ -7477,6 +7532,11 @@
      "resumen": "EN 71 + análisis de asbesto"
     },
     "fecha": "2026-11-28"
+   },
+   "motivo_descarte": "Saturado: retail grande a $8.490-9.990, estimado $17.990",
+   "ficha": {
+    "motivo": "Saturado: retail grande a $8.490-9.990, estimado $17.990",
+    "fuente": "redactor-de-fichas 2026-11-28"
    }
   },
   {
@@ -7491,7 +7551,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Gadget viral citado por Katie Couric; sin precio en Chile",
    "url": "https://katiecouric.com/?p=96911",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7508,6 +7568,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Avanza a proveedores. Leer ML con /ml; buscar en Dropi; descartar si mercado <~$9.000"
     }
    ],
    "legal": {
@@ -7544,6 +7609,11 @@
      "resumen": "Acero 304, plástico apto alimentos"
     },
     "fecha": "2026-11-28"
+   },
+   "ficha": {
+    "condicion": "Leer ML con /ml; buscar en Dropi; descartar si mercado <~$9.000",
+    "fuente": "redactor-de-fichas 2026-11-28",
+    "puntaje_promedio": 4.3
    }
   },
   {
@@ -7558,7 +7628,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Citado por Today.com como viral en TikTok; puede estar bajo $15.000",
    "url": "https://www.today.com/shop/tiktok-products-t188025?cid=sm_npd_td_tw_ma",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7575,6 +7645,11 @@
      "fecha": "2026-11-28",
      "etapa": "analistas",
      "nota": "Analizado por demanda, anuncios, marketplaces, reseñas y materiales"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "redactor",
+     "nota": "Avanza a proveedores. Leer ML con /ml; buscar en Dropi/mayoristas; descartar si no hay margen"
     }
    ],
    "legal": {
@@ -7611,6 +7686,11 @@
      "resumen": "Gel que no derrita ni deje residuo; SDS"
     },
     "fecha": "2026-11-28"
+   },
+   "ficha": {
+    "condicion": "Leer ML con /ml; buscar en Dropi/mayoristas; descartar si no hay margen",
+    "fuente": "redactor-de-fichas 2026-11-28",
+    "puntaje_promedio": 4.6
    }
   },
   {
