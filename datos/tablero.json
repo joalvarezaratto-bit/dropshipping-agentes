@@ -647,7 +647,7 @@
    "evidencia": "Sodimac vende uno suelto ~$7.190; pack de 2 estimado en $15.990.",
    "url": "https://www.sodimac.cl/sodimac-cl/articulo/136735875/Cerradura-De-Puerta-De-Hotel-Portatil-Antirrobo-De-Viaje/136735876",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -715,6 +715,11 @@
      "fecha": "2026-11-28",
      "etapa": "cotizacion",
      "nota": "falta_cotizar: Minorista Sodimac $7.190 c/u ($14.380 por 2) ≈ precio del pack; sin margen salvo CJ."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 2780-8404 (real (); margen optimista 43% / prudente 7%"
     }
    ],
    "proveedores": [
@@ -759,6 +764,33 @@
     "dolar_clp_estimado": 945,
     "nota": "Minorista Sodimac $7.190 c/u ($14.380 por 2) ≈ precio del pack; sin margen salvo CJ.",
     "mejor": "ninguno todavía"
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 2780,
+    "costo_max_clp": 8404,
+    "fuente": "https://es.aliexpress.com/item/1005008791609561.html",
+    "nota": "cerradura portátil ×2 (precio unidad $1.390-4.202 con IVA)",
+    "dato": "real (AliExpress, Chrome del dueño, sin sesión; precio puede ser de oferta)",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 15990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": 6812,
+     "margen_pct": 43
+    },
+    "prudente": {
+     "ganancia_clp": 1188,
+     "margen_pct": 7
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 15990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -1221,7 +1253,7 @@
    "evidencia": "Guía del blog de ML Chile; sin ventas. Precio estimado. Voluminoso y pesado.",
    "url": "https://www.mercadolibre.cl/blog/hogar-y-muebles/15",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1295,6 +1327,11 @@
      "fecha": "2026-11-27",
      "etapa": "finanzas",
      "nota": "Cotizador: falta_cotizar; mensajes a proveedores listos. Pasa a finanzas con costo estimado (el Juez no podrá dar TEST)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 56181-123998 (estima); margen optimista -65% / prudente -235%"
     }
    ],
    "proveedores": [
@@ -1336,6 +1373,33 @@
     "dato": "estimado",
     "resumen": "Sin precio mayorista de ningún proveedor. Metinca vende al público a $69.990 (no es costo). falta_cotizar. Costo estimado.",
     "dolar_clp": 1002
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 56181,
+    "costo_max_clp": 123998,
+    "fuente": "",
+    "nota": "estimado por la Calculadora (sin precio real)",
+    "dato": "estimado",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 39990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": -26189,
+     "margen_pct": -65
+    },
+    "prudente": {
+     "ganancia_clp": -94006,
+     "margen_pct": -235
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 39990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -1351,7 +1415,7 @@
    "evidencia": "Meganoticias, BioBio y U. de Chile hablan del problema; sin ventas. Precio estimado. Temporada abril-julio.",
    "url": "https://www.meganoticias.cl/calidad-de-vida/486461-como-evitar-condensacion-ventanas-transpiren-invierno-26-05-2025.html",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1425,6 +1489,11 @@
      "fecha": "2026-11-27",
      "etapa": "finanzas",
      "nota": "Cotizador: falta_cotizar; mensajes a proveedores listos. Pasa a finanzas con costo estimado (el Juez no podrá dar TEST)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 5074-22033 (real (); margen optimista 28% / prudente -78%"
     }
    ],
    "proveedores": [
@@ -1466,6 +1535,33 @@
     "dato": "estimado",
     "resumen": "Sin precio mayorista. Tesa retail $4.790-8.790 (no es costo); revender a $15.990 choca con retail y Shein $8.290. falta_cotizar. Costo estimado.",
     "dolar_clp": 1002
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 5074,
+    "costo_max_clp": 22033,
+    "fuente": "https://es.aliexpress.com/item/1005007803557077.html",
+    "nota": "película aislante; plazo ~20 días",
+    "dato": "real (AliExpress, Chrome del dueño, sin sesión; precio puede ser de oferta)",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 15990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": 4518,
+     "margen_pct": 28
+    },
+    "prudente": {
+     "ganancia_clp": -12441,
+     "margen_pct": -78
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 15990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -1787,7 +1883,7 @@
    "evidencia": "En más vendidos de tienda ML Chile. Precio estimado.",
    "url": "https://www.mercadolibre.cl/tienda/mundoshop",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1819,6 +1915,11 @@
      "fecha": "2026-11-28",
      "etapa": "cotizacion",
      "nota": "falta_cotizar: Ningún mayorista publica precio; minorista $45.990-80.990 supera nuestro precio. Falta cotizar."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 26173-36828 (real (); margen optimista -46% / prudente -93%"
     }
    ],
    "legal": {
@@ -1926,6 +2027,33 @@
     "dolar_clp_estimado": 945,
     "nota": "Ningún mayorista publica precio; minorista $45.990-80.990 supera nuestro precio. Falta cotizar.",
     "mejor": "ninguno todavía"
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 26173,
+    "costo_max_clp": 36828,
+    "fuente": "https://es.aliexpress.com/item/1005012020395945.html",
+    "nota": "chaleco malla; envío $12.294",
+    "dato": "real (AliExpress, Chrome del dueño, sin sesión; precio puede ser de oferta)",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 22990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": -10631,
+     "margen_pct": -46
+    },
+    "prudente": {
+     "ganancia_clp": -21286,
+     "margen_pct": -93
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 22990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -2091,7 +2219,7 @@
    "evidencia": "Estimado; sin cifras de ventas en Chile.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2123,6 +2251,11 @@
      "fecha": "2026-11-28",
      "etapa": "cotizacion",
      "nota": "falta_cotizar: Sin precio mayorista; referencia AliExpress ~USD 45 (≈$42.500 al dólar estimado $945) sobre el objetivo. Priorizar CJ."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 11305-31197 (real (); margen optimista 8% / prudente -91%"
     }
    ],
    "legal": {
@@ -2230,6 +2363,33 @@
     "dolar_clp_estimado": 945,
     "nota": "Sin precio mayorista; referencia AliExpress ~USD 45 (≈$42.500 al dólar estimado $945) sobre el objetivo. Priorizar CJ.",
     "mejor": "ninguno todavía"
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 11305,
+    "costo_max_clp": 31197,
+    "fuente": "https://es.aliexpress.com/item/1005010379214073.html",
+    "nota": "hamaca AliExpress Choice (no confirma que sea doble)",
+    "dato": "real (AliExpress, Chrome del dueño, sin sesión; precio puede ser de oferta)",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 19990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": 1687,
+     "margen_pct": 8
+    },
+    "prudente": {
+     "ganancia_clp": -18205,
+     "margen_pct": -91
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 19990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -2480,7 +2640,7 @@
    "evidencia": "Sodimac vende una de 960 ml a $55.990. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2512,6 +2672,11 @@
      "fecha": "2026-11-28",
      "etapa": "cotizacion",
      "nota": "falta_cotizar: Minorista local $26.910 > precio de venta; solo sirve un mayorista mucho menor."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 20608-38646 (estima); margen optimista -22% / prudente -100%"
     }
    ],
    "legal": {
@@ -2610,6 +2775,33 @@
     "dolar_clp_estimado": 945,
     "nota": "Minorista local $26.910 > precio de venta; solo sirve un mayorista mucho menor.",
     "mejor": "ninguno todavía"
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 20608,
+    "costo_max_clp": 38646,
+    "fuente": "",
+    "nota": "estimado por la Calculadora (sin precio real)",
+    "dato": "estimado",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 22990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": -5066,
+     "margen_pct": -22
+    },
+    "prudente": {
+     "ganancia_clp": -23104,
+     "margen_pct": -100
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 22990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
@@ -2768,7 +2960,7 @@
    "evidencia": "SaleHoo 2026 (no Chile). Precio estimado.",
    "url": "https://www.salehoo.com/trends/bicycle-bag",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2800,6 +2992,11 @@
      "fecha": "2026-11-28",
      "etapa": "cotizacion",
      "nota": "falta_cotizar: Sin precio mayorista; consultar primero ONWHEELS (fabricado en Chile)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "costo 4236-16799 (real (); margen optimista 39% / prudente -31%"
     }
    ],
    "legal": {
@@ -2907,6 +3104,33 @@
     "dolar_clp_estimado": 945,
     "nota": "Sin precio mayorista; consultar primero ONWHEELS (fabricado en Chile).",
     "mejor": "ninguno todavía"
+   },
+   "costo_puesto": {
+    "fecha": "2026-11-28",
+    "costo_min_clp": 4236,
+    "costo_max_clp": 16799,
+    "fuente": "https://es.aliexpress.com/item/1005007635300220.html",
+    "nota": "bolsa 1 L con porta celular táctil, 4.7 (160)",
+    "dato": "real (AliExpress, Chrome del dueño, sin sesión; precio puede ser de oferta)",
+    "incluye": "producto+envío+IVA 19% hasta Chile; sin comisión ML ni despacho"
+   },
+   "margen": {
+    "precio_venta_clp": 17990,
+    "comision_ml_aprox": "15% + $500 (estimado)",
+    "despacho_clp": 3500,
+    "optimista": {
+     "ganancia_clp": 7056,
+     "margen_pct": 39
+    },
+    "prudente": {
+     "ganancia_clp": -5507,
+     "margen_pct": -31
+    },
+    "calculado_por": "Director (aritmética sobre costos de ali_chrome.json)"
+   },
+   "precio": {
+    "precio_sugerido_clp": 17990,
+    "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
    }
   },
   {
