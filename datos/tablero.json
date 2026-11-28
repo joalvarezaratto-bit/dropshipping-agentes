@@ -720,6 +720,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 2780-8404 (real (); margen optimista 43% / prudente 7%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "mentores",
+     "nota": "4 mentores: fogarty=no, kamil-sattar=probar_con_condiciones, gerli=no, mr-click=probar_con_condiciones"
     }
    ],
    "proveedores": [
@@ -791,7 +796,50 @@
    "precio": {
     "precio_sugerido_clp": 15990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "mentores": [
+    {
+     "mentor": "fogarty",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "Commodity: mediana ML $9.686, máx +50 vendidos; margen prudente 7%; sin ángulo. Solo con bundle 'kit arriendo seguro' y costo real firmado.",
+     "cambios": [
+      "Conseguir costo real y ficha técnica (material, carga kg) con muestra",
+      "Ángulo arrendatario/viajero con bundle"
+     ]
+    },
+    {
+     "mentor": "kamil-sattar",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Ángulo arrendatarios sin taladrar sirve para orgánico en TikTok; pero demanda débil en ML y margen prudente 7%; no gastar hasta margen ≥40% con costo real.",
+     "cambios": [
+      "Costo real del pack x2 (meta ≤ $6.400)",
+      "Validar con 3-5 videos orgánicos antes de gastar"
+     ]
+    },
+    {
+     "mentor": "gerli",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "Margen prudente 7%, mercado saturado de importados $5.000-13.500, material zinc/acero sin confirmar. Si pack ≤ $6.400 puesto revisar; precio $12.990-13.990; prueba de 15-20 ventas.",
+     "cambios": [
+      "Cotización real CJ",
+      "Pack en acero con instructivo",
+      "Probar 15-20 ventas por canal propio"
+     ]
+    },
+    {
+     "mentor": "mr-click",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Top 10 ML sin Full ni oficiales, pero demanda débil (+50 máx) y precio sobre mediana; bajar a $9.990-11.990 y exigir costo pack ≤ ~$6.400-7.000; lote 10-20 con garantía definida.",
+     "cambios": [
+      "Muestra y ficha técnica (acero)",
+      "Publicar solo 'seguridad extra'"
+     ]
+    }
+   ]
   },
   {
    "id": "P-029",
@@ -2256,6 +2304,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 11305-31197 (real (); margen optimista 8% / prudente -91%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "mentores",
+     "nota": "4 mentores: seoane=probar_con_condiciones, biaheza=no, mr-click=probar_con_condiciones, ac-hampton=probar_con_condiciones"
     }
    ],
    "legal": {
@@ -2390,7 +2443,51 @@
    "precio": {
     "precio_sugerido_clp": 19990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "mentores": [
+    {
+     "mentor": "seoane",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Demanda real y nadie llega mañana, pero commodity y margen 8% optimista; solo como kit con empaque propio, bajo demanda y micro influencers, con costo real de una hamaca doble con kN.",
+     "cambios": [
+      "No comprar stock",
+      "Costo real confirmado de hamaca doble con kN",
+      "Kit con marca propia"
+     ]
+    },
+    {
+     "mentor": "biaheza",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "Costo puesto $11.305-31.197 vs venta $19.990: margen 8% optimista y negativo prudente; sin wow; la hamaca barata no confirma ser doble.",
+     "cambios": [
+      "No gastar hasta cotización CJ ≤ $10.000 puesto confirmada y doble",
+      "Pack con kN declarado, precio sobre $24.990 si calidad lo respalda"
+     ]
+    },
+    {
+     "mentor": "mr-click",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Top 10 sin 'llega mañana' deja espacio, pero margen 8%. No publicar a $19.990; subir a $24.990-26.990 solo si costo puesto de la doble baja de ~$13.000; definir garantía.",
+     "cambios": [
+      "Cotizar CJ y pedir muestra con informe de carga y kN",
+      "Diferenciar por servicio, sin logos ENO"
+     ]
+    },
+    {
+     "mentor": "ac-hampton",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Demanda media real; ficha sin dolor/avatar; margen no cierra; contar comentarios y probar con 1-2 videos solo si costo real de hamaca doble ≤ ~$11.000.",
+     "cambios": [
+      "Contar comentarios y armar avatar chileno",
+      "Costo real de hamaca doble",
+      "Dueño fija tope de gasto"
+     ]
+    }
+   ]
   },
   {
    "id": "P-045",
@@ -2997,6 +3094,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "costo 4236-16799 (real (); margen optimista 39% / prudente -31%"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "mentores",
+     "nota": "4 mentores: ben-heath=no, andrey-rojas=probar_con_condiciones, mr-click=no, st-germain=no"
     }
    ],
    "legal": {
@@ -3131,7 +3233,52 @@
    "precio": {
     "precio_sugerido_clp": 17990,
     "nota": "se mantiene el estimado; el margen prudente no llega a 40% salvo casos indicados"
-   }
+   },
+   "mentores": [
+    {
+     "mentor": "ben-heath",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "ML ya vende uno igual a $4.690 (+1000 vendidos, llega mañana); sin diferenciación; margen negativo en caso prudente.",
+     "cambios": [
+      "Solo seguir si costo puesto ≤ $7.200 con cotización real y muestra",
+      "Buscar sub-nicho (bikepacking, reparto, MTB lluvia) y kit",
+      "Revisar Ad Library Chile"
+     ]
+    },
+    {
+     "mentor": "andrey-rojas",
+     "fecha": "2026-11-28",
+     "veredicto": "probar_con_condiciones",
+     "resumen": "Solo si ONWHEELS cotiza costo puesto ≤ $7.200 (margen bruto ≥60%); si supera $9.000 descartar; no seguir con AliExpress.",
+     "cambios": [
+      "Cotización real ONWHEELS",
+      "Diferenciar: 2L TPU táctil sin logo",
+      "Presupuesto chico de prueba"
+     ]
+    },
+    {
+     "mentor": "mr-click",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "Guerra de precios contra $4.690 (+1000 vendidos); sin Full no se compite; solo rescatable vía ONWHEELS con stock local y costo ≤ $7.200.",
+     "cambios": [
+      "No importar desde China",
+      "Definir garantía y postventa"
+     ]
+    },
+    {
+     "mentor": "st-germain",
+     "fecha": "2026-11-28",
+     "veredicto": "no",
+     "resumen": "Regla 3X: costo máx $5.997 (solo pasa con $4.236 optimista); margen prudente -$3.840; competidor a $4.690. Reconsiderar con costo real ≤ ~$6.000 y pack/ángulo a $12.990-14.990.",
+     "cambios": [
+      "Cotización real costo ≤ ~$6.000",
+      "Pack con funda de lluvia",
+      "Reglas de corte escritas antes de gastar"
+     ]
+    }
+   ]
   },
   {
    "id": "P-053",
