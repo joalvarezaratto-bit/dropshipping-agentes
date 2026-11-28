@@ -1861,6 +1861,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo estimado $8.380; margen 39,1%, no compite contra líder $14.097. Pasa al Juez (no puede dar TEST: costo estimado)."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "I-002",
+     "nota": "I-002: Dropi Comprafacil $7.990. Pierde plata a precio de mercado ($14.097); no compite."
     }
    ],
    "proveedores": [
@@ -1935,6 +1940,33 @@
     "pack": "Pack 2 a $29.990 (margen 35,6%)",
     "compite": false,
     "nota": "Líder ML +10mil vendidos a $14.097 con stock en Chile. Solo sirve con costo puesto ≤$6.500 confirmado por cotización real."
+   },
+   "verificacion_dropi": "Todos dudosos: Comprafacil (verificado Dropi, stock 522), Tropi Market (500), Wowi (74).",
+   "cotizacion_dropi": {
+    "dato": "precio proveedor REAL, envío $5.990 y IVA ESTIMADOS",
+    "mejor": "Comprafacil 6 niveles $7.990 (parecido Alto)",
+    "puesto": 13980,
+    "puesto_alto": 15498
+   },
+   "costo_puesto_dropi": {
+    "total_con_comision_15pct": 16379,
+    "alto": 17897,
+    "estimado": true
+   },
+   "margen_dropi": {
+    "a_15990": {
+     "margen_pct": -10.9
+    },
+    "a_14097": {
+     "margen_pct": -24.7
+    },
+    "estimado": true
+   },
+   "precio_dropi": {
+    "sugerido": 31990,
+    "margen_pct": 40.3,
+    "compite": false,
+    "nota": "Mercado real $14.097 con +10mil vendidos; para no perder hay que cobrar ~$17.900. Inviable salvo costo < ~$7.000."
    }
   },
   {
@@ -2110,6 +2142,11 @@
      "fecha": "2026-11-28",
      "etapa": "juez",
      "nota": "KILL (22/100): Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "I-002",
+     "nota": "I-002: Dropi Metalfer $6.990 (geólogo, variante). Puesto est. $14.429; sugerido $28.990 (41,7% est.), condicional a lectura /ml."
     }
    ],
    "legal": {
@@ -2254,7 +2291,40 @@
     ],
     "revisar_en": ""
    },
-   "motivo_descarte": "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
+   "motivo_descarte": "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana.",
+   "verificacion_dropi": "Metalfer SpA dudoso: vendedor real (Falabella y ML), pero vende estos chalecos él mismo (competiría); chaleco de geólogo, no de pesca; stock 100 por talla.",
+   "cotizacion_dropi": {
+    "dato": "precio proveedor REAL, envío $3.990 y IVA ESTIMADOS",
+    "mejor": "Metalfer poplín $6.990 (parecido Medio, no es de pesca, tallas)",
+    "puesto": 10980,
+    "puesto_alto": 12318,
+    "ali_pesca": [
+     26173,
+     36828
+    ]
+   },
+   "costo_puesto_dropi": {
+    "total_con_comision_15pct": 14429,
+    "alto": 15757,
+    "estimado": true
+   },
+   "margen_dropi": {
+    "a_22990": {
+     "margen_pct": 28.7
+    },
+    "a_36891": {
+     "margen_pct": 52.4,
+     "nota": "mediana es de chalecos de pesca, no aplica"
+    },
+    "estimado": true
+   },
+   "precio_dropi": {
+    "sugerido": 28990,
+    "margen_pct": 41.7,
+    "pack": "2 chalecos $56.990 (40,9%)",
+    "compite": "condicional",
+    "nota": "Sin lectura ML de 'chaleco geólogo'; 9 de 10 en ML llegan mañana. Pedir /ml 'chaleco geólogo'."
+   }
   },
   {
    "id": "P-042",
@@ -2471,6 +2541,11 @@
      "fecha": "2026-11-28",
      "etapa": "HOLD",
      "nota": "Reabierto por el dueño: el KILL usó precio $19.990 y el costo máximo de AliExpress ($31.197) sin pasar por Analista de margen ni Fijador. Mercado ML $13.579-35.990; costo AliExpress desde $11.305. Falta costo real de Dropi o precio con cuenta de AliExpress, y confirmar que sea doble."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "I-002",
+     "nota": "I-002: Dropi Ping $4.900 (algodón, variante). Costo puesto estimado $11.889; precio sugerido $23.990 (41,9% est.). Sin envío ni IVA confirmados: no TEST."
     }
    ],
    "legal": {
@@ -2663,7 +2738,45 @@
    },
    "motivo_descarte": "Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga.",
    "falta": "Reabierto por el dueño: el KILL usó precio $19.990 y el costo máximo de AliExpress ($31.197) sin pasar por Analista de margen ni Fijador. Mercado ML $13.579-35.990; costo AliExpress desde $11.305. Falta costo real de Dropi o precio con cuenta de AliExpress, y confirmar que sea doble.",
-   "revisar_en": "cuando el dueño cargue precios de Dropi"
+   "revisar_en": "cuando el dueño cargue precios de Dropi",
+   "verificacion_dropi": "Todos dudosos: Importadora Ping (verificado Dropi, stock 1.676, bodega Lo Espejo), N-Ofertas (stock 94), Importclick (stock 300). Sin reseñas/reclamos públicos; años desconocidos.",
+   "cotizacion_dropi": {
+    "dato": "precio proveedor REAL (dropi_chrome.json), envío $3.990 y IVA ESTIMADOS",
+    "mejor": "Ping hamaca doble ALGODÓN $4.900 (rebajas/Black Friday, puede subir; parecido Parcial)",
+    "puesto": 8890,
+    "puesto_alto": 9821,
+    "importclick": 17980,
+    "ali_nylon_max": [
+     40536,
+     63090
+    ]
+   },
+   "costo_puesto_dropi": {
+    "total_con_comision_15pct": 11889,
+    "alto": 12820,
+    "estimado": true
+   },
+   "margen_dropi": {
+    "a_19990": {
+     "margen_pct": 32.0,
+     "ganancia_ml": 2052
+    },
+    "a_32290": {
+     "margen_pct": 54.7
+    },
+    "a_13579": {
+     "margen_pct": 3.9,
+     "ganancia_ml": -1347
+    },
+    "estimado": true
+   },
+   "precio_dropi": {
+    "sugerido": 23990,
+    "margen_pct": 41.9,
+    "pack": "hamaca + kit correas y mosquetones $27.990 (accesorio $2.500 estimado)",
+    "compite": true,
+    "nota": "Variante algodón: en ML las de algodón van $11.999-$14.734; a $23.990 casi duplicamos. Riesgo medio-alto."
+   }
   },
   {
    "id": "P-045",
