@@ -5,3 +5,4 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - 2026-11-28 · P-041: dropi_1 = búsqueda "chaleco" en Dropi (chalecos de geólogo); ml_1 = listado "chaleco-de-pesca".
 
 - P-083 ali_1..ali_4: fichas de AliExpress (mochila picnic 4 personas), leídas el 2026-11-28; ver datos/ali_chrome.json.
+- P-083 mayorista_1.jpg: ficha de Promoimport (modelo D50), 2026-11-28.
