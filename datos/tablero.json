@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T11:20:00Z",
+ "actualizado": "2026-11-28",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -1783,7 +1783,7 @@
    "evidencia": "Sin ventas verificadas. Precio estimado. Muchos vendedores; parecido a organizador de zapatos ya visto.",
    "url": "https://www.t13.cl/noticia/tendencias/el-nuevo-hogar-chileno-bienestar-orden-descanso-como-prioridades-del-2025",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "KILL",
    "creado": "2026-11-27",
    "legal": {
     "regulatorio": {
@@ -1866,6 +1866,11 @@
      "fecha": "2026-11-28",
      "etapa": "I-002",
      "nota": "I-002: Dropi Comprafacil $7.990. Pierde plata a precio de mercado ($14.097); no compite."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "I-002 mentores+abogado+Juez: KILL (12/100): precio de mercado real no deja margen."
     }
    ],
    "proveedores": [
@@ -1967,7 +1972,28 @@
     "margen_pct": 40.3,
     "compite": false,
     "nota": "Mercado real $14.097 con +10mil vendidos; para no perder hay que cobrar ~$17.900. Inviable salvo costo < ~$7.000."
-   }
+   },
+   "mentores": [
+    {
+     "fecha": "2026-11-28",
+     "mentor": "mr-click",
+     "veredicto": "no",
+     "nota_0_10": 2
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "st-germain",
+     "veredicto": "no",
+     "nota_0_10": 2
+    }
+   ],
+   "juez": {
+    "fecha": "2026-11-28",
+    "puntaje": 12,
+    "veredicto": "KILL",
+    "motivo": "Precio real de proveedor ($7.990) es 57% del líder de ML ($14.097, +10mil vendidos): no deja margen aunque los gastos estimados fueran casi cero."
+   },
+   "motivo_descarte": "Precio real de proveedor ($7.990) es 57% del líder de ML ($14.097, +10mil vendidos): no deja margen aunque los gastos estimados fueran casi cero."
   },
   {
    "id": "P-039",
@@ -2147,6 +2173,11 @@
      "fecha": "2026-11-28",
      "etapa": "I-002",
      "nota": "I-002: Dropi Metalfer $6.990 (geólogo, variante). Puesto est. $14.429; sugerido $28.990 (41,7% est.), condicional a lectura /ml."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "I-002 mentores+abogado+Juez: KILL (10/100): el proveedor vende lo mismo más barato."
     }
    ],
    "legal": {
@@ -2284,14 +2315,11 @@
    },
    "juez": {
     "fecha": "2026-11-28",
-    "puntaje": 22,
-    "decision": "KILL",
-    "razones": [
-     "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana."
-    ],
-    "revisar_en": ""
+    "puntaje": 10,
+    "veredicto": "KILL",
+    "motivo": "Metalfer vende el mismo chaleco geólogo a $10.990-$13.567 en Falabella/ML, bajo nuestro costo puesto; marca ACTIVEX; tallas; sin demanda probada del geólogo."
    },
-   "motivo_descarte": "Costo real AliExpress $26.173-36.828 supera el precio $22.990; tallas; 9/10 llegan mañana.",
+   "motivo_descarte": "Metalfer vende el mismo chaleco geólogo a $10.990-$13.567 en Falabella/ML, bajo nuestro costo puesto; marca ACTIVEX; tallas; sin demanda probada del geólogo.",
    "verificacion_dropi": "Metalfer SpA dudoso: vendedor real (Falabella y ML), pero vende estos chalecos él mismo (competiría); chaleco de geólogo, no de pesca; stock 100 por talla.",
    "cotizacion_dropi": {
     "dato": "precio proveedor REAL, envío $3.990 y IVA ESTIMADOS",
@@ -2324,6 +2352,37 @@
     "pack": "2 chalecos $56.990 (40,9%)",
     "compite": "condicional",
     "nota": "Sin lectura ML de 'chaleco geólogo'; 9 de 10 en ML llegan mañana. Pedir /ml 'chaleco geólogo'."
+   },
+   "mentores": [
+    {
+     "fecha": "2026-11-28",
+     "mentor": "jordan-welch",
+     "veredicto": "no",
+     "nota_0_10": 2
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "ben-heath",
+     "veredicto": "no",
+     "nota_0_10": 3
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "mr-click",
+     "veredicto": "no",
+     "nota_0_10": 2
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "andrey-rojas",
+     "veredicto": "probar con condiciones",
+     "nota_0_10": 5
+    }
+   ],
+   "abogado": {
+    "fecha": "2026-11-28",
+    "sobrevive": false,
+    "ataque_principal": "El mismo chaleco geólogo se vende $6.990-$15.990 (Easy, Lider, Falabella-Metalfer $10.990-$13.567); nuestro costo puesto est. $14.429 supera el precio de mercado."
    }
   },
   {
@@ -2546,6 +2605,11 @@
      "fecha": "2026-11-28",
      "etapa": "I-002",
      "nota": "I-002: Dropi Ping $4.900 (algodón, variante). Costo puesto estimado $11.889; precio sugerido $23.990 (41,9% est.). Sin envío ni IVA confirmados: no TEST."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "juez",
+     "nota": "I-002 mentores+abogado+Juez: HOLD (38/100): variante algodón; revisar 2026-12-03."
     }
    ],
    "legal": {
@@ -2683,62 +2747,48 @@
    },
    "mentores": [
     {
+     "fecha": "2026-11-28",
      "mentor": "seoane",
-     "fecha": "2026-11-28",
-     "veredicto": "probar_con_condiciones",
-     "resumen": "Demanda real y nadie llega mañana, pero commodity y margen 8% optimista; solo como kit con empaque propio, bajo demanda y micro influencers, con costo real de una hamaca doble con kN.",
-     "cambios": [
-      "No comprar stock",
-      "Costo real confirmado de hamaca doble con kN",
-      "Kit con marca propia"
-     ]
+     "veredicto": "probar con cambios",
+     "nota_0_10": 4
     },
     {
-     "mentor": "biaheza",
      "fecha": "2026-11-28",
-     "veredicto": "no",
-     "resumen": "Costo puesto $11.305-31.197 vs venta $19.990: margen 8% optimista y negativo prudente; sin wow; la hamaca barata no confirma ser doble.",
-     "cambios": [
-      "No gastar hasta cotización CJ ≤ $10.000 puesto confirmada y doble",
-      "Pack con kN declarado, precio sobre $24.990 si calidad lo respalda"
-     ]
-    },
-    {
-     "mentor": "mr-click",
-     "fecha": "2026-11-28",
-     "veredicto": "probar_con_condiciones",
-     "resumen": "Top 10 sin 'llega mañana' deja espacio, pero margen 8%. No publicar a $19.990; subir a $24.990-26.990 solo si costo puesto de la doble baja de ~$13.000; definir garantía.",
-     "cambios": [
-      "Cotizar CJ y pedir muestra con informe de carga y kN",
-      "Diferenciar por servicio, sin logos ENO"
-     ]
-    },
-    {
      "mentor": "ac-hampton",
+     "veredicto": "probar con cambios",
+     "nota_0_10": 5
+    },
+    {
      "fecha": "2026-11-28",
-     "veredicto": "probar_con_condiciones",
-     "resumen": "Demanda media real; ficha sin dolor/avatar; margen no cierra; contar comentarios y probar con 1-2 videos solo si costo real de hamaca doble ≤ ~$11.000.",
-     "cambios": [
-      "Contar comentarios y armar avatar chileno",
-      "Costo real de hamaca doble",
-      "Dueño fija tope de gasto"
-     ]
+     "mentor": "mr-click",
+     "veredicto": "probar con cambios",
+     "nota_0_10": 5
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "st-germain",
+     "veredicto": "probar con condiciones",
+     "nota_0_10": 4
+    },
+    {
+     "fecha": "2026-11-28",
+     "mentor": "andrey-rojas",
+     "veredicto": "no",
+     "nota_0_10": 3
     }
    ],
    "juez": {
     "fecha": "2026-11-28",
-    "puntaje": 30,
-    "decision": "KILL",
-    "razones": [
-     "Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga."
-    ],
-    "revisar_en": "",
-    "veredicto_anterior": null,
-    "veredicto": "HOLD"
+    "puntaje": 38,
+    "veredicto": "HOLD",
+    "variante": "hamaca doble de algodón (Dropi Ping)",
+    "falta": "Envío real de Dropi e IVA; que $4.900 siga tras Black Friday; ensayo de carga; costo real del kit de correas; revisar que nadie la venda ≤$14.900; Meta Ad Library; ficha de diseño.",
+    "revisar_en": "2026-12-03",
+    "limite": "2026-12-10 sin envío real ni ensayo de carga => KILL"
    },
    "motivo_descarte": "Costo máximo real $31.197 vs venta $19.990 (optimista 8%); ML +500 a $13.579; sin ensayo de carga.",
-   "falta": "Reabierto por el dueño: el KILL usó precio $19.990 y el costo máximo de AliExpress ($31.197) sin pasar por Analista de margen ni Fijador. Mercado ML $13.579-35.990; costo AliExpress desde $11.305. Falta costo real de Dropi o precio con cuenta de AliExpress, y confirmar que sea doble.",
-   "revisar_en": "cuando el dueño cargue precios de Dropi",
+   "falta": "Envío real de Dropi e IVA; que $4.900 siga tras Black Friday; ensayo de carga; costo real del kit de correas; revisar que nadie la venda ≤$14.900; Meta Ad Library; ficha de diseño.",
+   "revisar_en": "2026-12-03",
    "verificacion_dropi": "Todos dudosos: Importadora Ping (verificado Dropi, stock 1.676, bodega Lo Espejo), N-Ofertas (stock 94), Importclick (stock 300). Sin reseñas/reclamos públicos; años desconocidos.",
    "cotizacion_dropi": {
     "dato": "precio proveedor REAL (dropi_chrome.json), envío $3.990 y IVA ESTIMADOS",
@@ -2776,6 +2826,12 @@
     "pack": "hamaca + kit correas y mosquetones $27.990 (accesorio $2.500 estimado)",
     "compite": true,
     "nota": "Variante algodón: en ML las de algodón van $11.999-$14.734; a $23.990 casi duplicamos. Riesgo medio-alto."
+   },
+   "abogado": {
+    "fecha": "2026-11-28",
+    "sobrevive": false,
+    "ataque_principal": "Variante de algodón 1,8 kg; en ML las dobles de algodón van $11.999-$14.734 (+500 vendidos a $13.579); Ping sugiere vender a $14.900; envío ML no incluido; sin ensayo de carga.",
+    "condiciones": "Confirmar envío/IVA real y que $4.900 siga tras Black Friday; canal tienda con anuncios; pack diferenciado; ensayo de carga; revisar que nadie la venda ≤$14.900. Plan de prueba condicional (pack $23.990, presupuesto $32.000-$53.500) no se gasta nada."
    }
   },
   {

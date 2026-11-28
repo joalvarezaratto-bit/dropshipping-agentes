@@ -1,6 +1,150 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-28T13:21:08Z",
+   "fin": "2026-11-28T13:31:10Z",
+   "acciones": [
+    "Indicación I-002: P-044, P-038 y P-041 pasan por verificador, cotizador, calculadora, margen, fijador, abogado, mentores y Juez con costos reales de Dropi",
+    "P-044 a HOLD (revisar 2026-12-03); P-038 y P-041 a KILL",
+    "Cazador mercadolibre_chile: 15 candidatos nuevos (P-075..P-089), todos pasan Legal a filtrado",
+    "Sin analistas sobre el lote nuevo: esperan lectura /ml"
+   ],
+   "agentes": [
+    "verificador-de-proveedores",
+    "cazador-de-productos",
+    "cotizador-y-comparador",
+    "calculadora-de-costo-puesto",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "analista-de-margen",
+    "fijador-de-precios",
+    "abogado-del-diablo",
+    "mentores (seoane, ac-hampton, mr-click, st-germain, andrey-rojas, jordan-welch, ben-heath)",
+    "juez-go-no-go"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "Proveedores de Dropi: todos dudosos, sin reseñas."
+    },
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-075..P-089"
+     ],
+     "resultado": "ok",
+     "nota": "15 candidatos de mercadolibre_chile; precios de ML no leíbles (403)."
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "Tabla con precio Dropi real; envío e IVA estimados."
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "Costo puesto estimado por proveedor."
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-075..P-089"
+     ],
+     "resultado": "ok",
+     "nota": "Sin no_pasa; 3 en riesgo (sin búsquedas web)."
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-075..P-089"
+     ],
+     "resultado": "ok",
+     "nota": "Sin no_pasa; 4 en riesgo."
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "P-038 pierde plata; P-044 y P-041 solo con precio alto."
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "P-044 $23.990, P-041 $28.990, P-038 no compite."
+    },
+    {
+     "agente": "abogado-del-diablo",
+     "productos": [
+      "P-044",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "Ninguno sobrevive."
+    },
+    {
+     "agente": "mentores (seoane, ac-hampton, mr-click, st-germain, andrey-rojas, jordan-welch, ben-heath)",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "10 opiniones; ninguna 'sí' limpia."
+    },
+    {
+     "agente": "juez-go-no-go",
+     "productos": [
+      "P-044",
+      "P-038",
+      "P-041"
+     ],
+     "resultado": "ok",
+     "nota": "P-044 HOLD, P-038 y P-041 KILL."
+    }
+   ],
+   "fallas": [
+    "MercadoLibre devolvió 403: sin precios de ML para los candidatos nuevos",
+    "Falabella/Easy/Lider/Paris bloqueados para los agentes: precios citados desde extractos",
+    "Filtro regulatorio no hizo búsquedas web (criterio estimado)"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 3,
+    "descartado": 29,
+    "juez": 2,
+    "finanzas": 3,
+    "proveedores": 4,
+    "filtrado": 19
+   },
+   "resumen": "Con los costos de Dropi, la hamaca doble (algodón) queda en HOLD hasta el 3-dic y la zapatera y el chaleco en KILL. Entraron 15 ideas nuevas que pasaron Legal. Ningún TEST: los costos siguen estimados."
+  },
+  {
    "inicio": "2026-11-28T11:03:00Z",
    "fin": "2026-11-28T11:25:00Z",
    "acciones": [

@@ -202,7 +202,12 @@
   "P-038 Zapatera apilable 6 cubos (precio por set)",
   "P-055 Quitasol de playa UV50 180 cm con base en espiral",
   "P-058 Manta de picnic antiarena 200x200",
-  "P-060 Botella tritan 1 L con infusor y marcador de tiempo"
+  "P-060 Botella tritan 1 L con infusor y marcador de tiempo",
+  {
+   "id": "P-044",
+   "nota": "Crear pedido de prueba (sin pagar) de Hamaca Doble De Verano, Importadora Ping, dropi_id 93278: confirmar envío a Santiago/regiones e IVA; confirmar que $4.900 sigue tras Black Friday. También pedir muestra y ensayo de carga.",
+   "fecha": "2026-11-28"
+  }
  ],
  "planes_de_prueba": []
 }

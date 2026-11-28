@@ -1,144 +1,160 @@
 {
-  "actualizado": "2026-11-28",
-  "informe": {
-    "titulo": "8 ideas analizadas: 4 avanzan, 4 caen por precio; P-047 y P-050 listos para el Juez sin costo real",
-    "resumen": "Se analizaron 8 ideas de cocina y orden. Cayeron 4 (especiero, cajas de tela, organizador de refrigerador y cojín lumbar) porque en Falabella, Lider o Sodimac ya se venden más baratos que nuestro estimado. Avanzan el dispensador de arroz, el estante bajo lavaplatos (el mejor), el brazo para celular y la tabla de cortar. Quitasol, manta antiarena y botella tritan quedaron con proveedores buscados pero sin ningún precio publicado. Limpiapatas y kit de café pasaron finanzas: ambos con costo estimado y sin margen.",
-    "destacados": [
-      "Estante bajo lavaplatos P-066: nuestro $22.990 queda bajo los modelos de 2 niveles de Falabella ($42.475-$69.990).",
-      "Limpiapatas P-047: con costo estimado $26.110 el margen es -72%; solo sirve si el costo real baja a ≤$3.000 (ML lo vende a ~$5.975).",
-      "Kit café P-050: margen 10,5% a $24.990; a $33.990 llega a ~30%, pero el único precio de China exige 2.000 unidades.",
-      "6 mensajes nuevos a proveedores listos (quitasol, manta, botella); el pedido del quitasol a China debe hacerse antes del 5-dic."
-    ],
-    "riesgos": [
-      "Ningún producto tiene costo real: sin cotizaciones no hay TEST posible.",
-      "MercadoLibre devolvió 403 a los agentes: los 8 productos nuevos esperan lectura /ml en el Mac.",
-      "Meta Ad Library no se puede consultar: competencia en anuncios es estimada."
-    ]
+ "actualizado": "2026-11-28T13:31:10Z",
+ "informe": {
+  "titulo": "Costos de Dropi: hamaca doble queda en HOLD; zapatera y chaleco en KILL; 15 ideas nuevas entran",
+  "resumen": "Con los precios reales de Dropi pasaron por todo el equipo la hamaca, la zapatera y el chaleco. La hamaca (de algodón, no la de nylon) queda en HOLD hasta el 3-dic: hay demanda, pero a precio de mercado casi no deja margen y solo sirve con anuncios y un pack. La zapatera y el chaleco quedan en KILL: el mercado ya los vende más barato que nuestro costo, y el propio proveedor del chaleco lo vende en Falabella. Además el Cazador trajo 15 ideas nuevas que pasaron Legal y esperan análisis.",
+  "destacados": [
+   "P-044 hamaca: proveedor $4.900 (real, precio de rebajas), costo puesto estimado $11.889; a $23.990 el margen estimado es 41,9%, pero las de algodón en ML valen $11.999-$14.734.",
+   "P-038 zapatera: proveedor $7.990 contra un líder a $14.097 con +10 mil vendidos: pierde plata.",
+   "P-041 chaleco geólogo: Metalfer lo vende a $10.990-$13.567 en Falabella; nuestro costo puesto es $14.429.",
+   "15 candidatos nuevos (P-075 a P-089); ninguno fue descartado por Legal; 4 en riesgo por patentes (aro con contador, barra de puerta, ahumador, mochila burbuja)."
+  ],
+  "riesgos": [
+   "Ningún producto tiene envío ni IVA de Dropi confirmados: sin eso no hay TEST.",
+   "Los 15 candidatos nuevos no tienen lectura de MercadoLibre (esperan /ml en el Mac).",
+   "Falabella, Easy, Lider y Paris no se pueden abrir desde los agentes: precios por extractos del buscador."
+  ]
+ },
+ "decisiones_pendientes": [
+  {
+   "id": "D-001",
+   "fecha": "2026-11-28",
+   "tema": "Enviar cotizaciones a proveedores",
+   "pregunta": "¿Puedes enviar los mensajes a CJ (P-044 hamaca doble, P-028 cerrojo) y a ONWHEELS (P-052 bolso), y revisar Dropi? Están en 'Pendientes del dueño'.",
+   "opciones": [
+    "Sí, esta semana",
+    "Solo ONWHEELS (proveedor chileno)",
+    "No, seguimos con otros productos"
+   ],
+   "recomendacion": "Sí, esta semana",
+   "por_que": "Sin costo real confirmado el Juez no puede dar TEST. Los 3 productos solo se reabren con esas cotizaciones. P-035, P-036, P-041 y P-049 ya no necesitan mensaje.",
+   "productos": [
+    "P-044",
+    "P-028",
+    "P-052"
+   ]
   },
-  "decisiones_pendientes": [
-    {
-      "id": "D-001",
-      "fecha": "2026-11-28",
-      "tema": "Enviar cotizaciones a proveedores",
-      "pregunta": "¿Puedes enviar los mensajes a CJ (P-044 hamaca doble, P-028 cerrojo) y a ONWHEELS (P-052 bolso), y revisar Dropi? Están en 'Pendientes del dueño'.",
-      "opciones": [
-        "Sí, esta semana",
-        "Solo ONWHEELS (proveedor chileno)",
-        "No, seguimos con otros productos"
-      ],
-      "recomendacion": "Sí, esta semana",
-      "por_que": "Sin costo real confirmado el Juez no puede dar TEST. Los 3 productos solo se reabren con esas cotizaciones. P-035, P-036, P-041 y P-049 ya no necesitan mensaje.",
-      "productos": [
-        "P-044",
-        "P-028",
-        "P-052"
-      ]
-    },
-    {
-      "id": "D-002",
-      "fecha": "2026-11-27",
-      "tema": "Collar relicario (HOLD)",
-      "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes de pedir (límite 10-ene para San Valentín). ¿Lo dejamos como prioridad?",
-      "opciones": [
-        "Sí, prioridad",
-        "No, esperar",
-        "Descartarlo"
-      ],
-      "recomendacion": "Sí, prioridad",
-      "por_que": "Margen 41% estimado; ML tiene un importado igual a $8.870, así que el anuncio debe vender regalo/pack. Revisión del Juez el 15-dic.",
-      "productos": [
-        "P-002"
-      ]
-    },
-    {
-      "id": "D-004",
-      "fecha": "2026-11-28",
-      "tema": "Confirmar precios de AliExpress",
-      "pregunta": "Los costos de ali_chrome.json se leyeron sin sesión y pueden ser de oferta (hasta el 3-dic). ¿Puedes mirar los mismos links con tu cuenta después del 3-dic?",
-      "opciones": [
-        "Sí, después del 3-dic",
-        "No hace falta"
-      ],
-      "recomendacion": "Sí, después del 3-dic",
-      "por_que": "Si el precio de lista es el real, P-028 y P-052 quedan sin margen; si la oferta se mantiene, se podrían reabrir.",
-      "productos": [
-        "P-028",
-        "P-052",
-        "P-044"
-      ]
-    },
-    {
-      "id": "D-005",
-      "fecha": "2026-11-28",
-      "tema": "Enviar mensajes a proveedores de limpiapatas y kit de café",
-      "pregunta": "¿Puedes enviar los mensajes a Haustier SpA (P-047), Cabildo Café y Café D'lara (P-050)? Están en Pendientes del dueño.",
-      "opciones": [
-        "Sí, esta semana",
-        "Solo los proveedores chilenos",
-        "No"
-      ],
-      "recomendacion": "Solo los proveedores chilenos",
-      "por_que": "Sin costo real no hay TEST; los chilenos responden más rápido.",
-      "productos": [
-        "P-047",
-        "P-050"
-      ]
-    },
-    {
-      "id": "D-006",
-      "fecha": "2026-11-28",
-      "tema": "Mensajes para quitasol, manta y botella",
-      "pregunta": "¿Puedes enviar los 6 mensajes a Metinca, Punta Ranco, Chilat (quitasol), Global Latin Group, EKOL (manta) y BL Importaciones (botella)? Están en Pendientes del dueño.",
-      "opciones": [
-        "Sí, esta semana",
-        "Solo el quitasol (urgente por el 5-dic)",
-        "No por ahora"
-      ],
-      "recomendacion": "Solo el quitasol (urgente por el 5-dic)",
-      "por_que": "Sin costo real el Juez no puede dar TEST; el quitasol tiene fecha límite para llegar al verano.",
-      "productos": [
-        "P-055",
-        "P-058",
-        "P-060"
-      ]
-    }
-  ],
-  "decisiones_tomadas": [
-    {
-      "id": "D-003",
-      "fecha": "2026-11-27",
-      "tema": "Mejoras del estudio de tutores",
-      "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
-      "opciones": [
-        "Aplica las 8 de impacto alto ahora",
-        "Las reviso una por una en la página",
-        "Ninguna por ahora"
-      ],
-      "recomendacion": "Aplica las 8 de impacto alto ahora",
-      "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
-      "productos": [],
-      "respuesta": "Aplica las 8 de impacto alto ahora",
-      "fecha_decision": "2026-11-27",
-      "aplicada": true,
-      "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
-    }
-  ],
-  "indicaciones_dueno": [
-    {
-      "id": "I-001",
-      "fecha": "2026-11-28",
-      "vigente": false,
-      "una_vez": true,
-      "texto": "Turno especial pedido por el dueño: pasa por todo el equipo los productos con lectura real de MercadoLibre (datos/ml_chrome.json). 1) Aplica el filtro de precio de ML a cola y filtrado. 2) Analiza los que sobreviven (prioridad: P-041 chaleco de pesca, P-044 hamaca doble, P-052 bolso de bici, P-049 prensa francesa) y llévalos lo más lejos posible (proveedores y finanzas). 3) Corre el consejo de mentores y el Juez en este turno aunque no sea las 23 UTC, sobre todo lo que esté en juez o HOLD, incluido P-035 biombo, P-036, P-028 y P-038, usando las lecturas de ML como dato real. Al terminar marca esta indicación como vigente:false.",
-      "cumplida": "2026-11-28"
-    },
-    {
-      "id": "I-002",
-      "fecha": "2026-11-28",
-      "vigente": true,
-      "una_vez": true,
-      "texto": "Turno especial pedido por el dueño: costos reales de Dropi (datos/dropi_chrome.json, leídos con su sesión). Pasa por TODO el equipo, sin atajos, a P-044 hamaca doble (HOLD), P-038 zapatera (proveedores) y P-041 chaleco (reábrelo desde KILL solo para este análisis: el KILL fue con costo de China). Orden: verificador-de-proveedores (proveedores de Dropi) → cotizador-y-comparador (usa el precio de Dropi como costo real; envío de Dropi y IVA como estimados explícitos) → calculadora-de-costo-puesto → analista-de-margen → fijador-de-precios (precio de mercado de ml_chrome.json) → abogado-del-diablo → consejo de mentores → Juez, aunque no sean las 23 UTC. Respeta el campo 'parecido' de cada lectura: si el producto de Dropi es distinto al nuestro (hamaca de algodón en vez de nylon, chaleco de geólogo en vez de pesca), el Juez puede evaluar el producto de Dropi como variante nueva, dejándolo escrito. Un costo de envío estimado no da TEST: como mucho HOLD con lo que falta para confirmar. P-035 y P-049 no están en Dropi: no los toques. Al terminar marca esta indicación como vigente:false."
-    }
-  ],
-  "conversacion": []
+  {
+   "id": "D-002",
+   "fecha": "2026-11-27",
+   "tema": "Collar relicario (HOLD)",
+   "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes de pedir (límite 10-ene para San Valentín). ¿Lo dejamos como prioridad?",
+   "opciones": [
+    "Sí, prioridad",
+    "No, esperar",
+    "Descartarlo"
+   ],
+   "recomendacion": "Sí, prioridad",
+   "por_que": "Margen 41% estimado; ML tiene un importado igual a $8.870, así que el anuncio debe vender regalo/pack. Revisión del Juez el 15-dic.",
+   "productos": [
+    "P-002"
+   ]
+  },
+  {
+   "id": "D-004",
+   "fecha": "2026-11-28",
+   "tema": "Confirmar precios de AliExpress",
+   "pregunta": "Los costos de ali_chrome.json se leyeron sin sesión y pueden ser de oferta (hasta el 3-dic). ¿Puedes mirar los mismos links con tu cuenta después del 3-dic?",
+   "opciones": [
+    "Sí, después del 3-dic",
+    "No hace falta"
+   ],
+   "recomendacion": "Sí, después del 3-dic",
+   "por_que": "Si el precio de lista es el real, P-028 y P-052 quedan sin margen; si la oferta se mantiene, se podrían reabrir.",
+   "productos": [
+    "P-028",
+    "P-052",
+    "P-044"
+   ]
+  },
+  {
+   "id": "D-005",
+   "fecha": "2026-11-28",
+   "tema": "Enviar mensajes a proveedores de limpiapatas y kit de café",
+   "pregunta": "¿Puedes enviar los mensajes a Haustier SpA (P-047), Cabildo Café y Café D'lara (P-050)? Están en Pendientes del dueño.",
+   "opciones": [
+    "Sí, esta semana",
+    "Solo los proveedores chilenos",
+    "No"
+   ],
+   "recomendacion": "Solo los proveedores chilenos",
+   "por_que": "Sin costo real no hay TEST; los chilenos responden más rápido.",
+   "productos": [
+    "P-047",
+    "P-050"
+   ]
+  },
+  {
+   "id": "D-006",
+   "fecha": "2026-11-28",
+   "tema": "Mensajes para quitasol, manta y botella",
+   "pregunta": "¿Puedes enviar los 6 mensajes a Metinca, Punta Ranco, Chilat (quitasol), Global Latin Group, EKOL (manta) y BL Importaciones (botella)? Están en Pendientes del dueño.",
+   "opciones": [
+    "Sí, esta semana",
+    "Solo el quitasol (urgente por el 5-dic)",
+    "No por ahora"
+   ],
+   "recomendacion": "Solo el quitasol (urgente por el 5-dic)",
+   "por_que": "Sin costo real el Juez no puede dar TEST; el quitasol tiene fecha límite para llegar al verano.",
+   "productos": [
+    "P-055",
+    "P-058",
+    "P-060"
+   ]
+  },
+  {
+   "id": "D-007",
+   "fecha": "2026-11-28",
+   "tema": "Pedido de prueba en Dropi (hamaca P-044)",
+   "pregunta": "¿Puedes crear en Dropi (sin pagar) un pedido de prueba de la hamaca doble de Importadora Ping para ver el envío real a Santiago y regiones, si el precio $4.900 incluye IVA, y si sigue después de Black Friday?",
+   "opciones": [
+    "Sí, antes del 3-dic",
+    "No, descartar P-044"
+   ],
+   "recomendacion": "Sí, antes del 3-dic",
+   "por_que": "Es el único producto con demanda real y proveedor con stock en Chile, pero el costo es estimado. Si el 10-dic no hay envío real ni ensayo de carga, pasa a KILL.",
+   "productos": [
+    "P-044"
+   ]
+  }
+ ],
+ "decisiones_tomadas": [
+  {
+   "id": "D-003",
+   "fecha": "2026-11-27",
+   "tema": "Mejoras del estudio de tutores",
+   "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
+   "opciones": [
+    "Aplica las 8 de impacto alto ahora",
+    "Las reviso una por una en la página",
+    "Ninguna por ahora"
+   ],
+   "recomendacion": "Aplica las 8 de impacto alto ahora",
+   "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
+   "productos": [],
+   "respuesta": "Aplica las 8 de impacto alto ahora",
+   "fecha_decision": "2026-11-27",
+   "aplicada": true,
+   "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
+  }
+ ],
+ "indicaciones_dueno": [
+  {
+   "id": "I-001",
+   "fecha": "2026-11-28",
+   "vigente": false,
+   "una_vez": true,
+   "texto": "Turno especial pedido por el dueño: pasa por todo el equipo los productos con lectura real de MercadoLibre (datos/ml_chrome.json). 1) Aplica el filtro de precio de ML a cola y filtrado. 2) Analiza los que sobreviven (prioridad: P-041 chaleco de pesca, P-044 hamaca doble, P-052 bolso de bici, P-049 prensa francesa) y llévalos lo más lejos posible (proveedores y finanzas). 3) Corre el consejo de mentores y el Juez en este turno aunque no sea las 23 UTC, sobre todo lo que esté en juez o HOLD, incluido P-035 biombo, P-036, P-028 y P-038, usando las lecturas de ML como dato real. Al terminar marca esta indicación como vigente:false.",
+   "cumplida": "2026-11-28"
+  },
+  {
+   "id": "I-002",
+   "fecha": "2026-11-28",
+   "vigente": false,
+   "una_vez": true,
+   "texto": "Turno especial pedido por el dueño: costos reales de Dropi (datos/dropi_chrome.json, leídos con su sesión). Pasa por TODO el equipo, sin atajos, a P-044 hamaca doble (HOLD), P-038 zapatera (proveedores) y P-041 chaleco (reábrelo desde KILL solo para este análisis: el KILL fue con costo de China). Orden: verificador-de-proveedores (proveedores de Dropi) → cotizador-y-comparador (usa el precio de Dropi como costo real; envío de Dropi y IVA como estimados explícitos) → calculadora-de-costo-puesto → analista-de-margen → fijador-de-precios (precio de mercado de ml_chrome.json) → abogado-del-diablo → consejo de mentores → Juez, aunque no sean las 23 UTC. Respeta el campo 'parecido' de cada lectura: si el producto de Dropi es distinto al nuestro (hamaca de algodón en vez de nylon, chaleco de geólogo en vez de pesca), el Juez puede evaluar el producto de Dropi como variante nueva, dejándolo escrito. Un costo de envío estimado no da TEST: como mucho HOLD con lo que falta para confirmar. P-035 y P-049 no están en Dropi: no los toques. Al terminar marca esta indicación como vigente:false.",
+   "cumplida": "2026-11-28"
+  }
+ ],
+ "conversacion": []
 }
