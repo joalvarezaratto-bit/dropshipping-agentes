@@ -1785,6 +1785,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -1795,6 +1800,56 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos de marca."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "primavera-verano (estimado)",
+     "fecha_limite_pedido": "2026-12-05 desde China",
+     "resumen": "Sin Trends Chile. ML real: 1.418 resultados, uno +500 vendidos a $41.391; 9 de 10 llegan mañana.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Demanda probada en ML pero casi todos con stock en Chile; sin gancho de video. Meta Ad Library/TikTok no verificados (revisar a mano)."
+    },
+    "marketplaces": {
+     "puntaje": 55,
+     "precio_min_clp": 15190,
+     "precio_tipico_clp": 39693,
+     "pct_top10_full": 90,
+     "resumen": "ML real: +500 vendidos a $41.391; 9/10 llegan mañana (hace falta stock en Chile). Falabella/Paris solo vendedores externos a $51.990-111.990. $22.990 cabe en rango.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/chaleco-de-pesca",
+      "https://www.falabella.com/falabella-cl/shop/chaleco-de-pesca"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "quejas": [
+      "Tallas asiáticas salen chicas",
+      "Cierres/velcro fallan en ~2 meses",
+      "Mala calidad en modelos baratos"
+     ],
+     "quejas_evitables": "Sí: tabla de medidas en cm y proveedor con mejor costura",
+     "resumen": "Riesgo medio; talla y cierres manejables. Conteos estimados.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Malla poliéster/nylon, costuras dobles en bolsillos y cierres (estimado, guías de compra).",
+     "exigir_al_proveedor": "Composición de tela, tabla de tallas en cm, confirmar por escrito que NO es salvavidas, fotos de costuras, sin logos.",
+     "checklist_muestra": [
+      "Cargar bolsillos con 1-2 kg: costuras no se abren",
+      "Abrir/cerrar cierres 20 veces",
+      "Probar talla con ropa encima vs tabla",
+      "Sin olor químico ni logos"
+     ]
     }
    }
   },
@@ -1872,6 +1927,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML vende a $19.990 vs nuestro $29.990"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -1882,6 +1942,54 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin Intex/Bestway/Coleman."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "verano",
+     "fecha_limite_pedido": "2026-12-05",
+     "resumen": "Demanda +10mil pero individual con inflador a $9.690-14.990; $29.990 no compite.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 1,
+     "puntaje_video": 4,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "marcas",
+     "tarde": true,
+     "resumen": "Dominado por marcas con precios mucho menores. Tarde."
+    },
+    "marketplaces": {
+     "puntaje": 15,
+     "precio_min_clp": 9690,
+     "precio_tipico_clp": 19990,
+     "pct_top10_full": 80,
+     "resumen": "Marcas oficiales +5mil/+10mil; individual con inflador $9.690-14.990. $29.990 no compite. Tarde.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/colchon-inflable-camping-inflador"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 4,
+     "quejas": [
+      "Se desinfla",
+      "Bomba ruidosa",
+      "Almohada incómoda"
+     ],
+     "quejas_evitables": "Parcial",
+     "resumen": "Riesgo medio-alto; calidad dispareja (3,0-3,7 en Intex).",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "PVC/TPU grueso flocado, inflador manual o a pilas (estimado).",
+     "exigir_al_proveedor": "Espesor PVC, ftalatos, inflador manual/pilas (220V = no pasa).",
+     "checklist_muestra": [
+      "24 h inflado con persona 1 h",
+      "Válvula cierra",
+      "Sin olor químico"
+     ]
     }
    }
   },
@@ -1910,6 +2018,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -1920,6 +2033,56 @@
     "marcas": {
      "veredicto": "en_riesgo",
      "condicion": "Sin 'ENO'/'DoubleNest'; modelo sin logo, muestra y fotos propias."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "verano y Fiestas Patrias (estimado)",
+     "fecha_limite_pedido": "2026-12-05 desde China",
+     "resumen": "ML real: 263 resultados, una +500 a $13.579, marcas chilenas +100 a $24.990-42.990; nadie llega mañana.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 7,
+     "puntaje_video": 6,
+     "carril_recomendado": "ambos",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Mejor del lote: nadie llega mañana en ML, retail igual o más caro (Sodimac $26.990), video fácil. Cuidar margen vs la de $13.579 con mosquitero. Anuncios no verificados."
+    },
+    "marketplaces": {
+     "puntaje": 68,
+     "precio_min_clp": 6977,
+     "precio_tipico_clp": 35990,
+     "pct_top10_full": 0,
+     "resumen": "ML real: nadie llega mañana, +500 a $13.579 (con mosquitero), marcas chilenas +100 a $24.990-42.990. Sodimac Fray Jorge doble $26.990 (antes $44.990). $19.990 bajo la mediana con ventas.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/hamaca-camping-doble",
+      "https://www.sodimac.cl/sodimac-cl/lista/cat14790013/Hamacas"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "quejas": [
+      "Mosquetones delgados",
+      "Lo que llega no coincide con lo publicado",
+      "Más pesada de lo prometido"
+     ],
+     "quejas_evitables": "Sí: exigir carga máxima real y fotos del mosquetón; no prometer ultraliviana sin peso",
+     "resumen": "Riesgo medio-bajo; riesgo de seguridad por mosquetón: exigir carga certificada.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Nylon paracaídas 210T ripstop, correas de poliéster ≥3/4 pulgada, mosquetones con kN grabado (fichas de venta).",
+     "exigir_al_proveedor": "Informe de ensayo de carga de la hamaca completa; kN de correas y mosquetones (rotura vs trabajo); sin logos ENO.",
+     "checklist_muestra": [
+      "Mosquetones con kN grabado",
+      "Colgar a 30-40 cm del suelo con 1,5x peso",
+      "Costuras de extremos dobles/en caja",
+      "Pesar y medir vs ficha"
+     ]
     }
    }
   },
@@ -2083,6 +2246,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "ML mediana con ventas $4.930"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -2093,6 +2261,53 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin 'FURminator'."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "todo el año",
+     "fecha_limite_pedido": "sin fecha",
+     "resumen": "ML: tres +1000 vendidos a $2.171-6.470, todos llegan mañana; a $15.990 no compite.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 6,
+     "carril_recomendado": "anuncios",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Demanda probada pero a un tercio de nuestro precio; riesgo de rechazo por precio."
+    },
+    "marketplaces": {
+     "puntaje": 8,
+     "precio_min_clp": 2171,
+     "precio_tipico_clp": 4930,
+     "pct_top10_full": 100,
+     "resumen": "+1000 vendidos a $2.171-6.470, los 10 llegan mañana. $15.990 es 3x el típico.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/peine-deslanador-perros-gatos"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "quejas": [
+      "Puntas filosas irritan",
+      "No saca nudos pegados"
+     ],
+     "quejas_evitables": "Sí: puntas redondeadas",
+     "resumen": "Riesgo bajo-medio.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Dientes acero inox con puntas redondeadas, mango firme (estimado).",
+     "exigir_al_proveedor": "Tipo de acero, puntas redondeadas, sin logos.",
+     "checklist_muestra": [
+      "Dedo por las puntas sin filo",
+      "Dientes no ceden",
+      "Sin óxido en agua con sal"
+     ]
     }
    }
   },
@@ -2121,6 +2336,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -2131,6 +2351,55 @@
     "marcas": {
      "veredicto": "en_riesgo",
      "condicion": "Sin Bodum/Espro; versión sin logo."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "todo el año",
+     "fecha_limite_pedido": "sin fecha",
+     "resumen": "ML: Glasso 1L +1000 a $10.651; marcas +100 de $5.603 a $39.000. Nuestro $22.990 está sobre el que más vende.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "marcas",
+     "tarde": true,
+     "resumen": "Marcas conocidas y precios bajos con entrega mañana; sin gancho de video. Marcado tarde."
+    },
+    "marketplaces": {
+     "puntaje": 38,
+     "precio_min_clp": 5603,
+     "precio_tipico_clp": 22990,
+     "pct_top10_full": 80,
+     "resumen": "Glasso vidrio +1000 a $10.651; Falabella acero 800ml $9.890, Líder 600ml $12.990. $22.990 queda sobre retail: guerra de precios.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/prensa-francesa-acero-inoxidable"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "quejas": [
+      "Sedimento en el café",
+      "Pesada, no va al microondas",
+      "Filtración en modelos baratos"
+     ],
+     "quejas_evitables": "Sí: filtro doble de buena malla",
+     "resumen": "Riesgo bajo-medio; conteos desde guías de compra.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Acero 304/18-8, doble pared al vacío, filtro fino de acero (real+estimado).",
+     "exigir_al_proveedor": "Certificado grado alimenticio y composición 304, ficha de espesor y capacidad, sin logo.",
+     "checklist_muestra": [
+      "Grabado 304/18-8",
+      "Prueba de temperatura a 90 °C por 20 min",
+      "Café de prueba sin borra",
+      "Noche con agua y sal sin manchas"
+     ]
     }
    }
   },
@@ -2202,6 +2471,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -2212,6 +2486,53 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin Topeak/Lezyne."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "tendencia": "sin datos",
+     "temporada": "todo el año",
+     "fecha_limite_pedido": "sin fecha",
+     "resumen": "Mini bomba manual vende poco (máx +50 a $14.240); vende la eléctrica.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Demanda débil del modelo manual."
+    },
+    "marketplaces": {
+     "puntaje": 25,
+     "precio_min_clp": 13210,
+     "precio_tipico_clp": 14240,
+     "pct_top10_full": 30,
+     "resumen": "Manual vende poco (+50 a $14.240); vende la eléctrica. $16.990 sobre lo que se ve vender.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/bomba-aire-bicicleta-mini-manometro"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "quejas": [
+      "Manómetro impreciso",
+      "Cabezal/manguera se rompe o fuga"
+     ],
+     "quejas_evitables": "Parcial: cabezal de aluminio; imprecisión del manómetro no se evita",
+     "resumen": "Riesgo medio.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Cuerpo de aluminio, cabezal Presta/Schrader, manómetro legible (reseñas).",
+     "exigir_al_proveedor": "Material, psi máx, precisión del manómetro, confirmar 100% manual.",
+     "checklist_muestra": [
+      "Inflar a 40/80 psi",
+      "Comparar manómetro",
+      "Cabezal no pierde presión"
+     ]
     }
    }
   },
@@ -2240,6 +2561,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -2250,6 +2576,56 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "creciente",
+     "temporada": "todo el año, alza primavera-verano",
+     "fecha_limite_pedido": "2026-12-10 desde China",
+     "resumen": "Decathlon Chile +63% ciclismo de ruta 2025 (Emol). ML: +1000 a $4.690 oficial; Rockbros +100 a $15-19 mil.",
+     "dato": "real"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Retail saturado de bolsos baratos $4.990-8.000; solo Rockbros llega a $15-19 mil. Débil para anuncios."
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "precio_min_clp": 2796,
+     "precio_tipico_clp": 17343,
+     "pct_top10_full": 70,
+     "resumen": "Líder de ventas +1000 a $4.690; Rockbros $15-19 mil. Falabella/Sodimac bolsos básicos $4.990-8.000. Riesgo alto de guerra de precios.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/bolso-cuadro-bicicleta-celular",
+      "https://www.falabella.com/falabella-cl/shop/bolso-para-bicicleta"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "quejas": [
+      "No del todo impermeable",
+      "Celulares grandes no caben",
+      "Táctil no funciona con todos"
+     ],
+     "quejas_evitables": "Parcial: indicar medida máxima del celular y no prometer impermeable",
+     "resumen": "Riesgo medio; esperar devoluciones por medida (retracto 10 días).",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "Nylon grueso (840D) con TPU, cierre sellado, ventana táctil TPU (fichas de venta).",
+     "exigir_al_proveedor": "Tejido, cierre, espesor ventana, tamaño máximo de celular; anunciar solo 'resistente a salpicaduras' sin ensayo.",
+     "checklist_muestra": [
+      "Celular con funda cabe",
+      "Táctil funciona",
+      "2 min de regadera con papel seco",
+      "Montar en bici sin roce"
+     ]
     }
    }
   },
@@ -2283,6 +2659,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML vende a $9.990 vs nuestro $19.990"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "5 analistas (demanda, anuncios, marketplaces, reseñas, materiales) con lectura real de ML"
     }
    ],
    "legal": {
@@ -2293,6 +2674,53 @@
     "marcas": {
      "veredicto": "en_riesgo",
      "condicion": "Sin TriggerPoint/GRID; relieve común."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "temporada": "ene-mar",
+     "fecha_limite_pedido": "2026-12-05",
+     "resumen": "ML +1000 a $7.299; nuestro $19.990 caro.",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 4,
+     "carril_recomendado": "mercadolibre",
+     "etapa_mercado": "solucion",
+     "tarde": false,
+     "resumen": "Guerra de precios: nuestro precio es el doble de la mediana."
+    },
+    "marketplaces": {
+     "puntaje": 20,
+     "precio_min_clp": 3138,
+     "precio_tipico_clp": 9990,
+     "pct_top10_full": 0,
+     "resumen": "+1000 a $7.299; nuestro $19.990 es el doble de la mediana.",
+     "fuentes": [
+      "https://listado.mercadolibre.cl/foam-roller"
+     ]
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 7,
+     "quejas": [
+      "Pierde forma",
+      "Dureza inadecuada"
+     ],
+     "quejas_evitables": "Parcial",
+     "resumen": "Riesgo bajo; pocas reseñas negativas, conteo débil.",
+     "dato": "estimado"
+    },
+    "materiales": {
+     "material_bueno": "EVA/EPP cerrada; EPE se aplasta (guías).",
+     "exigir_al_proveedor": "Tipo y densidad de espuma, carga máx, tubo interior.",
+     "checklist_muestra": [
+      "Vuelve a su forma",
+      "Rodar 5 min sin hundirse",
+      "Medir 33 cm"
+     ]
     }
    }
   },
