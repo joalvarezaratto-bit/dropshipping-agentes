@@ -1729,7 +1729,7 @@
    "evidencia": "Lista 'más vendidos' ML (2024). Precio estimado.",
    "url": "https://www.mercadolibre.cl/blog/mas-vendidos/molinillos-manuales-granos",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1741,6 +1741,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $11.890 y estimábamos $24.990 (https://listado.mercadolibre.cl/molinillo-cafe-manual-ceramica)"
     }
    ],
    "legal": {
@@ -1752,7 +1757,8 @@
      "veredicto": "pasa",
      "condicion": "Sin nombres Hario/Timemore/1Zpresso."
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $11.890 y estimábamos $24.990 (https://listado.mercadolibre.cl/molinillo-cafe-manual-ceramica)"
   },
   {
    "id": "P-041",
@@ -1805,7 +1811,7 @@
    "evidencia": "Más vendido en ML México, no Chile. Estimado; margen ajustado.",
    "url": "https://listado.mercadolibre.com.mx/anzuelos-pesca?EPU=false",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1817,6 +1823,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $5.635 y estimábamos $16.990 (https://listado.mercadolibre.cl/anzuelos-caja-organizadora)"
     }
    ],
    "legal": {
@@ -1828,7 +1839,8 @@
      "veredicto": "pasa",
      "condicion": "Sin Mustad/Owner."
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $5.635 y estimábamos $16.990 (https://listado.mercadolibre.cl/anzuelos-caja-organizadora)"
   },
   {
    "id": "P-043",
@@ -1838,7 +1850,7 @@
    "nicho": "camping",
    "publico": "",
    "precio_estimado_clp": 29990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "nichos_pasion",
    "evidencia": "Nota editorial ML 2024. Precio estimado.",
    "url": "https://www.mercadolibre.cl/blog/mas-vendidos/equipamiento-camping-pesca",
@@ -1855,6 +1867,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML vende a $19.990 vs nuestro $29.990"
     }
    ],
    "legal": {
@@ -1919,7 +1936,7 @@
    "evidencia": "Sueltos $10.990-15.990 en Easy/ML. Precio del set estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/b/macetero-autorregante",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -1931,6 +1948,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $7.990 y estimábamos $24.990 (https://listado.mercadolibre.cl/macetero-autorriego)"
     }
    ],
    "legal": {
@@ -1942,7 +1964,8 @@
      "veredicto": "pasa",
      "condicion": "Fotos propias."
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $7.990 y estimábamos $24.990 (https://listado.mercadolibre.cl/macetero-autorriego)"
   },
   {
    "id": "P-046",
@@ -1952,7 +1975,7 @@
    "nicho": "jardinería",
    "publico": "",
    "precio_estimado_clp": 19990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "nichos_pasion",
    "evidencia": "Tendencia según Sodimac. Precio estimado.",
    "url": "https://www.sodimac.cl/sodimac-cl/category/scat923315/Maceteros-y-Accesorios",
@@ -1969,6 +1992,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML vende a $6.990 vs nuestro $19.990"
     }
    ],
    "legal": {
@@ -1992,7 +2020,7 @@
    "precio_estimado_clp": 15990,
    "carril": "anuncios",
    "fuente": "nichos_pasion",
-   "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo.",
+   "evidencia": "Listas de productos virales TikTok. Precio estimado, justo en el mínimo. | ML real: ML mediana con ventas $5.975",
    "url": "https://iheartdogs.com/tiktok-made-us-buy-it-dog-products-worth-the-hype/",
    "dato_precio": "estimado",
    "estado": "filtrado",
@@ -2007,6 +2035,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "ML mediana con ventas $5.975"
     }
    ],
    "legal": {
@@ -2030,7 +2063,7 @@
    "precio_estimado_clp": 15990,
    "carril": "anuncios",
    "fuente": "nichos_pasion",
-   "evidencia": "Listas virales TikTok. Precio estimado, ajustado.",
+   "evidencia": "Listas virales TikTok. Precio estimado, ajustado. | ML real: ML mediana con ventas $4.930",
    "url": "https://news.yahoo.com/10-tiktok-viral-pet-products-123000517.html",
    "dato_precio": "estimado",
    "estado": "filtrado",
@@ -2045,6 +2078,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "ML mediana con ventas $4.930"
     }
    ],
    "legal": {
@@ -2104,7 +2142,7 @@
    "nicho": "café",
    "publico": "",
    "precio_estimado_clp": 24990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "nichos_pasion",
    "evidencia": "Estimado; sin datos de ventas del kit.",
    "url": "https://www.sodimac.cl/sodimac-cl/lista/cat8880002/Accesorios-Cafe",
@@ -2121,6 +2159,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML vende a $9.990 vs nuestro $24.990"
     }
    ],
    "legal": {
@@ -2218,7 +2261,7 @@
    "nicho": "running y fitness",
    "publico": "",
    "precio_estimado_clp": 19990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "nichos_pasion",
    "evidencia": "Estimado; sin fuente.",
    "url": "",
@@ -2235,6 +2278,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML vende a $9.990 vs nuestro $19.990"
     }
    ],
    "legal": {
@@ -2261,7 +2309,7 @@
    "evidencia": "Estimado; sin ranking de ventas.",
    "url": "https://listado.mercadolibre.cl/luces-gamer",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-27",
    "historial": [
     {
@@ -2273,6 +2321,11 @@
      "fecha": "2026-11-27",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $9.801 y estimábamos $15.990 (https://listado.mercadolibre.cl/soporte-audifonos-escritorio)"
     }
    ],
    "legal": {
@@ -2284,7 +2337,8 @@
      "veredicto": "pasa",
      "condicion": "Sin logos gamer ni personajes."
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $9.801 y estimábamos $15.990 (https://listado.mercadolibre.cl/soporte-audifonos-escritorio)"
   }
  ]
 }
