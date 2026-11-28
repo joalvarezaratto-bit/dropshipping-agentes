@@ -4908,6 +4908,24 @@
     "motivo": "Hueco de tamaño 10 kg en retail; revisar INAPI, PP código 5 y probar sello con 10 kg",
     "siguiente_estado": "proveedores",
     "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "Paris.cl dispensador rotativo 7 L (vendedor externo)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/dispensador-rotativo-multigrano-7l-el-fin-del-caos-en-tu-cocina-MKDY0J1IEL.html",
+     "nota": "competidor de 7 L, no 10 kg; sin precio mayorista"
+    },
+    {
+     "nombre": "CJ Dropshipping (buscar 'rice dispenser 10kg')",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "sin ficha; pesado (~2,7 kg), flete estimado alto"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    }
   },
   {
@@ -5127,6 +5145,30 @@
     "motivo": "Mejor del lote: $22.990 bajo los 2 niveles de retail ($42.475-$69.990); poner medidas y probar oxidación",
     "siguiente_estado": "proveedores",
     "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "Rocket Managers (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/153853201/organizador-deslizante-de-2-niveles-para-debajo-del-fregadero-estante-metalico/153853202",
+     "nota": "retail $42.475 (real)"
+    },
+    {
+     "nombre": "MDR SPA (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/154698283/organizador-deslizante-2-niveles-para-debajo-del-fregador/154698284",
+     "nota": "retail $47.990 (real)"
+    },
+    {
+     "nombre": "Alibaba 2-Tier Expandable Shelf Rack",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/2-Tier-Expandable-Shelf-Rack-Under_1600427388925.html",
+     "nota": "USD 5/caja, mín. 16 cajas; flete pesado"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    }
   },
   {
@@ -5273,6 +5315,24 @@
     "motivo": "Pasa por poco; buen video pero precio igual al retail básico ($14.990); solo si el costo deja margen",
     "siguiente_estado": "proveedores",
     "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "Vendedores ML Chile soporte brazo flexible",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/shorts/clips/6JSP09/soporte-brazo-flexible-tablet-ipad-celular-escritorio",
+     "nota": "muchos vendedores; sin mayorista identificado"
+    },
+    {
+     "nombre": "CJ Dropshipping (gooseneck phone holder)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "sin ficha; liviano, viable (estimado)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    }
   },
   {
@@ -5419,6 +5479,30 @@
     "motivo": "Doble cara con trigo casi no está en retail grande; exigir certificado acero 304 y aglutinante",
     "siguiente_estado": "proveedores",
     "dato": "estimado"
+   },
+   "proveedores": [
+    {
+     "nombre": "Sodimac tabla doble cara acero (vendedor externo)",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/148350677/Tabla-De-Cortar-Doble-Cara-Con-Acero-Inoxidable/148350678",
+     "nota": "retail; LEFORGE acero 304+PP $10.490 (real)"
+    },
+    {
+     "nombre": "ML tabla 2 en 1 acero 304 y paja de trigo",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/shorts/clips/JS4q4A/kyy-tabla-cortar-2-1-acero-inoxidable-304-tabla",
+     "nota": "el mismo modelo ya existe en ML"
+    },
+    {
+     "nombre": "Chilat tablas de cortar",
+     "tipo": "china",
+     "url": "https://www.chilat.com/h5/al-por-mayor/tabla-de-cortar",
+     "nota": "intermediario USD, pendiente verificar"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    }
   },
   {
@@ -5635,6 +5719,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5646,6 +5735,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "todo el año; alza verano/Navidad"
+    },
+    "anuncios": {
+     "comp": 5,
+     "video": 4,
+     "carril": "mercadolibre",
+     "etapa": "marcas",
+     "tarde": true,
+     "resumen": "Ya hay marcas (Keep, Zola) en todo el retail; sin wow. Solo ML si el costo deja margen cerca de $27.000."
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "resumen": "Demanda no probada en ML (máx +50); Falabella ya vende sets $22.990-$28.648; sin ventaja."
+    },
+    "resenas": {
+     "riesgo": 6,
+     "resumen": "Sin reseñas reales accesibles; compite con marcas (Stanley, Buffer). Riesgo medio, estimado."
+    },
+    "materiales": {
+     "resumen": "Interior acero 304, doble pared al vacío; exigir grado del acero y prueba de temperatura 12 h.",
+     "dato": "estimado"
     }
    }
   },
@@ -5679,6 +5796,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML vende a $9990, estimábamos $24990"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5690,6 +5812,34 @@
     "marcas": {
      "veredicto": "en_riesgo",
      "condicion": "Patentes EE.UU. de aros con contador; revisar INAPI."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "alza ene-mar"
+    },
+    "anuncios": {
+     "comp": 4,
+     "video": 7,
+     "carril": "anuncios",
+     "etapa": "solucion",
+     "tarde": false,
+     "resumen": "Se entiende en 3 s, pero retail a $12-15 mil; solo como 'con contador digital' (Falabella $37.990). Riesgo patente."
+    },
+    "marketplaces": {
+     "puntaje": 15,
+     "resumen": "ML vende a ~$10.000 (+100 vendidos); nuestro $24.990 es 2,5x; guerra de precios."
+    },
+    "resenas": {
+     "riesgo": 4,
+     "resumen": "Sin reseñas reales; piezas móviles y contador pueden fallar; riesgo patente."
+    },
+    "materiales": {
+     "resumen": "PP/ABS con espuma NBR/EVA, uniones firmes; probar contador; muestra sin logos.",
+     "dato": "estimado"
     }
    }
   },
@@ -5718,6 +5868,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio en_riesgo, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5729,6 +5884,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "todo el año"
+    },
+    "anuncios": {
+     "comp": 4,
+     "video": 3,
+     "carril": "mercadolibre",
+     "etapa": "solucion",
+     "tarde": false,
+     "resumen": "Compra por necesidad; ML $5.990-$19.215."
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "resumen": "Easy vende el mismo cable a $11.990; sin margen frente al retail."
+    },
+    "resenas": {
+     "riesgo": 3,
+     "resumen": "Riesgo alto: cable CCA puede no rendir lo que dice (600A); Easy y Paris ya lo venden."
+    },
+    "materiales": {
+     "resumen": "Exigir cobre 100% y calibre AWG; CCA es la señal de mala calidad; revisar SEC.",
+     "dato": "estimado"
     }
    }
   },
@@ -5802,6 +5985,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5813,6 +6001,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 7,
+     "tendencia": "creciente (inferida)",
+     "dato": "estimado",
+     "temporada": "alza ene-mar"
+    },
+    "anuncios": {
+     "comp": 4,
+     "video": 3,
+     "carril": "mercadolibre",
+     "etapa": "marcas",
+     "tarde": true,
+     "resumen": "301 resultados, mínimo $5.890; sin wow."
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "resumen": "Retail $13.290-$19.980; nuestro $24.990 queda sobre; set sin ventas probadas."
+    },
+    "resenas": {
+     "riesgo": 6,
+     "resumen": "Producto simple; olor/calidad dependen del proveedor; estimado."
+    },
+    "materiales": {
+     "resumen": "Colchoneta NBR/TPE sin ftalatos (OEKO-TEX); bloques EVA densos.",
+     "dato": "estimado"
     }
    }
   },
@@ -5925,6 +6141,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5936,6 +6157,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "verano; pedir China antes del 10-dic"
+    },
+    "anuncios": {
+     "comp": 6,
+     "video": 6,
+     "carril": "ambos",
+     "etapa": "problema",
+     "tarde": false,
+     "resumen": "ML mínimo $44.609, poca competencia; confirmar equivalencia del precio $121.057. Mejor del lote."
+    },
+    "marketplaces": {
+     "puntaje": 70,
+     "resumen": "ML +100 vendidos a $44.609, solo 2/10 llegan mañana; espacio de precio bajo $32.990; mejor del lote."
+    },
+    "resenas": {
+     "riesgo": 6,
+     "resumen": "Riesgo bajo-medio; comentarios de otros modelos positivos; estacional."
+    },
+    "materiales": {
+     "resumen": "Poliéster 600D con forro térmico, cubiertos inox 304, vajilla PP libre de BPA; certificado LFGB/FDA.",
+     "dato": "estimado"
     }
    }
   },
@@ -5969,6 +6218,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtro-precio-ml",
      "nota": "ML vende a $18915; carril anuncios se mantiene"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -5980,6 +6234,34 @@
     "marcas": {
      "veredicto": "en_riesgo",
      "condicion": "Patentes de ahumadores y marca Smoking Gun; revisar INAPI."
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "Navidad/Año Nuevo/verano"
+    },
+    "anuncios": {
+     "comp": 4,
+     "video": 9,
+     "carril": "anuncios",
+     "etapa": "solucion",
+     "tarde": false,
+     "resumen": "Gran wow; retail $27.990-$48.990, ML desde $8.090; vender como kit regalo. Revisar patente/marca."
+    },
+    "marketplaces": {
+     "puntaje": 60,
+     "resumen": "Demanda probada (4 pubs +100 vendidos), 0 tiendas oficiales; $24.990 justo en el límite (1,32x)."
+    },
+    "resenas": {
+     "riesgo": 5,
+     "resumen": "Humo débil y butano no incluido generan devoluciones; patente Smoking Gun."
+    },
+    "materiales": {
+     "resumen": "Cuerpo de metal, manguera de silicona, chips naturales; riesgo de quemaduras; certificado alimentos.",
+     "dato": "estimado"
     }
    }
   },
@@ -6008,6 +6290,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -6019,6 +6306,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "todo el año; categoría saturada"
+    },
+    "anuncios": {
+     "comp": 2,
+     "video": 4,
+     "carril": "mercadolibre",
+     "etapa": "marcas",
+     "tarde": true,
+     "resumen": "629 resultados saturado; nadie del top10 llega mañana."
+    },
+    "marketplaces": {
+     "puntaje": 25,
+     "resumen": "Búsqueda mezclada; set exacto sin demanda probada; compradores en ML ~$6.000."
+    },
+    "resenas": {
+     "riesgo": 5,
+     "resumen": "Quejas reales de óxido y mango en sets baratos."
+    },
+    "materiales": {
+     "resumen": "Acero 3Cr13/440A con grado y HRC declarados; probar óxido con agua con sal 24 h.",
+     "dato": "estimado"
     }
    }
   },
@@ -6091,6 +6406,11 @@
      "fecha": "2026-11-28",
      "etapa": "filtrado",
      "nota": "Legal: regulatorio pasa, marcas pasa"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "analistas",
+     "nota": "Pasaron los 5 analistas (turno 15Z)"
     }
    ],
    "legal": {
@@ -6102,6 +6422,34 @@
     "marcas": {
      "veredicto": "pasa",
      "condicion": "Sin logos ni marcas; riesgo bajo (estimado)"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "tendencia": "sin datos",
+     "dato": "estimado",
+     "temporada": "todo el año"
+    },
+    "anuncios": {
+     "comp": 3,
+     "video": 2,
+     "carril": "mercadolibre",
+     "etapa": "marcas",
+     "tarde": true,
+     "resumen": "2.783 resultados, todos rápidos; estimado sobre la mediana."
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "resumen": "Demanda probada pero guerra de precios ($12.990-$13.990) y 10/10 con envío rápido."
+    },
+    "resenas": {
+     "riesgo": 6,
+     "resumen": "Inestabilidad y funda delgada; margen bajo."
+    },
+    "materiales": {
+     "resumen": "Patas de acero firmes, funda termorresistente; probar estabilidad y calor.",
+     "dato": "estimado"
     }
    }
   },
