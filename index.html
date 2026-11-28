@@ -188,12 +188,19 @@ function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeo
  if(typeof v==="object")return kv(v);if(typeof v==="number")return v>=1000?v.toLocaleString("es-CL"):v;
  const s=String(v);return s.startsWith("http")?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`:esc(s)}
 
+let ML={};
+function mlHTML(m){if(!m)return"";
+ const t=(m.top10||[]).map(x=>`<tr><td>${clp(x.precio_clp)}</td><td>${esc(x.vendidos||"—")}</td><td>${x.llega_manana?"sí":""}</td><td>${x.oficial_o_lider?"sí":""}</td><td>${x.internacional?"sí":""}</td><td class="muted">${esc(x.titulo)}</td></tr>`).join("");
+ return `<h4 style="margin:14px 0 2px">MercadoLibre (real, leído desde Chrome el ${esc(m.fecha)})</h4><p style="font-size:14px;margin:4px 0">${esc(m.lectura)}</p>
+ <div class="muted" style="font-size:13px">${esc(m.resultados)} · más vendido ${esc(m.max_vendidos||"—")} · precio mín ${clp(m.precio_min_clp)} · mediana ${clp(m.precio_mediana_clp)} · top 10: ${m.top10_llega_manana} llegan mañana, ${m.top10_oficial_o_lider} oficiales, ${m.top10_internacional} internacionales · <a href="${esc(m.url)}" target="_blank" rel="noopener">ver búsqueda</a></div>
+ <details style="margin-top:4px"><summary class="muted" style="font-size:13px;cursor:pointer">Ver las 10 publicaciones</summary><div style="overflow-x:auto"><table style="font-size:12px;border-collapse:collapse;width:100%"><tr class="muted"><td>Precio</td><td>Vendidos</td><td>Llega mañana</td><td>Oficial</td><td>Internac.</td><td>Título</td></tr>${t}</table></div></details>`}
 function prodHTML(p){
  const bloques=[["Legal",p.legal],["Demanda",p.analisis?.demanda],["Anuncios",p.analisis?.anuncios],["Marketplaces",p.analisis?.marketplaces],["Reseñas",p.analisis?.resenas],["Materiales",p.analisis?.materiales],["Ficha",p.ficha],["Proveedores",p.proveedores?.length?{lista:p.proveedores}:null],["Cotización",p.cotizacion],["Costo puesto",p.costo_puesto],["Margen",p.margen],["Precio",p.precio],["Juez",p.juez],["Abogado del diablo",p.abogado],["Muestra",p.muestra]]
   .filter(([,o])=>o&&Object.keys(o).length).map(([t,o])=>`<h4 style="margin:14px 0 2px">${t}</h4>${kv(o)}`).join("");
  return `<details class="prod"><summary><span class="id">${esc(p.id)}</span><span><b>${esc(p.nombre)}</b> <span class="muted hide-sm">${esc(p.carril||"")}</span></span><span class="hide-sm muted">${p.puntaje!=null?p.puntaje+" pts":(p.juez?.puntaje!=null?p.juez.puntaje+" pts":"")}</span><span class="chip ${esc(p.estado)}">${esc(NOMBRE[p.estado]||p.estado)}</span></summary>
  <div class="body">${p.resumen?`<p>${esc(p.resumen)}</p>`:""}${p.descripcion?`<p class="muted">${esc(p.descripcion)}</p>`:""}
  ${kv(Object.fromEntries(Object.entries({problema:p.problema,precio_estimado:p.precio_estimado_clp?clp(p.precio_estimado_clp):null,fuente:p.fuente,evidencia:p.evidencia,url:p.url,falta:p.falta,revisar_en:p.revisar_en}).filter(([,v])=>v)))}
+ ${mlHTML(ML[p.id])}
  ${bloques}
  ${p.mentores?.length?`<h4 style="margin:14px 0 2px">Consejo de mentores</h4>`+p.mentores.map(m=>`<div style="font-size:13px;margin:4px 0"><b>${esc(m.mentor)}</b> · ${esc(m.veredicto)}${m.nota_0_10!=null?" · "+esc(m.nota_0_10)+"/10":""}<br><span class="muted">${esc((m.por_que||[]).join(" · "))}</span>${m.cambios?.length?`<br><span class="muted">Cambiaría: ${esc(m.cambios.join(" · "))}</span>`:""}</div>`).join(""):""}
  ${p.historial?.length?`<h4 style="margin:14px 0 2px">Historial</h4>`+p.historial.map(h=>`<div class="muted" style="font-size:13px">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}
@@ -208,6 +215,7 @@ function pintarTablero(){
 
 (async()=>{
  const [tab,reg,prov,caja,pend,camb,ent]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","entradas_dueno.json"].map(get));
+ ML=(await get("ml_chrome.json"))?.productos||{};
  P=(tab?.productos||[]).slice().sort((a,b)=>ORDEN.indexOf(a.estado)-ORDEN.indexOf(b.estado)||String(b.id).localeCompare(String(a.id)));
  const T=reg?.turnos||[];
  document.getElementById("upd").innerHTML=`Tablero actualizado: <b>${fecha(tab?.actualizado)}</b><br>Turnos registrados: ${T.length}`;

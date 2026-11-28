@@ -10,7 +10,7 @@ Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripci�
 ## 0. Abrir el turno
 1. `git pull --rebase` (si falla, sigue con lo que hay).
 2. Hora actual: `date -u +%Y-%m-%dT%H:%M:%SZ` y día de la semana en Chile (`TZ=America/Santiago date +%A`).
-3. Lee `datos/config.json`, `datos/tablero.json`, `datos/vistos.json`, `datos/entradas_dueno.json`.
+3. Lee `datos/config.json`, `datos/tablero.json`, `datos/vistos.json`, `datos/entradas_dueno.json` y `datos/ml_chrome.json` (lecturas **reales** de MercadoLibre hechas desde el Chrome del dueño con `/ml`; las escribe una tarea programada en su Mac, no tú: no las borres).
    Lee también `datos/director.json`: aplica las `decisiones_tomadas` nuevas (las que aún no tienen `"aplicada": true`; márcalas así cuando las apliques) y respeta todas las `indicaciones_dueno` vigentes durante el turno (nichos, carril, límites). Pásale al Cazador y a los analistas las indicaciones que les afecten.
 4. Cuenta productos por estado. Lleva una lista `acciones`, `fallas` y `detalle_agentes` (una entrada por cada llamada a un agente: su nombre de archivo, los ids que trabajó, ok/falla y una nota corta; la página la usa para mostrar cómo va cada bot) para el registro, y un contador aproximado de búsquedas (suma de los topes asignados). No pases de `tope_busquedas_turno`.
 
@@ -39,8 +39,9 @@ Para todos los productos en `cola` (máximo 20 por turno):
 
 ## 3. Analistas (lote de 5 a 8)
 Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 12), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
+**MercadoLibre desde Chrome:** si el producto tiene lectura en `ml_chrome.json` de 7 días o menos, pásasela a `analista-de-marketplaces` (y al Redactor y al Juez) como dato **real**: dile que no vuelva a buscar en MercadoLibre y que use esa lectura (precio mínimo y mediana, vendidos, `top10_llega_manana` como señal de FULL/stock en Chile). Si no tiene lectura, no es falla: anota en `acciones` "P-NNN sin lectura de ML (la tomará /ml en el Mac)".
 Luego `redactor-de-fichas` con todo lo anterior (tope 3) → guarda en `ficha`; estado `proveedores` o `descartado` según `siguiente_estado`.
-Si MercadoLibre falló, anótalo en `fallas` (no inventes datos de ML).
+Si MercadoLibre falló y no hay lectura en `ml_chrome.json`, anótalo en `fallas` (no inventes datos de ML).
 
 ## 4. Proveedores (hasta 5 productos por turno)
 Para productos en `proveedores`. **Retoma donde quedó:** si el producto ya tiene `proveedores`, no vuelvas a buscarlos; sigue con el paso que falte (verificar, cotizar, negociar). Que no haya precios publicados NO detiene la etapa: el Cotizador marca `falta_cotizar`, el Negociador redacta el mensaje y el producto pasa igual a `finanzas` marcado como estimado.
@@ -57,7 +58,7 @@ En orden (cada uno usa lo del anterior): `calculadora-de-costo-puesto` (tope 3) 
 Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últimas 24 h según `registro.json`):
 - Lote: productos en `juez` + productos `HOLD` cuya fecha `revisar_en` ya pasó o que tienen datos nuevos en `entradas_dueno.json`.
 - **Consejo de mentores** (antes del Juez; máximo 3 productos por turno, los que no tengan `mentores`): por cada producto, lanza en paralelo 4 agentes `mentor-<slug>` en modo consejo, elegidos con `datos/mentores.json` (`mejor_para`): uno de producto (rota entre st-germain, fogarty, ac-hampton, jordan-welch, hadi), `mr-click` si el carril es mercadolibre o ambos, uno de anuncios (rota entre ben-heath, kamil-sattar, biaheza) si el carril es anuncios o ambos, y uno latinoamericano (rota entre seoane, gerli, andrey-rojas). Sin búsquedas web para ellos (tope 0): opinan con la ficha. Guarda sus JSON en `mentores` del producto (con fecha) y anota cada uno en `detalle_agentes`. Los mentores **no deciden**: el Juez los lee como una opinión más.
-- `juez-go-no-go` (tope 4), pasándole también `mentores` de cada producto → guarda en `juez` y fija el estado.
+- `juez-go-no-go` (tope 4), pasándole también `mentores` de cada producto y su lectura de `ml_chrome.json` (una publicación con +100 vendidos o más cuenta como prueba de demanda para la regla de HOLD por demanda no probada) → guarda en `juez` y fija el estado.
 - Para cada TEST propuesto: `abogado-del-diablo` (tope 8). Si `sobrevive` → queda `TEST`, guarda el plan en `abogado` y en `pendientes_dueno.planes_de_prueba`; pídele a `mentor-dara-denney` y `mentor-mark-builds-brands` (en paralelo, tope 0, modo consejo) que revisen ese plan de prueba (creativos y página) y agrega sus `cambios` al plan como `sugerencias_mentores`; luego `coordinador-de-muestras` (tope 2) → `pendientes_dueno.ordenes_muestra`; luego `tesorero` (tope 3) con `datos/caja.json` → guarda en `caja.json.ultimo_informe`. Si no sobrevive → `HOLD` con el ataque como `falta`.
 
 ## 7. Semanal (domingo, turno del Juez)

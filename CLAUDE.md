@@ -25,6 +25,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `pendientes_dueno.json` | Mensajes para proveedores, órdenes de muestra, lista para Dropi, planes de prueba |
 | `cambios_sugeridos.json` | Mejoras propuestas por el Escritor de SOPs |
 | `mentores.json` | Lista del consejo de mentores (bots de tutores reales) |
+| `ml_chrome.json` | Lecturas reales de MercadoLibre Chile hechas con `/ml` desde el Chrome del dueño (única excepción: lo escribe una tarea programada en su Mac, no el Director) |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
 
