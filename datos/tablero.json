@@ -4190,6 +4190,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -4268,6 +4273,11 @@
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real de proveedor; despacho estimado $3.500; pedir a China antes del 5-dic",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -4417,6 +4427,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -4495,6 +4510,11 @@
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real; solo sirve si el costo es muy bajo (retail $9.990-13.990)",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -4607,6 +4627,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "4 proveedores buscados y verificados (todos dudoso/pendiente), sin precios; mensajes por enviar. -> finanzas (costo estimado)"
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -4685,6 +4710,11 @@
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio ni hay lectura en ali_chrome.json; costo estimado, no puede dar TEST.",
     "dato": "estimado"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real; Alibaba/Chilat con mínimo de unidades",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -4871,6 +4901,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -4931,6 +4966,11 @@
    "cotizacion": {
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real; producto pesado 2,7 kg, flete puede quitar el margen",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -5113,6 +5153,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -5179,6 +5224,11 @@
    "cotizacion": {
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "parcial: Alibaba USD 5 por caja (mín. 16 cajas) = $4.725 + IVA $898 + despacho $3.500 = $9.123 sin flete ni comisión; el más prometedor",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -5288,6 +5338,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -5348,6 +5403,11 @@
    "cotizacion": {
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real; poco espacio vs retail $6.990-14.990",
+    "fecha": "2026-11-28"
    }
   },
   {
@@ -5457,6 +5517,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Proveedores hallados sin precio mayorista; falta_cotizar, costo estimado. Pasa a finanzas."
+    },
+    {
+     "fecha": "2026-11-28",
+     "etapa": "finanzas",
+     "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
     }
    ],
    "legal": {
@@ -5523,6 +5588,11 @@
    "cotizacion": {
     "estado": "falta_cotizar",
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "sin precio real; mismo modelo ya en ML a $10.490 contra nuestro $17.990",
+    "fecha": "2026-11-28"
    }
   },
   {
