@@ -8581,7 +8581,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8598,6 +8598,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Analistas 2026-11-29 guardados"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Redactor: Competencia 2, devolución medio-alta, típico real $13.490 vs $15.990, riesgo TSA"
     }
    ],
    "legal": {
@@ -8636,6 +8641,10 @@
     "materiales": {
      "resumen": "Zinc/latón, cable acero; confirmar licencia TSA"
     }
+   },
+   "ficha": {
+    "resumen": "Competencia 2, devolución medio-alta, típico real $13.490 vs $15.990, riesgo TSA",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -8651,7 +8660,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8668,6 +8677,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Analistas 2026-11-29 guardados"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Redactor: Hueco de precio vs retail; pedir ensayo EN 71 al proveedor"
     }
    ],
    "legal": {
@@ -8706,6 +8720,10 @@
     "materiales": {
      "resumen": "Imanes encapsulados, ensayo EN 71 / ISO 8124, edad 8+"
     }
+   },
+   "ficha": {
+    "resumen": "Hueco de precio vs retail; pedir ensayo EN 71 al proveedor",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -8839,7 +8857,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno. | Precio típico en Chile $7.990 vs estimado $17.990",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8856,6 +8874,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Analistas 2026-11-29 guardados"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Redactor: Típico real $7.990 vs $17.990, devolución alta, plazo de China pasó, política de armas"
     }
    ],
    "legal": {
@@ -8894,6 +8917,10 @@
     "materiales": {
      "resumen": "ABS/PP grueso, sellos silicona; ensayo EN 71"
     }
+   },
+   "ficha": {
+    "resumen": "Típico real $7.990 vs $17.990, devolución alta, plazo de China pasó, política de armas",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -8940,7 +8967,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/dinamo",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8957,6 +8984,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Analistas 2026-11-29 guardados"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Redactor: Mejor del lote: demanda 6, precio dentro del rango real; exigir batería certificada"
     }
    ],
    "legal": {
@@ -8995,6 +9027,10 @@
     "materiales": {
      "resumen": "ABS, celda litio real 2000+ mAh, UN 38.3, etiqueta español"
     }
+   },
+   "ficha": {
+    "resumen": "Mejor del lote: demanda 6, precio dentro del rango real; exigir batería certificada",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -9041,7 +9077,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.paris.cl/dispensador-tanque-de-agua-22lts-portatil-con-tapa-y-grifo-MK1XDEH0BO.html",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9058,6 +9094,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Analistas 2026-11-29 guardados"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Redactor: Pasa con precio objetivo ~$19.990 y costo con flete que deje margen"
     }
    ],
    "legal": {
@@ -9096,6 +9137,10 @@
     "materiales": {
      "resumen": "LDPE/PE alimenticio, grifo PP con empaque; certificado contacto alimentos"
     }
+   },
+   "ficha": {
+    "resumen": "Pasa con precio objetivo ~$19.990 y costo con flete que deje margen",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
