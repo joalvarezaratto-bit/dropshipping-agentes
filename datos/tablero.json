@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T04:00:00Z",
+ "actualizado": "2026-11-29T07:15:51Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -7699,7 +7699,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Típico de anuncios Meta de bienestar; sin verificar",
    "url": "",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7731,6 +7731,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Costo estimado, falta cotizar; no puede dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado; margen esperado 18% a $15.990; espera al Juez (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -7796,6 +7801,13 @@
     "viabilidad": "dudosa",
     "nota": "Falabella ~$13.990: a ese precio margen 16,6%",
     "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "recomendado_clp": 15990,
+    "margen_esperado_pct": 18,
+    "compite": false,
+    "nota": "Ningún precio que compita da 40%; costo estimado",
     "fecha": "2026-11-29"
    }
   },
@@ -8481,7 +8493,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8513,6 +8525,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Costo estimado, falta cotizar; no puede dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado; margen esperado 22% a $15.990; espera al Juez (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -8577,6 +8594,13 @@
     "viabilidad": "no viable",
     "nota": "Colador parecido $5.990: pérdida",
     "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "recomendado_clp": 15990,
+    "margen_esperado_pct": 22,
+    "compite": false,
+    "nota": "Ningún precio que compita da 40%; costo estimado",
     "fecha": "2026-11-29"
    }
   },
@@ -8790,7 +8814,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8827,6 +8851,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Costo estimado, falta cotizar; no puede dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado; margen esperado 42% a $29.990; espera al Juez (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -8918,6 +8947,13 @@
     "viabilidad": "no viable",
     "nota": "Costo máx por venta $4.791 < CPA Meta mínimo",
     "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "recomendado_clp": 29990,
+    "margen_esperado_pct": 42,
+    "compite": false,
+    "nota": "Ningún precio que compita da 40%; costo estimado",
     "fecha": "2026-11-29"
    }
   },
@@ -9162,7 +9198,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/dinamo",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9199,6 +9235,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Costo real parcial (MEDING, sin flete); no puede dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado; margen esperado -10% a $29.990; espera al Juez (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -9299,6 +9340,13 @@
     "nota": "Costo puesto casi igual al precio; ganancia ML $455",
     "dato": "estimado",
     "fecha": "2026-11-29"
+   },
+   "precio": {
+    "recomendado_clp": 29990,
+    "margen_esperado_pct": -10,
+    "compite": false,
+    "nota": "Ningún precio que compita da 40%; costo estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -9345,7 +9393,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.paris.cl/dispensador-tanque-de-agua-22lts-portatil-con-tapa-y-grifo-MK1XDEH0BO.html",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9382,6 +9430,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Costo estimado, falta cotizar; no puede dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado; margen esperado 14% a $19.990; espera al Juez (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -9481,6 +9534,13 @@
     "viabilidad": "posible solo en ML",
     "nota": "Paris 18 L $19.990 limita el precio; mejor en ML que Meta",
     "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "recomendado_clp": 19990,
+    "margen_esperado_pct": 14,
+    "compite": true,
+    "nota": "Ningún precio que compita da 40%; costo estimado",
     "fecha": "2026-11-29"
    }
   },

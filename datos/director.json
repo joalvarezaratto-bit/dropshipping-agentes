@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-29T04:05:00Z",
+ "actualizado": "2026-11-29T07:15:51Z",
  "informe": {
-  "titulo": "Turno de madrugada: entran 12 ideas, 6 caen, 10 productos listos para el Juez, ninguno con costo real",
-  "resumen": "El Cazador trajo 12 ideas de marketplaces globales; Legal descartó 1 y 11 pasaron. De 8 analizadas, 6 caen porque el mercado chileno las vende mucho más barato de lo que estimábamos, y 2 (almohada de rodillas y escurridor plegable) avanzan a proveedores. Los 10 productos de finanzas quedaron con margen calculado pero costo estimado, así que el Juez no podrá dar TEST. MercadoLibre sigue dando 403.",
+  "titulo": "Turno de mañana: 12 ideas nuevas, 5 llegan al Juez, ninguna deja 40% de margen",
+  "resumen": "El Cazador trajo 12 ideas de problemas cotidianos (emergencias, hogar, mascotas); Legal descartó 1 y 5 más cayeron por precio o competencia. Cinco productos recorrieron proveedores y finanzas. Ninguno tiene costo real confirmado y ninguno da 40% de margen a un precio que compita.",
   "destacados": [
-   "Descartados por precio real: bandeja de bambú ($8.990 vs nuestro $24.990), moldes de hielo ($4.490 vs $15.990), cuerda de saltar ($3.990-9.490 vs $15.990)",
-   "Almohada de rodillas (P-096) y escurridor plegable (P-107): Falabella los vende a ~$13.000; solo sirven si el costo real deja margen a ~$15.000",
-   "P-066 estante bajo lavaplatos y P-070 tabla de cortar son los únicos con margen posible, pero con costo muy bajo aún sin confirmar",
-   "4 mensajes de cotización listos para enviar (P-081, P-093, P-094, P-101)"
+   "Radio de emergencia P-116: costo real de fábrica US$11,90 (mínimo 500 u), pero puesto en Chile cuesta ~$24.500 y el mercado la vende a ~$22.000: sin ganancia",
+   "Bidón plegable P-118 es el mejor: ~14% de margen a $19.990; mejoraría si wincar cotiza muy barato",
+   "Descartados por precio real: neceser ($9.990 vs $17.990), tapas de silicona ($8.000 vs $15.990), candado TSA, pistola de agua ($7.990 vs $17.990)",
+   "5 mensajes de cotización listos como borrador (nada enviado)"
   ],
   "riesgos": [
-   "Sin costo real de proveedor en ningún producto: nada puede llegar a TEST",
-   "ML (403) y Meta/TikTok no se pueden leer: demanda y anuncios estimados",
-   "P-080 y P-084 tienen margen negativo con el costo estimado"
+   "Sin costo real de proveedor en 4 de 5 productos: no hay TEST posible",
+   "ML (403) y Meta no se pueden leer: demanda y anuncios estimados",
+   "La fuente problemas_cotidianos_chile ya da pocas ideas nuevas"
   ]
  },
  "decisiones_pendientes": [

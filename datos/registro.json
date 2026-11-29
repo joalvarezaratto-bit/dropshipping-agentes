@@ -1,6 +1,260 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T07:03:44Z",
+   "fin": "2026-11-29T07:15:51Z",
+   "acciones": [
+    "Cazador (problemas_cotidianos_chile): 12 ideas P-115..P-126",
+    "Legal: P-124 descartado; 11 a filtrado",
+    "Filtro de precio: P-103, P-109, P-112 descartados",
+    "Redactor: P-110 y P-114 descartados; P-111, P-116, P-118 a proveedores",
+    "5 productos (P-096, P-107, P-111, P-116, P-118) recorren proveedores y finanzas y quedan en juez con costo estimado",
+    "5 mensajes por enviar en pendientes",
+    "No es turno del Juez (23 UTC)"
+   ],
+   "agentes": [
+    "analista-de-margen",
+    "analista-de-marketplaces",
+    "analista-de-materiales",
+    "analista-de-resenas",
+    "buscador-de-proveedores",
+    "calculadora-de-costo-puesto",
+    "cazador-de-productos",
+    "cotizador-y-comparador",
+    "espia-de-anuncios",
+    "fijador-de-precios",
+    "filtro-de-marcas",
+    "filtro-precio-ml",
+    "filtro-regulatorio",
+    "negociador",
+    "redactor-de-fichas",
+    "validador-de-demanda",
+    "verificador-de-proveedores"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-115..P-126"
+     ],
+     "resultado": "ok",
+     "nota": "12 ideas de problemas cotidianos (sismos, hogar, mascotas)"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-115..P-126"
+     ],
+     "resultado": "ok",
+     "nota": "P-124 no pasa (promesa de reflujo); 6 en riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-115..P-126"
+     ],
+     "resultado": "ok",
+     "nota": "todos pasan o en riesgo"
+    },
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-112"
+     ],
+     "resultado": "ok",
+     "nota": "descartados por precio típico real mucho menor al estimado"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-110",
+      "P-111",
+      "P-112",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "sin Trends; demanda estimada"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-110",
+      "P-111",
+      "P-112",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "Meta Ad Library no consultable"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-110",
+      "P-111",
+      "P-112",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "ML 403; precios de Falabella/Paris/Easy"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-110",
+      "P-111",
+      "P-112",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "sin reseñas reales; riesgos estimados"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-103",
+      "P-109",
+      "P-110",
+      "P-111",
+      "P-112",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-110",
+      "P-111",
+      "P-114",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "P-110 y P-114 descartados; 3 pasan"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "proveedores sin costo mayorista salvo MEDING"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "solo MEDING y wincar confiables condicionales"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "solo P-116 con costo real (US$11,64-11,90, mín 500)"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "5 borradores por enviar"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "todo estimado salvo producto de P-116"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "P-107, P-111, P-116 no viables"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-096",
+      "P-107",
+      "P-111",
+      "P-116",
+      "P-118"
+     ],
+     "resultado": "ok",
+     "nota": "ninguno da 40% compitiendo"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403 y Alibaba/Paris no legibles: sin lecturas de ML para P-103..P-126",
+    "Meta Ad Library no consultable: anuncios sin dato",
+    "Fuente problemas_cotidianos_chile con pocas ideas sin repetir: rotar"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 5,
+    "descartado": 63,
+    "juez": 15,
+    "finanzas": 5,
+    "filtrado": 9
+   },
+   "resumen": "Entraron 12 ideas (emergencias, hogar, mascotas); 1 cayó en Legal y 5 por precio o competencia. 5 productos llegaron al Juez, pero ninguno tiene costo real confirmado y ninguno da 40% de margen compitiendo; el único con costo de fábrica real (radio P-116) casi no deja ganancia."
+  },
+  {
    "inicio": "2026-11-29T03:03:54Z",
    "fin": "2026-11-29T04:05:00Z",
    "acciones": [
