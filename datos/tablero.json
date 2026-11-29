@@ -7768,7 +7768,13 @@
      "dato": "real (link); sin costo mayorista",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "resumen": "Sin costo mayorista; solo PVP de competencia $9.990-16.990 (real)",
+    "falta_cotizar": true,
+    "fecha": "2026-11-29",
+    "dato": "estimado salvo lo marcado real"
+   }
   },
   {
    "id": "P-097",
@@ -8520,7 +8526,13 @@
      "dato": "real (link); sin costo mayorista",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "resumen": "Sin costo mayorista; PVP parecido $5.990 (real)",
+    "falta_cotizar": true,
+    "fecha": "2026-11-29",
+    "dato": "estimado salvo lo marcado real"
+   }
   },
   {
    "id": "P-108",
@@ -8832,7 +8844,13 @@
      "dato": "real (link); sin costo mayorista",
      "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "resumen": "Sin costo mayorista",
+    "falta_cotizar": true,
+    "fecha": "2026-11-29",
+    "dato": "estimado salvo lo marcado real"
+   }
   },
   {
    "id": "P-112",
@@ -9183,7 +9201,13 @@
      "dato": "real (link); sin costo mayorista",
      "verificacion": "confiable (condicional)"
     }
-   ]
+   ],
+   "cotizacion": {
+    "resumen": "MEDING US$11,64-11,90 (≈$12.082-12.351 CLP, dólar $1.037,91), mínimo 500 u (~$6 millones); producto+IVA ≈ $14.400-14.700 sin flete (real precio; flete y días sin dato)",
+    "falta_cotizar": false,
+    "fecha": "2026-11-29",
+    "dato": "estimado salvo lo marcado real"
+   }
   },
   {
    "id": "P-117",
@@ -9337,7 +9361,13 @@
      "dato": "real (link); sin costo mayorista",
      "verificacion": "confiable (condicional)"
     }
-   ]
+   ],
+   "cotizacion": {
+    "resumen": "Sin costo real; UMETASS US$1,18-1,97 es de otro tamaño (10-20 L), solo pista; wincar sin precio",
+    "falta_cotizar": true,
+    "fecha": "2026-11-29",
+    "dato": "estimado salvo lo marcado real"
+   }
   },
   {
    "id": "P-119",
