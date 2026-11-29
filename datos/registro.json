@@ -1,6 +1,238 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T19:03:47Z",
+   "fin": "2026-11-29T19:08:55Z",
+   "acciones": [
+    "Cazador: 16 ideas (mercadolibre_chile)",
+    "Legal: P-148 descartado",
+    "P-133 a finanzas sin costo real",
+    "P-115, P-119, P-122 a juez con costo estimado",
+    "P-134, P-136, P-139, P-140, P-141 a proveedores; P-135, P-138, P-142 descartados",
+    "Sin turno del Juez (último hace menos de 24 h)"
+   ],
+   "agentes": [
+    "analista-de-margen",
+    "analista-de-marketplaces",
+    "analista-de-materiales",
+    "analista-de-resenas",
+    "buscador-de-proveedores",
+    "calculadora-de-costo-puesto",
+    "cazador-de-productos",
+    "espia-de-anuncios",
+    "fijador-de-precios",
+    "filtro-de-marcas",
+    "filtro-regulatorio",
+    "redactor-de-fichas",
+    "validador-de-demanda",
+    "verificador-de-proveedores"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "16 ideas de mercadolibre_chile, todas estimadas (ML 403)"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142",
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-148",
+      "P-149",
+      "P-150",
+      "P-151",
+      "P-152",
+      "P-153"
+     ],
+     "resultado": "ok",
+     "nota": "1 no pasa (P-148), 8 en riesgo, 7 pasan"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142",
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151",
+      "P-152",
+      "P-153"
+     ],
+     "resultado": "ok",
+     "nota": "Sin no_pasa; mayoría estimado"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "5 proveedores, ninguno con precio mayorista"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "Los 5 dudosos"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "Sin costo real; P-122 piso $10.960"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "P-119 margen -6%, P-122 30,6%"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "P-119 no viable comprando local"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "ok",
+     "nota": "Estimado, sin Trends real"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "ok",
+     "nota": "Retail real con link; Ad Library no consultable"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "falla",
+     "nota": "ML 403; retail real parcial"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "ok",
+     "nota": "Reseñas de productos parecidos"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-134",
+      "P-135",
+      "P-136",
+      "P-138",
+      "P-139",
+      "P-140",
+      "P-141",
+      "P-142"
+     ],
+     "resultado": "ok",
+     "nota": "5 a proveedores, 3 descartados"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403: sin lecturas reales para ninguno de los 16 nuevos",
+    "Ningún proveedor verificado como confiable en P-133"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 5,
+    "descartado": 80,
+    "juez": 23,
+    "finanzas": 1,
+    "proveedores": 5,
+    "filtrado": 10
+   },
+   "resumen": "Entraron 16 ideas; 1 cae en Legal. De 8 analizadas, 5 pasan a proveedores y 3 caen por precio, reseñas o patente. Tres productos más llegan al Juez con costo estimado; no hay TEST."
+  },
+  {
    "inicio": "2026-11-29T15:03:44Z",
    "fin": "2026-11-29T15:30:00Z",
    "acciones": [

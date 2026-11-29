@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:40:00Z",
+ "actualizado": "2026-11-29T19:08:55Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -10720,11 +10720,11 @@
    "nicho": "mascotas",
    "publico": "",
    "precio_estimado_clp": 16990,
-   "carril": "anuncios",
+   "carril": "ambos",
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10736,6 +10736,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio 0,8x del típico; cuidar dupe Chuckit y tamaño de pelota"
     }
    ],
    "legal": {
@@ -10749,6 +10754,36 @@
      "nota": "Dupe de Chuckit: lanzador genérico de otro diseño",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "estable",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 8,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 14990,
+     "precio_tipico_clp": 21000,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio 0,8x del típico; cuidar dupe Chuckit y tamaño de pelota",
+    "carril_final": "ambos",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
    }
   },
   {
@@ -10763,7 +10798,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno; mucha competencia de ferreterías",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10775,6 +10810,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Precio 1,31x del típico en ML (estimado) y video débil"
     }
    ],
    "legal": {
@@ -10788,7 +10828,38 @@
      "nota": "Sin Felco/Fiskars",
      "dato": "estimado/real parcial"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "estable",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 4,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 3790,
+     "precio_tipico_clp": 12990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio 1,31x del típico en ML (estimado) y video débil",
+    "carril_final": "mercadolibre",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "motivo_descarte": "Precio 1,31x del típico en ML (estimado) y video débil"
   },
   {
    "id": "P-136",
@@ -10798,11 +10869,11 @@
    "nicho": "autos",
    "publico": "",
    "precio_estimado_clp": 29990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno; batería de litio (Legal)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10814,6 +10885,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (en_riesgo/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio 1,58x del típico: solo anuncios; exigir UN38.3 y revisar patente"
     }
    ],
    "legal": {
@@ -10827,6 +10903,36 @@
      "nota": "Litigio de patentes en infladores; sin función arrancador",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "tendencia": "estable",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 6,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 13990,
+     "precio_tipico_clp": 18990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio 1,58x del típico: solo anuncios; exigir UN38.3 y revisar patente",
+    "carril_final": "anuncios",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
    }
   },
   {
@@ -10881,7 +10987,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10893,6 +10999,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Anunciar solo como juego de mesa, sin dinero ni casinos"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Precio sobre 1,3x del típico visible; ventana de Navidad corta y riesgo de anuncios de azar"
     }
    ],
    "legal": {
@@ -10906,7 +11017,38 @@
      "nota": "Sin logos de casinos",
      "dato": "estimado"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "Navidad",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 5,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 10000,
+     "precio_tipico_clp": 15990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio sobre 1,3x del típico visible; ventana de Navidad corta y riesgo de anuncios de azar",
+    "carril_final": "mercadolibre",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "motivo_descarte": "Precio sobre 1,3x del típico visible; ventana de Navidad corta y riesgo de anuncios de azar"
   },
   {
    "id": "P-139",
@@ -10920,7 +11062,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10932,6 +11074,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Certificado grado alimenticio"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio 1,19x del típico; exigir madera tratada y stock local antes del 17-dic"
     }
    ],
    "legal": {
@@ -10945,6 +11092,36 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "Navidad",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 7,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 7990,
+     "precio_tipico_clp": 20990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio 1,19x del típico; exigir madera tratada y stock local antes del 17-dic",
+    "carril_final": "ambos",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
    }
   },
   {
@@ -10955,11 +11132,11 @@
    "nicho": "Regalos / vino",
    "publico": "",
    "precio_estimado_clp": 27990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10971,6 +11148,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Certificado grado alimenticio, sin alcohol"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio 2,33x del típico: caso débil, solo si se arma set de regalo distinto"
     }
    ],
    "legal": {
@@ -10984,6 +11166,36 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "tendencia": "Navidad/Día del Padre",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 4,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 9793,
+     "precio_tipico_clp": 11990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio 2,33x del típico: caso débil, solo si se arma set de regalo distinto",
+    "carril_final": "anuncios",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
    }
   },
   {
@@ -10998,7 +11210,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11010,6 +11222,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Solo bolso, sin yerba; etiqueta textil"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio 0,68x del típico; vender sin yerba; falta demanda real"
     }
    ],
    "legal": {
@@ -11023,6 +11240,36 @@
      "nota": "Sin marcas de termo",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "tendencia": "sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 6,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 25990,
+     "precio_tipico_clp": 34000,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio 0,68x del típico; vender sin yerba; falta demanda real",
+    "carril_final": "ambos",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
    }
   },
   {
@@ -11033,11 +11280,11 @@
    "nicho": "Celulares / creadores",
    "publico": "",
    "precio_estimado_clp": 19990,
-   "carril": "ambos",
+   "carril": "mercadolibre",
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11049,6 +11296,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Control con pila común o USB chico; rotulado"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Reseñas 3 (se rompe, control falla), mercado saturado y patente de diseño"
     }
    ],
    "legal": {
@@ -11062,7 +11314,38 @@
      "nota": "Patente de diseño US D911,425 (control selfie); verificar INAPI",
      "dato": "estimado"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 7,
+     "tendencia": "creciente",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_video": 6,
+     "dato": "estimado (retail real con link)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 34990,
+     "precio_tipico_clp": 34990,
+     "dato": "retail real parcial; ML 403 sin lectura"
+    },
+    "resenas": {
+     "puntaje_riesgo_devolucion": 3,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "dato": "checklist de muestra generada (turno 2026-11-29T19Z)"
+    },
+    "fuente": "turno 2026-11-29T19Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Reseñas 3 (se rompe, control falla), mercado saturado y patente de diseño",
+    "carril_final": "mercadolibre",
+    "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "motivo_descarte": "Reseñas 3 (se rompe, control falla), mercado saturado y patente de diseño"
   },
   {
    "id": "P-143",
