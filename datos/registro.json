@@ -1,6 +1,168 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T15:03:44Z",
+   "fin": "2026-11-29T15:30:00Z",
+   "acciones": [
+    "Cola+filtrado=11 (>=10): sin Cazador",
+    "P-126..P-133 sin lectura de ML (la tomará /ml en el Mac)",
+    "7 descartados, P-133 a proveedores; P-115/119/122 a finanzas (costo estimado)"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "demanda estimada, sin Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no legibles"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "sin ML (403); precios de retail"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "pocas reseñas reales"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "checklists listas"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-126",
+      "P-127",
+      "P-128",
+      "P-129",
+      "P-130",
+      "P-131",
+      "P-132",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "7 descartados, 1 avanza"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "ninguno confiable"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "3 borradores"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403: sin lecturas de ML para P-126..P-133",
+    "Easy/Falabella/Alibaba no abribles para el verificador",
+    "Meta Ad Library y TikTok no legibles",
+    "Sin costo real de proveedor en P-115/119/122",
+    "No es turno del Juez: 20 productos esperan"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 3,
+    "proveedores": 1,
+    "finanzas": 3,
+    "juez": 20,
+    "TEST": 0,
+    "HOLD": 5,
+    "KILL": 29,
+    "descartado": 76
+   },
+   "resumen": "No entraron ideas nuevas. 7 de 8 analizadas caen por precio de retail; el kit punch needle avanza. Tres productos pasan a finanzas sin costo real."
+  },
+  {
    "inicio": "2026-11-29T11:03:35Z",
    "fin": "2026-11-29T12:00:00Z",
    "acciones": [

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T12:00:00Z",
+ "actualizado": "2026-11-29T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -9254,7 +9254,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.meganoticias.cl/nacional/453234-kit-de-emergencia-temblores-terremotos-senapred-seo.html",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9276,6 +9276,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Buscador: Tienda ML todoventaschile22 (local, falta_cotizar); Made-in-China kit terremoto 1 persona (china, falta_cotizar). Falta verificar y cotizar (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
     }
    ],
    "legal": {
@@ -9307,7 +9312,16 @@
      "dato": "real parcial, verificacion pendiente",
      "fecha": "2026-11-29"
     }
-   ]
+   ],
+   "verificacion": {
+    "veredicto": "dudoso (ninguno confiable; no se pudo abrir ML/Easy/Falabella/Alibaba)",
+    "fecha": "2026-11-29"
+   },
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "sin costo puesto real; Negociador dejó borrador"
+   }
   },
   {
    "id": "P-116",
@@ -9695,7 +9709,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/cortinas-termicas",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9717,6 +9731,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Buscador: Falabella vendedor externo 80x200 (local); ManoMano/eBay referencias; cotizar CJ/AliExpress/1688 100x210. Falta verificar y cotizar (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
     }
    ],
    "legal": {
@@ -9748,7 +9767,16 @@
      "dato": "real parcial, verificacion pendiente",
      "fecha": "2026-11-29"
     }
-   ]
+   ],
+   "verificacion": {
+    "veredicto": "dudoso (ninguno confiable; no se pudo abrir ML/Easy/Falabella/Alibaba)",
+    "fecha": "2026-11-29"
+   },
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "sin costo puesto real; Negociador dejó borrador"
+   }
   },
   {
    "id": "P-120",
@@ -9868,7 +9896,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/red-proteccion-balcon-gatos",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9890,6 +9918,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Buscador: Vinipets/Easy Wonder Cat 4x3 $15.990 (local); Easy kit 1,5x1,5 $19.990; Alibaba red anti-UV USD 5,64-6,44 MOQ 200 (china); GoldSupplier kit (falta_cotizar). Falta verificar y cotizar (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
     }
    ],
    "legal": {
@@ -9921,7 +9954,17 @@
      "dato": "real parcial, verificacion pendiente",
      "fecha": "2026-11-29"
     }
-   ]
+   ],
+   "verificacion": {
+    "veredicto": "dudoso (ninguno confiable; no se pudo abrir ML/Easy/Falabella/Alibaba)",
+    "fecha": "2026-11-29"
+   },
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "sin costo puesto real; Negociador dejó borrador",
+    "alibaba": "USD 5,64-6,44 (=$5.854-6.684 CLP) MOQ 200, sin envío"
+   }
   },
   {
    "id": "P-123",
@@ -10072,7 +10115,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/anclaje-antivuelco-muebles",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10084,6 +10127,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Sin margen frente a Lider (mismo precio, real), marketplaces bajo y legal en_riesgo por producto de seguridad"
     }
    ],
    "legal": {
@@ -10094,6 +10142,23 @@
     "marcas": {
      "veredicto": "en_riesgo"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "SERNAC: 137 accidentes por volcamiento (real); sin Trends",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "Lider $15.990 igual a nuestro precio",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Sin margen frente a Lider (mismo precio, real), marketplaces bajo y legal en_riesgo por producto de seguridad",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10108,7 +10173,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Real: Falabella genéricas $17.000-$24.000 (https://www.falabella.com/falabella-cl/shop/sobadora-manual); sin cifras de ventas",
    "url": "https://www.falabella.com/falabella-cl/shop/sobadora-manual",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10120,6 +10185,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Precio sobre todo el retail ($12.900-22.500), mercado saturado, demanda baja"
     }
    ],
    "legal": {
@@ -10133,6 +10203,23 @@
      "nota": "No usar Marcato/Imperia; revisar INAPI",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "nota": "sin datos",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "Falabella 4 vendedores $17.214-22.500, Sodimac desde $12.900",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio sobre todo el retail ($12.900-22.500), mercado saturado, demanda baja",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10147,7 +10234,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Real: Falabella set aluminio $16.990 y 10 piezas $34.990 (https://www.falabella.com/falabella-cl/shop/set-de-picnic); sin ventas",
    "url": "https://www.falabella.com/falabella-cl/shop/set-de-picnic",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10159,6 +10246,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Precio 50% sobre el retail, llegada tardía para verano, video débil"
     }
    ],
    "legal": {
@@ -10172,6 +10264,23 @@
      "nota": "Genérico, sin Sea to Summit",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "nota": "verano; desde China llega ene",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "retail $14.990-16.990",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio 50% sobre el retail, llegada tardía para verano, video débil",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10186,7 +10295,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Real: Paris $27.990, Petscool $20.990, Sodimac $18.990; sin ventas; competencia alta",
    "url": "https://www.paris.cl/plato-doble-alto-altura-ajustable-14lt-pets-fun-MK92AU3KA7.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10198,6 +10307,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Retail $12.990-18.990 vs nuestro $24.990, guerra a la baja y riesgo de patente"
     }
    ],
    "legal": {
@@ -10211,6 +10325,23 @@
      "nota": "Patente US10709107B2 (plato antivoracidad): leer reivindicaciones y revisar INAPI antes de TEST",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 7,
+     "nota": "categoría mascotas crece (CNC, real)",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "Paris $18.990, Sodimac $12.990-17.990",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail $12.990-18.990 vs nuestro $24.990, guerra a la baja y riesgo de patente",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10225,7 +10356,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Real: ML tienda truemaker3d $28.560; sin ventas; vender sin licencias de marca",
    "url": "https://www.mercadolibre.cl/pagina/truemaker3d",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10237,6 +10368,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/pasa)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Demanda baja, sustituto a $9.990 limita el precio"
     }
    ],
    "legal": {
@@ -10250,6 +10386,23 @@
      "nota": "Sin logos",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "nota": "sin datos",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "ML/Lider $28.560-31.340; Falabella externo $9.990",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Demanda baja, sustituto a $9.990 limita el precio",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10264,7 +10417,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: hay publicaciones en ML Chile sin precio; lleva batería de litio (Legal)",
    "url": "https://www.mercadolibre.cl/shorts/clips/liTwoM/pack-2-lampara-camping-solar-recargable-blanco",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10276,6 +10429,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (en_riesgo/pasa)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Retail desde $5.990, reseñas débiles, litio UN38.3/SEC, llegada tardía"
     }
    ],
    "legal": {
@@ -10289,6 +10447,23 @@
      "nota": "Sin marcas",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "nota": "verano",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "Falabella pack x2 $15.990; Sodimac desde $5.990",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail desde $5.990, reseñas débiles, litio UN38.3/SEC, llegada tardía",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10303,7 +10478,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno del producto",
    "url": "https://www.lider.cl/ip/deportes-acuaticos/estuche-para-cana-de-pescar-bolsa-plegable-para-cana-de-pescar-soporte-para-cana-de-pescar-125cm/00078732943104",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10315,6 +10490,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/pasa)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Sustituto en Shein 5 veces más barato"
     }
    ],
    "legal": {
@@ -10328,6 +10508,23 @@
      "nota": "Sin marcas",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "sin datos de Chile",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "Shein $4.190-4.390",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Sustituto en Shein 5 veces más barato",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
@@ -10342,7 +10539,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: moda en redes, sin link; kit crochet cercano tenía mediana ML $10.120",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10354,6 +10551,11 @@
      "fecha": "2026-11-29",
      "etapa": "legal",
      "nota": "Pasa filtro legal (pasa/pasa)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Mejor video del lote (9), poca competencia en retail; buscar proveedor con instrucciones en español. No TEST con costo estimado"
     }
    ],
    "legal": {
@@ -10367,6 +10569,23 @@
      "nota": "Patrones genéricos",
      "dato": "estimado/real parcial"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "nota": "sin datos",
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "nota": "casi sin competencia en retail grande; kits bordado $12.990",
+     "dato": "real retail; sin lectura ML (403)"
+    },
+    "fuente": "turno 2026-11-29T15Z"
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Mejor video del lote (9), poca competencia en retail; buscar proveedor con instrucciones en español. No TEST con costo estimado",
+    "fuente": "redactor-de-fichas 2026-11-29"
    }
   },
   {
