@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:30:00Z",
+ "actualizado": "2026-11-29T19:40:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -9254,7 +9254,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.meganoticias.cl/nacional/453234-kit-de-emergencia-temblores-terremotos-senapred-seo.html",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9281,6 +9281,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -9321,6 +9326,22 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "sin costo puesto real; Negociador dejó borrador"
+   },
+   "costo_puesto": {
+    "mejor_total": null,
+    "dato": "estimado",
+    "nota": "Sin precio de proveedor; despacho est. $3.500; costo máx puesto para 40% = $20.595"
+   },
+   "margen": {
+    "margen_pct": null,
+    "costo_max_puesto_margen40_clp": 20595,
+    "dato": "estimado"
+   },
+   "precio": {
+    "precio_sugerido_clp": 39990,
+    "pack_clp": 44990,
+    "compite": true,
+    "dato": "estimado"
    }
   },
   {
@@ -9709,7 +9730,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/cortinas-termicas",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9736,6 +9757,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -9776,6 +9802,22 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "sin costo puesto real; Negociador dejó borrador"
+   },
+   "costo_puesto": {
+    "mejor_total": 19490,
+    "dato": "estimado",
+    "nota": "Comprando en Falabella el margen es ~-6%; costo máx $10.295"
+   },
+   "margen": {
+    "margen_pct": -6.0,
+    "costo_max_puesto_margen40_clp": 10295,
+    "dato": "estimado"
+   },
+   "precio": {
+    "precio_sugerido_clp": 19990,
+    "compite": false,
+    "nota": "No viable comprando en Chile",
+    "dato": "estimado"
    }
   },
   {
@@ -9896,7 +9938,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/red-proteccion-balcon-gatos",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9923,6 +9965,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificado (dudoso), cotizado (falta_cotizar), mensaje redactado. Pasa a finanzas con costo estimado: el Juez no podrá dar TEST"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas con costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -9964,6 +10011,24 @@
     "dato": "estimado",
     "nota": "sin costo puesto real; Negociador dejó borrador",
     "alibaba": "USD 5,64-6,44 (=$5.854-6.684 CLP) MOQ 200, sin envío"
+   },
+   "costo_puesto": {
+    "mejor_total": 10960,
+    "dato": "estimado",
+    "nota": "Piso Alibaba USD 5,64-6,44 MOQ 200 +IVA+despacho; falta flete y kit; MOQ ≈ $1,2 M"
+   },
+   "margen": {
+    "margen_pct": 30.6,
+    "roas_equilibrio": 3.27,
+    "costo_max_puesto_margen40_clp": 9265,
+    "dato": "estimado"
+   },
+   "precio": {
+    "precio_sugerido_clp": 19990,
+    "pack_clp": 22990,
+    "margen_pack_pct": 39.5,
+    "compite": true,
+    "dato": "estimado"
    }
   },
   {
@@ -10539,7 +10604,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: moda en redes, sin link; kit crochet cercano tenía mediana ML $10.120",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10556,6 +10621,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Mejor video del lote (9), poca competencia en retail; buscar proveedor con instrucciones en español. No TEST con costo estimado"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Proveedores: 5 encontrados, todos dudosos; sin costo real"
     }
    ],
    "legal": {
@@ -10586,6 +10656,60 @@
     "siguiente_estado": "proveedores",
     "motivo": "Mejor video del lote (9), poca competencia en retail; buscar proveedor con instrucciones en español. No TEST con costo estimado",
     "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "proveedores": [
+    {
+     "nombre": "Comercial Angie (Paris.cl)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/set-de-agujas-magica-bordado-kit-de-hilos-de-bordar-MK3VJ3HR4J.html",
+     "precio_publicado_clp": 12990,
+     "nota": "Precio al público (no mayorista); confirmar que trae aguja y bastidor",
+     "verificacion": "dudoso",
+     "dato": "real parcial"
+    },
+    {
+     "nombre": "biza.cl (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/132476743/Set-De-Agujas-Magica-Bordado-+-Kit-De-Hilos-De-Bordar/132476744",
+     "precio_publicado_clp": null,
+     "nota": "Agotado; falta_cotizar",
+     "verificacion": "dudoso",
+     "dato": "falta_cotizar"
+    },
+    {
+     "nombre": "Agujasycrochet (Falabella; Comercial Suez Catan Ltda, por confirmar)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/seller/agujasycrochet",
+     "precio_publicado_clp": null,
+     "nota": "El más sólido, falta stock y precio mayor",
+     "verificacion": "dudoso",
+     "dato": "falta_cotizar"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado_clp": null,
+     "verificacion": "dudoso",
+     "dato": "falta_cotizar"
+    },
+    {
+     "nombre": "AliExpress",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com",
+     "precio_publicado_clp": null,
+     "verificacion": "dudoso",
+     "dato": "falta_cotizar"
+    }
+   ],
+   "verificacion": {
+    "veredicto": "dudoso (ninguno confiable: sin capacidad ni stock declarados)",
+    "fecha": "2026-11-29"
+   },
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Referencia: Paris $12.990 al público; margen ajustado vs venta $17.990. Revisar con /comprador (Dropi/AliExpress)"
    }
   },
   {
@@ -10757,15 +10881,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Anunciar solo como juego de mesa, sin dinero ni casinos"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Anunciar solo como juego de mesa, sin dinero ni casinos",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin logos de casinos",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-139",
@@ -10779,15 +10920,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Certificado grado alimenticio"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-140",
@@ -10801,15 +10959,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Certificado grado alimenticio, sin alcohol"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio, sin alcohol",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-141",
@@ -10823,15 +10998,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Solo bolso, sin yerba; etiqueta textil"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Solo bolso, sin yerba; etiqueta textil",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin marcas de termo",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-142",
@@ -10845,15 +11037,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Control con pila común o USB chico; rotulado"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Control con pila común o USB chico; rotulado",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Patente de diseño US D911,425 (control selfie); verificar INAPI",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-143",
@@ -10867,15 +11076,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin marcas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin iFixit/Wiha",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-144",
@@ -10889,15 +11115,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Exigir certificación de seguridad real"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Exigir certificación de seguridad real",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin Kryptonite/Abus",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-145",
@@ -10911,15 +11154,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): EN71, advertencia no mirar al sol"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "EN71, advertencia no mirar al sol",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-146",
@@ -10933,15 +11193,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Sin marcas ni promesas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin marcas ni promesas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-147",
@@ -10955,15 +11232,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Sin promesas de bajar de peso; etiqueta textil"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin promesas de bajar de peso; etiqueta textil",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-148",
@@ -10977,15 +11271,28 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Legal: Promete aliviar dolor (ISP); descartado"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "no_pasa",
+     "condicion": "Promete aliviar dolor (ISP); descartado",
+     "dato": "estimado (reglas_legales.md)"
+    }
+   },
+   "motivo_descarte": "Promete aliviar dolor (ISP); descartado"
   },
   {
    "id": "P-149",
@@ -10999,15 +11306,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Etiqueta si hay textil"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Etiqueta si hay textil",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin imitar Stanley/DeWalt",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-150",
@@ -11021,15 +11345,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Grado alimenticio, sin BPA, sin licencias"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Grado alimenticio, sin BPA, sin licencias",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin licencias ni marcas",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-151",
@@ -11043,15 +11384,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): No usar nombre Rubik; informe de juguetes con imanes"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "No usar nombre Rubik; informe de juguetes con imanes",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "No usar nombre Rubik",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-152",
@@ -11065,15 +11423,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (en_riesgo): Etiqueta textil; sin USB con batería"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Etiqueta textil; sin USB con batería",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin Skip Hop",
+     "dato": "estimado"
+    }
+   }
   },
   {
    "id": "P-153",
@@ -11087,15 +11462,32 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador mercadolibre_chile"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (pasa): Madera procesada"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Madera procesada",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "",
+     "dato": "estimado"
+    }
+   }
   }
  ]
 }
