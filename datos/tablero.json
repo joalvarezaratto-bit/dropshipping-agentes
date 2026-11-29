@@ -4195,7 +4195,7 @@
    "evidencia": "Real: se vende en Paris, Falabella y Sodimac a $20.000-$60.000 (Ekol 150 cm $21.350). Precio nuestro estimado.",
    "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
    "dato_precio": "real",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4227,6 +4227,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -4307,9 +4312,23 @@
     "dato": "estimado"
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real de proveedor; despacho estimado $3.500; pedir a China antes del 5-dic",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 39990,
+    "margen_pct": null,
+    "costo_max_clp": 27491,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 39990,
+    "margen_alcanzable": false,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -4437,7 +4456,7 @@
    "evidencia": "Estimado: precio chileno no confirmado; competencia genérica podría estar bajo $15.000.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4464,6 +4483,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -4544,9 +4568,23 @@
     "dato": "estimado"
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real; solo sirve si el costo es muy bajo (retail $9.990-13.990)",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 12990,
+    "margen_pct": null,
+    "costo_max_clp": 2786,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 12990,
+    "margen_alcanzable": true,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -4637,7 +4675,7 @@
    "evidencia": "Real: Lider $50.990 (1 L) y $35.990 (710 ml). Precio en ML sin confirmar.",
    "url": "https://www.lider.cl/ip/menaje-cocina/botella-hydracy-1000-ml-marcador-de-tiempo-con-infusor-de-frutas/00489708284022",
    "dato_precio": "real",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4664,6 +4702,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -4744,9 +4787,23 @@
     "dato": "estimado"
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real; Alibaba/Chilat con mínimo de unidades",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 9481,
+    "margen_pct": null,
+    "costo_max_clp": 0,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 9990,
+    "margen_alcanzable": null,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -4911,7 +4968,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4938,6 +4995,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -5000,9 +5062,23 @@
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real; producto pesado 2,7 kg, flete puede quitar el margen",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 3970,
+    "margen_pct": null,
+    "costo_max_clp": 0,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 4490,
+    "margen_alcanzable": null,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -5163,7 +5239,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5190,6 +5266,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -5258,9 +5339,23 @@
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    },
    "costo_puesto": {
+    "clp": 9123,
     "dato": "estimado",
-    "nota": "parcial: Alibaba USD 5 por caja (mín. 16 cajas) = $4.725 + IVA $898 + despacho $3.500 = $9.123 sin flete ni comisión; el más prometedor",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 14944,
+    "margen_pct": 30.5,
+    "costo_max_clp": 4551,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 14990,
+    "margen_alcanzable": false,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -5348,7 +5443,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5375,6 +5470,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -5437,9 +5537,23 @@
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real; poco espacio vs retail $6.990-14.990",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 6990,
+    "margen_pct": null,
+    "costo_max_clp": 0,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 6990,
+    "margen_alcanzable": null,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -5527,7 +5641,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5554,6 +5668,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto sin precio real de proveedor; se queda en finanzas hasta tener costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -5622,9 +5741,23 @@
     "nota": "Ningún proveedor publica precio mayorista ni hay lectura Dropi/Ali; precios CLP son retail de competidores."
    },
    "costo_puesto": {
+    "clp": null,
     "dato": "estimado",
-    "nota": "sin precio real; mismo modelo ya en ML a $10.490 contra nuestro $17.990",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
+   },
+   "margen": {
+    "precio_ref_clp": 11799,
+    "margen_pct": null,
+    "costo_max_clp": 1696,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 11990,
+    "margen_alcanzable": true,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -6191,7 +6324,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6228,6 +6361,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto y margen calculados (-37.0%); falta Fijador de precios (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -6296,18 +6434,23 @@
     "fecha": "2026-11-28"
    },
    "costo_puesto": {
-    "minimo": 30139,
-    "tipico": 36129,
-    "maximo": 43219,
+    "clp": 36129,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
    },
    "margen": {
-    "precio_mercado_clp": 28120,
+    "precio_ref_clp": 28120,
     "margen_pct": -37.0,
-    "nota": "Pierde plata antes de anuncios",
+    "costo_max_clp": 0,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": null,
+    "margen_alcanzable": false,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -6323,7 +6466,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6345,6 +6488,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificador: dudoso; cotizador: falta_cotizar"
     }
    ],
    "legal": {
@@ -6414,7 +6562,13 @@
      "precio": "sin listado; flete pesado puede comerse el margen",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-11-29",
+    "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   }
   },
   {
    "id": "P-082",
@@ -6474,7 +6628,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6511,6 +6665,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto y margen calculados (7.5%); falta Fijador de precios (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -6597,18 +6756,23 @@
     "fecha": "2026-11-28"
    },
    "costo_puesto": {
-    "minimo": 32016,
-    "tipico": 37468,
-    "maximo": 129918,
+    "clp": 33179,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
    },
    "margen": {
-    "precio_mercado_clp": 44609,
-    "margen_pct": 7.5,
-    "nota": "Solo con costo mínimo ~$32.000 y precio ~$44.600 da 19,7%; sin holgura frente a CPA",
+    "precio_ref_clp": 44609,
+    "margen_pct": 17.1,
+    "costo_max_clp": 7639,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": 44609,
+    "margen_alcanzable": false,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -6624,7 +6788,7 @@
    "evidencia": "Estimado; funciona a pilas (revisar Legal) | ML (real, 28-nov): se vende a $18915",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6666,6 +6830,11 @@
      "fecha": "2026-11-28",
      "etapa": "finanzas",
      "nota": "Costo puesto y margen calculados (-139.0%); falta Fijador de precios (próximo turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
     }
    ],
    "legal": {
@@ -6740,18 +6909,23 @@
     "fecha": "2026-11-28"
    },
    "costo_puesto": {
-    "minimo": 32149,
-    "tipico": 43599,
-    "maximo": 55049,
+    "clp": 43599,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29",
+    "nota": "Sin costo real de proveedor; ver cotizacion"
    },
    "margen": {
-    "precio_mercado_clp": 18915,
-    "margen_pct": -139.0,
-    "nota": "Mercado vende bajo nuestro costo; todo estimado",
+    "precio_ref_clp": 18915,
+    "margen_pct": -138.9,
+    "costo_max_clp": 0,
     "dato": "estimado",
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29"
+   },
+   "precio": {
+    "sugerido_clp": null,
+    "margen_alcanzable": false,
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -7211,7 +7385,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar) | ML 2026-11-28: mediana $10120 vs estimado $19990 (>1,3x), carril anuncios se mantiene.",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7243,6 +7417,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificador: dudoso (CJ no confiable); cotizador: falta_cotizar"
     }
    ],
    "legal": {
@@ -7307,7 +7486,13 @@
      "precio": "descartado para Navidad (no llega)",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-11-29",
+    "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   }
   },
   {
    "id": "P-094",
@@ -7321,7 +7506,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7348,6 +7533,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificador: dudoso (CJ no confiable); cotizador: falta_cotizar"
     }
    ],
    "legal": {
@@ -7412,7 +7602,13 @@
      "precio": "descartado para Navidad",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-11-29",
+    "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   }
   },
   {
    "id": "P-095",
@@ -7731,7 +7927,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Gadget viral citado por Katie Couric; sin precio en Chile",
    "url": "https://katiecouric.com/?p=96911",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7758,6 +7954,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificador: dudoso; cotizador: falta_cotizar"
     }
    ],
    "legal": {
@@ -7815,7 +8016,13 @@
      "precio": "sin listado",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-11-29",
+    "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   }
   },
   {
    "id": "P-101",
@@ -7829,7 +8036,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Citado por Today.com como viral en TikTok; puede estar bajo $15.000",
    "url": "https://www.today.com/shop/tiktok-products-t188025?cid=sm_npd_td_tw_ma",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7856,6 +8063,11 @@
      "fecha": "2026-11-28",
      "etapa": "proveedores",
      "nota": "Buscador: sin precio mayorista real; faltan verificar, cotizar y negociar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Verificador: dudoso; cotizador: falta_cotizar"
     }
    ],
    "legal": {
@@ -7913,7 +8125,13 @@
      "precio": "dudoso",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-11-29",
+    "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   }
   },
   {
    "id": "P-102",
