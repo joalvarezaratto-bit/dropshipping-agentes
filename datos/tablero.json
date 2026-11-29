@@ -8215,7 +8215,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8227,6 +8227,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Rotulado textil en español."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Guerra de precios: se vende típico a $9.990 y estimábamos $17.990"
     }
    ],
    "legal": {
@@ -8236,6 +8241,34 @@
     },
     "marcas": {
      "veredicto": "en_riesgo"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "estimado: sin Trends; verano/viajes; tarde para China",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 3,
+     "video": 6,
+     "carril_recomendado": "mercadolibre",
+     "retail_chile": "Líder $49.990, Falabella $7.990-30.990 (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 7990,
+     "precio_tipico_clp": 9990,
+     "nota": "Bagsmart $34.990 Paris; neceseres simples $7.990-9.990 Falabella (real)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio",
+     "quejas": "cierre/costuras (estimado)",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "Poliéster 600D/oxford impermeable, cierres doble costura; muestra con 1 kg 24 h"
     }
    }
   },
@@ -8478,7 +8511,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8490,6 +8523,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Certificado alimenticio."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Guerra de precios: se vende típico a $8.000 y estimábamos $15.990"
     }
    ],
    "legal": {
@@ -8499,6 +8537,34 @@
     },
     "marcas": {
      "veredicto": "pasa"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "nota": "estimado: sin datos Chile",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 7,
+     "carril_recomendado": "ambos",
+     "retail_chile": "Falabella set de 3 a $22.000 (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 2500,
+     "precio_tipico_clp": 8000,
+     "nota": "Paris set de 6 tapas $7.490 (real)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio",
+     "quejas": "ajuste por talla; no horno",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "Silicona grado alimenticio (FDA/LFGB), certificado de laboratorio"
     }
    }
   },
@@ -8527,6 +8593,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: No decir 'aprobado TSA'."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Analistas 2026-11-29 guardados"
     }
    ],
    "legal": {
@@ -8536,6 +8607,34 @@
     },
     "marcas": {
      "veredicto": "en_riesgo"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "estimado: viajes verano/invierno",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 2,
+     "video": 3,
+     "carril_recomendado": "mercadolibre",
+     "retail_chile": "Falabella pack x2 $11.414-13.490 (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 8990,
+     "precio_tipico_clp": 13490,
+     "nota": "Falabella/Easy $8.990-13.490 (real)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio-alto",
+     "quejas": "TSA falso, seguridad baja",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "Zinc/latón, cable acero; confirmar licencia TSA"
     }
    }
   },
@@ -8564,6 +8663,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Normativa juguetes/imanes, edad 8+."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Analistas 2026-11-29 guardados"
     }
    ],
    "legal": {
@@ -8573,6 +8677,34 @@
     },
     "marcas": {
      "veredicto": "pasa"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "nota": "estimado: sin datos",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 7,
+     "carril_recomendado": "ambos",
+     "retail_chile": "Líder $43.990 diana magnética 12 dardos; Easy $4.990 no magnético (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": null,
+     "precio_tipico_clp": null,
+     "nota": "Sin precio mínimo confirmado",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio",
+     "quejas": "imanes débiles/seguridad niños",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "Imanes encapsulados, ensayo EN 71 / ISO 8124, edad 8+"
     }
    }
   },
@@ -8589,7 +8721,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8601,6 +8733,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Sin diseños con licencia."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Guerra de precios: se vende típico a $14.990 y estimábamos $24.990"
     }
    ],
    "legal": {
@@ -8610,6 +8747,34 @@
     },
     "marcas": {
      "veredicto": "en_riesgo"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "estimado estable; Navidad tarde para China",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 3,
+     "video": 3,
+     "carril_recomendado": "mercadolibre",
+     "retail_chile": "Puzzles cartón $5.990-14.990 Falabella/Paris (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 5990,
+     "precio_tipico_clp": 14990,
+     "nota": "Cartón 1000 pzs; madera Ravensburger 500 pzs $99.990 Líder (real)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "bajo",
+     "quejas": "piezas faltantes",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "Madera contrachapada 2-3 mm, corte láser limpio"
     }
    }
   },
@@ -8671,7 +8836,7 @@
    "precio_estimado_clp": 17990,
    "carril": "anuncios",
    "fuente": "marketplaces_globales",
-   "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
+   "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno. | Precio típico en Chile $7.990 vs estimado $17.990",
    "url": "",
    "dato_precio": "estimado",
    "estado": "filtrado",
@@ -8686,6 +8851,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Juguete: normativa y política de armas en anuncios."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Analistas 2026-11-29 guardados"
     }
    ],
    "legal": {
@@ -8695,6 +8865,34 @@
     },
     "marcas": {
      "veredicto": "en_riesgo"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "nota": "estimado: verano, plazo China pasó",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 3,
+     "video": 8,
+     "carril_recomendado": "anuncios",
+     "retail_chile": "Mochilas lanza agua $4.990-28.000 Falabella (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 4990,
+     "precio_tipico_clp": 7990,
+     "nota": "Falabella típico $6.990-7.990 (real)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "alto",
+     "quejas": "fugas, alcance",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "ABS/PP grueso, sellos silicona; ensayo EN 71"
     }
    }
   },
@@ -8754,6 +8952,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Analistas 2026-11-29 guardados"
     }
    ],
    "legal": {
@@ -8763,6 +8966,34 @@
     },
     "marcas": {
      "veredicto": "pasa"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "nota": "estimado: picos en eventos (The Clinic jul-2026)",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 5,
+     "video": 4,
+     "carril_recomendado": "mercadolibre",
+     "retail_chile": "Falabella $19.980-33.990, Sodimac $24.990, ML $22.990-29.993 (real)",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 17590,
+     "precio_tipico_clp": 21990,
+     "nota": "Rango $17.590-33.990 (real, links)",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio",
+     "quejas": "carga solar lenta, capacidad inflada (real: reseñas Philips)",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "ABS, celda litio real 2000+ mAh, UN 38.3, etiqueta español"
     }
    }
   },
@@ -8822,6 +9053,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Analistas 2026-11-29 guardados"
     }
    ],
    "legal": {
@@ -8831,6 +9067,34 @@
     },
     "marcas": {
      "veredicto": "pasa"
+    }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "nota": "estimado: picos en cortes de agua (The Clinic jul-2026)",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 5,
+     "video": 3,
+     "carril_recomendado": "mercadolibre",
+     "retail_chile": "Paris 18 L $19.990 (real); bidón rígido 20 L $9.990-11.990",
+     "meta_ad_library": "sin dato (no se puede leer por búsqueda web)"
+    },
+    "marketplaces": {
+     "precio_min_clp": 9990,
+     "precio_tipico_clp": 19990,
+     "nota": "Paris plegable 18 L $19.990; 22 L sin precio visible",
+     "ml": "sin lectura (403); falta /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": "medio-alto",
+     "quejas": "grifo gotea, olor a plástico (estimado)",
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "resumen": "LDPE/PE alimenticio, grifo PP con empaque; certificado contacto alimentos"
     }
    }
   },
