@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
@@ -3294,6 +3294,1465 @@
       ],
       "dato": "real",
       "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+    },
+    "P-096": {
+      "fecha": "2026-11-29",
+      "busqueda": "almohada-de-rodillas",
+      "url": "https://listado.mercadolibre.cl/almohada-de-rodillas",
+      "resultados": "702 resultados",
+      "precio_min_clp": 3390,
+      "precio_mediana_clp": 5183,
+      "precio_mediana_con_ventas_clp": 4999,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 2,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada fuerte: 7 de 10 con +100 o +1000 vendidos, la mayoría a $3.390–6.305 (mediana con ventas $4.999) y 8 de 10 llegan mañana. Nuestro $19.990 queda 4 veces sobre lo que se vende: el mercado es de stock local barato y precio bajo.",
+      "top10": [
+        {
+          "titulo": "Almohadas Terapeuticas Almohada Para Piernas Cojin Memo",
+          "precio_clp": 3390,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Para Rodillas Ortopédica Entrepiernas Viscoelá",
+          "precio_clp": 8274,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Ergonómica Apoyo Piernas Rodillas Ortopédico M",
+          "precio_clp": 4602,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Ergonómica Piernas Espuma Viscoelástica Antial",
+          "precio_clp": 4999,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cojín Ortopédico Para Rodillas Y Entrepierna",
+          "precio_clp": 10345,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Ortopédica Ofertabkn Blanco Espuma Memoria Pie",
+          "precio_clp": 4488,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Ortopédica viscoelástica para Rodillas y Piern",
+          "precio_clp": 6305,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cojin Almohada Ortopedica Piernas Rodillas Viscoelastic",
+          "precio_clp": 7990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Almohada Ergonómica Apoyo Piernas Rodillas Ortopédico M",
+          "precio_clp": 4990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Almohada Apoyo Piernas Memory Rodillas Dormir Cama Espa",
+          "precio_clp": 5183,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-100": {
+      "fecha": "2026-11-29",
+      "busqueda": "cortador-tomates-cherry",
+      "url": "https://listado.mercadolibre.cl/cortador-tomates-cherry",
+      "resultados": "155 resultados",
+      "precio_min_clp": 3023,
+      "precio_mediana_clp": 8127,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 8,
+      "max_vendidos": "sin dato",
+      "lectura": "Sin demanda probada: nadie en el top 10 muestra +100 vendidos (155 resultados). Precios $3.023–13.990 (mediana $8.127), dominan los internacionales (8 de 10) y nadie llega mañana. Nuestro $15.990 está sobre todo el rango.",
+      "top10": [
+        {
+          "titulo": "Cortador De Uvas Y Tomates Cherry",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortador Manual Para Uvas Y Tomates Cherry Verde Claro",
+          "precio_clp": 3023,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Utensilio Cortador Frutas Pequeñas Uvas Tomates Cherry",
+          "precio_clp": 7942,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortador Uvas Tomates Cherry Doble Barril Niños",
+          "precio_clp": 38692,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortador Rebanador De Uvas Y Tomates Cherry Con Vaso",
+          "precio_clp": 6548,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "3 Piezas Cortador De Frutas Para Tomates Cherry Y Uvas",
+          "precio_clp": 8587,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "2 Pcs Cortadora De Uvas Y Tomates Cherry De Mano, Corta",
+          "precio_clp": 8127,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": ". Cortadora Manual De Tomates Cherry Y Uva Roja /",
+          "precio_clp": 6903,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Pz Cortador De Uvas, Tomates Cherry Fresas,verduras Kk",
+          "precio_clp": 8608,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Q Cortador De Uvas Y Tomates Cherry Acero Inoxidable A",
+          "precio_clp": 7437,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-101": {
+      "fecha": "2026-11-29",
+      "busqueda": "gel-limpiador-auto",
+      "url": "https://listado.mercadolibre.cl/gel-limpiador-auto",
+      "resultados": "313 resultados",
+      "precio_min_clp": 2479,
+      "precio_mediana_clp": 16527,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 7,
+      "max_vendidos": "+50 vendidos",
+      "lectura": "Sin demanda probada en gel para auto: el máximo es +50 vendidos (gel multiuso internacional a $2.479). Rango $2.479–30.617, 7 de 10 internacionales; los nacionales van a $9.990–11.990. Nuestro $15.990 está sobre los locales.",
+      "top10": [
+        {
+          "titulo": "Limpiador De Salida De Aire En Vehículos Y Teclados",
+          "precio_clp": 3990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Multiuso Para Auto, Teclado Y Electrónica",
+          "precio_clp": 2479,
+          "vendidos": "+50",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Seametal 160 G Auto Polvo Rejillas Teclad",
+          "precio_clp": 11990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Interior Auto 70 G Quita Polvo Rejillas",
+          "precio_clp": 9990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Para Auto Moly Magnolia 6.4 Oz (189 Ml)",
+          "precio_clp": 30617,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Para Auto Ticarve - Paquete De 2 (160g) A",
+          "precio_clp": 24414,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Para Auto Colorcoral 5.6 Onzas 166 Milili",
+          "precio_clp": 21548,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Limpiar El Teclado Del Coche Con Eliminador De Suciedad",
+          "precio_clp": 4079,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Gel Limpiador Pulidiki Auto Universal Reutilizable Lava",
+          "precio_clp": 22677,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Ticarve Gel Limpiador De Interiores De Auto Y Teclados",
+          "precio_clp": 16527,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-111": {
+      "fecha": "2026-11-29",
+      "busqueda": "tablero-dardos-magnetico",
+      "url": "https://listado.mercadolibre.cl/tablero-dardos-magnetico",
+      "resultados": "115 resultados",
+      "precio_min_clp": 8990,
+      "precio_mediana_clp": 13990,
+      "precio_mediana_con_ventas_clp": 13990,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 1,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: 2 con +100 vendidos ($9.310 y $13.990, mediana con ventas $13.990), 8 de 10 llegan mañana y 2 son oficiales/líder. Rango $8.990–13.995. Nuestro $19.990 queda ~$6.000 sobre lo que se vende con stock local.",
+      "top10": [
+        {
+          "titulo": "Tablero de Dardos Magnético Reversible con 6 Dardos, pa",
+          "precio_clp": 13990,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Tablero De Dardos Magnético Doble Cara 49 Cm Con 6 Dard",
+          "precio_clp": 10990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara 49cm 6 Dardos",
+          "precio_clp": 8990,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara Adulto Niños 6 Dard",
+          "precio_clp": 9310,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero De Dardos Magnético Doble Cara Tiro Al Blanco R",
+          "precio_clp": 13290,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara Adulto Niños",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Pizarra Magnética Gse De 45 X 38 Cm Con 6 Dardos Seguro",
+          "precio_clp": 47594,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara Adulto Niños 6 Dard",
+          "precio_clp": 8990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara Adulto Niños",
+          "precio_clp": 13995,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tablero Dardos Magnético Doble Cara Adulto Niños",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-107": {
+      "fecha": "2026-11-29",
+      "busqueda": "escurridor-enrollable-fregadero",
+      "url": "https://listado.mercadolibre.cl/escurridor-enrollable-fregadero",
+      "resultados": "177 resultados",
+      "precio_min_clp": 6500,
+      "precio_mediana_clp": 6500,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 2,
+      "max_vendidos": "sin dato",
+      "lectura": "El escurridor enrollable se vende igual en muchas publicaciones a $6.500–7.650 sin ventas visibles; solo los Ohuhu internacionales van a $40.000–54.791. No hay demanda probada para el enrollable; en silicona plegable lo que vende (+1000) son secaplatos y coladores a $1.950–4.830. Nuestro $18.990 queda muy arriba.",
+      "top10": [
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6800,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 7650,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Triangular Fregadero Co",
+          "precio_clp": 6500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurridor De Platos Enrollable Ohuhu Para Fregadero, C",
+          "precio_clp": 54791,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Escurreplatos Enrollable Ohuhu Para Sobre El Lavaplatos",
+          "precio_clp": 40125,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "dato": "real",
+      "nota": "Primera búsqueda 'escurridor-plegable-silicona' (322 res.) mezcló coladores; ahí lo más vendido fue un secaplatos de silicona plegable a $4.830 (+1000) y un colador plegable a $1.950 (+1000)."
+    },
+    "P-115": {
+      "fecha": "2026-11-29",
+      "busqueda": "mochila-de-emergencia",
+      "url": "https://listado.mercadolibre.cl/mochila-de-emergencia",
+      "resultados": "217 resultados",
+      "precio_min_clp": 29990,
+      "precio_mediana_clp": 40022,
+      "precio_mediana_con_ventas_clp": 33699,
+      "top10_llega_manana": 7,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 0,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: 3 mochilas con +100 vendidos a $29.990–37.270 (mediana con ventas $33.699), 7 de 10 llegan mañana, cero internacionales. Las equipadas familiares van hasta $57.594–60.309. Nuestro $39.990 sin comida ni agua queda algo sobre lo que más se vende.",
+      "top10": [
+        {
+          "titulo": "Mochila Emergencia Equipada Kit Sos Sismo Terremoto",
+          "precio_clp": 33699,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Emergencia Equipada Familiar Kit Sos Terremoto",
+          "precio_clp": 57594,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Emergencias , Desastres Naturales, 64 Articulos",
+          "precio_clp": 53990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Sos Kit Emergencia Familiar Terremoto Sismo Ese",
+          "precio_clp": 37270,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Sos Equipada Kit Emergencia Bolso Sismo Terremo",
+          "precio_clp": 34899,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Emergecia Equipada 72 Horas Sismo Terremoto Bot",
+          "precio_clp": 60309,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Emergencia Terremoto Botiquin Equipada Sos Sism",
+          "precio_clp": 40022,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila De Emergencia Y Rescate Médico 45l",
+          "precio_clp": 129987,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Sos Sismokit Elite Emergencias Apagón Y Terremo",
+          "precio_clp": 29990,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mochila Táctica De Asalto Militar Multiusos Emergencia",
+          "precio_clp": 33000,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-116": {
+      "fecha": "2026-11-29",
+      "busqueda": "radio-linterna-manivela-solar",
+      "url": "https://listado.mercadolibre.cl/radio-linterna-manivela-solar",
+      "resultados": "597 resultados",
+      "precio_min_clp": 12458,
+      "precio_mediana_clp": 26980,
+      "precio_mediana_con_ventas_clp": 29990,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 5,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada fuerte: radios con manivela y solar con +100, +500 y +1000 vendidos a $18.990–41.540 (mediana con ventas $29.990); 5 de 10 internacionales más baratos ($12.458–19.560). Nuestro $24.990 queda bajo la mediana con ventas, precio competitivo.",
+      "top10": [
+        {
+          "titulo": "Radio Solar Emergencia Manivela Am/fm Linterna Power Ba",
+          "precio_clp": 31288,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Linterna Led Recargable Con Radio De Manivela Solar, Do",
+          "precio_clp": 19560,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Radio Emergencia Solar Am Fm Manivela Linterna",
+          "precio_clp": 12458,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Radio Solar De Emergencia Con Manivela Meteorológica, N",
+          "precio_clp": 26980,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Linterna De Radio Recargable Con Linterna Linterna Eléc",
+          "precio_clp": 35387,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Radio Portátil de Emergencia AM/FM con Linterna LED y P",
+          "precio_clp": 29990,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Linterna Solar De Manivela Portátil De Emergencia Am Fm",
+          "precio_clp": 17615,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Radio Am/fm Portátil Con Linterna/manual De Carga Solar",
+          "precio_clp": 18990,
+          "vendidos": "+1000",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Linterna Led Práctica Portátil Con Manivela Con Radio A",
+          "precio_clp": 17636,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Radio de Emergencia Leaton AM FM Analógica Carga Solar",
+          "precio_clp": 41540,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-122": {
+      "fecha": "2026-11-29",
+      "busqueda": "malla-proteccion-gatos",
+      "url": "https://listado.mercadolibre.cl/malla-proteccion-gatos",
+      "resultados": "167 resultados",
+      "precio_min_clp": 7990,
+      "precio_mediana_clp": 18990,
+      "precio_mediana_con_ventas_clp": 14834,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 5,
+      "top10_internacional": 0,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada fuerte: mallas para gatos con +1000 (Wondercat 3x3 a $7.990) y +100 vendidos a $10.492–16.270 (mediana con ventas $14.834); 8 de 10 llegan mañana y 5 son oficiales/líder (Resistex, Wonder Cat). Nuestro $17.990 queda algo sobre el mercado dominado por marcas locales con stock.",
+      "top10": [
+        {
+          "titulo": "Malla Seguridad Gatos Wondercat 300x300 cm Balcón Terra",
+          "precio_clp": 7990,
+          "vendidos": "+1000",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Wonder Cat Malla De Seguridad Para Gatos - 6 X 3 Mts Co",
+          "precio_clp": 16270,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Malla Balcón Mascotas Nailon Transparente Resistente 6x",
+          "precio_clp": 14834,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Malla Balcón Mascotas Nailon Transparente Resistente 6x",
+          "precio_clp": 32552,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Malla Balcón Mascotas Nailon Transparente Resistente 6x",
+          "precio_clp": 46012,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Malla Balcón Mascotas Nailon Transparente Resistente 6x",
+          "precio_clp": 59121,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Malla Seguridad Gatos Balcón Terraza 6x3 M",
+          "precio_clp": 18990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Malla Balcón Mascotas Nailon Transparente Resistente 6x",
+          "precio_clp": 10492,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Malla De Seguridad Para Gatos Ventana Wonder Cat Xl 8x3",
+          "precio_clp": 20180,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "8x3 Mts Malla Para Gatos Balcón Transparente Nylon Con",
+          "precio_clp": 14004,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real",
+      "nota": "En anuncios: Resistex 2x10 m a $12.990 y 2,1x5,1 m a $5.790, ambos +1000 vendidos, llegan mañana."
+    },
+    "P-118": {
+      "fecha": "2026-11-29",
+      "busqueda": "bidon-plegable-con-llave",
+      "url": "https://listado.mercadolibre.cl/bidon-plegable-con-llave",
+      "resultados": "639 resultados",
+      "precio_min_clp": 3990,
+      "precio_mediana_clp": 12990,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 0,
+      "max_vendidos": "sin dato",
+      "lectura": "El bidón plegable con llave de 18-22 L casi no aparece: lo que hay son bidones plegables chicos (3,5–8 L) a $11.990–13.990 sin ventas visibles y una bolsa de 20 L a $8.980. Lo que sí vende (+100/+500) son bidones rígidos de camping 12-20 L a $17.499–24.900. Sin demanda probada para el plegable; nuestro $24.990 compite con los rígidos.",
+      "top10": [
+        {
+          "titulo": "Botella Plegable Bidon Portátil Emergencia Lavamanos Ll",
+          "precio_clp": 8540,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidon Quail 8 Lt Plegable",
+          "precio_clp": 3990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Celeste",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Amarillo 5,5 L",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Rosado 3,5 L",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Fucsia",
+          "precio_clp": 11990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Verde",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Amarillo 5,5 L",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Fucsia",
+          "precio_clp": 11990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bidón Plegable Con Llave Verde",
+          "precio_clp": 13990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real",
+      "nota": "Primera búsqueda 'bidon-plegable-agua' (189 res.) mezcló botellas plegables; bolsa plegable 20 L a $8.980 sin ventas. En anuncios, bidones rígidos de camping 12-20 L a $17.499–24.900 con +100/+500 vendidos."
+    },
+    "P-119": {
+      "fecha": "2026-11-29",
+      "busqueda": "cortina-termica-magnetica-puerta",
+      "url": "https://listado.mercadolibre.cl/cortina-termica-magnetica-puerta",
+      "resultados": "194 resultados",
+      "precio_min_clp": 14510,
+      "precio_mediana_clp": 66360,
+      "precio_mediana_con_ventas_clp": 15830,
+      "top10_llega_manana": 3,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 3,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: 2 cortinas térmicas magnéticas con +100 vendidos a $14.510–15.830 de tiendas oficiales que llegan mañana, y una a $17.190 (+50). Las importadas van a $61.000–141.000 sin ventas. Nuestro $19.990 queda ~$4.000 sobre la que vende.",
+      "top10": [
+        {
+          "titulo": "Cortina De Puerta Con Aislamiento Térmico Magnético De",
+          "precio_clp": 15830,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Cortina De Puerta Con Aislamiento Térmico Magnético De",
+          "precio_clp": 14510,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Cortina Térmica Magnética Para Puerta Anti Frío Interio",
+          "precio_clp": 17190,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina Térmica Magnética Para Puerta Hasta 72x80 Alyse",
+          "precio_clp": 140999,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina Térmica Magnética Para Puerta 36x82 Pulgadas Pi",
+          "precio_clp": 109999,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina De Puerta Térmica Magnética Hador 91x203cm Negr",
+          "precio_clp": 66360,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina De Puerta Hador, 81 Cm X 64 Cm, Magnética Térmi",
+          "precio_clp": 62301,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina Magnética Térmica Aislante Para Puerta 91x203 C",
+          "precio_clp": 61276,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina Térmica Magnética Transparente Para Puertas Has",
+          "precio_clp": 124401,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Cortina Térmica Magnética Para Puerta 38x83 Pulgadas Tu",
+          "precio_clp": 124999,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-133": {
+      "fecha": "2026-11-29",
+      "busqueda": "kit-punch-needle",
+      "url": "https://listado.mercadolibre.cl/kit-punch-needle",
+      "resultados": "859 resultados",
+      "precio_min_clp": 7207,
+      "precio_mediana_clp": 11359,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 9,
+      "max_vendidos": "+25 vendidos",
+      "lectura": "Sin demanda probada en kits punch needle: el máximo es +25 vendidos (set Knit Pro a $36.990); 9 de 10 son internacionales a $7.207–17.604 (mediana $11.359) y nadie llega mañana. Lo que vende con +100 es un set de agujas sueltas a $6.990. Nuestro $17.990 está en la parte alta.",
+      "top10": [
+        {
+          "titulo": "Kits De Bordado De 4 Hilos Doblados Con Aguja Perforada",
+          "precio_clp": 9644,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Set Punch Needle The Earthy Aguja Mágica Knit Pro",
+          "precio_clp": 36990,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Kit De Bordado Punch Needle Diy Con Colibrí",
+          "precio_clp": 35397,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Kit De Hilo Para Perforar Tulipanes Y Girasoles",
+          "precio_clp": 7207,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Kits De Bordado Con Aguja Perforada Multiusos, Exquisit",
+          "precio_clp": 9309,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Kit De Bordado Para Principiantes Con Aguja Y Fieltro -",
+          "precio_clp": 11359,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Kits De Inicio De Bordado Con Aguja Perforadora For &tu",
+          "precio_clp": 10554,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Kit De Agujas For Perforar For Principiantes Db Diy",
+          "precio_clp": 7531,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Hilo Para Principiantes, Bordado Con Aguja Perforada, P",
+          "precio_clp": 17604,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "14pcs Kit Bordado Punch Needle Madera Ajustable",
+          "precio_clp": 12552,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "dato": "real",
+      "nota": "En anuncios: set de 3 agujas mágicas a $6.990 con +100 vendidos (llega mañana)."
+    },
+    "P-134": {
+      "fecha": "2026-11-29",
+      "busqueda": "lanzador-pelotas-perro",
+      "url": "https://listado.mercadolibre.cl/lanzador-pelotas-perro",
+      "resultados": "694 resultados",
+      "precio_min_clp": 2390,
+      "precio_mediana_clp": 12990,
+      "precio_mediana_con_ventas_clp": 109000,
+      "top10_llega_manana": 6,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 1,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Para el lanzador manual no hay demanda probada: Chuckit a $5.810 (+25) y lanzadores plegables a $2.390–6.490 sin ventas. Lo que vende con +100 son lanzadores automáticos a $76.980–109.000. Nuestro $16.990 queda muy sobre los manuales que se ofrecen.",
+      "top10": [
+        {
+          "titulo": "Lanzador Automático De Pelotas Máquina Entrenamiento Pe",
+          "precio_clp": 96990,
+          "vendidos": "+25",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Pistola Lanzadora Pelotas Juguete Mascotas All For Paws",
+          "precio_clp": 12990,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Afp Lanza Lanzador De Pelotas Interactives Juguete Masc",
+          "precio_clp": 93955,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Lanzador Plegable Pelotas Juguetes Perros All For Paws",
+          "precio_clp": 6490,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Lanzador Automático De Pelotas Juego Interactivo Para P",
+          "precio_clp": 109000,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Lanzador De Pelotas Para El Adiestramiento De Mascotas",
+          "precio_clp": 2390,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Pelotas De Tenis 2 Pulgadas Para Lanzador Perros",
+          "precio_clp": 6757,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Chuckit Lanzador De Pelotas Para Perros Sport S",
+          "precio_clp": 5810,
+          "vendidos": "+25",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Juguete Juego Para Perros Lanzador De Pelotas De Tenis",
+          "precio_clp": 10090,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Lanzador De Pelotas Automatico All For Paws Juguete Int",
+          "precio_clp": 76980,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-136": {
+      "fecha": "2026-11-29",
+      "busqueda": "inflador-portatil-recargable",
+      "url": "https://listado.mercadolibre.cl/inflador-portatil-recargable",
+      "resultados": "585 resultados",
+      "precio_min_clp": 4654,
+      "precio_mediana_clp": 24990,
+      "precio_mediana_con_ventas_clp": 25850,
+      "top10_llega_manana": 6,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 3,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada fuerte: compresores/infladores portátiles con +1000 vendidos (Grand Prix oficial $19.980–26.990) y +100 (Amerza $25.850); mediana con ventas $25.850. Hay mini infladores USB-C a $12.990 sin ventas y 3 internacionales. Nuestro $29.990 queda ~$4.000 sobre lo que se vende.",
+      "top10": [
+        {
+          "titulo": "Compresor De Aire Portatil Grand Prix Inflador Neumatic",
+          "precio_clp": 19980,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Compresor De Aire Portátil Amerza 150 PSI Recargable Co",
+          "precio_clp": 25850,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Inflador Eléctrico Recargable Usb-c | Potente, Portátil",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Compresor Mini Portátil Recargable",
+          "precio_clp": 24870,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Compresor De Aire Portatil Grand Prix Inflador De Neuma",
+          "precio_clp": 26990,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Compresor Aire Portátil Eléctrico Multifunción Gav 150",
+          "precio_clp": 24990,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Bomba De Aire Recargable Inalámbrica Para Camping",
+          "precio_clp": 13043,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Compresor De Aire Inflador Portatil Recargables 70w",
+          "precio_clp": 38813,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Inflador Usb Recargable Con Bomba De Aire Eléctrica Par",
+          "precio_clp": 4654,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Selladora Al Vacío Portátil Recargable Inflador",
+          "precio_clp": 31475,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-139": {
+      "fecha": "2026-11-29",
+      "busqueda": "tabla-de-quesos-con-cuchillos",
+      "url": "https://listado.mercadolibre.cl/tabla-de-quesos-con-cuchillos",
+      "resultados": "400 resultados",
+      "precio_min_clp": 3900,
+      "precio_mediana_clp": 11286,
+      "precio_mediana_con_ventas_clp": 5900,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 4,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda limitada: solo un set tabla de bambú + cuchillos con +100 vendidos a $5.900; el resto $3.900–19.380 sin ventas, 4 de 10 internacionales y nadie llega mañana. No vi tablas con cajón deslizable en el top 10. Nuestro $24.990 queda muy arriba de lo que vende.",
+      "top10": [
+        {
+          "titulo": "Tabla De Quesos De Bambú Ovalada Con Cuchillos 33x22 Cm",
+          "precio_clp": 15990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Set Tabla Para Quesos Con Cuchillos Y Tenedor",
+          "precio_clp": 10041,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla Redonda Para Quesos Con Cuchillos Y Tenedores A S",
+          "precio_clp": 15711,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Queso De Bambú Con Cuchillo",
+          "precio_clp": 5058,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Set De Cubiertos Para Queso Aperitivo Cuchillo Tenedor",
+          "precio_clp": 29257,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Set Cuchillos Queso Y Tabla Bambú 23x33cm",
+          "precio_clp": 5900,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Set 3 Cuchillos Y Tabla Para Queso Con Mango De Madera",
+          "precio_clp": 6440,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla Quesos Redonda Con 4 Cuchillos Ocultos Steel Colo",
+          "precio_clp": 11286,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Bambú 19x33 Cm Con Cuchillos Para Queso",
+          "precio_clp": 3900,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla para Quesos Bluelander de Madera con 4 Cuchillos",
+          "precio_clp": 19380,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-140": {
+      "fecha": "2026-11-29",
+      "busqueda": "set-vino-decantador",
+      "url": "https://listado.mercadolibre.cl/set-vino-decantador",
+      "resultados": "411 resultados",
+      "precio_min_clp": 2796,
+      "precio_mediana_clp": 16990,
+      "precio_mediana_con_ventas_clp": 7941,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 3,
+      "top10_internacional": 0,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Demanda probada en piezas sueltas: boquilla aireadora a $2.796 (+500) y decantador Rouge a $7.941 (+100); los sets decantador + sacacorchos van a $18.328–23.990 con +25/+50. Tres oficiales en el top 10, sin internacionales ni 'llega mañana'. Nuestro $27.990 queda sobre los sets que se ofrecen.",
+      "top10": [
+        {
+          "titulo": "Boquilla Aireador Decantador Para Botella Vino Casa Liv",
+          "precio_clp": 2796,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Decantador Aireador Vino Rouge 1500ml",
+          "precio_clp": 7941,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Decantador Aireador Vino Chateau 1650ml",
+          "precio_clp": 14990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Set Decantador De Vino + Saca Corcho + Globo Feliz Día",
+          "precio_clp": 18328,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Set De Decantador Vino Giratorio 360° +2 Copas Para Reg",
+          "precio_clp": 23990,
+          "vendidos": "+50",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Decantador Aireador Vino Rouge 1500ml",
+          "precio_clp": 19890,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Decantador Aireador De Vino Tinto Cristal Chateau 1650",
+          "precio_clp": 16990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": true
+        },
+        {
+          "titulo": "Set Decantador De Vino Oxigenador 1.5 Litros Hogar",
+          "precio_clp": 12600,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Set Regalo Whisky Decantador De Globo Y 2 Vasos",
+          "precio_clp": 35500,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Decantador Glasso 1,75 Litros Cristal",
+          "precio_clp": 6780,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "dato": "real"
     }
   }
 }
