@@ -217,6 +217,51 @@
    "mensaje": "Hello, I sell in Chile and want your reusable car cleaning gel. Please send MOQ and price for 500/1,000/3,000 pcs, unit weight, shipping to Santiago, neutral packaging, MSDS and sample cost. Target USD 0.60/unit at 1,000 pcs.",
    "fecha": "2026-11-29",
    "estado": "por enviar"
+  },
+  {
+   "id": "P-116",
+   "proveedor": "MEDING (Alibaba)",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización",
+   "mensaje": "Pedir muestra 1-3 u, precios a 100/300/500 u, flete y días a Chile, UN 38.3 y MSDS, caja individual con etiqueta en español. Objetivo ≤US$9 sin flete.",
+   "nota": "Borrador resumido del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-118",
+   "proveedor": "wincar (Alibaba)",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización",
+   "mensaje": "Precio 18 y 22 L con grifo a 50-500 u, mínimo, muestra, flete, certificado alimenticio. Objetivo ≤US$3 sin flete.",
+   "nota": "Borrador resumido del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-111",
+   "proveedor": "CJ Dropshipping",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización",
+   "mensaje": "Precio y precio puesto en Chile, informe EN 71 e info de imanes, muestra. Objetivo ≤$8.000 CLP puesto.",
+   "nota": "Borrador resumido del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-096",
+   "proveedor": "Vendedor local o CJ",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización",
+   "mensaje": "Precio por mayor 10/50/100, stock Chile, envío directo, densidad de espuma. Objetivo ~$5.500 CLP.",
+   "nota": "Borrador resumido del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-107",
+   "proveedor": "Vendedor local o CJ",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización",
+   "mensaje": "Precio por mayor, certificado alimenticio, acero 304. Objetivo ~$5.000 CLP.",
+   "nota": "Borrador resumido del Negociador; nada fue enviado."
   }
  ],
  "ordenes_muestra": [],
@@ -239,7 +284,12 @@
   "P-063 Dispensador de arroz y cereales 10 kg: buscar 'dispensador', 'arroz', 'cereal'",
   "P-066 Estante extensible bajo lavaplatos: buscar 'organizador lavaplatos', 'estante extensible'",
   "P-068 Brazo flexible celular/tablet: buscar 'soporte celular', 'brazo flexible'",
-  "P-070 Tabla de cortar acero y trigo: buscar 'tabla de cortar', 'acero inoxidable'"
+  "P-070 Tabla de cortar acero y trigo: buscar 'tabla de cortar', 'acero inoxidable'",
+  "P-096 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+  "P-107 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+  "P-111 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+  "P-116 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+  "P-118 (turno 2026-11-29: buscar precio mayorista en Dropi)"
  ],
  "planes_de_prueba": []
 }
