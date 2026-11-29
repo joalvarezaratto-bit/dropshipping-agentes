@@ -7789,6 +7789,14 @@
     "dato": "estimado",
     "nota": "todo estimado (objetivo $5.500)",
     "fecha": "2026-11-29"
+   },
+   "margen": {
+    "precio_clp": 19990,
+    "margen_pct": 39.1,
+    "viabilidad": "dudosa",
+    "nota": "Falabella ~$13.990: a ese precio margen 16,6%",
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -8562,6 +8570,14 @@
     "dato": "estimado",
     "nota": "todo estimado (objetivo $5.000)",
     "fecha": "2026-11-29"
+   },
+   "margen": {
+    "precio_clp": 18990,
+    "margen_pct": 38.9,
+    "viabilidad": "no viable",
+    "nota": "Colador parecido $5.990: pérdida",
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -8894,6 +8910,14 @@
     ],
     "dato": "estimado",
     "nota": "todo estimado (techo $8.000)",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "precio_clp": 19990,
+    "margen_pct": 24.0,
+    "viabilidad": "no viable",
+    "nota": "Costo máx por venta $4.791 < CPA Meta mínimo",
+    "dato": "estimado",
     "fecha": "2026-11-29"
    }
   },
@@ -9267,6 +9291,14 @@
     "dato": "estimado",
     "nota": "MEDING real US$11,90 + flete estimado US$2,50 + IVA + comisión 13% + despacho $3.500",
     "fecha": "2026-11-29"
+   },
+   "margen": {
+    "precio_clp": 24990,
+    "margen_pct": 6.3,
+    "viabilidad": "no viable",
+    "nota": "Costo puesto casi igual al precio; ganancia ML $455",
+    "dato": "estimado",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -9441,6 +9473,14 @@
     ],
     "dato": "estimado",
     "nota": "estimado: wincar ≤US$3 + flete marítimo US$6; ~45 días",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "precio_clp": 24990,
+    "margen_pct": 35.6,
+    "viabilidad": "posible solo en ML",
+    "nota": "Paris 18 L $19.990 limita el precio; mejor en ML que Meta",
+    "dato": "estimado",
     "fecha": "2026-11-29"
    }
   },
