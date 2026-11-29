@@ -7716,6 +7716,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Analistas y Redactor: Falabella a $13.990: fijar precio ~$14.990-15.990; buscar costo real."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: proveedores encontrados, ninguno con costo mayorista publicado"
     }
    ],
    "legal": {
@@ -7732,7 +7737,30 @@
     "siguiente_estado": "proveedores",
     "motivo": "Falabella a $13.990: fijar precio ~$14.990-15.990; buscar costo real.",
     "fecha": "2026-11-29"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Almohada piernas/rodillas Falabella (importadores)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/110574865/Almohada-Para-Piernas-Y-Rodillas-Cojin-Ortopedico/110574866",
+     "precio_publicado": "PVP real $9.990-16.990",
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "Easy.cl marketplace almohada rodillas memory foam",
+     "tipo": "local",
+     "url": "https://www.easy.cl/almohada-ergonomica-para-rodillas-y-piernas-de-memory-foam-mkj7cnzdys/p",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    }
+   ]
   },
   {
    "id": "P-097",
@@ -8433,6 +8461,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Analistas y Redactor: Video alto, guerra media; pedir certificado alimenticio; precio ~$13.990-15.990."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: proveedores encontrados, ninguno con costo mayorista publicado"
     }
    ],
    "legal": {
@@ -8448,7 +8481,30 @@
     "siguiente_estado": "proveedores",
     "motivo": "Video alto, guerra media; pedir certificado alimenticio; precio ~$13.990-15.990.",
     "fecha": "2026-11-29"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Easy.cl colador plegable silicona (De Todo Hogar)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/colador-plegable-silicona-grande-mk9oqzfgl2/p",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "Paris.cl colador plegable (Utilísimo)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/colador-plegable-silicona-escurridor-redondo-cocina-frutas-verduras-MK1CXAUEEH.html",
+     "precio_publicado": "PVP real $5.990 (producto parecido)",
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    }
+   ]
   },
   {
    "id": "P-108",
@@ -8682,6 +8738,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Redactor: Hueco de precio vs retail; pedir ensayo EN 71 al proveedor"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: proveedores encontrados, ninguno con costo mayorista publicado"
     }
    ],
    "legal": {
@@ -8724,7 +8785,30 @@
    "ficha": {
     "resumen": "Hueco de precio vs retail; pedir ensayo EN 71 al proveedor",
     "fuente": "redactor-de-fichas 2026-11-29"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Paris.cl dardo imantado enrollable (vendedor externo)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/dardo-imantado-MKOV0QYHQI.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "Falabella mini dardos magnético (tecnocasachile)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/153479718/juego-mini-dardos-magnetico-tiro-al-blanco/153479719",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    }
+   ]
   },
   {
    "id": "P-112",
@@ -8989,6 +9073,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Redactor: Mejor del lote: demanda 6, precio dentro del rango real; exigir batería certificada"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: proveedores encontrados, ninguno con costo mayorista publicado"
     }
    ],
    "legal": {
@@ -9031,7 +9120,37 @@
    "ficha": {
     "resumen": "Mejor del lote: demanda 6, precio dentro del rango real; exigir batería certificada",
     "fuente": "redactor-de-fichas 2026-11-29"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Falabella radio solar dínamo (varios vendedores)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/150484912/radio-portatil-am-fm-solar-emergencia-linterna-manivela-dinamo-power-bank-sos-meteorologico/150484913",
+     "precio_publicado": "PVP real desde $19.980",
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "MercadoLibre Chile Damai",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/shorts/clips/DosJyp/damai-088",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "Zhuhai Haman Electronics (Alibaba)",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-detail/HAMAN-emergency-dynamo-portable-hand-crank_1601029010989.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "MEDING (Alibaba)",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/MEDING-emergency-dynamo-portable-hand-crank_60236109651.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    }
+   ]
   },
   {
    "id": "P-117",
@@ -9099,6 +9218,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Redactor: Pasa con precio objetivo ~$19.990 y costo con flete que deje margen"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: proveedores encontrados, ninguno con costo mayorista publicado"
     }
    ],
    "legal": {
@@ -9141,7 +9265,37 @@
    "ficha": {
     "resumen": "Pasa con precio objetivo ~$19.990 y costo con flete que deje margen",
     "fuente": "redactor-de-fichas 2026-11-29"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Paris.cl tanque 18 L plegable con grifo",
+     "tipo": "local",
+     "url": "https://www.paris.cl/dispensador-tanque-de-agua-18lit-portatil-con-tapa-y-grifo-MKLE1KI9K9.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "Paris.cl tanque 22 L",
+     "tipo": "local",
+     "url": "https://www.paris.cl/dispensador-tanque-de-agua-22lts-portatil-con-tapa-y-grifo-MKIE19HMJL.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "UMETASS (Alibaba, LDPE plegable)",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/UMETASS-10L-20L-Durable-LDPE-Large_62570556373.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    },
+    {
+     "nombre": "wincar (Alibaba, LDPE 'food approved')",
+     "tipo": "china",
+     "url": "https://wincar.m.en.alibaba.com/product/60660880951-0/Food_approved_LDPE_Material_Collapsible_Water_Container_Foldable_Water_Carrier.html",
+     "precio_publicado": null,
+     "dato": "real (link); sin costo mayorista"
+    }
+   ]
   },
   {
    "id": "P-119",
