@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:08:55Z",
+ "actualizado": "2026-11-29T23:59:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -4195,7 +4195,7 @@
    "evidencia": "Real: se vende en Paris, Falabella y Sodimac a $20.000-$60.000 (Ekol 150 cm $21.350). Precio nuestro estimado.",
    "url": "https://www.paris.cl/quitasol-de-playa-uv50-180cm-kano-rapel-reclinable-con-base-MKXS0YZ8AO.html",
    "dato_precio": "real",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4232,6 +4232,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 30: Costo real con stock en Chile; demanda orgánica +100; informe UPF50+"
     }
    ],
    "legal": {
@@ -4329,7 +4334,16 @@
     "margen_alcanzable": false,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 30,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Costo real con stock en Chile; demanda orgánica +100; informe UPF50+",
+    "revisar_en": "2026-12-05",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-05"
   },
   {
    "id": "P-056",
@@ -4456,7 +4470,7 @@
    "evidencia": "Estimado: precio chileno no confirmado; competencia genérica podría estar bajo $15.000.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4488,6 +4502,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 40: Costo real puesto ≤ $2.786 o KILL"
     }
    ],
    "legal": {
@@ -4585,7 +4604,16 @@
     "margen_alcanzable": true,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 40,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Costo real puesto ≤ $2.786 o KILL",
+    "revisar_en": "2026-12-03",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-03"
   },
   {
    "id": "P-059",
@@ -4675,7 +4703,7 @@
    "evidencia": "Real: Lider $50.990 (1 L) y $35.990 (710 ml). Precio en ML sin confirmar.",
    "url": "https://www.lider.cl/ip/menaje-cocina/botella-hydracy-1000-ml-marcador-de-tiempo-con-infusor-de-frutas/00489708284022",
    "dato_precio": "real",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -4707,6 +4735,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 15: Prueba de demanda del formato 1 L y costo real; si el precio que vende es ~$9.500, KILL"
     }
    ],
    "legal": {
@@ -4804,7 +4837,16 @@
     "margen_alcanzable": null,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 15,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Prueba de demanda del formato 1 L y costo real; si el precio que vende es ~$9.500, KILL",
+    "revisar_en": "2026-12-10",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-10"
   },
   {
    "id": "P-061",
@@ -4968,7 +5010,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5000,6 +5042,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 15: Demanda del formato 10 kg, INAPI y costo real con flete"
     }
    ],
    "legal": {
@@ -5079,7 +5126,16 @@
     "margen_alcanzable": null,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 15,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Demanda del formato 10 kg, INAPI y costo real con flete",
+    "revisar_en": "2026-12-10",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-10"
   },
   {
    "id": "P-064",
@@ -5239,7 +5295,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5271,6 +5327,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 40: Costo real con stock en Chile (Dropi); aclarar costo_max vs costo puesto $9.123"
     }
    ],
    "legal": {
@@ -5356,7 +5417,16 @@
     "margen_alcanzable": false,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 40,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Costo real con stock en Chile (Dropi); aclarar costo_max vs costo puesto $9.123",
+    "revisar_en": "2026-12-03",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-03"
   },
   {
    "id": "P-067",
@@ -5443,7 +5513,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5475,6 +5545,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 20: Costo real; precio de mercado $6.990 deja sin margen en ML; si no aparece, KILL"
     }
    ],
    "legal": {
@@ -5554,7 +5629,16 @@
     "margen_alcanzable": null,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 20,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Costo real; precio de mercado $6.990 deja sin margen en ML; si no aparece, KILL",
+    "revisar_en": "2026-12-06",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-06"
   },
   {
    "id": "P-069",
@@ -5641,7 +5725,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Chilat blog de tendencias (https://www.chilat.com/blog/2053757072603869186); sin precio chileno leído; estimado.",
    "url": "",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -5673,6 +5757,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas; costo estimado (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Juez HOLD puntaje 25: Costo real ≤ $1.696 o KILL; certificado acero 304 y diferenciador"
     }
    ],
    "legal": {
@@ -5758,7 +5847,16 @@
     "margen_alcanzable": true,
     "dato": "estimado",
     "fecha": "2026-11-29"
-   }
+   },
+   "juez": {
+    "puntaje": 25,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "falta": "Costo real ≤ $1.696 o KILL; certificado acero 304 y diferenciador",
+    "revisar_en": "2026-12-06",
+    "nota": "Sin Curador de diseño ni mentores este turno; costo estimado"
+   },
+   "revisar_en": "2026-12-06"
   },
   {
    "id": "P-071",
@@ -10604,7 +10702,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: moda en redes, sin link; kit crochet cercano tenía mediana ML $10.120",
    "url": "",
-   "estado": "finanzas",
+   "estado": "HOLD",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10626,6 +10724,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Proveedores: 5 encontrados, todos dudosos; sin costo real"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "juez",
+     "nota": "Finanzas completas (no compite) y Juez: HOLD puntaje 10"
     }
    ],
    "legal": {
@@ -10710,7 +10813,33 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "Referencia: Paris $12.990 al público; margen ajustado vs venta $17.990. Revisar con /comprador (Dropi/AliExpress)"
-   }
+   },
+   "costo_puesto": {
+    "mejor_total_clp": 16490,
+    "dato": "estimado",
+    "nota": "Paris.cl al público (Comercial Angie) $12.990 + despacho $3.500 estimado; sin datos de China/Dropi"
+   },
+   "margen": {
+    "precio_clp": 17990,
+    "margen_pct": -0.2,
+    "ganancia_ml_clp": -2198,
+    "dato": "estimado",
+    "resumen": "No viable con este costo; viable solo con costo puesto ≤ ~$6.800"
+   },
+   "precio": {
+    "precio_sugerido_clp": 27490,
+    "compite": false,
+    "motivo": "Para 40% de margen habría que vender a 2,4x la mediana ML ($11.359)"
+   },
+   "juez": {
+    "puntaje": 10,
+    "decision": "HOLD",
+    "fecha": "2026-11-29",
+    "razones": "Sin demanda probada (máx +25 vendidos, 9/10 internacionales); costo estimado; no compite",
+    "falta": "Costo real puesto <$6.800 (Dropi/mayorista/AliExpress) y prueba de demanda; si no, KILL",
+    "revisar_en": "2026-12-06"
+   },
+   "revisar_en": "2026-12-06"
   },
   {
    "id": "P-134",
@@ -10724,7 +10853,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10741,6 +10870,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio 0,8x del típico; cuidar dupe Chuckit y tamaño de pelota"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -10784,6 +10918,34 @@
     "motivo": "Precio 0,8x del típico; cuidar dupe Chuckit y tamaño de pelota",
     "carril_final": "ambos",
     "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "proveedores": [
+    {
+     "nombre": "TOP SHOP SpA (Sodimac)",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/category/cat4730005/Juguete-comida",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "AliExpress",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
    }
   },
   {
@@ -10873,7 +11035,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado: sin precio chileno; batería de litio (Legal)",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10890,6 +11052,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio 1,58x del típico: solo anuncios; exigir UN38.3 y revisar patente"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -10933,6 +11100,34 @@
     "motivo": "Precio 1,58x del típico: solo anuncios; exigir UN38.3 y revisar patente",
     "carril_final": "anuncios",
     "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "proveedores": [
+    {
+     "nombre": "GD Chile SpA (Easy)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/compresor-de-aire-inalambrico-usb-para-autos-etc-mk04khgvdj/p",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "Builder Commerce SPA (Grand Prix)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/compresor-de-aire-portatil-grand-prix-inflador-neumaticos-MKEAWNTQHY.html",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
    }
   },
   {
@@ -11062,7 +11257,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11079,6 +11274,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio 1,19x del típico; exigir madera tratada y stock local antes del 17-dic"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -11122,6 +11322,34 @@
     "motivo": "Precio 1,19x del típico; exigir madera tratada y stock local antes del 17-dic",
     "carril_final": "ambos",
     "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "proveedores": [
+    {
+     "nombre": "Vendedor externo Paris",
+     "tipo": "local",
+     "url": "https://www.paris.cl/set-3-piezas-tabla-de-quesos-madera-bambu-cuadrada-con-cubiertos-MKJTMMZTJF.html",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "Chilat",
+     "tipo": "china",
+     "url": "https://www.chilat.com/al-por-mayor/tabla-de-cortar",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
    }
   },
   {
@@ -11136,7 +11364,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11153,6 +11381,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio 2,33x del típico: caso débil, solo si se arma set de regalo distinto"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -11196,6 +11429,34 @@
     "motivo": "Precio 2,33x del típico: caso débil, solo si se arma set de regalo distinto",
     "carril_final": "anuncios",
     "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "proveedores": [
+    {
+     "nombre": "Easy set de vino Deluxe",
+     "tipo": "local",
+     "url": "https://www.easy.cl/set-de-vino-deluxe-caoba-mkvg5pytl4/p",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "Chilat / Yiwu Zunqiang (USD 3,40-6,48/set, mín. 50)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/blog/2094718802957074433",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
    }
   },
   {
@@ -11210,7 +11471,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11227,6 +11488,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio 0,68x del típico; vender sin yerba; falta demanda real"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
     }
    ],
    "legal": {
@@ -11270,6 +11536,34 @@
     "motivo": "Precio 0,68x del típico; vender sin yerba; falta demanda real",
     "carril_final": "ambos",
     "fuente": "redactor-de-fichas 2026-11-29T19Z"
+   },
+   "proveedores": [
+    {
+     "nombre": "Tesoros Andinos / M&T Market (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/150974651/set-mate-bolso-matero-termo-500mlmate-ceramica-120ml-bomilla/150974652",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "Importadora Waos SpA",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/vendedor/Importadora%20Waos%20SpA",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    },
+    {
+     "nombre": "AliExpress",
+     "tipo": "china",
+     "url": "https://www.aliexpress.com",
+     "veredicto": "dudoso",
+     "nota": "sin precio mayorista, capacidad ni stock declarados (verificador 2026-11-29)"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
    }
   },
   {
@@ -11359,7 +11653,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11371,6 +11665,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Sin marcas"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Regla de precio: $17.990 estimado es 1,64x el típico real $10.990 (Paris/Lider) y carril solo mercadolibre; competencia 2, marketplaces 3,5"
     }
    ],
    "legal": {
@@ -11384,6 +11683,39 @@
      "nota": "Sin iFixit/Wiha",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "sin Trends; uso estable, sin urgencia"
+    },
+    "anuncios": {
+     "competencia": 2,
+     "video": 6,
+     "carril": "mercadolibre",
+     "nota": "retail $6.990-$10.990 (Paris, Lider); estimado $17.990 más del doble"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "min": 6990,
+     "tipico": 10990,
+     "nota": "ML 403 sin lectura; guerra de precios fuerte",
+     "fuentes": [
+      "https://www.paris.cl/kit-destornilladores-nappo-de-precision-con-115-piezas-MK1SK2EJBT.html"
+     ]
+    },
+    "resenas": {
+     "riesgo": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "clave": "puntas S2/CR-V con ficha, lista de puntas, RoHS"
+    }
+   },
+   "ficha": {
+    "resumen": "Regla de precio: $17.990 estimado es 1,64x el típico real $10.990 (Paris/Lider) y carril solo mercadolibre; competencia 2, marketplaces 3,5",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11398,7 +11730,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11410,6 +11742,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Exigir certificación de seguridad real"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Regla de precio: $24.990 es 2,08x el mínimo real $11.990 (Falabella); Legal en riesgo por seguridad sin certificación"
     }
    ],
    "legal": {
@@ -11423,6 +11760,39 @@
      "nota": "Sin Kryptonite/Abus",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado",
+     "nota": "verano; pedir China antes del 10-dic"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 4,
+     "carril": "mercadolibre",
+     "nota": "genérico $8.000-$12.000 en retail; Kryptonite alto; Legal en riesgo"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 11990,
+     "tipico": null,
+     "nota": "ML 403",
+     "fuentes": [
+      "https://www.falabella.com/falabella-cl/shop/candado-u-lock"
+     ]
+    },
+    "resenas": {
+     "riesgo": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "clave": "arco 18 mm endurecido, certificación Sold Secure o no prometer anticorte"
+    }
+   },
+   "ficha": {
+    "resumen": "Regla de precio: $24.990 es 2,08x el mínimo real $11.990 (Falabella); Legal en riesgo por seguridad sin certificación",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11437,7 +11807,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11449,6 +11819,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): EN71, advertencia no mirar al sol"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Precio alineado con Falabella $37.990; solo un puntaje ≤3. Condición: stock en Chile antes del 17-dic; si no, descartar"
     }
    ],
    "legal": {
@@ -11462,6 +11837,40 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Navidad: China no llega; solo stock local antes del 17-dic"
+    },
+    "anuncios": {
+     "competencia": 6,
+     "video": 7,
+     "carril": "ambos",
+     "nota": "Falabella refractor 90x $37.990 = nuestro precio; sin marca dominante"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 19980,
+     "tipico": null,
+     "nota": "ML 403; Meade $209.900 no comparable",
+     "fuentes": [
+      "https://www.falabella.com/falabella-cl/product/135588979/Telescopio-Astronomico-Refractor-90x-Con-Tripode-SC/135588980"
+     ]
+    },
+    "resenas": {
+     "riesgo": 4,
+     "dato": "estimado",
+     "nota": "decepción por aumentos inflados"
+    },
+    "materiales": {
+     "clave": "lente de vidrio, trípode firme, aviso no mirar al sol, EN71"
+    }
+   },
+   "ficha": {
+    "resumen": "Precio alineado con Falabella $37.990; solo un puntaje ≤3. Condición: stock en Chile antes del 17-dic; si no, descartar",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11476,7 +11885,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11488,6 +11897,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Sin marcas ni promesas"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Solo marketplaces ≤3; evidencia débil, pedir muestra y precio real"
     }
    ],
    "legal": {
@@ -11501,6 +11915,35 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 4,
+     "carril": "mercadolibre",
+     "nota": "sin retail barato visible; sin prueba de demanda"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 16990,
+     "tipico": null,
+     "nota": "datos insuficientes; ML 403"
+    },
+    "resenas": {
+     "riesgo": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "clave": "prisma BAK4, recubrimiento multicapa, muestra obligatoria"
+    }
+   },
+   "ficha": {
+    "resumen": "Solo marketplaces ≤3; evidencia débil, pedir muestra y precio real",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11515,7 +11958,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11527,6 +11970,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Sin promesas de bajar de peso; etiqueta textil"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Saturado ($6.990-$16.990 retail), competencia 2, marketplaces 2,5, riesgo devolución 7; $15.990 es 2,3x el mínimo"
     }
    ],
    "legal": {
@@ -11540,6 +11988,38 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 2,
+     "video": 3,
+     "carril": "mercadolibre",
+     "nota": "muy saturado: $6.990-$16.990 en Paris/Falabella/Lider; video débil"
+    },
+    "marketplaces": {
+     "puntaje": 25,
+     "min": 6990,
+     "tipico": 16990,
+     "nota": "guerra de precios fuerte",
+     "fuentes": [
+      "https://www.paris.cl/pesas-tobillo-muneca-1-kg-par-MKOS2733WX.html"
+     ]
+    },
+    "resenas": {
+     "riesgo": 7,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "clave": "peso real, costuras reforzadas, sin plomo"
+    }
+   },
+   "ficha": {
+    "resumen": "Saturado ($6.990-$16.990 retail), competencia 2, marketplaces 2,5, riesgo devolución 7; $15.990 es 2,3x el mínimo",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11589,7 +12069,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11601,6 +12081,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Etiqueta si hay textil"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Regla de precio: $19.990 es 1,43x el mínimo real $13.990 (Sodimac), compite con Ubermann; flete por volumen"
     }
    ],
    "legal": {
@@ -11614,6 +12099,38 @@
      "nota": "Sin imitar Stanley/DeWalt",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 5,
+     "carril": "mercadolibre",
+     "nota": "compite de frente con Ubermann en Sodimac $13.990-$40.990"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 13990,
+     "tipico": 29990,
+     "nota": "ML 403",
+     "fuentes": [
+      "https://www.sodimac.cl/sodimac-cl/category/scat878125/Cajas-y-maletas-herramientas"
+     ]
+    },
+    "resenas": {
+     "riesgo": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "clave": "PP/ABS grueso, cierres reforzados; voluminoso (flete)"
+    }
+   },
+   "ficha": {
+    "resumen": "Regla de precio: $19.990 es 1,43x el mínimo real $13.990 (Sodimac), compite con Ubermann; flete por volumen",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11628,7 +12145,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11640,6 +12157,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Grado alimenticio, sin BPA, sin licencias"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Competencia y marketplaces 3; $16.990 es 1,42x el típico y 2,2x el mínimo Paris $7.790; marcas instaladas. Revisar en enero si aparece costo muy bajo"
     }
    ],
    "legal": {
@@ -11653,6 +12175,40 @@
      "nota": "Sin licencias ni marcas",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 7,
+     "dato": "estimado",
+     "nota": "vuelta a clases feb-mar; pedir China antes del 20-ene"
+    },
+    "anuncios": {
+     "competencia": 3,
+     "video": 5,
+     "carril": "mercadolibre",
+     "nota": "marcas y licencias instaladas (Thermos, Lippi); rango $11.990-$26.990"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 7790,
+     "tipico": 11990,
+     "nota": "poco margen vs Paris $7.790",
+     "fuentes": [
+      "https://www.paris.cl/botella-para-agua-princesas-acero-inoxidable-500-ml-361820999.html"
+     ]
+    },
+    "resenas": {
+     "riesgo": 5,
+     "dato": "estimado",
+     "nota": "fugas"
+    },
+    "materiales": {
+     "clave": "acero 304, silicona grado alimento, informe de migración"
+    }
+   },
+   "ficha": {
+    "resumen": "Competencia y marketplaces 3; $16.990 es 1,42x el típico y 2,2x el mínimo Paris $7.790; marcas instaladas. Revisar en enero si aparece costo muy bajo",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {
@@ -11667,7 +12223,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11679,6 +12235,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): No usar nombre Rubik; informe de juguetes con imanes"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Marketplaces 3 y riesgo devolución alto (7); ventana de Navidad solo stock local"
     }
    ],
    "legal": {
@@ -11692,6 +12253,40 @@
      "nota": "No usar nombre Rubik",
      "dato": "estimado"
     }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Navidad: solo stock local antes del 17-dic"
+    },
+    "anuncios": {
+     "competencia": 5,
+     "video": 7,
+     "carril": "ambos",
+     "nota": "set magnético 2x2+3x3+4x4 no aparece en retail; no usar nombre Rubik"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "min": 7990,
+     "tipico": 14990,
+     "nota": "cubos sueltos $7.990-$24.990; ML 403",
+     "fuentes": [
+      "https://www.falabella.com/falabella-cl/shop/cubo-rubik"
+     ]
+    },
+    "resenas": {
+     "riesgo": 7,
+     "dato": "estimado",
+     "nota": "giro e imanes; EN71"
+    },
+    "materiales": {
+     "clave": "ABS, imanes fijos, EN71"
+    }
+   },
+   "ficha": {
+    "resumen": "Marketplaces 3 y riesgo devolución alto (7); ventana de Navidad solo stock local",
+    "dato": "estimado salvo precios de retail con link"
    }
   },
   {

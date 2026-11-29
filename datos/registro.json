@@ -1,6 +1,252 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T23:03:45Z",
+   "fin": "2026-11-29T23:59:00Z",
+   "acciones": [
+    "Cazador no corrió (cola+filtrado=10, no menor a 10)",
+    "Analizados 8 filtrados: 6 descartados por precio/saturación, 2 a proveedores (P-145, P-146)",
+    "Proveedores de P-134, P-136, P-139, P-140, P-141 buscados, verificados (dudosos), cotizados (falta_cotizar) y con borradores del Negociador; pasan a finanzas como estimados",
+    "P-133 finanzas completas (no compite) y HOLD",
+    "Juez: 8 HOLD, 0 TEST; semanal: Vigía, Escritor de SOPs y Tesorero",
+    "P-141 al P-153 sin lectura de ML (la tomará /ml en el Mac)"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios",
+    "juez-go-no-go",
+    "vigia-normativo",
+    "escritor-de-sops",
+    "tesorero"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "Puntajes estimados, sin Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no consultables; usó retail"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "ML 403; usó Falabella/Paris/Sodimac"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "Casi todo estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de calidad"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-143",
+      "P-144",
+      "P-145",
+      "P-146",
+      "P-147",
+      "P-149",
+      "P-150",
+      "P-151"
+     ],
+     "resultado": "ok",
+     "nota": "6 descartados, 2 a proveedores"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139",
+      "P-140",
+      "P-141"
+     ],
+     "resultado": "ok",
+     "nota": "Solo minoristas y plataformas; sin precio mayorista"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139",
+      "P-140",
+      "P-141"
+     ],
+     "resultado": "ok",
+     "nota": "Todos dudosos"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139",
+      "P-140",
+      "P-141"
+     ],
+     "resultado": "ok",
+     "nota": "Todos falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139",
+      "P-140",
+      "P-141"
+     ],
+     "resultado": "ok",
+     "nota": "8 borradores, nada enviado"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "Costo estimado $16.490"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "Margen -0,2%"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "No compite"
+    },
+    {
+     "agente": "juez-go-no-go",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060",
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070",
+      "P-133"
+     ],
+     "resultado": "ok",
+     "nota": "8 HOLD, 0 TEST; sin curador ni mentores"
+    },
+    {
+     "agente": "vigia-normativo",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "Cambio en Ley 21.719; reglas actualizadas"
+    },
+    {
+     "agente": "escritor-de-sops",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 mejoras propuestas"
+    },
+    {
+     "agente": "tesorero",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "Caja $1.000.000, sin gasto comprometido"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403: sin lecturas reales para P-143 a P-151",
+    "Ningún proveedor confiable en P-134 a P-141",
+    "No corrieron Curador de diseño ni mentores este turno; quedan 15 productos en juez sin revisar"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 2,
+    "proveedores": 2,
+    "finanzas": 5,
+    "juez": 16,
+    "TEST": 0,
+    "HOLD": 13,
+    "KILL": 29,
+    "descartado": 86
+   },
+   "resumen": "Se analizaron 8 ideas: 6 cayeron por precio y 2 avanzan. Proveedores de 5 productos quedaron sin costo real. El Juez dejó 8 productos en HOLD y ninguno en TEST."
+  },
+  {
    "inicio": "2026-11-29T19:03:47Z",
    "fin": "2026-11-29T19:08:55Z",
    "acciones": [

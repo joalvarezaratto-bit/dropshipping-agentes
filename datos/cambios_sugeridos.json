@@ -1,281 +1,381 @@
 {
-  "cambios": [
-    {
-      "id": "C-001",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "juez-go-no-go",
-      "titulo": "Sin demanda probada no hay TEST",
-      "cambio": "Agregar en \"3. Reglas duras\":\n   - **HOLD por demanda no probada**: si no hay prueba de que el producto ya se vende (anuncios activos de la competencia hace 2 semanas o más, o ventas visibles en MercadoLibre, Amazon o AliExpress), no puede ser TEST aunque los números cierren. Escribe en `falta` qué prueba de demanda se necesita.",
-      "por_que": "Casi todos los tutores coinciden en probar solo lo que ya se vende; probar ideas propias sin demanda es la forma más común de perder plata.",
-      "respaldo": [
-        "Gabriel St-Germain (notas de blog 2018-2019, B)",
-        "Ben Heath (video Ad Library 2022, B)",
-        "AC Hampton (Shopify 2026, B)",
-        "Jordan Welch (resumen de tercero de su curso, C)",
-        "Mark Builds Brands (video nov-2025, C)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-002",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "espia-de-anuncios",
-      "titulo": "Medir antigüedad de anuncios y etapa del mercado",
-      "cambio": "Agregar en \"Qué haces\":\n4. En Meta Ad Library (país Chile, anuncios activos), busca el producto y frases de oferta en español (\"envío gratis\", \"50% dcto\", \"oferta\"). Anota `dias_activo_max` (el anuncio activo más antiguo) y si un mismo anunciante tiene varios anuncios del producto. Menos de 7 días = sin prueba; 2 semanas o más = demanda probada; 6 meses o más = demanda muy probada.\n5. Anota `etapa_mercado`: problema | solucion | marcas. Si ya hay una marca dominante conocida en Chile, márcalo \"tarde\" y baja `puntaje_competencia`.\nAgregar a la salida: \"dias_activo_max\":0, \"varios_anuncios_mismo_anunciante\":false, \"etapa_mercado\":\"problema|solucion|marcas\".",
-      "por_que": "Un anuncio que sigue activo por meses es la señal más usada para saber si un producto vende; y entrar cuando ya hay marcas dominantes suele ser tarde.",
-      "respaldo": [
-        "Ben Heath (video Facebook Ad MISTAKES, B)",
-        "Jordan Welch (resumen de tercero de su curso, C)",
-        "Harry Coleman (post en X, sin verificar, C)",
-        "Davie Fogarty (podcast Kickoff 317, A/B)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-003",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "analista-de-margen",
-      "titulo": "Agregar múltiplo de precio y costo por carrito",
-      "cambio": "Agregar en \"Qué haces\":\n- **Múltiplo de precio** = precio / costo puesto. Si es menor a 3, avisa en `resumen`: \"precio bajo 3 veces el costo\".\n- **Costo máximo por carrito (CPATC de equilibrio)** = costo máximo por venta × tasa de carrito a compra. Si no hay datos propios de esa tasa, usa una estimada y márcala **estimado**. Sirve para cortar pruebas con presupuesto bajo antes de que haya compras.\nAgregar a la salida: \"multiplo_precio\":0, \"cpatc_equilibrio_clp\":0.",
-      "por_que": "Tres tutores usan la regla de precio 3 veces el costo, y con poco presupuesto el costo por carrito permite decidir antes de tener ventas.",
-      "respaldo": [
-        "Gabriel St-Germain (notas de blog 2018-2019, B)",
-        "Jordan Welch (resumen de tercero de su curso, C)",
-        "Mark Builds Brands (video nov-2025, C)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-004",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "abogado-del-diablo",
-      "titulo": "Reglas fijas para cortar o escalar pruebas",
-      "cambio": "Reemplazar \"reglas para cortar o escalar\" por estas reglas fijas dentro de `plan_de_prueba`:\n(a) No tocar nada antes de 48 horas; revisión principal a los 7 días.\n(b) Cortar antes si el costo por venta va en 2 veces el costo máximo o más; si va un poco encima, esperar.\n(c) Cortar el conjunto si gastó 1 vez el costo máximo por venta sin ninguna compra, o el costo máximo por carrito sin ningún carrito.\n(d) Cortar el producto si se gastaron 3 a 5 veces el costo máximo con 0 ventas.\n(e) Un solo relanzamiento con un ajuste; si sigue lejos del equilibrio, cortar.\n(f) Decidir solo con costo por venta y ROAS; gancho, CTR y frecuencia sirven solo para diagnosticar.\n(g) Escalar solo con margen neto de 30% o más y al menos 3 creativos ganadores, en una campaña aparte de la de prueba.",
-      "por_que": "Hoy el plan solo dice \"reglas para cortar o escalar\" sin números; los tutores con fuentes más sólidas dan reglas concretas que evitan cortar ganadores o gastar de más.",
-      "respaldo": [
-        "Ben Heath (videos 2024-2026, B)",
-        "Gabriel St-Germain (notas de blog 2019, B)",
-        "Dara Denney (videos 2025, B)",
-        "Mark Builds Brands (video nov-2025, C)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-005",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "abogado-del-diablo",
-      "titulo": "Estructura de prueba para presupuesto diminuto",
-      "cambio": "Agregar en `plan_de_prueba`:\n- **Estructura** (presupuesto de unos US$20 al día o menos): 1 campaña con objetivo ventas/compras (nunca tráfico ni interacción), 1 conjunto con segmentación amplia, 1 oferta y un solo cambio por semana.\n- **Creativos**: mínimo 3, cambiando una sola variable (idealmente los primeros 3 segundos del mismo video). Para cada idea indica formato (problema-solución, tutorial o testimonio), tipo de gancho y su versión visual y texto en pantalla. Incluye al menos una imagen fija de beneficios o de \"nosotros vs. ellos\".\n- **Diagnóstico**: gancho (vistas de 3 s ÷ impresiones) bajo 5% = cambiar gancho; gancho sobre 10% pero CTR de enlace bajo 0,5% = faltan pruebas o credibilidad; frecuencia sobre 2,5 = creativo nuevo. Comparar siempre con la mediana propia.",
-      "por_que": "Con nuestra caja la única guía pensada para presupuestos diminutos es la de Ben; varios tutores coinciden en probar una variable a la vez con al menos 3 creativos.",
-      "respaldo": [
-        "Ben Heath (videos 2024-2026, B)",
-        "Dara Denney (videos 2025, B)",
-        "Gabriel St-Germain (notas de blog 2019, B)",
-        "Jordan Welch (capítulo de su curso, C)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-006",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "abogado-del-diablo",
-      "titulo": "Listas de chequeo antes de lanzar y escalar",
-      "cambio": "Agregar en `plan_de_prueba`:\n- **Antes de lanzar**: (1) compra de prueba completa hasta el pago, con una dirección de regiones de Chile; (2) envíos configurados; (3) página corta y clara; (4) fotos con personas usando el producto.\n- **Antes de escalar**: avisar a Mercado Pago, a la pasarela de la tienda y al banco; tener una pasarela alternativa; tener lista la atención al cliente.",
-      "por_que": "Biaheza perdió todas las ventas de una tienda por envíos mal configurados, y a Koenig y Pecka les congelaron los fondos 4 veces al subir el gasto.",
-      "respaldo": [
-        "Biaheza (video nov-2022, B/C)",
-        "Andreas Koenig y Alexander Pecka (Oberlo 2021, B/C)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-007",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "analista-de-resenas",
-      "titulo": "Contar dolores y sacar ángulos de las reseñas",
-      "cambio": "Agregar en \"Qué haces\":\n4. Arma un conteo de dolores y deseos: anota cada queja o deseo que aparezca en reseñas y comentarios, cuenta cuántas veces se repite y entrega los 3 primeros en `angulos_top`.\n5. Saca 3 cosas que se alaban en reseñas de 5 estrellas y 3 que se critican en las de 1 estrella de la competencia, y hasta 3 frases textuales útiles para anuncios (`voz_cliente`). Anota qué probó el cliente antes sin éxito (`intentos_fallidos`).\n6. Si las reseñas repiten \"se rompe al primer uso\" o \"mala calidad\" y no hay otra versión o proveedor mejor, pon `puntaje_riesgo_devolucion` ≤3.\nAgregar a la salida: \"angulos_top\":[{\"angulo\":\"...\",\"menciones\":0}], \"voz_cliente\":[\"...\"], \"intentos_fallidos\":\"...\".",
-      "por_que": "Varios tutores sacan los ángulos de anuncio de las reseñas, y Hadi perdió una tienda por ignorar reseñas que mostraban un producto que se rompía.",
-      "respaldo": [
-        "AC Hampton (Shopify 2026, B)",
-        "Ben Heath (artículo SME 2026, B)",
-        "Dara Denney (video ago-2025, B)",
-        "Ahmed Hadi (Oberlo 2020-2022, B)",
-        "Mark Builds Brands (video nov-2025, C)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-008",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "cazador-de-productos",
-      "titulo": "Evitar productos grandes, pesados, frágiles o con tallas",
-      "cambio": "Agregar en el punto 4 (Evita):\n   - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.\n   - Productos con tallas (ropa moldeadora y similares): traen devoluciones.\n   - Productos que ya perdieron el \"wow\" (se ven en anuncios hace años).\nAgregar a la salida de cada candidato: \"peso_estimado_g\":0, \"fragil\":\"si|no\", \"mecanismo_nuevo\":\"qué tiene de nuevo frente a lo que ya existe\".",
-      "por_que": "El tamaño y el peso encarecen el envío y las tallas generan devoluciones; varios tutores lo descartan de entrada.",
-      "respaldo": [
-        "Mark Builds Brands (video nov-2025, C)",
-        "Davie Fogarty (podcast Kickoff 317, A/B)",
-        "Biaheza (video jul-2023, B/C)",
-        "Andrey Rojas (blog 7 criterios, C)",
-        "Jordan Welch (resumen de tercero de su curso, C)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-009",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "filtro-de-marcas",
-      "titulo": "Revisar patentes y retiros por DMCA obligatoriamente",
-      "cambio": "Agregar en \"Qué haces\":\n- **Paso obligatorio de patentes**: busca patentes o diseños registrados del producto (Google Patents e INAPI Chile) y retiros por DMCA o denuncias de otros vendedores. Si quieres saber quién fabrica o vende el original, usa ImportYeti. Si alguien tiene patente vigente: `no_pasa`.\n- Las réplicas y productos con copyright quedan siempre en `no_pasa`, aunque se vendan mucho.",
-      "por_que": "A un alumno de Biaheza le bajaron un producto que vendía por una patente, y Gerli fracasó con réplicas; Fogarty revisa patentes antes de lanzar.",
-      "respaldo": [
-        "Biaheza (video jul-2023, B/C)",
-        "Davie Fogarty (transcripción SozAI, A/B)",
-        "Facundo Gerli (Tiendanube 2026, C)",
-        "Kamil Sattar (Shopify 2022, B)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-010",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "verificador-de-proveedores",
-      "titulo": "Exigir capacidad, stock transparente y reembolso escrito",
-      "cambio": "Agregar en \"Qué haces\":\n- Capacidad declarada (pedidos o unidades por día) y si tiene stock propio en bodega o solo intermedia.\n- Si informa con claridad su stock y sus quiebres.\n- Si ofrece condiciones de reembolso o reposición por escrito.\nRegla: si no declara capacidad ni stock, o ya mezcló pedidos o dejó de responder, el veredicto es `dudoso` como mínimo.\nAgregar a la salida: \"capacidad_diaria\":\"...\", \"stock_en_chile\":\"si|no|desconocido\", \"reembolso_por_escrito\":\"si|no|desconocido\".",
-      "por_que": "Cinco tutores tuvieron pérdidas grandes por proveedores: sin capacidad, que ocultaron quiebres, que mezclaron pedidos o que desaparecieron.",
-      "respaldo": [
-        "Andreas Koenig y Alexander Pecka (Oberlo 2021, B/C)",
-        "Ahmed Hadi (Oberlo 2020, B)",
-        "Kamil Sattar (CJ 2020 y Shopify 2022, B)",
-        "Nico Seoane (Oberlo 2022, C)",
-        "Davie Fogarty (transcripción SozAI, A/B)"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-011",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "juez-go-no-go",
-      "titulo": "Todo TEST con plan de salida del dropshipping",
-      "cambio": "Agregar en \"3. Reglas duras\":\n   - **TEST nunca implica comprar stock.** Todo TEST incluye `plan_salida_dropshipping`: qué señal dispara pasar a proveedor directo y lote chico (por ejemplo, 15-20 ventas reales o 1-2 semanas vendiendo), y dónde iría el stock en Chile (bodega propia, 3PL o Full).\nAgregar a la salida: \"plan_salida_dropshipping\":\"...\".",
-      "por_que": "Los operadores que crecieron usaron el dropshipping solo para probar y pasaron a stock local cuando hubo ventas; lanzar con inventario sin validar fue un error caro.",
-      "respaldo": [
-        "Ahmed Hadi (podcast Oberlo 2022, B)",
-        "AC Hampton (Shopify 2026, B)",
-        "Davie Fogarty (Glam Adelaide 2021, A/B)",
-        "Facundo Gerli (Tiendanube 2026, C)",
-        "Nico Seoane (Oberlo 2022, C)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-012",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "fijador-de-precios",
-      "titulo": "Proponer pack con producto ancla y complemento",
-      "cambio": "Reemplazar el ejemplo del pack por: \"Propón un pack que suba el ticket: el producto principal como ancla más un accesorio complementario de bajo costo, o descuento por cantidad (1, 2 o 3 unidades). Si el precio de una unidad no alcanza para pagar el costo por venta, evalúa un pack de bienvenida de mayor precio. Si se usa descuento de entrada, que sea de al menos 10-15%, no 5%.\"",
-      "por_que": "Varios tutores suben el ticket con packs y regalos complementarios, y un descuento muy chico decepciona al cliente.",
-      "respaldo": [
-        "Andreas Koenig y Alexander Pecka (Oberlo 2025, B/C)",
-        "Davie Fogarty (podcast Kickoff 317, A/B)",
-        "Mark Builds Brands (video jul-2026, C)",
-        "Jordan Welch (resumen de tercero de su curso, C)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-013",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "calculadora-de-costo-puesto",
-      "titulo": "Marcar plazo de envío y cobros sorpresa al cliente",
-      "cambio": "Agregar en \"Qué haces\":\n- Si el producto viaja desde China directo al cliente, anota `dias_envio` y `tramite_cliente: si|no` (si el cliente paga IVA, aranceles o hace trámites al recibir). Si el plazo es de 20 días o más, o hay cobro al cliente al recibir, agrégalo como alerta para la ficha.\n- Si cambia cualquier costo de un proveedor, recalcula el total y márcalo.",
-      "por_que": "Gerli reembolsó todas sus ventas por envíos de 45 días con aduana a cargo del cliente, y Hadi tuvo clientes molestos por pagar impuestos al recibir.",
-      "respaldo": [
-        "Ahmed Hadi (Oberlo 2020, B)",
-        "Facundo Gerli (Tiendanube 2026, C)",
-        "Davie Fogarty (transcripción SozAI, A/B)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-014",
-      "fecha": "2026-11-27",
-      "origen": "Estudio de tutores",
-      "agente": "analista-de-marketplaces",
-      "titulo": "Medir Full y vendedores profesionales en MercadoLibre",
-      "cambio": "Agregar en \"Qué haces\":\n4. En las 10 primeras publicaciones de MercadoLibre, cuenta cuántas tienen FULL o \"llega mañana\" (`pct_top10_con_full`) y cuántas son tiendas oficiales o MercadoLíder (`vendedores_profesionales`). Si 7 de 10 o más tienen FULL, escribe en `resumen`: \"para competir hace falta stock en Chile (Full o Flex)\". Si hay pocos vendedores profesionales, anótalo como oportunidad.\nAgregar a la salida: \"pct_top10_con_full\":0, \"vendedores_profesionales\":0.",
-      "por_que": "Los casos chilenos de MercadoLibre 2025-2026 crecieron con Full, Flex y Ads, lo que exige stock local; Mr. Click creció donde había pocos vendedores profesionales.",
-      "respaldo": [
-        "Mr. Click, León Morgheinstern (Emol y 24horas 2026, A/B)",
-        "Mundo Transfer y Ten Series (Ecosistema Startup 2026, B/C)"
-      ],
-      "impacto": "medio",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-015",
-      "fecha": "2026-11-27",
-      "origen": "Lectura real de MercadoLibre desde Chrome",
-      "agente": "cazador-de-productos",
-      "titulo": "Precio anclado en Chile y filtro de guerra de precios",
-      "cambio": "Cazador: el precio estimado sale del precio al que ya se vende en Chile (ml_chrome.json o retail chileno), con precio_mercado_chile_clp y fuente_precio; descarta si lo más vendido cuesta menos de $15.000 o si nuestro precio quedaría más de 1,3 veces sobre el mercado. Turno: antes de los analistas, filtro de precio ML (mercadolibre → descartado, ambos → anuncios, anuncios → anotar). /ml también lee productos en cola y guarda precio_mediana_con_ventas_clp.",
-      "por_que": "Al leer MercadoLibre real, 13 de 21 productos tenían un precio estimado más de 1,3 veces sobre lo que ya se vende en Chile: el Cazador inflaba precios y el equipo gastaba búsquedas en productos sin opción.",
-      "respaldo": [
-        "Lectura de MercadoLibre Chile desde Chrome, 2026-11-27 (21 productos)",
-        "St-Germain y Mark: precio 3 veces el costo, pero dentro del precio de mercado"
-      ],
-      "impacto": "alto",
-      "estado": "aplicado",
-      "aprobado": "2026-11-27"
-    },
-    {
-      "id": "C-016",
-      "fecha": "2026-11-28",
-      "origen": "Pedido del dueño",
-      "agente": "curador-de-diseno (nuevo)",
-      "titulo": "Curador de diseño: ¿se ve bien y le gustará a la gente?",
-      "cambio": "Nuevo agente que mira fotos reales (datos/fotos/<id>/ desde Chrome, o imágenes públicas del proveedor) y puntúa calidad percibida, estética para Chile, atractivo en video y fotos del proveedor; compara con lo más vendido en ML. Corre en el turno del Juez antes de los mentores (máx. 4 productos). El Juez no da TEST si la nota es ≤4 o se ve peor que la competencia sin cómo mejorarlo. /ml guarda una captura del listado por producto.",
-      "estado": "aplicado",
-      "aplicado": "2026-11-28"
-    }
-  ]
+ "cambios": [
+  {
+   "id": "C-001",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "juez-go-no-go",
+   "titulo": "Sin demanda probada no hay TEST",
+   "cambio": "Agregar en \"3. Reglas duras\":\n   - **HOLD por demanda no probada**: si no hay prueba de que el producto ya se vende (anuncios activos de la competencia hace 2 semanas o más, o ventas visibles en MercadoLibre, Amazon o AliExpress), no puede ser TEST aunque los números cierren. Escribe en `falta` qué prueba de demanda se necesita.",
+   "por_que": "Casi todos los tutores coinciden en probar solo lo que ya se vende; probar ideas propias sin demanda es la forma más común de perder plata.",
+   "respaldo": [
+    "Gabriel St-Germain (notas de blog 2018-2019, B)",
+    "Ben Heath (video Ad Library 2022, B)",
+    "AC Hampton (Shopify 2026, B)",
+    "Jordan Welch (resumen de tercero de su curso, C)",
+    "Mark Builds Brands (video nov-2025, C)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-002",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "espia-de-anuncios",
+   "titulo": "Medir antigüedad de anuncios y etapa del mercado",
+   "cambio": "Agregar en \"Qué haces\":\n4. En Meta Ad Library (país Chile, anuncios activos), busca el producto y frases de oferta en español (\"envío gratis\", \"50% dcto\", \"oferta\"). Anota `dias_activo_max` (el anuncio activo más antiguo) y si un mismo anunciante tiene varios anuncios del producto. Menos de 7 días = sin prueba; 2 semanas o más = demanda probada; 6 meses o más = demanda muy probada.\n5. Anota `etapa_mercado`: problema | solucion | marcas. Si ya hay una marca dominante conocida en Chile, márcalo \"tarde\" y baja `puntaje_competencia`.\nAgregar a la salida: \"dias_activo_max\":0, \"varios_anuncios_mismo_anunciante\":false, \"etapa_mercado\":\"problema|solucion|marcas\".",
+   "por_que": "Un anuncio que sigue activo por meses es la señal más usada para saber si un producto vende; y entrar cuando ya hay marcas dominantes suele ser tarde.",
+   "respaldo": [
+    "Ben Heath (video Facebook Ad MISTAKES, B)",
+    "Jordan Welch (resumen de tercero de su curso, C)",
+    "Harry Coleman (post en X, sin verificar, C)",
+    "Davie Fogarty (podcast Kickoff 317, A/B)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-003",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "analista-de-margen",
+   "titulo": "Agregar múltiplo de precio y costo por carrito",
+   "cambio": "Agregar en \"Qué haces\":\n- **Múltiplo de precio** = precio / costo puesto. Si es menor a 3, avisa en `resumen`: \"precio bajo 3 veces el costo\".\n- **Costo máximo por carrito (CPATC de equilibrio)** = costo máximo por venta × tasa de carrito a compra. Si no hay datos propios de esa tasa, usa una estimada y márcala **estimado**. Sirve para cortar pruebas con presupuesto bajo antes de que haya compras.\nAgregar a la salida: \"multiplo_precio\":0, \"cpatc_equilibrio_clp\":0.",
+   "por_que": "Tres tutores usan la regla de precio 3 veces el costo, y con poco presupuesto el costo por carrito permite decidir antes de tener ventas.",
+   "respaldo": [
+    "Gabriel St-Germain (notas de blog 2018-2019, B)",
+    "Jordan Welch (resumen de tercero de su curso, C)",
+    "Mark Builds Brands (video nov-2025, C)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-004",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "abogado-del-diablo",
+   "titulo": "Reglas fijas para cortar o escalar pruebas",
+   "cambio": "Reemplazar \"reglas para cortar o escalar\" por estas reglas fijas dentro de `plan_de_prueba`:\n(a) No tocar nada antes de 48 horas; revisión principal a los 7 días.\n(b) Cortar antes si el costo por venta va en 2 veces el costo máximo o más; si va un poco encima, esperar.\n(c) Cortar el conjunto si gastó 1 vez el costo máximo por venta sin ninguna compra, o el costo máximo por carrito sin ningún carrito.\n(d) Cortar el producto si se gastaron 3 a 5 veces el costo máximo con 0 ventas.\n(e) Un solo relanzamiento con un ajuste; si sigue lejos del equilibrio, cortar.\n(f) Decidir solo con costo por venta y ROAS; gancho, CTR y frecuencia sirven solo para diagnosticar.\n(g) Escalar solo con margen neto de 30% o más y al menos 3 creativos ganadores, en una campaña aparte de la de prueba.",
+   "por_que": "Hoy el plan solo dice \"reglas para cortar o escalar\" sin números; los tutores con fuentes más sólidas dan reglas concretas que evitan cortar ganadores o gastar de más.",
+   "respaldo": [
+    "Ben Heath (videos 2024-2026, B)",
+    "Gabriel St-Germain (notas de blog 2019, B)",
+    "Dara Denney (videos 2025, B)",
+    "Mark Builds Brands (video nov-2025, C)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-005",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "abogado-del-diablo",
+   "titulo": "Estructura de prueba para presupuesto diminuto",
+   "cambio": "Agregar en `plan_de_prueba`:\n- **Estructura** (presupuesto de unos US$20 al día o menos): 1 campaña con objetivo ventas/compras (nunca tráfico ni interacción), 1 conjunto con segmentación amplia, 1 oferta y un solo cambio por semana.\n- **Creativos**: mínimo 3, cambiando una sola variable (idealmente los primeros 3 segundos del mismo video). Para cada idea indica formato (problema-solución, tutorial o testimonio), tipo de gancho y su versión visual y texto en pantalla. Incluye al menos una imagen fija de beneficios o de \"nosotros vs. ellos\".\n- **Diagnóstico**: gancho (vistas de 3 s ÷ impresiones) bajo 5% = cambiar gancho; gancho sobre 10% pero CTR de enlace bajo 0,5% = faltan pruebas o credibilidad; frecuencia sobre 2,5 = creativo nuevo. Comparar siempre con la mediana propia.",
+   "por_que": "Con nuestra caja la única guía pensada para presupuestos diminutos es la de Ben; varios tutores coinciden en probar una variable a la vez con al menos 3 creativos.",
+   "respaldo": [
+    "Ben Heath (videos 2024-2026, B)",
+    "Dara Denney (videos 2025, B)",
+    "Gabriel St-Germain (notas de blog 2019, B)",
+    "Jordan Welch (capítulo de su curso, C)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-006",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "abogado-del-diablo",
+   "titulo": "Listas de chequeo antes de lanzar y escalar",
+   "cambio": "Agregar en `plan_de_prueba`:\n- **Antes de lanzar**: (1) compra de prueba completa hasta el pago, con una dirección de regiones de Chile; (2) envíos configurados; (3) página corta y clara; (4) fotos con personas usando el producto.\n- **Antes de escalar**: avisar a Mercado Pago, a la pasarela de la tienda y al banco; tener una pasarela alternativa; tener lista la atención al cliente.",
+   "por_que": "Biaheza perdió todas las ventas de una tienda por envíos mal configurados, y a Koenig y Pecka les congelaron los fondos 4 veces al subir el gasto.",
+   "respaldo": [
+    "Biaheza (video nov-2022, B/C)",
+    "Andreas Koenig y Alexander Pecka (Oberlo 2021, B/C)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-007",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "analista-de-resenas",
+   "titulo": "Contar dolores y sacar ángulos de las reseñas",
+   "cambio": "Agregar en \"Qué haces\":\n4. Arma un conteo de dolores y deseos: anota cada queja o deseo que aparezca en reseñas y comentarios, cuenta cuántas veces se repite y entrega los 3 primeros en `angulos_top`.\n5. Saca 3 cosas que se alaban en reseñas de 5 estrellas y 3 que se critican en las de 1 estrella de la competencia, y hasta 3 frases textuales útiles para anuncios (`voz_cliente`). Anota qué probó el cliente antes sin éxito (`intentos_fallidos`).\n6. Si las reseñas repiten \"se rompe al primer uso\" o \"mala calidad\" y no hay otra versión o proveedor mejor, pon `puntaje_riesgo_devolucion` ≤3.\nAgregar a la salida: \"angulos_top\":[{\"angulo\":\"...\",\"menciones\":0}], \"voz_cliente\":[\"...\"], \"intentos_fallidos\":\"...\".",
+   "por_que": "Varios tutores sacan los ángulos de anuncio de las reseñas, y Hadi perdió una tienda por ignorar reseñas que mostraban un producto que se rompía.",
+   "respaldo": [
+    "AC Hampton (Shopify 2026, B)",
+    "Ben Heath (artículo SME 2026, B)",
+    "Dara Denney (video ago-2025, B)",
+    "Ahmed Hadi (Oberlo 2020-2022, B)",
+    "Mark Builds Brands (video nov-2025, C)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-008",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "cazador-de-productos",
+   "titulo": "Evitar productos grandes, pesados, frágiles o con tallas",
+   "cambio": "Agregar en el punto 4 (Evita):\n   - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.\n   - Productos con tallas (ropa moldeadora y similares): traen devoluciones.\n   - Productos que ya perdieron el \"wow\" (se ven en anuncios hace años).\nAgregar a la salida de cada candidato: \"peso_estimado_g\":0, \"fragil\":\"si|no\", \"mecanismo_nuevo\":\"qué tiene de nuevo frente a lo que ya existe\".",
+   "por_que": "El tamaño y el peso encarecen el envío y las tallas generan devoluciones; varios tutores lo descartan de entrada.",
+   "respaldo": [
+    "Mark Builds Brands (video nov-2025, C)",
+    "Davie Fogarty (podcast Kickoff 317, A/B)",
+    "Biaheza (video jul-2023, B/C)",
+    "Andrey Rojas (blog 7 criterios, C)",
+    "Jordan Welch (resumen de tercero de su curso, C)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-009",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "filtro-de-marcas",
+   "titulo": "Revisar patentes y retiros por DMCA obligatoriamente",
+   "cambio": "Agregar en \"Qué haces\":\n- **Paso obligatorio de patentes**: busca patentes o diseños registrados del producto (Google Patents e INAPI Chile) y retiros por DMCA o denuncias de otros vendedores. Si quieres saber quién fabrica o vende el original, usa ImportYeti. Si alguien tiene patente vigente: `no_pasa`.\n- Las réplicas y productos con copyright quedan siempre en `no_pasa`, aunque se vendan mucho.",
+   "por_que": "A un alumno de Biaheza le bajaron un producto que vendía por una patente, y Gerli fracasó con réplicas; Fogarty revisa patentes antes de lanzar.",
+   "respaldo": [
+    "Biaheza (video jul-2023, B/C)",
+    "Davie Fogarty (transcripción SozAI, A/B)",
+    "Facundo Gerli (Tiendanube 2026, C)",
+    "Kamil Sattar (Shopify 2022, B)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-010",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "verificador-de-proveedores",
+   "titulo": "Exigir capacidad, stock transparente y reembolso escrito",
+   "cambio": "Agregar en \"Qué haces\":\n- Capacidad declarada (pedidos o unidades por día) y si tiene stock propio en bodega o solo intermedia.\n- Si informa con claridad su stock y sus quiebres.\n- Si ofrece condiciones de reembolso o reposición por escrito.\nRegla: si no declara capacidad ni stock, o ya mezcló pedidos o dejó de responder, el veredicto es `dudoso` como mínimo.\nAgregar a la salida: \"capacidad_diaria\":\"...\", \"stock_en_chile\":\"si|no|desconocido\", \"reembolso_por_escrito\":\"si|no|desconocido\".",
+   "por_que": "Cinco tutores tuvieron pérdidas grandes por proveedores: sin capacidad, que ocultaron quiebres, que mezclaron pedidos o que desaparecieron.",
+   "respaldo": [
+    "Andreas Koenig y Alexander Pecka (Oberlo 2021, B/C)",
+    "Ahmed Hadi (Oberlo 2020, B)",
+    "Kamil Sattar (CJ 2020 y Shopify 2022, B)",
+    "Nico Seoane (Oberlo 2022, C)",
+    "Davie Fogarty (transcripción SozAI, A/B)"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-011",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "juez-go-no-go",
+   "titulo": "Todo TEST con plan de salida del dropshipping",
+   "cambio": "Agregar en \"3. Reglas duras\":\n   - **TEST nunca implica comprar stock.** Todo TEST incluye `plan_salida_dropshipping`: qué señal dispara pasar a proveedor directo y lote chico (por ejemplo, 15-20 ventas reales o 1-2 semanas vendiendo), y dónde iría el stock en Chile (bodega propia, 3PL o Full).\nAgregar a la salida: \"plan_salida_dropshipping\":\"...\".",
+   "por_que": "Los operadores que crecieron usaron el dropshipping solo para probar y pasaron a stock local cuando hubo ventas; lanzar con inventario sin validar fue un error caro.",
+   "respaldo": [
+    "Ahmed Hadi (podcast Oberlo 2022, B)",
+    "AC Hampton (Shopify 2026, B)",
+    "Davie Fogarty (Glam Adelaide 2021, A/B)",
+    "Facundo Gerli (Tiendanube 2026, C)",
+    "Nico Seoane (Oberlo 2022, C)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-012",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "fijador-de-precios",
+   "titulo": "Proponer pack con producto ancla y complemento",
+   "cambio": "Reemplazar el ejemplo del pack por: \"Propón un pack que suba el ticket: el producto principal como ancla más un accesorio complementario de bajo costo, o descuento por cantidad (1, 2 o 3 unidades). Si el precio de una unidad no alcanza para pagar el costo por venta, evalúa un pack de bienvenida de mayor precio. Si se usa descuento de entrada, que sea de al menos 10-15%, no 5%.\"",
+   "por_que": "Varios tutores suben el ticket con packs y regalos complementarios, y un descuento muy chico decepciona al cliente.",
+   "respaldo": [
+    "Andreas Koenig y Alexander Pecka (Oberlo 2025, B/C)",
+    "Davie Fogarty (podcast Kickoff 317, A/B)",
+    "Mark Builds Brands (video jul-2026, C)",
+    "Jordan Welch (resumen de tercero de su curso, C)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-013",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "calculadora-de-costo-puesto",
+   "titulo": "Marcar plazo de envío y cobros sorpresa al cliente",
+   "cambio": "Agregar en \"Qué haces\":\n- Si el producto viaja desde China directo al cliente, anota `dias_envio` y `tramite_cliente: si|no` (si el cliente paga IVA, aranceles o hace trámites al recibir). Si el plazo es de 20 días o más, o hay cobro al cliente al recibir, agrégalo como alerta para la ficha.\n- Si cambia cualquier costo de un proveedor, recalcula el total y márcalo.",
+   "por_que": "Gerli reembolsó todas sus ventas por envíos de 45 días con aduana a cargo del cliente, y Hadi tuvo clientes molestos por pagar impuestos al recibir.",
+   "respaldo": [
+    "Ahmed Hadi (Oberlo 2020, B)",
+    "Facundo Gerli (Tiendanube 2026, C)",
+    "Davie Fogarty (transcripción SozAI, A/B)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-014",
+   "fecha": "2026-11-27",
+   "origen": "Estudio de tutores",
+   "agente": "analista-de-marketplaces",
+   "titulo": "Medir Full y vendedores profesionales en MercadoLibre",
+   "cambio": "Agregar en \"Qué haces\":\n4. En las 10 primeras publicaciones de MercadoLibre, cuenta cuántas tienen FULL o \"llega mañana\" (`pct_top10_con_full`) y cuántas son tiendas oficiales o MercadoLíder (`vendedores_profesionales`). Si 7 de 10 o más tienen FULL, escribe en `resumen`: \"para competir hace falta stock en Chile (Full o Flex)\". Si hay pocos vendedores profesionales, anótalo como oportunidad.\nAgregar a la salida: \"pct_top10_con_full\":0, \"vendedores_profesionales\":0.",
+   "por_que": "Los casos chilenos de MercadoLibre 2025-2026 crecieron con Full, Flex y Ads, lo que exige stock local; Mr. Click creció donde había pocos vendedores profesionales.",
+   "respaldo": [
+    "Mr. Click, León Morgheinstern (Emol y 24horas 2026, A/B)",
+    "Mundo Transfer y Ten Series (Ecosistema Startup 2026, B/C)"
+   ],
+   "impacto": "medio",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-015",
+   "fecha": "2026-11-27",
+   "origen": "Lectura real de MercadoLibre desde Chrome",
+   "agente": "cazador-de-productos",
+   "titulo": "Precio anclado en Chile y filtro de guerra de precios",
+   "cambio": "Cazador: el precio estimado sale del precio al que ya se vende en Chile (ml_chrome.json o retail chileno), con precio_mercado_chile_clp y fuente_precio; descarta si lo más vendido cuesta menos de $15.000 o si nuestro precio quedaría más de 1,3 veces sobre el mercado. Turno: antes de los analistas, filtro de precio ML (mercadolibre → descartado, ambos → anuncios, anuncios → anotar). /ml también lee productos en cola y guarda precio_mediana_con_ventas_clp.",
+   "por_que": "Al leer MercadoLibre real, 13 de 21 productos tenían un precio estimado más de 1,3 veces sobre lo que ya se vende en Chile: el Cazador inflaba precios y el equipo gastaba búsquedas en productos sin opción.",
+   "respaldo": [
+    "Lectura de MercadoLibre Chile desde Chrome, 2026-11-27 (21 productos)",
+    "St-Germain y Mark: precio 3 veces el costo, pero dentro del precio de mercado"
+   ],
+   "impacto": "alto",
+   "estado": "aplicado",
+   "aprobado": "2026-11-27"
+  },
+  {
+   "id": "C-016",
+   "fecha": "2026-11-28",
+   "origen": "Pedido del dueño",
+   "agente": "curador-de-diseno (nuevo)",
+   "titulo": "Curador de diseño: ¿se ve bien y le gustará a la gente?",
+   "cambio": "Nuevo agente que mira fotos reales (datos/fotos/<id>/ desde Chrome, o imágenes públicas del proveedor) y puntúa calidad percibida, estética para Chile, atractivo en video y fotos del proveedor; compara con lo más vendido en ML. Corre en el turno del Juez antes de los mentores (máx. 4 productos). El Juez no da TEST si la nota es ≤4 o se ve peor que la competencia sin cómo mejorarlo. /ml guarda una captura del listado por producto.",
+   "estado": "aplicado",
+   "aplicado": "2026-11-28"
+  },
+  {
+   "id": "C-017",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "analista-de-marketplaces",
+   "titulo": "No reintentar MercadoLibre en la nube (403)",
+   "cambio": "Leer primero ml_chrome/ali/dropi; WebFetch ML una sola vez; máx 3 búsquedas de retail; si no hay lectura, puntaje null o tope 5 y marcar 'esperando /ml'.",
+   "impacto": "alto",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-018",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "redactor-de-fichas",
+   "titulo": "Sin precio real de mercado no avanza",
+   "cambio": "Si no hay lectura real (ml_chrome o retail con link), pasar a 'espera_ml' en vez de proveedores; agregar 'confianza' y tope 5 a puntajes estimados.",
+   "impacto": "alto",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-019",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "verificador-de-proveedores",
+   "titulo": "Veredicto con 'datos_faltantes' y siguiente paso",
+   "cambio": "Separar veredicto y datos_faltantes; agregar 'verificable_con_muestra' y 'siguiente_paso_para_confiable'; priorizar Dropi/mayoristas con datos públicos.",
+   "impacto": "alto",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-020",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "buscador-de-proveedores",
+   "titulo": "Leer primero los JSON del Chrome del dueño",
+   "cambio": "Usar dropi/ali/mayoristas_chrome antes de buscar; devolver 'tiene_precio_real' y 'bloqueado_por_precio'.",
+   "impacto": "alto",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-021",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "calculadora-de-costo-puesto",
+   "titulo": "Rango en vez de un número cuando el costo es estimado",
+   "cambio": "Devolver mínimo/probable/máximo y 'no_apto_para_test'; no enviar a margen y fijador si el costo base es estimado.",
+   "impacto": "medio",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-022",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "validador-de-demanda",
+   "titulo": "Marcar 'evidencia_demanda'",
+   "cambio": "real/parcial/estimada; si es estimada, tope 5 y máximo 1 búsqueda por producto.",
+   "impacto": "medio",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-023",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "espia-de-anuncios",
+   "titulo": "No insistir con Meta/TikTok",
+   "cambio": "Si no responden, 'dias_activo_max' null y pedir lectura de Ad Library desde Chrome; máx 2 búsquedas por lote.",
+   "impacto": "medio",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-024",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "cazador-de-productos",
+   "titulo": "Menos ideas, con precio ancla real",
+   "cambio": "Proponer solo con precio de mercado con fuente real; máx 6 ideas si el precio es estimado; rotar fuente si >50% cae por precio.",
+   "impacto": "alto",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-025",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "filtro-regulatorio",
+   "titulo": "Veredicto 'en_riesgo_sin_confirmar'",
+   "cambio": "1 búsqueda por producto en riesgo con link a la norma; sin búsqueda no puede ser 'pasa'.",
+   "impacto": "medio",
+   "estado": "pendiente"
+  },
+  {
+   "id": "C-026",
+   "fecha": "2026-11-29",
+   "origen": "Escritor de SOPs (semanal)",
+   "agente": "escritor-de-sops",
+   "titulo": "Seguimiento de cambios aplicados",
+   "cambio": "Comparar con cambios_sugeridos por agente/título y medir si la falla bajó.",
+   "impacto": "bajo",
+   "estado": "pendiente"
+  }
+ ]
 }

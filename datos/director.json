@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-29T19:08:55Z",
+ "actualizado": "2026-11-29T23:59:00Z",
  "informe": {
-  "titulo": "Turno de la noche: 16 ideas nuevas, 5 pasan a proveedores y ninguna da TEST",
-  "resumen": "Entraron 16 ideas nuevas del Cazador (MercadoLibre Chile); 1 cayó en Legal (masajeador, promete aliviar dolor). De 8 analizadas, 5 pasan a proveedores (lanzador de perros, inflador, tabla de quesos, set de vino, bolso matero) y 3 caen por precio, reseñas o patente. El kit punch needle y tres productos de emergencia/hogar avanzaron con costo estimado. MercadoLibre sigue dando 403, así que no hay costos reales ni lecturas de ML.",
+  "titulo": "Turno de la noche: 8 ideas analizadas (2 avanzan), 5 a finanzas sin costo real y ninguna da TEST",
+  "resumen": "Se analizaron 8 ideas nuevas: 6 cayeron por precio (el retail las vende mucho más barato que nuestro estimado) y 2 avanzan a proveedores (telescopio P-145 y binoculares P-146). Se buscaron y verificaron proveedores de 5 productos, pero ninguno es confiable ni tiene precio mayorista. El Juez dejó 8 productos en HOLD (P-055, P-058, P-060, P-063, P-066, P-068, P-070, P-133) y ninguno en TEST. Semanal: cambió la fecha de la ley de datos personales y hay 10 mejoras propuestas para los agentes.",
   "destacados": [
-   "Tabla de quesos P-139: precio 1,19x del típico y Paris la vende a $44.990; hay que conseguir stock local antes del 17-dic",
-   "Cae: trípode P-142 (reseñas 3, patente de diseño), fichas de póker P-138 (1,88x el precio de retail), tijera P-135",
-   "Red para gatos P-122: costo piso $10.960 y margen 30,6%; el pedido mínimo de Alibaba son ~$1,2 millones, no sirve para probar",
-   "Cortina térmica P-119 pierde plata si se compra en Falabella; solo sirve con costo de importación"
+   "Cae 6 de 8: kit destornilladores P-143 ($17.990 vs $6.990-$10.990 retail), candado P-144, pesas P-147, maleta P-149, botella P-150 y cubos P-151",
+   "P-133 punch needle: margen -0,2% con costo estimado $16.490; solo sirve si el costo puesto baja de ~$6.800",
+   "P-058 manta de picnic: demanda probada (+1000 vendidos) pero el costo máximo es $2.786",
+   "Ley 21.719 de datos personales: prórroga aprobada al 15-10-2027, falta publicarla"
   ],
   "riesgos": [
-   "MercadoLibre dio 403: sin lecturas reales de ML para P-126 en adelante",
+   "MercadoLibre da 403 desde la nube: casi todos los puntajes son estimados",
    "Ningún proveedor confiable ni costo real: no hay TEST posible",
-   "25 productos esperan al Juez (turno 23 UTC de hoy)",
+   "Este turno no hubo Curador de diseño ni consejo de mentores (se priorizó avanzar etapas)",
    "Ventana de Navidad: China ya no llega; solo stock local antes del 17-dic"
   ]
  },
@@ -32,6 +32,20 @@
    "productos": [
     "P-002"
    ]
+  },
+  {
+   "id": "D-004",
+   "fecha": "2026-11-29",
+   "tema": "Mejoras propuestas por el Escritor de SOPs",
+   "pregunta": "El Escritor de SOPs propone 10 mejoras a los agentes (C-017 a C-026), sobre todo no gastar búsquedas en MercadoLibre desde la nube y no avanzar productos sin precio real. ¿Se aplican?",
+   "opciones": [
+    "Aplicar las 5 de impacto alto",
+    "Revisarlas una por una en la página",
+    "Ninguna por ahora"
+   ],
+   "recomendacion": "Aplicar las 5 de impacto alto",
+   "por_que": "Evitan gastar proveedores y finanzas en ideas sin precio real de mercado y no cuestan plata.",
+   "productos": []
   }
  ],
  "decisiones_tomadas": [

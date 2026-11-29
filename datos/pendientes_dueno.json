@@ -289,6 +289,78 @@
    "asunto": "Cotización y muestra",
    "mensaje": "Fabricante/mayorista: lista exacta, UN38.3 si hay baterías, MOQ, muestra. Objetivo < $20.000.",
    "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-134",
+   "proveedor": "CJ Dropshipping / AliExpress",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Quote request: dog ball launcher",
+   "mensaje": "Hello, I sell pet products in Chile. Dog ball launcher (stick with cup, 2 balls): 1) price for 10/50/100 units, 2) MOQ, 3) shipping cost and time to Santiago by air/express (needed before Dec 17), 4) dropshipping with no logo, 5) photos/video. Target ≈ USD 3.5/unit for 50+.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-134",
+   "proveedor": "Mayorista chileno de mascotas (por definir)",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor: lanzador de pelotas",
+   "mensaje": "Precio neto y con IVA por 10/25/50, mínimo, stock, despacho y factura. Necesito antes del 17-dic. Objetivo ≈ $4.500 con IVA.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-136",
+   "proveedor": "Builder Commerce / Grand Prix",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor: mini inflador",
+   "mensaje": "Precio por 5/10/30/50 (neto e IVA), mínimo, stock, garantía, certificación SEC/batería litio, envío y muestra. Antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-139",
+   "proveedor": "Chilat (China)",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Quote: cheese board with drawer and 4 knives",
+   "mensaje": "Unit price 20/50/100, MOQ, material and food-safe certificate, shipping to Santiago before Dec 17, sample. Target ≈ USD 4.5 FOB for 100.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-139",
+   "proveedor": "Mayorista chileno de menaje (por definir)",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor: tabla de quesos",
+   "mensaje": "Precio por 12/24/48 (neto e IVA), mínimo, stock, fotos reales, despacho antes del 17-dic. Objetivo ≈ $5.000 con IVA.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-140",
+   "proveedor": "Chilat / Yiwu Zunqiang",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Wine gift set: MOQ below 50 and decanter version",
+   "mensaje": "MOQ menor a 50 (20-30), versión con decantador, caja sin logo, envío a Santiago antes del 17-dic, muestra. Objetivo ≈ USD 6 con decantador.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-141",
+   "proveedor": "Waos",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor: bolso matero",
+   "mensaje": "Precio 6/12/24 (neto e IVA), mínimo, stock, fotos, envío y plazo antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+   "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-141",
+   "proveedor": "Tesoros Andinos / M&T",
+   "fecha": "2026-11-29",
+   "estado": "por enviar",
+   "asunto": "Cotización por mayor: bolso matero",
+   "mensaje": "6/12/24 unidades, neto e IVA, mínimo, stock, despacho antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+   "nota": "Borrador del Negociador; nada fue enviado."
   }
  ],
  "ordenes_muestra": [],
@@ -320,7 +392,14 @@
   "P-115 mochila emergencia sismos (buscar 'kit emergencia', 'mochila emergencia', 'botiquin')",
   "P-119 cortina térmica magnética (buscar 'cortina termica', 'cortina magnetica')",
   "P-122 malla/red balcón gatos (buscar 'malla gatos', 'red balcon')",
-  "P-133 Kit punch needle / aguja mágica de bordado: buscar 'punch needle', 'aguja mágica', 'kit bordado' en Dropi Chile y anotar precio y stock"
+  "P-133 Kit punch needle / aguja mágica de bordado: buscar 'punch needle', 'aguja mágica', 'kit bordado' en Dropi Chile y anotar precio y stock",
+  "P-134 Lanzador manual de pelotas para perro (con 2 pelotas): buscar precio de proveedor y stock en Chile",
+  "P-136 Mini inflador portátil recargable con manómetro (auto, bici,: buscar precio de proveedor y stock en Chile",
+  "P-139 Tabla de quesos y picoteo de madera con cuchillos y cajón de: buscar precio de proveedor y stock en Chile",
+  "P-140 Set de vino: decantador de vidrio con aireador, sacacorchos : buscar precio de proveedor y stock en Chile",
+  "P-141 Bolso matero con termo, mate y espacio para bombilla: buscar precio de proveedor y stock en Chile",
+  "P-145 Telescopio refractor para niños y principiantes con trípode: buscar precio de proveedor y stock en Chile",
+  "P-146 Binoculares compactos 10x25 con estuche: buscar precio de proveedor y stock en Chile"
  ],
  "planes_de_prueba": []
 }
