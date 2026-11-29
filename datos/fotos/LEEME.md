@@ -18,3 +18,8 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-002 ali_1.jpg: ficha AliExpress 1005008742207092 (Collar medallón sobre con foto personalizada (larg), leída el 2026-11-28; ver datos/ali_chrome.json.
 - P-002 ali_2.jpg: ficha AliExpress 1005009983806754 (Collar medallón sobre 'Love You' (plata/oro rosa/o), leída el 2026-11-28; ver datos/ali_chrome.json.
 - P-002 ali_3.jpg: ficha AliExpress 1005010297293686 (Collar medallón 'sobre' personalizado con caja de ), leída el 2026-11-28; ver datos/ali_chrome.json.
+- P-055 ali_1.jpg: ficha AliExpress 1005012725248527 (Sombrilla doble capa 1,8 m con estacas), leída el 2026-11-29; ver datos/ali_chrome.json.
+- P-058 ali_1.jpg: ficha AliExpress 1005009045228580 (Manta impermeable pícnic 200x200 Choice), leída el 2026-11-29; ver datos/ali_chrome.json.
+- P-060 ali_1.jpg: ficha AliExpress 1005009103569371 (Botella 1 L vidrio tapa bambú con marcador e infusor), leída el 2026-11-29; ver datos/ali_chrome.json.
+- P-063 ali_1.jpg: ficha AliExpress 1005013416455695 (Contenedor arroz 2 kg con tapa y vaso medidor), leída el 2026-11-29; ver datos/ali_chrome.json.
+- ml_1.jpg de P-096 P-100 P-101 P-107 P-111 P-115 P-116 P-118 P-119 P-122 P-133 P-134 P-136 P-139 P-140: primera fila del listado de MercadoLibre (incluye anuncios), leída el 2026-11-29; ver datos/ml_chrome.json.
