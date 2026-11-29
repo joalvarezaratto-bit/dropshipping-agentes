@@ -7965,15 +7965,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Rotulado textil en español."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Rotulado textil en español."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    }
+   }
   },
   {
    "id": "P-104",
@@ -7988,15 +8002,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Sin promesas de bajar de peso."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin promesas de bajar de peso."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-105",
@@ -8011,15 +8039,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Pila botón: rotulado y garantía."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Pila botón: rotulado y garantía."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-106",
@@ -8034,15 +8076,27 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Legal: Promesa de alivio de dolor (salud)."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "no_pasa",
+     "condicion": "Promesa de alivio de dolor (salud)."
+    }
+   },
+   "motivo_descarte": "Promesa de alivio de dolor (salud)."
   },
   {
    "id": "P-107",
@@ -8057,15 +8111,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Certificado grado alimenticio."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-108",
@@ -8080,15 +8148,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Certificado alimenticio; sin aceite."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio; sin aceite."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-109",
@@ -8103,15 +8185,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Certificado alimenticio."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-110",
@@ -8126,15 +8222,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: No decir 'aprobado TSA'."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "No decir 'aprobado TSA'."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    }
+   }
   },
   {
    "id": "P-111",
@@ -8149,15 +8259,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Normativa juguetes/imanes, edad 8+."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Normativa juguetes/imanes, edad 8+."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-112",
@@ -8172,15 +8296,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Sin diseños con licencia."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin diseños con licencia."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    }
+   }
   },
   {
    "id": "P-113",
@@ -8195,15 +8333,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Certificado alimenticio."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio."
+    },
+    "marcas": {
+     "veredicto": "pasa"
+    }
+   }
   },
   {
    "id": "P-114",
@@ -8218,15 +8370,29 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (marketplaces_globales)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "filtrado",
+     "nota": "Legal: Juguete: normativa y política de armas en anuncios."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Juguete: normativa y política de armas en anuncios."
+    },
+    "marcas": {
+     "veredicto": "en_riesgo"
+    }
+   }
   }
  ]
 }
