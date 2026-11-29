@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T07:15:51Z",
+ "actualizado": "2026-11-29T12:00:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -6466,7 +6466,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6493,6 +6493,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificador: dudoso; cotizador: falta_cotizar"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Costo/margen/precio ESTIMADOS: falta_cotizar; escenario: costo ≤$14.095 a $29.990 o ≤$16.445 a $34.990 da 40% | precio 34.990; pack 2 a 59.990 (35,5%)"
     }
    ],
    "legal": {
@@ -6568,6 +6573,19 @@
     "dato": "estimado",
     "fecha": "2026-11-29",
     "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; escenario: costo ≤$14.095 a $29.990 o ≤$16.445 a $34.990 da 40%",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; escenario: costo ≤$14.095 a $29.990 o ≤$16.445 a $34.990 da 40%"
+   },
+   "precio": {
+    "dato": "estimado",
+    "nota": "precio 34.990; pack 2 a 59.990 (35,5%)"
    }
   },
   {
@@ -7385,7 +7403,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "CJ lo lista como oportunidad nov-dic (blog, sin verificar) | ML 2026-11-28: mediana $10120 vs estimado $19990 (>1,3x), carril anuncios se mantiene.",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7422,6 +7440,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificador: dudoso (CJ no confiable); cotizador: falta_cotizar"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Costo/margen/precio ESTIMADOS: costo $13.000 (est.) vs mediana ML $10.120: no hay precio que dé 40% y compita | no compite"
     }
    ],
    "legal": {
@@ -7492,6 +7515,19 @@
     "dato": "estimado",
     "fecha": "2026-11-29",
     "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "costo $13.000 (est.) vs mediana ML $10.120: no hay precio que dé 40% y compita",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "dato": "estimado",
+    "nota": "costo $13.000 (est.) vs mediana ML $10.120: no hay precio que dé 40% y compita"
+   },
+   "precio": {
+    "dato": "estimado",
+    "nota": "no compite"
    }
   },
   {
@@ -7506,7 +7542,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
    "url": "https://cjdropshipping.com/blogs/winning-products/Best-Dropshipping-Products-November-2026",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7538,6 +7574,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificador: dudoso (CJ no confiable); cotizador: falta_cotizar"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Costo/margen/precio ESTIMADOS: falta_cotizar; costo máx 40% ≈ $14.095 | precio 29.990"
     }
    ],
    "legal": {
@@ -7608,6 +7649,19 @@
     "dato": "estimado",
     "fecha": "2026-11-29",
     "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; costo máx 40% ≈ $14.095",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; costo máx 40% ≈ $14.095"
+   },
+   "precio": {
+    "dato": "estimado",
+    "nota": "precio 29.990"
    }
   },
   {
@@ -8025,7 +8079,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Gadget viral citado por Katie Couric; sin precio en Chile",
    "url": "https://katiecouric.com/?p=96911",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -8057,6 +8111,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificador: dudoso; cotizador: falta_cotizar"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Costo/margen/precio ESTIMADOS: falta_cotizar; costo máx 40% ≈ $7.500 | sin lectura de mercado"
     }
    ],
    "legal": {
@@ -8120,6 +8179,19 @@
     "dato": "estimado",
     "fecha": "2026-11-29",
     "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; costo máx 40% ≈ $7.500",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "dato": "estimado",
+    "nota": "falta_cotizar; costo máx 40% ≈ $7.500"
+   },
+   "precio": {
+    "dato": "estimado",
+    "nota": "sin lectura de mercado"
    }
   },
   {
@@ -8134,7 +8206,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Citado por Today.com como viral en TikTok; puede estar bajo $15.000",
    "url": "https://www.today.com/shop/tiktok-products-t188025?cid=sm_npd_td_tw_ma",
-   "estado": "finanzas",
+   "estado": "juez",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -8166,6 +8238,11 @@
      "fecha": "2026-11-29",
      "etapa": "finanzas",
      "nota": "Verificador: dudoso; cotizador: falta_cotizar"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "finanzas",
+     "nota": "Costo/margen/precio ESTIMADOS: costo $4.181-4.343 sin flete internacional (20+ días); margen 59,8% antes del flete | precio 15.990; pack 3 a 39.990"
     }
    ],
    "legal": {
@@ -8229,6 +8306,19 @@
     "dato": "estimado",
     "fecha": "2026-11-29",
     "nota": "Ningún proveedor con costo real; mensajes de cotización redactados (P-100 sin proveedor local)"
+   },
+   "costo_puesto": {
+    "dato": "estimado",
+    "nota": "costo $4.181-4.343 sin flete internacional (20+ días); margen 59,8% antes del flete",
+    "fecha": "2026-11-29"
+   },
+   "margen": {
+    "dato": "estimado",
+    "nota": "costo $4.181-4.343 sin flete internacional (20+ días); margen 59,8% antes del flete"
+   },
+   "precio": {
+    "dato": "estimado",
+    "nota": "precio 15.990; pack 3 a 39.990"
    }
   },
   {
@@ -9164,7 +9254,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.meganoticias.cl/nacional/453234-kit-de-emergencia-temblores-terremotos-senapred-seo.html",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9176,6 +9266,16 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: proveedores. Mejor demanda/video del lote; exigir lista exacta y UN38.3"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: Tienda ML todoventaschile22 (local, falta_cotizar); Made-in-China kit terremoto 1 persona (china, falta_cotizar). Falta verificar y cotizar (próximo turno)"
     }
    ],
    "legal": {
@@ -9186,7 +9286,28 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Mejor demanda/video del lote; exigir lista exacta y UN38.3",
+    "siguiente_estado": "proveedores",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "proveedores": [
+    {
+     "nota": "Tienda ML todoventaschile22 (local, falta_cotizar); Made-in-China kit terremoto 1 persona (china, falta_cotizar)",
+     "dato": "real parcial, verificacion pendiente",
+     "fecha": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "P-116",
@@ -9359,7 +9480,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.paris.cl/caja-de-herramientas-manuales-100-piezas-maletin-portatil-MKQGPLAQTN.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9371,6 +9492,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: descartado. Paris vende igual a $28.980; acero flojo; marketplaces ≤3"
     }
    ],
    "legal": {
@@ -9381,7 +9507,22 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Paris vende igual a $28.980; acero flojo; marketplaces ≤3",
+    "siguiente_estado": "descartado",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "motivo_descarte": "Paris vende igual a $28.980; acero flojo; marketplaces ≤3"
   },
   {
    "id": "P-118",
@@ -9554,7 +9695,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/cortinas-termicas",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9566,6 +9707,16 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: proveedores. Precio dentro de 1,3x de Falabella $15.990; estacional (pedir antes del 15-abr-2027)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: Falabella vendedor externo 80x200 (local); ManoMano/eBay referencias; cotizar CJ/AliExpress/1688 100x210. Falta verificar y cotizar (próximo turno)"
     }
    ],
    "legal": {
@@ -9576,7 +9727,28 @@
     "marcas": {
      "veredicto": "en_riesgo"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Precio dentro de 1,3x de Falabella $15.990; estacional (pedir antes del 15-abr-2027)",
+    "siguiente_estado": "proveedores",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "proveedores": [
+    {
+     "nota": "Falabella vendedor externo 80x200 (local); ManoMano/eBay referencias; cotizar CJ/AliExpress/1688 100x210",
+     "dato": "real parcial, verificacion pendiente",
+     "fecha": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "P-120",
@@ -9588,7 +9760,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.easy.cl/piso-de-ducha-para-bano-con-altura-regulable-mk1kva7u68/p",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9600,6 +9772,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: descartado. Riesgo de seguridad, video 3, 23% sobre Lider $34.990"
     }
    ],
    "legal": {
@@ -9610,7 +9787,22 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Riesgo de seguridad, video 3, 23% sobre Lider $34.990",
+    "siguiente_estado": "descartado",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "motivo_descarte": "Riesgo de seguridad, video 3, 23% sobre Lider $34.990"
   },
   {
    "id": "P-121",
@@ -9622,7 +9814,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/barrera-seguridad-puerta-escalera",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9634,6 +9826,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: descartado. Mercado saturado, falta EN 1930, riesgo en escaleras"
     }
    ],
    "legal": {
@@ -9644,7 +9841,22 @@
     "marcas": {
      "veredicto": "en_riesgo"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Mercado saturado, falta EN 1930, riesgo en escaleras",
+    "siguiente_estado": "descartado",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "motivo_descarte": "Mercado saturado, falta EN 1930, riesgo en escaleras"
   },
   {
    "id": "P-122",
@@ -9656,7 +9868,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/red-proteccion-balcon-gatos",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9668,6 +9880,16 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: proveedores. Video 8, pocos vendedores, demanda creciente en verano; Easy $15.990"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Buscador: Vinipets/Easy Wonder Cat 4x3 $15.990 (local); Easy kit 1,5x1,5 $19.990; Alibaba red anti-UV USD 5,64-6,44 MOQ 200 (china); GoldSupplier kit (falta_cotizar). Falta verificar y cotizar (próximo turno)"
     }
    ],
    "legal": {
@@ -9678,7 +9900,28 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Video 8, pocos vendedores, demanda creciente en verano; Easy $15.990",
+    "siguiente_estado": "proveedores",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "proveedores": [
+    {
+     "nota": "Vinipets/Easy Wonder Cat 4x3 $15.990 (local); Easy kit 1,5x1,5 $19.990; Alibaba red anti-UV USD 5,64-6,44 MOQ 200 (china); GoldSupplier kit (falta_cotizar)",
+     "dato": "real parcial, verificacion pendiente",
+     "fecha": "2026-11-29"
+    }
+   ]
   },
   {
    "id": "P-123",
@@ -9690,7 +9933,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/reposapies-escritorio",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9702,6 +9945,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: descartado. Precio sobre 1,3x del mercado ($7.990-16.990), video 4"
     }
    ],
    "legal": {
@@ -9712,7 +9960,22 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Precio sobre 1,3x del mercado ($7.990-16.990), video 4",
+    "siguiente_estado": "descartado",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "motivo_descarte": "Precio sobre 1,3x del mercado ($7.990-16.990), video 4"
   },
   {
    "id": "P-124",
@@ -9755,7 +10018,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/kit-emergencia-auto-triangulos",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9767,6 +10030,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "analistas",
+     "nota": "Redactor: descartado. Precio $5.000-13.000 sobre retail con extintor; Legal en_riesgo; tarde"
     }
    ],
    "legal": {
@@ -9777,7 +10045,22 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "dato": "estimado"
+    },
+    "marketplaces": {
+     "dato": "retail real, ML 403 sin lectura"
+    }
+   },
+   "ficha": {
+    "resumen": "Precio $5.000-13.000 sobre retail con extintor; Legal en_riesgo; tarde",
+    "siguiente_estado": "descartado",
+    "fuente": "redactor-de-fichas 2026-11-29"
+   },
+   "motivo_descarte": "Precio $5.000-13.000 sobre retail con extintor; Legal en_riesgo; tarde"
   },
   {
    "id": "P-126",
@@ -9812,6 +10095,436 @@
      "veredicto": "en_riesgo"
     }
    }
+  },
+  {
+   "id": "P-127",
+   "nombre": "Máquina manual para pasta de acero inoxidable (rodillo + cortador de fideos)",
+   "descripcion": "Máquina de manivela que estira la masa y la corta en tallarines y fettuccine.",
+   "problema": "",
+   "nicho": "cocina",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Real: Falabella genéricas $17.000-$24.000 (https://www.falabella.com/falabella-cl/shop/sobadora-manual); sin cifras de ventas",
+   "url": "https://www.falabella.com/falabella-cl/shop/sobadora-manual",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio; sin marcas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "No usar Marcato/Imperia; revisar INAPI",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-128",
+   "nombre": "Set de ollas de camping de aluminio con mangos plegables (7-10 piezas)",
+   "descripcion": "Olla, sartén, tapa y tazas que encajan en una bolsa de malla.",
+   "problema": "",
+   "nicho": "camping",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Real: Falabella set aluminio $16.990 y 10 piezas $34.990 (https://www.falabella.com/falabella-cl/shop/set-de-picnic); sin ventas",
+   "url": "https://www.falabella.com/falabella-cl/shop/set-de-picnic",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado alimenticio; sin hornilla ni gas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Genérico, sin Sea to Summit",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-129",
+   "nombre": "Comedero y bebedero elevado doble ajustable para perro (5 alturas, plato antivoracidad)",
+   "descripcion": "Soporte con dos platos que sube o baja según el perro.",
+   "problema": "",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Real: Paris $27.990, Petscool $20.990, Sodimac $18.990; sin ventas; competencia alta",
+   "url": "https://www.paris.cl/plato-doble-alto-altura-ajustable-14lt-pets-fun-MK92AU3KA7.html",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Ficha de material; sin promesas de salud",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Patente US10709107B2 (plato antivoracidad): leer reivindicaciones y revisar INAPI antes de TEST",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-130",
+   "nombre": "Soporte de pared para controles y consola (PS5 / Xbox / Switch)",
+   "descripcion": "Estante pequeño con ganchos para controles y audífonos.",
+   "problema": "",
+   "nicho": "gamers",
+   "publico": "",
+   "precio_estimado_clp": 29990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Real: ML tienda truemaker3d $28.560; sin ventas; vender sin licencias de marca",
+   "url": "https://www.mercadolibre.cl/pagina/truemaker3d",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/pasa)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin logos de consolas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "Sin logos",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-131",
+   "nombre": "Lámpara de camping recargable solar/USB con gancho e imán (pack de 2)",
+   "descripcion": "Lámpara LED colgante con panel solar y batería interna.",
+   "problema": "",
+   "nicho": "camping",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: hay publicaciones en ML Chile sin precio; lleva batería de litio (Legal)",
+   "url": "https://www.mercadolibre.cl/shorts/clips/liTwoM/pack-2-lampara-camping-solar-recargable-blanco",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (en_riesgo/pasa)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Batería de litio: ficha y UN38.3, solo USB/solar, rotulado",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "Sin marcas",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-132",
+   "nombre": "Soporte portátil para caña de pescar con estaca o trípode (pesca de playa)",
+   "descripcion": "Soporte plegable de aluminio que se clava en la arena y sostiene 1-3 cañas.",
+   "problema": "",
+   "nicho": "pesca",
+   "publico": "",
+   "precio_estimado_clp": 22990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: sin precio chileno del producto",
+   "url": "https://www.lider.cl/ip/deportes-acuaticos/estuche-para-cana-de-pescar-bolsa-plegable-para-cana-de-pescar-soporte-para-cana-de-pescar-125cm/00078732943104",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/pasa)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin condición",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "Sin marcas",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-133",
+   "nombre": "Kit de bordado punch needle (aguja mágica) para principiantes",
+   "descripcion": "Aguja, bastidor, tela impresa e hilos para hacer cojines o cuadros.",
+   "problema": "",
+   "nicho": "manualidades",
+   "publico": "",
+   "precio_estimado_clp": 17990,
+   "carril": "anuncios",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: moda en redes, sin link; kit crochet cercano tenía mediana ML $10.120",
+   "url": "",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/pasa)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Etiqueta textil; 14+ por agujas",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "Patrones genéricos",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-134",
+   "nombre": "Lanzador manual de pelotas para perro (con 2 pelotas)",
+   "descripcion": "Palo con copa que lanza y recoge la pelota sin tocarla.",
+   "problema": "",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 16990,
+   "carril": "anuncios",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: sin precio chileno",
+   "url": "",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin promesas de conducta",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Dupe de Chuckit: lanzador genérico de otro diseño",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-135",
+   "nombre": "Tijera de podar con trinquete",
+   "descripcion": "Tijera de jardín con trinquete que corta ramas de hasta 2,5 cm con poca fuerza.",
+   "problema": "",
+   "nicho": "jardinería",
+   "publico": "",
+   "precio_estimado_clp": 16990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: sin precio chileno; mucha competencia de ferreterías",
+   "url": "",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (pasa/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo como herramienta de jardín",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Sin Felco/Fiskars",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-136",
+   "nombre": "Mini inflador portátil recargable con manómetro (auto, bici, balones)",
+   "descripcion": "Compresor pequeño con batería y corte automático de presión.",
+   "problema": "",
+   "nicho": "autos",
+   "publico": "",
+   "precio_estimado_clp": 29990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: sin precio chileno; batería de litio (Legal)",
+   "url": "",
+   "estado": "filtrado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Pasa filtro legal (en_riesgo/en_riesgo)"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Batería de litio: solo USB, UN38.3, rotulado",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "nota": "Litigio de patentes en infladores; sin función arrancador",
+     "dato": "estimado/real parcial"
+    }
+   }
+  },
+  {
+   "id": "P-137",
+   "nombre": "Manguera de jardín expandible 15 m con pistola de 7 modos",
+   "descripcion": "Manguera de tela que se expande con el agua, con pistola multichorro.",
+   "problema": "",
+   "nicho": "jardinería",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado: sin precio chileno; producto conocido hace años",
+   "url": "",
+   "estado": "descartado",
+   "creado": "2026-11-29",
+   "historial": [
+    {
+     "fecha": "2026-11-29",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "legal",
+     "nota": "Descartado por marcas/patentes: Patentes vigentes y litigios de mangueras expandibles (XHose/Flex-Able): imita marca"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin nombres de marca",
+     "dato": "estimado (reglas_legales.md)"
+    },
+    "marcas": {
+     "veredicto": "no_pasa",
+     "nota": "Patentes vigentes y litigios de mangueras expandibles (XHose/Flex-Able): imita marca",
+     "dato": "estimado/real parcial"
+    }
+   },
+   "motivo_descarte": "Patentes vigentes y litigios de mangueras expandibles (XHose/Flex-Able): imita marca"
   }
  ]
 }

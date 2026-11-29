@@ -1,6 +1,178 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T11:03:35Z",
+   "fin": "2026-11-29T12:00:00Z",
+   "acciones": [
+    "Cazador (nichos_pasion): 11 ideas P-127..P-137",
+    "Legal: P-137 descartado (patentes); 10 a filtrado",
+    "Analistas P-115..P-125: P-115, P-119, P-122 a proveedores; P-117, P-120, P-121, P-123, P-125 descartados",
+    "Proveedores: buscados para P-115, P-119, P-122 (falta verificar y cotizar)",
+    "Finanzas: P-081, P-093, P-094, P-100, P-101 pasan a juez con costo estimado",
+    "P-115..P-125 sin lectura de ML (la tomará /ml en el Mac)",
+    "No hubo turno del Juez (hubo uno hace menos de 24 h)"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-127..P-137"
+     ],
+     "resultado": "ok",
+     "nota": "11 ideas de nichos de pasión"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-127..P-137"
+     ],
+     "resultado": "ok",
+     "nota": "2 en riesgo (baterías)"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-127..P-137"
+     ],
+     "resultado": "ok",
+     "nota": "P-137 no pasa; 5 en riesgo"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "ok",
+     "nota": "Tendencias estimadas, sin Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "ok",
+     "nota": "Anuncios activos no verificados"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "falla",
+     "nota": "ML 403; solo precios de retail"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "ok",
+     "nota": "Riesgo estimado, sin reseñas reales"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-115..P-125"
+     ],
+     "resultado": "ok",
+     "nota": "3 a proveedores, 5 descartados"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-115",
+      "P-119",
+      "P-122"
+     ],
+     "resultado": "ok",
+     "nota": "Proveedores sin precio salvo retail"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Costos estimados, casi todos falta_cotizar"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Escenarios; P-101 mejor"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Precios y packs estimados"
+    },
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-115..P-126"
+     ],
+     "resultado": "ok",
+     "nota": "Sin lecturas en ml_chrome para estos"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre dio 403 al analista de marketplaces: sin ventas ni precios de ML para P-115..P-125 (no se inventaron)"
+   ],
+   "busquedas_aprox": 87,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 11,
+    "proveedores": 3,
+    "finanzas": 0,
+    "juez": 20,
+    "TEST": 0,
+    "HOLD": 5,
+    "KILL": 29,
+    "descartado": 69
+   },
+   "resumen": "Entraron 11 ideas nuevas (1 cae por patentes). De 8 productos analizados, 3 pasan a proveedores y 5 caen por precio o riesgo. Cinco productos de finanzas quedan en el Juez con costo estimado; no hay TEST."
+  },
+  {
    "inicio": "2026-11-29T07:03:44Z",
    "fin": "2026-11-29T07:15:51Z",
    "acciones": [

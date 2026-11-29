@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-29T07:15:51Z",
+ "actualizado": "2026-11-29T12:00:00Z",
  "informe": {
-  "titulo": "Turno de mañana: 12 ideas nuevas, 5 llegan al Juez, ninguna deja 40% de margen",
-  "resumen": "El Cazador trajo 12 ideas de problemas cotidianos (emergencias, hogar, mascotas); Legal descartó 1 y 5 más cayeron por precio o competencia. Cinco productos recorrieron proveedores y finanzas. Ninguno tiene costo real confirmado y ninguno da 40% de margen a un precio que compita.",
+  "titulo": "Turno de mediodía: 11 ideas nuevas, 5 pasan a Juez sin costo real, 5 caen por precio",
+  "resumen": "El Cazador trajo 11 ideas de nichos de pasión; Legal descartó la manguera expandible por patentes. De las 8 ideas de emergencia/hogar, 3 avanzan a proveedores (mochila de sismos, cortina térmica y red para gatos) y 5 caen por precio o riesgo. Cinco productos de finanzas quedan listos para el Juez con costo estimado; ninguno puede ser TEST.",
   "destacados": [
-   "Radio de emergencia P-116: costo real de fábrica US$11,90 (mínimo 500 u), pero puesto en Chile cuesta ~$24.500 y el mercado la vende a ~$22.000: sin ganancia",
-   "Bidón plegable P-118 es el mejor: ~14% de margen a $19.990; mejoraría si wincar cotiza muy barato",
-   "Descartados por precio real: neceser ($9.990 vs $17.990), tapas de silicona ($8.000 vs $15.990), candado TSA, pistola de agua ($7.990 vs $17.990)",
-   "5 mensajes de cotización listos como borrador (nada enviado)"
+   "Red de seguridad para gatos P-122: mejor video (8) y demanda creciente en verano; Easy la vende a $15.990 y hay que pedir antes del 5-dic (China) o 20-dic (local)",
+   "Gel limpiador de auto P-101: margen estimado ~60% (costo $4.343 sin flete internacional, 20+ días)",
+   "Kit de crochet P-093: costo $13.000 vs mercado $10.120: no hay precio que dé 40% y compita",
+   "Caen: maletín 100 piezas (Paris lo vende más barato), taburete de ducha, barrera de seguridad, reposapiés y kit de carretera"
   ],
   "riesgos": [
-   "Sin costo real de proveedor en 4 de 5 productos: no hay TEST posible",
-   "ML (403) y Meta no se pueden leer: demanda y anuncios estimados",
-   "La fuente problemas_cotidianos_chile ya da pocas ideas nuevas"
+   "MercadoLibre dio 403: precios solo de retail, sin ventas reales; falta lectura de /ml",
+   "Ningún producto tiene costo real de proveedor: no hay TEST posible",
+   "No hubo turno del Juez (hubo uno hace menos de 24 h; próximo 23 UTC)"
   ]
  },
  "decisiones_pendientes": [
