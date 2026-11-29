@@ -1,6 +1,254 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-29T03:03:54Z",
+   "fin": "2026-11-29T04:05:00Z",
+   "acciones": [
+    "Cazador: 12 ideas (marketplaces_globales)",
+    "Legal: P-106 descartado, 11 a filtrado",
+    "6 descartados por precio de mercado real",
+    "P-096 y P-107 a proveedores",
+    "10 productos pasan a juez con costo estimado; 5 a finanzas",
+    "4 mensajes de cotización por enviar"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios",
+    "validador-de-demanda",
+    "analista-de-marketplaces",
+    "espia-de-anuncios",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-103..P-114"
+     ],
+     "resultado": "ok",
+     "nota": "12 candidatos de marketplaces_globales, todos estimados"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-103..P-114"
+     ],
+     "resultado": "ok",
+     "nota": "P-106 no pasa (promesa de salud); 4 en riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-103..P-114"
+     ],
+     "resultado": "ok",
+     "nota": "4 en riesgo, sin no_pasa"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Todos dudosos; CJ no confiable para Navidad"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-100",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "Todos falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-081",
+      "P-093",
+      "P-094",
+      "P-101"
+     ],
+     "resultado": "ok",
+     "nota": "4 borradores en pendientes"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060",
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070",
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "Solo 3 con costo estimado; resto sin dato"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060",
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070",
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "Margen calculable en 4"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-055",
+      "P-058",
+      "P-060",
+      "P-063",
+      "P-066",
+      "P-068",
+      "P-070",
+      "P-080",
+      "P-083",
+      "P-084"
+     ],
+     "resultado": "ok",
+     "nota": "Precios con mercado real de ML"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "Demanda estimada, sin Trends"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "Precios de retail reales; ML 403"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "Anuncios no legibles; estimado"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "Reseñas de fuentes externas"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-096",
+      "P-097",
+      "P-102",
+      "P-104",
+      "P-105",
+      "P-107",
+      "P-108",
+      "P-113"
+     ],
+     "resultado": "ok",
+     "nota": "2 avanzan, 6 descartados"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre devolvió 403: sin precios ni ventas de ML para P-096..P-113",
+    "Meta Ad Library y TikTok no legibles: anuncios estimados",
+    "Sin costo real de proveedor en ningún producto de finanzas/juez",
+    "No es turno del Juez (23 UTC): mentores y Juez no corrieron"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 5,
+    "descartado": 57,
+    "juez": 10,
+    "finanzas": 5,
+    "proveedores": 2,
+    "filtrado": 6
+   },
+   "resumen": "Entraron 12 ideas; 1 cayó en Legal y 6 por precio real de mercado. P-096 y P-107 avanzan a proveedores y 10 productos quedan listos para el Juez con costo estimado. Ningún TEST posible sin costo real."
+  },
+  {
    "inicio": "2026-11-28T23:03:54Z",
    "fin": "2026-11-28T23:50:00Z",
    "acciones": [

@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-28T23:50:00Z",
+ "actualizado": "2026-11-29T04:05:00Z",
  "informe": {
-  "titulo": "Turno nocturno: 4 ideas descartadas por precio, 4 avanzan a proveedores, ninguna llega a TEST",
-  "resumen": "Entraron al análisis 8 ideas con lectura de MercadoLibre. 4 cayeron por guerra de precios en ML antes de analizarse y otras 4 por saturación o ventana de Navidad cerrada. Avanzan a proveedores el kit de crochet, el kit 3D de madera, el cortador de frutas y el gel limpiador, pero sin precio real de proveedor. P-047 y P-050 quedan en HOLD: con el costo real de AliExpress no hay margen. La mochila de picnic (P-083) es la única de finanzas cercana a tener margen.",
+  "titulo": "Turno de madrugada: entran 12 ideas, 6 caen, 10 productos listos para el Juez, ninguno con costo real",
+  "resumen": "El Cazador trajo 12 ideas de marketplaces globales; Legal descartó 1 y 11 pasaron. De 8 analizadas, 6 caen porque el mercado chileno las vende mucho más barato de lo que estimábamos, y 2 (almohada de rodillas y escurridor plegable) avanzan a proveedores. Los 10 productos de finanzas quedaron con margen calculado pero costo estimado, así que el Juez no podrá dar TEST. MercadoLibre sigue dando 403.",
   "destacados": [
-   "Descartados: P-071, P-072, P-074, P-092 (precio ML muy bajo) y P-073, P-095, P-098, P-099 (saturados o sin margen).",
-   "P-093 kit crochet: +100 vendidos en ML a $10.120; solo sirve con costo puesto ≤ ~$5.500 y stock en Chile.",
-   "P-083 mochila picnic: ML vende a $44.609 (+100 vendidos); con costo $32.016 daría 19,7%, hay que negociar costo.",
-   "P-047 y P-050 en HOLD hasta el 1-dic; si no hay costo en Chile (≤$3.000 y <$17.000), KILL el 4-dic."
+   "Descartados por precio real: bandeja de bambú ($8.990 vs nuestro $24.990), moldes de hielo ($4.490 vs $15.990), cuerda de saltar ($3.990-9.490 vs $15.990)",
+   "Almohada de rodillas (P-096) y escurridor plegable (P-107): Falabella los vende a ~$13.000; solo sirven si el costo real deja margen a ~$15.000",
+   "P-066 estante bajo lavaplatos y P-070 tabla de cortar son los únicos con margen posible, pero con costo muy bajo aún sin confirmar",
+   "4 mensajes de cotización listos para enviar (P-081, P-093, P-094, P-101)"
   ],
   "riesgos": [
-   "Ninguna idea tiene costo real de proveedor chileno: sin eso no hay TEST.",
-   "Dropi con la sesión del dueño cerrada impidió leer P-002, P-035, P-047 y P-050.",
-   "Para P-098 a P-101 faltan lecturas de ML (bloqueado 403 en la búsqueda web)."
+   "Sin costo real de proveedor en ningún producto: nada puede llegar a TEST",
+   "ML (403) y Meta/TikTok no se pueden leer: demanda y anuncios estimados",
+   "P-080 y P-084 tienen margen negativo con el costo estimado"
   ]
  },
  "decisiones_pendientes": [

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T23:50:00Z",
+ "actualizado": "2026-11-29T04:00:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -7699,7 +7699,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Típico de anuncios Meta de bienestar; sin verificar",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7711,6 +7711,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): sin promesas de salud"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Analistas y Redactor: Falabella a $13.990: fijar precio ~$14.990-15.990; buscar costo real."
     }
    ],
    "legal": {
@@ -7722,6 +7727,11 @@
      "veredicto": "pasa",
      "nota": ""
     }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Falabella a $13.990: fijar precio ~$14.990-15.990; buscar costo real.",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -7736,7 +7746,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Categoría con anuncios en Meta según Trendtrack; sin cifras",
    "url": "https://www.trendtrack.io/es/blog-post/los-mejores-productos-en-meta-para-dropshipping-en-2026",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -7748,6 +7758,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): grado alimenticio si se muestra comida"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Retail real $8.990-11.990 vs nuestro $24.990; saturado."
     }
    ],
    "legal": {
@@ -7759,7 +7774,13 @@
      "veredicto": "pasa",
      "nota": ""
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail real $8.990-11.990 vs nuestro $24.990; saturado.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Retail real $8.990-11.990 vs nuestro $24.990; saturado."
   },
   {
    "id": "P-098",
@@ -8145,7 +8166,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Idea de temporada; pesado (+3 kg), el despacho puede quitar el margen",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -8157,6 +8178,11 @@
      "fecha": "2026-11-28",
      "etapa": "legal",
      "nota": "Pasa Legal (pasa): no usar el nombre Jenga"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Temporada casi cerrada, 12 kg, marca Jenga, devolución alta."
     }
    ],
    "legal": {
@@ -8168,7 +8194,13 @@
      "veredicto": "pasa",
      "nota": "no usar 'Jenga' (marca registrada)"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Temporada casi cerrada, 12 kg, marca Jenga, devolución alta.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Temporada casi cerrada, 12 kg, marca Jenga, devolución alta."
   },
   {
    "id": "P-103",
@@ -8220,7 +8252,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8232,6 +8264,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Sin promesas de bajar de peso."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Retail $8.178-16.990 vs $19.990; 8+ publicaciones iguales."
     }
    ],
    "legal": {
@@ -8242,7 +8279,13 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail $8.178-16.990 vs $19.990; 8+ publicaciones iguales.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Retail $8.178-16.990 vs $19.990; 8+ publicaciones iguales."
   },
   {
    "id": "P-105",
@@ -8257,7 +8300,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8269,6 +8312,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Pila botón: rotulado y garantía."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Retail $3.990-9.490 vs $15.990; devolución alta; Legal en riesgo."
     }
    ],
    "legal": {
@@ -8279,7 +8327,13 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail $3.990-9.490 vs $15.990; devolución alta; Legal en riesgo.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Retail $3.990-9.490 vs $15.990; devolución alta; Legal en riesgo."
   },
   {
    "id": "P-106",
@@ -8329,7 +8383,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8341,6 +8395,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Certificado grado alimenticio."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "proveedores",
+     "nota": "Analistas y Redactor: Video alto, guerra media; pedir certificado alimenticio; precio ~$13.990-15.990."
     }
    ],
    "legal": {
@@ -8351,6 +8410,11 @@
     "marcas": {
      "veredicto": "pasa"
     }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Video alto, guerra media; pedir certificado alimenticio; precio ~$13.990-15.990.",
+    "fecha": "2026-11-29"
    }
   },
   {
@@ -8366,7 +8430,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8378,6 +8442,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Certificado alimenticio; sin aceite."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Retail $6.990-9.990 vs $15.990; video bajo."
     }
    ],
    "legal": {
@@ -8388,7 +8457,13 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail $6.990-9.990 vs $15.990; video bajo.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Retail $6.990-9.990 vs $15.990; video bajo."
   },
   {
    "id": "P-109",
@@ -8551,7 +8626,7 @@
    "evidencia": "Estimado: producto frecuente en listas de marketplaces globales; sin ranking verificado ni precio chileno.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -8563,6 +8638,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Legal: Certificado alimenticio."
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Analistas y Redactor: Retail $4.490-4.990 vs $15.990; demanda baja."
     }
    ],
    "legal": {
@@ -8573,7 +8653,13 @@
     "marcas": {
      "veredicto": "pasa"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail $4.490-4.990 vs $15.990; demanda baja.",
+    "fecha": "2026-11-29"
+   },
+   "motivo_descarte": "Retail $4.490-4.990 vs $15.990; demanda baja."
   },
   {
    "id": "P-114",
