@@ -8716,7 +8716,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Botiquín solo sin medicamentos; no decir mascarilla médica; sin comida ni agua"
+    }
+   }
   },
   {
    "id": "P-116",
@@ -8736,7 +8742,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Batería de litio: certificado y rotulado; confirmar SEC"
+    }
+   }
   },
   {
    "id": "P-117",
@@ -8756,7 +8768,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Rotulado en español"
+    }
+   }
   },
   {
    "id": "P-118",
@@ -8776,7 +8794,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Certificado grado alimenticio"
+    }
+   }
   },
   {
    "id": "P-119",
@@ -8796,7 +8820,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Etiquetado textil e imanes bien cosidos"
+    }
+   }
   },
   {
    "id": "P-120",
@@ -8816,7 +8846,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin frases médicas; carga máxima real"
+    }
+   }
   },
   {
    "id": "P-121",
@@ -8836,7 +8872,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Certificado de seguridad; advertencia de supervisión"
+    }
+   }
   },
   {
    "id": "P-122",
@@ -8856,7 +8898,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "No prometer 100% seguridad"
+    }
+   }
   },
   {
    "id": "P-123",
@@ -8876,7 +8924,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Sin frases de salud"
+    }
+   }
   },
   {
    "id": "P-124",
@@ -8888,15 +8942,26 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://listado.mercadolibre.cl/almohada-cuna-reflujo",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
      "fecha": "2026-11-29",
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-11-29",
+     "etapa": "descartado",
+     "nota": "Legal: Promete efecto en reflujo (ISP, política de anuncios)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "no_pasa",
+     "condicion": "Promete efecto en reflujo (ISP, política de anuncios)"
+    }
+   }
   },
   {
    "id": "P-125",
@@ -8916,7 +8981,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Norma exige también extintor; no decir 'cumple la ley'; confirmar en BCN (sin verificar)"
+    }
+   }
   },
   {
    "id": "P-126",
@@ -8936,7 +9007,13 @@
      "etapa": "cola",
      "nota": "Cazador (problemas_cotidianos_chile)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Ficha de carga y ensayo real; no prometer 'antisísmico'"
+    }
+   }
   }
  ]
 }
