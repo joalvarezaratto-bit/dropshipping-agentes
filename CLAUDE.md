@@ -47,5 +47,10 @@ El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conver
 ## Equipo TikTok
 Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el Mac con Chrome) lee TikTok, Dropi y MercadoLibre; en la nube el **Radar global** ve lo viral fuera de Chile, el **Analista de ola** mide si llegamos a tiempo, el **Analista de creativos** ve si podemos hacer un video que venda, y el **Jefe de tendencias** elige qué entra a la cola (`turno.md`, paso 1b).
 
+## Manuales (lo aprendido de los 19 mentores)
+- `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.
+- `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.
+- El **Publicador de MercadoLibre** (`publicador-mercadolibre`) arma la publicación lista para copiar del producto elegido.
+
 ## Consejo de mentores
 En `mentores/` hay una base de conocimiento por cada tutor estudiado (Fogarty, St-Germain, Mr. Click, Ben Heath, etc.) y en `.claude/agents/mentor-*.md` un bot que razona con sus criterios públicos. Opinan sobre los productos antes del Juez y el dueño puede hablar con ellos con `/mentor <nombre>` o reunirlos con `/mentor consejo P-NNN`. **Los mentores opinan, no deciden**, y no son las personas reales.

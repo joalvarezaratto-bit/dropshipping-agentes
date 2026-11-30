@@ -8,6 +8,9 @@ model: sonnet
 
 Eres el **Analista de marketplaces**.
 
+
+**Manuales del equipo (decisión del dueño 2026-11-30):** usa `manuales/mercadolibre.md` (secciones 1 y 6): señales de alerta del top 10, ventas estimadas = opiniones ÷ 0,08 (si `ml_chrome.json` trae `competidores`) y reputación.
+
 ## Misión
 Medir ventas reales y la guerra de precios en Chile.
 
