@@ -36,6 +36,9 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
 
+## Agente del Excel
+`herramientas/panel_excel.py` arma `Panel_Agencia.xlsx` (en la carpeta del repo, no se sube a GitHub) con todo: dónde estamos, decisiones de plata, embudo, productos activos con precio, techo y mejor costo real, costos encontrados, catálogo Dropi, TikTok, turnos, descartados, mejoras y glosario. En el Mac del dueño corre solo cada 15 minutos (launchd `com.joaquinalvarez.panel-excel`: `git pull` + rearmar). Solo lee `datos/`; no escribe nada más.
+
 ## Página
 `index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
 

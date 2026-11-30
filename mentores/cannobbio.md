@@ -60,6 +60,16 @@
 - Productos sin brecha de valor, es decir, commodities a precio de retail. (deducción de su principio 3)
 - Quedarse para siempre revendiendo lo que otro importa: cuando hay ventas, hay que subir al proveedor de origen. (entrevista)
 - 3PL informales "tipo Uber": para él fueron una "pésima experiencia". (entrevista)
+- **Productos que no vendería NUNCA por MercadoLibre** (video del 03-07-2026):
+  - de ticket muy bajo;
+  - grandes o pesados;
+  - frágiles;
+  - con muchas piezas;
+  - ropa o calzado con tallas;
+  - que se comen o se aplican en la piel;
+  - eléctricos que exigen certificación SEC;
+  - commodities ultra genéricos;
+  - de moda, que para él son los más peligrosos.
 
 ## Cómo prueba y escala
 1. **Validar:** muestra, anuncio corto (10 segundos) e influencer grande. Vende comprando al mayorista local unidad por unidad. (entrevista; 2020, cuando Facebook Ads era barato y la gente estaba encerrada: **hoy no se repite igual**)
@@ -68,6 +78,87 @@
 4. **Marca propia:** importación desde China (Alibaba, 2021) con producto mejorado. (resumen del video, [sin verificar en texto literal])
 5. **Escalar:** Full, Mercado Ads y otros marketplaces (Falabella, Paris, Ripley), y después otros países (Colombia, México). (melininja.com; etbrands.cl)
 - Presupuesto de prueba, días o reglas de corte: **[sin verificar]**. No los publica gratis.
+
+## Cómo lleva el negocio (más allá del producto)
+*(Fuentes: entrevista con Pouzet, texto literal; su canal de YouTube, descripciones de 2026; etbrands.cl; melininja.com. Todas las cifras son autodeclaradas, credibilidad C, salvo que se diga otra cosa.)*
+
+### Finanzas
+- **Partió sin capital y reinvirtió todo.** Lo que entraba se volvía producto, con un inventario "muy finito". La primera importación la pagó con ahorros. No menciona deuda bancaria. (entrevista)
+- **No se pagó sueldo por más de 2 años**, y dice que hoy se paga menos de lo que ganaría como empleado. Cita: "no me pagué mi ni un peso de la empresa". (entrevista)
+- **Ticket promedio** cercano a $35.000. **No vende bajo $10.000**, porque una devolución "te sale muchas veces más que el costo del producto". (entrevista)
+- **Conversión según precio:** cerca de 0,5–1% en productos de ~$100.000 y 10–15% en tickets bajos. (entrevista)
+- **Comisión de MercadoLibre:** en promedio 14–15% y hasta 18%. La publicación Premium solo agrega cuotas sin interés. (entrevista)
+- **El canal propio (Shopify) era más rentable** que MercadoLibre: más margen y base de correos. (entrevista)
+- **Arrienda en vez de comprar** (por ejemplo, los racks de bodega) para no inmovilizar capital. (entrevista)
+- **Errores de caja:**
+  - Cobró en su cuenta personal y no sabía de contabilidad ni del F29.
+  - Sobrepagó su primera importación.
+  - En esa misma importación no sabía que **el IVA se paga al llegar la carga a puerto**, y se quedó sin plata para pagarlo. (entrevista; video "10 lecciones", 06-08-2026)
+- **Regla de oro:** "el negocio tiene que ser rentable en el peor escenario". Calcula el **costo real puesto en Chile**, no solo el precio del proveedor, y **fija el precio de venta antes de importar**. (video "10 lecciones")
+- Tiene una **planilla de rentabilidad** (gratis, enlazada en su video "9 productos que no vendería nunca").
+
+### Marketing
+- **2020–2021: Facebook Ads e influencers.** Anuncio de 10 segundos; unas 500 unidades al tercer mes solo con Facebook Ads. No dice cuánto gastaba. (entrevista)
+- **2022: Facebook se encareció** ("los costos de anunciarse se dispararon") y giró a MercadoLibre. (entrevista)
+- **Mercado Ads** (video del 02-09-2026):
+  - El panel de MercadoLibre "infla" los resultados: muestra la inversión sin IVA y las ventas con IVA.
+  - Tipos de aviso: usa Product Ads y Brand Ads; Display Ads casi nunca.
+  - Métricas: CPC, ACOS/ROAS, ventas directas vs. indirectas y, sobre todo, **TACOS** (publicidad ÷ ventas totales).
+  - Según la entrevista, Mercado Ads "se puede aprender en 10–15 minutos" y es poco personalizable.
+- **Clips de MercadoLibre:** videos de unboxing y uso que aparecen en la búsqueda. (entrevista)
+- **Mercado Shops** no le funcionó. (entrevista)
+- **Reseñas como motor:** su web muestra miles de reseñas por producto (por ejemplo, 18.894 en un set de mancuernas), con fotos de clientes. (etbrands.cl, 30-11-2026)
+
+### Página web (etbrands.cl, Shopify)
+- **Primera tienda:** la armó en una noche con un tutorial y era "muy fea". Después una agencia la rediseñó y **la conversión subió**. (entrevista)
+- **Lo que usa hoy** (etbrands.cl, 30-11-2026):
+  - Menú por categorías más "Más vendidos" y "Packs".
+  - Títulos largos con palabras clave.
+  - Precio tachado con "Ahorra $X".
+  - Envío gratis en Santiago sobre $19.990, con barra de "te faltan $X".
+  - 3 cuotas sin interés; 5% en la primera compra (BIENVENIDO5).
+  - Mercado Pago, Apple Pay y Google Pay.
+  - WhatsApp de soporte.
+  - Garantía legal explícita: 6 meses según la Ley 19.496 y retracto de 10 días.
+  - Boleta o factura en el carrito.
+- **Mayoristas:** 15% automático desde 10 unidades, mezclando productos. Apunta a revendedores, tiendas y regalos corporativos.
+- **Despacho:** desde su bodega en Santiago con Bluexpress. En MercadoLibre, cerca del 80% va por Full. (entrevista; políticas de etbrands.cl)
+
+### Operación
+- Bodega propia de unos 1.000 m² en Pudahuel. Usa Full para el ~80% y Flex o same day para el resto. Está implementando un sistema de bodega (WMS). (entrevista)
+- **Full** (video del 16-07-2026, el más visto de su canal):
+  - Le sirve por el ranking en búsqueda, la velocidad de entrega y para proteger la reputación.
+  - Ojo con 4 costos que se calculan mal: flete, almacenamiento diario, almacenamiento prolongado y retiro de stock.
+  - Mandar a Full **solo productos ganadores**, calcular la rotación antes de enviar y usar un modelo híbrido.
+- **Publicación:** sincroniza 7 canales de venta en Chile: MercadoLibre, Falabella (367 productos), Paris, Ripley, Sodimac y su web. (entrevista; ficha de vendedor en Falabella)
+- **Su peor error de operación:** un 3PL informal ("pésima experiencia"). También importó sin planificar y le quedó mucho stock. (entrevista)
+
+### Importación
+- **Primera vez por Alibaba:** 30% de anticipo, ~1 mes de producción, 70% al terminar y 45–60 días de barco. No sabía qué era un forwarder ni una agencia de aduana. (entrevista)
+- **Hoy:** viaja a China una vez al año (Feria de Cantón 2023 y 2024) y dice llevar más de 100 contenedores importados. (entrevista; video "10 lecciones")
+- **10 lecciones** (video del 06-08-2026):
+  1. Costo puesto en Chile.
+  2. Consolidar la carga.
+  3. Revisar certificaciones antes del anticipo.
+  4. Control de calidad en cada importación.
+  5. **Partir con 1 producto, no con 5.**
+  6. Fijar el precio de venta antes de importar.
+  7. No cambiar de fábrica solo por precio.
+  8. Negociar sin dañar la relación.
+  9. Trader o fábrica depende del momento.
+  10. Rentable en el peor escenario.
+- **Ninja Sourcing (su servicio):** importa por ti en 100 días a costo unitario fijo. Mínimo USD 5.000; asesoría de 30 minutos a USD 70. Hoy tiene lista de espera. **Está fuera del alcance de nuestro capital.** (melininja.com)
+
+### Equipo y organización
+- 17 personas: unas 8 en bodega y el resto remoto. Roles: product manager de publicaciones, diseño, desarrollo de producto, supervisor de bodega, y él a cargo de la logística "desde la fábrica hasta la última milla". (entrevista)
+- **Primeras contrataciones:** un ayudante a los 8–10 meses y dos personas de picking y packing en 2021. (entrevista)
+- **Rutina:** reunión diaria por Google Meet, reuniones semanales, calendario y cuaderno de tareas. (entrevista)
+
+### Estrategia
+- **Multimarca y multicanal:** 16 o más marcas propias por categoría (Howell en almohadas y masajeadores, Overfit en fitness, Zeker en cámaras, Ibrah en música, entre otras), unos 200 productos (SKU) y presencia en todos los marketplaces. (etbrands.cl; entrevista)
+- **Otros países:** para él Chile es "la mejor cancha" de Latinoamérica. Está entrando a Colombia con stock en Full; ve México y Brasil difíciles por regulación. (entrevista)
+- **Visión:** los marketplaces seguirán creciendo más que las tiendas propias. (entrevista)
+- **"El producto ganador no existe":** el negocio se construye "bloque a bloque", y si estás apurado por plata no es para ti. (video del 10-09-2026)
 
 ## Errores que cometió y qué cambió
 | Error | Qué hizo después | Fuente |
@@ -106,7 +197,9 @@
 |---|---|
 | [Entrevista con François Pouzet (YouTube)](https://www.youtube.com/watch?v=dqKOYB6RgrI) | Su historia completa: primer producto, Estación Central, bodegas, marca propia |
 | [Podcast EtMtalks T20 E3 (Spotify)](https://open.spotify.com/episode/550wYzGsK9OUXHSkp7uYYF) | Junto a Camila Cembrano (MercadoLibre): oportunidades del ecommerce |
+| [Su canal de YouTube](https://www.youtube.com/channel/UC2c9C7E9swGAYaYVIjSeeVg) | "Cómo vender en Mercado Libre Full" (16-07-2026), "Arregla tu publicidad… Mercado Ads" (02-09-2026), "10 lecciones brutalmente honestas" (06-08-2026), "9 productos que no vendería NUNCA" (03-07-2026), "El producto ganador NO existe" (10-09-2026) |
 | [etbrands.cl/pages/somos](https://etbrands.cl/pages/somos) | Su modelo de marcas propias |
+| [etbrands.cl](https://etbrands.cl) | Ejemplo de tienda Shopify chilena que convierte: envío gratis con barra, packs, mayoristas, garantía legal visible |
 | [melininja.com](https://melininja.com) | Temario del curso (sirve como lista de temas de MercadoLibre a dominar) |
 
 **Qué no comprar por ahora:** el servicio de importación (Ninja Sourcing). Antes de importar hay que tener un producto que venda.
