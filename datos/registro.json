@@ -1,6 +1,47 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-30T23:04:51Z",
+   "fin": "2026-11-30T23:04:51Z",
+   "acciones": [
+    "Modo foco: se saltan Cazador y TikTok",
+    "Cotizador sobre P-136, P-122, P-084, P-094 con costos reales del 30-nov",
+    "P-136 y P-084 descartados por costo real sobre el techo",
+    "P-122, P-094 y P-115 siguen en espera_costo",
+    "Dropi sigue con sesión cerrada; sin Juez (no es hora ni hay productos en finanzas)"
+   ],
+   "agentes": [
+    "cotizador-y-comparador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-136",
+      "P-122",
+      "P-084",
+      "P-094"
+     ],
+     "resultado": "ok",
+     "nota": "Los 4 quedan sobre el techo con costo conservador; P-094 baja solo en escenario optimista."
+    }
+   ],
+   "fallas": [
+    "Dropi: sesión del dueño cerrada, sin lecturas para los 5 del foco"
+   ],
+   "busquedas_aprox": 0,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 13,
+    "descartado": 102,
+    "espera_costo": 29,
+    "juez": 1,
+    "proveedores": 5,
+    "filtrado": 9
+   },
+   "resumen": "Con costos reales nuevos, el inflador P-136 y el ahumador P-084 caen por superar el techo. La malla P-122 está cerca ($6.990 vs $5.934) y el kit 3D P-094 depende del precio de AliExpress. Sigue sin TEST."
+  },
+  {
    "inicio": "2026-11-30T15:03:55Z",
    "fin": "2026-11-30T16:30:00Z",
    "acciones": [
