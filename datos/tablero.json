@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:59:00Z",
+ "actualizado": "2026-11-30T03:55:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -10875,6 +10875,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
     }
    ],
    "legal": {
@@ -11057,6 +11062,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
     }
    ],
    "legal": {
@@ -11279,6 +11289,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
     }
    ],
    "legal": {
@@ -11386,6 +11401,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
     }
    ],
    "legal": {
@@ -11493,6 +11513,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Proveedores buscados, verificados (todos dudosos) y cotizados: falta_cotizar. Pasa a finanzas como estimado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
     }
    ],
    "legal": {
@@ -11807,7 +11832,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11824,6 +11849,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Precio alineado con Falabella $37.990; solo un puntaje ≤3. Condición: stock en Chile antes del 17-dic; si no, descartar"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "3 proveedores dudosos, todos falta_cotizar; borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -11871,6 +11901,28 @@
    "ficha": {
     "resumen": "Precio alineado con Falabella $37.990; solo un puntaje ≤3. Condición: stock en Chile antes del 17-dic; si no, descartar",
     "dato": "estimado salvo precios de retail con link"
+   },
+   "proveedores": [
+    {
+     "nombre": "TCHILE (Telescopios Chile SpA, Falabella)",
+     "tipo": "local",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Alibaba / Barride Optics",
+     "tipo": "china",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "verificacion": "dudoso"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Sin precios reales; ningún proveedor publicó precio. Venta ref. estimada: $39.990",
+    "dato": "estimado"
    }
   },
   {
@@ -11885,7 +11937,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -11902,6 +11954,11 @@
      "fecha": "2026-11-29",
      "etapa": "proveedores",
      "nota": "Solo marketplaces ≤3; evidencia débil, pedir muestra y precio real"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "3 proveedores dudosos, todos falta_cotizar; borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -11944,6 +12001,28 @@
    "ficha": {
     "resumen": "Solo marketplaces ≤3; evidencia débil, pedir muestra y precio real",
     "dato": "estimado salvo precios de retail con link"
+   },
+   "proveedores": [
+    {
+     "nombre": "TCHILE (Telescopios Chile SpA, Falabella)",
+     "tipo": "local",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "Alibaba / Barride Optics",
+     "tipo": "china",
+     "verificacion": "dudoso"
+    },
+    {
+     "nombre": "CJ Dropshipping",
+     "tipo": "china",
+     "verificacion": "dudoso"
+    }
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "nota": "Sin precios reales; ningún proveedor publicó precio. Venta ref. estimada: $18.990",
+    "dato": "estimado"
    }
   },
   {
@@ -12301,7 +12380,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -12313,6 +12392,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (en_riesgo): Etiqueta textil; sin USB con batería"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Pasa condicionado: precio real típico $19.990 (Infanti/Paris/Falabella); vender cerca de eso, cierres YKK, sin PVC"
     }
    ],
    "legal": {
@@ -12326,6 +12410,13 @@
      "nota": "Sin Skip Hop",
      "dato": "estimado"
     }
+   },
+   "ficha": {
+    "nota_director": "Pasa condicionado: precio real típico $19.990 (Infanti/Paris/Falabella); vender cerca de eso, cierres YKK, sin PVC"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Pasa condicionado: precio real típico $19.990 (Infanti/Paris/Falabella); vender cerca de eso, cierres YKK, sin PVC"
    }
   },
   {
@@ -12340,7 +12431,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -12352,6 +12443,11 @@
      "fecha": "2026-11-29",
      "etapa": "filtrado",
      "nota": "Pasa Legal (pasa): Madera procesada"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Descartado: precio de mercado real $4.990-$7.000 vs estimado $15.990 (2,3x), sin diferenciación"
     }
    ],
    "legal": {
@@ -12365,6 +12461,13 @@
      "nota": "",
      "dato": "estimado"
     }
+   },
+   "ficha": {
+    "nota_director": "Descartado: precio de mercado real $4.990-$7.000 vs estimado $15.990 (2,3x), sin diferenciación"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Descartado: precio de mercado real $4.990-$7.000 vs estimado $15.990 (2,3x), sin diferenciación"
    }
   },
   {
@@ -12411,7 +12514,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: clásico de regalos; falta precio ML y saturación.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12423,12 +12526,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio pasa, marcas en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Precio en línea (Falabella real $12.990); pedir antes del 5-ene para San Valentín; nombre genérico, sin 'Scratch Map'"
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "en_riesgo",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Precio en línea (Falabella real $12.990); pedir antes del 5-ene para San Valentín; nombre genérico, sin 'Scratch Map'"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Precio en línea (Falabella real $12.990); pedir antes del 5-ene para San Valentín; nombre genérico, sin 'Scratch Map'"
    }
   },
   {
@@ -12443,7 +12558,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: demostraciones en anuncios; sin link.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12455,12 +12570,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Descartado: Falabella vende cojín igual a $7.990-$9.990 vs estimado $19.990 (2x); regulatorio en riesgo"
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "en_riesgo",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Descartado: Falabella vende cojín igual a $7.990-$9.990 vs estimado $19.990 (2x); regulatorio en riesgo"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Descartado: Falabella vende cojín igual a $7.990-$9.990 vs estimado $19.990 (2x); regulatorio en riesgo"
    }
   },
   {
@@ -12507,7 +12634,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: gadget frecuente en anuncios.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12519,12 +12646,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Pasa condicionado: IKEA $9.990, Sodimac ~$13.000 vs estimado $15.990; margen ajustado"
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "pasa",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Pasa condicionado: IKEA $9.990, Sodimac ~$13.000 vs estimado $15.990; margen ajustado"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Pasa condicionado: IKEA $9.990, Sodimac ~$13.000 vs estimado $15.990; margen ajustado"
    }
   },
   {
@@ -12571,7 +12710,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: puede quedar bajo $15.000 en mercado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12583,12 +12722,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Descartado: mercado real desde $4.290 (típico ~$6.000) vs estimado $15.990 (2,7x)"
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "pasa",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Descartado: mercado real desde $4.290 (típico ~$6.000) vs estimado $15.990 (2,7x)"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Descartado: mercado real desde $4.290 (típico ~$6.000) vs estimado $15.990 (2,7x)"
    }
   },
   {
@@ -12603,7 +12754,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: nicho; sin dato de ventas.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12615,12 +12766,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Pasa con condiciones: sin versión pistón en retail chileno; muestra y plástico; pedir China antes del 10-dic"
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "pasa",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Pasa con condiciones: sin versión pistón en retail chileno; muestra y plástico; pedir China antes del 10-dic"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Pasa con condiciones: sin versión pistón en retail chileno; muestra y plástico; pedir China antes del 10-dic"
    }
   },
   {
@@ -12635,7 +12798,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: poco wow; sirve más para ML.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12647,12 +12810,24 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio en_riesgo, marcas pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas",
+     "nota": "Descartado: mercado real $1.990-$8.860 vs estimado $15.990, sin wow"
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "pasa",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "ficha": {
+    "nota_director": "Descartado: mercado real $1.990-$8.860 vs estimado $15.990, sin wow"
+   },
+   "analisis": {
+    "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
+    "nota": "Descartado: mercado real $1.990-$8.860 vs estimado $15.990, sin wow"
    }
   },
   {

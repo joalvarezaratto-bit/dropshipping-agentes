@@ -1,6 +1,247 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-30T03:03:31Z",
+   "fin": "2026-11-30T03:55:00Z",
+   "acciones": [
+    "Cazador (anuncios_meta_tiktok): 11 candidatos P-154 a P-164",
+    "Legal: P-164 descartado; 10 pasan a filtrado",
+    "Analizados 8: 4 a proveedores (P-152, P-155, P-158, P-161), 4 descartados por precio de mercado",
+    "P-145 y P-146: proveedores, verificación (dudosos), cotización (falta_cotizar) y borradores; pasan a finanzas como estimados",
+    "P-134, P-136, P-139, P-140, P-141: costo puesto no calculable, siguen en finanzas (sin atajos)",
+    "Juez no corrió (no es turno 23 UTC)",
+    "P-154 a P-164 sin lectura de ML (la tomará /ml en el Mac)"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "calculadora-de-costo-puesto"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-154",
+      "P-155",
+      "P-156",
+      "P-157",
+      "P-158",
+      "P-159",
+      "P-160",
+      "P-161",
+      "P-162",
+      "P-163",
+      "P-164"
+     ],
+     "resultado": "ok",
+     "nota": "11 candidatos; sin datos reales de Meta/TikTok"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-154",
+      "P-155",
+      "P-156",
+      "P-157",
+      "P-158",
+      "P-159",
+      "P-160",
+      "P-161",
+      "P-162",
+      "P-163",
+      "P-164"
+     ],
+     "resultado": "ok",
+     "nota": "1 no_pasa, 5 en_riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-154",
+      "P-155",
+      "P-156",
+      "P-157",
+      "P-158",
+      "P-159",
+      "P-160",
+      "P-161",
+      "P-162",
+      "P-163",
+      "P-164"
+     ],
+     "resultado": "ok",
+     "nota": "5 en_riesgo; INAPI no consultable"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "Trends 429: todo estimado"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no consultables; usó retail"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "ML 403; usó Falabella/Paris/Easy"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "Mayormente reseñas de otros países"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-152",
+      "P-153",
+      "P-155",
+      "P-156",
+      "P-158",
+      "P-160",
+      "P-161",
+      "P-162"
+     ],
+     "resultado": "ok",
+     "nota": "4 a proveedores, 4 descartados"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-145",
+      "P-146"
+     ],
+     "resultado": "ok",
+     "nota": "Solo minoristas/plataformas; sin precio mayorista"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-145",
+      "P-146"
+     ],
+     "resultado": "ok",
+     "nota": "Todos dudosos"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-145",
+      "P-146"
+     ],
+     "resultado": "ok",
+     "nota": "Todos falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-145",
+      "P-146"
+     ],
+     "resultado": "ok",
+     "nota": "5 borradores, nada enviado"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139",
+      "P-140",
+      "P-141"
+     ],
+     "resultado": "ok",
+     "nota": "No calculable: sin precio real; no se corrió margen ni precio"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403 desde la nube y Google Trends 429: puntajes de demanda estimados",
+    "Meta Ad Library y TikTok no consultables",
+    "Proveedores sin precio publicado: 7 productos en etapa de costos sin dato real"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "KILL": 29,
+    "HOLD": 13,
+    "descartado": 91,
+    "juez": 16,
+    "finanzas": 7,
+    "proveedores": 4,
+    "filtrado": 4,
+    "cola": 0,
+    "TEST": 0
+   },
+   "resumen": "Entraron 11 ideas nuevas; 4 avanzan a proveedores y 5 caen (4 por precio, 1 por Legal). Sin costos reales no hay TEST posible."
+  },
+  {
    "inicio": "2026-11-29T23:03:45Z",
    "fin": "2026-11-29T23:59:00Z",
    "acciones": [
