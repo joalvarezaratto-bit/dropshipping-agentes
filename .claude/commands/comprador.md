@@ -10,6 +10,7 @@ Pedido: `$ARGUMENTS` (vacío = los que tocan; o ids como `P-083`).
 2. Lee `datos/tablero.json`, `datos/ml_chrome.json`, `datos/ali_chrome.json`, `datos/dropi_chrome.json` y `datos/mayoristas_chrome.json`.
 3. Elige productos (máximo 10 por vez):
    - Si `$ARGUMENTS` trae ids, esos.
+   - **Modo foco:** si `datos/config.json` → `foco.activo` es true, trabaja **solo** `foco.productos` (y `foco.elegido`), todos, y a fondo: en Dropi prueba 3-4 palabras distintas por producto y lee también la ficha del más parecido (peso, medidas, stock, bodega); hasta 5 búsquedas de mayoristas chilenos; AliExpress solo como referencia de precio. Anota en cada lectura `"sirve"` contra el `techo_costo_clp`.
    - Si no: **primero los `espera_costo`** (los más antiguos primero), después estado `proveedores`, `finanzas`, `juez` o `HOLD`, más los `filtrado` con `analisis.marketplaces.puntaje` ≥ 60, que **no tengan** una fuente con costo real que sirva (`parecido` Alto o Medio y precio no null) o cuya lectura tenga más de 7 días. Prioridad: `juez`/`HOLD` → `finanzas` → `proveedores` → `filtrado`.
 4. Carga Chrome con una sola llamada: `ToolSearch` `select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__tabs_create_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__javascript_tool,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__browser_batch,mcp__claude-in-chrome__tabs_close_mcp`. Abre una pestaña propia.
 5. Por cada producto, en este orden:
@@ -21,7 +22,7 @@ Pedido: `$ARGUMENTS` (vacío = los que tocan; o ids como `P-083`).
 6. Valida los JSON (`python3 -m json.tool`), `git add datos/ali_chrome.json datos/ml_chrome.json datos/dropi_chrome.json datos/mayoristas_chrome.json datos/fotos && git commit -m "Comprador: <ids>" && git push` (si falla, `git pull --rebase` y reintenta). Cierra tu pestaña.
 7. Termina con una sola línea por producto: mejor costo real encontrado (o "sin precio público") y si llega a tiempo. Nada más.
 
-## Parte B — Explorar el catálogo de Dropi (siempre, después de la Parte A)
+## Parte B — Explorar el catálogo de Dropi (después de la Parte A; **no se hace en modo foco**)
 El equipo parte desde productos con **costo real en Chile**. Si la sesión de Dropi del dueño está abierta:
 1. Lee `dropi_chrome.json` → `exploradas` (palabras ya recorridas con su fecha). Elige **2 palabras** de esta rotación que no se hayan explorado en los últimos 14 días: mascotas, organizador, cocina, baño, camping, playa, verano, deporte, auto, bebe, herramienta, jardin, regalo, decoracion, limpieza, viaje, bicicleta, mate, niños, escritorio.
 2. Por cada palabra, abre `https://app.dropi.cl/dashboard/search?search=<palabra>&search_type=simple` y lee con `computer zoom` (los precios están dibujados) las primeras 3 filas de tarjetas: nombre, proveedor, stock, precio proveedor y precio sugerido. Baja con scroll para ver más filas.

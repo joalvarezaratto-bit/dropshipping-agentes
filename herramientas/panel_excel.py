@@ -191,7 +191,34 @@ def construir(salida):
         frase = ("Todavía no hay ningún producto listo para probar. El equipo está consiguiendo costos reales "
                  f"para {cuenta.get('espera_costo', 0)} productos; tú no tienes que hacer nada salvo dejar el Mac "
                  "encendido con Chrome y Dropi abiertos a las 19:00.")
-    filas += [[frase, ""], ["", ""], ["CAJA", ""],
+    filas += [[frase, ""]]
+    foco = cargar("config.json").get("foco") or {}
+    if foco.get("activo"):
+        hoy = dt.date.today().isoformat()
+        semana = next((s for s in foco.get("semanas", []) if hoy <= s.get("hasta", "")), (foco.get("semanas") or [{}])[-1])
+        filas += [["", ""], [f"PLAN: {foco.get('nombre', '').upper()}", ""],
+                  [f"Semana {semana.get('n')} (hasta {semana.get('hasta')})", semana.get("meta", "")],
+                  ["Tope de plata del plan", foco.get("tope_plata_clp")],
+                  ["Producto elegido", foco.get("elegido") or "Todavía ninguno: el Comprador está consiguiendo costos reales"],
+                  ["", ""], ["CANDIDATOS (producto · cómo va)", ""]]
+        por_id = {p.get("id"): p for p in prods}
+        for pid in foco.get("productos", []):
+            p = por_id.get(pid, {})
+            techo = num(p.get("techo_costo_clp"))
+            mejor = min(costos.get(pid, []), default=None)
+            if mejor and techo:
+                estado = (f"Costo real ${mejor[0]:,.0f} en {mejor[1]} — " +
+                          ("SIRVE (bajo el techo de ${:,.0f})".format(techo) if mejor[0] <= techo else "no sirve (techo ${:,.0f})".format(techo))).replace(",", ".")
+            else:
+                estado = "Sin costo real todavía" + (f" (techo ${techo:,.0f})".replace(",", ".") if techo else "")
+            filas.append([f"{pid} · {p.get('nombre', '')}", f"{ETAPAS.get(p.get('estado'), (p.get('estado'),))[0]} · {estado}"])
+        filas += [["", ""], ["LO QUE TE TOCA HACER A TI (sin gastar)", ""]]
+        for x in foco.get("pendientes_dueno", []):
+            filas.append(["☐ " + x, ""])
+        filas += [["", ""], ["SEMANAS DEL PLAN", ""]]
+        for s in foco.get("semanas", []):
+            filas.append([f"Semana {s.get('n')} (hasta {s.get('hasta')})", s.get("meta", "") + (f" · plata: ${s['plata_clp']:,.0f}".replace(",", ".") if s.get("plata_clp") else "")])
+    filas += [["", ""], ["CAJA", ""],
               ["Capital disponible", caja.get("capital_disponible_clp")],
               ["Gastado en pruebas", 0 if not n_test else "ver caja.json"],
               ["", ""], ["DECISIONES DE PLATA QUE TE TOCAN", ""]]
@@ -229,7 +256,7 @@ def construir(salida):
             if c.column == 2 and isinstance(c.value, int) and c.value > 1000:
                 c.number_format = PESOS
         a = fila[0].value or ""
-        if isinstance(a, str) and a.isupper() and a:
+        if isinstance(a, str) and a and (a.isupper() or a.startswith("PLAN:")):
             fila[0].font = Font(bold=True, size=12, color="1F4E78")
     ws["A1"].font = Font(bold=True, size=16, color="1F4E78")
 
@@ -276,6 +303,30 @@ def construir(salida):
     return len(activos)
 
 
+def refrescar_numbers(salida):
+    """Si el panel está abierto en Numbers, lo cierra sin guardar y lo vuelve a abrir
+    en segundo plano para que muestre los datos nuevos. Si no está abierto, no hace nada."""
+    nombre = Path(salida).stem
+    guion = f'''
+    if application "Numbers" is running then
+        tell application "Numbers"
+            set abiertos to (every document whose name is "{nombre}")
+            if (count of abiertos) > 0 then
+                close (item 1 of abiertos) saving no
+                return "reabrir"
+            end if
+        end tell
+    end if
+    return "no"
+    '''
+    try:
+        r = subprocess.run(["osascript", "-e", guion], capture_output=True, text=True, timeout=60)
+        if r.stdout.strip() == "reabrir":
+            subprocess.run(["open", "-g", "-a", "Numbers", str(salida)], timeout=60)
+    except Exception as e:
+        print("No se pudo refrescar Numbers:", e)
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     if "--pull" in args:
@@ -283,4 +334,6 @@ if __name__ == "__main__":
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     salida = Path(args[args.index("--out") + 1]) if "--out" in args else SALIDA
     n = construir(salida)
+    if "--refrescar-numbers" in args:
+        refrescar_numbers(salida)
     print(f"{dt.datetime.now():%Y-%m-%d %H:%M} Panel actualizado: {n} productos activos → {salida}")

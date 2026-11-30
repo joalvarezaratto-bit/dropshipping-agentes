@@ -1,137 +1,151 @@
 {
- "actualizado": "2026-11-30T16:30:00Z",
- "informe": {
-  "titulo": "Turno 15 UTC: 12 ideas de temporada, 3 avanzan, 3 caen; sigue sin costos reales",
-  "resumen": "Entraron 12 ideas de temporada y ninguna cayó en Legal. De 6 analizadas, avanzan el tapete antifatiga, el kit de ciencia y las paletas de playa; caen la silla booster, la bañera y la alcancía por precio o seguridad. Hay 16 productos esperando al Juez y 16 en finanzas/proveedores sin costo real de proveedor, por eso no hay TEST posible.",
-  "destacados": [
-   "Navidad: con China ya no llega (límite ~26-nov); el kit de ciencia solo sirve con stock en Chile pedido antes del 17-dic",
-   "Alcancía: piso de retail $11.990 vs nuestro $22.000, descartada",
-   "Paletas de playa: set genérico en Easy a $19.990; hay que bajar el precio objetivo a ≤ $19.990"
+  "actualizado": "2026-11-30T16:30:00Z",
+  "informe": {
+    "titulo": "Turno 15 UTC: 12 ideas de temporada, 3 avanzan, 3 caen; sigue sin costos reales",
+    "resumen": "Entraron 12 ideas de temporada y ninguna cayó en Legal. De 6 analizadas, avanzan el tapete antifatiga, el kit de ciencia y las paletas de playa; caen la silla booster, la bañera y la alcancía por precio o seguridad. Hay 16 productos esperando al Juez y 16 en finanzas/proveedores sin costo real de proveedor, por eso no hay TEST posible.",
+    "destacados": [
+      "Navidad: con China ya no llega (límite ~26-nov); el kit de ciencia solo sirve con stock en Chile pedido antes del 17-dic",
+      "Alcancía: piso de retail $11.990 vs nuestro $22.000, descartada",
+      "Paletas de playa: set genérico en Easy a $19.990; hay que bajar el precio objetivo a ≤ $19.990"
+    ],
+    "riesgos": [
+      "MercadoLibre devuelve 403 a los agentes: las lecturas reales dependen de /ml y /comprador en el Mac",
+      "Ningún producto en finanzas tiene precio de proveedor real"
+    ]
+  },
+  "decisiones_pendientes": [
+    {
+      "id": "D-002",
+      "fecha": "2026-11-27",
+      "tema": "Collar relicario (HOLD)",
+      "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes de pedir (límite 10-ene para San Valentín). ¿Lo dejamos como prioridad?",
+      "opciones": [
+        "Sí, prioridad",
+        "No, esperar",
+        "Descartarlo"
+      ],
+      "recomendacion": "Sí, prioridad",
+      "por_que": "Margen 41% estimado; ML tiene un importado igual a $8.870, así que el anuncio debe vender regalo/pack. Revisión del Juez el 15-dic.",
+      "productos": [
+        "P-002"
+      ]
+    }
   ],
-  "riesgos": [
-   "MercadoLibre devuelve 403 a los agentes: las lecturas reales dependen de /ml y /comprador en el Mac",
-   "Ningún producto en finanzas tiene precio de proveedor real"
-  ]
- },
- "decisiones_pendientes": [
-  {
-   "id": "D-002",
-   "fecha": "2026-11-27",
-   "tema": "Collar relicario (HOLD)",
-   "pregunta": "El collar relicario (P-002) necesita costo real de CJ antes de pedir (límite 10-ene para San Valentín). ¿Lo dejamos como prioridad?",
-   "opciones": [
-    "Sí, prioridad",
-    "No, esperar",
-    "Descartarlo"
-   ],
-   "recomendacion": "Sí, prioridad",
-   "por_que": "Margen 41% estimado; ML tiene un importado igual a $8.870, así que el anuncio debe vender regalo/pack. Revisión del Juez el 15-dic.",
-   "productos": [
-    "P-002"
-   ]
-  }
- ],
- "decisiones_tomadas": [
-  {
-   "id": "D-003",
-   "fecha": "2026-11-27",
-   "tema": "Mejoras del estudio de tutores",
-   "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
-   "opciones": [
-    "Aplica las 8 de impacto alto ahora",
-    "Las reviso una por una en la página",
-    "Ninguna por ahora"
-   ],
-   "recomendacion": "Aplica las 8 de impacto alto ahora",
-   "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
-   "productos": [],
-   "respuesta": "Aplica las 8 de impacto alto ahora",
-   "fecha_decision": "2026-11-27",
-   "aplicada": true,
-   "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
-  },
-  {
-   "id": "D-001",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Enviar cotizaciones a proveedores",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-004",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Confirmar precios de AliExpress",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-005",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Enviar mensajes a proveedores de limpiapatas y kit de café",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-006",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Mensajes para quitasol, manta y botella",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-007",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Pedido de prueba en Dropi (hamaca P-044)",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-006",
-   "fecha": "2026-11-28",
-   "decision": "No es decisión del dueño: Leer Dropi y AliExpress para 7 productos",
-   "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
-  },
-  {
-   "id": "D-004",
-   "fecha": "2026-11-30",
-   "decision": "Aplicar las 5 mejoras de impacto alto (C-017, C-018, C-019, C-020, C-024)",
-   "por": "dueño",
-   "efecto": "Aplicadas en los agentes; nuevo estado espera_ml. Las de impacto medio/bajo (C-021, C-022, C-023, C-025, C-026) siguen pendientes en cambios_sugeridos.json sin decisión pendiente."
-  }
- ],
- "indicaciones_dueno": [
-  {
-   "id": "I-001",
-   "fecha": "2026-11-28",
-   "vigente": false,
-   "una_vez": true,
-   "texto": "Turno especial pedido por el dueño: pasa por todo el equipo los productos con lectura real de MercadoLibre (datos/ml_chrome.json). 1) Aplica el filtro de precio de ML a cola y filtrado. 2) Analiza los que sobreviven (prioridad: P-041 chaleco de pesca, P-044 hamaca doble, P-052 bolso de bici, P-049 prensa francesa) y llévalos lo más lejos posible (proveedores y finanzas). 3) Corre el consejo de mentores y el Juez en este turno aunque no sea las 23 UTC, sobre todo lo que esté en juez o HOLD, incluido P-035 biombo, P-036, P-028 y P-038, usando las lecturas de ML como dato real. Al terminar marca esta indicación como vigente:false.",
-   "cumplida": "2026-11-28"
-  },
-  {
-   "id": "I-002",
-   "fecha": "2026-11-28",
-   "vigente": false,
-   "una_vez": true,
-   "texto": "Turno especial pedido por el dueño: costos reales de Dropi (datos/dropi_chrome.json, leídos con su sesión). Pasa por TODO el equipo, sin atajos, a P-044 hamaca doble (HOLD), P-038 zapatera (proveedores) y P-041 chaleco (reábrelo desde KILL solo para este análisis: el KILL fue con costo de China). Orden: verificador-de-proveedores (proveedores de Dropi) → cotizador-y-comparador (usa el precio de Dropi como costo real; envío de Dropi y IVA como estimados explícitos) → calculadora-de-costo-puesto → analista-de-margen → fijador-de-precios (precio de mercado de ml_chrome.json) → abogado-del-diablo → consejo de mentores → Juez, aunque no sean las 23 UTC. Respeta el campo 'parecido' de cada lectura: si el producto de Dropi es distinto al nuestro (hamaca de algodón en vez de nylon, chaleco de geólogo en vez de pesca), el Juez puede evaluar el producto de Dropi como variante nueva, dejándolo escrito. Un costo de envío estimado no da TEST: como mucho HOLD con lo que falta para confirmar. P-035 y P-049 no están en Dropi: no los toques. Al terminar marca esta indicación como vigente:false.",
-   "cumplida": "2026-11-28"
-  },
-  {
-   "fecha": "2026-11-28",
-   "texto": "Yo solo decido si pongo plata al final del camino. No me pidan búsquedas, revisiones de precios ni enviar mensajes sueltos: eso lo hace el equipo (Comprador en el Mac). Si algo solo lo puedo hacer yo, va dentro de la decisión de plata.",
-   "vigente": true
-  },
-  {
-   "fecha": "2026-11-30",
-   "texto": "El equipo parte desde Dropi: primero productos del catálogo de Dropi con stock en Chile y costo real (los explora el Comprador y los valida en MercadoLibre); después las otras fuentes.",
-   "vigente": true
-  },
-  {
-   "fecha": "2026-11-30",
-   "texto": "Sin costo real de proveedor no se avanza: el producto espera en 'espera_costo' (máx. 10 días) con su techo de costo (40% del precio real de ML) y el Comprador lo busca primero. Se movieron 31 productos de finanzas/juez a espera_costo.",
-   "vigente": true
-  }
- ],
- "conversacion": []
+  "decisiones_tomadas": [
+    {
+      "id": "D-003",
+      "fecha": "2026-11-27",
+      "tema": "Mejoras del estudio de tutores",
+      "pregunta": "Del estudio de 18 tutores salieron 14 mejoras para los agentes (sección Mejoras de la página). ¿Cómo las aplicamos?",
+      "opciones": [
+        "Aplica las 8 de impacto alto ahora",
+        "Las reviso una por una en la página",
+        "Ninguna por ahora"
+      ],
+      "recomendacion": "Aplica las 8 de impacto alto ahora",
+      "por_que": "Las de impacto alto (demanda probada antes de TEST, reglas fijas de corte, regla 3X, patentes, reseñas, proveedores) las respaldan 3 o más tutores con fuentes B y no gastan plata. Las de impacto medio pueden esperar a ver cómo rinden.",
+      "productos": [],
+      "respuesta": "Aplica las 8 de impacto alto ahora",
+      "fecha_decision": "2026-11-27",
+      "aplicada": true,
+      "nota": "Aplicadas las 14 mejoras: primero las 8 de impacto alto y luego las 6 de impacto medio (C-006, C-008, C-011, C-012, C-013, C-014)."
+    },
+    {
+      "id": "D-001",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Enviar cotizaciones a proveedores",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-004",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Confirmar precios de AliExpress",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-005",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Enviar mensajes a proveedores de limpiapatas y kit de café",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-006",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Mensajes para quitasol, manta y botella",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-007",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Pedido de prueba en Dropi (hamaca P-044)",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-006",
+      "fecha": "2026-11-28",
+      "decision": "No es decisión del dueño: Leer Dropi y AliExpress para 7 productos",
+      "por": "dueño",
+      "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+    },
+    {
+      "id": "D-004",
+      "fecha": "2026-11-30",
+      "decision": "Aplicar las 5 mejoras de impacto alto (C-017, C-018, C-019, C-020, C-024)",
+      "por": "dueño",
+      "efecto": "Aplicadas en los agentes; nuevo estado espera_ml. Las de impacto medio/bajo (C-021, C-022, C-023, C-025, C-026) siguen pendientes en cambios_sugeridos.json sin decisión pendiente."
+    },
+    {
+      "id": "D-008",
+      "fecha": "2026-11-30",
+      "tema": "Plan primera venta (4 semanas)",
+      "decision": "Aprobado",
+      "detalle": "1 producto; tope $175.000 (muestra ~$25.000 + 10 unidades ~$150.000); el resto de reserva."
+    }
+  ],
+  "indicaciones_dueno": [
+    {
+      "id": "I-001",
+      "fecha": "2026-11-28",
+      "vigente": false,
+      "una_vez": true,
+      "texto": "Turno especial pedido por el dueño: pasa por todo el equipo los productos con lectura real de MercadoLibre (datos/ml_chrome.json). 1) Aplica el filtro de precio de ML a cola y filtrado. 2) Analiza los que sobreviven (prioridad: P-041 chaleco de pesca, P-044 hamaca doble, P-052 bolso de bici, P-049 prensa francesa) y llévalos lo más lejos posible (proveedores y finanzas). 3) Corre el consejo de mentores y el Juez en este turno aunque no sea las 23 UTC, sobre todo lo que esté en juez o HOLD, incluido P-035 biombo, P-036, P-028 y P-038, usando las lecturas de ML como dato real. Al terminar marca esta indicación como vigente:false.",
+      "cumplida": "2026-11-28"
+    },
+    {
+      "id": "I-002",
+      "fecha": "2026-11-28",
+      "vigente": false,
+      "una_vez": true,
+      "texto": "Turno especial pedido por el dueño: costos reales de Dropi (datos/dropi_chrome.json, leídos con su sesión). Pasa por TODO el equipo, sin atajos, a P-044 hamaca doble (HOLD), P-038 zapatera (proveedores) y P-041 chaleco (reábrelo desde KILL solo para este análisis: el KILL fue con costo de China). Orden: verificador-de-proveedores (proveedores de Dropi) → cotizador-y-comparador (usa el precio de Dropi como costo real; envío de Dropi y IVA como estimados explícitos) → calculadora-de-costo-puesto → analista-de-margen → fijador-de-precios (precio de mercado de ml_chrome.json) → abogado-del-diablo → consejo de mentores → Juez, aunque no sean las 23 UTC. Respeta el campo 'parecido' de cada lectura: si el producto de Dropi es distinto al nuestro (hamaca de algodón en vez de nylon, chaleco de geólogo en vez de pesca), el Juez puede evaluar el producto de Dropi como variante nueva, dejándolo escrito. Un costo de envío estimado no da TEST: como mucho HOLD con lo que falta para confirmar. P-035 y P-049 no están en Dropi: no los toques. Al terminar marca esta indicación como vigente:false.",
+      "cumplida": "2026-11-28"
+    },
+    {
+      "fecha": "2026-11-28",
+      "texto": "Yo solo decido si pongo plata al final del camino. No me pidan búsquedas, revisiones de precios ni enviar mensajes sueltos: eso lo hace el equipo (Comprador en el Mac). Si algo solo lo puedo hacer yo, va dentro de la decisión de plata.",
+      "vigente": true
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "El equipo parte desde Dropi: primero productos del catálogo de Dropi con stock en Chile y costo real (los explora el Comprador y los valida en MercadoLibre); después las otras fuentes.",
+      "vigente": true
+    },
+    {
+      "fecha": "2026-11-30",
+      "texto": "Sin costo real de proveedor no se avanza: el producto espera en 'espera_costo' (máx. 10 días) con su techo de costo (40% del precio real de ML) y el Comprador lo busca primero. Se movieron 31 productos de finanzas/juez a espera_costo.",
+      "vigente": true
+    },
+    {
+      "id": "I-006",
+      "fecha": "2026-11-30",
+      "vigente": true,
+      "una_vez": false,
+      "texto": "Plan primera venta aprobado por el dueño: modo foco (datos/config.json → foco). Nada de ideas nuevas: todo el equipo trabaja los 5 candidatos (P-136 mini inflador, P-115 mochila de emergencia, P-084 ahumador, P-122 red para gatos, P-094 kit 3D) hasta elegir 1 con costo real bajo el techo y stock en Chile. Cuando haya uno elegido, prepara la decisión de plata de la semana 2 (muestra) con números listos. El informe del Director parte con el avance del plan (semana, qué falta, qué decide el dueño)."
+    }
+  ],
+  "conversacion": []
 }

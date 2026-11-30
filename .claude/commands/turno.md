@@ -25,6 +25,13 @@ Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripci�
 ```
 Ids correlativos: siguiente número después del mayor `P-NNN` existente.
 
+## 0b. Modo foco (plan primera venta)
+Si `config.foco.activo` es true:
+- **Salta los pasos 1 (Cazador) y 1b (Equipo TikTok)**: no entran ideas nuevas. Los productos que ya están en `cola` o `filtrado` esperan.
+- Trabaja **solo** los ids de `foco.productos` (y `foco.elegido` si existe) en los pasos 3 a 6: si un candidato tiene costo real (Dropi, mayorista o AliExpress con parecido Alto/Medio) bajo su `techo_costo_clp`, sácalo de `espera_costo` y llévalo por proveedores → finanzas → mentores → Juez **en este mismo turno**, aunque no sean las 23 UTC. Si tiene costo real sobre el techo, márcalo `descartado` y anótalo.
+- Cuando uno llegue a TEST (o el mejor quede listo para decidir), pon en `foco.elegido` su id y crea **una** decisión de plata en `director.json` para la semana que toca (`foco.semanas`): cuánto, para qué, qué se gana, qué hace el dueño (ej. "comprar 1 muestra en Dropi a $X"). Incluye dentro los `foco.pendientes_dueno` que sigan abiertos.
+- El informe del Director parte con: semana del plan, cómo va cada candidato (costo real o "sin costo aún"), y qué falta.
+
 ## 1. Cazador (si la cola está baja)
 Si (`cola` + `filtrado`) < `cola_minima`:
 - **Primero Dropi (decisión del dueño 2026-11-30):** si en `datos/dropi_chrome.json` → `catalogo` hay 3 o más productos con `prometedor: true` que no están en `vistos.json`, usa la fuente `catalogo_dropi` (aunque la cola no esté baja). Si no, elige la fuente de `config.fuentes_cazador` con fecha más antigua (las `null` primero). **Equilibrio de carriles:** si en los últimos 3 días no salió ningún producto de un carril hacia `proveedores`, prefiere una fuente que alimente ese carril (mercadolibre_chile para MercadoLibre; anuncios_meta_tiktok para anuncios).
