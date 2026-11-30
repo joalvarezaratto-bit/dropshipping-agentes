@@ -36,7 +36,7 @@ GLOSARIO = [
     ("Esperando precio de MercadoLibre", "Falta leer en MercadoLibre a cuánto se vende de verdad. Lo hace /ml en tu Mac a las 19:00."),
     ("Buscando proveedor", "El equipo busca quién lo vende (Dropi, mayoristas chilenos, AliExpress)."),
     ("Esperando costo real", "Falta un costo de proveedor real que quede bajo el techo. Lo busca el Comprador en tu Mac a las 19:00. Si en 10 días no aparece, se descarta solo."),
-    ("Techo de costo", "Lo máximo que podemos pagarle al proveedor: 40% de lo que se cobra en MercadoLibre."),
+    ("Techo de costo", "Lo máximo que podemos pagarle al proveedor: 40% del precio al que de verdad se vende en MercadoLibre (publicaciones con ventas). Igual que en la página."),
     ("Calculando números", "Finanzas calcula margen, envío, comisiones e IVA con costo real."),
     ("Con el Juez", "El Juez decide: TEST (probar), HOLD (esperar) o KILL (no)."),
     ("Listo para probar (gastar)", "Aquí entras tú: decides si pones plata para la prueba."),
@@ -141,6 +141,27 @@ def construir(salida):
         if c and str(m.get("parecido", "")).lower().startswith(("alto", "medio")):
             costos.setdefault(m.get("producto"), []).append((c, "Mayorista"))
 
+    # ---- resultados de Meiggs (los anota el dueño): también son costo real
+    meiggs = {o.get("id"): o for o in (cargar("lista_meiggs.json").get("items") or [])}
+    for o in meiggs.values():
+        r = o.get("resultado")
+        c = num((r.get("costo_clp") or r.get("precio_clp")) if isinstance(r, dict) else r)
+        if c:
+            costos.setdefault(o.get("id"), []).append((c, "Meiggs"))
+
+    def precio_y_techo(p):
+        """Igual que la página (index.html): precio al que de verdad se vende en ML
+        (mediana de publicaciones con ventas; si no hay, el de la lista Meiggs; si no, la mediana general)
+        y costo máximo = 40% de ese precio. Si no hay lectura de ML, se usa el techo guardado."""
+        lm = ml.get(p.get("id"), {}) if isinstance(ml, dict) else {}
+        mi = meiggs.get(p.get("id"), {})
+        precio = (num(lm.get("precio_mediana_con_ventas_clp")) or num(mi.get("precio_ml_clp"))
+                  or num(lm.get("precio_mediana_clp")))
+        guardado = num(p.get("techo_costo_clp"))
+        if precio:
+            return precio, round(precio * 0.4)
+        return (round(guardado / 0.4) if guardado else None), guardado
+
     # ---- productos activos
     activos, descartados = [], []
     for p in prods:
@@ -150,11 +171,7 @@ def construir(salida):
             motivo = p.get("motivo_descarte") or ((p.get("juez") or {}).get("razones") or [""])[0]
             descartados.append([p.get("id"), p.get("nombre"), nombre_etapa, motivo, ultima_fecha(p)])
             continue
-        lm = ml.get(p.get("id"), {}) if isinstance(ml, dict) else {}
-        precio_ml = num(lm.get("precio_mediana_con_ventas_clp")) or num(lm.get("precio_mediana_clp"))
-        techo = num(p.get("techo_costo_clp"))
-        if not precio_ml and techo:
-            precio_ml = round(techo / 0.4)
+        precio_ml, techo = precio_y_techo(p)
         mejor = min(costos.get(p.get("id"), []), default=None)
         costo = mejor[0] if mejor else None
         ratio = round(precio_ml / costo, 2) if precio_ml and costo else None
@@ -208,7 +225,7 @@ def construir(salida):
         por_id = {p.get("id"): p for p in prods}
         for pid in foco.get("productos", []):
             p = por_id.get(pid, {})
-            techo = num(p.get("techo_costo_clp"))
+            techo = precio_y_techo(p)[1]
             mejor = min(costos.get(pid, []), default=None)
             if mejor and techo:
                 estado = (f"Costo real ${mejor[0]:,.0f} en {mejor[1]} — " +
