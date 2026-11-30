@@ -59,7 +59,16 @@ Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el
 - `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.
 - `manuales/fotos_ml.md`: cómo sacar las fotos con celular, dejar el fondo blanco gratis, hacer las infografías en Canva gratis y grabar el Clip.
 - `manuales/operacion_ml.md`: el día a día después de una venta (etiqueta, embalaje, centro de envío, plazos, boleta, mensajes, reclamos, devoluciones, cancelaciones y rutina diaria).
-- El **Publicador de MercadoLibre** (`publicador-mercadolibre`) arma la publicación lista para copiar del producto elegido.
+## Equipo MercadoLibre (desde el 2026-11-30)
+Ocho agentes `ml-*` se especializan en vender el producto elegido en MercadoLibre. El procedimiento está en `.claude/commands/equipo-ml.md` (`/equipo-ml P-NNN`).
+- **Orden de trabajo:**
+  1. El **Analista de competencia** trabaja primero.
+  2. Luego, en paralelo: **Estratega de precio**, **Redactor de título y ficha**, **Director de fotos** y **Atención y reputación**.
+  3. Después el **Jefe de Mercado Ads**.
+  4. Al final, el **Publicador** (jefe del equipo) junta todo y revisa que no se contradiga.
+- Ya publicado: el **Analista de resultados** revisa cada semana con `metricas_ml`.
+- **Sus datos de ML** salen de `ml_chrome.json` → `competencia`. Esa lectura la hace `/ml` en el Mac: catálogo, 2 competidores, reseñas de 1–3★ y preguntas.
+- **Dónde queda el trabajo:** el resultado se guarda en el producto (`equipo_ml`, `publicacion`) y en `ensayos/<id>_equipo_ml.md`.
 
 ## Consejo de mentores
 En `mentores/` hay una base de conocimiento por cada tutor estudiado (Fogarty, St-Germain, Mr. Click, Ben Heath, etc.) y en `.claude/agents/mentor-*.md` un bot que razona con sus criterios públicos. Opinan sobre los productos antes del Juez y el dueño puede hablar con ellos con `/mentor <nombre>` o reunirlos con `/mentor consejo P-NNN`. **Los mentores opinan, no deciden**, y no son las personas reales.

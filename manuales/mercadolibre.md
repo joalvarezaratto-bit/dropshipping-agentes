@@ -198,6 +198,40 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
   - **stock de 2 unidades o más**.
 - **Categoría:** el Publicador revisa la categoría con la [API pública domain_discovery](https://api.mercadolibre.com/sites/MLC/domain_discovery/search?q=malla%20proteccion%20gatos), porque las palabras cambian la categoría. Por ejemplo, "malla gatos" a secas cae en Mallas cerco o en Abrigos para mascotas. "Malla protección gatos balcón" cae en **Redes de protección (MLC372907)**, que pide **Marca** y **Tipo de red**.
 
+## 3d. Tipo de publicación, cómo se ordena el buscador, preguntas y descuentos (fuentes oficiales, 2026-11-30)
+**Tipo de publicación** ([costos de vender](https://www.mercadolibre.cl/ayuda/costos-de-vender-un-producto_870))
+- **Clásica:** cobra 8–17% y da hasta 6 cuotas sin interés.
+- **Premium:** cobra 11–21% y da hasta 12 cuotas sin interés. La página oficial no dice que Premium dé más exposición **[no verificado]**.
+- **Gratuita:** exposición baja, dura 60 días y permite como máximo 5 ventas al año. No sirve.
+- Publicar no cuesta nada. El precio mínimo es $1.100.
+- El % exacto de nuestra categoría solo se ve en la calculadora con sesión iniciada. Mientras no se confirme, la fórmula usa 17%.
+- **[agencia]** Partir con **Clásica**: es la más barata, y Premium solo agrega cuotas.
+
+**Cómo se ordena el buscador** ([posicionar](https://vendedores.mercadolibre.cl/nota/como-posicionar-tus-productos-en-los-listados)). ML no publica la fórmula, pero nombra estos factores:
+- la ficha técnica completa (también hace aparecer en los filtros);
+- la categoría correcta;
+- **fotos que cumplan los requisitos** (si no cumplen, la publicación no sale entre los primeros);
+- el catálogo, que "siempre aparece primero";
+- el precio competitivo;
+- la reputación y despachar en menos de 24 h;
+- la experiencia de compra;
+- **el stock disponible:** el "tiempo de disponibilidad" baja la posición, e invitar a "preguntar por stock" pausa la publicación ([nota](https://vendedores.mercadolibre.cl/nota/preguntar-por-la-disponibilidad-por-que-no-deberias-incluirlo-en-tus-publicaciones)).
+
+Que las ventas, la conversión o el tiempo de respuesta pesen directo en el orden: **[no verificado]**.
+
+**Preguntas** ([herramientas](https://vendedores.mercadolibre.cl/nota/herramientas-para-responder-preguntas-mas-rapido))
+- ML recomienda responder en los **primeros 10 minutos**. Nuestra meta de menos de 1 hora es el mínimo.
+- Respuestas rápidas: hasta 1.000 caracteres, con un nombre de hasta 30, y se insertan escribiendo "#" ([cómo crearlas](https://vendedores.mercadolibre.cl/nota/como-crear-respuestas-rapidas)).
+- Está prohibido dar datos de contacto, URL o datos bancarios. Se arriesga una suspensión.
+
+**Envío gratis:** es obligatorio desde **$19.990** en productos nuevos ([ayuda/16467](https://www.mercadolibre.cl/ayuda/16467)). Bajo ese precio es opcional, y ofrecerlo cuesta lo mismo: $3.050 hasta 0,3 kg.
+
+**Descuentos y promociones**
+- **Precio tachado:** solo si es al menos 5% menor que el precio real de los últimos 30 días. Subir el precio para "descontar" está mal visto ([descuentos](https://vendedores.mercadolibre.cl/nota/como-ofrecer-descuentos-atractivos-para-vender-mas)).
+- **Central de promociones y Oferta del día:** piden reputación verde o amarilla (o el Programa de Despegue), Clásica o Premium, y experiencia de compra de 50 o más ([promociones](https://vendedores.mercadolibre.cl/nota/conoce-tu-central-de-promociones-y-ofrece-descuentos)).
+
+**Mercado Ads:** además de las 10 ventas o el Despegue, pide "al menos un artículo activo en el catálogo" ([requisitos](https://vendedores.mercadolibre.cl/nota/que-requisitos-debo-cumplir-para-usar-product-ads)). Hay que confirmar qué significa al activar.
+
 ## 4. Antes de publicar (lista de chequeo)
 - [ ] Muestra probada en persona. Ficha técnica y foto de la muestra guardadas.
 - [ ] Precio fijado **antes** de comprar las unidades, con la fórmula de la sección 2.

@@ -4071,7 +4071,107 @@
         }
       ],
       "dato": "real",
-      "nota": "En anuncios: Resistex 2x10 m a $12.990 y 2,1x5,1 m a $5.790, ambos +1000 vendidos, llegan mañana."
+      "nota": "En anuncios: Resistex 2x10 m a $12.990 y 2,1x5,1 m a $5.790, ambos +1000 vendidos, llegan mañana.",
+      "competencia": {
+        "fecha": "2026-11-30",
+        "nota": "Leído en el navegador del dueño (sesión de la app) el 2026-11-30. La variante que buscamos es 8x3 m (o 6x3 m); 3x1/3x3 no se comparan.",
+        "catalogo": {
+          "hay": true,
+          "url": "https://www.mercadolibre.cl/wonder-cat-malla-de-seguridad-para-gatos-6-x-3-mts-color-blanco/p/MLC45783742",
+          "producto": "Wonder Cat 6x3 m (ficha compartida)",
+          "precio_ganador_clp": 16270,
+          "ganador": "LUNA Y LOLA",
+          "vendedores": 5,
+          "ganador_full": null,
+          "llega_manana": true,
+          "nota": "5 productos nuevos en la ficha. Las mallas 8x3 genéricas vistas son publicaciones normales (/up/), no de catálogo."
+        },
+        "listado_8x3": {
+          "url": "https://listado.mercadolibre.cl/malla-proteccion-gatos-8x3",
+          "precios_vistos_clp": [
+            12590,
+            13584,
+            14010,
+            18895
+          ],
+          "nota": "Precios con descuento ya aplicado. Pawise 8x3 $17.790 +1000 vendidos visto antes el mismo día."
+        },
+        "competidores": [
+          {
+            "titulo": "Wonder Cat Malla De Seguridad Para Gatos - 6 X 3 Mts Color Blanco",
+            "url": "https://www.mercadolibre.cl/wonder-cat-malla-de-seguridad-para-gatos-6-x-3-mts-color-blanco/p/MLC45783742",
+            "precio_clp": 16270,
+            "vendidos": "+100",
+            "nota": 4.6,
+            "opiniones": 141,
+            "full": null,
+            "llega_manana": true,
+            "variante": "6x3 m",
+            "resenas_bajas": [
+              {
+                "estrellas": 1,
+                "texto": "Pésima, ni trae instrucciones de armado ni de dónde se empieza a instalar."
+              },
+              {
+                "estrellas": 2,
+                "texto": "Muy difícil de instalar, muy irregular."
+              },
+              {
+                "estrellas": 2,
+                "texto": "Las mallas no vienen cuadradas, lo cual es muy complicado para estirarlas bien."
+              },
+              {
+                "estrellas": 3,
+                "texto": "Es una red tubular, cónica en las puntas, no un paño de 6x3; tuvimos que doblarla, coserla, cortarla."
+              },
+              {
+                "estrellas": 1,
+                "texto": "Nunca tuvo los 8x3, venía cortada en diagonal."
+              },
+              {
+                "estrellas": 1,
+                "texto": "Mala calidad! mi gato lo mordió y se rompió."
+              },
+              {
+                "estrellas": 3,
+                "texto": "Un poco delgada la malla."
+              },
+              {
+                "estrellas": 3,
+                "texto": "No le hizo a mi balcón."
+              }
+            ],
+            "preguntas": []
+          },
+          {
+            "titulo": "Malla Balcón Mascotas 8x3 M Nailon Transparente Alta Resiste",
+            "url": "https://www.mercadolibre.cl/malla-balcon-mascotas-8x3-m-nailon-transparente-alta-resiste/up/MLCU4377204250",
+            "precio_clp": 12590,
+            "vendidos": "+50",
+            "nota": 5.0,
+            "opiniones": 10,
+            "full": null,
+            "llega_manana": null,
+            "variante": "8x3 m, nailon",
+            "vendedor": "PETTER",
+            "resenas_bajas": [],
+            "preguntas": [],
+            "nota_lectura": "Las 10 opiniones son de 5★ (ej.: 'Super ya no tendre problemas con mis gatitos que se me escapen'). Sin preguntas visibles."
+          },
+          {
+            "titulo": "8x3 Mts Malla Para Gatos Balcón Transparente Nylon Con Nudos",
+            "url": "https://www.mercadolibre.cl/8x3-mts-malla-para-gatos-balcon-transparente-nylon-con-nudos/up/MLCU5225598453",
+            "precio_clp": 14010,
+            "vendidos": null,
+            "nota": null,
+            "opiniones": null,
+            "variante": "8x3 m, nylon con nudos",
+            "resenas_bajas": [],
+            "preguntas": []
+          }
+        ],
+        "dato": "real"
+      }
     },
     "P-118": {
       "fecha": "2026-11-29",

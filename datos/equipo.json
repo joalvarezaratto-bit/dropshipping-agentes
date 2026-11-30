@@ -263,6 +263,94 @@
    "que_hace": "Revisa 20 datos marcados como reales: abre el link y comprueba que muestre ese producto y ese precio. Los que no se sostienen pasan a estimado.",
    "entrega": "Informe de calidad de datos (% que se sostiene)",
    "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-analista-de-competencia",
+   "nombre": "Analista de competencia",
+   "icono": "🔭",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Mapa de quién vende, a cuánto, si hay catálogo, quejas reales de 1–3★ y en qué diferenciarnos.",
+   "entrega": "Competencia, objeciones y huecos",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-estratega-de-precio",
+   "nombre": "Estratega de precio",
+   "icono": "💲",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Calcula con la fórmula el precio de lanzamiento, el costo máximo para Meiggs y el precio piso.",
+   "entrega": "Precio recomendado y costo máximo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-redactor-de-titulo-y-ficha",
+   "nombre": "Redactor de título y ficha",
+   "icono": "✍️",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Elige la categoría con la API de ML, escribe el título de 60 caracteres, completa la ficha y la descripción.",
+   "entrega": "Título, ficha y descripción",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-director-de-fotos",
+   "nombre": "Director de fotos",
+   "icono": "📸",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Diseña las 7 fotos, las infografías de Canva y el Clip, respondiendo la queja n.º 1 de la competencia.",
+   "entrega": "Lista de tomas e infografías",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-atencion-y-reputacion",
+   "nombre": "Atención y reputación",
+   "icono": "💬",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Respuestas rápidas, respuestas a reclamos, tarjeta del paquete y rutina para cuidar la reputación.",
+   "entrega": "Respuestas y rutina",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-jefe-de-ads",
+   "nombre": "Jefe de Mercado Ads",
+   "icono": "📣",
+   "cuando": "Al elegir y cada domingo",
+   "etapa": "venta",
+   "que_hace": "Plan de publicidad con ROAS de equilibrio y reglas para subir o cortar, dentro del tope.",
+   "entrega": "Plan de Ads",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "publicador-mercadolibre",
+   "nombre": "Publicador (jefe del equipo)",
+   "icono": "🧩",
+   "cuando": "Al elegir producto",
+   "etapa": "venta",
+   "que_hace": "Junta todo, revisa que no se contradiga y deja la publicación lista para copiar.",
+   "entrega": "Publicación final y qué falta",
+   "modelo": "opus"
+  },
+  {
+   "area": "Equipo MercadoLibre",
+   "id": "ml-analista-de-resultados",
+   "nombre": "Analista de resultados",
+   "icono": "📊",
+   "cuando": "Cada domingo, ya publicado",
+   "etapa": "venta",
+   "que_hace": "Mira visitas, conversión, preguntas y reclamos, y dice el único cambio de la semana.",
+   "entrega": "Diagnóstico y cambio de la semana",
+   "modelo": "sonnet"
   }
  ]
 }
