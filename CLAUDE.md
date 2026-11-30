@@ -8,7 +8,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 - Antes de proponer o analizar, revisar `datos/tablero.json` y `datos/vistos.json` para no repetir.
 - Respetar los topes de búsqueda (`datos/config.json`).
 - Orden de trabajo: producto → proveedor → costos → decisión. Un costo estimado nunca da TEST.
-- **El dueño solo decide si pone plata al final.** La búsqueda (proveedores, precios, mayoristas) la hace el equipo; en el Mac del dueño, `/comprador` (Dropi, AliExpress y mayoristas chilenos desde Chrome) y `/ml` (MercadoLibre).
+- **El dueño solo decide si pone plata al final.** La búsqueda (proveedores, precios, mayoristas) la hace el equipo; en el Mac del dueño, `/comprador` (Dropi, AliExpress y mayoristas chilenos desde Chrome), `/tendencias` (productos virales en TikTok) y `/ml` (MercadoLibre).
 
 ## Quién escribe qué
 - **Solo el Director** escribe `datos/` (tablero, vistos, proveedores, registro, pendientes, cambios sugeridos, config). Los especialistas leen `datos/` y devuelven JSON.
@@ -30,6 +30,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `ali_chrome.json` | Precios públicos de AliExpress (con envío a Chile) leídos desde el Chrome del dueño; costo mínimo y máximo con IVA |
 | `dropi_chrome.json` | Precios de proveedor de Dropi Chile (stock en Chile) leídos desde el Chrome del dueño con su sesión; sin envío (se ve solo al crear pedido) |
 | `mayoristas_chrome.json` | Mayoristas y distribuidores chilenos (precio, mínimo, contacto público) leídos desde el Chrome del dueño; si no publican precio, queda null |
+| `tendencias_chrome.json` | Productos virales en TikTok (búsquedas públicas, sin sesión) con costo de Dropi y precio de MercadoLibre; lo llena `/tendencias` en el Mac del dueño |
 | `fotos/<id>/` | Capturas reales (MercadoLibre, Dropi, AliExpress) guardadas desde el Chrome del dueño para el Curador de diseño |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
