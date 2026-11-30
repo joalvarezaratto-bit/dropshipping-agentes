@@ -1,9 +1,9 @@
 # Agencia de dropshipping — equipo de agentes (Fases 1 y 2)
 
-Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno** (hoy 2 al día, 12:00 y 20:00 Chile, por el modo foco; normalmente cada 4 horas): la sesión principal es el **Director** y coordina a los especialistas de `.claude/agents/`. El objetivo es encontrar productos buenos para vender en Chile, con todos los datos para que el dueño decida. **Nadie gasta dinero.**
+Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno** (hoy 2 al día, 12:00 y 20:00 Chile, por el modo foco; normalmente cada 4 horas). Cada domingo el **Auditor de datos** revisa 20 datos reales al azar: la sesión principal es el **Director** y coordina a los especialistas de `.claude/agents/`. El objetivo es encontrar productos buenos para vender en Chile, con todos los datos para que el dueño decida. **Nadie gasta dinero.**
 
 ## Reglas para todos
-- Español simple. Dato **real** (con link) o **estimado** (con cómo se estimó). Nunca inventar precios, proveedores ni URLs.
+- Español simple. Dato **real** (con link **y fecha**, y el link muestra ese mismo producto y precio, no una búsqueda) o **estimado** (con cómo se estimó). Real sin link o sin fecha = estimado. Nunca inventar precios, proveedores ni URLs.
 - No iniciar sesión, no comprar, no enviar mensajes, no publicar en ninguna plataforma, no gastar.
 - Antes de proponer o analizar, revisar `datos/tablero.json` y `datos/vistos.json` para no repetir.
 - Respetar los topes de búsqueda (`datos/config.json`).
@@ -33,6 +33,7 @@ Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno
 | `tendencias_chrome.json` | Productos virales en TikTok (búsquedas públicas, sin sesión) con costo de Dropi y precio de MercadoLibre; lo llena `/tendencias` en el Mac del dueño |
 | `equipo_tiktok.json` | Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos, Jefe de tendencias) |
 | `fotos/<id>/` | Capturas reales (MercadoLibre, Dropi, AliExpress) guardadas desde el Chrome del dueño para el Curador de diseño |
+| `auditorias.json` | Informes semanales del Auditor de datos: cuántos datos "reales" se sostienen al abrir su link |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
 

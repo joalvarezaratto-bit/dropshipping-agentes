@@ -252,6 +252,17 @@
    "que_hace": "Lleva la caja y calcula cuánto cuesta cada prueba. Nunca asigna dinero.",
    "entrega": "Estado de caja y prioridades",
    "modelo": "sonnet"
+  },
+  {
+   "area": "Dirección",
+   "id": "auditor-de-datos",
+   "nombre": "Auditor de datos",
+   "icono": "🔎",
+   "cuando": "Domingo 20:00",
+   "etapa": "todas",
+   "que_hace": "Revisa 20 datos marcados como reales: abre el link y comprueba que muestre ese producto y ese precio. Los que no se sostienen pasan a estimado.",
+   "entrega": "Informe de calidad de datos (% que se sostiene)",
+   "modelo": "sonnet"
   }
  ]
 }

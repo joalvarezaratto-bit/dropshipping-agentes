@@ -33,9 +33,9 @@ ETAPAS = {  # estado -> (nombre simple, orden, color)
 GLOSARIO = [
     ("Idea nueva", "El Cazador (o el equipo TikTok, o el catálogo de Dropi) propuso el producto."),
     ("Pasó Legal, falta analizar", "No tiene problemas legales ni de marcas; falta ver demanda y precios."),
-    ("Esperando precio de MercadoLibre", "Falta leer en MercadoLibre a cuánto se vende de verdad. Lo hace /ml en tu Mac a las 19:00."),
+    ("Esperando precio de MercadoLibre", "Falta leer en MercadoLibre a cuánto se vende de verdad. Lo hace /ml en tu Mac a las 11:00 y 19:00."),
     ("Buscando proveedor", "El equipo busca quién lo vende (Dropi, mayoristas chilenos, AliExpress)."),
-    ("Esperando costo real", "Falta un costo de proveedor real que quede bajo el techo. Lo busca el Comprador en tu Mac a las 19:00. Si en 10 días no aparece, se descarta solo."),
+    ("Esperando costo real", "Falta un costo de proveedor real que quede bajo el techo. Lo busca el Comprador en tu Mac a las 11:00 y 19:00. Si en 10 días no aparece, se descarta solo."),
     ("Techo de costo", "Lo máximo que podemos pagarle al proveedor: 40% del precio al que de verdad se vende en MercadoLibre (publicaciones con ventas). Igual que en la página."),
     ("Calculando números", "Finanzas calcula margen, envío, comisiones e IVA con costo real."),
     ("Con el Juez", "El Juez decide: TEST (probar), HOLD (esperar) o KILL (no)."),
@@ -207,12 +207,12 @@ def construir(salida):
     else:
         frase = ("Todavía no hay ningún producto listo para probar. El equipo está consiguiendo costos reales "
                  f"para {cuenta.get('espera_costo', 0)} productos; tú no tienes que hacer nada salvo dejar el Mac "
-                 "encendido con Chrome y Dropi abiertos a las 19:00.")
+                 "encendido con Chrome y Dropi abiertos a las 11:00 y 19:00.")
     foco = cargar("config.json").get("foco") or {}
     if foco.get("activo") and not n_test:
         frase = ("Estamos en el plan de la primera venta. El equipo dejó de buscar ideas nuevas y se concentra en "
                  f"{len(foco.get('productos', []))} candidatos: está consiguiendo su costo real para elegir 1. "
-                 "Tú: deja el Mac encendido con Chrome y la sesión de Dropi abierta a las 19:00, y avanza en los 3 pendientes de abajo.")
+                 "Tú: deja el Mac encendido con Chrome y la sesión de Dropi abierta a las 11:00 y 19:00, y avanza en los 3 pendientes de abajo.")
     filas += [[frase, ""]]
     if foco.get("activo"):
         hoy = dt.date.today().isoformat()
@@ -262,11 +262,11 @@ def construir(salida):
     filas += [["", ""], ["HORARIOS DEL EQUIPO (hora de Chile)", ""],
               ["Turnos en la nube", "2 al día: 12:00 y 20:00 (mientras dure el plan)"],
               ["Juez", "20:00 (en el turno de la noche)"],
-              ["Tu Mac (MercadoLibre + Comprador + TikTok)", "19:00 — Mac encendido, Chrome abierto, sesión de Dropi iniciada"],
+              ["Tu Mac (MercadoLibre + Comprador + TikTok)", "11:00 y 19:00 — Mac encendido, Chrome abierto, sesión de Dropi iniciada"],
               ["Este Excel", "Cada 15 minutos"]]
     nota = dropi.get("nota_sesion")
     if nota:
-        filas += [["", ""], ["⚠ LO ÚNICO QUE NECESITA DE TI", ""], [f"Dropi: {nota}. Inicia sesión en Dropi en Chrome antes de las 19:00.", ""]]
+        filas += [["", ""], ["⚠ LO ÚNICO QUE NECESITA DE TI", ""], [f"Dropi: {nota}. Inicia sesión en Dropi en Chrome antes de las 11:00.", ""]]
     for f in filas:
         ws.append(f)
     ws.column_dimensions["A"].width = 70

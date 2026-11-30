@@ -488,7 +488,7 @@ const GUIAS={
  "Cuenta bancaria aparte para el negocio":{cuando:"antes de la primera venta",pasos:["Abre una cuenta vista o CuentaRUT que uses <b>solo</b> para el negocio.","Asóciala a Mercado Pago para recibir las ventas.","Todo gasto y venta del negocio pasa por ahí: así sabes si ganas."],nota:"Error de Cannobbio al partir: mezclar la plata personal con la del negocio."}
 };
 const EXTRA=[
- {k:"dropi",t:"Dejar el Mac encendido con Chrome y Dropi abiertos a las 19:00",cuando:"todos los días",pasos:["Antes de las 19:00, abre Chrome en el Mac.","Entra a app.dropi.cl e inicia tu sesión (la clave la pones tú).","Deja el Mac encendido y sin suspender: a las 19:00 el Comprador lee los costos."],nota:"Sin tu sesión de Dropi, el equipo no ve los precios mayoristas."},
+ {k:"dropi",t:"Dejar el Mac encendido con Chrome y Dropi abiertos a las 11:00 y 19:00",cuando:"todos los días",pasos:["Antes de las 11:00, abre Chrome en el Mac.","Entra a app.dropi.cl e inicia tu sesión (la clave la pones tú).","Deja el Mac encendido y sin suspender: a las 11:00 y a las 19:00 el Comprador lee los costos."],nota:"Sin tu sesión de Dropi, el equipo no ve los precios mayoristas."},
  {k:"meiggs",t:"Visitar Meiggs con la lista",cuando:"esta semana",pasos:["Abre la pestaña <a href='#meiggs'>🛒 Meiggs</a> en tu celular.","Busca cada producto, pregunta el precio por 1, 3 y 10 unidades y si dan factura.","Anota cada precio en la lista: te dice al tiro si sirve.","Al final toca <b>Copiar resultados</b> y pégalos en el chat."],nota:"No compres todavía: primero elegimos con todos los costos."}
 ];
 function tareaHTML(k,t,g){const done=(JSON.parse(localStorage.getItem("tareas")||"{}"))[k];

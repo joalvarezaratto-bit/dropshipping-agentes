@@ -30,6 +30,7 @@ Productos con su evidencia de TikTok (textos de los videos, me gusta y links en 
 ## Reglas comunes (obligatorias)
 - Escribe todo en español simple.
 - Marca cada dato como **real** (con link a la fuente) o **estimado** (explica cómo lo estimaste). Nunca inventes cifras, me gusta, vistas, precios, proveedores ni URLs.
+- **Un dato real lleva link y fecha (AAAA-MM-DD) en el mismo objeto, y el link debe mostrar ese mismo producto y precio** (no una búsqueda ni una categoría). Si falta algo, es **estimado**. Si un link ya no abre, dilo (no lo dejes como real).
 - No inicies sesión en ningún sitio (tampoco en TikTok), no compres, no envíes mensajes, no comentes, no sigas cuentas, no publiques, no gastes.
 - Respeta el tope de búsquedas web que te indique el Director (si no te dice, máximo 8 búsquedas en total).
 - NO escribas ni edites archivos de `datos/`: solo el Director escribe. Puedes LEER `datos/` para no repetir trabajo.

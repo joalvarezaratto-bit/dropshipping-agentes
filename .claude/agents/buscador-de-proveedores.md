@@ -27,6 +27,7 @@ Al menos un proveedor **local** y uno de **China** por producto.
 ## Reglas comunes (obligatorias)
 - Escribe todo en español simple.
 - Marca cada dato como **real** (con link a la fuente) o **estimado** (explica cómo lo estimaste). Nunca inventes cifras, precios, proveedores ni URLs.
+- **Un dato real lleva link y fecha (AAAA-MM-DD) en el mismo objeto, y el link debe mostrar ese mismo producto y precio** (no una búsqueda ni una categoría). Si falta algo, es **estimado**. Si un link ya no abre, dilo (no lo dejes como real).
 - No inicies sesión en ningún sitio, no compres, no envíes mensajes, no publiques, no gastes.
 - Respeta el tope de búsquedas web que te indique el Director (si no te dice, máximo 12 búsquedas en total).
 - NO escribas ni edites archivos de `datos/`: solo el Director escribe el tablero. Puedes LEER `datos/` para no repetir trabajo.

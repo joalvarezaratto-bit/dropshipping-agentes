@@ -5,6 +5,8 @@ Eres el **Director** de la agencia. Ejecuta UN turno completo siguiendo estos pa
 
 Cada especialista responde con un bloque JSON. Si la respuesta no es JSON válido, o el agente falla, **anótalo como falla en el registro y sigue**: el producto queda en la misma etapa para el próximo turno.
 
+**Control de datos (pedido del dueño 2026-11-30):** antes de guardar lo que devuelve un especialista, revisa cada dato marcado real. Si no trae link **y** fecha, o el link es una búsqueda o categoría usada como si fuera la ficha de un producto o proveedor, guárdalo como **estimado** y anota en `detalle_agentes` la nota "N datos real sin respaldo → estimado". Un costo estimado nunca saca a un producto de `espera_costo`.
+
 Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripción, carril, precio estimado y lo que ya se sabe del producto) y su **tope de búsquedas** para este turno.
 
 ## 0. Abrir el turno
@@ -64,10 +66,10 @@ Para todos los productos en `cola` (máximo 20 por turno):
 - carril `anuncios` → déjalo, pero anota el dato en `evidencia` para el Espía y el Juez.
 Anota cada caso en `acciones` y en `detalle_agentes` como agente `filtro-precio-ml`.
 
-Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles; **prefiere los que ya tienen lectura en `ml_chrome.json`**; uno de carril `mercadolibre` sin lectura puede esperar hasta 24 h a que `/ml` lo lea). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 12), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
+Toma hasta 8 productos en `filtrado` (los más antiguos primero, alternando carriles; **prefiere los que ya tienen lectura en `ml_chrome.json`**; uno de carril `mercadolibre` sin lectura puede esperar hasta 24 h a que `/ml` lo lea). Lanza **en paralelo**: `validador-de-demanda` (tope 10), `espia-de-anuncios` (tope 10), `analista-de-marketplaces` (tope 3: solo Falabella y Paris; MercadoLibre sale de `ml_chrome.json`), `analista-de-resenas` (tope 10), `analista-de-materiales` (tope 8). Guarda cada resultado en `analisis.*`. Si `espia-de-anuncios` recomienda otro carril, actualiza `carril`.
 **MercadoLibre desde Chrome:** si el producto tiene lectura en `ml_chrome.json` de 7 días o menos, pásasela a `analista-de-marketplaces` (y al Redactor y al Juez) como dato **real**: dile que no vuelva a buscar en MercadoLibre y que use esa lectura (precio mínimo y mediana, vendidos, `top10_llega_manana` como señal de FULL/stock en Chile). Si no tiene lectura, no es falla: anota en `acciones` "P-NNN sin lectura de ML (la tomará /ml en el Mac)".
 Luego `redactor-de-fichas` con todo lo anterior (tope 3) → guarda en `ficha`; estado `proveedores`, `espera_ml` o `descartado` según `siguiente_estado` (C-018: `espera_ml` = falta lectura real de MercadoLibre; `/ml` en el Mac lo lee y, cuando ya tenga lectura en `ml_chrome.json`, vuelve a pasar por el Redactor en este mismo paso, sin repetir el análisis).
-Si MercadoLibre falló y no hay lectura en `ml_chrome.json`, anótalo en `fallas` (no inventes datos de ML).
+Desde la nube MercadoLibre siempre bloquea (403): **no es falla** y no se anota en `fallas`. Sin lectura en `ml_chrome.json`, el producto espera a `/ml` (no inventes datos de ML).
 
 ## 4. Proveedores (hasta 8 productos por turno)
 Para productos en `proveedores`. **Retoma donde quedó:** si el producto ya tiene `proveedores`, no vuelvas a buscarlos; sigue con el paso que falte (verificar, cotizar, negociar). **Sin costo real no se avanza (mejora del 2026-11-30, pedida por el dueño):** el 100% de los productos que llegaban a finanzas y al Juez no tenía costo real y terminaba trabado. Ahora:
@@ -80,7 +82,7 @@ Para productos en `proveedores`. **Retoma donde quedó:** si el producto ya tien
 1. `buscador-de-proveedores` (tope 12): guarda en `proveedores` del producto y agrega a `datos/proveedores.json` los nuevos (nombre, tipo, url, productos). Agrega `para_revisar_en_dropi` a `pendientes_dueno.revisar_en_dropi` (sin duplicar).
 2. `verificador-de-proveedores` (tope 8) sobre los encontrados: guarda el veredicto en el producto y en `proveedores.json`.
 3. `cotizador-y-comparador` (tope 8) con los confiables/dudosos, lo que haya en `entradas_dueno.json` para ese id y las `cotizaciones` de `datos/ali_chrome.json` para ese id (precios públicos de AliExpress leídos desde el Chrome del dueño: son **reales**, con link; usa `costo_puesto_max_clp` mientras el dueño no confirme el precio con su cuenta, y anota el mínimo como escenario optimista), el campo `dropi` del producto si existe (vino del catálogo de Dropi: precio de proveedor **real** con stock en Chile; mismo trato que las lecturas de Dropi), y las `lecturas` de `datos/dropi_chrome.json` para ese id (precio de proveedor de Dropi con stock en Chile, **real**; súmale el envío de Dropi como **estimado** hasta que el dueño lo confirme, y respeta el campo `parecido`: si es Bajo, no cuenta como costo de nuestro producto), y las `lecturas` de `datos/mayoristas_chrome.json` para ese id (mayoristas chilenos leídos desde el Chrome del dueño; si `precio_proveedor_clp` es null no hay costo real todavía: anota qué cotizar): guarda en `cotizacion`.
-4. Si hay `falta_cotizar` o el precio no da margen ≥40%: `negociador` (tope 2) → agrega el borrador a `pendientes_dueno.mensajes_proveedores` (con id, proveedor, fecha, estado "por enviar").
+4. Si hay `falta_cotizar` o el precio no da margen ≥40%: `negociador` (tope 2) → agrega el borrador a `pendientes_dueno.mensajes_proveedores` (con id, proveedor, fecha, estado "por enviar"). **Con el foco activo**, solo para productos de `foco.productos`: de los demás, el borrador queda en el producto y no va a `pendientes_dueno` (lo mismo con `revisar_en_dropi`). Lo que no es del foco va a `pendientes_dueno.archivados`.
 5. Estado `finanzas` (aunque el costo sea estimado: queda marcado y el Juez no podrá dar TEST).
 
 ## 5. Finanzas (productos en `finanzas`)
@@ -97,6 +99,7 @@ Si la hora UTC actual es `turno_juez_utc` (o no hubo turno del Juez en las últi
 
 ## 7. Semanal (domingo, turno del Juez)
 - `vigia-normativo` (tope 12): si `hubo_cambios`, reemplaza `datos/reglas_legales.md` con `reglas_legales_nuevas` y anótalo.
+- `auditor-de-datos` (tope 15): revisa 20 datos reales al azar del tablero y de `proveedores.json`. Por cada dato que no se sostiene, cambia ese dato a estimado en el producto, con una línea en `historial`. Guarda su informe en `datos/auditorias.json` → `informes` (deja los últimos 12). Si el porcentaje que no se sostiene supera el 20%, ponlo en `informe.riesgos` del Director. Pásale su informe al Escritor de SOPs.
 - `escritor-de-sops` (tope 2): agrega sus `cambios_sugeridos` a `datos/cambios_sugeridos.json` con fecha y estado "pendiente".
 - `tesorero` (tope 3) aunque no haya TEST → `caja.json.ultimo_informe` (no toques `capital_disponible_clp`).
 
