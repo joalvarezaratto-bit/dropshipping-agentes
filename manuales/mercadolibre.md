@@ -111,24 +111,51 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
   - **Flex** exige reputación amarilla o verde, así que recién después de ~10 ventas. Con Flex, ML nos **paga** $2.890–3.090 por envío bajo $19.990 y nosotros entregamos en Santiago el mismo día o el siguiente (oficial).
   - **Full solo cuando ya vende**, con rotación de unos 30 días (Cossio). ML aprueba la entrada. Tiene cuatro costos: flete, almacenamiento diario (desde $0,83 por unidad chica), cargo por stock con más de 4 meses, y retiro o descarte.
 - **Las primeras ~10 ventas son las más difíciles:** antes de eso ML casi no muestra la publicación y no hay color de reputación (Cossio; oficial). Los Ads de lanzamiento se miden como inversión en posición, no por ganancia (Rodríguez cerró su primer semestre con pérdida por eso).
-- **Mercado Ads desde las primeras ventas.** No hacerlo "sería un despropósito" (Cannobbio).
-  - Product Ads con **ROAS objetivo bajo al lanzar**: se gana menos, pero se gana posición y reseñas. Se sube cuando hay reseñas.
-  - Se paga por clic y nunca se pasa del presupuesto diario.
-  - Desde 2026 ML mide con ROAS (ventas ÷ inversión, de 1x a 35x) en vez de ACOS. Equivalencia: ACOS = 100 ÷ ROAS (oficial).
-  - Nuestro tope de TACOS de 6% equivale a un ROAS de ~17x sobre todas las ventas. Al lanzar se acepta un ROAS más bajo.
-  - Presupuesto inicial del plan: ~$20.000.
-- **Medir cada semana:**
-  - ventas;
-  - **TACOS** (publicidad ÷ ventas totales; sano 5–7%);
-  - visitas y conversión;
-  - preguntas;
-  - reclamos.
+- **Mercado Ads: ojo con el requisito (oficial, nov-2026).** Una cuenta nueva **no puede usar Product Ads** hasta tener **10 ventas y reputación amarilla o verde**, al menos 15 días desde el registro, y sin deudas ni facturas vencidas. Por eso la idea de Cannobbio de usar Ads "desde las primeras ventas" en una cuenta nueva solo se puede aplicar de dos maneras:
+  - **Camino A, sin Ads hasta 10 ventas:** las primeras ventas salen de un precio competitivo, buenas fotos, el título y preguntas bien respondidas. Es gratis, pero más lento.
+  - **Camino B, Programa de Despegue:**
+    - Es para quien tiene 0–9 ventas. Se dejan **$48.000 en garantía** en Mercado Pago por 365 días.
+    - A cambio, la reputación se muestra verde y se puede usar Mercado Ads, **con una bonificación de monto no publicado**.
+    - Se pierden $9.600 de la garantía por cada venta con reclamo, cancelación o despacho tardío. Con 5 ventas así se pierde toda.
+    - Si no hay problemas, la garantía se recupera.
+    - **Es decisión de plata del dueño.**
+  - Fuentes: vendedores.mercadolibre.cl/nota/que-requisitos-debo-cumplir-para-usar-product-ads · mercadolibre.cl/ayuda/terminos-y-condiciones-programa-despegue_33285
+- **Cómo se crea la campaña (oficial):**
+  - Ruta: perfil → **Marketing → Publicidad → Comenzar ahora / Crear campaña** → elegir la publicación → **presupuesto promedio diario** + **ROAS objetivo** → nombre.
+  - Hay una campaña **automática** (ML maneja el ROAS) y campañas **personalizadas** (tú eliges). Con un solo producto: **una personalizada**.
+  - Se puede anunciar una publicación con 0 ventas y 0 reseñas, si está activa y con stock.
+  - Se paga por clic. El presupuesto diario es un **promedio**: lo que no se gasta un día puede usarse otro día del mes.
+  - Se cobra en la factura de ML, **más IVA**, y se descuenta de Mercado Pago.
+- **ROAS objetivo** (ventas ÷ inversión, de 1x a 35x; reemplaza al ACOS desde 2026):
+  - ROAS **más bajo** = más alcance y más ventas, con menos ganancia por venta. ROAS **más alto** = lo contrario.
+  - El panel sugiere 3 valores; **al lanzar se usa el "equilibrado"** que sugiere ML (oficial) o uno cercano a nuestro **ROAS de equilibrio**. Este es precio ÷ ganancia por unidad antes de publicidad: con $15.000 de precio y $4.500 de ganancia, ~3,3x. **[agencia]**
+  - Se sube cuando hay reseñas y ventas estables.
+  - Nuestro tope de TACOS de 6% equivale a un ROAS de ~17x sobre todas las ventas; esa es la meta de largo plazo, no la del lanzamiento.
+- **Presupuesto del plan:** ~$20.000. En 30 días son ~$650–700 al día **[agencia]**. ML no publica un mínimo.
+- **Tiempos (oficial):**
+  - Dejar la campaña **30 días** sin tocarla: es su período de aprendizaje.
+  - Una venta cuenta para el anuncio hasta **14 días después del clic**, así que **no se juzga antes de 14 días**.
+  - Si un anuncio gasta sin vender, se pausa **ese anuncio**, no la campaña.
+  - Esto reemplaza nuestro "un cambio cada 7 días" solo para los Ads. En fotos y precio sigue la regla de un cambio a la vez.
+- **Qué mirar cada lunes** (últimos 7 y 14 días):
+  - inversión **× 1,19** (el panel la muestra sin IVA);
+  - ventas por publicidad y ventas totales;
+  - ROAS;
+  - impresiones perdidas por presupuesto y por ranking;
+  - CTR y CPC;
+  - visitas, conversión, preguntas y reclamos.
 
-  Ojo: el panel muestra la inversión sin IVA y las ventas con IVA, así que "infla" el resultado (Cannobbio).
-- **Un cambio cada 7 días** (Ben). Una variable por vez.
-- **Cortar:**
-  - sin ventas tras gastar 3–5 veces la ganancia por unidad en Ads (St-Germain, adaptado);
-  - o si la conversión no se mueve después de 1 ajuste de fotos o precio (Mark: un solo relanzamiento).
+  Ojo: como la inversión se muestra sin IVA, el ROAS del panel se ve mejor que el real. **ROAS real ≈ ROAS del panel ÷ 1,19** (Cannobbio; oficial que la inversión va sin IVA).
+
+| Situación (con 14 días o más de datos) | Qué hacer |
+|---|---|
+| Hay clics, 0 ventas, y ya se gastó 3–5 veces la ganancia por unidad | Pausar ese anuncio; revisar fotos, precio y título (St-Germain, adaptado) |
+| Se pierden muchas impresiones por ranking y se gasta poco | Bajar el ROAS un escalón, o mejorar la publicación |
+| Se pierden impresiones por presupuesto y el ROAS real está sobre el equilibrio | Subir el presupuesto, dentro del tope del plan |
+| ROAS real bajo el equilibrio después de 30 días, ya con reseñas | Subir el ROAS |
+| Reclamos o cancelaciones | Resolverlos primero: con Despegue, ML puede pausar la publicidad hasta 5 días y se pierde garantía |
+
+- **Cortar el producto:** si la conversión no se mueve después de 1 ajuste de fotos o precio (Mark: un solo relanzamiento).
 
 ## 6. Reputación y postventa (Mr. Click + reglas oficiales)
 La reputación se mide desde las **10 ventas**. Con 41 o más ventas en 60 días se mide sobre esos 60 días; con menos, sobre 365 días (oficial).

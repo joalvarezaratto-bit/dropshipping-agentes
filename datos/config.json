@@ -61,7 +61,7 @@
    },
    {
     "n": 4,
-    "meta": "Mercado Ads desde la primera venta con ~$20.000 y ROAS objetivo bajo hasta tener reseñas; medir visitas, ventas, reclamos y TACOS (sano 5-7%); reponer o pasar al segundo candidato",
+    "meta": "Primeras ventas. Mercado Ads exige 10 ventas y reputación amarilla, salvo con el Programa de Despegue ($48.000 en garantía, decisión D-010). Sin Despegue: vender sin Ads (precio, fotos, preguntas) y activar ~$20.000 de Ads al llegar a 10 ventas, con ROAS equilibrado, 30 días sin tocar y sin juzgar antes de 14. Medir visitas, ventas, reclamos y ROAS real (÷1,19).",
     "plata_clp": 20000,
     "hasta": "2026-12-28"
    }
@@ -77,7 +77,8 @@
   "sec": {
    "P-136": "Revisar si el inflador recargable necesita certificación SEC y si el proveedor la tiene. Si la necesita y no la tiene, queda fuera y sube la red para gatos (P-122) o la mochila de emergencia (P-115)."
   },
-  "ajustes_cannobbio": "2026-11-30: 3-5 unidades en vez de 10; Mercado Ads desde la primera venta con poca plata; SEC del inflador; ventas estimadas = reseñas ÷ 0,08."
+  "ajustes_cannobbio": "2026-11-30: 3-5 unidades en vez de 10; Mercado Ads desde la primera venta con poca plata; SEC del inflador; ventas estimadas = reseñas ÷ 0,08.",
+  "ajustes_ads": "2026-11-30: requisito oficial de Product Ads (10 ventas + reputación amarilla, o Programa de Despegue); 30 días de aprendizaje y ventana de atribución de 14 días. Ver manuales/mercadolibre.md sección 5."
  },
  "regla_demanda_constante": {
   "desde": "2026-11-30",
