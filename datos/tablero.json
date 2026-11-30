@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T03:55:00Z",
+ "actualizado": "2026-11-30T07:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -10880,6 +10880,11 @@
      "fecha": "2026-11-30",
      "etapa": "finanzas",
      "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Calculadora: sin precio real de costo, no se pudo calcular."
     }
    ],
    "legal": {
@@ -10951,6 +10956,11 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
+   },
+   "costo_puesto": {
+    "estado": "sin_calculo",
+    "nota": "Ningún proveedor tiene precio real; solo despacho estimado $3.500. El Juez no puede dar TEST. Falta Dropi/AliExpress (/comprador) o cotización.",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -11067,6 +11077,11 @@
      "fecha": "2026-11-30",
      "etapa": "finanzas",
      "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Calculadora: sin precio real de costo, no se pudo calcular."
     }
    ],
    "legal": {
@@ -11138,6 +11153,11 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
+   },
+   "costo_puesto": {
+    "estado": "sin_calculo",
+    "nota": "Ningún proveedor tiene precio real; solo despacho estimado $3.500. El Juez no puede dar TEST. Falta Dropi/AliExpress (/comprador) o cotización.",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -11294,6 +11314,11 @@
      "fecha": "2026-11-30",
      "etapa": "finanzas",
      "nota": "Costo puesto no calculable: sin precio real de proveedor; se queda en finanzas"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Calculadora: sin precio real de costo, no se pudo calcular."
     }
    ],
    "legal": {
@@ -11365,6 +11390,11 @@
     "estado": "falta_cotizar",
     "dato": "estimado",
     "nota": "Ningún precio mayorista real; retail solo como referencia. Dólar ~$1.013 (estimado). P-140: Chilat USD 3,40-6,48/set mín. 50 sin envío ni decantador."
+   },
+   "costo_puesto": {
+    "estado": "sin_calculo",
+    "nota": "Ningún proveedor tiene precio real; solo despacho estimado $3.500. El Juez no puede dar TEST. Falta Dropi/AliExpress (/comprador) o cotización.",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -12397,6 +12427,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas",
      "nota": "Pasa condicionado: precio real típico $19.990 (Infanti/Paris/Falabella); vender cerca de eso, cierres YKK, sin PVC"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -12417,7 +12452,25 @@
    "analisis": {
     "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
     "nota": "Pasa condicionado: precio real típico $19.990 (Infanti/Paris/Falabella); vender cerca de eso, cierres YKK, sin PVC"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Metinca SpA / Importadora MT SpA (Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/119920660/Bolso-Mochila-Maternal-Fashion-Alta-Calidad-Azul/119920661",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Alibaba: Diaper Bag Backpack Multi-Function",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-introduction/Diaper-Bag-Backpack-Multi-Function-Waterproof_1601007541716.html",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-153",
@@ -12482,7 +12535,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Real: noticia de repercusión en TikTok (Chilevisión). Sin ventas ni precio. Riesgo copia de marca y poco tiempo.",
    "url": "https://www.chilevision.cl/noticias/la-usarias-bolsa-inspirada-en-clasicas-galletas-de-navidad-chilenas",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12494,12 +12547,47 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "descartado",
+     "nota": "Analistas + Redactor: Puntajes clave ≤3 (demanda 3, competencia 3), llega tarde para Navidad y riesgo de marca. Reconsiderar en septiembre 2027 con diseño propio."
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "en_riesgo",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado",
+     "nota": "Solo una noticia de TikTok; China no llega antes de Navidad; local pedir antes ~15-dic"
+    },
+    "anuncios": {
+     "competencia": 3,
+     "video": 7,
+     "carril": "anuncios",
+     "tarde": true
+    },
+    "marketplaces": {
+     "puntaje": 0,
+     "nota": "ML 403, sin datos"
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Lona algodón 280-320 g/m2, DTF, diseño propio sin marca de galletas"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Puntajes clave ≤3 (demanda 3, competencia 3), llega tarde para Navidad y riesgo de marca. Reconsiderar en septiembre 2027 con diseño propio.",
+    "puntaje_promedio": 4.75,
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -12531,6 +12619,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas",
      "nota": "Precio en línea (Falabella real $12.990); pedir antes del 5-ene para San Valentín; nombre genérico, sin 'Scratch Map'"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -12544,7 +12637,25 @@
    "analisis": {
     "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
     "nota": "Precio en línea (Falabella real $12.990); pedir antes del 5-ene para San Valentín; nombre genérico, sin 'Scratch Map'"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Metinca SpA (mapa rascable Viajero, Falabella)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/121167982/Mapa-Para-Raspar-Mapamundi-Viajero-Scratch-Map-Grande/121167983",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping / AliExpress (buscar scratch off world map)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-156",
@@ -12602,7 +12713,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: video de 10 s funciona; voluminoso.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12614,12 +12725,47 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio en_riesgo, marcas pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Analistas + Redactor: Mejor video (9); exigir informe EN71, cotizar flete por volumen y validar demanda con /ml."
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "pasa",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "dato": "estimado",
+     "nota": "Plinko Buffalo Games $55.990 en Lider (real)"
+    },
+    "anuncios": {
+     "competencia": 5,
+     "video": 9,
+     "carril": "anuncios",
+     "tarde": false
+    },
+    "marketplaces": {
+     "puntaje": 0,
+     "nota": "ML 403; no se halló Plinko de madera"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Madera lijada, EN71/Decreto 114 exigible, fichas grandes"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Mejor video (9); exigir informe EN71, cotizar flete por volumen y validar demanda con /ml.",
+    "puntaje_promedio": 5.75,
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -12651,6 +12797,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas",
      "nota": "Pasa condicionado: IKEA $9.990, Sodimac ~$13.000 vs estimado $15.990; margen ajustado"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -12664,7 +12815,25 @@
    "analisis": {
     "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
     "nota": "Pasa condicionado: IKEA $9.990, Sodimac ~$13.000 vs estimado $15.990; margen ajustado"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Je Import Spa (Sodimac, bandeja bambú; $12.990 al público)",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/category/scat317783/bandejas",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping / AliExpress (bamboo clip-on sofa tray)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-159",
@@ -12674,11 +12843,11 @@
    "nicho": "camping / autos",
    "publico": "Hombres 25-50 outdoor",
    "precio_estimado_clp": 22990,
-   "carril": "ambos",
+   "carril": "mercadolibre",
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado; posible arma blanca, consultar a Legal.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12690,12 +12859,47 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Analistas + Redactor: Pasa con condiciones: Legal arma blanca, costo debe dejar margen frente a $9.990-$24.990; carril cambia a mercadolibre."
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "en_riesgo",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "dato": "estimado",
+     "nota": "Camping de temporada, estable"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 6,
+     "carril": "mercadolibre",
+     "tarde": false
+    },
+    "marketplaces": {
+     "puntaje": 0,
+     "nota": "Ya en Easy/Sodimac a $24.990 y desde $9.990 (real); ML 403"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Acero 65Mn con bloqueo metálico; riesgo arma blanca"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Pasa con condiciones: Legal arma blanca, costo debe dejar margen frente a $9.990-$24.990; carril cambia a mercadolibre.",
+    "puntaje_promedio": 4.75,
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -12771,6 +12975,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas",
      "nota": "Pasa con condiciones: sin versión pistón en retail chileno; muestra y plástico; pedir China antes del 10-dic"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
     }
    ],
    "legal": {
@@ -12784,7 +12993,25 @@
    "analisis": {
     "fuente": "turno 2026-11-30 03:00 UTC; precios de retail reales con link en el registro de agentes; demanda/puntajes estimados (Trends 429, ML 403)",
     "nota": "Pasa con condiciones: sin versión pistón en retail chileno; muestra y plástico; pedir China antes del 10-dic"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Importclick Chile SpA (lavadoras portátiles, Falabella; modelo no es de pistón)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/131933151/Lavadora-Portatil-Plegable-Alta-Velocidad-6.5L-Azul/131933152",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "CJ Dropshipping / AliExpress (portable plunger washer; revisar patente US12152333)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "precio_publicado": null,
+     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-162",
@@ -12842,7 +13069,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: frágil; parecido al kit 3D visto.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12854,12 +13081,47 @@
      "fecha": "2026-11-30",
      "etapa": "legal",
      "nota": "Pasa Legal (regulatorio pasa, marcas en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Analistas + Redactor: En el límite (demanda 3); embalaje rígido, muestra, sin copiar LEGO."
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "en_riesgo",
     "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado",
+     "nota": "Sin datos de Chile"
+    },
+    "anuncios": {
+     "competencia": 4,
+     "video": 6,
+     "carril": "anuncios",
+     "tarde": false
+    },
+    "marketplaces": {
+     "puntaje": 0,
+     "nota": "ML 403, sin competencia directa visible"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado"
+    },
+    "materiales": {
+     "resumen": "Vidrio frágil: embalaje rígido, diseño sin copiar LEGO"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "En el límite (demanda 3); embalaje rígido, muestra, sin copiar LEGO.",
+    "puntaje_promedio": 4.25,
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -12906,15 +13168,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "descartado",
+     "nota": "Legal: No pasa: promesa de salud (ISP, políticas Meta/TikTok); además \"Shakti\" es marca/patente de diseño."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "no_pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "No pasa: promesa de salud (ISP, políticas Meta/TikTok); además \"Shakti\" es marca/patente de diseño."
+   }
   },
   {
    "id": "P-166",
@@ -12928,15 +13206,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (en_riesgo/en_riesgo). Confirmar que no se enchufa; rotular en español; modelo genérico sin copiar diseño patentado."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Confirmar que no se enchufa; rotular en español; modelo genérico sin copiar diseño patentado."
+   }
   },
   {
    "id": "P-167",
@@ -12950,15 +13244,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (en_riesgo/pasa). Solo a pilas y sin cargador; advertencias de aguja; garantía 6 meses."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Solo a pilas y sin cargador; advertencias de aguja; garantía 6 meses."
+   }
   },
   {
    "id": "P-168",
@@ -12972,15 +13282,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/pasa). Certificado grado alimenticio LFGB/FDA; no decir libre de PFOA sin documento."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificado grado alimenticio LFGB/FDA; no decir libre de PFOA sin documento."
+   }
   },
   {
    "id": "P-169",
@@ -12994,15 +13320,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (en_riesgo/en_riesgo). Ficha de seguridad de juguete (EN71/ASTM F963), etiquetado textil, sin personajes con licencia."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Ficha de seguridad de juguete (EN71/ASTM F963), etiquetado textil, sin personajes con licencia."
+   }
   },
   {
    "id": "P-170",
@@ -13016,15 +13358,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/pasa). Sin maquillaje en fotos; revisar olor del acrílico."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Sin maquillaje en fotos; revisar olor del acrílico."
+   }
   },
   {
    "id": "P-171",
@@ -13038,15 +13396,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (en_riesgo/en_riesgo). Certificación de seguridad infantil, advertencias en español, revisar patentes."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificación de seguridad infantil, advertencias en español, revisar patentes."
+   }
   },
   {
    "id": "P-172",
@@ -13060,15 +13434,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (en_riesgo/en_riesgo). Certificados BPA/ftalatos y seguridad; no usar Stokke/Flexi Bath; si no hay documentos, descartar."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificados BPA/ftalatos y seguridad; no usar Stokke/Flexi Bath; si no hay documentos, descartar."
+   }
   },
   {
    "id": "P-173",
@@ -13082,15 +13472,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/pasa). Certificado grado alimenticio / acero 304; sin marcas de licores."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificado grado alimenticio / acero 304; sin marcas de licores."
+   }
   },
   {
    "id": "P-174",
@@ -13104,15 +13510,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/pasa). Sin cebo ni armas en fotos; sin marcas Shimano/Daiwa."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Sin cebo ni armas en fotos; sin marcas Shimano/Daiwa."
+   }
   },
   {
    "id": "P-175",
@@ -13126,15 +13548,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/pasa). Vender como comodidad, sin promesas de dolor/salud."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Vender como comodidad, sin promesas de dolor/salud."
+   }
   },
   {
    "id": "P-176",
@@ -13148,15 +13586,31 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (latinoamerica_dropi)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Legal ok (pasa/en_riesgo). Solo diseños genéricos o dominio público; etiqueta no tóxica; pedir catálogo de imágenes."
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Solo diseños genéricos o dominio público; etiqueta no tóxica; pedir catálogo de imágenes."
+   }
   }
  ]
 }
