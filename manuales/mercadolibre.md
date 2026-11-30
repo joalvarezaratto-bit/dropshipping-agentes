@@ -95,6 +95,77 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 
 **Empaque:** una tarjeta que pida reseña ("¿Te gustó? Déjanos tu opinión en MercadoLibre") y explique el uso. Las reseñas son el motor (Cannobbio).
 
+## 3b. Cómo decide ML a quién mostrar y las primeras 10 ventas sin publicidad
+> Fuentes oficiales: notas de vendedores.mercadolibre.cl ("cómo posicionar tus productos", "títulos", "catálogo", "promociones", "preguntas") y developers.mercadolibre.cl (calidad de publicaciones, experiencia de compra, identificadores). Se revisaron el 2026-11-30.
+
+**Lo que sube una publicación (oficial; ML no publica la fórmula):**
+- **Ficha técnica completa**, incluidas las características opcionales. Además sirve para aparecer en los filtros.
+- **Categoría exacta**: la que propone ML. Ejemplos: "Redes de protección" (MLC372907) y "Ahumadores Portátiles" (MLC430936).
+- **Fotos que cumplan las reglas.** Si no las cumplen, la publicación no sale entre los primeros resultados.
+- **Stock de 2 o más unidades** y sin "tiempo de disponibilidad".
+- **Envío gratis.**
+  - Ojo: bajo $19.990 es opcional y **nos sube el costo de envío de ~$1.000 a ~$3.050**. Solo conviene si la fórmula de la sección 2 sigue dando ≥20% con ese envío. **[agencia]**
+- **Precio competitivo** frente a publicaciones iguales.
+- **Reputación y experiencia de compra.**
+  - ML califica cada publicación de 0 a 100 según sus reclamos y cancelaciones de los últimos 180 días.
+  - Con nivel 30 la publicación **se pausa**, y con experiencia mala no se gana el catálogo.
+- **Responder rápido.** Lo oficial es en menos de 1,5 h, para que se muestre el tiempo promedio de respuesta. Terceros recomiendan menos de 10 minutos.
+- Según terceros, también pesan las ventas recientes y la conversión.
+
+**Catálogo** (varios vendedores compiten por el primer lugar del mismo producto):
+- Solo aplica si el producto ya existe en el catálogo de ML.
+- **Un producto genérico sin código de barras normalmente queda fuera** **[agencia, inferencia]**, así que compite como publicación normal.
+- Si cae en catálogo, el primer lugar se gana con precio, cuotas, envío y stock inmediato. Con reputación naranja o roja no se puede ganar.
+
+**Marca, modelo y código para un producto sin marca (oficial, API de ML Chile):**
+- Marca: **"Genérica"**. Hay que indicar que es un producto genérico.
+- Modelo: obligatorio en algunas categorías, como Ahumadores. Se usa uno descriptivo y real.
+- Código universal (GTIN): se deja vacío y se elige el motivo **"El producto no tiene código registrado"**.
+- **Nunca inventar un código**, porque no pasa la validación.
+
+**Título (oficial):**
+- Estructura: producto + marca + modelo + lo principal. Máximo 60 caracteres.
+- **No poner:**
+  - "oferta" ni "promoción";
+  - envío gratis, cuotas ni devolución;
+  - "nuevo";
+  - **el color**, que va como variante;
+  - palabras que no tengan relación con el producto;
+  - frases como "pregunta por stock", porque pausan la publicación.
+- **Dejarlo definitivo antes de la primera venta.** La documentación dice que con ventas no se puede cambiar.
+
+**Variantes:** en esas dos categorías, solo por color y todas al mismo precio. Si se ponen precios distintos, se cobra el más alto.
+
+**Promociones:**
+- Exigen reputación verde o amarilla, o el Programa de Despegue, y una experiencia de compra de 50 o más. **Un vendedor nuevo sin color no puede usarlas.**
+- Descuento propio: de 5% a 80%, por un máximo de 14 días.
+  - El precio tachado debe ser el real de los últimos 30 días: **prohibido inflar el precio para "descontar"** (regla F4).
+  - Lo paga el vendedor, salvo en campañas en que ML pone una parte.
+- Junto con la regla N3: un descuento de 10–15% o nada.
+
+**Cuotas:**
+- La publicación clásica da hasta 6 cuotas sin interés, sin costo extra para nosotros.
+- La Premium da 12 cuotas, pero cobra un costo adicional.
+- Seguimos con clásica.
+
+**Preguntas (oficial):**
+- Responder **en menos de 1 hora**. Estructura: saludo + respuesta concreta + un dato extra + despedida.
+- **Prohibido** en preguntas y respuestas: teléfono, correo, dirección, datos bancarios y enlaces fuera de ML.
+- Si alguien deja sus datos para comprar por fuera, no se responde "ok": hasta eso puede contar como un sí.
+- Dejar listas las **respuestas rápidas**: Preguntas → Configuración → Respuestas rápidas, se usan escribiendo "#", con hasta 1.000 caracteres cada una.
+
+**Las primeras 10 ventas sin publicidad (lista de acción):**
+1. Usar la categoría exacta y completar el 100% de la ficha.
+2. Marca "Genérica" y código vacío con el motivo "no tiene código registrado".
+3. Título final bien hecho desde el día 1.
+4. Las 7 fotos (`manuales/fotos_ml.md`) y el Clip cuando ML lo permita.
+5. Stock real de 2 o más unidades y sin tiempo de disponibilidad.
+6. Precio competitivo con la fórmula; probar envío gratis solo si el margen lo aguanta.
+7. Despachar el mismo día (`manuales/operacion_ml.md`).
+8. Responder en menos de 1 hora con las respuestas rápidas que deja el Publicador.
+9. Cero cancelaciones y embalaje cuidado.
+10. Evaluar el Programa de Despegue (decisión D-010). Además de permitir Ads, da reputación verde claro, mejor posición y acceso a promociones.
+
 ## 4. Antes de publicar (lista de chequeo)
 - [ ] Muestra probada en persona. Ficha técnica y foto de la muestra guardadas.
 - [ ] Precio fijado **antes** de comprar las unidades, con la fórmula de la sección 2.
@@ -102,7 +173,9 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 - [ ] Fotos e infografías propias, título y ficha técnica completos, ortografía revisada.
 - [ ] Respuestas listas para las 5 preguntas más comunes y para un reclamo (Mr. Click, Andrey).
 - [ ] Inicio de actividades en el SII y forma de emitir la boleta resuelta. **Es obligatorio:** por la Ley 21.713, ML y Mercado Pago deben verificar que el vendedor tenga inicio de actividades vigente (Res. SII 99/2025).
-- [ ] Título de **60 caracteres como máximo** (límite oficial en Hogar, Mascotas y Belleza).
+- [ ] Título de **60 caracteres como máximo**, sin color, sin "oferta" ni "envío gratis", y definitivo (sección 3b).
+- [ ] Marca "Genérica" y código universal vacío con el motivo "no tiene código registrado"; ficha técnica al 100%.
+- [ ] Stock real de 2 o más unidades. Impresora, bolsas y centro de envío listos (`manuales/operacion_ml.md`).
 - [ ] Compra de prueba o revisión del flujo de envío a una dirección de regiones (Biaheza).
 
 ## 5. Lanzamiento y Mercado Ads

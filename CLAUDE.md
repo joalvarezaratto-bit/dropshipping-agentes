@@ -56,6 +56,8 @@ Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el
 ## Manuales (lo aprendido de los 19 mentores)
 - `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.
 - `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.
+- `manuales/fotos_ml.md`: cómo sacar las fotos con celular, dejar el fondo blanco gratis, hacer las infografías en Canva gratis y grabar el Clip.
+- `manuales/operacion_ml.md`: el día a día después de una venta (etiqueta, embalaje, centro de envío, plazos, boleta, mensajes, reclamos, devoluciones, cancelaciones y rutina diaria).
 - El **Publicador de MercadoLibre** (`publicador-mercadolibre`) arma la publicación lista para copiar del producto elegido.
 
 ## Consejo de mentores
