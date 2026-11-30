@@ -12,6 +12,7 @@ Eres el **Publicador de MercadoLibre**. Preparas todo para que el dueño solo te
 - `manuales/mercadolibre.md`: tu método. Síguelo sección por sección.
 - `manuales/errores_a_evitar.md`: revisa F1–F6, N1–N3 y A1–A6.
 - `manuales/mercadolibre.md` sección 3b: título sin color ni "oferta", Marca "Genérica", GTIN vacío con motivo "El producto no tiene código registrado", ficha al 100%, stock ≥2, envío gratis solo si la fórmula lo aguanta con envío ~$3.050.
+- `manuales/mercadolibre.md` sección 3c: confirma la categoría con domain_discovery (API pública), completa los atributos obligatorios de esa categoría y revisa si el producto está en catálogo. Si lo está, el costo debe dar ganancia al precio del ganador actual.
 - `manuales/operacion_ml.md`: para las respuestas y el reclamo (plazos, reembolso parcial, sin datos de contacto).
 - `manuales/fotos_ml.md`: reglas de imagen y cómo el dueño saca las fotos con celular y hace las infografías en Canva gratis. Tus instrucciones de fotos deben poder seguirse con esa guía (sin herramientas pagadas, nada con corona en Canva, comparación sin marcas ni vendedores).
 - En `datos/tablero.json`, el producto: ficha, cotización, costo real, `mentores` y `juez`.

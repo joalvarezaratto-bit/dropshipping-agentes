@@ -166,6 +166,38 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 9. Cero cancelaciones y embalaje cuidado.
 10. Evaluar el Programa de Despegue (decisión D-010). Además de permitir Ads, da reputación verde claro, mejor posición y acceso a promociones.
 
+## 3c. Catálogo, Full/Flex y calidad de la publicación (fuentes oficiales, 2026-11-30)
+**Catálogo (cómo se gana la ficha compartida)**
+- Gana "la mejor experiencia de compra", según **precio, cuotas sin interés, envío, reputación y stock** ([ayuda/4676](https://www.mercadolibre.cl/ayuda/4676)).
+- Suman puntos Full, cuotas sin interés, envío gratis, Colecta y envío en el día ([competencia en catálogo](https://developers.mercadolibre.cl/es_ar/competencia-en-catalogo)).
+- **Reputación naranja o roja no gana nunca**: solo sale en "Otras opciones de compra".
+- Mercado Ads no cambia quién gana: solo da más visibilidad al que ya va ganando.
+- **Sin reputación** se puede ganar "temporalmente si no hay nadie mejor", o con el **Programa de Despegue**, que muestra la reputación en verde (ver D-010).
+- ML "podrá exigir" publicar en catálogo. En los dominios obligatorios hay que estar en catálogo y la publicación tradicional queda como opcional ([publicaciones requeridas](https://developers.mercadolibre.cl/es_ar/publicaciones-requeridas-en-catalogo)). No se pudo ver si "Redes de protección" es obligatorio **[no verificado]**.
+- **[agencia]** Con cuenta nueva y sin Despegue, el catálogo se gana solo con el precio más bajo. Por eso el costo debe dejar ganancia **al precio del ganador actual**, no al precio que nos gustaría.
+
+**Full y Flex**
+- **Full** (ML guarda y despacha el producto):
+  - Hoy no cobra el almacenamiento diario en Chile "hasta nuevo aviso".
+  - El stock de más de 120 días paga un cobro mensual.
+  - Requisitos y mínimos de unidades **[no verificado]**.
+  - Ayuda a ganar el catálogo, pero inmoviliza stock. **No es para empezar.**
+- **Flex** (despacho uno mismo en el día):
+  - Solo en la Región Metropolitana, en zona cubierta, con la app Envíos Flex ([envíos Flex](https://developers.mercadolibre.cl/es_ar/envios-flex)).
+  - Que exija reputación amarilla o verde **[no verificado]**.
+  - **[agencia]** Evaluarlo cuando tengamos reputación.
+
+**Calidad de la publicación (0–100: Básica, Estándar o Profesional)** ([calidad](https://developers.mercadolibre.cl/es_ar/calidad-de-publicaciones))
+- Para llegar a **Profesional** se necesita:
+  - título de 3 palabras o más;
+  - 3 fotos o más;
+  - **todas las características requeridas completas**;
+  - el código universal (GTIN), o el motivo para no tenerlo;
+  - envío gratis o Mercado Envíos;
+  - cuotas;
+  - **stock de 2 unidades o más**.
+- **Categoría:** el Publicador revisa la categoría con la [API pública domain_discovery](https://api.mercadolibre.com/sites/MLC/domain_discovery/search?q=malla%20proteccion%20gatos), porque las palabras cambian la categoría. Por ejemplo, "malla gatos" a secas cae en Mallas cerco o en Abrigos para mascotas. "Malla protección gatos balcón" cae en **Redes de protección (MLC372907)**, que pide **Marca** y **Tipo de red**.
+
 ## 4. Antes de publicar (lista de chequeo)
 - [ ] Muestra probada en persona. Ficha técnica y foto de la muestra guardadas.
 - [ ] Precio fijado **antes** de comprar las unidades, con la fórmula de la sección 2.

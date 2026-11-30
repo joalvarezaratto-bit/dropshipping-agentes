@@ -185,3 +185,9 @@ Hay que resolverlo antes de las 14:00 del día hábil siguiente, o dentro de 2 d
 | 8×3 m a $17.790 | **$7.070** | $5.940 |
 
 **Conclusión del ensayo:** la red para gatos solo sirve si en Meiggs aparece la **8×3 m con kit a ~$7.000 o menos con factura**, o la **6×3 m a ~$5.800 o menos con factura**, y si la malla es un paño rectangular de buen grosor.
+
+**Categoría y ficha (API pública de ML, 2026-11-30):**
+- Publicar en **Hogar y Muebles > Seguridad para el Hogar > Redes de protección (MLC372907)**.
+- Atributos obligatorios: Marca ("Genérica") y **Tipo de red**.
+- En el título van "malla" o "red", "protección", "gatos", "balcón" o "ventana" y la medida. "Malla gatos" sola cae en otra categoría.
+- Para calidad Profesional: completar todas las características y tener stock de 2 o más.
