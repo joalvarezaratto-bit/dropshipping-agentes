@@ -30,20 +30,6 @@
    "productos": [
     "P-002"
    ]
-  },
-  {
-   "id": "D-004",
-   "fecha": "2026-11-29",
-   "tema": "Mejoras propuestas por el Escritor de SOPs",
-   "pregunta": "El Escritor de SOPs propone 10 mejoras a los agentes (C-017 a C-026), sobre todo no gastar búsquedas en MercadoLibre desde la nube y no avanzar productos sin precio real. ¿Se aplican?",
-   "opciones": [
-    "Aplicar las 5 de impacto alto",
-    "Revisarlas una por una en la página",
-    "Ninguna por ahora"
-   ],
-   "recomendacion": "Aplicar las 5 de impacto alto",
-   "por_que": "Evitan gastar proveedores y finanzas en ideas sin precio real de mercado y no cuestan plata.",
-   "productos": []
   }
  ],
  "decisiones_tomadas": [
@@ -106,6 +92,13 @@
    "decision": "No es decisión del dueño: Leer Dropi y AliExpress para 7 productos",
    "por": "dueño",
    "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+  },
+  {
+   "id": "D-004",
+   "fecha": "2026-11-30",
+   "decision": "Aplicar las 5 mejoras de impacto alto (C-017, C-018, C-019, C-020, C-024)",
+   "por": "dueño",
+   "efecto": "Aplicadas en los agentes; nuevo estado espera_ml. Las de impacto medio/bajo (C-021, C-022, C-023, C-025, C-026) siguen pendientes en cambios_sugeridos.json sin decisión pendiente."
   }
  ],
  "indicaciones_dueno": [

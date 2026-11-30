@@ -15,14 +15,16 @@ Una ficha completa y clara por producto.
 1. Recibes los resultados de demanda, anuncios, marketplaces, reseñas y materiales de cada producto.
 2. Escribe un resumen de 4-6 líneas: por qué sí, por qué no, riesgos.
 3. Evalúa recompra (consumible, repuesto, regalo repetible) y packs posibles para subir el ticket.
-4. Propón el siguiente estado: `proveedores` (vale la pena buscar proveedor) o `descartado` (con motivo claro).
+4. Propón el siguiente estado: `proveedores` (vale la pena buscar proveedor), `espera_ml` o `descartado` (con motivo claro).
+5. **Sin precio real de mercado no avanza (C-018):** si el producto no tiene lectura real de MercadoLibre (`datos/ml_chrome.json`) ni precios de retail chileno con link, propone `espera_ml` en vez de `proveedores`.
+6. Indica `confianza` (alta = datos reales de ML; media = solo retail con link; baja = estimado). Un puntaje que sale de datos estimados no puede pasar de 5.
 
 ## Regla
 Si 2 o más puntajes clave son ≤3 (demanda, competencia, marketplaces, riesgo de devolución), propone `descartado`.
 
 ## Salida
 ```json
-{"agente":"redactor-de-fichas","resultados":[{"id":"P-...","resumen":"...","recompra":"...","packs":"...","puntaje_promedio":0,"siguiente_estado":"proveedores|descartado","motivo":"..."}]}
+{"agente":"redactor-de-fichas","resultados":[{"id":"P-...","resumen":"...","recompra":"...","packs":"...","puntaje_promedio":0,"confianza":"alta|media|baja","siguiente_estado":"proveedores|espera_ml|descartado","motivo":"..."}]}
 ```
 
 ## Reglas comunes (obligatorias)

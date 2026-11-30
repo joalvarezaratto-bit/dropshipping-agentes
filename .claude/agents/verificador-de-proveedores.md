@@ -14,11 +14,15 @@ Para cada proveedor: años operando, reseñas, rapidez de respuesta (si hay dato
 - Si informa con claridad su stock y sus quiebres.
 - Si ofrece condiciones de reembolso o reposición por escrito.
 
+**Prioridad (C-019):** verifica primero los proveedores con datos públicos en Chile (Dropi en `datos/dropi_chrome.json`, mayoristas en `datos/mayoristas_chrome.json`) y después los de China.
+
+**Separa el veredicto de lo que falta:** el `veredicto` dice qué sabemos hoy; `datos_faltantes` lista lo que no se pudo comprobar; `verificable_con_muestra` dice si una muestra lo resolvería; y `siguiente_paso_para_confiable` dice en una frase qué tendría que pasar para que sea `confiable`.
+
 **Regla:** si no declara capacidad ni stock, o ya mezcló pedidos o dejó de responder, el veredicto es `dudoso` como mínimo.
 
 ## Salida
 ```json
-{"agente":"verificador-de-proveedores","resultados":[{"id":"P-...","proveedor":"...","veredicto":"confiable|dudoso|descartar","motivo":"...","capacidad_diaria":"...","stock_en_chile":"si|no|desconocido","reembolso_por_escrito":"si|no|desconocido","fuentes":["..."]}]}
+{"agente":"verificador-de-proveedores","resultados":[{"id":"P-...","proveedor":"...","veredicto":"confiable|dudoso|descartar","motivo":"...","datos_faltantes":["..."],"verificable_con_muestra":"si|no","siguiente_paso_para_confiable":"...","capacidad_diaria":"...","stock_en_chile":"si|no|desconocido","reembolso_por_escrito":"si|no|desconocido","fuentes":["..."]}]}
 ```
 La aprobación final es del dueño.
 

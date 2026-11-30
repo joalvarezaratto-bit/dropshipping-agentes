@@ -10,7 +10,7 @@ Pedido: `$ARGUMENTS` (vacío = los productos que tocan; o ids como `P-040 P-041`
 2. Lee `datos/tablero.json` y `datos/ml_chrome.json`.
 3. Elige los productos:
    - Si `$ARGUMENTS` trae ids, esos.
-   - Si no: los que están en `cola`, `filtrado`, `proveedores`, `finanzas`, `juez` o `HOLD` y **no tienen lectura** en `ml_chrome.json` o la tienen con más de 7 días. Prioridad: `juez` y `HOLD` → `finanzas` → `proveedores` → `filtrado` → `cola`. Máximo 15 por vez.
+   - Si no: los que están en `espera_ml`, `cola`, `filtrado`, `proveedores`, `finanzas`, `juez` o `HOLD` y **no tienen lectura** en `ml_chrome.json` o la tienen con más de 7 días. Prioridad: `espera_ml` → `juez` y `HOLD` → `finanzas` → `proveedores` → `filtrado` → `cola`. Máximo 15 por vez.
 4. Carga las herramientas de Chrome en una sola llamada: `ToolSearch` con `select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__tabs_create_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__javascript_tool,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__browser_batch,mcp__claude-in-chrome__tabs_close_mcp`. Abre una pestaña nueva propia (`tabs_create_mcp`).
 5. Por cada producto arma 2-4 palabras clave del producto genérico (sin marca), en minúsculas, sin tildes y unidas con guiones (ej. `biombo-separador-de-ambientes`). Usa `browser_batch`: `navigate` a `https://listado.mercadolibre.cl/<palabras>` → `computer wait 3` → `javascript_tool` con el contenido de `herramientas/ml_extractor.js`.
    - Si la página dice "revisión de seguridad", espera 6 segundos y vuelve a leer. **Si aparece un captcha que pide hacer algo, no lo resuelvas**: detente, avisa al dueño que lo resuelva él en Chrome y sigue cuando diga.
