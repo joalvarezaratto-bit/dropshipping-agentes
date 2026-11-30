@@ -303,6 +303,48 @@
       "fecha": "2026-11-30",
       "fuente": "búsqueda web de precios mayoristas publicados (sin sesión), por encargo del dueño",
       "sirve": null
+    },
+    {
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "fecha": "2026-11-30",
+      "fuente": "búsqueda web (WebSearch) de páginas públicas, corrida 19:00",
+      "sirve": null,
+      "producto": "P-115",
+      "empresa": "sin mayorista encontrado",
+      "nombre": "Mochila de emergencia / kit terremoto",
+      "parecido": "sin dato",
+      "url": null,
+      "detalle": "3ª búsqueda ('mochila de emergencia kit terremoto por mayor Chile distribuidor'): solo notas de prensa (Senapred: 72 h) y tiendas de Perú. En MercadoLibre Chile las dos más vendidas (+100, $33.699 y $37.270) son de MonkyStore, que dice en preguntas tener 'precio mayorista para 25 unidades' pero no lo publica.",
+      "mensaje_sugerido": "Hola, ¿cuál es su precio unitario por 5-10 mochilas de emergencia equipadas (sin logo), el pedido mínimo, el plazo y si despachan por unidad? Gracias."
+    },
+    {
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "fecha": "2026-11-30",
+      "fuente": "búsqueda web (WebSearch) de páginas públicas, corrida 19:00",
+      "sirve": null,
+      "producto": "P-084",
+      "empresa": "sin mayorista con precio público",
+      "nombre": "Kit ahumador de cócteles",
+      "parecido": "sin dato",
+      "url": "https://www.lider.cl/ip/parrillas-y-accesorios/kit-ahumador-de-cocteles-smlpuame-madera-cereza-4-sabores/00110405284856",
+      "detalle": "3ª búsqueda ('kit ahumador de cocteles por mayor Chile'): solo retail. Lider (Smlpuame 4 sabores) $27.990; según el buscador, Falabella tiene un ahumador de whisky a $8.390 y Sodimac a $7.990 (precios de venta al público, no verificados en la ficha).",
+      "mensaje_sugerido": "Hola, ¿cuál es su precio unitario por 5-10 kits ahumadores de cócteles (tapa + virutas + soplete, sin logo), el pedido mínimo, el plazo y si despachan por unidad? Gracias."
+    },
+    {
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "fecha": "2026-11-30",
+      "fuente": "búsqueda web (WebSearch) de páginas públicas, corrida 19:00",
+      "sirve": null,
+      "producto": "P-094",
+      "empresa": "sin importador encontrado",
+      "nombre": "Kit 3D de madera con mecanismo",
+      "parecido": "sin dato",
+      "url": "https://www.falabella.com/falabella-cl/brand/ROBOTIME",
+      "detalle": "3ª búsqueda ('rompecabezas 3D madera mecánico por mayor Chile importadora'): solo revendedores (Falabella: SWITCHMARKET, MDR, GBP Colecciones; Lider con envío desde China). Sin importador ni precio mayorista publicado.",
+      "mensaje_sugerido": "Hola, ¿cuál es su precio unitario por 5-10 kits 3D de madera con mecanismo (pista de canicas o caja musical, sin logo), el pedido mínimo, el plazo y si despachan por unidad? Gracias."
     }
   ]
 }
