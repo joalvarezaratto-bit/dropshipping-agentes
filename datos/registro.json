@@ -1,6 +1,202 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-30T15:03:55Z",
+   "fin": "2026-11-30T16:30:00Z",
+   "acciones": [
+    "Cazador (temporada_chile): 12 ideas nuevas P-177 a P-188",
+    "Legal: ninguna descartada; 7 en riesgo regulatorio, 4 en riesgo de marcas",
+    "Analistas sobre P-171, P-172, P-175, P-177, P-179, P-181 (sin lectura de ML: tomará /ml en el Mac)",
+    "Redactor: 3 descartadas (P-171, P-172, P-179), 3 a proveedores (P-175, P-177, P-181)",
+    "Proveedores de P-159, P-163, P-166, P-169, P-174 hallados, todos dudosos y sin precio mayorista; pasan a finanzas como estimados",
+    "Negociador: borradores para P-169 y P-166 (por enviar)",
+    "Finanzas no corrió: ningún producto en finanzas tiene costo real, queda para cuando /comprador lea Dropi/AliExpress",
+    "No es turno del Juez (15 UTC)"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-177..P-188"
+     ],
+     "resultado": "ok",
+     "nota": "12 ideas; solo 4 con precio chileno real"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-177..P-188"
+     ],
+     "resultado": "ok",
+     "nota": "0 no_pasa; 7 en riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-177..P-188"
+     ],
+     "resultado": "ok",
+     "nota": "4 en riesgo (patentes Rocketbook, Waboba, Zuru)"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-159",
+      "P-163",
+      "P-166",
+      "P-169",
+      "P-174"
+     ],
+     "resultado": "ok",
+     "nota": "solo referencias retail, sin mayorista"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-159",
+      "P-163",
+      "P-166",
+      "P-169",
+      "P-174"
+     ],
+     "resultado": "ok",
+     "nota": "todos dudosos"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-159",
+      "P-163",
+      "P-166",
+      "P-169",
+      "P-174"
+     ],
+     "resultado": "ok",
+     "nota": "todo falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-169",
+      "P-166"
+     ],
+     "resultado": "ok",
+     "nota": "2 borradores"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "sin Trends reales, estimado"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "retail real; Ad Library no leída"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "falla",
+     "nota": "MercadoLibre 403; sin lectura ML"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "pocas reseñas chilenas"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "checklists listas"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-171",
+      "P-172",
+      "P-175",
+      "P-177",
+      "P-179",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "3 a proveedores, 3 descartados"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre devolvió 403 a los agentes y no hay lectura en ml_chrome.json para P-171..P-188",
+    "Meta Ad Library y Google Trends no se pudieron leer por búsqueda web",
+    "Etapa Finanzas no corrió: sin costos reales"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 9,
+    "proveedores": 5,
+    "finanzas": 16,
+    "juez": 16,
+    "TEST": 0,
+    "HOLD": 13,
+    "KILL": 29,
+    "descartado": 100
+   },
+   "resumen": "Entraron 12 ideas de temporada (ninguna cayó en Legal). De 6 analizadas, 3 pasan a proveedores y 3 caen por precio o seguridad. Sigue sin costos reales, así que no hay TEST posible."
+  },
+  {
    "inicio": "2026-11-30T11:04:19Z",
    "fin": "2026-11-30T11:40:00Z",
    "acciones": [

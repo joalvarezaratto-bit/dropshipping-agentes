@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T15:30:00Z",
+ "actualizado": "2026-11-30T16:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -13795,7 +13795,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13812,6 +13812,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: descartado. Seguridad infantil sin certificados; marcas establecidas; demanda solo estimada"
     }
    ],
    "legal": {
@@ -13850,7 +13855,13 @@
     "materiales": {
      "resumen": "Costuras dobles, arnés, espuma firme; pedir EN 16120/EN 1272 y EN 71-3; sin informes de laboratorio, descartar"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Seguridad infantil sin certificados; marcas establecidas; demanda solo estimada",
+    "fecha": "2026-11-30"
+   },
+   "motivo_descarte": "Seguridad infantil sin certificados; marcas establecidas; demanda solo estimada"
   },
   {
    "id": "P-172",
@@ -13864,7 +13875,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13881,6 +13892,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: descartado. Retail ya a $18.990-24.990, sin margen; olor y durabilidad"
     }
    ],
    "legal": {
@@ -13919,7 +13935,13 @@
     "materiales": {
      "resumen": "PP sin BPA + silicona/TPE; EN 17072; sin informes, descartar"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Retail ya a $18.990-24.990, sin margen; olor y durabilidad",
+    "fecha": "2026-11-30"
+   },
+   "motivo_descarte": "Retail ya a $18.990-24.990, sin margen; olor y durabilidad"
   },
   {
    "id": "P-173",
@@ -14116,7 +14138,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -14133,6 +14155,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: proveedores. Ficha más limpia (Legal pasa/pasa); buscar costo ≤ ~$10.000 puesto"
     }
    ],
    "legal": {
@@ -14171,6 +14198,11 @@
     "materiales": {
      "resumen": "PU/NBR ≥19 mm con base antideslizante; ASTM D3574; revisar ftalatos si PVC"
     }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Ficha más limpia (Legal pasa/pasa); buscar costo ≤ ~$10.000 puesto",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -14255,7 +14287,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: kits de varias marcas en Lider (géiser $29.990) y ML; precio genérico estimado.",
    "url": "https://www.mercadolibre.cl/shorts/clips/cZS3S2/kit-ciencia-14-1-experimentos-stem-laboratorio-ninos",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -14272,6 +14304,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: proveedores. Solo con stock en Chile (Dropi/mayorista) antes del 17-dic; si no, se descarta"
     }
    ],
    "legal": {
@@ -14310,6 +14347,11 @@
     "materiales": {
      "resumen": "EN 71-4 y EN 71-3; SDS de cada sustancia; gafas incluidas"
     }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Solo con stock en Chile (Dropi/mayorista) antes del 17-dic; si no, se descarta",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -14362,7 +14404,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: Paris $20.000, Falabella $11.990, Lider $43.990.",
    "url": "https://www.paris.cl/alcancia-electronica-huella-celeste-MKAYJMKNUE.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -14379,6 +14421,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: descartado. Piso retail $11.990 y solo stock local hasta 17-dic; margen no alcanza"
     }
    ],
    "legal": {
@@ -14417,7 +14464,13 @@
     "materiales": {
      "resumen": "ABS grueso, tapa de pilas con tornillo; EN 71-1/-3, EN 62115"
     }
-   }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Piso retail $11.990 y solo stock local hasta 17-dic; margen no alcanza",
+    "fecha": "2026-11-30"
+   },
+   "motivo_descarte": "Piso retail $11.990 y solo stock local hasta 17-dic; margen no alcanza"
   },
   {
    "id": "P-180",
@@ -14469,7 +14522,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: set tipo Waboba $19.990 en Easy.",
    "url": "https://www.falabella.com/falabella-cl/shop/beach-tenis",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -14486,6 +14539,11 @@
      "fecha": "2026-11-30",
      "etapa": "analisis",
      "nota": "Analistas corrieron (sin lectura de ML)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "ficha",
+     "nota": "Redactor: proveedores. Bajar objetivo a ≤ $19.990; pelota simple sin copiar Waboba"
     }
    ],
    "legal": {
@@ -14524,6 +14582,11 @@
     "materiales": {
      "resumen": "Neopreno/EVA celda cerrada, pelota blanda; EN 71-1/-3; no copiar Waboba (patentes en pelota)"
     }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Bajar objetivo a ≤ $19.990; pelota simple sin copiar Waboba",
+    "fecha": "2026-11-30"
    }
   },
   {
