@@ -1,6 +1,180 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-30T11:04:19Z",
+   "fin": "2026-11-30T11:40:00Z",
+   "acciones": [
+    "Cola+filtrado=11 (≥10): sin Cazador",
+    "8 productos analizados: 4 a proveedores, 4 descartados",
+    "P-157 buscado; P-152/155/158/161 verificados y cotizados (falta_cotizar) y pasados a finanzas como estimado",
+    "Finanzas (7 productos) sin avance: sin costo real, esperando /comprador",
+    "Sin turno del Juez (último 23 UTC de ayer)",
+    "P-166..P-176 sin lectura de ML (la tomará /ml en el Mac)"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "negociador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "Sin datos de Trends; demanda estimada 3 en todos"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "Solo 3 búsquedas; varios sin verificar competencia"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "falla",
+     "nota": "ML Chile 403; precios de retail reales de otras tiendas"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "Pocas reseñas reales; riesgo mayormente estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "Checklist estimada sin búsquedas"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-173",
+      "P-174",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "4 a proveedores, 4 descartados por precio/riesgo"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-157"
+     ],
+     "resultado": "ok",
+     "nota": "3 proveedores, sin precio real"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-152",
+      "P-155",
+      "P-158",
+      "P-161"
+     ],
+     "resultado": "ok",
+     "nota": "Todos dudosos"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-152",
+      "P-155",
+      "P-158",
+      "P-161"
+     ],
+     "resultado": "ok",
+     "nota": "Todos falta_cotizar"
+    },
+    {
+     "agente": "negociador",
+     "productos": [
+      "P-152",
+      "P-155",
+      "P-158",
+      "P-161"
+     ],
+     "resultado": "ok",
+     "nota": "8 borradores, nada enviado"
+    }
+   ],
+   "fallas": [
+    "analista-de-marketplaces: MercadoLibre Chile 403, sin lectura",
+    "Sin precios reales de proveedor para ningún producto en proveedores/finanzas"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 3,
+    "proveedores": 7,
+    "finanzas": 11,
+    "juez": 16,
+    "TEST": 0,
+    "HOLD": 13,
+    "KILL": 29,
+    "descartado": 97
+   },
+   "resumen": "Entraron 0 ideas nuevas (cola suficiente). 4 de 8 analizadas pasan a proveedores y 4 caen por precio sobre el retail. Sin costos reales no hay TEST."
+  },
+  {
    "inicio": "2026-11-30T07:03:40Z",
    "fin": "2026-11-30T07:35:00Z",
    "acciones": [

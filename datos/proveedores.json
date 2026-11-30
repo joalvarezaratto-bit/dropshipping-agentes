@@ -778,7 +778,7 @@
    "productos": [
     "P-152"
    ],
-   "verificacion": "pendiente",
+   "verificacion": "dudoso",
    "notas": "Sin precio mayorista; falta cotizar."
   },
   {
@@ -788,7 +788,7 @@
    "productos": [
     "P-152"
    ],
-   "verificacion": "pendiente",
+   "verificacion": "dudoso",
    "notas": "Sin precio mayorista; falta cotizar."
   },
   {
@@ -800,7 +800,7 @@
     "P-158",
     "P-161"
    ],
-   "verificacion": "pendiente",
+   "verificacion": "dudoso",
    "notas": "Sin precio mayorista; falta cotizar."
   },
   {
@@ -810,7 +810,7 @@
    "productos": [
     "P-158"
    ],
-   "verificacion": "pendiente",
+   "verificacion": "dudoso",
    "notas": "Sin precio mayorista; falta cotizar."
   },
   {
@@ -820,8 +820,38 @@
    "productos": [
     "P-161"
    ],
-   "verificacion": "pendiente",
+   "verificacion": "dudoso",
    "notas": "Sin precio mayorista; falta cotizar."
+  },
+  {
+   "nombre": "Alibaba: High Quality Wooden Board Game Ejection (parecido, no Plinko exacto)",
+   "tipo": "china",
+   "url": "https://www.alibaba.com/product-detail/High-Quality-Wooden-Board-Game-Ejection_1600888673636.html",
+   "productos": [
+    "P-157"
+   ],
+   "verificacion": "pendiente",
+   "notas": "real el listado (MOQ 30); sin precio"
+  },
+  {
+   "nombre": "Chilat (importación de juguetes desde 1688)",
+   "tipo": "china",
+   "url": "https://www.chilat.com/h5/al-por-mayor/importar-juguetes-infantiles-desde-china",
+   "productos": [
+    "P-157"
+   ],
+   "verificacion": "pendiente",
+   "notas": "real intermediario; sin precio de Plinko"
+  },
+  {
+   "nombre": "Falabella Chile: categoría juegos de destreza (vendedores locales)",
+   "tipo": "local",
+   "url": "https://www.falabella.com/falabella-cl/shop/destreza-juego",
+   "productos": [
+    "P-157"
+   ],
+   "verificacion": "pendiente",
+   "notas": "pista, no hay Plinko de madera chileno visto; Lider Buffalo Plinko (no madera) $55.990 como referencia"
   }
  ]
 }

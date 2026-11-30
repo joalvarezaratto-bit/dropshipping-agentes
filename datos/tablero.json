@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T07:30:00Z",
+ "actualizado": "2026-11-30T11:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -12410,7 +12410,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -12432,6 +12432,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Verificados (dudoso), cotización falta_cotizar, borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -12460,7 +12465,7 @@
      "url": "https://www.falabella.com/falabella-cl/product/119920660/Bolso-Mochila-Maternal-Fashion-Alta-Calidad-Azul/119920661",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "Alibaba: Diaper Bag Backpack Multi-Function",
@@ -12468,9 +12473,15 @@
      "url": "https://www.alibaba.com/product-introduction/Diaper-Bag-Backpack-Multi-Function-Waterproof_1601007541716.html",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Verificados hoy: todos dudosos, sin precio mayorista ni stock en Chile confirmado. No hay datos en ali/dropi/mayoristas/entradas para este id. Mensajes del Negociador listos.",
+    "fecha": "2026-11-30"
+   }
   },
   {
    "id": "P-153",
@@ -12602,7 +12613,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: clásico de regalos; falta precio ML y saturación.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12624,6 +12635,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Verificados (dudoso), cotización falta_cotizar, borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -12645,7 +12661,7 @@
      "url": "https://www.falabella.com/falabella-cl/product/121167982/Mapa-Para-Raspar-Mapamundi-Viajero-Scratch-Map-Grande/121167983",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "CJ Dropshipping / AliExpress (buscar scratch off world map)",
@@ -12653,9 +12669,15 @@
      "url": "https://cjdropshipping.com",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Verificados hoy: todos dudosos, sin precio mayorista ni stock en Chile confirmado. No hay datos en ali/dropi/mayoristas/entradas para este id. Mensajes del Negociador listos.",
+    "fecha": "2026-11-30"
+   }
   },
   {
    "id": "P-156",
@@ -12730,6 +12752,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Analistas + Redactor: Mejor video (9); exigir informe EN71, cotizar flete por volumen y validar demanda con /ml."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Buscador: 3 proveedores sin precio real; falta verificar y cotizar (siguiente turno)"
     }
    ],
    "legal": {
@@ -12766,7 +12793,33 @@
     "motivo": "Mejor video (9); exigir informe EN71, cotizar flete por volumen y validar demanda con /ml.",
     "puntaje_promedio": 5.75,
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Alibaba: High Quality Wooden Board Game Ejection (parecido, no Plinko exacto)",
+     "tipo": "china",
+     "url": "https://www.alibaba.com/product-detail/High-Quality-Wooden-Board-Game-Ejection_1600888673636.html",
+     "precio_publicado": null,
+     "dato": "real el listado (MOQ 30); sin precio",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Chilat (importación de juguetes desde 1688)",
+     "tipo": "china",
+     "url": "https://www.chilat.com/h5/al-por-mayor/importar-juguetes-infantiles-desde-china",
+     "precio_publicado": null,
+     "dato": "real intermediario; sin precio de Plinko",
+     "verificacion": "pendiente"
+    },
+    {
+     "nombre": "Falabella Chile: categoría juegos de destreza (vendedores locales)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/shop/destreza-juego",
+     "precio_publicado": null,
+     "dato": "pista, no hay Plinko de madera chileno visto; Lider Buffalo Plinko (no madera) $55.990 como referencia",
+     "verificacion": "pendiente"
+    }
+   ]
   },
   {
    "id": "P-158",
@@ -12780,7 +12833,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: gadget frecuente en anuncios.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12802,6 +12855,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Verificados (dudoso), cotización falta_cotizar, borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -12823,7 +12881,7 @@
      "url": "https://www.sodimac.cl/sodimac-cl/category/scat317783/bandejas",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "CJ Dropshipping / AliExpress (bamboo clip-on sofa tray)",
@@ -12831,9 +12889,15 @@
      "url": "https://cjdropshipping.com",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Verificados hoy: todos dudosos, sin precio mayorista ni stock en Chile confirmado. No hay datos en ali/dropi/mayoristas/entradas para este id. Mensajes del Negociador listos.",
+    "fecha": "2026-11-30"
+   }
   },
   {
    "id": "P-159",
@@ -12958,7 +13022,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: nicho; sin dato de ventas.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12980,6 +13044,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Buscador: 2 proveedores sin precio real; falta verificar y cotizar."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Verificados (dudoso), cotización falta_cotizar, borradores del Negociador; pasa a finanzas como estimado"
     }
    ],
    "legal": {
@@ -13001,7 +13070,7 @@
      "url": "https://www.falabella.com/falabella-cl/product/131933151/Lavadora-Portatil-Plegable-Alta-Velocidad-6.5L-Azul/131933152",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     },
     {
      "nombre": "CJ Dropshipping / AliExpress (portable plunger washer; revisar patente US12152333)",
@@ -13009,9 +13078,15 @@
      "url": "https://cjdropshipping.com",
      "precio_publicado": null,
      "dato": "real el listado, sin precio mayorista; estimado todo costo",
-     "verificacion": "pendiente"
+     "verificacion": "dudoso"
     }
-   ]
+   ],
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "nota": "Verificados hoy: todos dudosos, sin precio mayorista ni stock en Chile confirmado. No hay datos en ali/dropi/mayoristas/entradas para este id. Mensajes del Negociador listos.",
+    "fecha": "2026-11-30"
+   }
   },
   {
    "id": "P-162",
@@ -13206,7 +13281,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13218,6 +13293,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (en_riesgo/en_riesgo). Confirmar que no se enchufa; rotular en español; modelo genérico sin copiar diseño patentado."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Pasa a proveedores: Precio estimado dentro del rango real y buen video; falta costo real (exigir solo pilas, base antideslizante)"
     }
    ],
    "legal": {
@@ -13230,6 +13310,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Confirmar que no se enchufa; rotular en español; modelo genérico sin copiar diseño patentado."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 7,
+     "carril_recomendado": "ambos"
+    },
+    "marketplaces": {
+     "puntaje": 40,
+     "nota": "Retail desde $18.990 (Sodimac), ML $19.980-32.790; ruido y tamaño dudosos",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "medio"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Precio estimado dentro del rango real y buen video; falta costo real (exigir solo pilas, base antideslizante)",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13244,7 +13351,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13256,6 +13363,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (en_riesgo/pasa). Solo a pilas y sin cargador; advertencias de aguja; garantía 6 meses."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Descartado: Precio objetivo $17.990 sobre retail real $6.990-9.490, riesgo de devolución alto (falla al primer uso)"
     }
    ],
    "legal": {
@@ -13268,6 +13380,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Solo a pilas y sin cargador; advertencias de aguja; garantía 6 meses."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": null,
+     "puntaje_video": 8,
+     "carril_recomendado": "ambos"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "nota": "Retail $6.990-9.490 vs objetivo $17.990; falla al primer uso",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "alto"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio objetivo $17.990 sobre retail real $6.990-9.490, riesgo de devolución alto (falla al primer uso)",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13282,7 +13421,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13294,6 +13433,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/pasa). Certificado grado alimenticio LFGB/FDA; no decir libre de PFOA sin documento."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Descartado: Saturada, sin precio real en Chile, se descascara; demanda y marketplaces bajos"
     }
    ],
    "legal": {
@@ -13306,6 +13450,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificado grado alimenticio LFGB/FDA; no decir libre de PFOA sin documento."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": null,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "puntaje": 15,
+     "nota": "Saturada (estimado); sin precio real en Chile",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "medio"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Saturada, sin precio real en Chile, se descascara; demanda y marketplaces bajos",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13320,7 +13491,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13332,6 +13503,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (en_riesgo/en_riesgo). Ficha de seguridad de juguete (EN71/ASTM F963), etiquetado textil, sin personajes con licencia."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Pasa a proveedores: Margen posible frente a Figlio; solo proveedor local con stock y EN71 antes del ~15 dic"
     }
    ],
    "legal": {
@@ -13344,6 +13520,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Ficha de seguridad de juguete (EN71/ASTM F963), etiquetado textil, sin personajes con licencia."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": null,
+     "puntaje_video": 7,
+     "carril_recomendado": "ambos"
+    },
+    "marketplaces": {
+     "puntaje": 45,
+     "nota": "Figlio $24.990-26.990, genérica Lider $14.390; llega tarde a Navidad desde China",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "medio"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Margen posible frente a Figlio; solo proveedor local con stock y EN71 antes del ~15 dic",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13358,7 +13561,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13370,6 +13573,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/pasa). Sin maquillaje en fotos; revisar olor del acrílico."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Descartado: Precio objetivo $15.990 sobre Lider $12.388; frágil en transporte"
     }
    ],
    "legal": {
@@ -13382,6 +13590,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Sin maquillaje en fotos; revisar olor del acrílico."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": null,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "puntaje": 30,
+     "nota": "Lider $12.388 vs objetivo $15.990",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "medio"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio objetivo $15.990 sobre Lider $12.388; frágil en transporte",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13472,7 +13707,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13484,6 +13719,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/pasa). Certificado grado alimenticio / acero 304; sin marcas de licores."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Descartado: Precio objetivo $27.990 sobre retail real $15.990-24.990; sin diferenciación; tarde para Navidad"
     }
    ],
    "legal": {
@@ -13496,6 +13736,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificado grado alimenticio / acero 304; sin marcas de licores."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "nota": "Sets 12 pzs $15.990-24.990 vs objetivo $27.990",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "bajo"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Precio objetivo $27.990 sobre retail real $15.990-24.990; sin diferenciación; tarde para Navidad",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13510,7 +13777,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13522,6 +13789,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/pasa). Sin cebo ni armas en fotos; sin marcas Shimano/Daiwa."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Pasa a proveedores: Objetivo $24.990 bajo todo el retail ($35.990+); inicio de temporada; exigir carrete confiable"
     }
    ],
    "legal": {
@@ -13534,6 +13806,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Sin cebo ni armas en fotos; sin marcas Shimano/Daiwa."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": null,
+     "puntaje_video": 7,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "nota": "Retail $35.990-76.990 vs objetivo $24.990 (holgura); carrete se atasca",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "alto"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Objetivo $24.990 bajo todo el retail ($35.990+); inicio de temporada; exigir carrete confiable",
+    "fecha": "2026-11-30"
    }
   },
   {
@@ -13586,7 +13885,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13598,6 +13897,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/en_riesgo). Solo diseños genéricos o dominio público; etiqueta no tóxica; pedir catálogo de imágenes."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analistas+redactor",
+     "nota": "Pasa a proveedores: Objetivo $15.990 bajo retail ($21.990-24.990); recompra posible; pintura no tóxica e imágenes de dominio público"
     }
    ],
    "legal": {
@@ -13610,6 +13914,33 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Solo diseños genéricos o dominio público; etiqueta no tóxica; pedir catálogo de imágenes."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "puntaje_competencia": 2,
+     "puntaje_video": 6,
+     "carril_recomendado": "ambos"
+    },
+    "marketplaces": {
+     "puntaje": 35,
+     "nota": "Paris $24.990, Lider $21.990 vs objetivo $15.990; Espía: tarde",
+     "dato": "retail real con link en el registro; ML Chile 403, sin lectura /ml"
+    },
+    "resenas": {
+     "riesgo": "medio"
+    },
+    "materiales": {
+     "dato": "estimado: checklist de calidad generada por el analista"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "motivo": "Objetivo $15.990 bajo retail ($21.990-24.990); recompra posible; pintura no tóxica e imágenes de dominio público",
+    "fecha": "2026-11-30"
    }
   }
  ]

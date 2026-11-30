@@ -1,16 +1,17 @@
 {
- "actualizado": "2026-11-30T07:35:00Z",
+ "actualizado": "2026-11-30T11:40:00Z",
  "informe": {
-  "titulo": "Entraron 12 ideas; sigue faltando costo real de proveedores",
-  "resumen": "Entraron 12 ideas nuevas y una cayó por Legal. De 4 analizadas, 1 se descartó (tote de galleta llega tarde a Navidad) y 3 pasaron a proveedores. MercadoLibre y Meta no se pueden leer desde la nube, así que todo sigue estimado. Ningún proveedor tiene precio real, por eso nada llega a TEST.",
+  "titulo": "4 ideas avanzan y 4 caen; sigue faltando el costo real para llegar a TEST",
+  "resumen": "Analizamos 8 ideas nuevas: 4 pasan a buscar proveedor (pedalera, carpa tipi, caña de pescar, pintura por números) y 4 caen porque nuestro precio estimado quedaba sobre lo que ya cobra el retail. Cuatro productos con proveedores verificados quedaron como dudosos y pasaron a finanzas sin precio real. MercadoLibre dio error 403 a los agentes, así que esperamos la lectura de /ml en el Mac.",
   "destacados": [
-   "P-157 Plinko de madera: mejor video (9/10) y referencia real de $55.990 en Lider vs $24.990 estimado",
-   "P-159 hacha-pala ya se vende a $9.990-$24.990 en Easy/Sodimac: margen dudoso",
-   "16 productos esperan al Juez y 7 en finanzas esperan un costo real"
+   "Caña de pescar: nuestro precio $24.990 está bajo todo el retail ($35.990 a $76.990) y la temporada de verano recién parte; hay que pedir ya si sale bien el costo.",
+   "Cayeron máquina de coser (retail $6.990-9.490 y falla al primer uso), sartén granito, organizador de maquillaje y set de coctelería.",
+   "Ningún proveedor tiene precio real todavía: no puede haber TEST hasta que /comprador lea Dropi, AliExpress y mayoristas."
   ],
   "riesgos": [
-   "Sin precio real de Dropi/AliExpress/mayoristas no hay margen ni TEST (lo busca /comprador en el Mac)",
-   "Navidad: China ya no llega antes del 24-dic"
+   "Sin costos reales no hay TEST posible.",
+   "Para Navidad desde China ya es tarde; solo sirve proveedor local.",
+   "ML Chile bloqueado para los agentes (403): faltan lecturas /ml de los 8 productos nuevos."
   ]
  },
  "decisiones_pendientes": [
