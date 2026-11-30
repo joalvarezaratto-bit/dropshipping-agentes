@@ -114,7 +114,7 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 
 **Catálogo** (varios vendedores compiten por el primer lugar del mismo producto):
 - Solo aplica si el producto ya existe en el catálogo de ML.
-- **Un producto genérico sin código de barras normalmente queda fuera** **[agencia, inferencia]**, así que compite como publicación normal.
+- **Ojo: un producto genérico también puede estar en catálogo.** Las mallas para gatos 6×3 genéricas tienen ficha de catálogo, con varios vendedores compitiendo; se vio en ML el 2026-11-30. Antes de elegir un producto, **revisar si su búsqueda muestra fichas "/p/" con "N productos nuevos desde $X"**: ahí se compite por precio, y con reputación nueva es difícil ganar.
 - Si cae en catálogo, el primer lugar se gana con precio, cuotas, envío y stock inmediato. Con reputación naranja o roja no se puede ganar.
 
 **Marca, modelo y código para un producto sin marca (oficial, API de ML Chile):**

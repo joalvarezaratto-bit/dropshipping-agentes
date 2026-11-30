@@ -146,3 +146,42 @@ Hay que resolverlo antes de las 14:00 del día hábil siguiente, o dentro de 2 d
 4. Leer las reseñas de 1★ de Wonder Cat y Resistex para confirmar la foto 4.
 5. Hacer y probar la **guía de instalación impresa**, que es nuestra diferencia.
 6. Decidir lo del Programa de Despegue, el inicio de actividades en el SII y la boleta.
+
+---
+
+## 12. Lo que dice la competencia de verdad (leído en ML el 2026-11-30)
+**Quejas reales (reseñas de 1 a 3 estrellas de Wonder Cat 6×3 m, 141 opiniones, 4,6★):**
+- "Pésima, ni trae **instrucciones de armado** ni de dónde se empieza a instalar." (1★)
+- "**Muy difícil de instalar**, muy irregular." (2★) y "Realmente no la encontré tan fácil de instalar." (3★)
+- "Las mallas **no vienen cuadradas**, lo cual es muy complicado para estirarlas bien." (2★)
+- "Es una red tubular, **cónica en las puntas**, no un paño de 6×3 m; tuvimos que doblarla, coserla, cortarla." (3★)
+- "Nunca tuvo los 8×3, venía **cortada en diagonal**." (1★)
+- "**Mi gato lo mordió y se rompió** de inmediato." (1★) y "Un poco **delgada** la malla." (3★)
+- En otra malla 6×3 (Vitrineon, 4,5★): "se rompe fácil, mis gatos ya la tienen **toda mordida**."
+
+**Qué cambia en la publicación:**
+1. **La foto 4 ya no es una suposición:** la queja n.º 1 es la instalación. La confirman las reseñas reales. Nuestra diferencia es la **guía impresa paso a paso**, y en la muestra hay que revisar que la malla sea un **paño rectangular real** (no tubular ni cónico).
+2. **Medir la muestra antes de publicar:** si dice 6×3, que mida 6×3. Las quejas por medidas falsas son de 1★.
+3. **Grosor del hilo:** hay que preguntar y anotar el grosor (las que reclaman "delgada" o "mordida" suelen ser de 0,6 mm o menos). Si es fina, decir en "lo que NO hace" que no resiste gatos que muerden.
+
+**Precio: la competencia es más dura de lo que creíamos.** Lo que se ve hoy en ML:
+
+| Producto | Precio | Vendidos |
+|---|---|---|
+| Malla 6×3 nailon (Vitrineon, MercadoLíder Platinum, Full) | $14.834 | +100 |
+| Wonder Cat 6×3 (catálogo, 5 vendedores) | desde $14.990 hasta $16.270 | +100 |
+| Pawise 8×3 | $17.790 | +1.000 |
+| Resistex 2×10 m | $12.990 | +1.000 |
+| Malla 8×3 genérica | $12.590–14.010 | +50 |
+
+- **$17.990 por una 6×3 queda caro.** El precio realista es **~$14.990 por la 6×3**, o **~$17.790 por una 8×3**.
+- **Ojo: estas mallas genéricas SÍ están en catálogo** (varios vendedores compiten por la misma ficha). Con reputación nueva es difícil ganar el primer lugar, salvo que se publique distinto, como "malla + kit + guía".
+
+**Costo máximo, con los precios realistas:**
+
+| Vender | Con factura | Sin factura |
+|---|---|---|
+| 6×3 m a $14.990 | **$5.770** | $4.840 |
+| 8×3 m a $17.790 | **$7.070** | $5.940 |
+
+**Conclusión del ensayo:** la red para gatos solo sirve si en Meiggs aparece la **8×3 m con kit a ~$7.000 o menos con factura**, o la **6×3 m a ~$5.800 o menos con factura**, y si la malla es un paño rectangular de buen grosor.
