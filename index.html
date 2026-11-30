@@ -3,300 +3,612 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agencia de dropshipping — tablero en vivo</title>
+<title>Mi agencia · panel</title>
 <style>
-:root{--dark:#12232E;--light:#F3F5F2;--accent:#E8A33D;--teal:#2C7C89;--ink:#1d2b33;--muted:#5d6b72;--line:#dde3e0;--card:#fff;--red:#b5473a;--green:#2f7d4f}
+:root{--dark:#12232E;--bg:#F3F5F2;--accent:#E8A33D;--teal:#2C7C89;--ink:#1d2b33;--muted:#5d6b72;--line:#dde3e0;--card:#fff;--red:#b5473a;--green:#2f7d4f;--soft-green:#e3f1e8;--soft-amber:#fbf0dc;--soft-red:#f8e3e0;--soft-teal:#e3eff1}
 *{box-sizing:border-box}
-body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--light);color:var(--ink)}
-header{background:var(--dark);color:var(--light);padding:28px 20px 22px}
-header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
-h1{margin:0;font-size:24px;letter-spacing:-.01em}
-header p{margin:4px 0 0;color:#b9c6cc;font-size:14px}
-.wrap{max-width:1150px;margin:0 auto}
-main{padding:20px}
-nav{position:sticky;top:0;z-index:5;background:var(--light);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 20px}
-nav a{color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:6px;font-size:14px;white-space:nowrap}
-nav a:hover{background:#e6ebe8}
-section{margin:0 0 34px}
-h2{font-size:18px;margin:0 0 12px;display:flex;gap:8px;align-items:baseline}
-h2 small{font-weight:400;color:var(--muted);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
-.funnel{display:grid;gap:6px}
-.frow{display:grid;grid-template-columns:120px 1fr 40px;gap:10px;align-items:center;font-size:14px}
-.bar{height:18px;border-radius:4px;background:var(--teal);min-width:2px}
-.frow.TEST .bar{background:var(--green)}.frow.HOLD .bar{background:var(--accent)}.frow.KILL .bar,.frow.descartado .bar{background:#a9b4b0}
-.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#e6ebe8;color:var(--ink)}
-.chip.TEST{background:#d8eedf;color:var(--green)}.chip.HOLD{background:#fbecd2;color:#8a5a0f}.chip.KILL,.chip.descartado{background:#eee;color:#666}
-.chip.real{background:#d8eedf;color:var(--green)}.chip.estimado{background:#fbecd2;color:#8a5a0f}
-.muted{color:var(--muted)}
-.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
-.filters button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
-input[type=search]{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font:inherit;min-width:220px}
-details.prod{background:#fff;border:1px solid var(--line);border-radius:10px;margin:0 0 8px}
-details.prod summary{cursor:pointer;padding:11px 14px;display:grid;grid-template-columns:64px 1fr auto auto;gap:10px;align-items:center;list-style:none}
-details.prod summary::-webkit-details-marker{display:none}
-details.prod .body{padding:4px 16px 14px;border-top:1px solid var(--line);font-size:14px}
-.id{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--muted)}
-.kv{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:10px 0}
-.kv b{font-weight:600;color:var(--muted);font-size:13px}
-table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}
-th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
-th{font-weight:600;color:var(--muted);background:#f8faf9}
-.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
-pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px;margin:6px 0}
-.test-card{border-left:4px solid var(--green)}
-.empty{color:var(--muted);font-style:italic}
-.big{font-size:30px;font-weight:700;letter-spacing:-.02em}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:84px}
 a{color:var(--teal)}
-.copy{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
-
-.flow{display:flex;gap:0;overflow-x:auto;padding:4px 2px 10px;align-items:stretch}
-.stage{flex:0 0 150px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}
-.stage h4{margin:0;font-size:13px}
-.stage .n{font-size:26px;font-weight:700;line-height:1}
-.stage .ic{font-size:18px;letter-spacing:2px}
-.stage.live{border-color:var(--teal);box-shadow:0 0 0 2px #2c7c8922}
-.arrow{flex:0 0 22px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:18px}
-.area{margin:18px 0 8px;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.agent{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;position:relative}
-.agent:hover{border-color:#b8c4bf}
-.agent .top{display:flex;gap:10px;align-items:center}
-.agent .emo{font-size:26px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--light);border-radius:10px}
-.agent h3{margin:0;font-size:15px}
-.agent .when{font-size:12px;color:var(--muted)}
-.agent p{margin:8px 0 0;font-size:13px}
-.stats{display:flex;gap:14px;margin-top:10px;font-size:12px;color:var(--muted)}
-.stats b{display:block;font-size:16px;color:var(--ink)}
-.st{position:absolute;top:12px;right:12px;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#eee;color:#666}
-.st.ok{background:#d8eedf;color:var(--green)}.st.err{background:#f6dcd8;color:var(--red)}.st.wait{background:#e6eef0;color:var(--teal)}
-.agent .more{display:none;margin-top:10px;border-top:1px solid var(--line);padding-top:8px;font-size:13px}
-.agent.open .more{display:block}
-.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin:0 0 6px}
-
-.dir{display:grid;gap:12px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
-@media(max-width:820px){.dir{grid-template-columns:1fr}}
-.dir .card h3{margin:0 0 6px;font-size:17px}
-.dir ul{margin:6px 0 0;padding-left:18px;font-size:14px}
-.dec{border-left:4px solid var(--accent);margin-bottom:10px}
-.dec .opts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.opt{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header{background:var(--dark);color:#fff;padding:18px 0 14px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{margin:0;font-size:20px}
+header .sub{color:#b9c6cc;font-size:13px}
+.talkbtn{background:var(--accent);color:var(--dark);font-weight:700;border:0;border-radius:10px;padding:10px 14px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;font-size:14px}
+/* pestañas */
+.tabs{position:sticky;top:0;z-index:10;background:var(--dark);border-top:1px solid #ffffff14}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:6px;padding-bottom:0}
+.tab{background:none;border:0;color:#b9c6cc;font:inherit;font-size:15px;padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer;white-space:nowrap;display:flex;gap:6px;align-items:center}
+.tab:hover{color:#fff}
+.tab.on{background:var(--bg);color:var(--ink);font-weight:700}
+.tab .dot{background:var(--accent);color:var(--dark);border-radius:999px;font-size:11px;font-weight:700;padding:0 6px}
+@media(max-width:700px){
+ .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid #ffffff22}
+ .tabs .wrap{padding:4px 4px calc(4px + env(safe-area-inset-bottom));justify-content:space-around;gap:0}
+ .tab{flex:1 1 0;min-width:0;flex-direction:column;gap:0;font-size:10.5px;padding:6px 2px;border-radius:10px;position:relative}
+ .tab span{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+ .hero .frase{font-size:18px}
+ header h1{font-size:18px}
+ .tab .ic{font-size:20px}
+ .tab.on{background:#ffffff1a;color:#fff}
+ .tab .dot{position:absolute;top:2px;left:calc(50% + 6px);margin:0}
+}
+@media(min-width:701px){.tab .ic{font-size:16px}}
+main{padding:20px 0}
+.page{display:none}.page.on{display:block;animation:in .2s ease}
+@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+h2{font-size:20px;margin:26px 0 4px}
+h2:first-child{margin-top:0}
+.lead{color:var(--muted);margin:0 0 14px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr))}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:#e8ecea;color:var(--ink);white-space:nowrap}
+.chip.ok{background:var(--soft-green);color:var(--green)}.chip.warn{background:var(--soft-amber);color:#8a5a0f}.chip.bad{background:var(--soft-red);color:var(--red)}.chip.info{background:var(--soft-teal);color:var(--teal)}
+.empty{color:var(--muted);font-style:italic}
+/* término con explicación */
+.t{border-bottom:1.5px dotted var(--teal);cursor:help;position:relative}
+.tip{position:fixed;z-index:50;max-width:300px;background:var(--dark);color:#fff;padding:10px 12px;border-radius:10px;font-size:14px;line-height:1.4;box-shadow:0 8px 28px #0005;display:none}
+/* portada */
+.hero{background:linear-gradient(135deg,#1b3442,#12232E);color:#fff;border:0}
+.hero .k{color:#b9c6cc;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0}
+.hero .frase{font-size:21px;line-height:1.35;margin:6px 0 0;font-weight:600}
+.hero .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hero .pill{background:#ffffff14;border-radius:999px;padding:6px 12px;font-size:14px}
+.hero .pill b{color:var(--accent)}
+/* plan semanas */
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:700px){.weeks{grid-template-columns:1fr}}
+.week{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;position:relative}
+.week.now{border:2px solid var(--teal);box-shadow:0 4px 16px #2c7c8922}
+.week.done{opacity:.6}
+.week .n{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.week.now .n{color:var(--teal)}
+.week p{margin:4px 0 6px;font-size:14px}
+.week .money{font-weight:700}
+.meter{height:10px;background:#e6ebe8;border-radius:999px;overflow:hidden;margin:8px 0 4px}
+.meter>div{height:100%;background:var(--green);border-radius:999px}
+/* tareas */
+.task{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.task:first-of-type{border-top:0}
+.task input{width:22px;height:22px;margin-top:2px;accent-color:var(--green);flex:none;cursor:pointer}
+.task.hecho .tt{text-decoration:line-through;color:var(--muted)}
+.task .tt{font-weight:600}
+.task details{margin-top:4px}
+.task summary{cursor:pointer;color:var(--teal);font-size:14px}
+.task ol,.task ul{margin:6px 0 0;padding-left:20px;font-size:14px}
+.task .when{font-size:12px;font-weight:700;color:#8a5a0f;background:var(--soft-amber);padding:1px 8px;border-radius:999px;margin-left:6px}
+/* decisiones */
+.dec{border-left:5px solid var(--accent)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+.opt{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink);text-decoration:none}
 .opt:hover{border-color:var(--dark)}
 .opt.rec{background:var(--dark);color:#fff;border-color:var(--dark)}
-.talk{background:var(--dark);color:var(--light);border:0}
-.talk a.btn,.btn{display:inline-block;background:var(--accent);color:var(--dark);font-weight:700;text-decoration:none;padding:9px 14px;border-radius:8px;margin-top:8px;border:0;cursor:pointer;font:inherit;font-weight:700}
-.talk code{background:#ffffff1a;padding:1px 6px;border-radius:4px}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 16px;border-radius:10px;font-size:14px;max-width:92vw;box-shadow:0 6px 24px #0004;display:none;z-index:20}
-@media(max-width:600px){details.prod summary{grid-template-columns:52px 1fr auto}.hide-sm{display:none}.kv{grid-template-columns:1fr}}
+/* candidatos */
+.cand{cursor:pointer;transition:transform .12s, box-shadow .12s;display:flex;flex-direction:column;gap:8px}
+.cand:hover{transform:translateY(-2px);box-shadow:0 8px 24px #12232e14}
+.cand .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.cand h3{margin:0;font-size:17px;line-height:1.25}
+.id{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--muted)}
+.steps{display:flex;gap:4px;margin:2px 0}
+.steps span{flex:1;height:7px;border-radius:999px;background:#e3e8e5}
+.steps span.ok{background:var(--green)}
+.steps span.now{background:var(--accent)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.nums div{background:var(--bg);border-radius:10px;padding:7px 4px;min-width:0;overflow-wrap:anywhere}
+.nums b{display:block;font-size:clamp(13px,4vw,16px)}
+.nums small{font-size:11px;color:var(--muted);line-height:1.2;display:block}
+.verdict{border-radius:10px;padding:8px 10px;font-size:14px;font-weight:600}
+.verdict.ok{background:var(--soft-green);color:var(--green)}.verdict.bad{background:var(--soft-red);color:var(--red)}.verdict.wait{background:var(--soft-amber);color:#7a4f0c}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media(max-width:700px){.calc{grid-template-columns:1fr}}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+input[type=number],input[type=search],select,input[type=text]{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:#fff}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{flex:1;border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+.lines{font-size:14px}
+.lines div{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed var(--line)}
+.lines div.tot{border:0;font-size:18px;font-weight:800;padding-top:10px}
+.big{font-size:34px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+/* meiggs */
+.mi{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.mi:first-child{border-top:0}
+@media(max-width:600px){.mi{grid-template-columns:1fr}}
+.mi .res{font-size:13px;font-weight:600;margin-top:4px}
+/* panel lateral */
+.drawer-bg{position:fixed;inset:0;background:#0006;z-index:40;display:none}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--bg);z-index:41;overflow-y:auto;transform:translateX(100%);transition:transform .22s ease;padding:0 0 40px}
+.drawer.on{transform:none}
+.drawer .dh{position:sticky;top:0;background:var(--dark);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;z-index:2}
+.drawer .dh h3{margin:0;font-size:17px}
+.drawer .db{padding:16px 18px}
+.x{background:#ffffff22;color:#fff;border:0;border-radius:8px;width:34px;height:34px;font-size:18px;cursor:pointer;flex:none}
+.kv{display:grid;grid-template-columns:140px 1fr;gap:4px 12px;margin:8px 0;font-size:14px}
+.kv b{font-weight:600;color:var(--muted);font-size:13px}
+@media(max-width:600px){.kv{grid-template-columns:1fr}}
+h4{margin:16px 0 4px;font-size:15px}
+/* equipo */
+.flow{display:flex;overflow-x:auto;gap:0;padding:4px 2px 10px;align-items:stretch}
+.stage{flex:0 0 132px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:4px}
+.stage h5{margin:0;font-size:13px}.stage .n{font-size:24px;font-weight:800;line-height:1}
+.stage.live{border-color:var(--teal);box-shadow:0 0 0 2px #2c7c8922}
+.arrow{flex:0 0 18px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.agent{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}
+.agent .hd{display:flex;gap:10px;align-items:center}
+.agent .emo{font-size:24px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;background:var(--bg);border-radius:10px;flex:none}
+.agent h5{margin:0;font-size:15px}
+.agent .more{display:none;margin-top:8px;font-size:13px;border-top:1px solid var(--line);padding-top:8px}
+.agent.open .more{display:block}
+/* tablas */
+.tscroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{color:var(--muted);background:#f8faf9;font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.filters button.on{background:var(--dark);color:#fff;border-color:var(--dark)}
+.prow{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 6px;cursor:pointer}
+.prow:hover{border-color:#b8c4bf}
+details.acc{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
+details.acc>summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+details.acc>summary::after{content:"▾";color:var(--muted)}
+details.acc[open]>summary::after{content:"▴"}
+details.acc>.in{padding:0 16px 16px}
+.gl{padding:10px 0;border-top:1px solid var(--line)}
+.gl:first-child{border-top:0}
+.gl b{display:block}
+pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px}
+.toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:92vw;box-shadow:0 6px 24px #0004;display:none;z-index:60}
+.help{background:var(--soft-teal);border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 14px}
+.help b{color:var(--teal)}
 </style>
 </head>
 <body>
 <header><div class="wrap">
- <div><h1>Agencia de dropshipping · Chile</h1><p>28 agentes (con el equipo TikTok y el Publicador) buscan, filtran, validan y preparan la venta en MercadoLibre. Nadie gasta: el dueño decide.</p></div>
- <p id="upd">Cargando…</p>
+ <div><h1>Mi agencia de dropshipping</h1><div class="sub" id="upd">Cargando…</div></div>
+ <button class="talkbtn" onclick="hablar('/director ')">💬 Hablar con el Director</button>
 </div></header>
-<nav><div class="wrap">
- <a href="#director">Director</a><a href="#equipo">Equipo</a><a href="#mentores">Mentores</a><a href="#embudo">Embudo</a><a href="#test">TEST</a><a href="#pendientes">Tus pendientes</a><a href="#tablero">Tablero</a><a href="#registro">Turnos</a><a href="#proveedores">Proveedores</a><a href="#caja">Caja</a><a href="#cambios">Mejoras</a>
-</div></nav>
+<nav class="tabs"><div class="wrap" id="tabs"></div></nav>
 <main><div class="wrap">
 
-<section id="director"><h2>Director <small id="dirsub"></small></h2>
- <div class="dir">
+<!-- ============ HOY ============ -->
+<section class="page" id="p-hoy">
+ <div class="card hero" id="hero"></div>
+
+ <h2>El plan: primera venta en 4 semanas</h2>
+ <p class="lead" id="planlead">Cada semana tiene una meta y un tope de plata. La semana en que estamos va marcada.</p>
+ <div class="weeks" id="weeks"></div>
+ <div class="card" style="margin-top:10px" id="plata"></div>
+
+ <h2>Lo que te toca a ti <span class="chip" id="ntareas"></span></h2>
+ <p class="lead">Solo esto. Lo demás lo hace el equipo. Marca cada tarea cuando la termines (queda guardado en este aparato). Toca <b>"¿Cómo lo hago?"</b> para ver los pasos.</p>
+ <div class="card" id="tareas"></div>
+
+ <h2>Decisiones de plata <span class="chip" id="ndec"></span></h2>
+ <p class="lead">Lo único que decides tú. Toca una opción: se copia tu respuesta y se abre Claude para que la pegues y envíes.</p>
+ <div id="decs"></div>
+
+ <h2>Qué hizo el equipo en el último turno</h2>
+ <div class="card" id="informe"></div>
+</section>
+
+<!-- ============ CANDIDATOS ============ -->
+<section class="page" id="p-candidatos">
+ <h2>Los 5 candidatos</h2>
+ <p class="lead">De estos sale el primer producto. Toca uno para ver todo su detalle.</p>
+ <div class="help">Cómo leer cada tarjeta:
+  <ul style="margin:6px 0 0;padding-left:20px">
+   <li><b>Precio en ML</b>: a cuánto se vende hoy en MercadoLibre.</li>
+   <li><b>Costo máximo</b>: lo más que podemos pagar por unidad (40% del precio).</li>
+   <li><b>Mejor costo</b>: el precio real más barato que encontramos en un proveedor.</li>
+  </ul>
+  Si el mejor costo es <b>igual o menor</b> que el costo máximo, el producto sirve. La barrita muestra en qué paso va: costo que sirve, muestra, publicado y primera venta.</div>
+ <div class="grid" id="cands"></div>
+
+ <h2>Calculadora: ¿cuánto gano por unidad?</h2>
+ <p class="lead">La misma cuenta que usan los agentes: descuenta el IVA, la comisión de ML, el envío, la publicidad y las devoluciones. Escribe un precio y un costo, o toca <b>"Calcular"</b> en un candidato.</p>
+ <div class="card calc" id="calc">
   <div>
-   <div class="card" id="informe"></div>
-   <h3 style="font-size:16px;margin:18px 0 8px">Decisiones que necesito de ti <span class="chip" id="ndec">0</span></h3>
-   <div id="decs"></div>
+   <label for="cP">Precio de venta en MercadoLibre ($)</label>
+   <input type="number" id="cP" value="14990" min="0" step="10" inputmode="numeric">
+   <label for="cC">Costo por unidad, con IVA ($)</label>
+   <input type="number" id="cC" value="5500" min="0" step="10" inputmode="numeric">
+   <label>¿El proveedor te da factura?</label>
+   <div class="seg" id="cF"><button data-v="1" class="on">Sí, con factura</button><button data-v="0">No, sin factura</button></div>
+   <label>Peso del paquete</label>
+   <div class="seg" id="cW"><button data-v="0" class="on">Liviano (≤ 0,3 kg)</button><button data-v="1">Hasta 1,5 kg</button></div>
+   <p class="muted small" style="margin:10px 0 0">Comisión 17% (prudente; ML cobra 8–17% según la categoría), publicidad 6%, devoluciones 2%. El envío sale de la tabla oficial de ML, con reputación verde o sin reputación.</p>
   </div>
   <div>
-   <div class="card talk">
-    <h3 style="color:#fff">Hablar con el Director</h3>
-    <p style="margin:0;font-size:14px;color:#c9d4d8">Desde el computador o el celular:</p>
-    <ol style="margin:6px 0 0;padding-left:18px;font-size:14px">
-     <li>Abre Claude Code en la web.</li>
-     <li>Elige el repositorio <b>dropshipping-agentes</b>.</li>
-     <li>Escribe <code>/director</code> y conversa: te informa, le preguntas y decides.</li>
-    </ol>
-    <p style="margin:8px 0 0;font-size:13px;color:#c9d4d8">Para responder una decisión, toca una opción: se copia la respuesta y se abre Claude. Solo pega y envía.</p>
-    <a class="btn" href="https://claude.ai/code" target="_blank" rel="noopener">Abrir Claude Code →</a>
-   </div>
-   <div class="card" style="margin-top:12px"><h3 style="font-size:15px">Tus indicaciones vigentes</h3><div id="indic"></div></div>
-   <div class="card" style="margin-top:12px"><h3 style="font-size:15px">Decisiones tomadas</h3><div id="tomadas"></div></div>
+   <div id="cOut"></div>
   </div>
  </div>
 </section>
 
-<section id="equipo"><h2>El equipo en acción <small id="eqsub"></small></h2>
- <p class="muted" style="margin:-6px 0 12px;font-size:14px">Así viaja cada producto entre los agentes. El número es cuántos productos hay hoy en esa etapa.</p>
+<!-- ============ MEIGGS ============ -->
+<section class="page" id="p-meiggs">
+ <h2>Lista para Meiggs</h2>
+ <p class="lead">Llévala en el celular. Por cada producto que encuentres, anota el precio por unidad y te digo al tiro si sirve. Al final toca <b>"Copiar resultados"</b> y pégalos en el chat: el equipo los usa como costo real.</p>
+ <div class="help">💡 Pide precio <b>por 1, por 3 y por 10 unidades</b>, pregunta si dan <b>factura</b> y saca una <b>foto</b> del producto y de su etiqueta. <b>No compres nada todavía</b>: primero elegimos el producto con todos los costos.</div>
+ <div class="card" id="meiggs"></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+  <button class="talkbtn" onclick="copiarMeiggs()">📋 Copiar resultados para el chat</button>
+  <button class="opt" onclick="if(confirm('¿Borrar lo que anotaste en esta lista?')){localStorage.removeItem('meiggs');pintarMeiggs()}">Borrar lo anotado</button>
+ </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section class="page" id="p-equipo">
+ <h2>Cómo trabaja el equipo</h2>
+ <p class="lead" id="eqlead"></p>
+ <div class="card" id="horario" style="margin-bottom:14px"></div>
+ <p class="muted small" style="margin:0 0 6px">Cada producto avanza por estas etapas. El número dice cuántos productos hay hoy en cada una.</p>
  <div class="flow" id="flow"></div>
- <div class="legend"><span><span class="st ok" style="position:static">Trabajó</span> en el último turno</span><span><span class="st wait" style="position:static">En espera</span> no le tocó</span><span><span class="st err" style="position:static">Falló</span> en el último turno</span><span><span class="st" style="position:static">Sin turnos</span> aún no trabaja</span><span>Toca un agente para ver su detalle.</span></div>
  <div id="agentes"></div>
 </section>
 
-<section id="mentores"><h2>Consejo de mentores <small id="mesub"></small></h2>
- <p class="muted" style="margin:-6px 0 12px;font-size:14px">Bots que razonan con lo que enseñan en público tutores reales de dropshipping. <b>No son esas personas</b>: opinan sobre los productos antes del Juez y tú puedes conversar con cualquiera. La letra es la credibilidad de su información: <b>A</b> verificada por terceros, <b>B</b> entrevistas o notas propias, <b>C</b> autodeclarada.</p>
- <div class="grid" id="mentbox"></div>
- <div class="card" style="margin-top:12px"><h3 style="font-size:15px;margin:0 0 6px">Últimas opiniones del consejo</h3><div id="mentops"></div></div>
-</section>
+<!-- ============ APRENDER ============ -->
+<section class="page" id="p-aprender">
+ <h2>Diccionario</h2>
+ <p class="lead">Las palabras raras de la página, en simple. En toda la página, las palabras <span class="t" data-t="TEST">subrayadas así</span> se explican al tocarlas.</p>
+ <input type="search" id="glq" placeholder="Buscar una palabra…" oninput="pintarGlosario()">
+ <div class="card" style="margin-top:10px" id="glosario"></div>
 
-<section id="embudo"><h2>Embudo <small>cuántos productos hay en cada etapa</small></h2>
+ <h2>Lo que aprendimos de los expertos</h2>
  <div class="grid">
-  <div class="card"><div class="funnel" id="funnel"></div></div>
-  <div class="card" id="ultimo"></div>
+  <a class="card" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/manuales/mercadolibre.md"><b>📘 Cómo vendemos en MercadoLibre</b><p class="muted small" style="margin:4px 0 0">Qué productos, la cuenta de ganancia, las 7 fotos, el video, Mercado Ads y la reputación. Incluye las reglas oficiales de ML Chile.</p></a>
+  <a class="card" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/manuales/errores_a_evitar.md"><b>🚫 Errores a evitar</b><p class="muted small" style="margin:4px 0 0">Lo que les costó plata a los mentores, convertido en reglas que el Juez revisa.</p></a>
+  <a class="card" style="text-decoration:none;color:inherit" target="_blank" rel="noopener" href="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/mentores/vendedores-ml-chile.md"><b>🇨🇱 Vendedores chilenos reales</b><p class="muted small" style="margin:4px 0 0">Cossio, Rodríguez y Saavedra: cómo partieron con poca plata en MercadoLibre.</p></a>
  </div>
+
+ <h2>Consejo de mentores <span class="chip" id="nment"></span></h2>
+ <p class="lead">Bots que razonan con lo que enseñan en público tutores reales. <b>No son esas personas</b>: opinan, no deciden. La letra es cuánto creerles: <b>A</b> verificado por otros, <b>B</b> entrevistas o notas propias, <b>C</b> lo dicen ellos mismos.</p>
+ <div class="grid" id="mentbox"></div>
 </section>
 
-<section id="test"><h2>Productos TEST y HOLD <small>listos para que decidas, o esperando un dato</small></h2><div class="grid" id="tests"></div></section>
-
-<section id="pendientes"><h2>Tus pendientes <small>lo que solo tú puedes hacer</small></h2><div class="grid" id="pend"></div></section>
-
-<section id="tablero"><h2>Tablero <small id="ntab"></small></h2>
- <div class="filters" id="filters"></div>
- <div id="prods"></div>
+<!-- ============ TODO ============ -->
+<section class="page" id="p-todo">
+ <h2>Todo el detalle</h2>
+ <p class="lead">Para cuando quieras mirar más a fondo. No necesitas revisar esto para avanzar.</p>
+ <details class="acc"><summary>📦 Todos los productos <span class="muted small" id="ntab"></span></summary><div class="in">
+  <input type="search" placeholder="Buscar producto…" oninput="q=this.value.toLowerCase();pintarTablero()" style="margin-bottom:8px">
+  <div class="filters" id="filters"></div><div id="prods"></div></div></details>
+ <details class="acc"><summary>🕒 Turnos del equipo</summary><div class="in"><div class="tscroll"><table id="turnos"></table></div></div></details>
+ <details class="acc"><summary>🏭 Proveedores encontrados</summary><div class="in"><div class="tscroll"><table id="provs"></table></div></div></details>
+ <details class="acc"><summary>💰 Caja</summary><div class="in"><div class="grid" id="cajabox"></div></div></details>
+ <details class="acc"><summary>🛠️ Mejoras al equipo</summary><div class="in" id="cambiosbox"></div></details>
+ <details class="acc"><summary>📨 Borradores para proveedores y muestras</summary><div class="in" id="pend"></div></details>
+ <details class="acc"><summary>🧭 Tus indicaciones y decisiones tomadas</summary><div class="in"><h4 style="margin-top:0">Indicaciones vigentes</h4><div id="indic"></div><h4>Decisiones tomadas</h4><div id="tomadas"></div></div></details>
 </section>
 
-<section id="registro"><h2>Registro de turnos <small>últimos 30</small></h2><div class="tscroll"><table id="turnos"></table></div></section>
-
-<section id="proveedores"><h2>Proveedores <small>base que usan los agentes para no buscar dos veces</small></h2><div class="tscroll"><table id="provs"></table></div></section>
-
-<section id="caja"><h2>Caja <small>la edita solo el dueño</small></h2><div class="grid" id="cajabox"></div></section>
-
-<section id="cambios"><h2>Mejoras sugeridas <small>del Escritor de SOPs y del estudio de tutores, para tu aprobación</small></h2><div id="cambiosbox"></div></section>
-
-<p class="muted" style="font-size:13px">Para cargar precios de Dropi, respuestas de proveedores o el resultado de una muestra, edita <code>datos/entradas_dueno.json</code> en GitHub. Los agentes lo leen en el turno siguiente.</p>
 </div></main>
+
+<div class="drawer-bg" id="dbg" onclick="cerrar()"></div>
+<aside class="drawer" id="drawer" aria-hidden="true"><div class="dh"><h3 id="dtitle"></h3><button class="x" onclick="cerrar()" aria-label="Cerrar">✕</button></div><div class="db" id="dbody"></div></aside>
+<div class="tip" id="tip"></div>
 <div class="toast" id="toast"></div>
+
 <script>
-const ORDEN=["cola","filtrado","espera_ml","proveedores","espera_costo","finanzas","juez","TEST","HOLD","KILL","descartado"];
-const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Proveedores",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* ---------- utilidades ---------- */
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const clp=n=>n||n===0?"$"+Math.round(n).toLocaleString("es-CL"):"—";
+const num=v=>{if(v==null||v==="")return null;if(typeof v==="number")return v;const n=Number(String(v).replace(/[^\d]/g,""));return isNaN(n)||!n?null:n};
 const get=f=>fetch("datos/"+f+"?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
-const fecha=s=>{if(!s)return"—";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-CL",{timeZone:"America/Santiago",day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"})};
-let P=[],filtro="todos",q="";
+const TZ="America/Santiago";
+const fecha=s=>{if(!s)return"—";const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-CL",{timeZone:TZ,day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})};
+const dia=s=>{if(!s)return"—";const d=new Date(s+"T12:00:00");return isNaN(d)?esc(s):d.toLocaleDateString("es-CL",{weekday:"short",day:"numeric",month:"short"})};
+const hoyISO=()=>new Date().toLocaleDateString("sv-SE",{timeZone:TZ});
+const diasHasta=s=>Math.round((new Date(s+"T12:00:00")-new Date(hoyISO()+"T12:00:00"))/864e5);
+function toast(h,ms=7000){const el=document.getElementById("toast");el.innerHTML=h;el.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>el.style.display="none",ms)}
+function copiar(t){return navigator.clipboard?navigator.clipboard.writeText(t).catch(()=>{}):Promise.resolve()}
+function hablar(t){copiar(t).then(()=>{toast(`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`,9000);window.open("https://claude.ai/code","_blank","noopener")})}
 
+/* ---------- diccionario ---------- */
+const GLOS={
+ "TEST":"Producto aprobado por el Juez para probarlo con plata de verdad (muestra y pocas unidades). Lo decides tú.",
+ "HOLD":"En pausa: le falta un dato (por ejemplo, el costo real) o hay que esperar una fecha.",
+ "KILL":"Descartado por el Juez: no conviene.",
+ "Juez":"El agente que decide si un producto pasa a TEST, queda en HOLD o se descarta (KILL), con reglas escritas.",
+ "Costo máximo":"Lo más que podemos pagar por unidad para que el negocio deje plata: 40% del precio de venta en MercadoLibre. También le decimos 'techo'.",
+ "Techo":"Lo mismo que costo máximo: 40% del precio de venta.",
+ "Costo real":"Un precio que vimos de verdad en un proveedor (Dropi, Meiggs, AliExpress o un mayorista), no una estimación.",
+ "Costo puesto":"Lo que cuesta tener una unidad en tu casa: precio del proveedor + envío + IVA.",
+ "Margen":"Lo que te queda de cada venta después de pagar todos los costos, en %.",
+ "Ganancia por unidad":"La plata que te queda por cada producto vendido, después de IVA, comisión de ML, envío, publicidad, devoluciones y el costo.",
+ "IVA":"Impuesto de 19% que va incluido en el precio. Si el proveedor te da factura, puedes descontar el IVA que pagaste al comprar.",
+ "Factura":"Documento del proveedor que te permite descontar su IVA. Sin factura, pagas más impuesto.",
+ "Comisión":"Lo que cobra MercadoLibre por cada venta: 8% a 17% según la categoría.",
+ "Dropi":"Plataforma chilena de proveedores con stock en Chile. Muestra el precio mayorista con tu sesión.",
+ "Meiggs":"Barrio comercial de Santiago con importadores y mayoristas: buen lugar para conseguir costo bajo y comprar pocas unidades.",
+ "Muestra":"1 unidad que compras para probar el producto en persona y sacar fotos propias antes de comprar más.",
+ "Mercado Ads":"La publicidad dentro de MercadoLibre. Pagas por clic y fijas un tope diario.",
+ "ROAS":"Cuántos pesos vendes por cada peso en publicidad. ROAS 5 = vendes $5 por cada $1 de anuncios.",
+ "TACOS":"Cuánto de tus ventas totales se va en publicidad. Sano: 5% a 7%.",
+ "Flex":"Envío en Santiago que haces tú (o un repartidor) el mismo día o al siguiente. Se habilita después de unas 10 ventas.",
+ "Full":"MercadoLibre guarda tu stock en su bodega y despacha. Solo conviene cuando ya vendes todas las semanas.",
+ "Clip":"Video vertical corto (10 a 60 segundos) dentro de la publicación de ML. Se habilita cuando tienes reputación (unas 10 ventas).",
+ "Reputación":"El termómetro de ML (rojo a verde) según reclamos, demoras y cancelaciones. Empieza a medirse a las 10 ventas.",
+ "SEC":"Superintendencia de Electricidad y Combustibles. Los productos eléctricos o recargables necesitan su sello para venderse.",
+ "Inicio de actividades":"Trámite gratis en el SII para poder emitir boletas. MercadoLibre lo exige para vender.",
+ "Demanda constante":"Producto que se compra todo el año, no solo en una temporada.",
+ "Turno":"Cada vez que el equipo de agentes se pone a trabajar: hoy, a las 12:00 y a las 20:00.",
+ "Director":"El agente jefe: coordina al equipo, escribe los informes y te pide las decisiones. Hablas con él con /director.",
+ "Mentor":"Bot que razona como un experto real que estudiamos. Opina sobre los productos, no decide.",
+ "Embudo":"Cuántos productos hay en cada etapa, desde la idea hasta la decisión.",
+ "Modo foco":"El plan actual: el equipo deja de buscar ideas nuevas y se concentra solo en los 5 candidatos.",
+ "Publicador":"Agente que te deja lista la publicación de MercadoLibre para copiar: título, fotos a sacar, descripción y precio."
+};
+function T(word,label){return `<span class="t" data-t="${esc(word)}">${esc(label||word)}</span>`}
+document.addEventListener("click",e=>{const t=e.target.closest(".t"),tip=document.getElementById("tip");
+ if(!t){tip.style.display="none";return}
+ e.stopPropagation();tip.innerHTML=`<b>${esc(t.dataset.t)}</b><br>${esc(GLOS[t.dataset.t]||"")}`;tip.style.display="block";
+ const r=t.getBoundingClientRect();const w=Math.min(300,innerWidth-20);tip.style.maxWidth=w+"px";
+ let x=Math.min(Math.max(10,r.left),innerWidth-w-10);let y=r.bottom+8;if(y+120>innerHeight)y=r.top-tip.offsetHeight-8;
+ tip.style.left=x+"px";tip.style.top=y+"px"},true);
+function pintarGlosario(){const q=(document.getElementById("glq").value||"").toLowerCase();
+ const L=Object.entries(GLOS).filter(([k,v])=>!q||(k+" "+v).toLowerCase().includes(q)).sort((a,b)=>a[0].localeCompare(b[0],"es"));
+ document.getElementById("glosario").innerHTML=L.length?L.map(([k,v])=>`<div class="gl"><b>${esc(k)}</b><span class="muted">${esc(v)}</span></div>`).join(""):'<p class="empty" style="margin:0">No está. Pregúntale al Director.</p>'}
 
-function responder(b){const t=`/director Decido ${b.dataset.id}: ${b.dataset.o}`;
- const done=()=>{const el=document.getElementById("toast");el.innerHTML=`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`;el.style.display="block";setTimeout(()=>el.style.display="none",9000);window.open("https://claude.ai/code","_blank","noopener")};
- navigator.clipboard?.writeText(t).then(done,done)||done()}
-function hablar(t){const done=()=>{const el=document.getElementById("toast");el.innerHTML=`Copiado: <b>${esc(t)}</b><br>Se abre Claude Code: elige <b>dropshipping-agentes</b>, pega y envía.`;el.style.display="block";setTimeout(()=>el.style.display="none",9000);window.open("https://claude.ai/code","_blank","noopener")};
- navigator.clipboard?.writeText(t).then(done,done)||done()}
+/* ---------- pestañas ---------- */
+const TABS=[["hoy","🏠","Hoy"],["candidatos","🎯","Los 5"],["meiggs","🛒","Meiggs"],["equipo","🤖","Equipo"],["aprender","📚","Aprende"],["todo","🗂️","Todo"]];
+function irA(id){if(!TABS.some(t=>t[0]===id))id="hoy";
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id==="p-"+id));
+ document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.id===id));
+ if(location.hash!=="#"+id)history.replaceState(null,"","#"+id);window.scrollTo({top:0})}
+document.getElementById("tabs").innerHTML=TABS.map(([id,ic,n])=>`<button class="tab" data-id="${id}" onclick="irA('${id}')"><span class="ic">${ic}</span><span>${n}</span><span class="dot" id="dot-${id}" style="display:none"></span></button>`).join("");
+addEventListener("hashchange",()=>irA(location.hash.slice(1)));
+irA(location.hash.slice(1)||"hoy");
+function badge(id,n){const d=document.getElementById("dot-"+id);if(!d)return;d.textContent=n;d.style.display=n?"inline-block":"none"}
+
+/* ---------- calculadora (fórmula de manuales/mercadolibre.md) ---------- */
+function envioML(P,pesado){if(P<9990)return pesado?850:800;if(P<19990)return pesado?1060:1000;return pesado?3400:3050}
+function cuenta(P,C,factura=true,pesado=false){
+ const ivaV=P*0.19/1.19,ivaC=factura?C*0.19/1.19:0,iva=ivaV-ivaC;
+ const com=P*.17,env=envioML(P,pesado),ads=P*.06,dev=P*.02;
+ const g=P-iva-com-env-ads-dev-C;
+ return {P,C,iva,com,env,ads,dev,g,pct:P?g/P*100:0,ok:g>=P*.2&&g>=3000&&C<=P*.4,techo:P*.4}}
+function seg(id){const el=document.getElementById(id);el.onclick=e=>{const b=e.target.closest("button");if(!b)return;el.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));calc()}}
+function segVal(id){return document.querySelector("#"+id+" button.on").dataset.v==="1"}
+function calc(){const P=+document.getElementById("cP").value||0,C=+document.getElementById("cC").value||0;
+ const r=cuenta(P,C,segVal("cF"),segVal("cW"));
+ const why=[];if(r.g<P*.2)why.push("deja menos de 20% del precio");if(r.g<3000)why.push("deja menos de $3.000 por unidad");if(C>P*.4)why.push(`el costo pasa del máximo (${clp(r.techo)})`);
+ const pMin=(()=>{for(let p=Math.max(1000,Math.round(C)) ;p<=200000;p+=10){if(cuenta(p,C,segVal("cF"),segVal("cW")).ok)return p}return null})();
+ document.getElementById("cOut").innerHTML=`
+  <div class="verdict ${P&&C?(r.ok?"ok":"bad"):"wait"}" style="margin-bottom:12px">${!P||!C?"Escribe precio y costo":r.ok?"✅ Sirve: cumple las 3 reglas":"❌ No sirve: "+why.join(", ")}</div>
+  <p class="muted small" style="margin:0">Te queda por cada unidad vendida</p>
+  <div class="big" style="color:${r.g>=0?"var(--green)":"var(--red)"}">${clp(r.g)} <span style="font-size:18px">(${r.pct.toFixed(1).replace(".",",")}%)</span></div>
+  <div class="lines" style="margin-top:10px">
+   <div><span>Precio de venta</span><b>${clp(P)}</b></div>
+   <div><span>− ${T("IVA")} a pagar</span><span>${clp(r.iva)}</span></div>
+   <div><span>− ${T("Comisión")} ML (17%)</span><span>${clp(r.com)}</span></div>
+   <div><span>− Envío (tabla ML)</span><span>${clp(r.env)}</span></div>
+   <div><span>− Publicidad (6%)</span><span>${clp(r.ads)}</span></div>
+   <div><span>− Devoluciones (2%)</span><span>${clp(r.dev)}</span></div>
+   <div><span>− Costo del producto</span><span>${clp(C)}</span></div>
+   <div class="tot"><span>Ganancia</span><span>${clp(r.g)}</span></div>
+  </div>
+  <p class="small muted" style="margin:8px 0 0">Para que sirva: ganancia ≥ 20% del precio, ≥ $3.000, y costo ≤ ${clp(r.techo)} (40% del precio).${!r.ok&&pMin&&C?` Con este costo, tendrías que vender a <b>${clp(pMin)}</b> o más.`:""}${P>=19990?` <br>⚠️ Desde $19.990 el envío gratis es obligatorio y te cuesta ~${clp(envioML(P,segVal("cW")))}. Prueba con $19.890.`:""}</p>`}
+["cP","cC"].forEach(id=>document.getElementById(id).addEventListener("input",calc));seg("cF");seg("cW");calc();
+function abrirCalc(P,C){irA("candidatos");document.getElementById("cP").value=P||0;document.getElementById("cC").value=C||0;calc();cerrar();
+ setTimeout(()=>document.getElementById("calc").scrollIntoView({behavior:"smooth",block:"start"}),60)}
+
+/* ---------- panel lateral ---------- */
+function abrir(t,h){document.getElementById("dtitle").innerHTML=t;document.getElementById("dbody").innerHTML=h;
+ document.getElementById("drawer").classList.add("on");document.getElementById("dbg").style.display="block";document.getElementById("drawer").scrollTop=0}
+function cerrar(){document.getElementById("drawer").classList.remove("on");document.getElementById("dbg").style.display="none"}
+addEventListener("keydown",e=>{if(e.key==="Escape")cerrar()});
+
+/* ---------- formato genérico ---------- */
 function kv(o){if(!o||typeof o!=="object"||!Object.keys(o).length)return"";
  return '<div class="kv">'+Object.entries(o).filter(([k])=>k!=="agente").map(([k,v])=>`<b>${esc(k.replace(/_/g," "))}</b><span>${fmt(v)}</span>`).join("")+"</div>"}
-function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeof x==="object"?kv(x):(String(x).startsWith("http")?`<a href="${esc(x)}" target="_blank" rel="noopener">${esc(x)}</a>`:esc(x))).join("<br>");
- if(typeof v==="object")return kv(v);if(typeof v==="number")return v>=1000?v.toLocaleString("es-CL"):v;
- const s=String(v);return s.startsWith("http")?`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>`:esc(s)}
+function link(s){return `<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s.length>60?s.slice(0,57)+"…":s)}</a>`}
+function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeof x==="object"?kv(x):(String(x).startsWith("http")?link(String(x)):esc(x))).join("<br>");
+ if(typeof v==="object")return kv(v);if(typeof v==="number")return v>=1000?v.toLocaleString("es-CL"):v;if(typeof v==="boolean")return v?"sí":"no";
+ const s=String(v);return s.startsWith("http")?link(s):esc(s)}
 
-let ML={};
-function mlHTML(m){if(!m)return"";
- const t=(m.top10||[]).map(x=>`<tr><td>${clp(x.precio_clp)}</td><td>${esc(x.vendidos||"—")}</td><td>${x.llega_manana?"sí":""}</td><td>${x.oficial_o_lider?"sí":""}</td><td>${x.internacional?"sí":""}</td><td class="muted">${esc(x.titulo)}</td></tr>`).join("");
- return `<h4 style="margin:14px 0 2px">MercadoLibre (real, leído desde Chrome el ${esc(m.fecha)})</h4><p style="font-size:14px;margin:4px 0">${esc(m.lectura)}</p>
- <div class="muted" style="font-size:13px">${esc(m.resultados)} · más vendido ${esc(m.max_vendidos||"—")} · precio mín ${clp(m.precio_min_clp)} · mediana ${clp(m.precio_mediana_clp)} · top 10: ${m.top10_llega_manana} llegan mañana, ${m.top10_oficial_o_lider} oficiales, ${m.top10_internacional} internacionales · <a href="${esc(m.url)}" target="_blank" rel="noopener">ver búsqueda</a></div>
- <details style="margin-top:4px"><summary class="muted" style="font-size:13px;cursor:pointer">Ver las 10 publicaciones</summary><div style="overflow-x:auto"><table style="font-size:12px;border-collapse:collapse;width:100%"><tr class="muted"><td>Precio</td><td>Vendidos</td><td>Llega mañana</td><td>Oficial</td><td>Internac.</td><td>Título</td></tr>${t}</table></div></details>`}
-function prodHTML(p){
- const bloques=[["Legal",p.legal],["Demanda",p.analisis?.demanda],["Anuncios",p.analisis?.anuncios],["Marketplaces",p.analisis?.marketplaces],["Reseñas",p.analisis?.resenas],["Materiales",p.analisis?.materiales],["Ficha",p.ficha],["Proveedores",p.proveedores?.length?{lista:p.proveedores}:null],["Cotización",p.cotizacion],["Costo puesto",p.costo_puesto],["Margen",p.margen],["Precio",p.precio],["Juez",p.juez],["Abogado del diablo",p.abogado],["Muestra",p.muestra]]
-  .filter(([,o])=>o&&Object.keys(o).length).map(([t,o])=>`<h4 style="margin:14px 0 2px">${t}</h4>${kv(o)}`).join("");
- return `<details class="prod"><summary><span class="id">${esc(p.id)}</span><span><b>${esc(p.nombre)}</b> <span class="muted hide-sm">${esc(p.carril||"")}</span></span><span class="hide-sm muted">${p.puntaje!=null?p.puntaje+" pts":(p.juez?.puntaje!=null?p.juez.puntaje+" pts":"")}</span><span class="chip ${esc(p.estado)}">${esc(NOMBRE[p.estado]||p.estado)}</span></summary>
- <div class="body">${p.resumen?`<p>${esc(p.resumen)}</p>`:""}${p.descripcion?`<p class="muted">${esc(p.descripcion)}</p>`:""}
- ${kv(Object.fromEntries(Object.entries({problema:p.problema,precio_estimado:p.precio_estimado_clp?clp(p.precio_estimado_clp):null,fuente:p.fuente,evidencia:p.evidencia,url:p.url,falta:p.falta,revisar_en:p.revisar_en}).filter(([,v])=>v)))}
- ${mlHTML(ML[p.id])}
- ${bloques}
- ${p.diseno?`<h4 style="margin:14px 0 2px">Diseño (Curador)</h4><div style="font-size:13px">${p.diseno.vista===false?"Sin fotos para mirar":`<b>${esc(p.diseno.nota_general)}/10</b> · se ve ${esc(p.diseno.vs_competencia||"")} que la competencia<br><span class="muted">${esc(p.diseno.resumen||"")}</span>${p.diseno.como_presentarlo?.length?`<br><span class="muted">Presentarlo: ${esc(p.diseno.como_presentarlo.join(" · "))}</span>`:""}`}</div>`:""}${p.mentores?.length?`<h4 style="margin:14px 0 2px">Consejo de mentores</h4>`+p.mentores.map(m=>`<div style="font-size:13px;margin:4px 0"><b>${esc(m.mentor)}</b> · ${esc(m.veredicto)}${m.nota_0_10!=null?" · "+esc(m.nota_0_10)+"/10":""}<br><span class="muted">${esc((m.por_que||[]).join(" · "))}</span>${m.cambios?.length?`<br><span class="muted">Cambiaría: ${esc(m.cambios.join(" · "))}</span>`:""}</div>`).join(""):""}
- ${p.historial?.length?`<h4 style="margin:14px 0 2px">Historial</h4>`+p.historial.map(h=>`<div class="muted" style="font-size:13px">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}
- </div></details>`}
+/* ---------- datos ---------- */
+const ORDEN=["cola","filtrado","espera_ml","proveedores","espera_costo","finanzas","juez","TEST","HOLD","KILL","descartado"];
+const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Buscando proveedor",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
+let P=[],POR={},ML={},COST={},MEI={items:[]},CFG={},filtro="todos",q="";
 
-function pintarTablero(){
- const L=P.filter(p=>(filtro==="todos"||p.estado===filtro)&&(!q||(p.nombre+" "+(p.descripcion||"")).toLowerCase().includes(q)));
- document.getElementById("prods").innerHTML=L.length?L.map(prodHTML).join(""):'<p class="empty">No hay productos en este filtro.</p>';
- document.getElementById("ntab").textContent=`${L.length} de ${P.length} productos`;
- document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("on",b.dataset.f===filtro));
-}
+function costosDe(pid){return (COST[pid]||[]).slice().sort((a,b)=>a.c-b.c)}
+// precio al que de verdad se vende: mediana de las publicaciones con ventas; si no hay, el de la lista Meiggs (con ventas); si no, la mediana general
+function precioML(p){const m=ML[p.id]||{};const mi=(MEI.items||[]).find(x=>x.id===p.id);
+ return num(m.precio_mediana_con_ventas_clp)||num(mi?.precio_ml_clp)||num(m.precio_mediana_clp)||(num(p.techo_costo_clp)?Math.round(num(p.techo_costo_clp)/.4):null)||num(p.precio?.precio_sugerido_clp)}
+function techoDe(p){const pr=precioML(p);return pr?Math.round(pr*.4):num(p.techo_costo_clp)}
+function pasos(p){const c=costosDe(p.id)[0],te=techoDe(p);
+ return [["Costo que sirve",!!(c&&te&&c.c<=te)],["Muestra",!!(p.muestra&&Object.keys(p.muestra).length)],["Publicado",!!(p.publicacion?.url||p.estado==="publicado")],["Primera venta",!!(p.ventas>0)]]}
 
+function candCard(pid){const p=POR[pid];if(!p)return"";
+ const pr=precioML(p),te=techoDe(p),mc=costosDe(pid)[0],st=pasos(p);const iNow=st.findIndex(s=>!s[1]);
+ const v=mc&&te?(mc.c<=te?["ok",`✅ Sirve: hay costo real bajo el máximo (${mc.f})`]:["bad",`❌ El costo más barato (${clp(mc.c)}, ${mc.f}) pasa el máximo`]):["wait","⏳ Falta el costo real de un proveedor"];
+ const dc=p.analisis?.demanda?.demanda_constante||p.demanda_constante||(MEI.items||[]).find(x=>x.id===pid)?.demanda_constante;
+ const sec=CFG.foco?.sec?.[pid];const cann=(p.mentores||[]).find(m=>m.mentor==="cannobbio");
+ return `<div class="card cand" onclick="detalle('${esc(pid)}')">
+  <div class="top"><div><span class="id">${esc(pid)}</span><h3>${esc(p.nombre)}</h3></div>${CFG.foco?.elegido===pid?'<span class="chip ok">ELEGIDO</span>':""}</div>
+  <div class="steps" title="${st.map(s=>s[0]+(s[1]?" ✓":"")).join(" → ")}">${st.map((s,i)=>`<span class="${s[1]?"ok":i===iNow?"now":""}"></span>`).join("")}</div>
+  <div class="small muted" style="margin-top:-4px">Paso actual: <b style="color:var(--ink)">${iNow<0?"¡Vendiendo!":st[iNow][0]}</b></div>
+  <div class="nums"><div><b>${clp(pr)}</b><small>Precio en ML</small></div><div><b>${clp(te)}</b><small>${T("Costo máximo")}</small></div><div><b style="color:${mc?(mc.c<=te?"var(--green)":"var(--red)"):"var(--muted)"}">${mc?clp(mc.c):"falta"}</b><small>Mejor ${T("Costo real","costo")}</small></div></div>
+  <div class="verdict ${v[0]}">${v[1]}</div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap">${dc==="si"?`<span class="chip ok">${T("Demanda constante","Todo el año")}</span>`:dc?`<span class="chip warn">Demanda: ${esc(dc)}</span>`:""}${sec?`<span class="chip warn">${T("SEC","Revisar SEC")}</span>`:""}${cann?`<span class="chip info">Cannobbio: ${esc(cann.veredicto)}</span>`:""}</div>
+ </div>`}
+
+function detalle(pid){const p=POR[pid];if(!p)return;const pr=precioML(p),te=techoDe(p),cs=costosDe(pid),m=ML[pid],mi=(MEI.items||[]).find(x=>x.id===pid);
+ const st=pasos(p);
+ let h=`<p style="margin:0 0 10px">${esc(p.descripcion||p.resumen||"")}</p>
+ <div class="nums" style="margin-bottom:10px"><div><b>${clp(pr)}</b><small>Precio en ML</small></div><div><b>${clp(te)}</b><small>Costo máximo</small></div><div><b>${cs[0]?clp(cs[0].c):"falta"}</b><small>Mejor costo</small></div></div>
+ <button class="talkbtn" style="width:100%" onclick="abrirCalc(${pr||0},${cs[0]?.c||te||0})">🧮 Calcular ganancia con estos números</button>
+ <h4>En qué paso va</h4>${st.map(s=>`<div>${s[1]?"✅":"⬜"} ${esc(s[0])}</div>`).join("")}
+ ${CFG.foco?.sec?.[pid]?`<h4>⚠️ Ojo con la SEC</h4><p class="small" style="margin:0">${esc(CFG.foco.sec[pid])}</p>`:""}
+ <h4>Costos encontrados (${cs.length})</h4>${cs.length?`<div class="tscroll"><table><tr><th>Dónde</th><th>Costo</th><th>Detalle</th></tr>${cs.map(c=>`<tr><td>${esc(c.f)}</td><td><b>${clp(c.c)}</b></td><td>${esc(c.d||"")}${c.u?"<br>"+link(c.u):""}</td></tr>`).join("")}</table></div>`:'<p class="empty small" style="margin:0">Todavía ningún costo real. Lo buscan el Comprador (Dropi, AliExpress, mayoristas) y tú en Meiggs.</p>'}
+ ${mi?`<p class="small" style="margin:8px 0 0">🛒 En Meiggs buscar: <b>${esc(mi.buscar)}</b> · máximo ${clp(mi.precio_maximo_clp)}</p>`:""}
+ ${m?`<h4>MercadoLibre hoy</h4><p class="small" style="margin:0 0 4px">${esc(m.lectura||"")}</p><p class="small muted" style="margin:0">${esc(m.resultados||"")} · más vendido ${esc(m.max_vendidos||"—")} · leído el ${esc(m.fecha||"")} · ${m.url?link(m.url):""}</p>`:""}
+ ${(p.mentores||[]).length?`<h4>Qué dicen los mentores</h4>`+p.mentores.map(x=>`<div class="small" style="margin:0 0 8px"><b>${esc(x.mentor)}</b> · ${esc(x.veredicto)}${x.nota_0_10!=null?" · "+esc(x.nota_0_10)+"/10":""}<br><span class="muted">${esc((x.por_que||[]).join(" · ")||x.nota||"")}</span></div>`).join(""):""}
+ ${p.juez?`<h4>El Juez</h4>${kv(p.juez)}`:""}
+ <details style="margin-top:14px"><summary class="muted" style="cursor:pointer">Ver todo el expediente</summary>${prodBody(p)}</details>
+ <button class="opt" style="margin-top:14px" onclick="hablar('/director ¿Cómo va ${esc(pid)} ${esc(p.nombre)}?')">💬 Preguntarle al Director por este producto</button>`;
+ abrir(`<span class="id" style="color:#b9c6cc">${esc(pid)}</span> ${esc(p.nombre)}`,h)}
+
+function prodBody(p){const B=[["Legal",p.legal],["Demanda",p.analisis?.demanda],["Anuncios",p.analisis?.anuncios],["Marketplaces",p.analisis?.marketplaces],["Reseñas",p.analisis?.resenas],["Materiales",p.analisis?.materiales],["Ficha",p.ficha],["Proveedores",p.proveedores?.length?{lista:p.proveedores}:null],["Cotización",p.cotizacion],["Costo puesto",p.costo_puesto],["Margen",p.margen],["Precio",p.precio],["Juez",p.juez],["Abogado del diablo",p.abogado],["Muestra",p.muestra],["Publicación",p.publicacion]]
+  .filter(([,o])=>o&&Object.keys(o).length).map(([t,o])=>`<h4>${t}</h4>${kv(o)}`).join("");
+ return `${B}${p.historial?.length?`<h4>Historial</h4>`+p.historial.map(h=>`<div class="muted small">${esc(h.fecha)} · ${esc(h.etapa)} · ${esc(h.nota)}</div>`).join(""):""}`}
+
+/* ---------- Meiggs ---------- */
+function mGuardado(){try{return JSON.parse(localStorage.getItem("meiggs")||"{}")}catch(e){return{}}}
+function pintarMeiggs(){const g=mGuardado();const it=MEI.items||[];
+ document.getElementById("meiggs").innerHTML=it.length?it.map(x=>{const v=g[x.id]||{};const real=num(x.resultado?.costo_clp??x.resultado?.precio_clp??x.resultado);
+  return `<div class="mi"><div><span class="id">${esc(x.id)}</span> <b>${esc(POR[x.id]?.nombre||x.buscar)}</b>${(CFG.foco?.productos||[]).includes(x.id)?' <span class="chip info">candidato</span>':""}
+   <div class="small">${esc(x.buscar)}</div>
+   <div class="small muted">En ML se vende a ${clp(x.precio_ml_clp)} (${esc(x.vendidos_ml||"")}) · <b style="color:var(--ink)">pagar máximo ${clp(x.precio_maximo_clp)}</b>, ideal ${clp(x.precio_ideal_clp)}${x.nota?" · "+esc(x.nota):""}</div>
+   ${real?`<div class="res" style="color:var(--green)">Ya registrado: ${clp(real)}</div>`:`<div class="res" id="mr-${esc(x.id)}"></div>`}</div>
+   <div><input type="number" inputmode="numeric" placeholder="Precio por unidad" value="${esc(v.p||"")}" oninput="mSet('${esc(x.id)}','p',this.value)">
+   <label style="font-weight:400;display:flex;gap:6px;align-items:center;margin:6px 0 0"><input type="checkbox" ${v.f?"checked":""} onchange="mSet('${esc(x.id)}','f',this.checked)"> da factura</label></div></div>`}).join(""):'<p class="empty">La lista se está preparando.</p>';
+ it.forEach(x=>mRes(x.id))}
+function mSet(id,k,val){const g=mGuardado();g[id]=g[id]||{};g[id][k]=val;localStorage.setItem("meiggs",JSON.stringify(g));mRes(id)}
+function mRes(id){const el=document.getElementById("mr-"+id);if(!el)return;const x=(MEI.items||[]).find(i=>i.id===id);const v=mGuardado()[id]||{};const p=num(v.p);
+ if(!p){el.textContent="";return}
+ const r=cuenta(num(x.precio_ml_clp)||0,p,!!v.f);
+ el.style.color=p<=x.precio_maximo_clp&&r.ok?"var(--green)":p<=x.precio_maximo_clp?"#8a5a0f":"var(--red)";
+ el.textContent=p<=x.precio_maximo_clp?(r.ok?`✅ Sirve: ganarías ~${clp(r.g)} por unidad`:`🟡 Bajo el máximo, pero deja poco (${clp(r.g)}): pide precio por 10`):`❌ Caro: pasa el máximo por ${clp(p-x.precio_maximo_clp)}`}
+function copiarMeiggs(){const g=mGuardado();const L=(MEI.items||[]).filter(x=>num(g[x.id]?.p));
+ if(!L.length){toast("Todavía no anotaste ningún precio.");return}
+ const t="Resultados de Meiggs ("+new Date().toLocaleDateString("es-CL")+"):\n"+L.map(x=>`- ${x.id} ${POR[x.id]?.nombre||x.buscar}: $${num(g[x.id].p).toLocaleString("es-CL")} por unidad${g[x.id].f?", con factura":", sin factura"}`).join("\n");
+ copiar(t).then(()=>toast("Copiado. Pégalo en el chat con Claude y lo registro como costo real."))}
+
+/* ---------- tareas del dueño ---------- */
+const GUIAS={
+ "Cuenta de vendedor en MercadoLibre":{cuando:"esta semana",pasos:["Entra a mercadolibre.cl con tu cuenta (o crea una con tu correo).","Ve a <b>Mi perfil → Datos personales</b> y completa tu RUT y la validación de identidad (foto de tu carnet).","Asocia una cuenta para recibir la plata en Mercado Pago.","No publiques nada todavía: el Publicador te deja la publicación lista cuando tengamos la muestra."],nota:"Esto lo haces tú: los agentes no crean cuentas ni inician sesión."},
+ "Inicio de actividades en el SII (boletas)":{cuando:"antes de publicar",pasos:["Entra a sii.cl con tu RUT y Clave Tributaria.","Busca <b>Servicios online → RUT e inicio de actividades → Inicio de actividades</b>.","Como actividad, elige venta al por menor por internet (código 479100).","Al terminar, activa la boleta electrónica gratuita del SII."],nota:"Es obligatorio: por la Ley 21.713, MercadoLibre verifica que tengas inicio de actividades. Si tienes dudas, dile al Director \"ayúdame con el SII\"."},
+ "Cuenta bancaria aparte para el negocio":{cuando:"antes de la primera venta",pasos:["Abre una cuenta vista o CuentaRUT que uses <b>solo</b> para el negocio.","Asóciala a Mercado Pago para recibir las ventas.","Todo gasto y venta del negocio pasa por ahí: así sabes si ganas."],nota:"Error de Cannobbio al partir: mezclar la plata personal con la del negocio."}
+};
+const EXTRA=[
+ {k:"dropi",t:"Dejar el Mac encendido con Chrome y Dropi abiertos a las 19:00",cuando:"todos los días",pasos:["Antes de las 19:00, abre Chrome en el Mac.","Entra a app.dropi.cl e inicia tu sesión (la clave la pones tú).","Deja el Mac encendido y sin suspender: a las 19:00 el Comprador lee los costos."],nota:"Sin tu sesión de Dropi, el equipo no ve los precios mayoristas."},
+ {k:"meiggs",t:"Visitar Meiggs con la lista",cuando:"esta semana",pasos:["Abre la pestaña <a href='#meiggs'>🛒 Meiggs</a> en tu celular.","Busca cada producto, pregunta el precio por 1, 3 y 10 unidades y si dan factura.","Anota cada precio en la lista: te dice al tiro si sirve.","Al final toca <b>Copiar resultados</b> y pégalos en el chat."],nota:"No compres todavía: primero elegimos con todos los costos."}
+];
+function tareaHTML(k,t,g){const done=(JSON.parse(localStorage.getItem("tareas")||"{}"))[k];
+ return `<div class="task ${done?"hecho":""}"><input type="checkbox" ${done?"checked":""} onchange="marcar('${esc(k)}',this)" aria-label="Marcar ${esc(t)}">
+  <div style="flex:1"><span class="tt">${esc(t)}</span>${g?.cuando?`<span class="when">${esc(g.cuando)}</span>`:""}
+  ${g?`<details><summary>¿Cómo lo hago?</summary><ol>${g.pasos.map(s=>`<li>${s}</li>`).join("")}</ol>${g.nota?`<p class="small muted" style="margin:6px 0 0">${esc(g.nota)}</p>`:""}</details>`:""}</div></div>`}
+function marcar(k,el){const s=JSON.parse(localStorage.getItem("tareas")||"{}");s[k]=el.checked;localStorage.setItem("tareas",JSON.stringify(s));el.closest(".task").classList.toggle("hecho",el.checked);contarTareas()}
+function contarTareas(){const s=JSON.parse(localStorage.getItem("tareas")||"{}");const all=[...document.querySelectorAll(".task input")];const n=all.filter(i=>!i.checked).length;
+ document.getElementById("ntareas").textContent=n?n+" por hacer":"¡al día!";document.getElementById("ntareas").className="chip "+(n?"warn":"ok");badge("hoy",n+(+document.getElementById("ndec").dataset.n||0))}
+
+/* ---------- próximo turno ---------- */
+function proximos(){const ahora=new Date();const H=(CFG.turnos_utc||[15,23]);const ev=[];
+ for(let d=0;d<2;d++)for(const h of H){const x=new Date(Date.UTC(ahora.getUTCFullYear(),ahora.getUTCMonth(),ahora.getUTCDate()+d,h));if(x>ahora)ev.push([x,"Turno del equipo en la nube"])}
+ for(let d=0;d<2;d++){const s=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}));s.setDate(s.getDate()+d);s.setHours(19,0,0,0);const off=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}))-ahora;const x=new Date(s-off);if(x>ahora)ev.push([x,"Comprador y MercadoLibre en tu Mac"])}
+ return ev.sort((a,b)=>a[0]-b[0])}
+function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m} min`:`en ${Math.floor(m/60)} h ${m%60} min`}
+
+/* ---------- carga ---------- */
 (async()=>{
- const [tab,reg,prov,caja,pend,camb,ent]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","entradas_dueno.json"].map(get));
- ML=(await get("ml_chrome.json"))?.productos||{};
+ const [tab,reg,prov,caja,pend,camb,cfg,dir,ml,dropi,ali,may,mei,eq,ment]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","config.json","director.json","ml_chrome.json","dropi_chrome.json","ali_chrome.json","mayoristas_chrome.json","lista_meiggs.json","equipo.json","mentores.json"].map(get));
+ CFG=cfg||{};ML=ml?.productos||{};MEI=mei||{items:[]};
  P=(tab?.productos||[]).slice().sort((a,b)=>ORDEN.indexOf(a.estado)-ORDEN.indexOf(b.estado)||String(b.id).localeCompare(String(a.id)));
- const T=reg?.turnos||[];
- document.getElementById("upd").innerHTML=`Tablero actualizado: <b>${fecha(tab?.actualizado)}</b><br>Turnos registrados: ${T.length}`;
- // embudo
- const c={};ORDEN.forEach(e=>c[e]=0);P.forEach(p=>c[p.estado]=(c[p.estado]||0)+1);const mx=Math.max(1,...Object.values(c));
- document.getElementById("funnel").innerHTML=ORDEN.map(e=>`<div class="frow ${e}"><span>${NOMBRE[e]}</span><div><div class="bar" style="width:${c[e]/mx*100}%"></div></div><b>${c[e]}</b></div>`).join("");
- const u=T[0];document.getElementById("ultimo").innerHTML=u?`<p class="muted" style="margin:0">Último turno · ${fecha(u.inicio)}</p><p style="margin:6px 0">${esc(u.resumen)}</p>${u.fallas?.length?`<p class="muted" style="margin:0;font-size:13px">Fallas: ${u.fallas.map(esc).join(" · ")}</p>`:""}`:'<p class="muted" style="margin:0">Último turno</p><p class="empty">Todavía no corre ningún turno. Los 24 productos de la primera búsqueda (27-nov) ya están cargados.</p>';
+ P.forEach(p=>POR[p.id]=p);
+ const add=(id,c,f,d,u)=>{c=num(c);if(id&&c)(COST[id]=COST[id]||[]).push({c,f,d,u})};
+ const ok=x=>/^(alto|medio)/i.test(String(x.parecido||""));
+ (dropi?.lecturas||[]).filter(ok).forEach(l=>add(l.producto,l.precio_proveedor_clp,"Dropi",(l.nombre||"")+(l.stock?` · stock ${l.stock}`:""),l.url));
+ (ali?.cotizaciones||[]).filter(ok).forEach(a=>add(a.producto,a.costo_puesto_min_clp,"AliExpress",a.titulo,a.url));
+ (may?.lecturas||[]).filter(ok).forEach(m=>add(m.producto,m.precio_proveedor_clp,"Mayorista",(m.empresa||m.proveedor||"")+" "+(m.nombre||m.modelo||""),m.url));
+ (MEI.items||[]).forEach(x=>{const r=x.resultado;if(r)add(x.id,r.costo_clp??r.precio_clp??r,"Meiggs",r.tienda||r.nota||"",null)});
+ const TU=reg?.turnos||[],U=TU[0];const F=CFG.foco||{};const DR=dir||{};
+ const c={};ORDEN.forEach(e=>c[e]=0);P.forEach(p=>c[p.estado]=(c[p.estado]||0)+1);
+ document.getElementById("upd").textContent=`Actualizado ${fecha(tab?.actualizado)} · se refresca sola cada 5 min`;
 
+ /* HOY: frase */
+ const sem=(F.semanas||[]).find(s=>hoyISO()<=s.hasta)||(F.semanas||[]).slice(-1)[0]||{};
+ const conCosto=(F.productos||[]).filter(id=>costosDe(id)[0]).length;
+ const sirven=(F.productos||[]).filter(id=>{const m=costosDe(id)[0],t=POR[id]&&techoDe(POR[id]);return m&&t&&m.c<=t}).length;
+ const DP=DR.decisiones_pendientes||[];
+ let frase;
+ if(c.TEST)frase=`Hay ${c.TEST} producto(s) listos para probar: te toca decidir si pones plata.`;
+ else if(F.elegido)frase=`Ya elegimos el producto: ${POR[F.elegido]?.nombre||F.elegido}. Ahora toca la muestra y la publicación.`;
+ else if(F.activo)frase=`Estamos buscando el costo real de los ${(F.productos||[]).length} candidatos para elegir 1. Van ${conCosto} con costo real y ${sirven===0?"ninguno sirve todavía (están caros)":sirven===1?"1 sirve":sirven+" sirven"}.`;
+ else frase="El equipo está buscando y filtrando productos.";
+ const nx=proximos()[0];
+ document.getElementById("hero").innerHTML=`<p class="k">Dónde estamos</p><p class="frase">${esc(frase)}</p>
+  <div class="row">${F.activo?`<span class="pill">Semana <b>${esc(sem.n)}</b> de 4 · quedan <b>${Math.max(0,diasHasta(sem.hasta))}</b> días</span>`:""}
+  <span class="pill">Candidatos con costo real: <b>${conCosto}/${(F.productos||[]).length}</b></span>
+  <span class="pill">Plata gastada: <b>${clp(caja?.gastado_plan_clp||0)}</b> de ${clp(F.tope_plata_clp)}</span>
+  ${nx?`<span class="pill">Próximo trabajo del equipo: <b>${enCuanto(nx[0])}</b></span>`:""}</div>`;
 
- // director
- const DR=await get("director.json")||{};const inf=DR.informe||{};
- document.getElementById("dirsub").textContent=DR.actualizado?"informe del "+fecha(DR.actualizado):"";
- document.getElementById("informe").innerHTML=`<p class="muted" style="margin:0 0 4px;font-size:13px">Informe del último turno</p><h3>${esc(inf.titulo||"Sin informe todavía")}</h3><p style="margin:0;font-size:14px">${esc(inf.resumen||"")}</p>${inf.destacados?.length?`<p style="margin:10px 0 0;font-weight:600;font-size:14px">Lo destacado</p><ul>${inf.destacados.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${inf.riesgos?.length?`<p style="margin:10px 0 0;font-weight:600;font-size:14px">Lo que bloquea</p><ul>${inf.riesgos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}`;
- const DP=DR.decisiones_pendientes||[];document.getElementById("ndec").textContent=DP.length;
- document.getElementById("decs").innerHTML=DP.length?DP.map(d=>`<div class="card dec"><p class="muted" style="margin:0;font-size:12px">${esc(d.id)} · ${esc(d.tema||"")} · ${esc(d.fecha||"")}${(d.productos||[]).length?" · "+d.productos.map(esc).join(", "):""}</p><p style="margin:4px 0 0;font-weight:600">${esc(d.pregunta)}</p><div class="opts">${(d.opciones||[]).map(o=>`<button class="opt ${o===d.recomendacion?"rec":""}" data-id="${esc(d.id)}" data-o="${esc(o)}" onclick="responder(this)">${esc(o)}${o===d.recomendacion?" · recomendado":""}</button>`).join("")}</div>${d.por_que?`<p class="muted" style="margin:0;font-size:13px"><b>Por qué recomiendo:</b> ${esc(d.por_que)}</p>`:""}</div>`).join(""):'<p class="empty">No hay decisiones pendientes. El equipo puede seguir solo.</p>';
- const IN=(DR.indicaciones_dueno||[]).filter(x=>x.vigente!==false);
- document.getElementById("indic").innerHTML=IN.length?IN.map(x=>`<p style="margin:0 0 4px;font-size:14px">• ${esc(x.texto)} <span class="muted" style="font-size:12px">(${esc(x.fecha)})</span></p>`).join(""):'<p class="empty" style="margin:0;font-size:14px">Ninguna. Dile al Director qué priorizar (nicho, carril, límites) y el equipo lo aplica.</p>';
- const DT=DR.decisiones_tomadas||[];
- document.getElementById("tomadas").innerHTML=DT.length?DT.slice().reverse().slice(0,10).map(x=>`<p style="margin:0 0 6px;font-size:14px"><span class="id">${esc(x.id)}</span> ${esc(x.decision)}<br><span class="muted" style="font-size:12px">${esc(x.fecha)}${x.efecto?" · "+esc(x.efecto):""}</span></p>`).join(""):'<p class="empty" style="margin:0;font-size:14px">Todavía ninguna.</p>';
- // equipo
- const EQ=(await get("equipo.json"))?.agentes||[];
- const st={};EQ.forEach(a=>st[a.id]={veces:0,productos:0,fallas:0,ultima:null,notas:[]});
- T.slice().reverse().forEach(t=>{
-  const det=t.detalle_agentes||(t.agentes||[]).map(n=>({agente:n}));
-  const vistos=new Set();
-  det.forEach(d=>{const id=String(d.agente||"").toLowerCase().trim().replace(/\s+/g,"-");const s2=st[id];if(!s2)return;
-   if(!vistos.has(id)){s2.veces++;vistos.add(id)}s2.productos+=(d.productos||[]).length;s2.ultima=t.inicio;
-   if(d.resultado==="falla"){s2.fallas++}
-   if(d.nota)s2.notas.unshift({f:t.inicio,n:d.nota,r:d.resultado});});
-  if(st.director){st.director.veces++;st.director.ultima=t.inicio;if(t.resumen)st.director.notas.unshift({f:t.inicio,n:t.resumen})}
- });
- const U=T[0];const enUlt=new Set((U?.detalle_agentes||(U?.agentes||[]).map(n=>({agente:n}))).map(d=>String(d.agente||"").toLowerCase().trim().replace(/\s+/g,"-")));if(U)enUlt.add("director");
- const falloUlt=new Set((U?.detalle_agentes||[]).filter(d=>d.resultado==="falla").map(d=>String(d.agente).toLowerCase()));
- (U?.fallas||[]).forEach(f=>EQ.forEach(a=>{if(String(f).toLowerCase().includes(a.id))falloUlt.add(a.id)}));
- const estado=a=>!T.length?["","Sin turnos"]:falloUlt.has(a.id)?["err","Falló"]:enUlt.has(a.id)?["ok","Trabajó"]:["wait","En espera"];
- document.getElementById("eqsub").textContent=`${EQ.length} agentes · ${T.length?"último turno "+fecha(U.inicio):"aún sin turnos"}`;
- const ETAPAS=[["Buscar","cola",["cazador-de-productos"]],["TikTok","cola",["tiktok-radar-global","tiktok-analista-de-ola","tiktok-analista-de-creativos","tiktok-jefe-de-tendencias"]],["Legal","cola",["filtro-regulatorio","filtro-de-marcas"]],["Analizar","filtrado",["validador-de-demanda","espia-de-anuncios","analista-de-marketplaces","analista-de-resenas","analista-de-materiales","redactor-de-fichas"]],["Proveedores","proveedores",["buscador-de-proveedores","verificador-de-proveedores","cotizador-y-comparador","negociador"]],["Finanzas","finanzas",["calculadora-de-costo-puesto","analista-de-margen","fijador-de-precios"]],["Juez","juez",["curador-de-diseno","juez-go-no-go","abogado-del-diablo","coordinador-de-muestras"]],["Publicar","TEST",["publicador-mercadolibre"]],["Decisión","",[]]];
- const ico=id=>EQ.find(a=>a.id===id)?.icono||"";
- document.getElementById("flow").innerHTML=ETAPAS.map(([t,e,ids],i)=>{
-  const n=e?c[e]:null;const live=ids.some(id=>enUlt.has(id));
-  const body=e?`<div class="n">${n}</div><div class="muted" style="font-size:12px">${NOMBRE[e]}</div>`:`<div style="font-size:13px"><span class="chip TEST">TEST ${c.TEST}</span><br><span class="chip HOLD" style="margin-top:4px">HOLD ${c.HOLD}</span><br><span class="chip KILL" style="margin-top:4px">KILL ${c.KILL+c.descartado}</span></div>`;
-  return (i?'<div class="arrow">→</div>':'')+`<div class="stage ${live?"live":""}"><h4>${t}</h4>${body}<div class="ic" title="${ids.map(id=>EQ.find(a=>a.id===id)?.nombre).join(", ")}">${ids.map(ico).join("")}</div></div>`}).join("");
+ /* HOY: semanas */
+ document.getElementById("weeks").innerHTML=(F.semanas||[]).map(s=>{const now=s===sem,done=hoyISO()>s.hasta;
+  return `<div class="week ${now?"now":done?"done":""}"><div class="n">${done?"✓ ":now?"▶ ":""}Semana ${esc(s.n)}${now?" · ahora":""}</div><p>${esc(s.meta)}</p><div class="small muted">Hasta ${dia(s.hasta)} · <span class="money">${s.plata_clp?clp(s.plata_clp):"sin gastar"}</span></div></div>`}).join("")||'<p class="empty">No hay un plan activo.</p>';
+ const gast=caja?.gastado_plan_clp||0,tope=F.tope_plata_clp||0;
+ document.getElementById("plata").innerHTML=`<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px"><b>Plata del plan</b><span>${clp(gast)} gastados de ${clp(tope)} · capital total ${clp(caja?.capital_disponible_clp)}</span></div><div class="meter"><div style="width:${tope?Math.min(100,gast/tope*100):0}%"></div></div><p class="small muted" style="margin:0">El tope protege tu capital: nada se gasta sin que tú lo apruebes.</p>`;
+
+ /* HOY: tareas */
+ const tareas=[...EXTRA.map(e=>tareaHTML(e.k,e.t,e)),...(F.pendientes_dueno||[]).map(x=>tareaHTML(x,x,GUIAS[x]))];
+ document.getElementById("tareas").innerHTML=tareas.join("");
+
+ /* HOY: decisiones */
+ document.getElementById("ndec").textContent=DP.length?DP.length+" pendiente(s)":"ninguna";document.getElementById("ndec").dataset.n=DP.length;
+ document.getElementById("ndec").className="chip "+(DP.length?"warn":"ok");
+ document.getElementById("decs").innerHTML=DP.length?DP.map(d=>`<div class="card dec" style="margin-bottom:10px"><p class="muted small" style="margin:0">${esc(d.tema||"")}${(d.productos||[]).length?" · "+d.productos.map(esc).join(", "):""} · ${esc(d.fecha||"")}</p><p style="margin:4px 0 0;font-weight:700;font-size:17px">${esc(d.pregunta)}</p><div class="opts">${(d.opciones||[]).map(o=>`<button class="opt ${o===d.recomendacion?"rec":""}" onclick="hablar(this.dataset.t)" data-t="${esc(`/director Decido ${d.id}: ${o}`)}">${esc(o)}${o===d.recomendacion?" ★ recomendado":""}</button>`).join("")}</div>${d.por_que?`<p class="small muted" style="margin:0"><b>Por qué lo recomiendo:</b> ${esc(d.por_que)}</p>`:""}</div>`).join(""):'<div class="card"><p class="empty" style="margin:0">No hay decisiones de plata pendientes. El equipo sigue solo.</p></div>';
+ contarTareas();
+
+ /* HOY: informe */
+ const inf=DR.informe||{};
+ document.getElementById("informe").innerHTML=`<p class="muted small" style="margin:0">${U?"Turno del "+fecha(U.inicio):""}</p><h3 style="margin:4px 0 6px;font-size:17px">${esc(inf.titulo||"Sin informe todavía")}</h3><p style="margin:0">${esc(inf.resumen||"")}</p>
+  ${inf.destacados?.length?`<details style="margin-top:8px"><summary style="cursor:pointer;color:var(--teal)">Lo destacado (${inf.destacados.length})</summary><ul style="margin:6px 0 0;padding-left:20px">${inf.destacados.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}
+  ${inf.riesgos?.length?`<details style="margin-top:6px"><summary style="cursor:pointer;color:var(--teal)">Lo que nos frena (${inf.riesgos.length})</summary><ul style="margin:6px 0 0;padding-left:20px">${inf.riesgos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}`;
+
+ /* CANDIDATOS */
+ document.getElementById("cands").innerHTML=(F.productos||[]).map(candCard).join("")||'<p class="empty">No hay candidatos en el plan.</p>';
+ badge("candidatos",c.TEST||0);
+
+ /* MEIGGS */
+ pintarMeiggs();
+
+ /* EQUIPO */
+ const EQ=eq?.agentes||[];
+ document.getElementById("eqlead").innerHTML=`${EQ.length} agentes trabajan en turnos. Tú no tienes que coordinarlos: el ${T("Director")} lo hace. Esta pestaña es para mirar, no para hacer.`;
+ const ev=proximos().slice(0,3);
+ document.getElementById("horario").innerHTML=`<b>Próximos trabajos</b>${ev.map(([d,t])=>`<div style="display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line);margin-top:6px"><span>${esc(t)}</span><span class="muted">${d.toLocaleString("es-CL",{timeZone:TZ,weekday:"short",hour:"2-digit",minute:"2-digit"})} · ${enCuanto(d)}</span></div>`).join("")}
+  ${U?`<p class="small muted" style="margin:8px 0 0">Último turno: ${fecha(U.inicio)} — ${esc(U.resumen||"")}</p>`:""}`;
+ const enUlt=new Set((U?.detalle_agentes||(U?.agentes||[]).map(n=>({agente:n}))).map(d=>String(d.agente||"").toLowerCase().trim().replace(/\s+/g,"-")));if(U)enUlt.add("director");
+ const ETAPAS=[["Buscar","cola",["cazador-de-productos","tiktok-jefe-de-tendencias"]],["Legal","filtrado",["filtro-regulatorio","filtro-de-marcas"]],["Analizar","espera_ml",["validador-de-demanda","analista-de-marketplaces"]],["Proveedor","proveedores",["buscador-de-proveedores","verificador-de-proveedores"]],["Costo","espera_costo",["cotizador-y-comparador"]],["Finanzas","finanzas",["analista-de-margen","fijador-de-precios"]],["Juez","juez",["juez-go-no-go","abogado-del-diablo"]],["Publicar","TEST",["publicador-mercadolibre"]]];
+ document.getElementById("flow").innerHTML=ETAPAS.map(([t,e,ids],i)=>(i?'<div class="arrow">→</div>':'')+`<div class="stage ${ids.some(id=>enUlt.has(id))?"live":""}"><h5>${t}</h5><div class="n">${c[e]||0}</div><div class="small muted">${NOMBRE[e]}</div><div>${ids.map(id=>EQ.find(a=>a.id===id)?.icono||"").join(" ")}</div></div>`).join("")+`<div class="arrow">→</div><div class="stage"><h5>Decisión</h5><div class="small">${T("TEST")} ${c.TEST}<br>${T("HOLD")} ${c.HOLD}<br>${T("KILL")} ${c.KILL+c.descartado}</div></div>`;
  const areas=[...new Set(EQ.map(a=>a.area))];
- document.getElementById("agentes").innerHTML=areas.map(ar=>`<div class="area">${esc(ar)}</div><div class="grid">`+EQ.filter(a=>a.area===ar).map(a=>{const s2=st[a.id],[cl,tx]=estado(a);
-  return `<div class="agent" onclick="this.classList.toggle('open')"><span class="st ${cl}">${tx}</span><div class="top"><div class="emo">${a.icono}</div><div><h3>${esc(a.nombre)}</h3><div class="when">${esc(a.cuando)} · ${esc(a.modelo)}</div></div></div>
-  <p>${esc(a.que_hace)}</p>
-  <div class="stats"><span><b>${s2.veces}</b>turnos</span><span><b>${s2.productos}</b>productos</span><span><b>${s2.fallas}</b>fallas</span><span><b style="font-size:13px;padding-top:3px">${s2.ultima?fecha(s2.ultima):"—"}</b>última vez</span></div>
-  <div class="more"><p style="margin:0"><b>Entrega:</b> ${esc(a.entrega)}</p>${s2.notas.length?`<p style="margin:8px 0 2px"><b>Últimos trabajos</b></p>`+s2.notas.slice(0,5).map(x=>`<div class="muted" style="font-size:12px;margin:2px 0">${fecha(x.f)} · ${x.r==="falla"?"⚠️ ":""}${esc(x.n)}</div>`).join(""):'<p class="empty" style="margin:8px 0 0">Todavía no tiene trabajos registrados.</p>'}</div></div>`}).join("")+`</div>`).join("");
- // mentores
- const MT=(await get("mentores.json"))?.mentores||[];
- const REPO="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/mentores/";
- document.getElementById("mesub").textContent=MT.length?MT.length+" mentores":"";
- document.getElementById("mentbox").innerHTML=MT.length?MT.map(m=>`<div class="card"><div style="display:flex;gap:10px;align-items:center"><div style="font-size:26px">${esc(m.icono||"🎓")}</div><div><h3 style="margin:0;font-size:16px">${esc(m.nombre)} <span class="chip">${esc(m.credibilidad)}</span></h3><div class="muted" style="font-size:12px">${esc(m.pais||"")} · ${esc(m.especialidad||"")}</div></div></div><p style="font-size:14px;margin:8px 0">${esc(m.una_frase||"")}</p><p class="muted" style="font-size:12px;margin:0 0 8px">Mejor para: ${(m.mejor_para||[]).map(esc).join(", ")}</p><div class="opts" style="margin:0"><button class="opt rec" onclick="hablar('/mentor ${esc(m.slug)} ')">Hablar con este mentor</button><a class="opt" href="${REPO+esc(m.slug)}.md" target="_blank" rel="noopener">Ver lo que sabe</a></div></div>`).join(""):'<p class="empty">Los mentores se están preparando.</p>';
- const OP=P.filter(p=>p.mentores?.length).slice(0,6);
- document.getElementById("mentops").innerHTML=OP.length?OP.map(p=>`<p style="margin:0 0 6px;font-size:14px"><span class="id">${esc(p.id)}</span> <b>${esc(p.nombre)}</b>: ${p.mentores.map(m=>esc(m.mentor)+" "+(m.veredicto==="lo probaría"?"👍":m.veredicto==="no lo probaría"?"👎":m.veredicto==="no es mi área"?"·":"✋")).join(" · ")}</p>`).join("")+'<p class="muted" style="font-size:12px;margin:6px 0 0">👍 lo probaría · ✋ con cambios · 👎 no lo probaría. Abre el producto en el Tablero para ver sus razones. Para reunir al consejo sobre un producto: <code>/mentor consejo P-NNN</code>.</p>':'<p class="empty" style="margin:0;font-size:14px">Todavía no opinan sobre ningún producto. Lo hacen en el turno del Juez (20:00) o cuando escribes <code>/mentor consejo P-NNN</code>.</p>';
- // TEST/HOLD
- const th=P.filter(p=>p.estado==="TEST"||p.estado==="HOLD");
- document.getElementById("tests").innerHTML=th.length?th.map(p=>`<div class="card ${p.estado==="TEST"?"test-card":""}"><span class="chip ${p.estado}">${p.estado}</span> <span class="id">${esc(p.id)}</span><h3 style="margin:6px 0 4px;font-size:16px">${esc(p.nombre)}</h3><p style="margin:0 0 6px;font-size:14px">${esc(p.resumen||p.juez?.razones||"")}</p>${(p.falta||p.juez?.falta)?`<p class="muted" style="margin:0;font-size:13px"><b>Falta:</b> ${esc(p.falta||p.juez?.falta)}</p>`:""}${(p.revisar_en||p.juez?.revisar_en)?`<p class="muted" style="margin:4px 0 0;font-size:13px"><b>Revisar:</b> ${esc(p.revisar_en||p.juez?.revisar_en)}</p>`:""}</div>`).join(""):'<p class="empty">Todavía no hay productos en TEST ni en HOLD.</p>';
- // pendientes
- const pd=pend||{};const box=(t,arr,f,vacio)=>`<div class="card"><h3 style="margin:0 0 8px;font-size:15px">${t} <span class="chip">${arr?.length||0}</span></h3>${arr?.length?arr.map(f).join('<hr style="border:0;border-top:1px solid var(--line)">'):`<p class="empty" style="margin:0">${vacio}</p>`}</div>`;
- document.getElementById("pend").innerHTML=
-  box("Mensajes para proveedores",pd.mensajes_proveedores,m=>`<p style="margin:0"><span class="id">${esc(m.id)}</span> <b>${esc(m.proveedor)}</b> · ${esc(m.idioma||"")} · objetivo ${esc(m.precio_objetivo||"")}</p><pre>${esc(m.mensaje)}</pre><button class="copy" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='Copiado'">Copiar</button>`,"Sin mensajes por enviar.")+
-  box("Órdenes de muestra",pd.ordenes_muestra,o=>`<p style="margin:0"><span class="id">${esc(o.id)}</span> ${fmt(o.orden||o)}</p>${o.checklist?`<p class="muted" style="margin:4px 0 0;font-size:13px">Revisar: ${o.checklist.map(esc).join(" · ")}</p>`:""}`,"Sin muestras sugeridas.")+
-  box("Revisar precios en Dropi",pd.revisar_en_dropi,d=>`<p style="margin:0">${esc(typeof d==="string"?d:(d.id+" · "+(d.producto||d.nombre||"")))}</p>`,"Nada por revisar en Dropi.")+
-  box("Planes de prueba (sin gastar aún)",pd.planes_de_prueba,x=>`<p style="margin:0"><span class="id">${esc(x.id)}</span> ${fmt(x.plan||x.plan_de_prueba||x)}</p>`,"Sin planes: aparecen cuando un producto llega a TEST.");
- // filtros
- document.getElementById("filters").innerHTML=`<input type="search" placeholder="Buscar producto…" oninput="q=this.value.toLowerCase();pintarTablero()"> `+["todos",...ORDEN].map(e=>`<button data-f="${e}" onclick="filtro='${e}';pintarTablero()">${e==="todos"?"Todos":NOMBRE[e]} (${e==="todos"?P.length:c[e]})</button>`).join("");
+ document.getElementById("agentes").innerHTML=areas.map(ar=>`<details class="acc"><summary>${esc(ar)} <span class="muted small">${EQ.filter(a=>a.area===ar).length} agentes</span></summary><div class="in grid">`+EQ.filter(a=>a.area===ar).map(a=>`<div class="agent" onclick="this.classList.toggle('open')"><div class="hd"><div class="emo">${a.icono}</div><div><h5>${esc(a.nombre)} ${enUlt.has(a.id)?'<span class="chip ok">trabajó hoy</span>':""}</h5><div class="small muted">${esc(a.cuando)}</div></div></div><p class="small" style="margin:8px 0 0">${esc(a.que_hace)}</p><div class="more"><b>Entrega:</b> ${esc(a.entrega)}</div></div>`).join("")+`</div></details>`).join("");
+
+ /* APRENDER */
+ pintarGlosario();
+ const MT=ment?.mentores||[];const REPO="https://github.com/joalvarezaratto-bit/dropshipping-agentes/blob/main/mentores/";
+ document.getElementById("nment").textContent=MT.length;
+ document.getElementById("mentbox").innerHTML=MT.map(m=>`<div class="card"><div style="display:flex;gap:10px;align-items:center"><div style="font-size:26px">${esc(m.icono||"🎓")}</div><div><b>${esc(m.nombre)}</b> <span class="chip">${esc(m.credibilidad)}</span><div class="small muted">${esc(m.pais||"")} · ${esc(m.especialidad||"")}</div></div></div><p class="small" style="margin:8px 0">${esc(m.una_frase||"")}</p><div class="opts" style="margin:0"><button class="opt rec" onclick="hablar('/mentor ${esc(m.slug)} ')">Hablar con él</button><a class="opt" href="${REPO+esc(m.slug)}.md" target="_blank" rel="noopener">Lo que sabe</a></div></div>`).join("");
+
+ /* TODO */
+ document.getElementById("filters").innerHTML=["todos",...ORDEN].filter(e=>e==="todos"||c[e]).map(e=>`<button data-f="${e}" onclick="filtro='${e}';pintarTablero()">${e==="todos"?"Todos":NOMBRE[e]} (${e==="todos"?P.length:c[e]})</button>`).join("");
  pintarTablero();
- // registro
- document.getElementById("turnos").innerHTML=T.length?`<tr><th>Inicio</th><th>Resumen</th><th>Agentes</th><th>Fallas</th><th>Búsq.</th></tr>`+T.slice(0,30).map(t=>`<tr><td style="white-space:nowrap">${fecha(t.inicio)}</td><td>${esc(t.resumen)}${t.acciones?.length?`<div class="muted" style="font-size:12px">${t.acciones.map(esc).join(" · ")}</div>`:""}</td><td>${(t.agentes||[]).length}</td><td>${(t.fallas||[]).map(esc).join("<br>")||"—"}</td><td>${t.busquedas_aprox??"—"}</td></tr>`).join(""):'<tr><td class="empty">Todavía no hay turnos.</td></tr>';
- // proveedores
+ document.getElementById("turnos").innerHTML=TU.length?`<tr><th>Cuándo</th><th>Qué pasó</th><th>Fallas</th></tr>`+TU.slice(0,30).map(t=>`<tr><td style="white-space:nowrap">${fecha(t.inicio)}</td><td>${esc(t.resumen)}</td><td>${(t.fallas||[]).map(esc).join("<br>")||"—"}</td></tr>`).join(""):'<tr><td class="empty">Todavía no hay turnos.</td></tr>';
  const PV=prov?.proveedores||[];
- document.getElementById("provs").innerHTML=PV.length?`<tr><th>Proveedor</th><th>Tipo</th><th>Veredicto</th><th>Productos</th><th>Notas</th></tr>`+PV.map(v=>`<tr><td>${v.url?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.nombre)}</a>`:esc(v.nombre)}</td><td>${esc(v.tipo)}</td><td>${esc(v.veredicto||"sin verificar")}</td><td>${esc((v.productos||[]).join(", "))}</td><td>${esc(v.motivo||v.notas||"")}</td></tr>`).join(""):'<tr><td class="empty">Todavía no hay proveedores. Aparecen cuando un producto pasa a la etapa Proveedores.</td></tr>';
- // caja
+ document.getElementById("provs").innerHTML=PV.length?`<tr><th>Proveedor</th><th>Tipo</th><th>Veredicto</th><th>Productos</th></tr>`+PV.map(v=>`<tr><td>${v.url?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.nombre)}</a>`:esc(v.nombre)}</td><td>${esc(v.tipo)}</td><td>${esc(v.veredicto||"sin verificar")}</td><td>${esc((v.productos||[]).join(", "))}</td></tr>`).join(""):'<tr><td class="empty">Sin proveedores todavía.</td></tr>';
  const ci=caja?.ultimo_informe;
- document.getElementById("cajabox").innerHTML=`<div class="card"><p class="muted" style="margin:0">Capital disponible</p><p class="big" style="margin:2px 0">${clp(caja?.capital_disponible_clp)}</p><p class="muted" style="margin:0;font-size:13px">Actualizado ${esc(caja?.actualizado||"—")}</p></div>`+
-  `<div class="card"><p class="muted" style="margin:0 0 6px">Último informe del Tesorero</p>${ci?kv(ci):'<p class="empty" style="margin:0">Sin informe todavía (se hace los domingos o cuando hay un TEST).</p>'}</div>`;
- // cambios
+ document.getElementById("cajabox").innerHTML=`<div class="card"><p class="muted small" style="margin:0">Capital disponible</p><div class="big">${clp(caja?.capital_disponible_clp)}</div><p class="muted small" style="margin:0">Actualizado ${esc(caja?.actualizado||"—")}</p></div><div class="card"><p class="muted small" style="margin:0 0 6px">Último informe del Tesorero</p>${ci?kv(ci):'<p class="empty" style="margin:0">Sin informe.</p>'}</div>`;
  const CS=camb?.cambios||[];
- document.getElementById("cambiosbox").innerHTML=CS.length?CS.map(x=>`<div class="card dec" style="margin-bottom:10px"><p class="muted" style="margin:0;font-size:12px">${esc(x.id||"")} · ${esc(x.fecha)} · agente <b>${esc(x.agente)}</b>${x.origen?" · "+esc(x.origen):""}${x.impacto?" · impacto "+esc(x.impacto):""} · <b>${esc(x.estado||"pendiente")}</b></p><p style="margin:4px 0;font-weight:600">${esc(x.titulo||x.cambio)}</p><p style="margin:0;font-size:14px">${esc(x.por_que||"")}</p>${x.respaldo?.length?`<p class="muted" style="margin:4px 0 0;font-size:12px">Lo respaldan: ${x.respaldo.map(esc).join(" · ")}</p>`:""}<details style="margin-top:6px"><summary class="muted" style="font-size:13px;cursor:pointer">Ver el cambio exacto</summary><pre>${esc(x.cambio)}</pre></details>${(x.estado||"pendiente")==="pendiente"&&x.id?`<div class="opts"><button class="opt rec" onclick="hablar('/director Apruebo el cambio ${esc(x.id)}')">Aprobar</button><button class="opt" onclick="hablar('/director Rechazo el cambio ${esc(x.id)}')">Rechazar</button></div>`:""}</div>`).join(""):'<p class="empty">Sin mejoras sugeridas todavía (el Escritor de SOPs revisa los domingos).</p>';
+ document.getElementById("cambiosbox").innerHTML=CS.length?CS.slice().reverse().map(x=>`<div class="card" style="margin-bottom:8px"><p class="muted small" style="margin:0">${esc(x.id||"")} · ${esc(x.fecha)} · ${esc(x.agente)} · <b>${esc(x.estado||"pendiente")}</b></p><p style="margin:4px 0;font-weight:600">${esc(x.titulo||x.cambio)}</p><p class="small" style="margin:0">${esc(x.por_que||"")}</p>${(x.estado||"pendiente")==="pendiente"&&x.id?`<div class="opts"><button class="opt rec" onclick="hablar('/director Apruebo el cambio ${esc(x.id)}')">Aprobar</button><button class="opt" onclick="hablar('/director Rechazo el cambio ${esc(x.id)}')">Rechazar</button></div>`:""}</div>`).join(""):'<p class="empty">Sin mejoras.</p>';
+ const nPend=CS.filter(x=>(x.estado||"pendiente")==="pendiente").length;if(nPend)badge("todo",nPend);
+ const pd=pend||{};
+ document.getElementById("pend").innerHTML=(pd.mensajes_proveedores||[]).filter(m=>!/cancel/i.test(m.estado||"")).map(m=>`<div class="card" style="margin-bottom:8px"><span class="id">${esc(m.id)}</span> <b>${esc(m.proveedor)}</b><pre>${esc(m.mensaje)}</pre><button class="opt" onclick="copiar(this.previousElementSibling.textContent).then(()=>this.textContent='Copiado')">Copiar</button></div>`).join("")||'<p class="empty">Sin borradores activos.</p>';
+ const IN=(DR.indicaciones_dueno||[]).filter(x=>x.vigente!==false);
+ document.getElementById("indic").innerHTML=IN.map(x=>`<p class="small" style="margin:0 0 6px">• ${esc(x.texto)} <span class="muted">(${esc(x.fecha)})</span></p>`).join("")||'<p class="empty">Ninguna.</p>';
+ document.getElementById("tomadas").innerHTML=(DR.decisiones_tomadas||[]).slice().reverse().slice(0,12).map(x=>`<p class="small" style="margin:0 0 6px"><span class="id">${esc(x.id)}</span> ${esc(x.decision)} <span class="muted">(${esc(x.fecha)})</span></p>`).join("")||'<p class="empty">Ninguna.</p>';
 })();
+function pintarTablero(){const L=P.filter(p=>(filtro==="todos"||p.estado===filtro)&&(!q||(p.id+" "+p.nombre+" "+(p.descripcion||"")).toLowerCase().includes(q)));
+ document.getElementById("prods").innerHTML=L.length?L.slice(0,150).map(p=>`<div class="prow" onclick="detalleSimple('${esc(p.id)}')"><span class="id">${esc(p.id)}</span><span><b>${esc(p.nombre)}</b></span><span class="chip ${p.estado==="TEST"?"ok":p.estado==="HOLD"?"warn":/KILL|descartado/.test(p.estado)?"":"info"}">${esc(NOMBRE[p.estado]||p.estado)}</span></div>`).join("")+(L.length>150?`<p class="muted small">Mostrando 150 de ${L.length}. Usa el buscador.</p>`:""):'<p class="empty">No hay productos en este filtro.</p>';
+ document.getElementById("ntab").textContent=`(${L.length} de ${P.length})`;
+ document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("on",b.dataset.f===filtro))}
+function detalleSimple(id){if((CFG.foco?.productos||[]).includes(id))return detalle(id);const p=POR[id];
+ abrir(`<span class="id" style="color:#b9c6cc">${esc(id)}</span> ${esc(p.nombre)}`,`<span class="chip">${esc(NOMBRE[p.estado]||p.estado)}</span><p>${esc(p.descripcion||p.resumen||"")}</p>${prodBody(p)}`)}
+/* se refresca sola */
+setInterval(()=>{if(!document.getElementById("drawer").classList.contains("on")&&!document.activeElement?.matches("input"))location.reload()},300000);
 </script>
 </body>
 </html>

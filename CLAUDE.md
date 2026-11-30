@@ -40,7 +40,13 @@ Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno
 `herramientas/panel_excel.py` arma `Panel_Agencia.xlsx` (en la carpeta del repo, no se sube a GitHub) con todo: dónde estamos, decisiones de plata, embudo, productos activos con precio, techo y mejor costo real, costos encontrados, catálogo Dropi, TikTok, turnos, descartados, mejoras y glosario. En el Mac del dueño corre solo cada 15 minutos (launchd `com.joaquinalvarez.panel-excel`: `git pull` + rearmar). Solo lee `datos/`; no escribe nada más.
 
 ## Página
-`index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
+`index.html` (GitHub Pages) lee los JSON de `datos/` y no necesita compilarse. Está pensada para el dueño, en pestañas:
+- **Hoy:** dónde estamos, el plan de 4 semanas, sus tareas con pasos y las decisiones de plata.
+- **Los 5:** los candidatos del modo foco (precio en ML, costo máximo, mejor costo real y en qué paso van) y una calculadora con la fórmula de `manuales/mercadolibre.md`.
+- **Meiggs:** la lista de `lista_meiggs.json` para anotar precios en el celular y copiarlos al chat.
+- **Equipo**, **Aprende** (diccionario, manuales y mentores) y **Todo** (tablero completo, turnos, proveedores, caja y mejoras).
+
+Si cambia la fórmula o la tabla de envíos del manual, actualizar también `cuenta()` y `envioML()` en `index.html`.
 
 El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conversar con el dueño: `.claude/commands/director.md` (`/director`).
 
