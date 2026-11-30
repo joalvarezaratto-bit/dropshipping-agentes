@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "fuente": "Catálogo de Dropi Chile (app.dropi.cl) leído desde el Chrome del dueño con SU sesión iniciada por él. Solo lectura: no se creó ningún pedido ni se pidió muestra.",
   "nota": "Precio proveedor = lo que Dropi cobra al dropshipper por unidad, con stock en bodega en Chile. NO incluye el envío al cliente: Dropi lo muestra solo al crear un pedido, y eso no se hizo. La página no dice si el precio incluye IVA. Algunos proveedores avisan que el precio es de liquidación o Black Friday. Antes de decidir: el dueño confirma el envío a su comuna con un pedido de prueba o preguntando al proveedor.",
   "lecturas": [
@@ -228,8 +228,34 @@
       "producto": "P-063",
       "fecha": "2026-11-29",
       "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'dispensador arroz'. No se inició sesión."
+    },
+    {
+      "producto": "P-136",
+      "fecha": "2026-11-30",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'inflador'. No se inició sesión."
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-11-30",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'mochila emergencia'. No se inició sesión."
+    },
+    {
+      "producto": "P-084",
+      "fecha": "2026-11-30",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'ahumador'. No se inició sesión."
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-11-30",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'malla gatos'. No se inició sesión."
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-11-30",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'rompecabezas 3d madera'. No se inició sesión."
     }
   ],
   "catalogo": [],
-  "exploradas": []
+  "exploradas": [],
+  "nota_sesion": "2026-11-30: sesión de Dropi cerrada"
 }

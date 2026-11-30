@@ -23,3 +23,9 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-060 ali_1.jpg: ficha AliExpress 1005009103569371 (Botella 1 L vidrio tapa bambú con marcador e infusor), leída el 2026-11-29; ver datos/ali_chrome.json.
 - P-063 ali_1.jpg: ficha AliExpress 1005013416455695 (Contenedor arroz 2 kg con tapa y vaso medidor), leída el 2026-11-29; ver datos/ali_chrome.json.
 - ml_1.jpg de P-096 P-100 P-101 P-107 P-111 P-115 P-116 P-118 P-119 P-122 P-133 P-134 P-136 P-139 P-140: primera fila del listado de MercadoLibre (incluye anuncios), leída el 2026-11-29; ver datos/ml_chrome.json.
+- ml_1.jpg de P-157 P-175 P-176 P-177 P-178 P-180 P-181 P-182 P-183 P-184 P-185 P-186 P-187 P-188: primera fila del listado de MercadoLibre (incluye anuncios), leída el 2026-11-30; ver datos/ml_chrome.json.
+- P-136 ali_1.jpg: ficha AliExpress 1005012736833310 (inflador inalámbrico 150 PSI con manómetro), leída el 2026-11-30; ver datos/ali_chrome.json.
+- P-115 ali_1.jpg: ficha AliExpress 1005005912218367 (mochila roja de rescate, vacía), leída el 2026-11-30.
+- P-084 ali_1.jpg: ficha AliExpress 1005013390868603 (kit ahumador de cócteles con virutas), leída el 2026-11-30.
+- P-122 ali_1.jpg: ficha AliExpress 1005012865623447 (red transparente para balcón para gatos), leída el 2026-11-30.
+- P-094 ali_1.jpg: ficha AliExpress 1005012796338738 (pista de canicas de madera 3D con engranajes), leída el 2026-11-30.

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -130,6 +130,71 @@
       "parecido": "Bajo",
       "mensaje_sugerido": null,
       "fecha": "2026-11-29"
+    },
+    {
+      "producto": "P-136",
+      "nombre": "Mini inflador portátil recargable con manómetro",
+      "proveedor": "sin mayorista con precio público",
+      "url": null,
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "3 búsquedas ('por mayor Chile importadora', 'mayorista Santiago precio por mayor'): solo minoristas. Vendedores-importadores visibles en marketplaces: IMPORTADORA JK GLOBAL SPA (Falabella, $58.990), GD CHILE SPA (Easy, $39.990), Builder Commerce SPA (distribuidor exclusivo de Grand Prix en Paris.cl). Mini inflador Summer Fun USB en Falabella a $14.990 (es para colchones, no neumáticos). Ningún precio mayorista publicado.",
+      "parecido": "Medio",
+      "mensaje_sugerido": "Hola, tengo una tienda online en Chile y me interesa un mini inflador inalámbrico recargable con manómetro digital (para auto, bici y balones), sin logo. ¿Me pueden indicar precio unitario por volumen, pedido mínimo, stock y si despachan por unidad? Gracias.",
+      "fecha": "2026-11-30",
+      "sirve": false
+    },
+    {
+      "producto": "P-115",
+      "nombre": "Mochila de emergencia para sismos, 2 personas",
+      "proveedor": "sin proveedor encontrado",
+      "url": null,
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "2 búsquedas: no aparecen importadores ni mayoristas chilenos de kits de emergencia; solo notas de prensa (Senapred: 72 horas de autonomía) y tiendas de Perú (Sodimac, Emergency Kit Perú). En MercadoLibre Chile hay kits de vendedores individuales.",
+      "parecido": "Bajo",
+      "mensaje_sugerido": null,
+      "fecha": "2026-11-30",
+      "sirve": false
+    },
+    {
+      "producto": "P-084",
+      "nombre": "Ahumador de cócteles manual con chips de madera",
+      "proveedor": "VYSE GLOBAL (vendedor en Lider, posible importador)",
+      "url": "https://www.lider.cl/ip/parrillas-y-accesorios/kit-ahumador-de-cocteles-smlpuame-madera-cereza-4-sabores/00110405284856",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "2 búsquedas: solo precios de venta al público (Lider kit madera de cerezo 4 sabores a $27.990, vendido y enviado por VYSE GLOBAL; Sodimac y Falabella con varios vendedores). No se encontró importadora de barware con precio mayorista publicado.",
+      "parecido": "Alto",
+      "mensaje_sugerido": "Hola, vendo online en Chile y me interesa el kit ahumador de cócteles de madera con virutas (4 sabores), sin logo. ¿Venden por mayor? ¿Cuál es el precio unitario, el pedido mínimo, el stock y si despachan por unidad? Gracias.",
+      "fecha": "2026-11-30",
+      "sirve": null
+    },
+    {
+      "producto": "P-122",
+      "nombre": "Red de seguridad para gatos (balcón y ventana)",
+      "proveedor": "Resistex (tienda en MercadoLibre) / E-kom Spa (vendedor en Falabella)",
+      "url": "https://www.mercadolibre.cl/tienda/resistex",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "2 búsquedas: la marca Resistex vende mallas para balcón y gatos (0,6 mm, 2,10x5,11 m) en su tienda de MercadoLibre y vía E-kom Spa en Falabella ($15.990–55.990 al público). Easy: kit 2x2 m de origen Vietnam; Wonder Cat 4x3 m a $15.990 (vendedor Vinipets). Sin precio mayorista público.",
+      "parecido": "Alto",
+      "mensaje_sugerido": "Hola, tengo una tienda online de mascotas en Chile. Me interesan sus mallas de seguridad para gatos de 3x1 m con kit de fijación, sin logo. ¿Tienen precio para revendedores, pedido mínimo, stock y despachan por unidad? Gracias.",
+      "fecha": "2026-11-30",
+      "sirve": null
+    },
+    {
+      "producto": "P-094",
+      "nombre": "Kit de armado 3D de madera con mecanismo",
+      "proveedor": "GBP Colecciones (vende Robotime en Falabella)",
+      "url": "https://www.falabella.com/falabella-cl/brand/ROBOTIME",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": "sin dato",
+      "detalle": "2 búsquedas: no hay distribuidor oficial ni mayorista publicado de Robotime/ROKR en Chile; los productos se venden en Falabella vía el vendedor GBP Colecciones (ej. globo aerostático 3D $54.990). Lider y Ripley venden modelos genéricos enviados desde China. Ojo: Robotime/ROKR es marca, el producto debe ser genérico.",
+      "parecido": "Medio",
+      "mensaje_sugerido": null,
+      "fecha": "2026-11-30",
+      "sirve": null
     }
   ]
 }
