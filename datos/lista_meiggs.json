@@ -1,0 +1,157 @@
+{
+  "actualizado": "2026-11-30",
+  "para": "Visita del dueño a Barrio Meiggs / Estación Central (método Cannobbio)",
+  "reglas": [
+    "Precio máximo = 40% de lo que se vende en MercadoLibre (techo). Precio ideal = 30%.",
+    "Pregunta siempre: precio por 1, por 3 y por 10; si dan factura; si tienen stock siempre (para reponer); si cambian lo que viene malo.",
+    "Eléctricos o recargables: solo con sello SEC.",
+    "Compra como máximo 1 unidad de 1 o 2 productos que queden bajo el precio máximo (tope $25.000 en esta visita). Del resto, solo anota precio y saca foto del producto y la tarjeta del local.",
+    "No compres por entusiasmo: si no queda bajo el máximo, no sirve."
+  ],
+  "items": [
+    {
+      "id": "P-122",
+      "buscar": "Red de seguridad para gatos (balcón/ventana) 3x1 m o 3x3 m, con kit de fijación (ganchos, cuerda, tarugos)",
+      "precio_ml_clp": 14834,
+      "vendidos_ml": "+1000 vendidos",
+      "precio_maximo_clp": 5930,
+      "precio_ideal_clp": 4450,
+      "demanda_constante": "si",
+      "nota": "Candidato del plan. En ML hay de $7.990 (3x3) a $16.270: pregunta por 3x1 y 3x3.",
+      "ml_url": "https://listado.mercadolibre.cl/malla-proteccion-gatos",
+      "resultado": null
+    },
+    {
+      "id": "P-136",
+      "buscar": "Mini inflador portátil recargable con manómetro digital (auto, bici, balones)",
+      "precio_ml_clp": 25850,
+      "vendidos_ml": "+1000 vendidos",
+      "precio_maximo_clp": 10340,
+      "precio_ideal_clp": 7760,
+      "demanda_constante": "si",
+      "nota": "Candidato del plan. SOLO si trae sello SEC en la caja o el cargador. Sin SEC no se compra.",
+      "ml_url": "https://listado.mercadolibre.cl/inflador-portatil-recargable",
+      "resultado": null
+    },
+    {
+      "id": "P-115",
+      "buscar": "Mochila de emergencia para sismos (o la mochila + linterna, manta térmica, silbato, botiquín por separado)",
+      "precio_ml_clp": 33699,
+      "vendidos_ml": "+100 vendidos",
+      "precio_maximo_clp": 13480,
+      "precio_ideal_clp": 10110,
+      "demanda_constante": "si",
+      "nota": "Candidato del plan. Si no hay kit armado, pregunta precio de cada pieza: lo armamos nosotros.",
+      "ml_url": "https://listado.mercadolibre.cl/mochila-de-emergencia",
+      "resultado": null
+    },
+    {
+      "id": "P-084",
+      "buscar": "Ahumador de cócteles manual (tapa de madera + chips de madera, sin soplete)",
+      "precio_ml_clp": 18915,
+      "vendidos_ml": "+100 vendidos",
+      "precio_maximo_clp": 7570,
+      "precio_ideal_clp": 5670,
+      "demanda_constante": "parcial",
+      "nota": "Candidato del plan. Vende más como regalo.",
+      "ml_url": "https://listado.mercadolibre.cl/ahumador-cocteles",
+      "resultado": null
+    },
+    {
+      "id": "P-094",
+      "buscar": "Kit de armado 3D de madera con mecanismo (pista de canicas, caja musical)",
+      "precio_ml_clp": 19980,
+      "vendidos_ml": "+50 vendidos",
+      "precio_maximo_clp": 7990,
+      "precio_ideal_clp": 5990,
+      "demanda_constante": "parcial",
+      "nota": "Candidato del plan, baja prioridad: en ML casi no se vende (máx. +50). Lo único que se vende (+50) es el de Robotime a $19.980: el techo se calcula con eso.",
+      "ml_url": "https://listado.mercadolibre.cl/rompecabezas-3d-madera-mecanico",
+      "resultado": null
+    },
+    {
+      "id": "P-079",
+      "buscar": "Barra de dominadas para marco de puerta (sin tornillos)",
+      "precio_ml_clp": 12990,
+      "vendidos_ml": "+1000 vendidos",
+      "precio_maximo_clp": 5200,
+      "precio_ideal_clp": 3900,
+      "demanda_constante": "si",
+      "nota": "Se descartó por guerra de precios con NUESTRO precio estimado; con precio de Meiggs puede servir.",
+      "ml_url": "https://listado.mercadolibre.cl/barra-dominadas-puerta",
+      "resultado": null
+    },
+    {
+      "id": "P-040",
+      "buscar": "Molinillo de café manual con muelas cónicas de cerámica",
+      "precio_ml_clp": 11890,
+      "vendidos_ml": "+1000 vendidos",
+      "precio_maximo_clp": 4760,
+      "precio_ideal_clp": 3570,
+      "demanda_constante": "si",
+      "nota": "Igual: se descartó con precio estimado, no con costo real.",
+      "ml_url": "https://listado.mercadolibre.cl/molinillo-cafe-manual-ceramica",
+      "resultado": null
+    },
+    {
+      "id": "P-070",
+      "buscar": "Tabla de cortar doble cara acero inoxidable + trigo",
+      "precio_ml_clp": 11799,
+      "vendidos_ml": "+1000 vendidos",
+      "precio_maximo_clp": 4720,
+      "precio_ideal_clp": 3540,
+      "demanda_constante": "si",
+      "nota": "+1.000 vendidos en ML.",
+      "ml_url": "https://listado.mercadolibre.cl/tabla-cortar-acero-inoxidable-doble-cara",
+      "resultado": null
+    },
+    {
+      "id": "P-066",
+      "buscar": "Estante extensible bajo lavaplatos / lavamanos (2 niveles)",
+      "precio_ml_clp": 14944,
+      "vendidos_ml": "+100 vendidos",
+      "precio_maximo_clp": 5980,
+      "precio_ideal_clp": 4480,
+      "demanda_constante": "si",
+      "nota": "",
+      "ml_url": "https://listado.mercadolibre.cl/estante-extensible-bajo-lavaplatos",
+      "resultado": null
+    },
+    {
+      "id": "P-087",
+      "buscar": "Tabla de planchar de mesa plegable con funda",
+      "precio_ml_clp": 12990,
+      "vendidos_ml": "+500 vendidos",
+      "precio_maximo_clp": 5200,
+      "precio_ideal_clp": 3900,
+      "demanda_constante": "si",
+      "nota": "En ML se vende a $12.990–13.990 con envío rápido: el techo se calcula con $12.990.",
+      "ml_url": "https://listado.mercadolibre.cl/tabla-planchar-mesa",
+      "resultado": null
+    },
+    {
+      "id": "P-111",
+      "buscar": "Tablero de dardos magnético plegable con 6 dardos",
+      "precio_ml_clp": 13990,
+      "vendidos_ml": "+100 vendidos",
+      "precio_maximo_clp": 5600,
+      "precio_ideal_clp": 4200,
+      "demanda_constante": "si",
+      "nota": "",
+      "ml_url": "https://listado.mercadolibre.cl/tablero-dardos-magnetico",
+      "resultado": null
+    },
+    {
+      "id": "P-119",
+      "buscar": "Cortina magnética para puerta 100x210 cm (mosquitero o térmica)",
+      "precio_ml_clp": 15830,
+      "vendidos_ml": "+100 vendidos",
+      "precio_maximo_clp": 6330,
+      "precio_ideal_clp": 4750,
+      "demanda_constante": "parcial",
+      "nota": "Mosquitero en verano, térmica en invierno.",
+      "ml_url": "https://listado.mercadolibre.cl/cortina-termica-magnetica-puerta",
+      "resultado": null
+    }
+  ]
+}

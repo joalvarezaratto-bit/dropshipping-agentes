@@ -297,6 +297,13 @@ def construir(salida):
     hoja(wb, "Mejoras al equipo", ["ID", "Fecha", "Agente", "Mejora", "Por qué", "Estado"],
          [[c.get("id"), c.get("fecha"), c.get("agente"), c.get("titulo"), c.get("por_que"), c.get("estado")] for c in cambios],
          anchos={3: 24, 4: 50, 5: 60})
+    lm = cargar("lista_meiggs.json")
+    if lm.get("items"):
+        hoja(wb, "Lista Meiggs",
+             ["ID", "Qué buscar", "Se vende en ML a", "Máximo a pagar", "Ideal", "Demanda todo el año", "Nota", "Resultado de la visita"],
+             [[o.get("id"), o.get("buscar"), o.get("precio_ml_clp"), o.get("precio_maximo_clp"), o.get("precio_ideal_clp"),
+               o.get("demanda_constante"), o.get("nota"), o.get("resultado") or ""] for o in lm["items"]],
+             anchos={2: 50, 7: 50, 8: 30}, monedas=(3, 4, 5))
     hoja(wb, "Glosario", ["Palabra", "Qué significa"], GLOSARIO, anchos={1: 34, 2: 100})
 
     # escribir de forma segura (archivo temporal y reemplazo)
