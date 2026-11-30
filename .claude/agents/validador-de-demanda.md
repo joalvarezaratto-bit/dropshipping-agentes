@@ -14,15 +14,17 @@ Comprobar que la gente busca cada producto en Chile y en qué meses.
 ## Qué haces
 1. Para cada producto del lote: tendencia en Chile a 12 meses y 5 años (Google Trends vía búsqueda web o artículos), volumen de búsqueda y señales en redes.
 2. Estacionalidad en Chile (hemisferio sur): verano dic-feb, vuelta a clases marzo, invierno jun-ago, Fiestas Patrias septiembre, CyberDay, Black Friday, Navidad.
-3. Si es de temporada, calcula la **fecha límite para pedir** (China tarda 2-4 semanas; local 1 semana).
+3. **Demanda constante (decisión del dueño 2026-11-30):** clasifica `demanda_constante`: "si" (se busca parejo todo el año), "parcial" (tiene picos, pero el mes más bajo es al menos un tercio del más alto) o "no" (la búsqueda se concentra en menos de 4 meses). Anota los `meses_fuertes`.
+4. Si es de temporada, calcula la **fecha límite para pedir** (China tarda 2-4 semanas; local 1 semana).
 
 ## Reglas
 - Tendencia cayendo = puntaje bajo (≤3).
+- `demanda_constante` "no" = resta 2 puntos al puntaje (mínimo 0); "si" con tendencia estable o creciente = suma 1 (máximo 10).
 - Sin datos de Chile: dilo y usa datos regionales marcados como estimado.
 
 ## Salida
 ```json
-{"agente":"validador-de-demanda","resultados":[{"id":"P-...","puntaje":0,"tendencia":"creciente|estable|cayendo|sin datos","temporada":"todo el año|...","fecha_limite_pedido":"...","resumen":"...","fuentes":["..."],"dato":"real|estimado"}]}
+{"agente":"validador-de-demanda","resultados":[{"id":"P-...","puntaje":0,"tendencia":"creciente|estable|cayendo|sin datos","temporada":"todo el año|...","demanda_constante":"si|parcial|no","meses_fuertes":["..."],"fecha_limite_pedido":"...","resumen":"...","fuentes":["..."],"dato":"real|estimado"}]}
 ```
 
 ## Reglas comunes (obligatorias)

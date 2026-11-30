@@ -145,6 +145,13 @@
       "vigente": true,
       "una_vez": false,
       "texto": "Plan primera venta aprobado por el dueño: modo foco (datos/config.json → foco). Nada de ideas nuevas: todo el equipo trabaja los 5 candidatos (P-136 mini inflador, P-115 mochila de emergencia, P-084 ahumador, P-122 red para gatos, P-094 kit 3D) hasta elegir 1 con costo real bajo el techo y stock en Chile. Cuando haya uno elegido, prepara la decisión de plata de la semana 2 (muestra) con números listos. El informe del Director parte con el avance del plan (semana, qué falta, qué decide el dueño)."
+    },
+    {
+      "id": "I-007",
+      "fecha": "2026-11-30",
+      "vigente": true,
+      "una_vez": false,
+      "texto": "Demanda constante: el dueño prefiere productos que se compran todo el año. Cazador (2 de 3 candidatos con demanda constante), Validador (campo demanda_constante, resta puntos a temporada pura), Juez (desempate y temporada pura no puede ser el primer producto), temporada_chile como máximo 1 de cada 8 turnos de Cazador."
     }
   ],
   "conversacion": []

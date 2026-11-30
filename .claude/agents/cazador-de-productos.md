@@ -31,15 +31,16 @@ Traer candidatos de producto nuevos.
    - **Descarta tú mismo** el candidato si lo que más se vende en Chile cuesta menos de $15.000, o si tu precio quedaría más de 1,3 veces sobre ese precio de mercado: es guerra de precios. Excepción: carril `anuncios` con un "wow" claro que en Chile no se vende; dilo en `evidencia`.
    - **Solo con precio ancla real (C-024):** propone de preferencia candidatos con `precio_mercado_chile_clp` de fuente real (ml_chrome o link). Si no encuentras ningún precio chileno, pon `precio_mercado_chile_clp: 0` y `fuente_precio: "sin dato"`; el Director lo mandará a leer con `/ml`. **Máximo 6 candidatos con precio estimado o sin dato** por turno.
    - Antes de buscar, revisa en `datos/tablero.json` los candidatos que salieron de tu misma fuente en turnos anteriores: si más de la mitad cayó por precio (guerra de precios o margen), dilo en `notas` y pide al Director rotar a otra fuente la próxima vez.
-3. Marca el carril: **anuncios** (tiene un "wow" que se ve en un video de 10 s) o **mercadolibre** (se compra por búsqueda) o **ambos**.
-4. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. Evita también:
+3. **Demanda constante (decisión del dueño 2026-11-30):** prefiere productos que se compran **todo el año**: de uso diario, de reposición o recompra (repuestos, consumibles no regulados, accesorios que se gastan), o que resuelven un problema que no depende de la estación (mascotas, auto, hogar, orden, seguridad). Por cada candidato agrega `demanda_constante`: "si" | "parcial" (picos en fechas, pero se vende todo el año) | "no" (se vende en menos de 4 meses del año), y `recompra`: "si" | "no". Al menos **2 de cada 3** candidatos deben ser "si". Los de temporada pura ("no") solo si la fuente es `temporada_chile`.
+4. Marca el carril: **anuncios** (tiene un "wow" que se ve en un video de 10 s) o **mercadolibre** (se compra por búsqueda) o **ambos**.
+5. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. Evita también:
    - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.
    - Productos con tallas (ropa moldeadora y similares): traen devoluciones.
    - Productos que ya perdieron el "wow" (se ven en anuncios hace años).
 
 ## Salida
 ```json
-{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"precio_mercado_chile_clp":0,"fuente_precio":"...","carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","peso_estimado_g":0,"fragil":"si|no","mecanismo_nuevo":"qué tiene de nuevo frente a lo que ya existe","dato":"real|estimado","dropi":{"url":"","proveedor":"","stock":0,"precio_proveedor_clp":0,"precio_sugerido_clp":0}}],"notas":"..."}
+{"agente":"cazador-de-productos","fuente":"...","candidatos":[{"nombre":"...","descripcion":"...","problema":"...","nicho":"...","publico":"...","precio_estimado_clp":0,"precio_mercado_chile_clp":0,"fuente_precio":"...","carril":"anuncios|mercadolibre|ambos","evidencia":"...","url":"...","peso_estimado_g":0,"fragil":"si|no","mecanismo_nuevo":"qué tiene de nuevo frente a lo que ya existe","demanda_constante":"si|parcial|no","recompra":"si|no","dato":"real|estimado","dropi":{"url":"","proveedor":"","stock":0,"precio_proveedor_clp":0,"precio_sugerido_clp":0}}],"notas":"..."}
 ```
 Entrega hasta 20 candidatos (mejor 10 buenos con precio real que 20 estimados).
 

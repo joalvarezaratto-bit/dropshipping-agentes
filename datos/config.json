@@ -76,6 +76,11 @@
    "Inicio de actividades en el SII (boletas)",
    "Cuenta bancaria aparte para el negocio"
   ],
-  "reglas": "Mientras el foco esté activo: el Cazador y el equipo TikTok no buscan ideas nuevas; el Comprador busca costo solo de estos productos (a fondo); el equipo lleva estos productos hasta el Juez. Se apaga cuando el dueño lo diga."
+  "reglas": "Mientras el foco esté activo: el Cazador y el equipo TikTok no buscan ideas nuevas; el Comprador busca costo solo de estos productos (a fondo); el equipo lleva estos productos hasta el Juez. Se apaga cuando el dueño lo diga.",
+  "desempate": "Demanda constante primero: P-136, P-122, P-115 antes que P-084, P-094"
+ },
+ "regla_demanda_constante": {
+  "desde": "2026-11-30",
+  "texto": "Preferir productos que se compran todo el año (uso diario, reposición, problema no estacional). Temporada pura no puede ser el primer producto."
  }
 }
