@@ -2423,7 +2423,73 @@
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido.",
+      "competencia": {
+        "fecha": "2026-11-30",
+        "nota": "Leído en el Chrome del dueño. Variante: kit ahumador de cócteles con tapa/infusor y virutas (algunos con soplete). Hay varias fichas de catálogo; la más concurrida tiene 16 vendedores desde $12.990.",
+        "catalogo": {
+          "hay": true,
+          "url": "https://www.mercadolibre.cl/p/MLC2104456547",
+          "producto": "Kit Ahumador De Cócteles Con Infusor + Accesorios",
+          "precio_ganador_clp": 12990,
+          "ganador": "HDHEFBCGA77538",
+          "vendedores": 16,
+          "ganador_full": false,
+          "llega_manana": false,
+          "otra_ficha": {
+            "url": "https://www.mercadolibre.cl/p/MLC2105682644",
+            "producto": "Set Ahumador De Cócteles Y Whisky Kit Completo Con Soplete",
+            "precio_ganador_clp": 18915,
+            "ganador": "MENAJES NICOLAS CL",
+            "vendedores": 4,
+            "ganador_full": false,
+            "llega_manana": true
+          }
+        },
+        "competidores": [
+          {
+            "titulo": "Set Ahumador De Cócteles Y Whisky Kit Completo Con Soplete",
+            "url": "https://www.mercadolibre.cl/p/MLC2105682644",
+            "precio_clp": 18915,
+            "vendidos": "+100",
+            "nota": 4.5,
+            "opiniones": 16,
+            "full": false,
+            "variante": "kit completo con soplete y caja",
+            "resenas_bajas": [
+              {
+                "estrellas": 3,
+                "texto": "Si bien cumple la función de ahumar ,pero no aromatiza a nada."
+              },
+              {
+                "estrellas": 3,
+                "texto": "El producto pasable pero el ahumador cuesta mucho que tire el humo cuando se quema la biruta y el soplete queda prendido cuando se ocupa mucho rato, se apaga y se le sal..."
+              }
+            ],
+            "preguntas": [
+              {
+                "p": "Hola,viene con el soplete y su caja??",
+                "r": "hola si tal como se ve en la primera foto. saludos!"
+              }
+            ],
+            "nota_resenas": "11 comentarios; solo 2 de 3 estrellas, ninguno de 1-2. Muchas compras son para regalo."
+          },
+          {
+            "titulo": "Kit Ahumador De Cócteles Con Infusor + Accesorios",
+            "url": "https://www.mercadolibre.cl/p/MLC2104456547",
+            "precio_clp": 12990,
+            "vendidos": "+100",
+            "nota": null,
+            "opiniones": null,
+            "full": false,
+            "variante": "infusor + accesorios (sin soplete visible en el título)",
+            "resenas_bajas": [],
+            "preguntas": [],
+            "nota_resenas": "La ficha no mostró opiniones ni link de preguntas; llega el miércoles (vendedor con nombre tipo código, probablemente internacional)."
+          }
+        ],
+        "dato": "real"
+      }
     },
     "P-085": {
       "fecha": "2026-11-28",
@@ -3876,7 +3942,80 @@
           "oficial": false
         }
       ],
-      "dato": "real"
+      "dato": "real",
+      "competencia": {
+        "fecha": "2026-11-30",
+        "nota": "Leído en el Chrome del dueño. Variante: mochila de emergencia equipada tipo kit SOS sismo. Las dos más vendidas son del mismo vendedor (MonkyStore), sin Full pero llegan gratis mañana. No se vio ficha de catálogo (/p/) entre las mochilas de emergencia del listado.",
+        "catalogo": {
+          "hay": false,
+          "url": null,
+          "precio_ganador_clp": null,
+          "vendedores": null,
+          "ganador_full": null
+        },
+        "competidores": [
+          {
+            "titulo": "Mochila Emergencia Equipada Kit Sos Sismo Terremoto",
+            "url": "https://www.mercadolibre.cl/mochila-emergencia-equipada-kit-sos-sismo-terremoto/up/MLCU4796722312",
+            "precio_clp": 33699,
+            "vendidos": "+100",
+            "nota": 4.4,
+            "opiniones": 14,
+            "full": false,
+            "vendedor": "MonkyStore",
+            "variante": "kit SOS equipado, color rojo",
+            "resenas_bajas": [],
+            "resena_4_estrellas": "Por el precio no esperes algo de muy buena calidad. La linterna salva, la radio no.",
+            "preguntas": [
+              {
+                "p": "Buenas tarde me puede realizar una cotizacion por 25 unidades",
+                "r": "Sí, contamos con precio mayorista para 25 unidades. Por políticas de Mercado Libre no podemos emitir cotizaciones directamente por este medio."
+              },
+              {
+                "p": "Quisiera cotizar 12 mochila de emergencia por favor",
+                "r": "El precio es el publicado."
+              },
+              {
+                "p": "Necesito cotización formal",
+                "r": "Tenemos precios especiales por cantidad; puede colocar las 12 unidades en la publicación y arrojará el valor total."
+              }
+            ],
+            "nota_resenas": "Solo 4 comentarios escritos (14 calificaciones); ninguno de 1-3 estrellas."
+          },
+          {
+            "titulo": "Mochila Sos Kit Emergencia Familiar Terremoto Sismo Esencial",
+            "url": "https://www.mercadolibre.cl/mochila-sos-kit-emergencia-familiar-terremoto-sismo-esencial/up/MLCU5117317090",
+            "precio_clp": 37270,
+            "vendidos": "+100",
+            "nota": 4.6,
+            "opiniones": 12,
+            "full": false,
+            "vendedor": "MonkyStore",
+            "variante": "kit familiar esencial, color rojo, con manta térmica",
+            "resenas_bajas": [],
+            "preguntas": [
+              {
+                "p": "Hola, entrega boleta?",
+                "r": "Sí, se entrega boleta o factura al realizar la compra."
+              },
+              {
+                "p": "Hay ponchos impermeables ?",
+                "r": "La mochila no trae poncho impermeable, incluye manta térmica; se puede agregar el poncho del catálogo."
+              },
+              {
+                "p": "Hola, me pueden decir que es lo que incluye específicamente el botiquín?",
+                "r": "10 gasas estériles, 10 toallitas con alcohol, 4 toallitas de limpieza sin alcohol, venda triangular, venda en rollo, cinta..."
+              },
+              {
+                "p": "NECESITO UNA COTIZACION X FAVOR",
+                "r": "Para monto por cantidad puede simularlo en la ventana de compra."
+              }
+            ],
+            "nota_resenas": "4 comentarios escritos, todos de 5 estrellas (\"tela e insumos muy baratos pero que salvan\")."
+          }
+        ],
+        "dato": "real"
+      }
     },
     "P-116": {
       "fecha": "2026-11-29",
@@ -4658,7 +4797,116 @@
           "oficial": false
         }
       ],
-      "dato": "real"
+      "dato": "real",
+      "competencia": {
+        "fecha": "2026-11-30",
+        "nota": "Leído en el Chrome del dueño. Variante: inflador/compresor mini a batería recargable USB-C (no los de 12V al encendedor). No se vio el número de vendedores de la ficha de catálogo.",
+        "catalogo": {
+          "hay": true,
+          "url": "https://www.mercadolibre.cl/p/MLC46418020",
+          "producto": "Compresor de aire portátil a batería (genérico negro), 'MÁS VENDIDO', 5º en Compresores",
+          "precio_ganador_clp": 18930,
+          "ganador": "COMERCIALCOMERCIAL202307011312",
+          "vendedores": null,
+          "ganador_full": true,
+          "llega_manana": true
+        },
+        "competidores": [
+          {
+            "titulo": "Compresor de aire portatil a batería inflador de neumaticos color negro",
+            "url": "https://www.mercadolibre.cl/p/MLC46418020",
+            "precio_clp": 18930,
+            "vendidos": "+5mil (ficha); +1000 en la publicación ganadora",
+            "nota": 4.8,
+            "opiniones": 829,
+            "full": true,
+            "variante": "mini a batería, USB-C, linterna, presiones preestablecidas",
+            "resenas_bajas": [
+              {
+                "estrellas": 1,
+                "texto": "La caja venía abierta y pegada ordinariamente con scotch... faltaba el cable usb c para cargar."
+              },
+              {
+                "estrellas": 1,
+                "texto": "Batería se descarga mientras está apagado !."
+              },
+              {
+                "estrellas": 1,
+                "texto": "No sirve no levanta un rueda con 35 nada no infla ni una piscina."
+              },
+              {
+                "estrellas": 1,
+                "texto": "Yo creo que sirve para motos y bici pero autos nooo sirve !!"
+              },
+              {
+                "estrellas": 1,
+                "texto": "Solo lo use para una bicicleta de niño y solo duro 1 semana."
+              },
+              {
+                "estrellas": 2,
+                "texto": "Todo bien al comienso y despues se descontrola y no funcionan los cambios."
+              },
+              {
+                "estrellas": 2,
+                "texto": "Funcionó hasta cierto tiempo nomas depues prendía pero no inflaba."
+              },
+              {
+                "estrellas": 3,
+                "texto": "Anda bien con neumáticos chicos pero si tienes una camioneta grande, mejor busca algo más robusto."
+              }
+            ],
+            "preguntas": [
+              {
+                "p": "Viene sin el cargador",
+                "r": "El compresor incluye el cable de carga para conectarlo y recargar la batería, además de las boquillas adaptadoras."
+              },
+              {
+                "p": "Cuanto se demora en inflar un neumático de un SUV ?",
+                "r": "Depende del estado inicial; aproximadamente entre 3 y 6 minutos."
+              },
+              {
+                "p": "Viene con valvula para bicicleta y auto?",
+                "r": "Sí. Incluye boquillas para auto, bicicleta y también para pelotas."
+              },
+              {
+                "p": "el cable USB es de tipo C",
+                "r": "Sí, el cable USB incluido es tipo C."
+              },
+              {
+                "p": "Es el precio real?",
+                "r": "Sí, el precio que se muestra es real."
+              }
+            ]
+          },
+          {
+            "titulo": "Compresor De Aire Eléctrico Portátil, Inflador De Llantas Inalámbrico De Alta Potencia 150 Psi, Batería Recargable Power Bank Linterna",
+            "url": "https://articulo.mercadolibre.cl/MLC-2060832223",
+            "precio_clp": 18818,
+            "vendidos": "+100",
+            "nota": 5.0,
+            "opiniones": 13,
+            "full": true,
+            "variante": "inalámbrico 150 PSI, power bank + linterna",
+            "resenas_bajas": [],
+            "preguntas": [
+              {
+                "p": "El cable de carga es USB tipo c?",
+                "r": "Sí, USB tipo C"
+              },
+              {
+                "p": "De cuántos miliamper es la batería recargable...?",
+                "r": "Tiempo de funcionamiento continuo: 520 minutos"
+              },
+              {
+                "p": "Cuánto tiempo puedo tenerlo prendido funcionando",
+                "r": "Puede funcionar continuamente unos 8 a 10 minutos, luego debe descansar 15 minutos para evitar el sobrecalentamiento."
+              }
+            ],
+            "nota_resenas": "Nota 5,0 con 13 opiniones: no se filtraron reseñas bajas."
+          }
+        ],
+        "dato": "real"
+      }
     },
     "P-139": {
       "fecha": "2026-11-29",
@@ -6208,6 +6456,1171 @@
           "llega_manana": false,
           "internacional": false,
           "oficial": true
+        }
+      ],
+      "dato": "real"
+    },
+    "P-141": {
+      "fecha": "2026-11-30",
+      "busqueda": "bolso-matero-termo",
+      "url": "https://listado.mercadolibre.cl/bolso-matero-termo",
+      "resultados": "145 resultados",
+      "precio_min_clp": 9129,
+      "precio_mediana_clp": 19980,
+      "precio_mediana_con_ventas_clp": 15990,
+      "top10_llega_manana": 9,
+      "top10_oficial_o_lider": 5,
+      "top10_internacional": 1,
+      "max_vendidos": "+10mil vendidos",
+      "lectura": "Demanda probada: bolsos materos con +1000 (neopreno a $9.129) y +500 vendidos; +10mil en un termo con bolso. Rango $9.129–48.490, mediana con ventas $15.990: nuestro $22.990 queda sobre la mediana; los de cuero TUMUG (tienda oficial, llegan mañana) cobran $40–48 mil.",
+      "top10": [
+        {
+          "titulo": "Canasto Matero de Cuero TUMUG Negro Para",
+          "precio_clp": 40213,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Matero de Cuero TUMUG Negro Para T",
+          "precio_clp": 42660,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Matero de Cuero TUMUG con 4 Compar",
+          "precio_clp": 48490,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Lj Bolso Matero Para Mate, Termo Y Lata",
+          "precio_clp": 10041,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Bolso Matero Porta Termo Mate De Neopren",
+          "precio_clp": 9129,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Matero Multifuncional Taza Yerba M",
+          "precio_clp": 18500,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pack Bolso Matero+ Termo 500ml + Mate In",
+          "precio_clp": 27911,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Yerbero de Cuero TUMUG para Yerba Mate C",
+          "precio_clp": 15500,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Termo Comida Y Liquido Buffer Multipropó",
+          "precio_clp": 15990,
+          "vendidos": "+10mil",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Matero 32cm Con Separador Para Ter",
+          "precio_clp": 19980,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-145": {
+      "fecha": "2026-11-30",
+      "busqueda": "telescopio-refractor-ninos",
+      "url": "https://listado.mercadolibre.cl/telescopio-refractor-ninos",
+      "resultados": "395 resultados",
+      "precio_min_clp": 19980,
+      "precio_mediana_clp": 32990,
+      "precio_mediana_con_ventas_clp": 30797,
+      "top10_llega_manana": 9,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 0,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada: telescopio 300x70 mm con +1000 vendidos ($31.544) e infantiles con +100 a $19.980–30.797. 9 de 10 llegan mañana, sin oficiales ni internacionales en el top. Nuestro $39.990 queda sobre la mediana con ventas ($30.797).",
+      "top10": [
+        {
+          "titulo": "Telescopio Astronómico Infantil F36050 M",
+          "precio_clp": 19980,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Astronómico Monocular 6",
+          "precio_clp": 19980,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Astronómico Monocular 6",
+          "precio_clp": 19980,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Refractor 90x Color Pla",
+          "precio_clp": 30797,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Refractor 90x Color Pla",
+          "precio_clp": 34930,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Refractor 90x Color Pla",
+          "precio_clp": 33450,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Refractor 90x Color Pla",
+          "precio_clp": 32990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Niños Refractor 90x",
+          "precio_clp": 36950,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Astronómico 300 X 70mm + Ocul",
+          "precio_clp": 31544,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Telescopio Adultos Y Niños, Telescopio R",
+          "precio_clp": 44990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-146": {
+      "fecha": "2026-11-30",
+      "busqueda": "binoculares-10x25",
+      "url": "https://listado.mercadolibre.cl/binoculares-10x25",
+      "resultados": "205 resultados",
+      "precio_min_clp": 11305,
+      "precio_mediana_clp": 22051,
+      "precio_mediana_con_ventas_clp": 20470,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 1,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada fuerte: binoculares 10x25 genéricos con +1000 vendidos a $22.051 y varios +100 a $11.305–33.900. 8 de 10 llegan mañana; mercado de genéricos locales. Nuestro $18.990 está bajo la mediana con ventas ($20.470): hay espacio de precio.",
+      "top10": [
+        {
+          "titulo": "Binoculares Profesionales 10x25 De Largo",
+          "precio_clp": 22051,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Profesionales 10x25 De Largo",
+          "precio_clp": 20470,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Profesionales Alta Resolució",
+          "precio_clp": 24414,
+          "vendidos": "+25",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Tasco 10 X 25 Modelo 168125",
+          "precio_clp": 33900,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Largo Alcance 10x25 Aumento",
+          "precio_clp": 18990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binocular Profesional 10x25 De Largo Alc",
+          "precio_clp": 11305,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Compactos Nikon Aculon A30 1",
+          "precio_clp": 145576,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Binoculares Profesionales 10x25 De Largo",
+          "precio_clp": 24990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Profesionales 10x25 De Largo",
+          "precio_clp": 19380,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Binoculares Profesionales 10x25 Compacto",
+          "precio_clp": 19450,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-152": {
+      "fecha": "2026-11-30",
+      "busqueda": "mochila-maternal-organizador",
+      "url": "https://listado.mercadolibre.cl/mochila-maternal-organizador",
+      "resultados": "895 resultados",
+      "precio_min_clp": 13257,
+      "precio_mediana_clp": 19717,
+      "precio_mediana_con_ventas_clp": 18990,
+      "top10_llega_manana": 9,
+      "top10_oficial_o_lider": 4,
+      "top10_internacional": 1,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda muy probada: mochilas pañaleras con +1000 vendidos (Open, Infanti, Bebesit) a $15.950–19.990; mediana con ventas $18.990. 9 de 10 llegan mañana y 4 son oficiales: mercado dominado por marcas con stock en Chile. Nuestro $24.990 queda caro frente a ellas.",
+      "top10": [
+        {
+          "titulo": "Mochila Pañalera Open Gris 3 En 1 Pañale",
+          "precio_clp": 15950,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochila Pañalera Open Negro 25L Bebe Dis",
+          "precio_clp": 13407,
+          "vendidos": "+500",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochila Pañalera Infanti Open Floral Col",
+          "precio_clp": 19990,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Maternal Mudador Pañalera Bebesit",
+          "precio_clp": 17690,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochilas maternal, Mochila de Pañales Ma",
+          "precio_clp": 26903,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochila Pañalera Mancro Impermeable con",
+          "precio_clp": 19717,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bolso Maternal Mudador Pañalera Bebesit",
+          "precio_clp": 18990,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochila Maternal Pañalera Infanti Nuit C",
+          "precio_clp": 19990,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Mochila Para Pañales Ruvalino Con Cambia",
+          "precio_clp": 76653,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Bolso Mochila Maternal Infantil Bebe Dis",
+          "precio_clp": 13257,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-155": {
+      "fecha": "2026-11-30",
+      "busqueda": "mapa-mundi-rascable",
+      "url": "https://listado.mercadolibre.cl/mapa-mundi-rascable",
+      "resultados": "204 resultados",
+      "precio_min_clp": 4780,
+      "precio_mediana_clp": 6527,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 1,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 8,
+      "max_vendidos": "+25 vendidos",
+      "lectura": "Sin demanda probada: ningún mapa rascable del top tiene +100 vendidos (máx. +25). 8 de 10 son internacionales baratos ($4.780–7.395): guerra de precios; nuestro $17.990 queda muy sobre el mercado.",
+      "top10": [
+        {
+          "titulo": "Mapa Para Raspar Scratch Map Deluxe Edit",
+          "precio_clp": 12990,
+          "vendidos": "+25",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Póster Con Mapa Del Mundo De Travel Scra",
+          "precio_clp": 5460,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Mapa Del Mundo Para Raspar Atlas & Green",
+          "precio_clp": 35878,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Scratch Map Poster, Rascadores De Mapas",
+          "precio_clp": 5659,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Póster Scratch Map, Mapa De Viaje Que Se",
+          "precio_clp": 4937,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Mapa Mundi Raspable Grande 80x60cm Con T",
+          "precio_clp": 13000,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Scratch Map Poster, Rascadores De Mapas",
+          "precio_clp": 4968,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Mapa Para Rascar Decorativo Tipo Viaje",
+          "precio_clp": 6527,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Mapa Mundial De Viajes En Scratch Mapa Q",
+          "precio_clp": 7395,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Scratch Map Poster, Rascadores De Mapas",
+          "precio_clp": 4780,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        }
+      ],
+      "dato": "real"
+    },
+    "P-158": {
+      "fecha": "2026-11-30",
+      "busqueda": "bandeja-clip-sofa",
+      "url": "https://listado.mercadolibre.cl/bandeja-clip-sofa",
+      "resultados": "146 resultados",
+      "precio_min_clp": 11990,
+      "precio_mediana_clp": 17450,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 3,
+      "max_vendidos": "",
+      "lectura": "Sin demanda probada: ninguna bandeja de sofá del top muestra ventas. Precios locales $11.990–17.450 e internacionales a $19–44 mil; nadie llega mañana. Nuestro $15.990 está en rango, pero no hay señal de que se venda.",
+      "top10": [
+        {
+          "titulo": "Bandeja Mesa Bambú Para Brazo De Sofá Cl",
+          "precio_clp": 17450,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mesa De Sofá Portátil Con Soporte Sofá C",
+          "precio_clp": 16990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mesa Bandeja Sofá Bambú Plegable Clip Ap",
+          "precio_clp": 14990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bandeja Sofá Bambú Clip Reposabrazos Mes",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bandeja De Clip De Brazo De Sofá Sofá De",
+          "precio_clp": 44016,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Mesa Auxiliar Bambú Clip Para Brazo Sofá",
+          "precio_clp": 11990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bandeja De Madera Para Mesa Con Abrazade",
+          "precio_clp": 19466,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Bandeja Sofá Bambú Reposabrazos Mesa Aux",
+          "precio_clp": 15990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bandeja De Mesa De Madera Con Abrazadera",
+          "precio_clp": 42562,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Bandeja De Sofá Sillon De Madera Teca Fl",
+          "precio_clp": 40733,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-159": {
+      "fecha": "2026-11-30",
+      "busqueda": "hacha-pala-plegable-camping",
+      "url": "https://listado.mercadolibre.cl/hacha-pala-plegable-camping",
+      "resultados": "163 resultados",
+      "precio_min_clp": 4600,
+      "precio_mediana_clp": 21276,
+      "precio_mediana_con_ventas_clp": 21310,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 2,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda moderada: palas plegables tácticas con +100 vendidos a ~$21.300; los kits pala+hacha más completos ($76–100 mil) no muestran ventas. Nadie llega mañana. Nuestro $22.990 está en línea con la mediana con ventas ($21.310).",
+      "top10": [
+        {
+          "titulo": "Kit Multifuncional Camping - Pala Hacha",
+          "precio_clp": 99990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala Plegable Para Camping Con Hacha Zod",
+          "precio_clp": 76297,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Set De Pala Y Hacha De Supervivencia Par",
+          "precio_clp": 85690,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Pala De Camping Hacha Sierra Cuchillo Su",
+          "precio_clp": 11990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala Acero Plegable Camping",
+          "precio_clp": 10111,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala De Camping Plegable Tactica De Supe",
+          "precio_clp": 21310,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala Para Camping Hacha, Cuchillo Y Sier",
+          "precio_clp": 9990,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala De Camping Hacha, Sierra Y Cuchillo",
+          "precio_clp": 13990,
+          "vendidos": "+50",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala Plegable 2 En 1 Campaña Outdoor Cam",
+          "precio_clp": 4600,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pala De Camping Plegable Tactica De Supe",
+          "precio_clp": 21276,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-161": {
+      "fecha": "2026-11-30",
+      "busqueda": "lavadora-manual-portatil",
+      "url": "https://listado.mercadolibre.cl/lavadora-manual-portatil",
+      "resultados": "226 resultados",
+      "precio_min_clp": 12167,
+      "precio_mediana_clp": 19990,
+      "precio_mediana_con_ventas_clp": 12719,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 0,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "No se encontró la lavadora manual de pistón: las búsquedas devuelven mini lavadoras plegables eléctricas ($16–27 mil, sin ventas visibles) e hidrolavadoras. Sin demanda probada del producto exacto; la mediana con ventas ($12.719) es de otro producto.",
+      "top10": [
+        {
+          "titulo": "Mini Lavadora Portatil Plegable 5l",
+          "precio_clp": 16300,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Lavadora Portátil Plegable 2kg 220v",
+          "precio_clp": 64593,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Lavadora Portatil Lavadora Plegable",
+          "precio_clp": 19990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Lavadora Portatil Plegable Centrifu",
+          "precio_clp": 26161,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Lavadora Portatil Plegable Centrifu",
+          "precio_clp": 26971,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Aspiradora De Agua Lava Alfombras Tapiz",
+          "precio_clp": 71990,
+          "vendidos": "+500",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Lavadora Portátil De Alta Presión Con 2",
+          "precio_clp": 12167,
+          "vendidos": "+500",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Hidrolavadora Inalámbrica Tomate Lava Re",
+          "precio_clp": 12719,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Hidrolavadora Portátil a Batería de con",
+          "precio_clp": 12220,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Cortina Blackout Portátil Cortable 145x3",
+          "precio_clp": 15029,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real",
+      "nota": "2 intentos (lavadora-manual-portatil, lavadora-manual-piston); ninguno mostró la lavadora de pistón. La foto es de mini lavadoras eléctricas."
+    },
+    "P-163": {
+      "fecha": "2026-11-30",
+      "busqueda": "kit-barco-en-botella",
+      "url": "https://listado.mercadolibre.cl/kit-barco-en-botella",
+      "resultados": "829 resultados",
+      "precio_min_clp": 9990,
+      "precio_mediana_clp": 80795,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 6,
+      "max_vendidos": "",
+      "lectura": "Sin demanda probada: ningún barco en botella del top tiene ventas; 6 de 10 son internacionales caros ($48–310 mil) y hay decorativos de $9.990. Mercado chico y de nicho; nuestro $22.990 no tiene referencia de ventas.",
+      "top10": [
+        {
+          "titulo": "Barco En Botella Decorativo 27 Cm Con Ba",
+          "precio_clp": 115429,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Barco A Prueba De Hundimiento En Botella",
+          "precio_clp": 73719,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Kit Modelo Barco Uss Constitution En Bot",
+          "precio_clp": 51119,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Lego Ideas Ship In A Bottle Kit De Const",
+          "precio_clp": 310043,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Kit De Barco Pirata En Una Botella: Incl",
+          "precio_clp": 48818,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Barco Pirata En Una Caja, Botella, Mesa",
+          "precio_clp": 110408,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Modelo De Barco De Botellas 962 Bottle S",
+          "precio_clp": 80795,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Botella Deriva Perla Negra Barco Pirata",
+          "precio_clp": 9990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Maqueta De Barco Black Pearl Caribbean P",
+          "precio_clp": 58504,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Barco Pirata En Botella Decorativo Para",
+          "precio_clp": 99999,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-166": {
+      "fecha": "2026-11-30",
+      "busqueda": "mini-pedalera-estatica",
+      "url": "https://listado.mercadolibre.cl/mini-pedalera-estatica",
+      "resultados": "68 resultados",
+      "precio_min_clp": 16790,
+      "precio_mediana_clp": 32990,
+      "precio_mediana_con_ventas_clp": 21790,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 0,
+      "max_vendidos": "+10mil vendidos",
+      "lectura": "Demanda muy probada: pedaleras con +10mil ($16.790), +5mil ($17.222) y +1000 ($38.790) vendidos. Nadie llega mañana en el top; mediana con ventas $21.790. Nuestro $29.990 queda sobre la mediana, comparable a la mini bici con pantalla.",
+      "top10": [
+        {
+          "titulo": "Pedalera Ejercitador De Manos Y Pies Con",
+          "precio_clp": 16790,
+          "vendidos": "+10mil",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Bicicleta Estática Pedalera Con Pan",
+          "precio_clp": 38790,
+          "vendidos": "+1000",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bike Spinning Pedalera Home Fitness Con",
+          "precio_clp": 17222,
+          "vendidos": "+5mil",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bicicleta Pedalera Adulto Mayor Home Reh",
+          "precio_clp": 21790,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Bicicleta Fija Plegable Ejercitador",
+          "precio_clp": 36990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bike Spinning Pedalera Home Fitness Con",
+          "precio_clp": 17588,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Pedalera Eléctrica Mini Bike Blanca Está",
+          "precio_clp": 44220,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Minibicicleta Pedalera Estatica Con Pant",
+          "precio_clp": 49990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Bike Spinning Pedalera Home Fitness Con",
+          "precio_clp": 21790,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Mini Bicicleta Estática Pedalera Con Pan",
+          "precio_clp": 32990,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-169": {
+      "fecha": "2026-11-30",
+      "busqueda": "carpa-tipi-infantil",
+      "url": "https://listado.mercadolibre.cl/carpa-tipi-infantil",
+      "resultados": "292 resultados",
+      "precio_min_clp": 14290,
+      "precio_mediana_clp": 24000,
+      "precio_mediana_con_ventas_clp": 19980,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 3,
+      "top10_internacional": 1,
+      "max_vendidos": "+1000 vendidos",
+      "lectura": "Demanda probada: carpas tipi infantiles con +1000 y varios +500 vendidos a $14.290–25.288; mediana con ventas $19.980. 5 de 10 llegan mañana y 3 son oficiales. Nuestro $22.990 queda algo sobre la mediana.",
+      "top10": [
+        {
+          "titulo": "Carpa Tipi Infantil Casa De Juegos De Ni",
+          "precio_clp": 14290,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Pieza De Niños Para Decoracio",
+          "precio_clp": 15990,
+          "vendidos": "+500",
+          "llega_manana": true,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Pieza De Niños Para Decoracio",
+          "precio_clp": 19980,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Pieza De Niños Para Decoracio",
+          "precio_clp": 17930,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Pieza De Niños Para Decoracio",
+          "precio_clp": 18980,
+          "vendidos": "+1000",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Infantil Con Luces Para Habit",
+          "precio_clp": 35998,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Tienda Tipi Infantil Para Juegos Y Lectu",
+          "precio_clp": 27790,
+          "vendidos": "+100",
+          "llega_manana": true,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa De Juguetes Extragrande Myfa Para",
+          "precio_clp": 47625,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Carpa Tipi Pieza De Niños Para Decoracio",
+          "precio_clp": 25288,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Carpa Tipi Tesorobebe Minimalista Decora",
+          "precio_clp": 24000,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        }
+      ],
+      "dato": "real"
+    },
+    "P-174": {
+      "fecha": "2026-11-30",
+      "busqueda": "cana-pescar-telescopica-carrete",
+      "url": "https://listado.mercadolibre.cl/cana-pescar-telescopica-carrete",
+      "resultados": "580 resultados",
+      "precio_min_clp": 5889,
+      "precio_mediana_clp": 11677,
+      "precio_mediana_con_ventas_clp": 33591,
+      "top10_llega_manana": 0,
+      "top10_oficial_o_lider": 1,
+      "top10_internacional": 4,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Demanda probada pero cara: kit de 2 cañas telescópicas +100 vendidos a $33.591 y caña infantil +500 a $11.677. Muchos internacionales baratos ($5.889–10.931) y nadie llega mañana. Nuestro $24.990 está entre la caña sola y el kit doble.",
+      "top10": [
+        {
+          "titulo": "Kit De Cañas De Pescar Telescópicas para",
+          "precio_clp": 33591,
+          "vendidos": "+100",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Set Caña Telescópica Bravmack Con Carret",
+          "precio_clp": 8263,
+          "vendidos": "+50",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Combo Pesca Okuma Cascade Caña Telescopi",
+          "precio_clp": 29990,
+          "vendidos": "+50",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Kit de Pesca con Caña Telescópica de 1.6",
+          "precio_clp": 18411,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "oficial": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Caña Telescópica LST Fishing GS-14 Niños",
+          "precio_clp": 11677,
+          "vendidos": "+500",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Set Pesca Caña De Pescar Telescopica Cañ",
+          "precio_clp": 11431,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Caña De Pesca Telescópica Con Carrete 1,",
+          "precio_clp": 5889,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Caña De Pescar Telescópica 1.8 M Con Car",
+          "precio_clp": 7259,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Kit Pesca Caña Telescópica Niños 1.8m Co",
+          "precio_clp": 22579,
+          "vendidos": "+25",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Kit Caña De Pescar Telescópica 1.2m Carr",
+          "precio_clp": 10931,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial": false,
+          "internacional": true
         }
       ],
       "dato": "real"
