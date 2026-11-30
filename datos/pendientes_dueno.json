@@ -478,6 +478,24 @@
    "asunto": "Cotización mayorista",
    "mensaje": "USD/unidad, envío, material, patente US12152333. Pedir antes del 10-dic. Objetivo ≤$7.500 puesto.",
    "nota": "Borrador del Negociador; nada fue enviado."
+  },
+  {
+   "id": "P-169",
+   "proveedor": "Máxima Design",
+   "fecha": "2026-11-30",
+   "estado": "por enviar",
+   "objetivo": "Costo puesto ≤ $11.000 (estimado, objetivo); pedir mínimo, stock antes del 15-dic, EN71, despacho por unidad.",
+   "nota": "Reemplaza [nombre de tu tienda]; venta $22.990.",
+   "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
+  },
+  {
+   "id": "P-166",
+   "proveedor": "Click Ventas / Todo Store",
+   "fecha": "2026-11-30",
+   "estado": "por enviar",
+   "objetivo": "Costo puesto ≤ $14.000 (estimado, objetivo); solo pilas.",
+   "nota": "Reemplaza [nombre de tu tienda]; venta $29.990.",
+   "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
   }
  ],
  "ordenes_muestra": [],
@@ -521,7 +539,27 @@
   "P-155 Mapa rascable 80x60: precio de proveedor y stock en Chile",
   "P-158 Bandeja de clip para sofá: precio de proveedor y stock en Chile",
   "P-161 Lavadora manual de pistón: precio de proveedor y stock en Chile",
-  "P-157 Juego Plinko de madera: buscar plinko / juego de destreza en Dropi (precio y stock en Chile)"
+  "P-157 Juego Plinko de madera: buscar plinko / juego de destreza en Dropi (precio y stock en Chile)",
+  {
+   "id": "P-159",
+   "buscar": "pala plegable, hacha, multiherramienta camping"
+  },
+  {
+   "id": "P-163",
+   "buscar": "barco en botella, terrario, kit manualidades"
+  },
+  {
+   "id": "P-166",
+   "buscar": "pedalera, mini bicicleta"
+  },
+  {
+   "id": "P-169",
+   "buscar": "carpa tipi, carpa infantil"
+  },
+  {
+   "id": "P-174",
+   "buscar": "caña de pescar, set pesca, carrete"
+  }
  ],
  "planes_de_prueba": []
 }

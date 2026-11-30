@@ -12911,7 +12911,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado; posible arma blanca, consultar a Legal.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -12933,6 +12933,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Cotización con falta_cotizar; pasa marcado como estimado."
     }
    ],
    "legal": {
@@ -12995,7 +13000,14 @@
      "veredicto": "dudoso",
      "dato": "real (link) sin precio mayorista; no válido para TEST"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-30",
+    "mejor": null,
+    "dato": "estimado",
+    "falta_cotizar": true,
+    "nota": "Solo precios retail de referencia; sin precio de proveedor real (ni Dropi, AliExpress, mayorista ni cotización). No puede dar TEST."
+   }
   },
   {
    "id": "P-160",
@@ -13175,7 +13187,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: frágil; parecido al kit 3D visto.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13197,6 +13209,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Cotización con falta_cotizar; pasa marcado como estimado."
     }
    ],
    "legal": {
@@ -13251,7 +13268,14 @@
      "veredicto": "dudoso",
      "dato": "real (link) sin precio mayorista; no válido para TEST"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-30",
+    "mejor": null,
+    "dato": "estimado",
+    "falta_cotizar": true,
+    "nota": "Solo precios retail de referencia; sin precio de proveedor real (ni Dropi, AliExpress, mayorista ni cotización). No puede dar TEST."
+   }
   },
   {
    "id": "P-164",
@@ -13335,7 +13359,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13357,6 +13381,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Cotización con falta_cotizar; pasa marcado como estimado."
     }
    ],
    "legal": {
@@ -13422,7 +13451,14 @@
      "veredicto": "dudoso",
      "dato": "real (link) sin precio mayorista; no válido para TEST"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-30",
+    "mejor": null,
+    "dato": "estimado",
+    "falta_cotizar": true,
+    "nota": "Solo precios retail de referencia; sin precio de proveedor real (ni Dropi, AliExpress, mayorista ni cotización). No puede dar TEST."
+   }
   },
   {
    "id": "P-167",
@@ -13576,7 +13612,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13598,6 +13634,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Cotización con falta_cotizar; pasa marcado como estimado."
     }
    ],
    "legal": {
@@ -13663,7 +13704,14 @@
      "veredicto": "dudoso",
      "dato": "real (link) sin precio mayorista; no válido para TEST"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-30",
+    "mejor": null,
+    "dato": "estimado",
+    "falta_cotizar": true,
+    "nota": "Solo precios retail de referencia; sin precio de proveedor real (ni Dropi, AliExpress, mayorista ni cotización). No puede dar TEST."
+   }
   },
   {
    "id": "P-170",
@@ -13893,7 +13941,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -13915,6 +13963,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "finanzas",
+     "nota": "Cotización con falta_cotizar; pasa marcado como estimado."
     }
    ],
    "legal": {
@@ -13980,7 +14033,14 @@
      "veredicto": "dudoso",
      "dato": "real (link) sin precio mayorista; no válido para TEST"
     }
-   ]
+   ],
+   "cotizacion": {
+    "fecha": "2026-11-30",
+    "mejor": null,
+    "dato": "estimado",
+    "falta_cotizar": true,
+    "nota": "Solo precios retail de referencia; sin precio de proveedor real (ni Dropi, AliExpress, mayorista ni cotización). No puede dar TEST."
+   }
   },
   {
    "id": "P-175",
@@ -14102,15 +14162,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: kits de varias marcas en Lider (géiser $29.990) y ML; precio genérico estimado.",
    "url": "https://www.mercadolibre.cl/shorts/clips/cZS3S2/kit-ciencia-14-1-experimentos-stem-laboratorio-ninos",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificado EN71/fichas de reactivos, advertencias en español"
+   }
   },
   {
    "id": "P-178",
@@ -14124,15 +14200,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: publicado en Paris y Falabella; precio no leído. Frágil.",
    "url": "https://www.paris.cl/dispensador-bebidas-vidrio-soporte-grifo-5-litros-jugos-MKTMZQMI7O.html",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Grado alimenticio / sin marcas"
+   }
   },
   {
    "id": "P-179",
@@ -14146,15 +14238,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: Paris $20.000, Falabella $11.990, Lider $43.990.",
    "url": "https://www.paris.cl/alcancia-electronica-huella-celeste-MKAYJMKNUE.html",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Tapa de pilas con tornillo, advertencia de edad"
+   }
   },
   {
    "id": "P-180",
@@ -14168,15 +14276,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: Rocketbook original $50.990 en Lider; genérico estimado.",
    "url": "https://www.lider.cl/ip/articulos-escolares/cuaderno-rocketbook-new-core-reutilizable-en-espiral-a4-gris/00081005688468",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Patente Rocketbook (Canadá); no usar marca ni app"
+   }
   },
   {
    "id": "P-181",
@@ -14190,15 +14314,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: set tipo Waboba $19.990 en Easy.",
    "url": "https://www.falabella.com/falabella-cl/shop/beach-tenis",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "No usar Waboba; pelota simple"
+   }
   },
   {
    "id": "P-182",
@@ -14212,15 +14352,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: existe en Easy y Paris; precio no leído. Voluminoso.",
    "url": "https://www.easy.cl/deslizador-tobogan-de-agua-con-borde-342mx213m-bestway-mkk8tzprn3/p",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Advertencias en español; sin marca Bestway"
+   }
   },
   {
    "id": "P-183",
@@ -14234,15 +14390,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: hipótesis por temporada, sin evidencia en Chile.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Grado alimenticio / sin marcas"
+   }
   },
   {
    "id": "P-184",
@@ -14256,15 +14428,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: viral afuera, sin verificar en Chile.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Imán encapsulado con ensayo de juguetes o no pasa; patentes Zuru"
+   }
   },
   {
    "id": "P-185",
@@ -14278,15 +14466,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: temporada de calor; sin precios.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Informe UPF real; sin promesas de salud"
+   }
   },
   {
    "id": "P-186",
@@ -14300,15 +14504,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: genérico muy común, posible guerra de precios.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Sin cargador de pared; rotulado y garantía"
+   }
   },
   {
    "id": "P-187",
@@ -14322,15 +14542,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: común en Chile; competencia de librerías.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Certificado no toxicidad EN71-3/ASTM D-4236"
+   }
   },
   {
    "id": "P-188",
@@ -14344,15 +14580,31 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: competencia fuerte, riesgo de precio bajo.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "filtrado",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-11-30"
+    },
+    "condicion": "Contenido sin sexo explícito y original"
+   }
   }
  ]
 }
