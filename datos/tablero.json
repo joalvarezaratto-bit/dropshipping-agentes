@@ -13807,6 +13807,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (en_riesgo/en_riesgo). Certificación de seguridad infantil, advertencias en español, revisar patentes."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -13819,6 +13824,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificación de seguridad infantil, advertencias en español, revisar patentes."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "resumen": "estimado; sin datos de Trends; estable todo el año",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Marcas conocidas (Infantino $49.990-59.990, Chicco, Mifold $79.990) a 2,5-4x el precio objetivo; etapa marcas; tarde",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; retail booster Falabella $38.990-89.990 (sillas rígidas, no booster de tela)",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "resumen": "Seguridad infantil: sin respaldo no protege; ajuste a la silla"
+    },
+    "materiales": {
+     "resumen": "Costuras dobles, arnés, espuma firme; pedir EN 16120/EN 1272 y EN 71-3; sin informes de laboratorio, descartar"
+    }
    }
   },
   {
@@ -13845,6 +13876,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (en_riesgo/en_riesgo). Certificados BPA/ftalatos y seguridad; no usar Stokke/Flexi Bath; si no hay documentos, descartar."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -13857,6 +13893,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificados BPA/ftalatos y seguridad; no usar Stokke/Flexi Bath; si no hay documentos, descartar."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "resumen": "estimado; estable, leve alza en verano",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Falabella Bebesit $18.990, BabyMine $24.990, otras; descuentos 44-66%; etapa marcas; tarde",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; retail $18.990-24.990: precio estimado iguala el tope; guerra de precios fuerte",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "resumen": "Olor a plástico, durabilidad corta; solo 5 reseñas en Paris (4,8)"
+    },
+    "materiales": {
+     "resumen": "PP sin BPA + silicona/TPE; EN 17072; sin informes, descartar"
+    }
    }
   },
   {
@@ -14066,6 +14128,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Legal ok (pasa/pasa). Vender como comodidad, sin promesas de dolor/salud."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -14078,6 +14145,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Vender como comodidad, sin promesas de dolor/salud."
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "resumen": "estimado; estable, más en invierno",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 6,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre",
+     "resumen": "Sodimac piso de goma antifatiga $18.990; Lider $99.990; sin marca dominante; video débil",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; objetivo $17.990 ≈ Sodimac $18.990",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "resumen": "Real (EE.UU.): se resbala y se enrosca; evitable con buena base y bordes; voluminoso para devolver"
+    },
+    "materiales": {
+     "resumen": "PU/NBR ≥19 mm con base antideslizante; ASTM D3574; revisar ftalatos si PVC"
+    }
    }
   },
   {
@@ -14174,6 +14267,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -14186,6 +14284,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificado EN71/fichas de reactivos, advertencias en español"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "resumen": "estimado; pico Navidad: con China ya es tarde (límite ~26-nov); solo stock local, pedir como máximo el 17-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 8,
+     "carril_recomendado": "ambos",
+     "resumen": "Muchos kits en retail ($12.990-30.990), sin marca dominante en genéricos; video muy bueno; urgencia por fecha",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; retail Falabella $26.500-29.990, Lider $30.990; $29.990 está en el tope",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "resumen": "Piezas que faltan, instrucciones en inglés, químicos mal rotulados"
+    },
+    "materiales": {
+     "resumen": "EN 71-4 y EN 71-3; SDS de cada sustancia; gafas incluidas"
+    }
    }
   },
   {
@@ -14250,6 +14374,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -14262,6 +14391,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Tapa de pilas con tornillo, advertencia de edad"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "resumen": "estimado; Navidad: ya tarde con China; stock local hasta 17-dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 8,
+     "carril_recomendado": "ambos",
+     "resumen": "Falabella ANIKIDS $11.990, Paris $20.000, otras $16.990-24.875; video muy bueno; solo vale con precio ≤ ~$17.000",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; piso $11.990 bajo el precio estimado $22.000; guerra de precios",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "resumen": "Huella a veces simbólica (publicidad engañosa); electrónica barata falla"
+    },
+    "materiales": {
+     "resumen": "ABS grueso, tapa de pilas con tornillo; EN 71-1/-3, EN 62115"
+    }
    }
   },
   {
@@ -14326,6 +14481,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "analisis",
+     "nota": "Analistas corrieron (sin lectura de ML)."
     }
    ],
    "legal": {
@@ -14338,6 +14498,32 @@
      "fecha": "2026-11-30"
     },
     "condicion": "No usar Waboba; pelota simple"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 6,
+     "resumen": "estimado; verano dic-feb, pico enero; China hoy llega 14-28 dic",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 8,
+     "carril_recomendado": "ambos",
+     "resumen": "Waboba presente en Easy/Falabella/Lider; set genérico en Easy $19.990; etapa marcas; tarde si no baja el precio",
+     "dato": "retail real con link; anuncios no verificados"
+    },
+    "marketplaces": {
+     "fuente_ml": "sin_lectura",
+     "resumen": "Sin lectura ML; set Easy $19.990 vs objetivo $22.990; sets baratos $9.990-10.690",
+     "dato": "retail real; ML pendiente de /ml"
+    },
+    "resenas": {
+     "riesgo_devolucion": 7,
+     "resumen": "Poca reseña; tela absorbe agua; riesgo bajo de devolución"
+    },
+    "materiales": {
+     "resumen": "Neopreno/EVA celda cerrada, pelota blanda; EN 71-1/-3; no copiar Waboba (patentes en pelota)"
+    }
    }
   },
   {
