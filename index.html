@@ -119,6 +119,13 @@ input[type=number],input[type=search],select,input[type=text]{width:100%;border:
 .mi:first-child{border-top:0}
 @media(max-width:600px){.mi{grid-template-columns:1fr}}
 .mi .res{font-size:13px;font-weight:600;margin-top:4px}
+.hoja{grid-column:1/-1;background:#f6f4ef;border-radius:12px;padding:4px 14px;margin-top:2px}
+.hoja summary{cursor:pointer;font-weight:700;padding:8px 0}
+.hoja h5{margin:12px 0 4px;font-size:14px}
+.hoja ol,.hoja ul{margin:0;padding-left:20px;font-size:14px}
+.hoja li{margin:3px 0}
+.hoja .sem{width:100%;border-collapse:collapse;font-size:14px}
+.hoja .sem td,.hoja .sem th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
 /* panel lateral */
 .drawer-bg{position:fixed;inset:0;background:#0006;z-index:40;display:none}
 .drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--bg);z-index:41;overflow-y:auto;transform:translateX(100%);transition:transform .22s ease;padding:0 0 40px}
@@ -239,7 +246,7 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
 <section class="page" id="p-meiggs">
  <h2>Lista para Meiggs</h2>
  <p class="lead">Llévala en el celular. Por cada producto que encuentres, anota el precio por unidad y te digo al tiro si sirve. Al final toca <b>"Copiar resultados"</b> y pégalos en el chat: el equipo los usa como costo real.</p>
- <div class="help">💡 Pide precio <b>por 1, por 3 y por 10 unidades</b>, pregunta si dan <b>factura</b> y saca una <b>foto</b> del producto y de su etiqueta. <b>No compres nada todavía</b>: primero elegimos el producto con todos los costos.</div>
+ <div class="help">💡 Pide precio <b>por 1, por 3 y por 10 unidades</b>, pregunta si dan <b>factura</b> y saca una <b>foto</b> del producto y de su etiqueta. <b>No compres stock todavía</b>: primero elegimos el producto con todos los costos. Si un producto trae <b>📋 Hoja de compra</b>, ábrela: dice qué preguntar, qué revisar y cuándo puedes llevar 1 muestra.</div>
  <div class="card" id="meiggs"></div>
  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
   <button class="talkbtn" onclick="copiarMeiggs()">📋 Copiar resultados para el chat</button>
@@ -474,14 +481,31 @@ function pintarMeiggs(){const g=mGuardado();const it=MEI.items||[];
  document.getElementById("meiggs").innerHTML=it.length?it.map(x=>{const v=g[x.id]||{};const real=num(x.resultado?.costo_clp??x.resultado?.precio_clp??x.resultado);
   return `<div class="mi"><div><span class="id">${esc(x.id)}</span> <b>${esc(POR[x.id]?.nombre||x.buscar)}</b>${(CFG.foco?.productos||[]).includes(x.id)?' <span class="chip info">candidato</span>':""}
    <div class="small">${esc(x.buscar)}</div>
-   <div class="small muted">En ML se vende a ${clp(x.precio_ml_clp)} (${esc(x.vendidos_ml||"")}) · <b style="color:var(--ink)">pagar máximo ${clp(x.precio_maximo_clp)}</b>, ideal ${clp(x.precio_ideal_clp)}${x.nota?" · "+esc(x.nota):""}</div>
+   <div class="small muted">${x.hoja?`Lo venderíamos a <b style="color:var(--ink)">${clp(x.hoja.precio_venta_clp)}</b> · <b style="color:var(--ink)">pagar máximo ${clp(x.hoja.semaforo.amarillo.con)} con factura o ${clp(x.hoja.semaforo.amarillo.sin)} sin factura</b>`:`En ML se vende a ${clp(x.precio_ml_clp)} (${esc(x.vendidos_ml||"")}) · <b style="color:var(--ink)">pagar máximo ${clp(x.precio_maximo_clp)}</b>, ideal ${clp(x.precio_ideal_clp)}${x.nota?" · "+esc(x.nota):""}`}</div>
    ${real?`<div class="res" style="color:var(--green)">Ya registrado: ${clp(real)}</div>`:`<div class="res" id="mr-${esc(x.id)}"></div>`}</div>
    <div><input type="number" inputmode="numeric" placeholder="Precio por unidad" value="${esc(v.p||"")}" oninput="mSet('${esc(x.id)}','p',this.value)">
-   <label style="font-weight:400;display:flex;gap:6px;align-items:center;margin:6px 0 0"><input type="checkbox" ${v.f?"checked":""} onchange="mSet('${esc(x.id)}','f',this.checked)"> da factura</label></div></div>`}).join(""):'<p class="empty">La lista se está preparando.</p>';
+   <label style="font-weight:400;display:flex;gap:6px;align-items:center;margin:6px 0 0"><input type="checkbox" ${v.f?"checked":""} onchange="mSet('${esc(x.id)}','f',this.checked)"> da factura</label></div>${hojaHTML(x)}</div>`}).join(""):'<p class="empty">La lista se está preparando.</p>';
  it.forEach(x=>mRes(x.id))}
+function hojaHTML(x){const h=x.hoja;if(!h)return"";const S=h.semaforo,li=a=>(a||[]).map(t=>`<li>${esc(t)}</li>`).join("");
+ return `<details class="hoja"><summary>📋 Hoja de compra</summary>
+  <h5>Cuánto pagar como máximo (por unidad)</h5>
+  <table class="sem"><tr><th></th><th>Con factura</th><th>Sin factura</th></tr>
+  <tr><td>🟢 Excelente</td><td>hasta ${clp(S.verde.con)}</td><td>hasta ${clp(S.verde.sin)}</td></tr>
+  <tr><td>🟡 Sirve</td><td>hasta ${clp(S.amarillo.con)}</td><td>hasta ${clp(S.amarillo.sin)}</td></tr>
+  <tr><td>🔴 No comprar</td><td>más de ${clp(S.amarillo.con)}</td><td>más de ${clp(S.amarillo.sin)}</td></tr></table>
+  ${h.plan_b?`<p class="small">${esc(h.plan_b)}</p>`:""}
+  <h5>Preguntas al vendedor</h5><ol>${li(h.preguntas)}</ol>
+  <h5>Revisar con tus manos</h5><ul>${li(h.revisar)}</ul>
+  <h5>Qué anotar y fotografiar</h5><ul>${li(h.anotar)}</ul>
+  ${h.si_sirve?`<p class="small"><b>${esc(h.si_sirve)}</b></p>`:""}</details>`}
 function mSet(id,k,val){const g=mGuardado();g[id]=g[id]||{};g[id][k]=val;localStorage.setItem("meiggs",JSON.stringify(g));mRes(id)}
 function mRes(id){const el=document.getElementById("mr-"+id);if(!el)return;const x=(MEI.items||[]).find(i=>i.id===id);const v=mGuardado()[id]||{};const p=num(v.p);
  if(!p){el.textContent="";return}
+ if(x.hoja){const S=x.hoja.semaforo,k=v.f?"con":"sin",fx=v.f?"con factura":"sin factura";
+  if(p<=S.verde[k]){el.style.color="var(--green)";el.textContent=`🟢 Excelente (${fx}): puedes llevar 1 muestra si tú decides.`}
+  else if(p<=S.amarillo[k]){el.style.color="#8a5a0f";el.textContent=`🟡 Sirve (${fx}), pero justo: pregunta precio por 3 o 5.`}
+  else{el.style.color="var(--red)";el.textContent=`🔴 No comprar: pasa el máximo ${fx} por ${clp(p-S.amarillo[k])}.`}
+  return}
  const r=cuenta(num(x.precio_ml_clp)||0,p,!!v.f);
  el.style.color=p<=x.precio_maximo_clp&&r.ok?"var(--green)":p<=x.precio_maximo_clp?"#8a5a0f":"var(--red)";
  el.textContent=p<=x.precio_maximo_clp?(r.ok?`✅ Sirve: ganarías ~${clp(r.g)} por unidad`:`🟡 Bajo el máximo, pero deja poco (${clp(r.g)}): pide precio por 10`):`❌ Caro: pasa el máximo por ${clp(p-x.precio_maximo_clp)}`}

@@ -20,7 +20,46 @@
       "nota": "Equipo ML 2026-11-30: vender la 8x3 a $16.490 (no $17.790). Costo máximo por unidad, con factura / sin factura: $4.010/$3.370 si se vende a $12.590; $4.990/$4.190 a $13.990; $5.690/$4.780 a $14.990; $6.390/$5.370 a $16.490; $7.000/$5.880 a $17.790. Si la 8x3 con kit cuesta más de $7.000 con factura, no sirve. Pide boleta/factura. Revisa con huincha que sea 8x3, paño rectangular (no tubular) y hilo grueso.",
       "ml_url": "https://listado.mercadolibre.cl/malla-proteccion-gatos",
       "resultado": null,
-      "medida_regex": "[68]\\s*x\\s*3|3\\s*x\\s*[68]"
+      "medida_regex": "[68]\\s*x\\s*3|3\\s*x\\s*[68]",
+      "hoja": {
+        "fecha": "2026-11-30",
+        "precio_venta_clp": 16490,
+        "plan_b": "Si no hay 8x3, la 6x3: máximo $5.690 con factura o $4.780 sin factura.",
+        "semaforo": {
+          "verde": {
+            "con": 5690,
+            "sin": 4780
+          },
+          "amarillo": {
+            "con": 6390,
+            "sin": 5370
+          }
+        },
+        "preguntas": [
+          "¿Cuánto cuesta 1 unidad? ¿Y si llevo 3 o 5?",
+          "¿Me da factura o boleta?",
+          "¿Qué trae el kit? ¿Cuántos ganchos, cuántos metros de cuerda y cuántos tarugos?",
+          "Si el kit trae pocos ganchos, ¿cuánto cuestan los ganchos sueltos?",
+          "¿El hilo es monofilamento (un hilo grueso solo) o multifilamento (hilos finos trenzados)?",
+          "¿De qué color es? ¿Tiene protección para el sol (UV)? Si dice que sí, ¿lo dice el envase?",
+          "¿Se puede cortar sin que se desarme?",
+          "¿Siempre la tiene? ¿Cada cuánto repone?"
+        ],
+        "revisar": [
+          "Estírala: tiene que ser un paño rectangular, con esquinas rectas. Si es tubular o en forma de cono, no sirve.",
+          "Mídela con huincha, aunque sea un tramo. Fíjate que la etiqueta diga 8x3.",
+          "El hilo: que sea grueso (meta 0,7 mm o más, como un cable de audífono delgado). Tira fuerte de un hilo.",
+          "La abertura: que no pase un dedo fácilmente.",
+          "Cuenta las piezas del kit, si el envase se puede abrir."
+        ],
+        "anotar": [
+          "Nombre de la tienda y número de local.",
+          "Precio por 1 unidad y por varias, con y sin factura.",
+          "Foto de la malla, del kit y de la etiqueta.",
+          "Lo que respondió a las preguntas del kit, el hilo, el sol y el corte."
+        ],
+        "si_sirve": "Verde o amarillo: puedes comprar 1 muestra (es tu decisión de plata). Rojo: no compres, pero anota el precio igual."
+      }
     },
     {
       "id": "P-136",
