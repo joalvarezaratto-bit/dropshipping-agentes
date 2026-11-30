@@ -31,6 +31,7 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 | `dropi_chrome.json` | Precios de proveedor de Dropi Chile (stock en Chile) leídos desde el Chrome del dueño con su sesión; sin envío (se ve solo al crear pedido) |
 | `mayoristas_chrome.json` | Mayoristas y distribuidores chilenos (precio, mínimo, contacto público) leídos desde el Chrome del dueño; si no publican precio, queda null |
 | `tendencias_chrome.json` | Productos virales en TikTok (búsquedas públicas, sin sesión) con costo de Dropi y precio de MercadoLibre; lo llena `/tendencias` en el Mac del dueño |
+| `equipo_tiktok.json` | Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos, Jefe de tendencias) |
 | `fotos/<id>/` | Capturas reales (MercadoLibre, Dropi, AliExpress) guardadas desde el Chrome del dueño para el Curador de diseño |
 | `config.json` | Horarios, topes, rotación de fuentes del Cazador |
 | `reglas_legales.md` / `checklist.md` | Reglas de Legal y checklist del Juez |
@@ -39,6 +40,9 @@ Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube ab
 `index.html` (GitHub Pages) lee los JSON de `datos/` y muestra embudo, TEST, tablero, registro, proveedores, caja y pendientes del dueño. No necesita compilarse.
 
 El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conversar con el dueño: `.claude/commands/director.md` (`/director`).
+
+## Equipo TikTok
+Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el Mac con Chrome) lee TikTok, Dropi y MercadoLibre; en la nube el **Radar global** ve lo viral fuera de Chile, el **Analista de ola** mide si llegamos a tiempo, el **Analista de creativos** ve si podemos hacer un video que venda, y el **Jefe de tendencias** elige qué entra a la cola (`turno.md`, paso 1b).
 
 ## Consejo de mentores
 En `mentores/` hay una base de conocimiento por cada tutor estudiado (Fogarty, St-Germain, Mr. Click, Ben Heath, etc.) y en `.claude/agents/mentor-*.md` un bot que razona con sus criterios públicos. Opinan sobre los productos antes del Juez y el dueño puede hablar con ellos con `/mentor <nombre>` o reunirlos con `/mentor consejo P-NNN`. **Los mentores opinan, no deciden**, y no son las personas reales.

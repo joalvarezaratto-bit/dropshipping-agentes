@@ -27,9 +27,18 @@ Ids correlativos: siguiente número después del mayor `P-NNN` existente.
 
 ## 1. Cazador (si la cola está baja)
 Si (`cola` + `filtrado`) < `cola_minima`:
-- **Primero Dropi (decisión del dueño 2026-11-30):** si en `datos/dropi_chrome.json` → `catalogo` hay 3 o más productos con `prometedor: true` que no están en `vistos.json`, usa la fuente `catalogo_dropi` (aunque la cola no esté baja). Si no, y en `datos/tendencias_chrome.json` → `productos` hay 3 o más `prometedor: true` que no están en `vistos.json`, usa `tendencias_tiktok`. Si no, elige la fuente de `config.fuentes_cazador` con fecha más antigua (las `null` primero). **Equilibrio de carriles:** si en los últimos 3 días no salió ningún producto de un carril hacia `proveedores`, prefiere una fuente que alimente ese carril (mercadolibre_chile para MercadoLibre; anuncios_meta_tiktok para anuncios).
+- **Primero Dropi (decisión del dueño 2026-11-30):** si en `datos/dropi_chrome.json` → `catalogo` hay 3 o más productos con `prometedor: true` que no están en `vistos.json`, usa la fuente `catalogo_dropi` (aunque la cola no esté baja). Si no, elige la fuente de `config.fuentes_cazador` con fecha más antigua (las `null` primero). **Equilibrio de carriles:** si en los últimos 3 días no salió ningún producto de un carril hacia `proveedores`, prefiere una fuente que alimente ese carril (mercadolibre_chile para MercadoLibre; anuncios_meta_tiktok para anuncios).
 - Llama a `cazador-de-productos` con la fuente, tope 12, y pídele que lea `datos/vistos.json`.
 - Agrega cada candidato que no esté en `vistos` (compara el nombre en minúsculas y sin tildes; descarta también si es casi igual) como producto nuevo en estado `cola` (si trae `dropi`, guárdalo tal cual en el producto: es su proveedor con costo real). Agrega sus nombres a `vistos.json` y pon la fecha de hoy a la fuente usada.
+
+## 1b. Equipo TikTok (tendencias)
+Corre **una vez al día en el turno de las 15 UTC**, y además en cualquier turno si `datos/tendencias_chrome.json` → `productos` tiene 3 o más productos nuevos (fecha de hoy o ayer) que no están en `vistos.json`. Si `datos/equipo_tiktok.json` ya tiene un informe de hoy y no hay productos nuevos, sáltalo.
+1. `tiktok-radar-global` (tope 8): productos virales fuera de Chile.
+2. Con la lista unida (productos de `tendencias_chrome.json` no vistos + los del Radar, máximo 12), lanza **en paralelo** `tiktok-analista-de-ola` (tope 6) y `tiktok-analista-de-creativos` (tope 6).
+3. `tiktok-jefe-de-tendencias` (tope 0) con todo lo anterior → candidatos.
+4. Agrega cada candidato que no esté en `vistos` como producto nuevo en estado `cola` con `fuente: "equipo_tiktok"` (guarda tal cual sus campos `tiktok` y `dropi`). Agrega los nombres a `vistos.json`.
+5. Guarda el informe del turno en `datos/equipo_tiktok.json` → `informes` (`{"fecha","radar":[nombres],"ola":[...],"creativos":[...],"elegidos":[nombres],"descartados":[...],"resumen"}`; deja solo los últimos 14) y menciona el `resumen` en el informe del Director.
+Los productos del equipo TikTok siguen el camino normal desde Legal. El Analista de anuncios (`espia-de-anuncios`) y el Juez deben ver su campo `tiktok`.
 
 ## 2. Legal (portero, cada turno)
 Para todos los productos en `cola` (máximo 20 por turno):
