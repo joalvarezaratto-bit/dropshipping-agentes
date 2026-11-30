@@ -10392,7 +10392,7 @@
     },
     {
       "id": "P-122",
-      "nombre": "Red de seguridad para balcón y ventana para gatos (3x1 m, con kit de fijación)",
+      "nombre": "Malla de seguridad para gatos 8x3 m (balcón y ventana, con kit de fijación y guía)",
       "descripcion": "Malla transparente de nylon con cuerda y ganchos.",
       "nicho": "Mascotas",
       "precio_estimado_clp": 17990,
@@ -10442,6 +10442,11 @@
           "fecha": "2026-11-30",
           "etapa": "mentores",
           "nota": "Cannobbio: lo probaría (6/10)"
+        },
+        {
+          "fecha": "2026-11-30",
+          "etapa": "equipo_ml",
+          "nota": "Equipo MercadoLibre (prueba): 8x3 a $16.490 Clásica, piso $14.990; costo máximo $6.390 con factura / $5.370 sin. No aprobado por números: falta costo real. Nombre corregido de 3x1 a 8x3."
         }
       ],
       "legal": {
@@ -10517,7 +10522,1283 @@
           "top": true,
           "fecha": "2026-11-30"
         }
-      ]
+      ],
+      "equipo_ml": {
+        "fecha": "2026-11-30",
+        "competencia": {
+          "fecha": "2026-11-30",
+          "variante": "8x3 m con kit (6x3 solo plan B)",
+          "catalogo": {
+            "hay": true,
+            "solo_6x3": true,
+            "url": "https://www.mercadolibre.cl/wonder-cat-malla-de-seguridad-para-gatos-6-x-3-mts-color-blanco/p/MLC45783742",
+            "precio_ganador_clp": 16270,
+            "vendedores": 5,
+            "ganable": "solo con Despegue",
+            "dato": "real 2026-11-30"
+          },
+          "precios_8x3_clp": [
+            12590,
+            13584,
+            14010,
+            18895
+          ],
+          "pawise_8x3_clp": {
+            "precio": 17790,
+            "dato": "estimado: visto sin link"
+          },
+          "objeciones": [
+            "Difícil de instalar y sin instrucciones (3)",
+            "No viene rectangular, llega tubular o cónica (2)",
+            "Hilo delgado, el gato la muerde (2)",
+            "No mide lo que dice (1)",
+            "No sirvió para su balcón (1)"
+          ],
+          "huecos": [
+            "Guía de instalación impresa + video",
+            "Paño rectangular con medida verificada",
+            "Hilo grueso declarado y kit contado"
+          ],
+          "fuente": "ml_chrome.json → productos.P-122.competencia"
+        },
+        "precio": {
+          "agente": "ml-estratega-de-precio",
+          "producto": "P-122",
+          "costo_real_clp": null,
+          "costo_fuente": "NO hay costo real de la 8x3 ni de la 6x3 al 2026-11-30. Revisé: datos/lista_meiggs.json resultado=null; dropi_chrome.json no leído (sesión cerrada); ali_chrome.json solo tiene una red 5x5 m (otra medida, costo puesto $8.449–26.881, parecido medio); mayoristas_chrome.json solo tiene mallas 3x2 m (Distribuidora Lira $8.420, PetHome $6.990), que no son la medida buscada. Por eso calculo solo el COSTO MÁXIMO. Las ganancias de la tabla usan un costo HIPOTÉTICO de $6.000 (el 'precio_ideal' de la lista Meiggs, estimado), así que ningún escenario puede dar 'sirve'.",
+          "supuestos": {
+            "formula": "manual sección 2: Ganancia = P − IVA a pagar − 17% comisión (clásica, prudente) − envío − 6% Ads − 2% devoluciones − C; IVA a pagar = P×0,19/1,19 − (C×0,19/1,19 solo con factura). Reglas: ganancia ≥ 20% de P, ≥ $3.000 y C ≤ 40% de P.",
+            "envio": "Paquete probable de 0,3–1 kg. La tabla del manual solo trae dos tramos: hasta 0,3 kg y de 1 a 1,5 kg. No trae el tramo de 0,3 a 1 kg, así que usé el de 1–1,5 kg para ir a la segura: $1.060 bajo $19.990 y $3.400 desde $19.990. Si pesa hasta 0,3 kg, el envío baja a $1.000 / $3.050. Se cobra por el mayor entre el peso real y el volumétrico.",
+            "costo_maximo_formato": "Con factura / sin factura, a 0,3 kg y a 0,3–1 kg. Lo que se lleva a Meiggs es la cifra de 0,3–1 kg, la prudente."
+          },
+          "escenarios": [
+            {
+              "precio_clp": 12590,
+              "medida": "8x3",
+              "por_que_este_precio": "el más barato de la 8x3 (PETTER, +50 vendidos, 5.0★, link real 2026-11-30)",
+              "costo_maximo": {
+                "con_factura_clp": 4010,
+                "con_factura_0_3kg_clp": 4080,
+                "sin_factura_clp": 3370,
+                "sin_factura_0_3kg_clp": 3430,
+                "regla_que_limita": "ganancia mínima $3.000"
+              },
+              "con_factura": {
+                "ganancia_clp": 1330,
+                "pct": 10.6,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 372,
+                "pct": 3.0,
+                "sirve": false
+              },
+              "nota": "Con un costo de $6.000 no cumple. Para servir, la malla tendría que costar ≤ $4.010 con factura: muy difícil para una 8x3 con kit."
+            },
+            {
+              "precio_clp": 13990,
+              "medida": "8x3",
+              "costo_maximo": {
+                "con_factura_clp": 4990,
+                "con_factura_0_3kg_clp": 5060,
+                "sin_factura_clp": 4190,
+                "sin_factura_0_3kg_clp": 4250,
+                "regla_que_limita": "ganancia mínima $3.000"
+              },
+              "con_factura": {
+                "ganancia_clp": 2157,
+                "pct": 15.4,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 1199,
+                "pct": 8.6,
+                "sirve": false
+              }
+            },
+            {
+              "precio_clp": 14834,
+              "medida": "8x3",
+              "por_que_este_precio": "mediana con ventas del top 10 (estimada, ml_chrome 2026-11-29)",
+              "costo_maximo": {
+                "con_factura_clp": 5580,
+                "con_factura_0_3kg_clp": 5660,
+                "sin_factura_clp": 4690,
+                "sin_factura_0_3kg_clp": 4750,
+                "regla_que_limita": "ganancia mínima $3.000"
+              },
+              "con_factura": {
+                "ganancia_clp": 2655,
+                "pct": 17.9,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 1697,
+                "pct": 11.4,
+                "sirve": false
+              }
+            },
+            {
+              "precio_clp": 14990,
+              "medida": "8x3",
+              "costo_maximo": {
+                "con_factura_clp": 5690,
+                "con_factura_0_3kg_clp": 5770,
+                "sin_factura_clp": 4780,
+                "sin_factura_0_3kg_clp": 4840,
+                "regla_que_limita": "ganancia mínima $3.000 (20% = $2.998)"
+              },
+              "con_factura": {
+                "ganancia_clp": 2747,
+                "pct": 18.3,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 1789,
+                "pct": 11.9,
+                "sirve": false
+              }
+            },
+            {
+              "precio_clp": 14990,
+              "medida": "6x3",
+              "costo_maximo": {
+                "con_factura_clp": 5690,
+                "con_factura_0_3kg_clp": 5770,
+                "sin_factura_clp": 4780,
+                "sin_factura_0_3kg_clp": 4840,
+                "regla_que_limita": "ganancia mínima $3.000"
+              },
+              "con_factura": {
+                "ganancia_clp": 2747,
+                "pct": 18.3,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 1789,
+                "pct": 11.9,
+                "sirve": false
+              },
+              "nota": "Son las mismas cuentas que la 8x3 a $14.990, pero la 6x3 está en catálogo: Wonder Cat 6x3 con 5 vendedores, que gana LUNA Y LOLA a $16.270. A $14.990 bajaríamos al ganador, pero con cuenta nueva solo se gana 'si no hay nadie mejor' o con el Programa de Despegue."
+            },
+            {
+              "precio_clp": 16270,
+              "medida": "6x3 (o 8x3)",
+              "por_que_este_precio": "precio del ganador del catálogo 6x3 (LUNA Y LOLA, link real 2026-11-30)",
+              "costo_maximo": {
+                "con_factura_clp": 6290,
+                "con_factura_0_3kg_clp": 6360,
+                "sin_factura_clp": 5290,
+                "sin_factura_0_3kg_clp": 5350,
+                "regla_que_limita": "ganancia ≥ 20%"
+              },
+              "con_factura": {
+                "ganancia_clp": 3503,
+                "pct": 21.5,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 2545,
+                "pct": 15.6,
+                "sirve": false
+              }
+            },
+            {
+              "precio_clp": 16490,
+              "medida": "8x3",
+              "por_que_este_precio": "el que propongo: queda bajo Pawise ($17.790) y Resistex ($18.895) y sobre las genéricas sin kit",
+              "costo_maximo": {
+                "con_factura_clp": 6390,
+                "con_factura_0_3kg_clp": 6460,
+                "sin_factura_clp": 5370,
+                "sin_factura_0_3kg_clp": 5430,
+                "regla_que_limita": "ganancia ≥ 20%"
+              },
+              "con_factura": {
+                "ganancia_clp": 3633,
+                "pct": 22.0,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 2675,
+                "pct": 16.2,
+                "sirve": false
+              },
+              "nota": "Con un costo de $6.000 y factura cumpliría las 3 reglas, pero ese costo es estimado."
+            },
+            {
+              "precio_clp": 17790,
+              "medida": "8x3",
+              "por_que_este_precio": "el más vendido de la 8x3 (Pawise, +1000; precio estimado, se vio pero no hay link)",
+              "costo_maximo": {
+                "con_factura_clp": 7000,
+                "con_factura_0_3kg_clp": 7070,
+                "sin_factura_clp": 5880,
+                "sin_factura_0_3kg_clp": 5940,
+                "regla_que_limita": "ganancia ≥ 20%"
+              },
+              "con_factura": {
+                "ganancia_clp": 4400,
+                "pct": 24.7,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 3442,
+                "pct": 19.3,
+                "sirve": false
+              },
+              "nota": "Coincide con la lista Meiggs ($7.070 con factura / $5.940 sin factura, a 0,3 kg). Con un paquete de 0,3–1 kg baja a $7.000 / $5.880."
+            },
+            {
+              "precio_clp": 19989,
+              "medida": "8x3",
+              "por_que_este_precio": "último precio antes del envío gratis obligatorio",
+              "costo_maximo": {
+                "con_factura_clp": 7990,
+                "con_factura_0_3kg_clp": 7990,
+                "sin_factura_clp": 6740,
+                "sin_factura_0_3kg_clp": 6800,
+                "regla_que_limita": "40% de P con factura; 20% sin factura"
+              },
+              "con_factura": {
+                "ganancia_clp": 5698,
+                "pct": 28.5,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 4740,
+                "pct": 23.7,
+                "sirve": false
+              },
+              "nota": "Es el que más gana, pero queda sobre Pawise (+1000) y cerca de Resistex sin tener reputación. No es competitivo para lanzar."
+            },
+            {
+              "precio_clp": 19990,
+              "medida": "8x3",
+              "por_que_este_precio": "corte del envío gratis obligatorio",
+              "costo_maximo": {
+                "con_factura_clp": 5230,
+                "con_factura_0_3kg_clp": 5650,
+                "sin_factura_clp": 4400,
+                "sin_factura_0_3kg_clp": 4750,
+                "regla_que_limita": "ganancia ≥ 20%"
+              },
+              "con_factura": {
+                "ganancia_clp": 3359,
+                "pct": 16.8,
+                "sirve": false
+              },
+              "sin_factura": {
+                "ganancia_clp": 2401,
+                "pct": 12.0,
+                "sirve": false
+              },
+              "nota": "Peor que $17.790: el envío sube de $1.060 a $3.400. No conviene pasar los $19.990."
+            }
+          ],
+          "recomendado_clp": 16490,
+          "por_que": "La 8x3 genérica no está en catálogo: se compite en publicación propia y no gana solo el precio más bajo. Recomiendo $16.490 para la 8x3 con kit + guía impresa, con 4 razones. 1) Queda bajo $19.990, así que el envío es ~$1.060 y no $3.400. 2) Queda bajo Pawise ($17.790, +1000) y Resistex ($18.895), pero sobre las genéricas sin kit ($12.590–14.010), y el kit + guía + paño rectangular responden a las quejas reales n.º 1 y 2. 3) Deja un costo máximo razonable para Meiggs ($6.390 con factura). 4) Bajar a $12.590–13.990 exige un costo de ≤ $4.000–5.000, poco probable para una 8x3 con kit. La 6x3 a $14.990 solo serviría con un costo ≤ $5.690 con factura, y además cae en catálogo, donde con cuenta nueva y sin Despegue es difícil ganar. Por eso la dejo como plan B.",
+          "costo_maximo": {
+            "con_factura_clp": 6390,
+            "sin_factura_clp": 5370,
+            "detalle": "Para el precio recomendado de $16.490 (8x3), con envío prudente de 0,3–1 kg. Si el paquete pesa ≤ 0,3 kg, sube a $6.460 / $5.430. Tabla para Meiggs, costo máximo por unidad con factura / sin factura (0,3–1 kg): 8x3 a $12.590 → $4.010 / $3.370; a $13.990 → $4.990 / $4.190; a $14.990 → $5.690 / $4.780; a $16.490 → $6.390 / $5.370; a $17.790 → $7.000 / $5.880. 6x3 a $14.990 → $5.690 / $4.780. Regla práctica: si en Meiggs la 8x3 con kit cuesta más de $7.000 con factura ($5.880 sin), no sirve a ningún precio competitivo bajo $19.990."
+          },
+          "precio_piso_clp": 14990,
+          "precio_piso_detalle": "No bajar de $14.990 aunque PETTER siga a $12.590: bajo ese precio la ganancia mínima de $3.000 exige un costo de ≤ $5.000 con factura, y se entra en guerra de precios contra un vendedor con +50 ventas y 5.0★. Con el costo real, el piso exacto es el precio donde la ganancia llega a $3.000 y al 20%; hay que recalcularlo cuando llegue el costo.",
+          "tipo_publicacion": "clasica",
+          "cuotas": "Clásica: hasta 6 cuotas sin interés, sin costo extra. Usé 17% de comisión porque el manual no trae el % exacto de 'Redes de protección' (MLC372907); se ve en la calculadora con sesión. Premium cobra hasta 21% (+4 puntos): a $16.490 son unos $660 menos por unidad. Bajaría la ganancia de 22,0% a ~18% con un costo de $6.000 con factura y dejaría de cumplir. Las 12 cuotas no compensan en un producto de ~$16.000.",
+          "plan_10_ventas": "Partir directo en el precio final de $16.490. Sin precio tachado: con cuenta nueva no se pueden usar promociones (piden reputación o Despegue y experiencia ≥ 50), y un tachado inflado está prohibido (regla F4). Solo si el costo real con factura sale ≤ $5.690, se puede partir a $14.990 en las primeras 10 ventas para ganar ventas y reseñas. En ese caso se sube a $16.490 recién con 10 ventas, reputación con color y reseñas ≥ 4,5★, y sin mostrarlo como descuento. Si el costo está entre $5.690 y $6.390 con factura, no se baja de $16.490. Además: stock de 2 o más unidades, despacho el mismo día, guía de instalación y foto con huincha. Evaluar el Programa de Despegue (D-010). Mercado Ads, después de las 10 ventas o con Despegue.",
+          "gana_catalogo": "no_aplica",
+          "gana_catalogo_detalle": "La 8x3 no tiene ficha de catálogo (publicaciones /up/): compite en publicación propia. La 6x3 sí está en catálogo, ganado por LUNA Y LOLA a $16.270. Con cuenta nueva no lo ganamos sin el Programa de Despegue, aunque bajemos a $14.990: se gana solo 'si no hay nadie mejor'.",
+          "falta": [
+            "Costo real de la 8x3 (y 6x3) con kit en Meiggs, con o sin factura: sin él nada da 'sirve'.",
+            "Peso y medidas reales del paquete: el manual no trae el tramo de envío de 0,3 a 1 kg (usé $1.060, el de 1–1,5 kg, para ir a la segura).",
+            "% real de comisión de la categoría Redes de protección (MLC372907) en la calculadora de ML: usé 17%.",
+            "Precio de Pawise 8x3 a $17.790 con link y fecha (hoy es estimado).",
+            "Confirmar si 'Redes de protección' es dominio de catálogo obligatorio (no verificado en el manual).",
+            "Confirmar con la muestra el paño rectangular, el hilo ≥ 0,7 mm y el kit completo, que justifican cobrar $16.490 frente a $12.590–14.010."
+          ]
+        },
+        "titulo_ficha": {
+          "agente": "ml-redactor-de-titulo-y-ficha",
+          "producto": "P-122",
+          "categoria": {
+            "id": "MLC372907",
+            "ruta": "Hogar y Muebles > Seguridad para el Hogar > Redes de protección",
+            "fuente": "https://api.mercadolibre.com/sites/MLC/domain_discovery/search?q=malla seguridad gatos balcon | q=malla proteccion gatos balcon 8x3 | q=red proteccion gatos ventana (las 3 dan MLC372907 primero) + https://api.mercadolibre.com/categories/MLC372907/attributes, 2026-11-30",
+            "nota": "Con '8x3' también aparece Mallas Cerco (MLC373505) en 3.er lugar: no corresponde. La 6x3 es otra publicación (las variantes en esta categoría son solo por color), con el mismo título cambiando la medida: 'Malla Seguridad Gatos Balcón Ventana 6x3 M Con Kit Fijación' (59)."
+          },
+          "titulo": {
+            "opciones": [
+              {
+                "texto": "Malla Seguridad Gatos Balcón Ventana 8x3 M Con Kit Fijación",
+                "caracteres": 59
+              },
+              {
+                "texto": "Malla Protección Gatos Balcón Terraza Nailon 8x3 M Con Kit",
+                "caracteres": 58
+              },
+              {
+                "texto": "Red Protección Gatos Balcón Ventana 8x3 M Kit De Instalación",
+                "caracteres": 60
+              }
+            ],
+            "elegido": "Malla Seguridad Gatos Balcón Ventana 8x3 M Con Kit Fijación",
+            "por_que": "Sigue el orden qué es (malla de seguridad) + para quién y dónde (gatos, balcón, ventana) + diferencia (8x3 m con kit de fijación). Usa palabras del top 10 (malla, seguridad, gatos, balcón, ventana, 8x3, con kit), no repite palabras, no lleva color ('transparente' va en Color), ni marcas ajenas ni 'oferta'. 'Nailon' queda en la ficha (Material) para no gastar caracteres. Es el mismo título del ensayo con la medida nueva. Se fija antes de la primera venta: con ventas ya no se cambia."
+          },
+          "ficha": [
+            {
+              "atributo": "Marca (BRAND)",
+              "obligatorio": true,
+              "valor": "Genérica",
+              "dato": "real"
+            },
+            {
+              "atributo": "Tipo de red (PROTECTION_NET_TYPE): Monofilamento o Multifilamento",
+              "obligatorio": true,
+              "valor": "Ver con la muestra si el hilo es uno solo o trenzado de varios",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Código universal (GTIN)",
+              "obligatorio": true,
+              "valor": "Vacío. Motivo (EMPTY_GTIN_REASON): 'El producto no tiene código registrado' (manual 3b). Nunca inventar un código.",
+              "dato": "real"
+            },
+            {
+              "atributo": "Modelo (MODEL)",
+              "obligatorio": false,
+              "valor": "Malla seguridad gatos 8x3 con kit",
+              "dato": "real"
+            },
+            {
+              "atributo": "Color (COLOR) / Color principal",
+              "obligatorio": false,
+              "valor": "Ver con la muestra (el top 10 vende transparente)",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Unidad de venta (SALES_UNIT)",
+              "obligatorio": false,
+              "valor": "Unidad",
+              "dato": "real"
+            },
+            {
+              "atributo": "Largo (LENGTH)",
+              "obligatorio": false,
+              "valor": "8 m (verificar con huincha)",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Altura (HEIGHT)",
+              "obligatorio": false,
+              "valor": "3 m (verificar con huincha)",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Material (MATERIAL)",
+              "obligatorio": false,
+              "valor": "Nailon",
+              "dato": "real"
+            },
+            {
+              "atributo": "Forma de la malla (MESH_SHAPE)",
+              "obligatorio": false,
+              "valor": "Cuadrada o Hexagonal según la trama",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Tamaño de la malla (MESH_SIZE, abertura)",
+              "obligatorio": false,
+              "valor": "",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Espesor (THICKNESS, grosor del hilo)",
+              "obligatorio": false,
+              "valor": "Meta ≥0,7 mm (hueco n.º 3); declarar solo lo medido",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Resistencia por metro cuadrado (RESISTANCE_PER_SQUARE_METER)",
+              "obligatorio": false,
+              "valor": "Solo si el proveedor lo certifica por escrito; si no, dejar vacío",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Con nudo (WITH_KNOT)",
+              "obligatorio": false,
+              "valor": "",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Con protección UV (WITH_UV_PROTECTION)",
+              "obligatorio": false,
+              "valor": "Solo 'Sí' si el proveedor lo declara por escrito",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Es a prueba de agua (IS_WATERPROOF)",
+              "obligatorio": false,
+              "valor": "",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Es producto ignífugo (IS_ANTI_TORCH_PRODUCT)",
+              "obligatorio": false,
+              "valor": "No, salvo certificado del proveedor",
+              "dato": "medir con la muestra"
+            },
+            {
+              "atributo": "Es kit (IS_KIT)",
+              "obligatorio": false,
+              "valor": "Sí (malla + kit de fijación + guía)",
+              "dato": "real"
+            },
+            {
+              "atributo": "Condición del ítem",
+              "obligatorio": false,
+              "valor": "Nuevo",
+              "dato": "real"
+            },
+            {
+              "atributo": "Peso y medidas del paquete",
+              "obligatorio": false,
+              "valor": "Define el costo de envío",
+              "dato": "medir con la muestra"
+            }
+          ],
+          "descripcion": "¿Tu gato se asoma al balcón o a la ventana? Esta malla de nailon cierra el espacio para que tome aire con menos riesgo de caída.\n\nQUÉ INCLUYE Y MEDIDAS\n- 1 paño rectangular de 8 x 3 m, con esquinas rectas: no es tubular.\n- Kit de fijación: [cuerda, ganchos y tarugos: cantidad por confirmar con la muestra].\n- Guía de instalación impresa, paso a paso.\n- Grosor del hilo y abertura: [medir con la muestra].\n\nCÓMO SE INSTALA\n1. Mide tu balcón o ventana.\n2. Fija los ganchos alrededor del marco, cada 30 cm aprox.\n3. Pasa la cuerda por el borde de la malla y por los ganchos.\n4. Tensa parejo y amarra bien los extremos.\n\nLO QUE NO HACE\n- No reemplaza una baranda ni es para niños.\n- No soporta el peso de una persona.\n- No garantiza seguridad total: revísala seguido y cámbiala si ves hilos cortados o mordidos.\n- Si tu espacio mide más de 8 x 3 m, no alcanza a cubrirlo.\n\nGARANTÍA Y DESPACHO\nGarantía legal de 6 meses y derecho a retracto según la ley chilena. Despacho por Mercado Envíos.",
+          "calidad_profesional": [
+            {
+              "item": "Título de 3 palabras o más",
+              "listo": true
+            },
+            {
+              "item": "Categoría exacta (Redes de protección MLC372907)",
+              "listo": true
+            },
+            {
+              "item": "Atributos requeridos completos (Marca, Tipo de red, GTIN o motivo)",
+              "listo": false
+            },
+            {
+              "item": "GTIN vacío con motivo 'no tiene código registrado'",
+              "listo": true
+            },
+            {
+              "item": "3 fotos o más (meta 7, propias, con la muestra)",
+              "listo": false
+            },
+            {
+              "item": "Stock de 2 unidades o más, sin tiempo de disponibilidad",
+              "listo": false
+            },
+            {
+              "item": "Mercado Envíos activo (envío gratis opcional bajo $19.990)",
+              "listo": false
+            },
+            {
+              "item": "Cuotas (clásica: hasta 6 sin interés)",
+              "listo": false
+            },
+            {
+              "item": "Descripción redactada (faltan datos de la muestra entre corchetes)",
+              "listo": false
+            }
+          ],
+          "falta": [
+            "Muestra en mano: medir largo, alto, abertura, grosor del hilo y ver si es monofilamento o multifilamento (Tipo de red es obligatorio).",
+            "Confirmar con la muestra que el paño es rectangular con esquinas rectas (foto con huincha).",
+            "Contar las piezas del kit (cuerda, ganchos, tarugos) y completar la descripción donde dice [por confirmar].",
+            "Hacer la guía de instalación impresa; si no se incluye, quitarla de la descripción.",
+            "UV, resistencia e ignífugo solo con declaración escrita del proveedor.",
+            "Las 7 fotos propias y el Clip (cuando haya 10 ventas).",
+            "Stock real ≥2 en casa, Mercado Envíos y publicación clásica con cuotas.",
+            "Costo real del proveedor (hoy no hay): sin eso no se publica.",
+            "Decidir si se publica también la 6x3 como publicación aparte."
+          ]
+        },
+        "fotos": {
+          "agente": "ml-director-de-fotos",
+          "producto": "P-122",
+          "fotos": [
+            {
+              "n": 1,
+              "que": "Portada: la malla 8x3 doblada en un paquete ordenado (en capas, para que se vea la trama) con el kit delante: cuerda enrollada, ganchos y tarugos en fila. Solo lo que viene en la caja (confirmar con la muestra).",
+              "como": "Fondo blanco puro: cartulina blanca curvada de la pared a la mesa, a 20–30 cm de la pared, con luz de ventana de lado (papel mantequilla si entra sol) y una cartulina blanca al lado opuesto para rellenar. El nailon transparente casi desaparece sobre blanco, así que la luz debe venir de lado (rasante) para que brillen los hilos, y la malla debe ir doblada en varias capas, no estirada. Toma de 3/4, iPhone en 1x sin zoom y sin modo retrato, con Bloqueo AE/AF sobre la malla y temporizador de 3 s. Saca 10 fotos y quédate con la más nítida. Recorta con iPhone (mantener el dedo → Copiar), pégalo en Canva sobre un lienzo blanco de 1200×1200 y agranda hasta ~95%. Sin mano, sin gato, sin texto.",
+              "texto": "",
+              "canva": "Tamaño personalizado 1200×1200, lienzo en blanco (sin plantilla)",
+              "responde_a": "Reglas de portada de ML (fondo blanco, sin texto, producto al 95%)"
+            },
+            {
+              "n": 2,
+              "que": "En uso: la malla instalada en el balcón o la ventana del departamento, con el gato (o un gato de peluche) mirando hacia afuera detrás de la malla.",
+              "como": "Instálala de verdad con el kit de la muestra siguiendo la guía impresa: así también pruebas la guía. Fotografía desde adentro hacia el balcón, a la altura del gato. Para que se vea el nailon transparente, encuadra contra un fondo oscuro (muro del edificio, plantas o barandas) y no contra el cielo; luz de mañana o de día nublado, sin contraluz. Si la malla sobra para tu balcón, que no se note doblada ni mal tensada: muestra solo lo que quedó bien. Si usas un gato real, que la malla ya esté firme antes de soltarlo.",
+              "texto": "Tu gato seguro | en el balcón",
+              "canva": "Buscar 'Instagram post foto producto' sin corona; solo una franja de texto abajo sobre la foto real",
+              "responde_a": "Hueco 1 y queja 5 'No le hizo a mi balcón' (muestra un balcón real cubierto)"
+            },
+            {
+              "n": 3,
+              "que": "Infografía de beneficios: foto real de la malla instalada (detalle) + 4 íconos.",
+              "como": "Plantilla base con 2 colores (por ejemplo azul oscuro + blanco) y 1 letra, que se repite en las fotos 3 a 7. Título de 70 px o más, texto de 40 px o más y 60 px de margen. Íconos gratis de Canva (sin corona): rectángulo, gancho/herramienta, libro/hoja, ojo.",
+              "texto": "Paño rectangular | Kit de fijación incluido | Guía impresa paso a paso | Nailon transparente",
+              "canva": "Buscar 'infografía beneficios producto' o 'product features' y filtrar por Gratis",
+              "responde_a": "Huecos 1, 2 y 3 del Analista de competencia"
+            },
+            {
+              "n": 4,
+              "que": "La guía de instalación impresa en la mano del dueño, abierta en el paso 1, con la malla y el kit de fondo.",
+              "como": "Mano real sosteniendo la guía abierta, luz de ventana, fondo claro (mesa o cartulina). Que se lean los títulos de los pasos (medir, fijar ganchos, pasar cuerda, tensar). Arriba, la cita de la queja en un globo de comillas.",
+              "texto": "“Ni trae instrucciones” | La nuestra trae guía impresa | Paso a paso: medir, fijar, tensar",
+              "canva": "Buscar 'testimonial quote' o 'cita reseña' gratis; adaptar a queja → respuesta",
+              "responde_a": "Queja n.º 1 real (Wonder Cat 6x3, 1★): \"Pésima, ni trae instrucciones de armado ni de dónde se empieza a instalar.\" (3 menciones)"
+            },
+            {
+              "n": 5,
+              "que": "Medidas y qué incluye: la malla extendida con la huincha mostrando 8 m y 3 m y una esquina en ángulo recto; abajo, las piezas del kit en fila sobre blanco.",
+              "como": "Arriba: foto real de la malla estirada en un lugar largo (pasillo, quincho o estacionamiento del edificio) con la huincha a lo largo y a lo ancho, más un acercamiento a una esquina recta. Abajo: flat lay cenital de las piezas del kit sobre cartulina blanca, contadas. No escribas 8x3 ni cantidades hasta medir y contar la muestra.",
+              "texto": "8 x 3 m medido con huincha | Incluye: malla, cuerda, ganchos, tarugos, guía",
+              "canva": "Buscar 'product dimensions' o 'medidas producto' gratis; collage de 2 fotos",
+              "responde_a": "Queja 2 'no vienen cuadradas / red tubular, cónica' y queja 4 'Nunca tuvo los 8x3, venía cortada en diagonal'"
+            },
+            {
+              "n": 6,
+              "que": "Comparación 'Este vs Genérico' en una tabla ✓/✗, con foto real de nuestra malla a un lado.",
+              "como": "Tabla de 2 columnas sobre fondo claro. Sin marcas, vendedores, fotos ni precios de otros. Si aparece aquí el hilo grueso, debe ir acompañado de un acercamiento real del hilo junto a una moneda o regla sobre fondo oscuro; no escribas milímetros sin medirlos. Si hay duda de que el ✗ sea justo, cámbiala por 'para quién es / cómo se usa'.",
+              "texto": "Este vs genérico | Guía impresa ✓ ✗ | Paño rectangular ✓ ✗ | Medida verificada ✓ ✗ | Kit incluido ✓ ✗",
+              "canva": "Buscar 'tabla comparación' o 'comparison chart' gratis",
+              "responde_a": "Quejas 1, 2 y 4 juntas; contraste con genérico sin nombrar a nadie (regla oficial de ML)"
+            },
+            {
+              "n": 7,
+              "que": "Garantía y despacho: la malla doblada con el kit y la guía, listos para enviar.",
+              "como": "Misma plantilla base; foto real del producto armado como sale en el paquete. Pon solo el plazo de despacho que de verdad cumplas (stock en casa). Sin teléfono, redes, web ni logo.",
+              "texto": "Garantía legal 6 meses | Despacho en 24 h hábiles | Stock en Santiago",
+              "canva": "Buscar 'garantía envío' o 'shipping info post' gratis",
+              "responde_a": "La competencia llega mañana (8 de 10 en el top): mostrar despacho rápido real"
+            }
+          ],
+          "clip": [
+            {
+              "seg": "0-3",
+              "toma": "Gato (o peluche) en el balcón detrás de la malla ya instalada, con la ciudad al fondo",
+              "texto_pantalla": "Balcón seguro para tu gato"
+            },
+            {
+              "seg": "3-6",
+              "toma": "Mano que empuja la malla y se ve que está tensa y firme",
+              "texto_pantalla": "Bien tensa, no se suelta"
+            },
+            {
+              "seg": "6-9",
+              "toma": "Acercamiento al hilo sobre un fondo oscuro, junto a una moneda",
+              "texto_pantalla": "Hilo grueso"
+            },
+            {
+              "seg": "9-12",
+              "toma": "Huincha a lo largo de la malla extendida y luego una esquina recta",
+              "texto_pantalla": "8 x 3 m medido · paño rectangular"
+            },
+            {
+              "seg": "12-15",
+              "toma": "Se abre el paquete y aparecen las piezas del kit en fila",
+              "texto_pantalla": "Kit de fijación incluido"
+            },
+            {
+              "seg": "15-18",
+              "toma": "Mano que hojea la guía impresa",
+              "texto_pantalla": "Guía impresa paso a paso"
+            },
+            {
+              "seg": "18-24",
+              "toma": "Tres tomas rápidas de 2 s: gancho en el tarugo, pasar la cuerda, tensar",
+              "texto_pantalla": "Medir, fijar, tensar"
+            },
+            {
+              "seg": "24-30",
+              "toma": "Plano general del balcón terminado, desde adentro",
+              "texto_pantalla": "Garantía legal 6 meses"
+            }
+          ],
+          "sesion_de_fotos": [
+            "1. Antes de abrir: carga el iPhone, limpia el lente y arma el fondo blanco curvado junto a la ventana (luz de lado, sin sol directo).",
+            "2. Abre la muestra y cuenta cada pieza (cuerda, ganchos, tarugos). Anota cantidades y medidas reales.",
+            "3. Foto 5 (parte de abajo): flat lay cenital del kit en fila sobre blanco.",
+            "4. Foto 1 (portada): malla doblada en capas + kit delante, luz rasante, 10 tomas en 3/4 y de frente.",
+            "5. Detalle del hilo: acercamiento sobre cartulina oscura con una moneda o regla al lado (fotos 6 y Clip 6-9). Si tienes pie de metro, mide el grosor; si no, no pongas milímetros.",
+            "6. Lleva la malla a un lugar largo del edificio, extiéndela y mide 8 m y 3 m con la huincha; fotografía la medida y una esquina recta. Graba las tomas del Clip 9-12. Si no mide 8x3 o no es rectangular, para y avisa.",
+            "7. Foto 4: guía impresa en la mano, abierta en el paso 1. Graba la toma del Clip 15-18.",
+            "8. Instala la malla en el balcón o la ventana siguiendo solo la guía (así la pruebas). Graba en vertical las tomas del Clip 18-24 mientras instalas.",
+            "9. Foto 2 y Clip 0-6: malla instalada, gato o peluche detrás, encuadre contra un fondo oscuro (no contra el cielo). Graba el empujón a la malla tensa.",
+            "10. Foto 7 y Clip 12-15: la malla doblada con el kit y la guía, como sale en el paquete; graba la apertura.",
+            "11. Plano general final (Clip 24-30). Revisa en el celular que todo se vea nítido antes de desarmar."
+          ],
+          "tener_a_mano": [
+            "La muestra completa (malla 8x3 + kit + empaque)",
+            "La guía de instalación impresa (debe existir antes de la sesión)",
+            "2 cartulinas blancas grandes y 1 cartulina oscura (negra o gris)",
+            "Papel mantequilla para la ventana si entra sol",
+            "Huincha de medir (ideal de 10 m; si es de 5 m, marca con cinta de pintor y mide por tramos)",
+            "Cinta de pintor",
+            "Moneda o regla para dar escala al hilo (pie de metro si tienes)",
+            "iPhone con espacio libre + libros o un trípode barato",
+            "Taladro, broca y destornillador para los tarugos y ganchos (revisar si el edificio permite perforar)",
+            "El gato o un gato de peluche",
+            "Paño para limpiar el lente"
+          ],
+          "chequeo": [
+            {
+              "item": "Portada con fondo blanco puro, sin sombras fuertes, producto ~95%, 1200×1200, sin texto ni logo",
+              "ok": true
+            },
+            {
+              "item": "Todas en JPG o PNG, nítidas y con colores reales",
+              "ok": true
+            },
+            {
+              "item": "Ninguna foto con teléfono, redes, web, logo ni marca de agua",
+              "ok": true
+            },
+            {
+              "item": "La comparación no nombra marcas, vendedores ni precios",
+              "ok": true
+            },
+            {
+              "item": "Solo aparece lo que viene en la caja (falta confirmar el kit y la guía con la muestra)",
+              "ok": false
+            },
+            {
+              "item": "En Canva no usaste nada con corona; las fotos 3 a 7 tienen los mismos colores y letra",
+              "ok": true
+            },
+            {
+              "item": "Revisaste cada imagen en el celular y se lee bien (pendiente: hay que hacerlo después de la sesión)",
+              "ok": false
+            },
+            {
+              "item": "El Clip es vertical, de 10 a 60 segundos (dura 30 s), y no tiene logo de CapCut ni contacto; se sube después de ~10 ventas",
+              "ok": true
+            },
+            {
+              "item": "Textos de las infografías: máximo ~15 palabras por imagen y 6 por línea",
+              "ok": true
+            }
+          ],
+          "falta": [
+            "La muestra física: confirmar que mide 8x3 m con huincha, que es un paño rectangular (no tubular), el grosor real del hilo y qué trae el kit y en qué cantidad (ganchos para uno cada ~30 cm). Sin eso no se usa '8 x 3 m medido' ni 'hilo grueso' en las fotos 3, 5 y 6.",
+            "La guía de instalación impresa todavía no existe: hay que redactarla e imprimirla antes de la sesión, porque las fotos 3, 4 y 6 y el Clip la muestran.",
+            "El título y el detalle de qué incluye del Redactor todavía no llegaron: el texto de la foto 5 debe coincidir con la ficha.",
+            "El plazo real de despacho (foto 7): poner '24 h hábiles' solo si hay stock en casa y se cumple.",
+            "Confirmar si la malla es transparente o blanca, para que el texto 'Nailon transparente' (foto 3) sea verdad.",
+            "En el tablero, el nombre de P-122 todavía dice '3x1 m'; está desactualizado (lo corrige el Director).",
+            "Las capturas de datos/fotos/P-122/ (ML y AliExpress) son solo referencia: no se usa ninguna; todas las fotos deben ser propias.",
+            "Revisar si el edificio permite perforar o instalar la malla en el balcón antes de la foto 2."
+          ]
+        },
+        "atencion": {
+          "agente": "ml-atencion-y-reputacion",
+          "producto": "P-122",
+          "respuestas_rapidas": [
+            {
+              "pregunta": "¿Es difícil de instalar? ¿Trae instrucciones?",
+              "respuesta": "¡Hola! Junto a la malla va una guía de instalación impresa, paso a paso: medir el espacio, fijar los ganchos, pasar la cuerda por el borde y tensar. Una persona la puede instalar con herramientas básicas de casa. Si te surge una duda al instalarla, nos escribes por aquí y te ayudamos. ¡Te esperamos!",
+              "caracteres": 300
+            },
+            {
+              "pregunta": "¿Qué trae el kit? ¿Hay que perforar?",
+              "respuesta": "¡Hola! El kit de fijación incluye [confirmar con la muestra] (cuerda, ganchos y tarugos). Recomendamos un gancho cada 30 cm aprox. para que la malla quede firme. Sobre perforar: [confirmar con la muestra]. La guía impresa te muestra dónde poner cada pieza. ¡Cualquier otra duda, aquí estamos!",
+              "caracteres": 292
+            },
+            {
+              "pregunta": "¿Viene como paño rectangular o es tubular?",
+              "respuesta": "¡Hola! Es un paño rectangular de 8 x 3 m, no una red tubular ni cónica, así que se estira parejo en balcones y ventanas [confirmar con la muestra]. En las fotos de la publicación la verás extendida con su medida. ¡Quedamos atentos!",
+              "caracteres": 231
+            },
+            {
+              "pregunta": "¿Mide de verdad 8 x 3 m? ¿Me sirve para mi balcón?",
+              "respuesta": "¡Hola! La malla mide 8 x 3 m [confirmar con la muestra]. Te sirve si tu balcón o ventana mide hasta 8 m de largo y 3 m de alto; mide antes el ancho y el alto del espacio a cubrir, dejando unos cm extra para fijarla. Si nos dices las medidas por aquí, te confirmamos si te alcanza. ¡Saludos!",
+              "caracteres": 290
+            },
+            {
+              "pregunta": "¿Mi gato la puede morder o romper? ¿Qué grosor tiene el hilo?",
+              "respuesta": "¡Hola! Es de nailon y el hilo mide [confirmar con la muestra] de grosor. Es una malla resistente, pero ninguna malla da seguridad total: te recomendamos revisarla cada cierto tiempo y cambiar o reparar si ves hilos cortados o mordidos, y no reemplaza tu supervisión. ¡Quedamos atentos a tus dudas!",
+              "caracteres": 297
+            },
+            {
+              "pregunta": "¿Se puede cortar a la medida?",
+              "respuesta": "¡Hola! [confirmar con la muestra] sobre si se puede cortar sin que se desarme. Si te sobra malla, también puedes doblar el sobrante y fijarlo con el mismo kit, sin cortar. La guía impresa trae este paso. ¡Saludos!",
+              "caracteres": 213
+            },
+            {
+              "pregunta": "¿Es transparente? ¿Aguanta el sol y la lluvia?",
+              "respuesta": "¡Hola! Es de nailon, color [confirmar con la muestra], y se nota poco una vez instalada. Sobre la protección al sol: [confirmar con la muestra]. Como toda malla en exterior, conviene revisarla cada cierto tiempo y cambiarla si ves el hilo reseco o cortado. ¡Te esperamos!",
+              "caracteres": 271
+            },
+            {
+              "pregunta": "¿Cuándo llega? ¿Tiene garantía?",
+              "respuesta": "¡Hola! Tenemos la malla en stock y la despachamos por Mercado Envíos; la fecha estimada de entrega para tu dirección aparece en la publicación al poner tu comuna. Tu compra tiene garantía legal de 6 meses y derecho a retracto según la ley chilena, y puedes devolverla desde tu compra en MercadoLibre. ¡Gracias por preguntar!",
+              "caracteres": 324
+            }
+          ],
+          "reclamos": [
+            {
+              "caso": "Llegó mala o rota (hilos cortados, malla rasgada, piezas del kit quebradas)",
+              "ofrecer": "Cambio por una malla nueva o devolución completa, a elección del comprador (garantía legal de 6 meses). No ofrecer parcial salvo que el comprador prefiera quedarse con ella.",
+              "plazo": "Responder en menos de 8 horas hábiles y resolver dentro de 2 días hábiles (hasta las 14:00 del día hábil siguiente si intervino el asistente de ML). Así no afecta la reputación.",
+              "respuesta": "¡Hola! Lamentamos mucho que la malla haya llegado así. Tu compra tiene garantía legal de 6 meses: puedes elegir el cambio por una malla nueva o la devolución de tu dinero. Para resolverlo rápido, envíanos por aquí fotos de la falla y del paquete. Apenas las tengamos te dejamos la opción lista en MercadoLibre.",
+              "prueba": "Antes de despachar: foto de la malla extendida o doblada sin daños, foto del kit contado y foto del paquete cerrado con la etiqueta. Si es devuelta: video sin cortes al abrir el paquete, con la etiqueta a la vista, y reportar en 3 días hábiles. Nota: si el daño es del transporte (paquete roto), no afecta la reputación; dejarlo registrado."
+            },
+            {
+              "caso": "No es lo que esperaba o no le sirvió (no le alcanzó para su balcón, no le gustó)",
+              "ofrecer": "Devolución completa con el flujo de devolución de ML (arrepentimiento: envío gratis para nosotros y no afecta la reputación). Antes, una sola vez, ayudar con la instalación o la medida por si se soluciona.",
+              "plazo": "Responder en menos de 8 horas hábiles. El comprador tiene 30 días desde que la recibe para devolverla. Al llegar la devolución, revisarla el mismo día (máximo 3 días hábiles para reportar).",
+              "respuesta": "¡Hola! Gracias por contarnos. Si el problema es la instalación o la medida, cuéntanos por aquí cuánto mide tu balcón o ventana y te ayudamos con la guía. Si prefieres devolverla, puedes hacerlo desde tu compra en MercadoLibre y te devolvemos el dinero apenas la recibamos.",
+              "prueba": "Video sin cortes al abrir el paquete devuelto, con la etiqueta a la vista, revisando que vuelva la misma malla 8x3 y el kit completo. Si llega usada, cortada o incompleta: 'Reportar un problema' con fotos dentro de 3 días hábiles. Si el producto vuelve perfecto, pedir la exclusión del reclamo."
+            },
+            {
+              "caso": "No llegó",
+              "ofrecer": "Revisar el seguimiento y explicar el estado. Si se perdió o figura entregado sin llegar, devolución completa o reenvío según lo que permita ML, y pedir la exclusión del reclamo.",
+              "plazo": "Responder en menos de 8 horas hábiles; resolver dentro de 2 días hábiles. Si despachamos a tiempo y el correo se atrasó o figura 'entregado' sin llegar, pedir la exclusión.",
+              "respuesta": "¡Hola! Lamentamos la espera. Revisamos tu envío: lo entregamos a Mercado Envíos a tiempo y estamos siguiendo su recorrido. Si no llega o hubo un problema en el camino, te damos una solución a través de MercadoLibre. Gracias por tu paciencia.",
+              "prueba": "Comprobante del centro de envío (correo de ML) con fecha y hora, foto del paquete cerrado con la etiqueta y captura del seguimiento."
+            },
+            {
+              "caso": "Faltan piezas (cuerda, ganchos, tarugos o la guía)",
+              "ofrecer": "Devolución parcial por el valor del kit (se ofrece una sola vez, monto por definir cuando haya precio y costo del kit) o cambio por un producto completo, a elección del comprador.",
+              "plazo": "Responder en menos de 8 horas hábiles y ofrecer la parcial dentro de 2 días hábiles (hasta las 14:00 del día hábil siguiente si intervino el asistente). Ofrecida a tiempo protege la reputación aunque acepte después.",
+              "respuesta": "¡Hola! Disculpa, revisamos cada pedido y lamentamos que te falte una pieza. Cuéntanos por aquí qué falta y, si puedes, envíanos una foto de lo que llegó. Te ofrecemos el cambio por un producto completo o una devolución parcial para que compres esa pieza; tú eliges.",
+              "prueba": "Lista de chequeo del kit firmada/fotografiada por cada venta (piezas contadas sobre la mesa junto a la etiqueta de la venta) y foto del paquete cerrado. Si se repite, revisar al proveedor."
+            }
+          ],
+          "tarjeta_paquete": "¡Gracias por tu compra! Instálala en 3 pasos: 1) Mide el balcón o ventana y revisa que estén todas las piezas del kit. 2) Fija los ganchos cada 30 cm aprox. en una superficie firme y pasa la cuerda por el borde de la malla. 3) Tensa la malla y revisa que no queden huecos por donde pase tu gato. Revísala cada cierto tiempo y cámbiala si ves hilos cortados: ninguna malla reemplaza tu supervisión. Si algo falta o tienes dudas, escríbenos por tu compra en MercadoLibre. ¿Te gustó? Tu opinión en MercadoLibre nos ayuda mucho.",
+          "mini_guia": [
+            "1. Antes de partir: saca la malla y el kit, cuenta las piezas con la lista [confirmar con la muestra] y extiende la malla para ver que esté entera.",
+            "2. Mide el espacio a cubrir (largo y alto). La malla es de 8 x 3 m: el sobrante se dobla hacia adentro, no hace falta cortarla.",
+            "3. Marca los puntos de fijación en el borde del balcón o ventana: un gancho cada 30 cm aprox., incluidas las 4 esquinas.",
+            "4. Fija los ganchos en una superficie firme (muro, viga o marco). Si van tarugos, perfora con la broca indicada [confirmar con la muestra].",
+            "5. Pasa la cuerda por todo el borde de la malla, entrelazándola en las celdas del orillo.",
+            "6. Cuelga la malla empezando por una esquina de arriba y avanza por el borde superior, enganchando la cuerda en cada gancho.",
+            "7. Baja por los costados y termina abajo, tensando de a poco para que quede pareja y sin bolsas.",
+            "8. Revisa que no queden huecos de más de unos cm en los bordes y el piso por donde pase el gato; amarra firme los extremos de la cuerda.",
+            "9. Seguridad: no uses la malla en lugares donde el gato pueda trepar por fuera; revísala cada mes y cámbiala si ves hilos cortados o mordidos."
+          ],
+          "rutina": {
+            "manana": [
+              "9:00 Ventas → Envíos de hoy: hora límite de cada malla; despachar el mismo día.",
+              "Antes de embalar: contar el kit con la lista y fotografiar malla + kit + etiqueta; foto del paquete cerrado.",
+              "Responder preguntas pendientes con las respuestas rápidas (#), meta 10 minutos, máximo 1 hora.",
+              "Posventa → Reclamos y mediaciones: responder en menos de 8 horas hábiles y resolver dentro del plazo.",
+              "Mensajes: solo un mensaje corto si hace falta (por ejemplo, la guía de instalación); sin contacto externo."
+            ],
+            "tarde": [
+              "Antes de la hora límite: dejar paquetes en el centro de envío y guardar el comprobante.",
+              "18:00 Devoluciones recibidas: abrirlas grabando sin cortes y reportar problemas en 3 días hábiles.",
+              "Stock real = stock publicado; pausar si se acaba (nunca cancelar una venta por falta de stock).",
+              "Responder preguntas nuevas y anotar las que se repiten para crear una nueva respuesta rápida.",
+              "Leer opiniones nuevas: si alguien dice 'no mide 8x3', 'no es rectangular', 'faltan piezas' o 'el gato la rompió', anotarlo."
+            ],
+            "alerta_parar": "Pausar la publicación y revisar el stock si: 2 reclamos iguales seguidos (por ejemplo, faltan piezas o la malla llegó rota); o 1 reclamo/opinión de que no mide 8x3 o no es rectangular (es el error de la competencia y el reclamo afecta la reputación); o los reclamos superan el 3,5% o hay 1 despacho con demora mientras tengamos menos de 10 ventas."
+          },
+          "falta": [
+            "Muestra: medida real 8x3 con huincha, que sea paño rectangular y no tubular, material (nailon), grosor del hilo (meta 0,7 mm o más), abertura de la celda, color y resistencia al sol.",
+            "Kit: piezas exactas y cantidad (cuerda, ganchos, tarugos), si hay que perforar y si la malla se puede cortar sin desarmarse.",
+            "Ficha y descripción del Redactor para esta versión 8x3: no llegaron. El ensayo ensayos/P-122_red_gatos.md está escrito para 6x3 y el tablero aún dice 3x1 m; hay que alinear todo a 8x3.",
+            "Guía de instalación impresa y video propio: hay que hacerlos (la mini guía de aquí es la base, a validar instalando la muestra).",
+            "Precio (rango $14.990–17.790) y costo del kit, para fijar el monto de la devolución parcial por piezas faltantes.",
+            "Confirmar que podemos despachar el mismo día hábil antes de prometerlo en la ficha o la foto 7.",
+            "El manual cita dos leyes distintas para la garantía de 6 meses (19.496 en la sección 6 y 21.398 en la 8); las respuestas dicen solo 'garantía legal de 6 meses' hasta que el Escritor de SOPs lo corrija.",
+            "Sin preguntas reales publicadas en la competencia: las 8 preguntas salen de las objeciones de las reseñas de Wonder Cat 6x3 (141 opiniones)."
+          ]
+        },
+        "ads": {
+          "agente": "ml-jefe-de-ads",
+          "producto": "P-122",
+          "d010": "pendiente",
+          "cuando_partir": "D-010 sigue PENDIENTE (datos/director.json, 2026-11-30: recomendación 'Decidir cuando tengamos el producto'). Por eso van los dos caminos. CAMINO A, sin Despegue: publicar la 8x3 a $16.490 en Clásica SIN Ads. Las primeras ventas salen del precio, las fotos propias con huincha, la guía impresa y responder preguntas en menos de 10 min. Los Ads se activan recién con 10 ventas, reputación amarilla o verde y 15 días o más desde el registro (manual sec. 5, oficial). Con 3-5 unidades en stock (semana 3), lo más probable es que eso no ocurra dentro de la semana 4 (hasta el 28-dic): en la práctica los Ads parten después. CAMINO B, con Despegue: los Ads se pueden activar el mismo día en que la publicación esté activa y con stock. Exige dejar $48.000 en garantía por 365 días; se pierden $9.600 por cada venta con reclamo, cancelación o despacho tardío. BLOQUEO EN LOS DOS CAMINOS: según el manual (sec. 3d, link oficial vendedores.mercadolibre.cl/nota/que-requisitos-debo-cumplir-para-usar-product-ads), Ads pide 'al menos un artículo activo en el catálogo', y la 8x3 NO está en catálogo (es publicación /up/). Antes de contar con Ads hay que confirmar en la cuenta qué significa ese requisito. Si de verdad exige un artículo de catálogo, la salida sería tener también activa la 6x3 en la ficha Wonder Cat (MLC45783742), y eso es otra compra y otra decisión. Mientras no se confirme, el plan de Ads es CONDICIONAL.",
+          "roas_equilibrio": 3.57,
+          "cuenta": "Todo ESTIMADO: no hay costo real. Uso el costo HIPOTÉTICO de $6.000 con factura del Estratega (el 'precio_ideal' de la lista Meiggs). Ganancia por unidad del Estratega a $16.490 (ya descuenta 6% de Ads) = $3.633. Ganancia ANTES de publicidad = 3.633 + 6% × 16.490 (989) = $4.622. ROAS de equilibrio real = 16.490 ÷ 4.622 = 3,57x. Ads cobra SIN IVA, así que en el panel equivale a 3,57 × 1,19 = 4,25x. Otros casos: (a) con el costo máximo de $6.390 con factura, la ganancia antes de Ads es $4.294 → equilibrio real 3,84x (panel 4,57x); (b) con $6.000 sin factura, la ganancia antes de Ads es $3.664 → equilibrio real 4,50x (panel 5,36x). Regla práctica: NUNCA poner un ROAS objetivo bajo 4,6x en el panel (lo cubre en los casos con factura) y, si no hay factura, no bajar de 5,4x. Ojo: el ROAS 'equilibrado' que sugiere ML al lanzar puede salir más bajo. En ese caso se elige el más alto de los dos, salvo que el dueño acepte perder plata en el lanzamiento a cambio de posición (manual sec. 5). Cuando llegue el costo real, recalcular: ROAS equilibrio real = precio ÷ (ganancia por unidad + 6% del precio).",
+          "presupuesto": {
+            "diario_clp": 550,
+            "total_clp": 19635,
+            "dentro_del_tope": true
+          },
+          "reglas": [
+            {
+              "si": "Antes de activar (cualquier camino)",
+              "entonces": "Confirmar en Marketing → Publicidad que la 8x3 aparece como anunciable (requisito de catálogo), y que la publicación tiene stock de 2 o más y despacho en menos de 24 h. Si no aparece, no se gasta nada y se avisa al dueño."
+            },
+            {
+              "si": "Al crear la campaña",
+              "entonces": "Una sola campaña PERSONALIZADA con la 8x3: presupuesto promedio diario de $550 en el panel (sin IVA) y ROAS objetivo = el mayor entre el 'equilibrado' de ML y 4,6x (5,4x si no hay factura). Son $550 × 30 = $16.500 sin IVA, o $19.635 con IVA, bajo el tope de $20.000 de la semana 4."
+            },
+            {
+              "si": "Días 1 a 14 desde la activación",
+              "entonces": "NO TOCAR nada: ni el ROAS, ni el presupuesto, ni el precio, ni las fotos. Una venta cuenta para el anuncio hasta 14 días después del clic; antes no se juzga."
+            },
+            {
+              "si": "Días 15 a 30 (período de aprendizaje)",
+              "entonces": "No cambiar la campaña. Solo se permite pausar EL ANUNCIO (no la campaña) si hay clics, 0 ventas y ya se gastaron unos $13.900 con IVA (unos $11.650 en el panel), que equivalen a 3 veces la ganancia antes de Ads ($4.622). Después de pausar, revisar las fotos, el precio y el título."
+            },
+            {
+              "si": "Cada lunes (últimos 7 y 14 días)",
+              "entonces": "Anotar: inversión × 1,19; ventas por Ads y ventas totales; ROAS real = ROAS del panel ÷ 1,19; TACOS = inversión con IVA ÷ ventas totales; conversión = ventas ÷ visitas; impresiones perdidas por presupuesto y por ranking; CTR, CPC, preguntas y reclamos."
+            },
+            {
+              "si": "Con más de 14 días: se pierden impresiones por presupuesto y el ROAS real ≥ 3,57x (≥ 3,84x si el costo sale en $6.390)",
+              "entonces": "Proponer al dueño subir el presupuesto, sin pasar el tope que él fije. Hoy no queda margen: los $20.000 ya están usados."
+            },
+            {
+              "si": "Con más de 14 días: se pierden muchas impresiones por ranking y se gasta menos de la mitad del diario",
+              "entonces": "Bajar el ROAS un escalón, pero nunca bajo el equilibrio del panel (4,25-4,6x), o mejorar primero la publicación."
+            },
+            {
+              "si": "Con 30 días cumplidos, ya con reseñas, y el ROAS real bajo 3,57x",
+              "entonces": "Subir el ROAS objetivo un escalón. Si con eso deja de vender, cortar los Ads y volver a vender solo con precio y fotos."
+            },
+            {
+              "si": "Con 30 días y el ROAS real ≥ 5x, ventas estables y reseñas ≥ 4,5★",
+              "entonces": "Subir el ROAS objetivo de a un escalón hacia la meta de largo plazo, TACOS de 6% (~17x)."
+            },
+            {
+              "si": "Aparece cualquier reclamo o cancelación",
+              "entonces": "Resolverlo antes de tocar los Ads. Con Despegue, ML puede pausar la publicidad hasta 5 días y se pierden $9.600 de la garantía por cada caso."
+            },
+            {
+              "si": "La conversión no se mueve tras 1 ajuste de fotos o de precio",
+              "entonces": "Cortar los Ads de este producto. Es un solo relanzamiento (manual sec. 5)."
+            }
+          ],
+          "diagnostico_semana": "",
+          "accion": "",
+          "decision_de_plata": "Dos preguntas para el dueño, a contestar cuando haya muestra y costo real (D-010): 1) '¿Activamos el Programa de Despegue para la malla 8x3? Implica dejar $48.000 en garantía en Mercado Pago por 1 año. Se recuperan si no hay reclamos, cancelaciones ni atrasos, y se pierden $9.600 por cada caso. Permite usar Ads desde la primera venta y da reputación verde. Ojo: esos $48.000 quedan inmovilizados aparte del tope de $125.000.' 2) 'Cuando se pueda anunciar, ¿apruebas hasta $19.635 con IVA en Mercado Ads ($550 diarios sin IVA durante 30 días), dentro del tope de $20.000 de la semana 4?' Es solo una PROPUESTA: nadie activa ni paga nada sin el sí del dueño.",
+          "falta": [
+            "Costo real de la 8x3 con kit (Meiggs/Dropi), con o sin factura: el ROAS de equilibrio está calculado con un costo hipotético de $6.000.",
+            "Confirmar en la cuenta el requisito 'al menos un artículo activo en catálogo': la 8x3 no está en catálogo y eso podría impedir usar Ads.",
+            "Decisión D-010 del dueño (Despegue sí o no).",
+            "Monto real de la bonificación de Ads del Programa de Despegue (no publicado).",
+            "% real de comisión de Redes de protección (MLC372907): se usó 17%.",
+            "Peso real del paquete: se usó el envío de $1.060.",
+            "Métricas reales: datos/entradas_dueno.json → metricas_ml está vacío (null). Por eso no hay diagnóstico ni acción de la semana.",
+            "Si la cuenta tiene 15 días o más desde el registro (requisito de Ads sin Despegue)."
+          ]
+        }
+      },
+      "publicacion": {
+        "agente": "publicador-mercadolibre",
+        "producto": "P-122",
+        "variante": "Malla de seguridad para gatos 8x3 m + kit de fijación + guía impresa (el '3x1 m' del tablero está desactualizado)",
+        "aprobado_por_numeros": false,
+        "por_que_no_aprobado": "No hay costo real de la 8x3 con kit (estratega.json: costo_real_clp = null). Todas las ganancias usan un costo HIPOTÉTICO de $6.000. Todo lo de abajo es BORRADOR hasta tener el costo real de Meiggs/Dropi y recalcular.",
+        "precio": {
+          "recomendado_clp": 16490,
+          "piso_clp": 14990,
+          "tipo": "Clásica (hasta 6 cuotas sin interés), sin precio tachado, sin envío gratis",
+          "cuenta_con_factura": "ESTIMADO con costo hipotético $6.000: $16.490 − IVA a pagar − 17% comisión − $1.060 envío − 6% Ads − 2% devoluciones − $6.000 = $3.633 de ganancia (22,0%). Cumpliría ≥20% y ≥$3.000, pero el costo no es real. Costo máximo que sirve: $6.390 con factura (paquete 0,3–1 kg).",
+          "cuenta_sin_factura": "ESTIMADO con costo hipotético $6.000: ganancia $2.675 (16,2%). NO cumple. Costo máximo que sirve: $5.370 sin factura.",
+          "bajo_19990": true,
+          "regla_meiggs": "Si la 8x3 con kit cuesta más de $7.000 con factura ($5.880 sin), no sirve a ningún precio competitivo bajo $19.990.",
+          "plan_10_ventas": "Partir en $16.490. Solo si el costo real con factura sale ≤ $5.690 se puede partir en $14.990 las primeras 10 ventas y subir después, sin mostrarlo como descuento."
+        },
+        "titulo": {
+          "opciones": [
+            "Malla Seguridad Gatos Balcón Ventana 8x3 M Con Kit Fijación",
+            "Malla Protección Gatos Balcón Terraza Nailon 8x3 M Con Kit",
+            "Red Protección Gatos Balcón Ventana 8x3 M Kit De Instalación"
+          ],
+          "elegido": "Malla Seguridad Gatos Balcón Ventana 8x3 M Con Kit Fijación",
+          "por_que": "59 caracteres, palabras del top 10, sin color, marca ni 'oferta'; dice la medida (8x3) y la diferencia (kit). Se fija antes de la primera venta. No se publica hasta medir la muestra: si no mide 8x3, el título cambia."
+        },
+        "categoria": "Hogar y Muebles > Seguridad para el Hogar > Redes de protección (MLC372907). Real: domain_discovery 2026-11-30 (3 búsquedas la dan primero). No usar Mallas Cerco (MLC373505).",
+        "ficha_tecnica": [
+          {
+            "atributo": "Marca (obligatorio)",
+            "valor": "Genérica"
+          },
+          {
+            "atributo": "Tipo de red (obligatorio)",
+            "valor": "[confirmar con la muestra: Monofilamento o Multifilamento]"
+          },
+          {
+            "atributo": "GTIN (obligatorio)",
+            "valor": "Vacío, motivo: 'El producto no tiene código registrado'"
+          },
+          {
+            "atributo": "Modelo",
+            "valor": "Malla seguridad gatos 8x3 con kit"
+          },
+          {
+            "atributo": "Color",
+            "valor": "[confirmar con la muestra: transparente o blanco]"
+          },
+          {
+            "atributo": "Unidad de venta",
+            "valor": "Unidad"
+          },
+          {
+            "atributo": "Largo",
+            "valor": "8 m [confirmar con huincha]"
+          },
+          {
+            "atributo": "Altura",
+            "valor": "3 m [confirmar con huincha]"
+          },
+          {
+            "atributo": "Material",
+            "valor": "Nailon [confirmar con la muestra]"
+          },
+          {
+            "atributo": "Forma de la malla",
+            "valor": "[confirmar con la muestra: cuadrada o hexagonal]"
+          },
+          {
+            "atributo": "Tamaño de la malla (abertura)",
+            "valor": "[confirmar con la muestra]"
+          },
+          {
+            "atributo": "Espesor (grosor del hilo)",
+            "valor": "[confirmar con la muestra; meta ≥ 0,7 mm; declarar solo lo medido]"
+          },
+          {
+            "atributo": "Con nudo",
+            "valor": "[confirmar con la muestra]"
+          },
+          {
+            "atributo": "Resistencia por m²",
+            "valor": "Vacío salvo certificado escrito del proveedor"
+          },
+          {
+            "atributo": "Con protección UV",
+            "valor": "Vacío salvo declaración escrita del proveedor"
+          },
+          {
+            "atributo": "A prueba de agua",
+            "valor": "[confirmar con la muestra]"
+          },
+          {
+            "atributo": "Ignífugo",
+            "valor": "No, salvo certificado del proveedor"
+          },
+          {
+            "atributo": "Es kit",
+            "valor": "Sí (malla 8x3 + kit de fijación + guía impresa)"
+          },
+          {
+            "atributo": "Condición",
+            "valor": "Nuevo"
+          },
+          {
+            "atributo": "Peso y medidas del paquete",
+            "valor": "[pesar y medir la muestra embalada: define el envío; se usó $1.060]"
+          }
+        ],
+        "fotos": [
+          {
+            "n": 1,
+            "que": "Portada: malla 8x3 doblada en capas con el kit delante (solo lo que viene en la caja)",
+            "como": "Fondo blanco curvado, luz de ventana de lado (rasante) para que brille el nailon, 3/4, 1x sin zoom, 1200×1200, producto ~95%. Sin mano, gato ni texto.",
+            "texto": ""
+          },
+          {
+            "n": 2,
+            "que": "Malla instalada en un balcón o ventana real, gato o peluche detrás",
+            "como": "Instalada con el kit siguiendo la guía; desde adentro, a la altura del gato, contra fondo oscuro (no contra el cielo), sin contraluz.",
+            "texto": "Más protección | en tu balcón"
+          },
+          {
+            "n": 3,
+            "que": "Infografía de beneficios sobre foto real de la malla instalada + 4 íconos gratis",
+            "como": "Plantilla base 2 colores + 1 letra (se repite en 3 a 7), título ≥70 px, texto ≥40 px.",
+            "texto": "Paño rectangular [confirmar] | Kit de fijación incluido | Guía impresa paso a paso | Nailon [color: confirmar]"
+          },
+          {
+            "n": 4,
+            "que": "La guía de instalación impresa en la mano, abierta en el paso 1, con malla y kit de fondo",
+            "como": "Mano real, luz de ventana, fondo claro; que se lean los pasos (medir, fijar, pasar cuerda, tensar). Arriba la cita de la queja en un globo.",
+            "texto": "“Ni trae instrucciones” | La nuestra trae guía impresa | Paso a paso: medir, fijar, tensar",
+            "responde_a": "Queja n.º 1 del Analista: difícil de instalar y sin instrucciones (3 menciones, Wonder Cat 6x3, 1★). SÍ la responde."
+          },
+          {
+            "n": 5,
+            "que": "Medidas y qué incluye: malla extendida con huincha en 8 m y 3 m + esquina recta; abajo el kit contado en fila",
+            "como": "Lugar largo del edificio; flat lay cenital del kit sobre blanco. No escribir medida ni cantidades hasta medir y contar.",
+            "texto": "8 x 3 m medido con huincha [solo si mide] | Incluye: malla, cuerda, ganchos, tarugos, guía [cantidades: confirmar]"
+          },
+          {
+            "n": 6,
+            "que": "Comparación 'Este vs genérico' ✓/✗ con foto real de nuestra malla",
+            "como": "Sin marcas, vendedores, fotos ni precios ajenos. Si no hay seguridad de que el ✗ sea justo, cambiar a 'para quién es'.",
+            "texto": "Este vs genérico | Guía impresa ✓ ✗ | Paño rectangular ✓ ✗ | Medida verificada ✓ ✗ | Kit incluido ✓ ✗"
+          },
+          {
+            "n": 7,
+            "que": "Malla doblada con kit y guía, lista para enviar",
+            "como": "Misma plantilla; sin teléfono, redes, web ni logo.",
+            "texto": "Garantía legal 6 meses | Despacho [plazo: confirmar] | Stock propio [ciudad: confirmar]"
+          }
+        ],
+        "clip": [
+          {
+            "seg": "0-3",
+            "toma": "Gato o peluche en el balcón detrás de la malla instalada",
+            "texto": "Más protección para tu gato"
+          },
+          {
+            "seg": "3-6",
+            "toma": "Mano empuja la malla tensa",
+            "texto": "Bien tensa y firme"
+          },
+          {
+            "seg": "6-9",
+            "toma": "Acercamiento al hilo sobre fondo oscuro junto a una moneda",
+            "texto": "Hilo de [grosor medido] mm (si no se mide, quitar esta toma)"
+          },
+          {
+            "seg": "9-12",
+            "toma": "Huincha a lo largo de la malla y esquina recta",
+            "texto": "8 x 3 m medido · paño rectangular [solo si se confirma]"
+          },
+          {
+            "seg": "12-15",
+            "toma": "Se abre el paquete y aparecen las piezas del kit",
+            "texto": "Kit de fijación incluido"
+          },
+          {
+            "seg": "15-18",
+            "toma": "Mano hojea la guía impresa",
+            "texto": "Guía impresa paso a paso"
+          },
+          {
+            "seg": "18-24",
+            "toma": "3 tomas de 2 s: gancho, pasar cuerda, tensar",
+            "texto": "Medir, fijar, tensar"
+          },
+          {
+            "seg": "24-30",
+            "toma": "Plano general del balcón terminado",
+            "texto": "Garantía legal 6 meses"
+          }
+        ],
+        "descripcion": "¿Tu gato se asoma al balcón o a la ventana? Esta malla [material: nailon, confirmar con la muestra] cierra el espacio para que tome aire con menos riesgo de caída.\n\nQUÉ INCLUYE Y MEDIDAS\n- 1 malla de 8 x 3 m [confirmar con la muestra: medida con huincha y paño rectangular, no tubular].\n- Kit de fijación: [cuerda, ganchos y tarugos: cantidad por confirmar con la muestra].\n- Guía de instalación impresa, paso a paso.\n- Grosor del hilo, abertura y color: [confirmar con la muestra].\n\nCÓMO SE INSTALA\n1. Mide tu balcón o ventana.\n2. Fija los ganchos alrededor del marco [distancia entre ganchos: confirmar con la muestra].\n3. Pasa la cuerda por el borde de la malla y por los ganchos.\n4. Tensa parejo y amarra bien los extremos.\n\nLO QUE NO HACE\n- No reemplaza una baranda ni es para niños.\n- No soporta el peso de una persona.\n- No garantiza seguridad total: revísala seguido y cámbiala si ves hilos cortados o mordidos.\n- Si tu espacio mide más de 8 x 3 m, no alcanza a cubrirlo.\n\nGARANTÍA Y DESPACHO\nGarantía legal de 6 meses y derecho a retracto según la ley chilena. Despacho por Mercado Envíos.",
+        "respuestas": [
+          {
+            "pregunta": "¿Es difícil de instalar? ¿Trae instrucciones?",
+            "respuesta": "¡Hola! Junto a la malla va una guía de instalación impresa, paso a paso: medir el espacio, fijar los ganchos, pasar la cuerda por el borde y tensar. Una persona la puede instalar con herramientas básicas de casa. Si te surge una duda al instalarla, nos escribes por aquí y te ayudamos. ¡Te esperamos!"
+          },
+          {
+            "pregunta": "¿Qué trae el kit? ¿Hay que perforar?",
+            "respuesta": "¡Hola! El kit de fijación incluye [confirmar con la muestra: cantidad de cuerda, ganchos y tarugos]. La guía impresa te muestra dónde poner cada pieza y cada cuánto va un gancho. Sobre perforar: [confirmar con la muestra]. ¡Cualquier otra duda, aquí estamos!"
+          },
+          {
+            "pregunta": "¿Viene como paño rectangular o es tubular?",
+            "respuesta": "¡Hola! Es un paño rectangular de 8 x 3 m, no una red tubular ni cónica [confirmar con la muestra], así que se estira parejo en balcones y ventanas. En las fotos de la publicación la verás extendida con su medida. ¡Quedamos atentos!"
+          },
+          {
+            "pregunta": "¿Mide de verdad 8 x 3 m? ¿Me sirve para mi balcón?",
+            "respuesta": "¡Hola! La malla mide 8 x 3 m [confirmar con la muestra]. Te sirve si tu balcón o ventana mide hasta 8 m de largo y 3 m de alto; mide antes el ancho y el alto del espacio a cubrir, dejando unos cm extra para fijarla. Si nos dices las medidas por aquí, te confirmamos si te alcanza. ¡Saludos!"
+          },
+          {
+            "pregunta": "¿Mi gato la puede morder o romper? ¿Qué grosor tiene el hilo?",
+            "respuesta": "¡Hola! Es de nailon [confirmar con la muestra] y el hilo mide [confirmar con la muestra] de grosor. Ninguna malla da seguridad total: te recomendamos revisarla cada cierto tiempo y cambiarla o repararla si ves hilos cortados o mordidos, y no reemplaza tu supervisión. ¡Quedamos atentos a tus dudas!"
+          },
+          {
+            "pregunta": "¿Se puede cortar a la medida?",
+            "respuesta": "¡Hola! Si se puede cortar sin que se desarme: [confirmar con la muestra]. Si te sobra malla, puedes doblar el sobrante y fijarlo con el mismo kit, sin cortar. La guía impresa trae este paso. ¡Saludos!"
+          },
+          {
+            "pregunta": "¿Es transparente? ¿Aguanta el sol y la lluvia?",
+            "respuesta": "¡Hola! Es de nailon, color [confirmar con la muestra]. Sobre la protección al sol: [confirmar con la muestra]. Como toda malla en exterior, conviene revisarla cada cierto tiempo y cambiarla si ves el hilo reseco o cortado. ¡Te esperamos!"
+          },
+          {
+            "pregunta": "¿Cuándo llega? ¿Tiene garantía?",
+            "respuesta": "¡Hola! La despachamos por Mercado Envíos; la fecha estimada de entrega para tu dirección aparece en la publicación al poner tu comuna. Tu compra tiene garantía legal de 6 meses y derecho a retracto según la ley chilena, y puedes devolverla desde tu compra en MercadoLibre. ¡Gracias por preguntar!"
+          }
+        ],
+        "reclamo": {
+          "caso": "Llegó mala o rota (hilos cortados, malla rasgada, piezas del kit quebradas)",
+          "respuesta": "¡Hola! Lamentamos mucho que la malla haya llegado así. Tu compra tiene garantía legal de 6 meses: puedes elegir el cambio por una malla nueva o la devolución de tu dinero. Para resolverlo rápido, envíanos por aquí fotos de la falla y del paquete. Apenas las tengamos te dejamos la opción lista en MercadoLibre.",
+          "otros_casos": "'No es lo que esperaba', 'No llegó' y 'Faltan piezas' quedan como los escribió Atención (atencion.json), sin cambios: calzan con la descripción. El monto de la devolución parcial por piezas faltantes se fija cuando haya costo del kit."
+        },
+        "tarjeta_empaque": "¡Gracias por tu compra! Instálala en 3 pasos: 1) Mide el balcón o ventana y revisa que estén todas las piezas del kit. 2) Fija los ganchos en una superficie firme, como indica la guía, y pasa la cuerda por el borde de la malla. 3) Tensa la malla y revisa que no queden huecos por donde pase tu gato. Revísala cada cierto tiempo y cámbiala si ves hilos cortados: ninguna malla reemplaza tu supervisión. Si algo falta o tienes dudas, escríbenos por tu compra en MercadoLibre. ¿Te gustó? Tu opinión en MercadoLibre nos ayuda mucho.",
+        "mini_guia": "Usar la mini guía de 9 pasos de atencion.json como base de la guía impresa, con dos cambios: el paso 3 ('un gancho cada 30 cm') queda [confirmar con la muestra] según cuántos ganchos trae el kit, y el paso 1 lleva la lista real de piezas. Validarla instalando la muestra.",
+        "mercado_ads": {
+          "cuando": "CONDICIONAL. D-010 pendiente. Sin Despegue: recién con 10 ventas, reputación amarilla/verde y cuenta de 15 días o más (probablemente después del 28-dic). Con Despegue: desde que la publicación esté activa con stock, dejando $48.000 en garantía. BLOQUEO en ambos caminos: Ads pide 'al menos un artículo activo en catálogo' y la 8x3 no está en catálogo; confirmar en la cuenta antes de contar con Ads.",
+          "presupuesto_clp": 19635,
+          "presupuesto_detalle": "$550 diarios sin IVA × 30 días = $16.500 en el panel = $19.635 con IVA, bajo el tope de $20.000 de la semana 4. Requiere el sí del dueño.",
+          "roas_lanzamiento": "El mayor entre el 'equilibrado' de ML y 4,6x en el panel (5,4x si no hay factura). Equilibrio real estimado 3,57x (4,25x en el panel) con costo hipotético $6.000. Recalcular con el costo real: precio ÷ (ganancia por unidad + 6% del precio).",
+          "medir": [
+            "Inversión × 1,19",
+            "Ventas por Ads y totales",
+            "ROAS real = panel ÷ 1,19",
+            "TACOS = inversión con IVA ÷ ventas totales",
+            "Conversión = ventas ÷ visitas",
+            "Impresiones perdidas por presupuesto y por ranking",
+            "Preguntas y reclamos"
+          ],
+          "subir_roas": "Con 30 días, reseñas ≥ 4,5★, ventas estables y ROAS real ≥ 5x: subir un escalón hacia TACOS 6%. Días 1–14: no tocar nada.",
+          "cortar": "Pausar el anuncio en días 15–30 si hay clics, 0 ventas y ~$13.900 con IVA gastados. Con 30 días y ROAS real bajo 3,57x: subir el ROAS; si deja de vender, cortar. Cortar si la conversión no se mueve tras 1 ajuste de fotos o precio. Cualquier reclamo se resuelve antes de tocar Ads."
+        },
+        "checklist": [
+          {
+            "item": "Costo real con y sin factura (Meiggs/Dropi)",
+            "listo": false
+          },
+          {
+            "item": "Precio dentro de las reglas (≥20% y ≥$3.000)",
+            "listo": false
+          },
+          {
+            "item": "Título ≤60 caracteres, sin color, marca ni 'oferta'",
+            "listo": true
+          },
+          {
+            "item": "Categoría confirmada con domain_discovery (MLC372907)",
+            "listo": true
+          },
+          {
+            "item": "Marca Genérica y GTIN vacío con motivo",
+            "listo": true
+          },
+          {
+            "item": "Atributo obligatorio 'Tipo de red' completo",
+            "listo": false
+          },
+          {
+            "item": "Ficha al 100% con medidas reales de la muestra",
+            "listo": false
+          },
+          {
+            "item": "7 fotos propias + clip",
+            "listo": false
+          },
+          {
+            "item": "Guía de instalación impresa hecha y probada",
+            "listo": false
+          },
+          {
+            "item": "Descripción sin corchetes pendientes",
+            "listo": false
+          },
+          {
+            "item": "Respuestas rápidas cargadas (8)",
+            "listo": false
+          },
+          {
+            "item": "Stock ≥2 en casa, Mercado Envíos activo, Clásica con cuotas",
+            "listo": false
+          },
+          {
+            "item": "Plazo real de despacho confirmado",
+            "listo": false
+          },
+          {
+            "item": "Decisión D-010 (Despegue) y requisito de catálogo para Ads",
+            "listo": false
+          }
+        ],
+        "contradicciones": [
+          {
+            "entre": "Redactor (descripción) vs Atención y Fotos",
+            "que": "La descripción afirma 'paño rectangular de 8 x 3 m, con esquinas rectas: no es tubular' como hecho; Atención y Fotos lo dejan por confirmar con la muestra.",
+            "resuelto": "Queda [confirmar con la muestra] en descripción, respuesta 3, foto 3, foto 5 y clip 9-12. Es justo la queja n.º 2 y n.º 4 de la competencia: si la muestra no es rectangular o no mide 8x3, se para."
+          },
+          {
+            "entre": "Redactor (ficha 'Material: Nailon, dato real') vs Atención (falta: confirmar material)",
+            "que": "El material se marca real sin fuente ni muestra.",
+            "resuelto": "Nailon [confirmar con la muestra] en ficha, descripción y respuestas."
+          },
+          {
+            "entre": "Fotos (foto 3 'Nailon transparente') vs Redactor (Color: ver con la muestra)",
+            "que": "Se promete transparente sin saber el color.",
+            "resuelto": "Foto 3 dice 'Nailon [color: confirmar]'. Respuesta 7 quitó 'se nota poco una vez instalada'."
+          },
+          {
+            "entre": "Fotos (foto 7 'Despacho en 24 h hábiles | Stock en Santiago') y Atención (rutina 'despachar el mismo día', respuesta 'Tenemos la malla en stock') vs Redactor ('Despacho por Mercado Envíos')",
+            "que": "Despacho rápido y ciudad no confirmados (la propia Atención pide confirmarlo antes de prometerlo).",
+            "resuelto": "Gana lo más prudente: descripción solo 'Despacho por Mercado Envíos'; foto 7 con [plazo: confirmar] y [ciudad: confirmar]; se quitó 'Tenemos la malla en stock' de la respuesta 8. La rutina de despacho mismo día queda como meta interna, no como promesa."
+          },
+          {
+            "entre": "Atención, Redactor y tarjeta ('un gancho cada 30 cm') vs kit sin contar",
+            "que": "Un gancho cada 30 cm en todo el borde de una 8x3 (22 m de perímetro) son unos 70+ ganchos; no se sabe cuántos trae el kit. Si trae menos, la publicación promete algo que el kit no cumple.",
+            "resuelto": "Distancia entre ganchos queda [confirmar con la muestra] en descripción, respuesta 2, tarjeta y mini guía; se define al contar el kit e instalar la muestra."
+          },
+          {
+            "entre": "Qué incluye: título ('Con Kit Fijación'), ficha ('malla + kit + guía'), foto 5 ('malla, cuerda, ganchos, tarugos, guía'), descripción y Atención (cantidades por confirmar)",
+            "que": "Todos nombran las mismas piezas, pero la foto 5 las da por hechas y nadie tiene cantidades.",
+            "resuelto": "Unificado: malla 8x3 + kit de fijación [cuerda, ganchos, tarugos: cantidades por confirmar] + guía impresa. Si la guía no se alcanza a imprimir, se quita de título/ficha/fotos 3-6/descripción/respuesta 1."
+          },
+          {
+            "entre": "Fotos (clip 6-9 'Hilo grueso') vs Redactor (espesor 'declarar solo lo medido')",
+            "que": "'Hilo grueso' sin medir es promesa (queja n.º 3 de la competencia).",
+            "resuelto": "El clip muestra el grosor medido en mm o la toma se quita."
+          },
+          {
+            "entre": "Fotos (foto 2 'Tu gato seguro', clip 'Balcón seguro', 'no se suelta') vs Redactor/Atención ('no garantiza seguridad total')",
+            "que": "Las imágenes prometen seguridad absoluta que la descripción niega.",
+            "resuelto": "Cambiado a 'Más protección en tu balcón', 'Más protección para tu gato' y 'Bien tensa y firme'."
+          },
+          {
+            "entre": "Atención (respuesta 5 'Es una malla resistente') vs ficha (resistencia vacía salvo certificado)",
+            "que": "Afirmación de resistencia sin dato.",
+            "resuelto": "Se quitó 'Es una malla resistente'."
+          },
+          {
+            "entre": "Medidas en los informes",
+            "que": "Los textos para publicar dicen todos 8x3. La 6x3 aparece solo como referencia de competencia (Wonder Cat), plan B del Estratega y salida posible de Ads por catálogo; el ensayo P-122_red_gatos.md está en 6x3 y el tablero dice 3x1 m.",
+            "resuelto": "Todo lo publicable dice 8x3. 6x3 no se menciona en la publicación. Corregir el nombre del tablero (lo hace el Director)."
+          },
+          {
+            "entre": "Precio",
+            "que": "Sin contradicción: Estratega y Ads usan $16.490; ni la descripción ni las respuestas nombran precio. Atención (falta) cita el rango $14.990–17.790, que es solo referencia.",
+            "resuelto": "$16.490, piso $14.990, Clásica."
+          },
+          {
+            "entre": "Garantía",
+            "que": "Todos dicen 'garantía legal de 6 meses'; el manual cita dos leyes distintas (19.496 y 21.398).",
+            "resuelto": "No citar número de ley hasta que lo corrija el Escritor de SOPs."
+          }
+        ],
+        "lista_de_tomas": [
+          "0. Antes: guía de instalación impresa ya hecha; fondo blanco curvado junto a la ventana; huincha (ideal 10 m), cinta de pintor, cartulina oscura, moneda/regla o pie de metro, taladro y broca (preguntar si el edificio deja perforar), gato o peluche.",
+          "1. Abrir la muestra, contar y anotar cada pieza del kit (cuerda en m, ganchos, tarugos). Pesar y medir el paquete.",
+          "2. Foto 5 abajo: flat lay cenital del kit en fila sobre blanco.",
+          "3. Foto 1: malla doblada en capas + kit delante, luz rasante, 10 tomas en 3/4 y de frente.",
+          "4. Detalle del hilo sobre cartulina oscura con moneda/regla; medir grosor si hay pie de metro (foto 6 y clip 6-9). Sin medida, no se ponen mm.",
+          "5. Extender la malla en un lugar largo y medir 8 m y 3 m con huincha + esquina recta (foto 5 arriba y clip 9-12). SI NO MIDE 8x3 O NO ES RECTANGULAR: parar y avisar.",
+          "6. Foto 4: guía impresa en la mano, abierta en el paso 1, malla y kit de fondo (+ clip 15-18).",
+          "7. Instalar la malla en el balcón/ventana siguiendo solo la guía; grabar en vertical gancho, cuerda, tensar (clip 18-24). Anotar cuántos ganchos hicieron falta.",
+          "8. Foto 2 y clip 0-6: malla instalada, gato o peluche detrás, contra fondo oscuro; empujón a la malla tensa.",
+          "9. Foto 7 y clip 12-15: malla doblada con kit y guía como sale en el paquete; grabar la apertura.",
+          "10. Clip 24-30: plano general del balcón terminado. Revisar todo en el celular antes de desarmar.",
+          "11. Canva gratis (sin corona): fotos 3, 4, 5, 6 y 7 con la misma plantilla y los textos de arriba, ya con los datos medidos."
+        ],
+        "para_publicar": [
+          "1. Conseguir el costo real de la 8x3 con kit en Meiggs/Dropi, con y sin factura. Si pasa de $6.390 con factura ($5.370 sin), a $16.490 no sirve: no se compra.",
+          "2. Con costo que sirve, pedir al Estratega recalcular; recién ahí queda aprobado por números.",
+          "3. Comprar la muestra (decisión de plata del dueño) y stock de 2 o más unidades en casa.",
+          "4. Redactar e imprimir la guía de instalación (base: mini guía de Atención).",
+          "5. Medir la muestra y sacar las fotos de la lista de tomas.",
+          "6. Reemplazar todos los [confirmar con la muestra] de ficha, descripción, respuestas, fotos y clip con los datos reales (o borrar la frase si no se confirma).",
+          "7. Confirmar el plazo real de despacho antes de ponerlo en la foto 7.",
+          "8. Crear la cuenta de MercadoLibre e iniciar actividades (decisión del dueño).",
+          "9. Publicar en Clásica a $16.490, categoría MLC372907, Mercado Envíos, stock ≥2, y cargar las 8 respuestas rápidas.",
+          "10. Decidir D-010 (Despegue) y confirmar el requisito de catálogo antes de cualquier gasto en Ads."
+        ],
+        "falta": [
+          "Costo real (sin él no hay aprobación).",
+          "Muestra: medida 8x3, forma rectangular, material, color, tipo de red (obligatorio), grosor del hilo, abertura, nudo, UV, si se puede cortar, si hay que perforar.",
+          "Kit: piezas y cantidades exactas, y cuántos ganchos se necesitan de verdad.",
+          "Guía de instalación impresa (no existe).",
+          "Peso del paquete (envío estimado en $1.060) y % real de comisión de MLC372907 (se usó 17%).",
+          "Plazo real de despacho y ciudad del stock.",
+          "D-010 y requisito de catálogo para Ads.",
+          "Número de ley de la garantía (manual contradictorio).",
+          "Precio de Pawise 8x3 ($17.790) con link y fecha: hoy es estimado.",
+          "Nota: competencia.md llegó como .md (el README dice competencia.json); se usó el .md."
+        ],
+        "fecha": "2026-11-30"
+      }
     },
     {
       "id": "P-123",
