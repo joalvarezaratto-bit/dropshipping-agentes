@@ -67,8 +67,10 @@ Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por
 3. **Infografía de beneficios:** 3–4 beneficios cortos con íconos.
 4. **Infografía que mata la objeción n.º 1:** sale de las reseñas de 1★ de la competencia.
 5. **Medidas y qué incluye:** el kit completo sobre fondo blanco con medidas.
-6. **Para quién es o comparación:** "nosotros vs. genérico" (Dara), sin nombrar marcas.
+6. **Para quién es o comparación:** "este vs. genérico" (Dara), **sin nombrar marcas, vendedores ni precios de otros**: ML finaliza las publicaciones que se comparan con otros usuarios (oficial). Si hay duda, se usa "para quién es / cómo se usa".
 7. **Garantía y despacho:** "Garantía 6 meses · Envío rápido". Solo lo que cumplimos.
+
+**Cómo hacerlas paso a paso (celular, fondo blanco gratis, Canva gratis, Clip):** `manuales/fotos_ml.md`. Las fotos 2 a 7 pueden llevar texto; la portada no.
 
 Todas con la misma línea gráfica (colores y letra) y **todas propias**, hechas con la muestra (nunca fotos del proveedor ni de la competencia). Con personas dan más confianza (Biaheza).
 
