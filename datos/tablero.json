@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T11:30:00Z",
+ "actualizado": "2026-11-30T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -12928,6 +12928,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Analistas + Redactor: Pasa con condiciones: Legal arma blanca, costo debe dejar margen frente a $9.990-$24.990; carril cambia a mercadolibre."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
     }
    ],
    "legal": {
@@ -12964,7 +12969,33 @@
     "motivo": "Pasa con condiciones: Legal arma blanca, costo debe dejar margen frente a $9.990-$24.990; carril cambia a mercadolibre.",
     "puntaje_promedio": 4.75,
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "ZHG SpA (Sodimac)",
+     "tipo": "local",
+     "url": "https://www.sodimac.cl/sodimac-cl/lista/CATG11181/Hachas",
+     "nota": "importador; sin precio mayorista",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "Easy.cl multiherramienta con hacha (ref. $24.990)",
+     "tipo": "local",
+     "url": "https://www.easy.cl/multiherramienta-con-hacha-mkj4hpe48d/p",
+     "nota": "minorista, referencia",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "CJ/AliExpress (búsqueda manual)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "sin ficha; pesado",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    }
+   ]
   },
   {
    "id": "P-160",
@@ -13161,6 +13192,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Analistas + Redactor: En el límite (demanda 3); embalaje rígido, muestra, sin copiar LEGO."
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
     }
    ],
    "legal": {
@@ -13197,7 +13233,25 @@
     "motivo": "En el límite (demanda 3); embalaje rígido, muestra, sin copiar LEGO.",
     "puntaje_promedio": 4.25,
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Vendedores ML kits barco DIY",
+     "tipo": "local",
+     "url": "https://www.mercadolibre.cl/pagina/dacodachile",
+     "nota": "pista sin confirmar",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "CJ/AliExpress (búsqueda manual)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "sin ficha",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    }
+   ]
   },
   {
    "id": "P-164",
@@ -13298,6 +13352,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas+redactor",
      "nota": "Pasa a proveedores: Precio estimado dentro del rango real y buen video; falta costo real (exigir solo pilas, base antideslizante)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
     }
    ],
    "legal": {
@@ -13337,7 +13396,33 @@
     "siguiente_estado": "proveedores",
     "motivo": "Precio estimado dentro del rango real y buen video; falta costo real (exigir solo pilas, base antideslizante)",
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Click Ventas (Ripley)",
+     "tipo": "local",
+     "url": "https://simple.ripley.cl/mini-bicicleta-estatica-pedalera-con-pantalla-lcd-mpm00089782378",
+     "nota": "sin precio mayorista",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "Todo Store (Paris, $36.990 retail)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/mini-bicicleta-estatica-debajo-del-escritorio-MKB6YDOK7Z.html",
+     "nota": "referencia sobre precio objetivo",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "CJ/AliExpress (búsqueda manual)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "pesado",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    }
+   ]
   },
   {
    "id": "P-167",
@@ -13508,6 +13593,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas+redactor",
      "nota": "Pasa a proveedores: Margen posible frente a Figlio; solo proveedor local con stock y EN71 antes del ~15 dic"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
     }
    ],
    "legal": {
@@ -13547,7 +13637,33 @@
     "siguiente_estado": "proveedores",
     "motivo": "Margen posible frente a Figlio; solo proveedor local con stock y EN71 antes del ~15 dic",
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Máxima Design (hecho en Chile)",
+     "tipo": "local",
+     "url": "https://www.paris.cl/carpa-tipi-monstruito-verde-textil-120x170x180-cm-maxima-design-MK8OETWJYO.html",
+     "nota": "posible fabricante; cotizar mayorista",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "SherpyCL (Lider, $25.990 retail)",
+     "tipo": "local",
+     "url": "https://www.lider.cl/ip/juegos-de-exterior/carpa-tipi-ninos-infantil-160-cm-celeste-juguete-decoracion/02089891607012",
+     "nota": "mercado competido",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "CJ/AliExpress (búsqueda manual)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "voluminoso; flete alto",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    }
+   ]
   },
   {
    "id": "P-170",
@@ -13794,6 +13910,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas+redactor",
      "nota": "Pasa a proveedores: Objetivo $24.990 bajo todo el retail ($35.990+); inicio de temporada; exigir carrete confiable"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "proveedores",
+     "nota": "Proveedores hallados y verificados (todos dudosos, sin precio mayorista)."
     }
    ],
    "legal": {
@@ -13833,7 +13954,33 @@
     "siguiente_estado": "proveedores",
     "motivo": "Objetivo $24.990 bajo todo el retail ($35.990+); inicio de temporada; exigir carrete confiable",
     "fecha": "2026-11-30"
-   }
+   },
+   "proveedores": [
+    {
+     "nombre": "Vendedor Falabella set caña ($19.990 retail)",
+     "tipo": "local",
+     "url": "https://www.falabella.com/falabella-cl/product/121709585/Set-Completo-De-Cana-Para-Pescar-Con-Carrete-Nylon-Y-Plomos/121709587",
+     "nota": "competencia barata",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "Vendedor Paris kit caña",
+     "tipo": "local",
+     "url": "https://www.paris.cl/set-o-kit-de-cana-de-pescar-telescopica-con-accesorios-y-bolso-MKF7CRN7HD.html",
+     "nota": "sin precio mayorista",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    },
+    {
+     "nombre": "CJ/AliExpress (búsqueda manual)",
+     "tipo": "china",
+     "url": "https://cjdropshipping.com",
+     "nota": "sin ficha",
+     "veredicto": "dudoso",
+     "dato": "real (link) sin precio mayorista; no válido para TEST"
+    }
+   ]
   },
   {
    "id": "P-175",
@@ -13942,6 +14089,270 @@
     "motivo": "Objetivo $15.990 bajo retail ($21.990-24.990); recompra posible; pintura no tóxica e imágenes de dominio público",
     "fecha": "2026-11-30"
    }
+  },
+  {
+   "id": "P-177",
+   "nombre": "Kit de experimentos de ciencia para niños (cristales, volcán, géiser), 14 a 30 experimentos, sin licencia",
+   "descripcion": "Caja con materiales para hacer experimentos en casa: cristales, volcán, géiser, slime.",
+   "problema": "Niños en vacaciones sin pantalla; regalo de Navidad",
+   "nicho": "Juguetes educativos",
+   "publico": "Padres y abuelos de niños 6-12",
+   "precio_estimado_clp": 29990,
+   "carril": "ambos",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: kits de varias marcas en Lider (géiser $29.990) y ML; precio genérico estimado.",
+   "url": "https://www.mercadolibre.cl/shorts/clips/cZS3S2/kit-ciencia-14-1-experimentos-stem-laboratorio-ninos",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-178",
+   "nombre": "Dispensador de bebidas de vidrio con llave y soporte, 5 litros",
+   "descripcion": "Vitrolero de vidrio con grifo y base metálica.",
+   "problema": "Servir bebida fría a muchos en verano",
+   "nicho": "Cocina y mesa de verano",
+   "publico": "Familias que reciben visitas",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: publicado en Paris y Falabella; precio no leído. Frágil.",
+   "url": "https://www.paris.cl/dispensador-bebidas-vidrio-soporte-grifo-5-litros-jugos-MKTMZQMI7O.html",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-179",
+   "nombre": "Alcancía electrónica con clave y huella para niños",
+   "descripcion": "Alcancía con clave o huella, sonidos y luz; pilas AA.",
+   "problema": "Enseñar a ahorrar la plata de Navidad",
+   "nicho": "Regalos infantiles",
+   "publico": "Padres y abuelos de niños 7-12",
+   "precio_estimado_clp": 22000,
+   "carril": "ambos",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: Paris $20.000, Falabella $11.990, Lider $43.990.",
+   "url": "https://www.paris.cl/alcancia-electronica-huella-celeste-MKAYJMKNUE.html",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-180",
+   "nombre": "Cuaderno inteligente reutilizable borrable (tipo Rocketbook), con lápiz y paño",
+   "descripcion": "Cuaderno de páginas borrables y escaneables.",
+   "problema": "Gasto en cuadernos cada marzo",
+   "nicho": "Vuelta a clases y oficina",
+   "publico": "Universitarios, profesionales, padres",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: Rocketbook original $50.990 en Lider; genérico estimado.",
+   "url": "https://www.lider.cl/ip/articulos-escolares/cuaderno-rocketbook-new-core-reutilizable-en-espiral-a4-gris/00081005688468",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-181",
+   "nombre": "Set de paletas de playa de neopreno con pelota suave",
+   "descripcion": "Paletas blandas con pelota que rebota en el agua.",
+   "problema": "Paletas de madera duelen y aburren",
+   "nicho": "Juegos de playa y piscina",
+   "publico": "Familias, 8-40 años",
+   "precio_estimado_clp": 22990,
+   "carril": "ambos",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: set tipo Waboba $19.990 en Easy.",
+   "url": "https://www.falabella.com/falabella-cl/shop/beach-tenis",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-182",
+   "nombre": "Pista deslizante de agua con aspersores (patio, 3 a 5 m)",
+   "descripcion": "Alfombra de PVC conectada a manguera.",
+   "problema": "Niños aburridos con calor",
+   "nicho": "Verano y patio",
+   "publico": "Familias con patio",
+   "precio_estimado_clp": 25990,
+   "carril": "anuncios",
+   "fuente": "temporada_chile",
+   "evidencia": "Real: existe en Easy y Paris; precio no leído. Voluminoso.",
+   "url": "https://www.easy.cl/deslizador-tobogan-de-agua-con-borde-342mx213m-bestway-mkk8tzprn3/p",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-183",
+   "nombre": "Máquina de helados casera tipo pelota",
+   "descripcion": "Pelota de dos cámaras con hielo y sal que hace helado rodando.",
+   "problema": "Helado en actividad sin electricidad",
+   "nicho": "Cocina y niños en verano",
+   "publico": "Familias con niños",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: hipótesis por temporada, sin evidencia en Chile.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-184",
+   "nombre": "Globos de agua reutilizables autosellantes con imán (pack 12-24)",
+   "descripcion": "Bolas de silicona que se llenan juntas y cierran con imán.",
+   "problema": "Globos de látex dejan basura",
+   "nicho": "Juguetes de verano",
+   "publico": "Padres de niños 5-12",
+   "precio_estimado_clp": 15990,
+   "carril": "anuncios",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: viral afuera, sin verificar en Chile.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-185",
+   "nombre": "Sombrilla/parasol clip para coche de bebé y silla de auto (UPF 50+)",
+   "descripcion": "Mini toldo que se engancha al manubrio.",
+   "problema": "Sol directo al bebé en paseos",
+   "nicho": "Bebés y paseo",
+   "publico": "Padres de bebés 0-3",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: temporada de calor; sin precios.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-186",
+   "nombre": "Lámpara de lectura con clip recargable USB-C, cuello flexible, 3 tonos",
+   "descripcion": "Luz pequeña que se engancha al libro o cabecera.",
+   "problema": "Leer de noche sin molestar",
+   "nicho": "Vuelta a clases y regalo",
+   "publico": "Estudiantes y lectores",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: genérico muy común, posible guerra de precios.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-187",
+   "nombre": "Maletín de acuarelas y arte (72 piezas)",
+   "descripcion": "Maleta con acuarelas, lápices, pasteles y pinceles.",
+   "problema": "Regalo y útiles en una caja",
+   "nicho": "Arte y escolares",
+   "publico": "Padres y abuelos de niños 6-14",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: común en Chile; competencia de librerías.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
+  },
+  {
+   "id": "P-188",
+   "nombre": "Juego de cartas y retos para adultos (versión sin marca)",
+   "descripcion": "Baraja con preguntas y retos para fiestas.",
+   "problema": "Aburrimiento en reuniones de verano",
+   "nicho": "Juegos de mesa adultos",
+   "publico": "Adultos 20-40",
+   "precio_estimado_clp": 15990,
+   "carril": "ambos",
+   "fuente": "temporada_chile",
+   "evidencia": "Estimado: competencia fuerte, riesgo de precio bajo.",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-11-30",
+   "historial": [
+    {
+     "fecha": "2026-11-30",
+     "etapa": "cola",
+     "nota": "Cazador (temporada_chile). Ojo: llega a Navidad solo con stock local/Dropi."
+    }
+   ]
   }
  ]
 }
