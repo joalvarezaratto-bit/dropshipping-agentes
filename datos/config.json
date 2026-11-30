@@ -1,11 +1,7 @@
 {
  "zona_horaria": "America/Santiago",
  "turnos_utc": [
-  3,
-  7,
-  11,
   15,
-  19,
   23
  ],
  "turno_juez_utc": 23,
@@ -86,5 +82,6 @@
  "regla_demanda_constante": {
   "desde": "2026-11-30",
   "texto": "Preferir productos que se compran todo el año (uso diario, reposición, problema no estacional). Temporada pura no puede ser el primer producto."
- }
+ },
+ "turnos_nota": "2 turnos al día mientras dure el modo foco (decisión del dueño 2026-11-30): 12:00 y 20:00 Chile (Juez). Antes: cada 4 h."
 }

@@ -243,8 +243,8 @@ def construir(salida):
     for x in inf.get("destacados", [])[:5]:
         filas.append(["• " + x, ""])
     filas += [["", ""], ["HORARIOS DEL EQUIPO (hora de Chile)", ""],
-              ["Turnos en la nube", "Cada 4 horas (0:00, 4:00, 8:00, 12:00, 16:00, 20:00)"],
-              ["Juez", "20:00"],
+              ["Turnos en la nube", "2 al día: 12:00 y 20:00 (mientras dure el plan)"],
+              ["Juez", "20:00 (en el turno de la noche)"],
               ["Tu Mac (MercadoLibre + Comprador + TikTok)", "19:00 — Mac encendido, Chrome abierto, sesión de Dropi iniciada"],
               ["Este Excel", "Cada 15 minutos"]]
     nota = dropi.get("nota_sesion")

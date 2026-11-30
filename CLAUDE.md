@@ -1,6 +1,6 @@
 # Agencia de dropshipping — equipo de agentes (Fases 1 y 2)
 
-Este repositorio es la oficina del equipo. Cada 4 horas una rutina en la nube abre un **turno**: la sesión principal es el **Director** y coordina a los especialistas de `.claude/agents/`. El objetivo es encontrar productos buenos para vender en Chile, con todos los datos para que el dueño decida. **Nadie gasta dinero.**
+Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno** (hoy 2 al día, 12:00 y 20:00 Chile, por el modo foco; normalmente cada 4 horas): la sesión principal es el **Director** y coordina a los especialistas de `.claude/agents/`. El objetivo es encontrar productos buenos para vender en Chile, con todos los datos para que el dueño decida. **Nadie gasta dinero.**
 
 ## Reglas para todos
 - Español simple. Dato **real** (con link) o **estimado** (con cómo se estimó). Nunca inventar precios, proveedores ni URLs.
