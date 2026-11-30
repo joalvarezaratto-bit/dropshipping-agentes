@@ -12379,15 +12379,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Real: noticia de repercusión en TikTok (Chilevisión). Sin ventas ni precio. Riesgo copia de marca y poco tiempo.",
    "url": "https://www.chilevision.cl/noticias/la-usarias-bolsa-inspirada-en-clasicas-galletas-de-navidad-chilenas",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "en_riesgo",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-155",
@@ -12401,15 +12411,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: clásico de regalos; falta precio ML y saturación.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio pasa, marcas en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "en_riesgo",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-156",
@@ -12423,15 +12443,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: demostraciones en anuncios; sin link.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "en_riesgo",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-157",
@@ -12445,15 +12475,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: video de 10 s funciona; voluminoso.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio en_riesgo, marcas pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-158",
@@ -12467,15 +12507,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: gadget frecuente en anuncios.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-159",
@@ -12489,15 +12539,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado; posible arma blanca, consultar a Legal.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio en_riesgo, marcas en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "en_riesgo",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-160",
@@ -12511,15 +12571,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: puede quedar bajo $15.000 en mercado.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-161",
@@ -12533,15 +12603,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: nicho; sin dato de ventas.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio pasa, marcas pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-162",
@@ -12555,15 +12635,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: poco wow; sirve más para ML.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio en_riesgo, marcas pasa)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-163",
@@ -12577,15 +12667,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: frágil; parecido al kit 3D visto.",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Pasa Legal (regulatorio pasa, marcas en_riesgo)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "en_riesgo",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   },
   {
    "id": "P-164",
@@ -12599,15 +12699,25 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: producto muy anunciado, probablemente sin wow.",
    "url": "",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
      "fecha": "2026-11-30",
      "etapa": "cola",
      "nota": "Traído por el Cazador (anuncios_meta_tiktok)"
+    },
+    {
+     "fecha": "2026-11-30",
+     "etapa": "legal",
+     "nota": "Descartado: cosmético/promesa de salud (ISP, políticas Meta/TikTok)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "no_pasa",
+    "marcas": "pasa",
+    "nota": "Ver condiciones: estampa/diseño propio, sin marcas; claims de salud prohibidos; juguetes con informe de seguridad (P-157); revisar INAPI antes de poner plata."
+   }
   }
  ]
 }
