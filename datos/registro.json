@@ -1,6 +1,196 @@
 {
  "turnos": [
   {
+   "inicio": "2026-11-30T07:03:40Z",
+   "fin": "2026-11-30T07:35:00Z",
+   "acciones": [
+    "Cazador trae 12 ideas (latinoamerica_dropi): P-165 a P-176",
+    "Legal: P-165 descartado; 11 a filtrado",
+    "Analistas sobre P-154, P-157, P-159, P-163: P-154 descartado, 3 a proveedores",
+    "Proveedores buscados para P-152, P-155, P-158, P-161 (sin precio)",
+    "Costo puesto de P-134, P-136, P-139 sin cálculo por falta de precio real",
+    "Sin verificador/cotizador/margen/precio ni Juez este turno (no es 23 UTC; el Juez corrió hace menos de 24 h)"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "buscador-de-proveedores",
+    "calculadora-de-costo-puesto"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-165",
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-171",
+      "P-172",
+      "P-173",
+      "P-174",
+      "P-175",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "12 candidatos de latinoamerica_dropi, todos estimados"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-165",
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-171",
+      "P-172",
+      "P-173",
+      "P-174",
+      "P-175",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "1 no_pasa (P-165), 5 en riesgo, 6 pasan"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-165",
+      "P-166",
+      "P-167",
+      "P-168",
+      "P-169",
+      "P-170",
+      "P-171",
+      "P-172",
+      "P-173",
+      "P-174",
+      "P-175",
+      "P-176"
+     ],
+     "resultado": "ok",
+     "nota": "5 en riesgo, resto pasa"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "ok",
+     "nota": "Demanda estimada, sin Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "ok",
+     "nota": "Meta/TikTok no consultables"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "falla",
+     "nota": "MercadoLibre 403; sin datos reales"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "ok",
+     "nota": "Sin reseñas reales, riesgo estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-154",
+      "P-157",
+      "P-159",
+      "P-163"
+     ],
+     "resultado": "ok",
+     "nota": "P-154 descartado; 3 a proveedores"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-152",
+      "P-155",
+      "P-158",
+      "P-161"
+     ],
+     "resultado": "ok",
+     "nota": "2 proveedores por producto, sin precio mayorista"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-134",
+      "P-136",
+      "P-139"
+     ],
+     "resultado": "ok",
+     "nota": "Sin precio real: no se pudo calcular"
+    }
+   ],
+   "fallas": [
+    "MercadoLibre 403 desde la nube: sin ventas ni precios reales en P-154/157/159/163",
+    "Meta Ad Library y TikTok no consultables; Google Trends sin datos",
+    "Ningún proveedor tiene precio real: 7 productos en finanzas siguen sin costo",
+    "Verificador, cotizador, margen y fijador no corrieron este turno"
+   ],
+   "busquedas_aprox": 84,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 11,
+    "proveedores": 7,
+    "finanzas": 7,
+    "juez": 16,
+    "TEST": 0,
+    "HOLD": 13,
+    "KILL": 29,
+    "descartado": 93
+   },
+   "resumen": "Entraron 12 ideas nuevas; 1 cayó por Legal (promesa de salud). De 4 analizadas, 1 cayó (llega tarde a Navidad) y 3 pasan a proveedores. Sigue sin haber costos reales, así que no hay TEST posible."
+  },
+  {
    "inicio": "2026-11-30T03:03:31Z",
    "fin": "2026-11-30T03:55:00Z",
    "acciones": [
