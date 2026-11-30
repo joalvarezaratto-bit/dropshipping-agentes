@@ -163,6 +163,7 @@ details.acc>.in{padding:0 16px 16px}
 .gl b{display:block}
 pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:13px}
 .toast{position:fixed;bottom:96px;left:50%;transform:translateX(-50%);background:var(--dark);color:#fff;padding:12px 16px;border-radius:12px;font-size:14px;max-width:92vw;box-shadow:0 6px 24px #0004;display:none;z-index:60}
+.salud .it{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}.salud .it:first-of-type{border-top:0}.salud .luz{flex:0 0 12px;height:12px;border-radius:50%;margin-top:6px}.luz.ok{background:var(--green)}.luz.warn{background:var(--accent)}.luz.bad{background:var(--red)}.luz.wait{background:#9aa7ad}.salud .st{font-weight:600}.salud .d{font-size:14px;color:var(--muted)}
 .help{background:var(--soft-teal);border-radius:12px;padding:12px 14px;font-size:14px;margin:0 0 14px}
 .help b{color:var(--teal)}
 </style>
@@ -178,6 +179,10 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
 <!-- ============ HOY ============ -->
 <section class="page" id="p-hoy">
  <div class="card hero" id="hero"></div>
+
+ <h2>¿El equipo está trabajando bien?</h2>
+ <p class="lead">Se revisa sola cada vez que abres la página. Verde = bien, amarillo = mirar, rojo = algo falla.</p>
+ <div class="card salud" id="salud"></div>
 
  <h2>El plan: primera venta en 4 semanas</h2>
  <p class="lead" id="planlead">Cada semana tiene una meta y un tope de plata. La semana en que estamos va marcada.</p>
@@ -207,6 +212,7 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
    <li><b>Mejor costo</b>: el precio real más barato que encontramos en un proveedor.</li>
   </ul>
   Si el mejor costo es <b>igual o menor</b> que el costo máximo, el producto sirve. La barrita muestra en qué paso va: costo que sirve, muestra, publicado y primera venta.</div>
+ <div class="verdict wait" id="candres" style="margin-bottom:12px;display:none"></div>
  <div class="grid" id="cands"></div>
 
  <h2>Calculadora: ¿cuánto gano por unidad?</h2>
@@ -245,6 +251,7 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
 <section class="page" id="p-equipo">
  <h2>Cómo trabaja el equipo</h2>
  <p class="lead" id="eqlead"></p>
+ <div class="card salud" id="salud2" style="margin-bottom:14px"></div>
  <div class="card" id="horario" style="margin-bottom:14px"></div>
  <p class="muted small" style="margin:0 0 6px">Cada producto avanza por estas etapas. El número dice cuántos productos hay hoy en cada una.</p>
  <div class="flow" id="flow"></div>
@@ -417,22 +424,24 @@ const ORDEN=["cola","filtrado","espera_ml","proveedores","espera_costo","finanza
 const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Buscando proveedor",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
 let P=[],POR={},ML={},COST={},MEI={items:[]},CFG={},filtro="todos",q="";
 
-function costosDe(pid){return (COST[pid]||[]).slice().sort((a,b)=>a.c-b.c)}
+function costosDe(pid){const mi=(MEI.items||[]).find(x=>x.id===pid);const re=mi?.medida_regex?new RegExp(mi.medida_regex,"i"):null;return (COST[pid]||[]).filter(x=>!re||x.f==="Meiggs"||re.test(x.d||"")).sort((a,b)=>a.c-b.c)}
 // precio al que de verdad se vende: mediana de las publicaciones con ventas; si no hay, el de la lista Meiggs (con ventas); si no, la mediana general
 function precioML(p){const m=ML[p.id]||{};const mi=(MEI.items||[]).find(x=>x.id===p.id);
- return num(m.precio_mediana_con_ventas_clp)||num(mi?.precio_ml_clp)||num(m.precio_mediana_clp)||(num(p.techo_costo_clp)?Math.round(num(p.techo_costo_clp)/.4):null)||num(p.precio?.precio_sugerido_clp)}
-function techoDe(p){const pr=precioML(p);return pr?Math.round(pr*.4):num(p.techo_costo_clp)}
+ return num(mi?.precio_ml_clp)||num(m.precio_mediana_con_ventas_clp)||num(m.precio_mediana_clp)||(num(p.techo_costo_clp)?Math.round(num(p.techo_costo_clp)/.4):null)||num(p.precio?.precio_sugerido_clp)}
+function techoDe(p){const mi=(MEI.items||[]).find(x=>x.id===p.id);if(num(mi?.precio_maximo_clp))return num(mi.precio_maximo_clp);const pr=precioML(p);return pr?Math.round(pr*.4):num(p.techo_costo_clp)}
 function pasos(p){const c=costosDe(p.id)[0],te=techoDe(p);
  return [["Costo que sirve",!!(c&&te&&c.c<=te)],["Muestra",!!(p.muestra&&Object.keys(p.muestra).length)],["Publicado",!!(p.publicacion?.url||p.estado==="publicado")],["Primera venta",!!(p.ventas>0)]]}
 
 function candCard(pid){const p=POR[pid];if(!p)return"";
  const pr=precioML(p),te=techoDe(p),mc=costosDe(pid)[0],st=pasos(p);const iNow=st.findIndex(s=>!s[1]);
- const v=mc&&te?(mc.c<=te?["ok",`✅ Sirve: hay costo real bajo el máximo (${mc.f})`]:["bad",`❌ El costo más barato (${clp(mc.c)}, ${mc.f}) pasa el máximo`]):["wait","⏳ Falta el costo real de un proveedor"];
+ const mi=(MEI.items||[]).find(x=>x.id===pid);
+ const v=mc&&te?(mc.c<=te?["ok",`✅ Sirve: hay costo real bajo el máximo (${mc.f})`]:["bad",`❌ El más barato (${clp(mc.c)}, ${mc.f}) se pasa por ${clp(mc.c-te)}`]):["wait",mi?.medida_regex&&(COST[pid]||[]).length?"⏳ Falta costo real del tamaño que buscamos":"⏳ Falta el costo real de un proveedor"];
  const dc=p.analisis?.demanda?.demanda_constante||p.demanda_constante||(MEI.items||[]).find(x=>x.id===pid)?.demanda_constante;
  const sec=CFG.foco?.sec?.[pid];const cann=(p.mentores||[]).find(m=>m.mentor==="cannobbio");
  return `<div class="card cand" onclick="detalle('${esc(pid)}')">
   <div class="top"><div><span class="id">${esc(pid)}</span><h3>${esc(p.nombre)}</h3></div>${CFG.foco?.elegido===pid?'<span class="chip ok">ELEGIDO</span>':""}</div>
   <div class="steps" title="${st.map(s=>s[0]+(s[1]?" ✓":"")).join(" → ")}">${st.map((s,i)=>`<span class="${s[1]?"ok":i===iNow?"now":""}"></span>`).join("")}</div>
+  ${mi?.buscar?`<div class="small" style="margin-top:-4px"><b>Qué buscamos:</b> ${esc(mi.buscar.split(".")[0])}</div>`:""}
   <div class="small muted" style="margin-top:-4px">Paso actual: <b style="color:var(--ink)">${iNow<0?"¡Vendiendo!":st[iNow][0]}</b></div>
   <div class="nums"><div><b>${clp(pr)}</b><small>Precio en ML</small></div><div><b>${clp(te)}</b><small>${T("Costo máximo")}</small></div><div><b style="color:${mc?(mc.c<=te?"var(--green)":"var(--red)"):"var(--muted)"}">${mc?clp(mc.c):"falta"}</b><small>Mejor ${T("Costo real","costo")}</small></div></div>
   <div class="verdict ${v[0]}">${v[1]}</div>
@@ -502,13 +511,13 @@ function contarTareas(){const s=JSON.parse(localStorage.getItem("tareas")||"{}")
 /* ---------- próximo turno ---------- */
 function proximos(){const ahora=new Date();const H=(CFG.turnos_utc||[15,23]);const ev=[];
  for(let d=0;d<2;d++)for(const h of H){const x=new Date(Date.UTC(ahora.getUTCFullYear(),ahora.getUTCMonth(),ahora.getUTCDate()+d,h));if(x>ahora)ev.push([x,"Turno del equipo en la nube"])}
- for(let d=0;d<2;d++){const s=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}));s.setDate(s.getDate()+d);s.setHours(19,0,0,0);const off=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}))-ahora;const x=new Date(s-off);if(x>ahora)ev.push([x,"Comprador y MercadoLibre en tu Mac"])}
+ for(let d=0;d<2;d++)for(const hh of (CFG.mac_horas||[11,19])){const s=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}));s.setDate(s.getDate()+d);s.setHours(hh,0,0,0);const off=new Date(ahora.toLocaleString("en-US",{timeZone:TZ}))-ahora;const x=new Date(s-off);if(x>ahora)ev.push([x,"Comprador y MercadoLibre en tu Mac"])}
  return ev.sort((a,b)=>a[0]-b[0])}
 function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m} min`:`en ${Math.floor(m/60)} h ${m%60} min`}
 
 /* ---------- carga ---------- */
 (async()=>{
- const [tab,reg,prov,caja,pend,camb,cfg,dir,ml,dropi,ali,may,mei,eq,ment]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","config.json","director.json","ml_chrome.json","dropi_chrome.json","ali_chrome.json","mayoristas_chrome.json","lista_meiggs.json","equipo.json","mentores.json"].map(get));
+ const [tab,reg,prov,caja,pend,camb,cfg,dir,ml,dropi,ali,may,mei,eq,ment,aud]=await Promise.all(["tablero.json","registro.json","proveedores.json","caja.json","pendientes_dueno.json","cambios_sugeridos.json","config.json","director.json","ml_chrome.json","dropi_chrome.json","ali_chrome.json","mayoristas_chrome.json","lista_meiggs.json","equipo.json","mentores.json","auditorias.json"].map(get));
  CFG=cfg||{};ML=ml?.productos||{};MEI=mei||{items:[]};
  P=(tab?.productos||[]).slice().sort((a,b)=>ORDEN.indexOf(a.estado)-ORDEN.indexOf(b.estado)||String(b.id).localeCompare(String(a.id)));
  P.forEach(p=>POR[p.id]=p);
@@ -539,6 +548,25 @@ function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m}
   <span class="pill">Plata gastada: <b>${clp(caja?.gastado_plan_clp||0)}</b> de ${clp(F.tope_plata_clp)}</span>
   ${nx?`<span class="pill">Próximo trabajo del equipo: <b>${enCuanto(nx[0])}</b></span>`:""}</div>`;
 
+ /* HOY: salud del equipo */
+ {const it=[],h=(a)=>a?(Date.now()-new Date(a))/36e5:null;const desde=F.desde_utc||"2026-11-30T17:43:00Z";
+  const hU=h(U?.inicio);
+  it.push(hU==null?["bad","Turnos en la nube","No hay ningún turno registrado."]:hU<17?["ok","Turnos en la nube",`El último corrió ${fecha(U.inicio)} (hace ${Math.round(hU)} h). Corren a las 12:00 y 20:00.`]:hU<30?["warn","Turnos en la nube",`El último corrió hace ${Math.round(hU)} h: se saltó uno. Si pasa de nuevo, avísale al Director.`]:["bad","Turnos en la nube",`No corre hace ${Math.round(hU)} h. Algo falla: avísale al Director.`]);
+  if(F.activo){const tf=TU.filter(t=>t.inicio>=desde);const malos=tf.filter(t=>(t.agentes||[]).some(a=>/cazador|tiktok/.test(a)));
+   it.push(!tf.length?["wait","Respeta el plan (solo los 5)",`Todavía no hay turno con el plan activo. El primero es el ${fecha(proximos().find(e=>e[1].startsWith("Turno"))?.[0])}`]:malos.length?["bad","Respeta el plan (solo los 5)",`En ${malos.length} turno(s) buscó ideas nuevas aunque el plan lo prohíbe.`]:["ok","Respeta el plan (solo los 5)",`${tf.length} turno(s) con el plan: no trajo ideas nuevas.`])}
+  const fechas=[ml,dropi,ali,may].map(x=>x?.actualizado).filter(Boolean).sort();const ult=fechas.slice(-1)[0];const dM=ult?diasHasta(ult)*-1:null;
+  const ses=String(dropi?.nota_sesion||"");const cerr=/cerrad/i.test(ses)&&ses.startsWith(ult||"x");
+  it.push(dM==null?["bad","Tu Mac (datos reales)","Todavía no trae datos."]:dM<=1&&!cerr?["ok","Tu Mac (datos reales)",`Trajo datos reales ${dM===0?"hoy":"ayer"}. Corre a las 11:00 y 19:00.`]:dM<=1?["warn","Tu Mac (datos reales)","Trajo datos de MercadoLibre, pero la sesión de Dropi estaba cerrada: sin precios de Dropi. Abre Dropi en Chrome antes de las 11:00."]:["bad","Tu Mac (datos reales)",`No trae datos hace ${dM} días. ¿El Mac está encendido y la app de Claude abierta?`]);
+  const nP=(F.productos||[]).length;
+  it.push(sirven?["ok","Costos de los candidatos",`${sirven} de ${nP} ya tiene costo que sirve.`]:conCosto?["warn","Costos de los candidatos",`${conCosto} de ${nP} con costo real, pero ninguno bajo el máximo. Lo más probable es que salga de Meiggs.`]:["wait","Costos de los candidatos","Todavía no hay costos reales."]);
+  const fl=(U?.fallas||[]).filter(x=>!/403|bloque/i.test(x));
+  it.push(!fl.length?["ok","Problemas en el último turno","Ninguno."]:["warn","Problemas en el último turno",fl.slice(0,3).map(esc).join(" · ")+(fl.length>3?` · y ${fl.length-3} más`:"")]);
+  const A=(aud?.informes||[])[0];
+  it.push(!A?["wait","Datos con respaldo","El Auditor revisa 20 datos al azar cada domingo. Primera revisión: dom 6 dic."]:A.pct_no_se_sostiene<=10?["ok","Datos con respaldo",`${100-A.pct_no_se_sostiene}% de los datos revisados se sostiene (${A.fecha}).`]:A.pct_no_se_sostiene<=20?["warn","Datos con respaldo",`${A.pct_no_se_sostiene}% de los datos revisados no se sostiene (${A.fecha}). Ya se pasaron a estimado.`]:["bad","Datos con respaldo",`${A.pct_no_se_sostiene}% de los datos no se sostiene (${A.fecha}): el Director debe corregir a los agentes.`]);
+  const rojos=it.filter(x=>x[0]==="bad").length,amar=it.filter(x=>x[0]==="warn").length;
+  const html=`<p style="margin:0 0 6px;font-weight:700;font-size:17px">${rojos?`🔴 ${rojos} cosa(s) fallan`:amar?`🟡 Funciona, con ${amar} cosa(s) para mirar`:"🟢 Todo en orden"}</p>`+it.map(([k,t,d])=>`<div class="it"><span class="luz ${k}"></span><div><div class="st">${t}</div><div class="d">${d}</div></div></div>`).join("");
+  document.getElementById("salud").innerHTML=html;document.getElementById("salud2").innerHTML=html;badge("equipo",rojos||0)}
+
  /* HOY: semanas */
  document.getElementById("weeks").innerHTML=(F.semanas||[]).map(s=>{const now=s===sem,done=hoyISO()>s.hasta;
   return `<div class="week ${now?"now":done?"done":""}"><div class="n">${done?"✓ ":now?"▶ ":""}Semana ${esc(s.n)}${now?" · ahora":""}</div><p>${esc(s.meta)}</p><div class="small muted">Hasta ${dia(s.hasta)} · <span class="money">${s.plata_clp?clp(s.plata_clp):"sin gastar"}</span></div></div>`}).join("")||'<p class="empty">No hay un plan activo.</p>';
@@ -550,9 +578,12 @@ function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m}
  document.getElementById("tareas").innerHTML=tareas.join("");
 
  /* HOY: decisiones */
- document.getElementById("ndec").textContent=DP.length?DP.length+" pendiente(s)":"ninguna";document.getElementById("ndec").dataset.n=DP.length;
- document.getElementById("ndec").className="chip "+(DP.length?"warn":"ok");
- document.getElementById("decs").innerHTML=DP.length?DP.map(d=>`<div class="card dec" style="margin-bottom:10px"><p class="muted small" style="margin:0">${esc(d.tema||"")}${(d.productos||[]).length?" · "+d.productos.map(esc).join(", "):""} · ${esc(d.fecha||"")}</p><p style="margin:4px 0 0;font-weight:700;font-size:17px">${esc(d.pregunta)}</p><div class="opts">${(d.opciones||[]).map(o=>`<button class="opt ${o===d.recomendacion?"rec":""}" onclick="hablar(this.dataset.t)" data-t="${esc(`/director Decido ${d.id}: ${o}`)}">${esc(o)}${o===d.recomendacion?" ★ recomendado":""}</button>`).join("")}</div>${d.por_que?`<p class="small muted" style="margin:0"><b>Por qué lo recomiendo:</b> ${esc(d.por_que)}</p>`:""}</div>`).join(""):'<div class="card"><p class="empty" style="margin:0">No hay decisiones de plata pendientes. El equipo sigue solo.</p></div>';
+ {const n=DP.filter(d=>!(d.productos||[]).length||(d.productos||[]).some(x=>(F.productos||[]).includes(x))).length;document.getElementById("ndec").textContent=n?n+" del plan":"ninguna del plan";document.getElementById("ndec").dataset.n=n;
+ document.getElementById("ndec").className="chip "+(n?"warn":"ok");}
+ const decH=d=>`<div class="card dec" style="margin-bottom:10px"><p class="muted small" style="margin:0">${esc(d.tema||"")}${(d.productos||[]).length?" · "+d.productos.map(esc).join(", "):""} · ${esc(d.fecha||"")}</p><p style="margin:4px 0 0;font-weight:700;font-size:17px">${esc(d.pregunta)}</p><div class="opts">${(d.opciones||[]).map(o=>`<button class="opt ${o===d.recomendacion?"rec":""}" onclick="hablar(this.dataset.t)" data-t="${esc(`/director Decido ${d.id}: ${o}`)}">${esc(o)}${o===d.recomendacion?" ★ recomendado":""}</button>`).join("")}</div>${d.por_que?`<p class="small muted" style="margin:0"><b>Por qué lo recomiendo:</b> ${esc(d.por_que)}</p>`:""}</div>`;
+ const enPlan=d=>!(d.productos||[]).length||(d.productos||[]).some(x=>(F.productos||[]).includes(x)||x===F.elegido);
+ const DPp=DP.filter(enPlan),DPo=DP.filter(d=>!enPlan(d));
+ document.getElementById("decs").innerHTML=(DPp.length?DPp.map(decH).join(""):'<div class="card"><p class="empty" style="margin:0">No hay decisiones de plata del plan pendientes. El equipo sigue solo.</p></div>')+(DPo.length?`<details class="card" style="margin-top:10px"><summary><b>Otras ${DPo.length} decisión(es) que no son del plan</b> <span class="muted small">(pueden esperar)</span></summary><div style="margin-top:10px">${DPo.map(decH).join("")}</div></details>`:"");
  contarTareas();
 
  /* HOY: informe */
@@ -563,6 +594,11 @@ function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m}
 
  /* CANDIDATOS */
  document.getElementById("cands").innerHTML=(F.productos||[]).map(candCard).join("")||'<p class="empty">No hay candidatos en el plan.</p>';
+ {const r=(F.productos||[]).map(id=>{const p=POR[id],m=costosDe(id)[0],t=p&&techoDe(p);return {id,n:p?.nombre||id,m,t,d:m&&t?m.c-t:null}});
+  const ok=r.filter(x=>x.d!=null&&x.d<=0),cer=r.filter(x=>x.d>0).sort((a,b)=>a.d/a.t-b.d/b.t)[0],sin=r.filter(x=>x.d==null).length;
+  const el=document.getElementById("candres");el.style.display="block";
+  if(ok.length){el.className="verdict ok";el.innerHTML=`✅ ${ok.length} candidato(s) ya sirve(n): ${ok.map(x=>esc(x.id)).join(", ")}. El Director lo lleva al Juez en el próximo turno.`}
+  else{el.className="verdict wait";el.innerHTML=`Ninguno sirve todavía.${cer?` El más cerca es <b>${esc(cer.id)}</b> (${esc(cer.n.split("(")[0].trim())}): le faltan <b>${clp(cer.d)}</b> de rebaja en el costo.`:""}${sin?` ${sin} sin costo real aún.`:""} Meiggs es la mejor oportunidad de bajar el costo.`}}
  badge("candidatos",c.TEST||0);
 
  /* MEIGGS */

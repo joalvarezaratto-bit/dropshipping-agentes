@@ -79,11 +79,16 @@
   },
   "ajustes_cannobbio": "2026-11-30: 3-5 unidades en vez de 10; Mercado Ads desde la primera venta con poca plata; SEC del inflador; ventas estimadas = reseñas ÷ 0,08.",
   "ajustes_ads": "2026-11-30: requisito oficial de Product Ads (10 ventas + reputación amarilla, o Programa de Despegue); 30 días de aprendizaje y ventana de atribución de 14 días. Ver manuales/mercadolibre.md sección 5.",
-  "mac_chrome": "La tarea del Mac (MercadoLibre + Comprador) corre 2 veces al día mientras dure el foco: 11:00 y 19:00 Chile, antes de cada turno de la nube (12:00 y 20:00). Pedido del dueño 2026-11-30."
+  "mac_chrome": "La tarea del Mac (MercadoLibre + Comprador) corre 2 veces al día mientras dure el foco: 11:00 y 19:00 Chile, antes de cada turno de la nube (12:00 y 20:00). Pedido del dueño 2026-11-30.",
+  "desde_utc": "2026-11-30T17:43:00Z"
  },
  "regla_demanda_constante": {
   "desde": "2026-11-30",
   "texto": "Preferir productos que se compran todo el año (uso diario, reposición, problema no estacional). Temporada pura no puede ser el primer producto."
  },
- "turnos_nota": "2 turnos al día mientras dure el modo foco (decisión del dueño 2026-11-30): 12:00 y 20:00 Chile (Juez). Antes: cada 4 h."
+ "turnos_nota": "2 turnos al día mientras dure el modo foco (decisión del dueño 2026-11-30): 12:00 y 20:00 Chile (Juez). Antes: cada 4 h.",
+ "mac_horas": [
+  11,
+  19
+ ]
 }

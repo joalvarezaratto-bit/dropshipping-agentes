@@ -126,20 +126,20 @@ def construir(salida):
         filas_costos.append([l.get("producto"), "Dropi", l.get("nombre") or l.get("nota"), l.get("proveedor"), c,
                              l.get("stock"), l.get("parecido"), l.get("fecha") or dropi.get("actualizado"), l.get("url")])
         if c and str(l.get("parecido", "")).lower().startswith(("alto", "medio")):
-            costos.setdefault(l.get("producto"), []).append((c, "Dropi"))
+            costos.setdefault(l.get("producto"), []).append((c, "Dropi", l.get("nombre") or ""))
     for a in ali:
         c = num(a.get("costo_puesto_min_clp"))
         filas_costos.append([a.get("producto"), "AliExpress", a.get("titulo"), a.get("vendedor"), c,
                              a.get("entrega"), a.get("parecido"), a.get("fecha"), a.get("url")])
         if c and str(a.get("parecido", "")).lower().startswith(("alto", "medio")):
-            costos.setdefault(a.get("producto"), []).append((c, "AliExpress"))
+            costos.setdefault(a.get("producto"), []).append((c, "AliExpress", a.get("titulo") or ""))
     for m in may:
         c = num(m.get("precio_proveedor_clp"))
         filas_costos.append([m.get("producto"), "Mayorista Chile", m.get("nombre") or m.get("modelo"),
                              m.get("empresa") or m.get("proveedor"), c, m.get("pedido_minimo"),
                              m.get("parecido"), m.get("fecha"), m.get("url")])
         if c and str(m.get("parecido", "")).lower().startswith(("alto", "medio")):
-            costos.setdefault(m.get("producto"), []).append((c, "Mayorista"))
+            costos.setdefault(m.get("producto"), []).append((c, "Mayorista", (m.get("empresa") or "") + " " + (m.get("nombre") or m.get("modelo") or "")))
 
     # ---- resultados de Meiggs (los anota el dueño): también son costo real
     meiggs = {o.get("id"): o for o in (cargar("lista_meiggs.json").get("items") or [])}
@@ -147,17 +147,26 @@ def construir(salida):
         r = o.get("resultado")
         c = num((r.get("costo_clp") or r.get("precio_clp")) if isinstance(r, dict) else r)
         if c:
-            costos.setdefault(o.get("id"), []).append((c, "Meiggs"))
+            costos.setdefault(o.get("id"), []).append((c, "Meiggs", ""))
+    # igual que la página: si la lista Meiggs dice qué tamaño buscamos, solo cuentan los costos de ese tamaño
+    import re as _re
+    for pid, o in meiggs.items():
+        if o.get("medida_regex") and pid in costos:
+            rx = _re.compile(o["medida_regex"], _re.I)
+            costos[pid] = [x for x in costos[pid] if x[1] == "Meiggs" or rx.search(x[2] or "")]
+    costos = {k: [(x[0], x[1]) for x in v] for k, v in costos.items()}
 
     def precio_y_techo(p):
         """Igual que la página (index.html): precio al que de verdad se vende en ML
-        (mediana de publicaciones con ventas; si no hay, el de la lista Meiggs; si no, la mediana general)
+        (primero el de la lista Meiggs, revisada a mano con la competencia; si no, la mediana de publicaciones con ventas; si no, la mediana general)
         y costo máximo = 40% de ese precio. Si no hay lectura de ML, se usa el techo guardado."""
         lm = ml.get(p.get("id"), {}) if isinstance(ml, dict) else {}
         mi = meiggs.get(p.get("id"), {})
-        precio = (num(lm.get("precio_mediana_con_ventas_clp")) or num(mi.get("precio_ml_clp"))
+        precio = (num(mi.get("precio_ml_clp")) or num(lm.get("precio_mediana_con_ventas_clp"))
                   or num(lm.get("precio_mediana_clp")))
         guardado = num(p.get("techo_costo_clp"))
+        if precio and num(mi.get("precio_maximo_clp")):
+            return precio, num(mi.get("precio_maximo_clp"))
         if precio:
             return precio, round(precio * 0.4)
         return (round(guardado / 0.4) if guardado else None), guardado
