@@ -160,6 +160,73 @@
 - **Visión:** los marketplaces seguirán creciendo más que las tiendas propias. (entrevista)
 - **"El producto ganador no existe":** el negocio se construye "bloque a bloque", y si estás apurado por plata no es para ti. (video del 10-09-2026)
 
+## Entrevista Haciendola E78 (la más completa, transcripción leída entera)
+*"Cómo pasar de 0 a US$10M al Año en Mercado Libre", canal Oski de Haciendola (https://www.youtube.com/watch?v=BHqsdwZB5Vw). Ojo: algunas cifras del video son del entrevistador (Óscar Muñoz, de Greenglass): gastar 15–30% en ads, $70–80 millones al mes en publicidad, ticket de $26.990, order bump. **No son de Cannobbio.***
+
+**Actualiza lo anterior:**
+- Hoy tiene más de 400 SKU en más de 15 marcas, más de 200 fábricas y más de 100.000 ventas en una tienda de MercadoLibre. Apunta a cerca de US$10 millones este año.
+- La bodega mide 1.600–1.700 m². Antes pasó por La Reina (45–50 m²) y Quilicura (110 y 240 m²). No usa 3PL en Chile.
+- Empezó comprando a los chinos de **Meiggs**: manejaba 7 horas desde Arauco.
+- Antes probó dropshipping de AliExpress (2–3 semanas, lo odió) y revender lo de MercadoLibre en Shopify (2–3 meses).
+- Vendió $5 millones el primer mes y unos $20 millones al tercero. Llegó a ~US$1 millón en 2021.
+- En mayo–junio de 2022 la venta "se paró casi que en seco": guerra de precios y copias. Su conclusión: "o me transformo o muero". Por eso se pasó a marcas propias. Hace unos 3 años que vende solo marcas propias.
+- Viaja a China 1–2 veces al año. Tiene socios: Francisco es hoy el CEO de ET Brands.
+
+**Sus números (dichos por él):**
+- **Margen bruto ≥50%** ("Yo recomiendo un margen bruto, por lo menos un 50%").
+- **Precio de venta ≥ 2 a 2,5 veces el costo puesto en Chile.** El costo de la mercadería queda en ~40% del precio.
+- **Margen de contribución** mínimo 20%, ojalá 25–30%.
+- **Costos de vender en MercadoLibre**, ~30% del precio:
+  - comisión ~15%
+  - envío 7–9%
+  - publicidad 3–10%
+  - devoluciones 1–2%
+  - bodega ~1%
+- **TACOS sano:** 5–7%. Es lo que se gasta en publicidad sobre el total vendido.
+- Cerca del **50% de sus ventas viene de publicidad** y el otro 50% es orgánico. No invertir en Mercado Ads teniendo ventas "sería un despropósito".
+
+**Cómo elige productos:**
+- Demanda **constante**: nada de temporada ni moda.
+- Que quepa en una caja de zapatos.
+- Que se devuelva poco: la ropa tiene 15–20% de devolución, así que nada de ropa.
+- Sencillo y diferenciable.
+- Su ejemplo de "sweet spot" es un precio bajo **$19.990**: sobre ese monto el vendedor paga todo el envío en MercadoLibre.
+- Evita los tickets muy bajos (por ejemplo, $3.900), porque una devolución cuesta más que el producto.
+- **Cuidado con lo eléctrico:** la certificación SEC es obligatoria y casi nada chino viene certificado.
+
+**Cómo estima la demanda en MercadoLibre:**
+- El autocompletado del buscador.
+- Los tramos de vendidos (+5, +25… +10.000), que son históricos.
+- Las **reseñas**: solo ~8–10% de los compradores deja una, así que **ventas ≈ reseñas ÷ 0,08**.
+
+**Cómo publica en MercadoLibre:**
+- **Foto de portada:** el producto ocupa ~90% del cuadro, fondo blanco de 1.200×1.200.
+- **Infografías:** responden dudas y muestran beneficios y para quién es, siempre con la misma línea gráfica.
+- **Clips** de ~1 minuto: ayudan al algoritmo y bajan las devoluciones.
+- Título y descripción con buenas palabras clave.
+- Termómetro de reputación en verde.
+- Full suma en el algoritmo, y hay un filtro de búsqueda solo para Full.
+- Probar cada herramienta nueva que saque MercadoLibre: factura, descuentos por volumen, canal de negocios.
+- Pide reseñas en el empaque y en el manual.
+
+**Cómo usa Mercado Ads:**
+- ~80% del gasto va a Product Ads, que hoy se configura por **ROAS objetivo**.
+- Arma varias campañas con distintos ROAS y mueve los productos entre ellas.
+- **Al lanzar:** ROAS bajo (ganar menos) hasta tener reseñas y posición. Después lo sube.
+- La posición del anuncio mezcla lo que pagas con lo orgánico: historial, reputación, devoluciones, reseñas y logística.
+
+**Errores que cuenta:**
+- **Maleta:** voluminosa y poco diferenciada; el envío costaba ~$12.000 sobre un precio de $50.000.
+- **Producto eléctrico de verano:** compró 1.000 unidades, la certificación SEC lo atrasó hasta diciembre, el despacho salió caro y llegaron malas reseñas.
+- **Alisador comprado en Meiggs:** sin certificar, la mitad salió defectuoso y recibió ~150 reclamos en un día.
+
+**Consejos para quien parte con poco:**
+- Testear es "una fase que no te puedes saltar". Con menos de $100.000, comprar **3 unidades** en un mall chino y probar.
+- **No hacer dropshipping en MercadoLibre** ("no lo recomiendo").
+- Ir de a poco: nada de contenedor al principio. La marca propia viene después; un pedido mínimo de 300–500 unidades a ~US$10 son US$3.000–5.000.
+- Invertir en publicidad apenas haya ventas.
+- Lo que no sirve son productos sencillos pero sin certificar o que se devuelven mucho.
+
 ## Errores que cometió y qué cambió
 | Error | Qué hizo después | Fuente |
 |---|---|---|
@@ -195,6 +262,7 @@
 ## Para estudiarlo (gratis)
 | Recurso | Qué mirar |
 |---|---|
+| [Entrevista Haciendola E78 (YouTube)](https://www.youtube.com/watch?v=BHqsdwZB5Vw) | **La mejor**: números de MercadoLibre, Mercado Ads, fotos, errores y consejos para partir |
 | [Entrevista con François Pouzet (YouTube)](https://www.youtube.com/watch?v=dqKOYB6RgrI) | Su historia completa: primer producto, Estación Central, bodegas, marca propia |
 | [Podcast EtMtalks T20 E3 (Spotify)](https://open.spotify.com/episode/550wYzGsK9OUXHSkp7uYYF) | Junto a Camila Cembrano (MercadoLibre): oportunidades del ecommerce |
 | [Su canal de YouTube](https://www.youtube.com/channel/UC2c9C7E9swGAYaYVIjSeeVg) | "Cómo vender en Mercado Libre Full" (16-07-2026), "Arregla tu publicidad… Mercado Ads" (02-09-2026), "10 lecciones brutalmente honestas" (06-08-2026), "9 productos que no vendería NUNCA" (03-07-2026), "El producto ganador NO existe" (10-09-2026) |
