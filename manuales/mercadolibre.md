@@ -3,6 +3,7 @@
 > Base: el método de **Raimundo Cannobbio** (ET Brands, `mentores/cannobbio.md`; sobre todo la entrevista Haciendola E78). Se completa con Mr. Click (reputación y postventa), Mark Builds Brands (orden de fotos y título), Koenig/Pecka (ortografía y descuentos), Biaheza (compra de prueba), Ben Heath (cuándo tocar los anuncios) y St-Germain (reglas de corte).
 > Las cifras de Cannobbio son autodeclaradas. Lo que dice "**[agencia]**" es una adaptación nuestra.
 > **Lo leen:** Cazador, Analista de marketplaces, Analista de margen, Fijador de precios, Curador de diseño, Publicador, Juez y Director.
+> **Actualizado el 2026-11-30** con las reglas oficiales de ML Chile (sección 8) y con tres vendedores chilenos reales: Cossio, Rodríguez y Saavedra (`mentores/vendedores-ml-chile.md`). Si una cifra oficial contradice a un mentor, **manda la oficial**.
 
 ## 1. Qué productos buscamos
 **Tiene que cumplir todo esto (Cannobbio, salvo donde se indica otra fuente):**
@@ -11,7 +12,7 @@
 3. **Cabe en una caja de zapatos**, ojalá pesa menos de 500 g (Andrey) y no es frágil.
 4. **Se devuelve poco:** sin tallas, sin piezas que fallen, nada que se coma ni se aplique en la piel.
 5. **Sencillo de explicar y diferenciable:** pack, ángulo, especificación mejor o fotos propias.
-6. **Precio de venta entre $10.000 y $19.990** (ideal). Sobre $19.990 nosotros pagamos todo el envío: se puede, pero el margen tiene que aguantarlo.
+6. **Precio de venta entre $10.000 y $19.989** (ideal, por ejemplo $19.890). **Desde $19.990 exacto** el envío gratis es obligatorio y nos cuesta ~$3.050 en lugar de ~$1.000 (oficial, sección 8). Se puede vender más caro, pero el margen tiene que aguantarlo.
 7. **Sin SEC, marca, copia ni patente.** Lo recargable, solo con sello SEC.
 8. **Brecha grande entre costo y valor percibido.** Su caso fue costo $10–12 mil y venta a $45 mil.
 
@@ -27,8 +28,12 @@
 - Margen de contribución ≥ 20%, ojalá 25–30%.
 
 **Costos de vender en ML** (~30% del precio, Cannobbio). Verificar siempre en la calculadora oficial de ML.
-- Comisión: 15–18%. Usamos 17% para ser prudentes. **[agencia]**
-- Envío: bajo $19.990, solo un cargo fijo. Sobre $19.990, lo pagamos entero (~7–9% del precio).
+- Comisión: en publicación clásica, **8–17% según la categoría** (oficial). Usamos 17% para ser prudentes hasta ver el % exacto en la calculadora. **[agencia]**
+- Envío (oficial, reputación verde o sin reputación, producto nuevo; tabla de la sección 8):
+  - **Siempre pagamos un cargo**, aunque el comprador pague el despacho.
+  - Precio de $9.990 a $19.989: **$1.000** hasta 0,3 kg y $1.060 entre 1 y 1,5 kg.
+  - Precio desde $19.990: envío gratis obligatorio, **$3.050** hasta 0,3 kg y $3.400 entre 1 y 1,5 kg.
+  - Con reputación amarilla sube.
 - Publicidad: TACOS sano 5–7%. Usamos 6%.
 - Devoluciones: 1–2%. Usamos 2%.
 
@@ -44,7 +49,7 @@ Ganancia/unidad   = P − IVA a pagar − P×17% (comisión) − envío − P×6
 
 Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por eso no da.
 
-**Ejemplo:** P = $14.990, C = $5.500 con factura, envío con cargo fijo de ~$1.000 (estimado):
+**Ejemplo:** P = $14.990, C = $5.500 con factura, envío $1.000 (tarifa oficial hasta 0,3 kg):
 - IVA a pagar ≈ $2.393 − $878 = $1.515
 - Comisión $2.548 + Ads $899 + devoluciones $300
 - Ganancia ≈ 14.990 − 1.515 − 2.548 − 1.000 − 899 − 300 − 5.500 = **$3.228 (21,5%)**: aprueba justo.
@@ -53,7 +58,11 @@ Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
 
 **Fotos** (Cannobbio; orden según Mark):
-1. **Portada:** el producto ocupa ~90% del cuadro, fondo blanco, 1.200×1.200, sin texto. Truco legal de Cannobbio: una etiqueta impresa en el mismo producto o empaque.
+1. **Portada:**
+   - El producto ocupa **~95%** del cuadro, sobre fondo blanco, en 1.200×1.200.
+   - **Sin texto, logos ni marcas de agua**: es la regla oficial de ML.
+   - El fondo blanco es obligatorio en Tecnología, Belleza, Salud y Supermercado; nosotros lo usamos siempre.
+   - Truco legal de Cannobbio: una etiqueta impresa en el mismo producto o en el empaque.
 2. **En uso o resultado:** antes y después, solo si es verdad.
 3. **Infografía de beneficios:** 3–4 beneficios cortos con íconos.
 4. **Infografía que mata la objeción n.º 1:** sale de las reseñas de 1★ de la competencia.
@@ -63,12 +72,16 @@ Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por
 
 Todas con la misma línea gráfica (colores y letra) y **todas propias**, hechas con la muestra (nunca fotos del proveedor ni de la competencia). Con personas dan más confianza (Biaheza).
 
-**Clip** (~1 minuto, Cannobbio): sale el producto real en uso, los primeros 3 segundos muestran el problema y se cierra con qué incluye. Grabado con celular. Ayuda al algoritmo y baja las devoluciones.
+**Clip** (~1 minuto, Cannobbio):
+- Sale el producto real en uso. Los primeros 3 segundos muestran el problema y se cierra con qué incluye.
+- Grabado con celular, vertical 9:16, de 10 a 60 segundos.
+- Ayuda al algoritmo y baja las devoluciones.
+- **Ojo (oficial):** ML exige tener color de reputación, y eso llega recién con **10 ventas**. Se graba con la muestra y se sube cuando lo permita.
 
 **Descripción** (solo texto en ML):
 1. Qué problema resuelve, en 2 líneas.
 2. Beneficios en viñetas.
-3. Especificaciones y qué incluye.
+3. Especificaciones y qué incluye. **Decir también lo que el producto NO hace**, para bajar las devoluciones por mal uso (Rodríguez).
 4. Preguntas frecuentes, sacadas de las preguntas de la competencia.
 5. Garantía legal de 6 meses y retracto según la ley.
 
@@ -86,13 +99,21 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 - [ ] Segundo proveedor identificado.
 - [ ] Fotos e infografías propias, título y ficha técnica completos, ortografía revisada.
 - [ ] Respuestas listas para las 5 preguntas más comunes y para un reclamo (Mr. Click, Andrey).
-- [ ] Inicio de actividades en el SII y forma de emitir la boleta resuelta.
+- [ ] Inicio de actividades en el SII y forma de emitir la boleta resuelta. **Es obligatorio:** por la Ley 21.713, ML y Mercado Pago deben verificar que el vendedor tenga inicio de actividades vigente (Res. SII 99/2025).
+- [ ] Título de **60 caracteres como máximo** (límite oficial en Hogar, Mascotas y Belleza).
 - [ ] Compra de prueba o revisión del flujo de envío a una dirección de regiones (Biaheza).
 
 ## 5. Lanzamiento y Mercado Ads
-- **Despacho:** Mercado Envíos desde casa, o Flex en Santiago. **Full solo cuando ya vende** y se calculó la rotación. Full tiene 4 costos: flete, almacenamiento diario, almacenamiento prolongado y retiro (Cannobbio).
+- **Despacho:**
+  - Se parte con **Mercado Envíos**, dejando el paquete en un punto o con colecta.
+  - **Flex** exige reputación amarilla o verde, así que recién después de ~10 ventas. Con Flex, ML nos **paga** $2.890–3.090 por envío bajo $19.990 y nosotros entregamos en Santiago el mismo día o el siguiente (oficial).
+  - **Full solo cuando ya vende**, con rotación de unos 30 días (Cossio). ML aprueba la entrada. Tiene cuatro costos: flete, almacenamiento diario (desde $0,83 por unidad chica), cargo por stock con más de 4 meses, y retiro o descarte.
+- **Las primeras ~10 ventas son las más difíciles:** antes de eso ML casi no muestra la publicación y no hay color de reputación (Cossio; oficial). Los Ads de lanzamiento se miden como inversión en posición, no por ganancia (Rodríguez cerró su primer semestre con pérdida por eso).
 - **Mercado Ads desde las primeras ventas.** No hacerlo "sería un despropósito" (Cannobbio).
   - Product Ads con **ROAS objetivo bajo al lanzar**: se gana menos, pero se gana posición y reseñas. Se sube cuando hay reseñas.
+  - Se paga por clic y nunca se pasa del presupuesto diario.
+  - Desde 2026 ML mide con ROAS (ventas ÷ inversión, de 1x a 35x) en vez de ACOS. Equivalencia: ACOS = 100 ÷ ROAS (oficial).
+  - Nuestro tope de TACOS de 6% equivale a un ROAS de ~17x sobre todas las ventas. Al lanzar se acepta un ROAS más bajo.
   - Presupuesto inicial del plan: ~$20.000.
 - **Medir cada semana:**
   - ventas;
@@ -107,12 +128,26 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
   - sin ventas tras gastar 3–5 veces la ganancia por unidad en Ads (St-Germain, adaptado);
   - o si la conversión no se mueve después de 1 ajuste de fotos o precio (Mark: un solo relanzamiento).
 
-## 6. Reputación y postventa (Mr. Click)
-| Métrica (60 días si hay ≥50 ventas; si no, 365 días) | Máximo | MercadoLíder |
-|---|---|---|
-| Reclamos | 3,5% | 2,5% |
-| Demoras en despacho | 12% | 10% |
-| Cancelaciones | 2,5% | 1,5% |
+## 6. Reputación y postventa (Mr. Click + reglas oficiales)
+La reputación se mide desde las **10 ventas**. Con 41 o más ventas en 60 días se mide sobre esos 60 días; con menos, sobre 365 días (oficial).
+
+| Métrica | Verde (60 días) | Verde (365 días) | MercadoLíder |
+|---|---|---|---|
+| Reclamos | ≤ 3,5% | ≤ 3,5% | < 2,5% |
+| Envíos con demora | ≤ 12% | ≤ 15,5% | < 10% |
+| Cancelaciones | ≤ 2,5% | ≤ 4% | < 1,5% |
+
+- Solo cuentan los reclamos por producto defectuoso o incompleto, no el paquete dañado. Un reclamo resuelto en 48 h hábiles puede dejar de contar.
+- **MercadoLíder** exige más de 4 meses, reputación verde y, en 60 días:
+  - Líder: 90 ventas y $1.440.000.
+  - Gold: 215 ventas y $4.300.000.
+  - Platinum: 340 ventas y $11.000.000.
+- **Devoluciones (oficial):**
+  - El producto nuevo tiene 30 días para devolverse.
+  - Si el comprador se arrepiente, la devolución es **gratis para nosotros** y no afecta la reputación.
+  - Si está defectuoso o no es lo publicado, la pagamos nosotros y puede afectar la reputación.
+- **Abrir cada devolución el mismo día:** el plazo oficial para reportar un problema (ladrillos, piezas usadas) es de 3 días hábiles, y Saavedra dice que en la práctica ML te cree si reclamas dentro de 24 h.
+- **La plata:** un vendedor nuevo sin reputación la recibe **6 días después de la entrega**; con reputación, 2 días (oficial, Mercado Pago). Hay que contar con ese desfase al reponer.
 
 - Responder preguntas en menos de 24 horas, idealmente en minutos.
 - Despachar el mismo día o el siguiente.
@@ -121,8 +156,32 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 - Las primeras ~50 ventas, solo con productos de muy bajo riesgo de reclamo.
 
 ## 7. Cuándo crecer
-1. **Reponer:** pedir más unidades cuando queden ~2 semanas de stock, según lo que rota.
+1. **Reponer:** pedir más unidades cuando queden ~2 semanas de stock, según lo que rota. **Nunca quedarse sin stock** de lo que vende: el algoritmo lo castiga fuerte (Cossio). Liquidar lo que no rota en 60–90 días aunque se pierda (Saavedra).
+   - **Nunca un préstamo** para crecer, ni siquiera el de Mercado Pago: a Cossio lo ahogó (regla C4).
 2. **Pasar a proveedor directo** (importador de origen o fábrica): tras **15–20 ventas reales** como piso (Gerli) y rotación estable.
 3. **Full:** cuando vende todas las semanas.
 4. **Segundo producto:** del mismo nicho, cuando el primero se vende solo y la reputación está en verde.
 5. **Marca propia e importación:** cuando haya caja para un pedido mínimo de 300–500 unidades (US$3.000–5.000) sin poner en riesgo la operación (Cannobbio).
+
+## 8. Reglas oficiales de ML Chile (leídas el 2026-11-30)
+Verificar de nuevo antes de publicar, porque ML las cambia.
+
+| Tema | Regla | Fuente |
+|---|---|---|
+| Comisión | Clásica 8–17% y Premium 11–21%, según la categoría. Publicar es gratis. El % exacto está en la calculadora. | mercadolibre.cl/ayuda/costos-de-vender-un-producto_870 · mercadolibre.cl/landing/costos-de-venta |
+| Envío que paga el vendedor (verde o sin reputación, hasta 0,3 kg) | $800 si el precio es menor a $9.990; $1.000 entre $9.990 y $19.989; **$3.050 desde $19.990** (ahí el envío gratis es obligatorio). Se cobra por el mayor entre el peso real y el volumétrico. | mercadolibre.cl/ayuda/40538 · /ayuda/16467 · /ayuda/costos-de-envios_3667 |
+| Flex | Exige reputación amarilla o verde y repartidor propio o externo. ML paga $2.890–3.090 por envío bajo $19.990. | vendedores.mercadolibre.cl/nota/envios-flex-tarifas |
+| Full | ML aprueba la entrada. Almacenamiento diario desde $0,83 por unidad chica. Cargo extra por stock con más de 4 meses. | envios.mercadolibre.cl/mercado-envios-full |
+| Liberación de la plata | 6 días después de la entrega sin reputación; 2 días con reputación. | mercadopago.cl/ayuda/275 |
+| Reputación | Se mide desde 10 ventas. Los límites están en la sección 6. | mercadolibre.cl/ayuda/866 · /ayuda/27672 · /ayuda/864 |
+| Persona natural | Puede vender con su RUN. El acceso a facturación integrada y logística avanzada es "limitado". | vendedores.mercadolibre.cl (cómo crear una cuenta) |
+| Inicio de actividades | Obligatorio: las plataformas deben verificarlo (Ley 21.713, Res. SII 99/2025). | sii.cl/normativa_legislacion/resoluciones/2025/reso99.pdf |
+| Boleta | ML ofrece "Facturación por cuenta y orden": emite la boleta a tu nombre y la informa al SII. Declarar y pagar el IVA (F29) sigue siendo tuyo. **Por confirmar** si está disponible para persona natural; si no, se usa la boleta gratuita del SII. | vendedores.mercadolibre.cl/aprender/nota/que-es-facturacion-por-cuenta-y-orden |
+| Eléctricos | Sello SEC (QR) obligatorio en la ficha. | vendedores.mercadolibre.cl/nota/como-publicar-productos-electricos |
+| Fotos | Sin texto, logos ni marcas de agua. El producto ocupa el 95%. 1.200×1.200. Máximo 12 fotos. | vendedores.mercadolibre.cl (fotos de calidad) |
+| Título | Máximo 60 caracteres en Hogar, Mascotas y Belleza. | api.mercadolibre.com/categories/MLC1071 |
+| Clips | Vertical 9:16, de 10 a 60 segundos. Exige color de reputación. | vendedores.mercadolibre.cl (requisitos de clips) |
+| Mercado Ads | Se paga por clic, con tope diario. Se mide con ROAS objetivo de 1x a 35x. Presupuesto mínimo: no confirmado. | vendedores.mercadolibre.cl (de ACOS a ROAS) |
+| Devoluciones | 30 días para un producto nuevo. El arrepentimiento es gratis para el vendedor; el defecto lo paga el vendedor. Hay 3 días hábiles para reportar problemas con lo devuelto. | mercadolibre.cl/ayuda/3285 |
+| Ley del consumidor | Retracto de 10 días en compras a distancia. Garantía legal de 6 meses (Ley 21.398). | sernac.cl |
+| Publicación gratuita | No sirve: máximo 5 ventas al año y poca exposición. | ayuda 870 |

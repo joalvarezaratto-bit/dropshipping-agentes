@@ -1,6 +1,6 @@
 # Errores a evitar — lo que les costó plata a los 19 mentores
 
-> Fuente: las fichas de `mentores/*.md`. Entre paréntesis va quién cometió el error o quién lo advierte; el detalle y la credibilidad (A/B/C) están en su ficha. Cada error termina en una **regla** para nosotros: agencia chilena, capital $1.000.000, MercadoLibre primero.
+> Fuente: las fichas de `mentores/*.md` (incluye `vendedores-ml-chile.md`: Cossio, Rodríguez, Saavedra). Entre paréntesis va quién cometió el error o quién lo advierte; el detalle y la credibilidad (A/B/C) están en su ficha. Cada error termina en una **regla** para nosotros: agencia chilena, capital $1.000.000, MercadoLibre primero.
 > **Lo leen:** Cazador, Redactor, Comprador, Juez, Abogado del diablo, Publicador y el Director antes de proponer una decisión de plata.
 
 ## 1. Producto
@@ -51,6 +51,7 @@
 | F2 | Faltas de ortografía que bajaban la conversión (Koenig/Pecka) | **Revisar la ortografía de cada publicación** antes de publicar. |
 | F3 | Copiar fotos o videos de otros: reclamos (Coleman, Biaheza) | **Solo fotos y videos propios** de la muestra. |
 | F4 | Reseñas falsas y urgencia falsa (Mark, advertido en su ficha) | **Prohibido:** es publicidad engañosa según la Ley del Consumidor. |
+| F6 | Devoluciones por mal uso (Rodríguez) | **La descripción dice qué hace y qué NO hace** el producto. |
 | F5 | Lanzar sin probar la compra: 173 visitas y 0 ventas por un error de envío (Biaheza) | **Compra de prueba completa** antes de invertir en Ads, con una dirección de regiones. |
 
 ## 6. Publicidad
@@ -71,6 +72,9 @@
 | O3 | La operación creció más rápido que los procesos (Andrey); soporte respondido de noche (Koenig/Pecka) | **Respuestas a preguntas y reclamos de ML escritas antes de publicar.** Responder en menos de 24 h. |
 | O4 | Crecer a otros países o canales antes de dominar uno (Mr. Click, Esqueda) | **Solo Chile y solo ML** hasta operar bien: reputación en verde y ventas estables. |
 | O5 | Rotulado obligatorio: multa de A$101.280 (Fogarty) | Productos infantiles o textiles solo **con el rotulado chileno verificado** por Legal. |
+| O7 | Devoluciones fraudulentas no reclamadas a tiempo: ladrillos o piezas usadas (Saavedra) | **Abrir y revisar cada devolución el mismo día** y reclamar a ML de inmediato (plazo oficial: 3 días hábiles). |
+| O8 | Préstamo de Mercado Pago demasiado grande: cuota de $6M vendiendo $23M (Cossio) | **Nunca un préstamo para crecer**, tampoco el de ML o Mercado Pago (refuerza C4). |
+| O9 | Quedarse sin stock de lo que vende: el algoritmo castiga (Cossio) | **Reponer con 2 semanas de margen**, contando los 6 días que tarda en liberarse la plata. |
 | O6 | Agotarse durmiendo 4 horas (Coleman) | **Que los agentes hagan la búsqueda.** El dueño solo decide la plata y hace lo que solo él puede. |
 
 ## 8. Lo que NO copiamos de ellos
