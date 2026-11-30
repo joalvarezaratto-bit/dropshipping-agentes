@@ -168,8 +168,8 @@ a{color:var(--teal)}
 </div></main>
 <div class="toast" id="toast"></div>
 <script>
-const ORDEN=["cola","filtrado","espera_ml","proveedores","finanzas","juez","TEST","HOLD","KILL","descartado"];
-const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Proveedores",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
+const ORDEN=["cola","filtrado","espera_ml","proveedores","espera_costo","finanzas","juez","TEST","HOLD","KILL","descartado"];
+const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Proveedores",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const clp=n=>n||n===0?"$"+Math.round(n).toLocaleString("es-CL"):"—";
 const get=f=>fetch("datos/"+f+"?t="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
