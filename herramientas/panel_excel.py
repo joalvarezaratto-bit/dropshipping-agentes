@@ -191,8 +191,12 @@ def construir(salida):
         frase = ("Todavía no hay ningún producto listo para probar. El equipo está consiguiendo costos reales "
                  f"para {cuenta.get('espera_costo', 0)} productos; tú no tienes que hacer nada salvo dejar el Mac "
                  "encendido con Chrome y Dropi abiertos a las 19:00.")
-    filas += [[frase, ""]]
     foco = cargar("config.json").get("foco") or {}
+    if foco.get("activo") and not n_test:
+        frase = ("Estamos en el plan de la primera venta. El equipo dejó de buscar ideas nuevas y se concentra en "
+                 f"{len(foco.get('productos', []))} candidatos: está consiguiendo su costo real para elegir 1. "
+                 "Tú: deja el Mac encendido con Chrome y la sesión de Dropi abierta a las 19:00, y avanza en los 3 pendientes de abajo.")
+    filas += [[frase, ""]]
     if foco.get("activo"):
         hoy = dt.date.today().isoformat()
         semana = next((s for s in foco.get("semanas", []) if hoy <= s.get("hasta", "")), (foco.get("semanas") or [{}])[-1])
