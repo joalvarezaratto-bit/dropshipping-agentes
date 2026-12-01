@@ -18011,6 +18011,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Encontrado en más vendidos de ML (cocina) + Dropi. Pasa la fórmula a $14.990 con y sin factura. Entra al foco como 6.º candidato."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "dueño",
+     "nota": "El dueño la mantiene en el foco junto a P-196."
     }
    ],
    "precio_estimado_clp": 14990,
@@ -18102,6 +18107,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Encontrado en Dropi (búsqueda 'hogar'). Producto idéntico al catálogo de ML MLC44712096 (+5mil vendidos). Pasa la fórmula a $19.980 solo con factura. Foco lleno (6): queda en cola para que el turno decida si reemplaza a otro."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "dueño",
+     "nota": "El dueño decide tener las dos (P-195 y P-196) en el foco: quedan 7 candidatos."
     }
    ],
    "precio_estimado_clp": 19980,
@@ -18165,7 +18175,7 @@
     "Solo pasa con factura y a $19.980 o menos; sobre $19.990 el envío de ML se come el margen",
     "Aparato eléctrico con adaptador: revisar certificación SEC antes de publicar (mismo tema que tuvo P-136)",
     "Competimos en catálogo: ganar con precio $3.000 bajo el ganador ($23.069) y buena reputación",
-    "Máquina de juguete para algunos clientes: las reseñas de 1-3★ suelen quejarse de que se traba con telas gruesas; decirlo claro en la ficha"
+    "Reseñas de 1-3★ aún no revisadas: /ml debe leerlas antes del Juez (no suponer las quejas)"
    ]
   }
  ]

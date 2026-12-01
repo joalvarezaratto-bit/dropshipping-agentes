@@ -38,7 +38,8 @@
    "P-094",
    "P-189",
    "P-003",
-   "P-195"
+   "P-195",
+   "P-196"
   ],
   "elegido": null,
   "semanas": [
@@ -100,15 +101,15 @@
     "entra": "P-195",
     "sale": "nadie (queda 6 de 6)",
     "motivo": "Selladora al vacío con costo real Dropi $4.800 que pasa la fórmula de ML a $14.990."
-   }
-  ],
-  "cola": [
+   },
    {
     "fecha": "2026-12-01",
-    "id": "P-196",
-    "motivo": "Pasa la fórmula con costo real (Dropi $7.400, ML catálogo +5mil ventas). El foco está lleno (6): el turno decide si reemplaza al más débil."
+    "entra": "P-196",
+    "sale": "nadie (quedan 7)",
+    "motivo": "Decisión del dueño: mantener la selladora (P-195) y la máquina de coser (P-196). Excepción al máximo de 6."
    }
-  ]
+  ],
+  "cola": []
  },
  "regla_demanda_constante": {
   "desde": "2026-11-30",
