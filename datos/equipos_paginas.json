@@ -1,0 +1,23 @@
+{
+ "actualizado": "2026-12-01",
+ "nota": "Equipos por página (pedido del dueño 2026-12-01): Dropi, AliExpress y Mayoristas chilenos. 'pedidos' lo escribe el Director con lo que piden el Radar de Dropi, el Buscador de AliExpress y el Buscador de mayoristas; lo leen los exploradores del Mac (/dropi, /aliexpress, /mayoristas). 'informes' guarda lo que decidió cada equipo (últimos 14 por equipo).",
+ "pedidos": {
+  "dropi": {
+   "fecha": null,
+   "palabras": []
+  },
+  "aliexpress": {
+   "fecha": null,
+   "buscar": []
+  },
+  "mayoristas": {
+   "fecha": null,
+   "buscar": []
+  }
+ },
+ "informes": {
+  "dropi": [],
+  "aliexpress": [],
+  "mayoristas": []
+ }
+}

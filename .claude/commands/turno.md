@@ -58,6 +58,18 @@ Corre **una vez al día en el turno de las 15 UTC**, y además en cualquier turn
 5. Guarda el informe del turno en `datos/equipo_tiktok.json` → `informes` (`{"fecha","radar":[nombres],"ola":[...],"creativos":[...],"elegidos":[nombres],"descartados":[...],"resumen"}`; deja solo los últimos 14) y menciona el `resumen` en el informe del Director.
 Los productos del equipo TikTok siguen el camino normal desde Legal. El Analista de anuncios (`espia-de-anuncios`) y el Juez deben ver su campo `tiktok`.
 
+## 1c. Equipos por página: Dropi, AliExpress y Mayoristas chilenos (pedido del dueño 2026-12-01)
+Corren **en cada turno**, también con el foco activo (la búsqueda nunca para). Cada equipo tiene un explorador en el Mac (`/dropi`, `/aliexpress`, `/mayoristas`, dentro de la tarea `ml-desde-chrome`) que deja datos reales en los `*_chrome.json`, y 3 agentes aquí en la nube. La ganancia siempre se calcula con `herramientas/formula_ml.py`.
+1. **En paralelo:** `dropi-radar` (tope 4) y `dropi-calculador` (tope 0) con las lecturas de Dropi de hoy y ayer.
+2. Con `para_aliexpress_y_mayoristas` del Calculador, **en paralelo:** `ali-buscador` (tope 0) y `mayoristas-buscador` (tope 8).
+3. **En paralelo:** `ali-analista-de-importacion` (tope 0) con las cotizaciones nuevas de `ali_chrome.json`, y `mayoristas-redactor` (tope 0) con las lecturas sin precio.
+4. **En paralelo:** `dropi-jefe`, `ali-jefe` y `mayoristas-jefe` (tope 0) con todo lo anterior.
+5. Guarda en `datos/equipos_paginas.json`:
+   - `pedidos.dropi` = `{"fecha","palabras"}` del Radar; `pedidos.aliexpress` = `{"fecha","buscar"}` del Buscador de AliExpress; `pedidos.mayoristas` = `{"fecha","buscar"}` con la misma lista (los exploradores del Mac la leen en su próxima pasada).
+   - `informes.<equipo>`: `{"fecha","elegidos":[nombres],"descartados":[...],"resumen"}` (deja los últimos 14 por equipo). Las lecturas del Buscador de mayoristas van a `mayoristas_chrome.json` → `lecturas` (es lo único que escribes ahí).
+6. Cada candidato de los tres Jefes que no esté en `vistos` entra como producto nuevo en estado `proveedores` (ya trae costo real) con `fuente` "equipo_dropi" | "equipo_aliexpress" | "equipo_mayoristas", sus campos (`dropi` / `aliexpress` / `mayorista`, `cuenta_ml`, `riesgos`) y su id en `foco.productos` (sin límite). Los `costos_nuevos` se agregan a `proveedores` del producto existente. Los `pendientes_cotizar` van a `pendientes_dueno.json` → `mensajes_proveedores` como borrador (el dueño solo los envía cuando el producto esté listo para decidir plata).
+7. Menciona los tres `resumen` en el informe del Director. **AliExpress y mayoristas piden comprar stock antes de vender:** eso entra solo como decisión de plata del dueño, con unidades y monto.
+
 ## 2. Legal (portero, cada turno)
 Para todos los productos en `cola` (máximo 20 por turno):
 - `filtro-regulatorio` con el lote (tope 8). Guarda el resultado en `legal.regulatorio`.

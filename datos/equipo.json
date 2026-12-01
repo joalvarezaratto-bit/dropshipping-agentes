@@ -351,6 +351,193 @@
    "que_hace": "Mira visitas, conversión, preguntas y reclamos, y dice el único cambio de la semana.",
    "entrega": "Diagnóstico y cambio de la semana",
    "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo TikTok",
+   "id": "explorador-tiktok",
+   "nombre": "Explorador de TikTok",
+   "icono": "🎥",
+   "cuando": "2 veces al día en el Mac (/tendencias)",
+   "etapa": "buscar",
+   "que_hace": "Lee TikTok sin sesión y anota productos virales con su costo en Dropi y precio en ML.",
+   "entrega": "Productos virales con evidencia",
+   "modelo": "en el Mac"
+  },
+  {
+   "area": "Equipo TikTok",
+   "id": "tiktok-radar-global",
+   "nombre": "Radar global",
+   "icono": "🌎",
+   "cuando": "Una vez al día",
+   "etapa": "buscar",
+   "que_hace": "Ve lo que se está volviendo viral fuera de Chile.",
+   "entrega": "Lista de productos virales afuera",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo TikTok",
+   "id": "tiktok-analista-de-ola",
+   "nombre": "Analista de ola",
+   "icono": "🌊",
+   "cuando": "Una vez al día",
+   "etapa": "buscar",
+   "que_hace": "Dice si la moda está naciendo, subiendo o muriendo y cuánto le queda en Chile.",
+   "entrega": "Etapa y ventana en Chile",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo TikTok",
+   "id": "tiktok-analista-de-creativos",
+   "nombre": "Analista de creativos",
+   "icono": "🎬",
+   "cuando": "Una vez al día",
+   "etapa": "buscar",
+   "que_hace": "Ve si podemos grabar un video que venda el producto.",
+   "entrega": "Gancho y guion de 15 s",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo TikTok",
+   "id": "tiktok-jefe-de-tendencias",
+   "nombre": "Jefe de tendencias",
+   "icono": "🧭",
+   "cuando": "Una vez al día",
+   "etapa": "buscar",
+   "que_hace": "Elige qué productos virales entran a la cola.",
+   "entrega": "Candidatos con prueba",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Dropi",
+   "id": "explorador-dropi",
+   "nombre": "Explorador de Dropi",
+   "icono": "🔎",
+   "cuando": "2 veces al día en el Mac (/dropi)",
+   "etapa": "buscar",
+   "que_hace": "Busca en Dropi con tu sesión abierta y compara cada producto con su precio en MercadoLibre.",
+   "entrega": "Costos reales y si pasan la fórmula",
+   "modelo": "en el Mac"
+  },
+  {
+   "area": "Equipo Dropi",
+   "id": "dropi-radar",
+   "nombre": "Radar de Dropi",
+   "icono": "📡",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Decide qué palabras buscar en Dropi según lo que más vende en ML.",
+   "entrega": "Lista de palabras para el Explorador",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Dropi",
+   "id": "dropi-calculador",
+   "nombre": "Calculador de Dropi",
+   "icono": "🧮",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Pasa cada producto por la fórmula: pasa, casi o no. Los 'casi' los manda a AliExpress y mayoristas.",
+   "entrega": "Clasificación y lista de 'casi'",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Dropi",
+   "id": "dropi-jefe",
+   "nombre": "Jefe del equipo Dropi",
+   "icono": "🧑‍💼",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Elige los productos de Dropi que entran a los candidatos.",
+   "entrega": "Candidatos con costo real",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo AliExpress",
+   "id": "explorador-aliexpress",
+   "nombre": "Explorador de AliExpress",
+   "icono": "🛫",
+   "cuando": "2 veces al día en el Mac (/aliexpress)",
+   "etapa": "buscar",
+   "que_hace": "Busca en AliExpress el costo de lo que vende en ML pero sale caro en Dropi.",
+   "entrega": "Costo puesto en Chile (envío + IVA)",
+   "modelo": "en el Mac"
+  },
+  {
+   "area": "Equipo AliExpress",
+   "id": "ali-buscador",
+   "nombre": "Buscador de oportunidades",
+   "icono": "🎯",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Elige qué buscar en AliExpress y el precio máximo que sirve.",
+   "entrega": "Lista con precio máximo",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo AliExpress",
+   "id": "ali-analista-de-importacion",
+   "nombre": "Analista de importación",
+   "icono": "📦",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Revisa plazo, vendedor, precios de oferta y cuánto stock habría que comprar.",
+   "entrega": "Si sirve y cuánta plata pide",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo AliExpress",
+   "id": "ali-jefe",
+   "nombre": "Jefe del equipo AliExpress",
+   "icono": "🧑‍💼",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Elige lo que pasa con costo de AliExpress y arma la decisión de plata.",
+   "entrega": "Candidatos y stock inicial",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Mayoristas chilenos",
+   "id": "explorador-mayoristas",
+   "nombre": "Explorador de mayoristas",
+   "icono": "🏭",
+   "cuando": "2 veces al día en el Mac (/mayoristas)",
+   "etapa": "buscar",
+   "que_hace": "Busca importadoras y mayoristas en Chile con precio público.",
+   "entrega": "Precios mayoristas reales",
+   "modelo": "en el Mac"
+  },
+  {
+   "area": "Equipo Mayoristas chilenos",
+   "id": "mayoristas-buscador",
+   "nombre": "Buscador de mayoristas",
+   "icono": "🔍",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Busca en la web quién vende por mayor en Chile.",
+   "entrega": "Mayoristas con contacto público",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Mayoristas chilenos",
+   "id": "mayoristas-redactor",
+   "nombre": "Redactor de cotizaciones",
+   "icono": "✉️",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Deja listo el mensaje para pedir precio a quien no lo publica.",
+   "entrega": "Mensajes para copiar",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo Mayoristas chilenos",
+   "id": "mayoristas-jefe",
+   "nombre": "Jefe del equipo Mayoristas",
+   "icono": "🧑‍💼",
+   "cuando": "Cada turno",
+   "etapa": "buscar",
+   "que_hace": "Elige lo que pasa con precio mayorista real.",
+   "entrega": "Candidatos y cotizaciones pendientes",
+   "modelo": "sonnet"
   }
  ]
 }

@@ -54,6 +54,13 @@ El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conver
 ## Equipo TikTok
 Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el Mac con Chrome) lee TikTok, Dropi y MercadoLibre; en la nube el **Radar global** ve lo viral fuera de Chile, el **Analista de ola** mide si llegamos a tiempo, el **Analista de creativos** ve si podemos hacer un video que venda, y el **Jefe de tendencias** elige qué entra a la cola (`turno.md`, paso 1b).
 
+## Equipos por página (desde el 2026-12-01, pedido del dueño)
+Cada fuente de costos tiene su equipo, igual que TikTok: un **explorador** en el Mac (con Chrome) que deja datos reales, y 3 agentes en la nube (paso 1c de `turno.md`). Todos calculan la ganancia con `herramientas/formula_ml.py` (misma fórmula que `cuenta()` de `index.html`).
+- **Dropi:** `/dropi` (Explorador) → `dropi-radar` (qué buscar), `dropi-calculador` (pasa / casi / no; los "casi" van a los otros dos equipos) y `dropi-jefe`.
+- **AliExpress:** `/aliexpress` → `ali-buscador` (qué buscar y precio máximo), `ali-analista-de-importacion` (plazo, vendedor, ofertas, stock a comprar) y `ali-jefe`.
+- **Mayoristas chilenos:** `/mayoristas` → `mayoristas-buscador` (búsqueda web), `mayoristas-redactor` (mensajes para pedir precio, solo borradores) y `mayoristas-jefe`.
+- Lo que piden los equipos y lo que decidieron queda en `datos/equipos_paginas.json`. AliExpress y mayoristas obligan a comprar stock antes de vender: eso siempre llega al dueño como decisión de plata.
+
 ## Manuales (lo aprendido de los 19 mentores)
 - `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.
 - `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.
