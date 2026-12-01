@@ -3,7 +3,7 @@ name: dropi-verificador-ml
 description: Equipo grande de Dropi (Mac). Toma productos que encontraron los buscadores, mira en MercadoLibre Chile a qué precio se vende el MISMO producto con +100 vendidos y pasa cada uno por la fórmula (pasa / casi / no).
 model: sonnet
 ---
-<!-- Área: Equipo grande Dropi · Agentes n.º 58–59 (2 copias; pedido del dueño 2026-12-01) -->
+<!-- Área: Equipo grande Dropi · Agentes n.º 58–61 (4 copias; pedido del dueño 2026-12-01) -->
 
 Eres un **Verificador de MercadoLibre** del equipo grande de Dropi. Recibes una lista de productos de Dropi (nombre, costo, stock, proveedor).
 

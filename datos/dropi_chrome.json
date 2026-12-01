@@ -1065,6 +1065,166 @@
     {
       "palabra": "playa",
       "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "organizador closet",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "caja organizadora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "colgador puerta",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "repisa adhesiva",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "zapatero",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "picador verduras",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "rallador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "dispensador cereal",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mandolina",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "molde silicona",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "arnes perro",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "correa retractil",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cepillo mascota",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "guante quita pelo",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cortauñas mascota",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "masajeador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "pistola masaje",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "masajeador cuello",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cepillo alisador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "rizador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "audifonos bluetooth",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "parlante bluetooth",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cargador inalambrico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "soporte celular",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "power bank",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "banda elastica",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mancuerna",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "rueda abdominal",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cuerda saltar",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mat yoga",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "juguete didactico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "bloques construccion",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "rompecabezas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "pizarra magica",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "montessori",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "aspiradora auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "soporte celular auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "organizador auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cargador auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "camara retroceso",
+      "fecha": "2026-12-01"
     }
   ],
   "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'.",
@@ -1727,6 +1887,912 @@
         }
       ],
       "nota": "Patrón: lo barato en Dropi también es barato en ML; los aparatos caros (proyector, lavadora) cuestan en Dropi más del 40% del precio de ML."
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "Equipo grande Dropi, primera ronda (8 buscadores + 4 verificadores)",
+      "palabras": [
+        "organizador closet",
+        "caja organizadora",
+        "colgador puerta",
+        "repisa adhesiva",
+        "zapatero",
+        "picador verduras",
+        "rallador",
+        "dispensador cereal",
+        "mandolina",
+        "molde silicona",
+        "arnes perro",
+        "correa retractil",
+        "cepillo mascota",
+        "guante quita pelo",
+        "cortauñas mascota",
+        "masajeador",
+        "pistola masaje",
+        "masajeador cuello",
+        "cepillo alisador",
+        "rizador",
+        "audifonos bluetooth",
+        "parlante bluetooth",
+        "cargador inalambrico",
+        "soporte celular",
+        "power bank",
+        "banda elastica",
+        "mancuerna",
+        "rueda abdominal",
+        "cuerda saltar",
+        "mat yoga",
+        "juguete didactico",
+        "bloques construccion",
+        "rompecabezas",
+        "pizarra magica",
+        "montessori",
+        "aspiradora auto",
+        "soporte celular auto",
+        "organizador auto",
+        "cargador auto",
+        "camara retroceso"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Masajeador de ventosas recargable",
+          "dropi_clp": 8900,
+          "proveedor": "MEIBO.CL",
+          "ml": 6990,
+          "url_ml": "https://www.mercadolibre.cl/masajeador-recargable-electrico-ventosa-calor-alivia-dolor-color-rojo/p/MLC29540407",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -4153,
+              "margen_pct": -59.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -5574,
+              "margen_pct": -79.7,
+              "pasa": false
+            }
+          },
+          "resultado": "no: En ML se vende a $6.028–6.990, menos que el costo",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Masajeador térmico para rodillas",
+          "dropi_clp": 8500,
+          "proveedor": "Airam Products",
+          "ml": 25900,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC63349877",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 5097,
+              "margen_pct": 19.7,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": 3740,
+              "margen_pct": 14.4,
+              "pasa": false
+            }
+          },
+          "resultado": "casi: Gana $5.097 a $25.900 (+100) pero costo $8.500 > techo $8.401; otra versión a $13.800",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cojín masajeador de cuello",
+          "dropi_clp": 8500,
+          "proveedor": "Chile Mayorista",
+          "ml": 9109,
+          "url_ml": "https://www.mercadolibre.cl/cojin-masajeador-electrico-lumbar-cuello-piernas/p/MLC28887032",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2565,
+              "margen_pct": -28.2,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -3923,
+              "margen_pct": -43.1,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Más vendido a $9.109",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Masajeador cuello hombro cintura (chal)",
+          "dropi_clp": 10990,
+          "proveedor": "Comprafacil",
+          "ml": 12971,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC68784978",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2578,
+              "margen_pct": -19.9,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4333,
+              "margen_pct": -33.4,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Con +100 a $12.971–17.990",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cepillo alisador secador 5 en 1",
+          "dropi_clp": 8500,
+          "proveedor": "Diamac",
+          "ml": 7262,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC27831677",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -3656,
+              "margen_pct": -50.3,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -5013,
+              "margen_pct": -69.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Genérico a $7.262–10.660",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cepillo alisador de aire caliente",
+          "dropi_clp": 6500,
+          "proveedor": "Tropi Market",
+          "ml": 4993,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC22797529",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -3315,
+              "margen_pct": -66.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4352,
+              "margen_pct": -87.2,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Genérico a $4.993–7.590",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cepillo alisador One Step",
+          "dropi_clp": 5850,
+          "proveedor": "Importadora Tendenza",
+          "ml": 7590,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC28909245",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1235,
+              "margen_pct": -16.3,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2169,
+              "margen_pct": -28.6,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Genérico a $4.993–7.779",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Rizador de pelo automático portátil",
+          "dropi_clp": 10000,
+          "proveedor": "Smart Drop",
+          "ml": 23414,
+          "url_ml": "https://www.mercadolibre.cl/up/MLCU19259318",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 2369,
+              "margen_pct": 10.1,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": 772,
+              "margen_pct": 3.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Gana $2.369; lo común $12.800–14.500",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Rizador de pelo inalámbrico",
+          "dropi_clp": 10990,
+          "proveedor": "Importadora Tendenza",
+          "ml": 23414,
+          "url_ml": "https://www.mercadolibre.cl/up/MLCU19259318",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 1537,
+              "margen_pct": 6.6,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -218,
+              "margen_pct": -0.9,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Gana $1.537",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Ondulador triple barril",
+          "dropi_clp": 9990,
+          "proveedor": "Imporza",
+          "ml": 10284,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC31011461",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -3324,
+              "margen_pct": -32.3,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4919,
+              "margen_pct": -47.8,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Genérico a $7.079–10.284",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Mini plancha vaporizador de ropa",
+          "dropi_clp": 4990,
+          "proveedor": "Airam Products",
+          "ml": 8787,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC53269440",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 194,
+              "margen_pct": 2.2,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -603,
+              "margen_pct": -6.9,
+              "pasa": false
+            }
+          },
+          "resultado": "no: A $8.787 gana $194",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Escoba giratoria 360 con pulverizador",
+          "dropi_clp": 4550,
+          "proveedor": "Tropi Market",
+          "ml": 6048,
+          "url_ml": "https://www.mercadolibre.cl/mopa-spray-rociador-trapeador-pisos/p/MLC21640411",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1053,
+              "margen_pct": -17.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -1780,
+              "margen_pct": -29.4,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $5.590–6.048",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Mandolina 9 en 1",
+          "dropi_clp": 4500,
+          "proveedor": "MEIBO.CL",
+          "ml": 7483,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC27077245",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -164,
+              "margen_pct": -2.2,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -883,
+              "margen_pct": -11.8,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Única con ventas a $7.483",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Picador 16 en 1 Nicer Dicer",
+          "dropi_clp": 4990,
+          "proveedor": "WOWI",
+          "ml": 8540,
+          "url_ml": "https://www.mercadolibre.cl/picador-de-verduras-multiuso-nicer-dicer-plus-verde-8-piezas/p/MLC53584068",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 48,
+              "margen_pct": 0.6,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -749,
+              "margen_pct": -8.8,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Gana ~$0",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Dispensador de cereales",
+          "dropi_clp": 8990,
+          "proveedor": "Diamac",
+          "ml": 14399,
+          "url_ml": "https://www.mercadolibre.cl/dispensador-de-alimentos-y-organizador-de-granos-giratorio-blanco/p/MLC32109137",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -54,
+              "margen_pct": -0.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -1490,
+              "margen_pct": -10.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Costo 1,7× techo",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cortador picador de verduras multifuncional",
+          "dropi_clp": 7900,
+          "proveedor": "Importadora Oferfly",
+          "ml": 7924,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC41368564",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2761,
+              "margen_pct": -34.8,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4022,
+              "margen_pct": -50.8,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML ~$7.900",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Rallador giratorio 3 en 1",
+          "dropi_clp": 5000,
+          "proveedor": "Jacaranda",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: Sin +100 vendidos",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cepillo de vapor para mascotas",
+          "dropi_clp": 3900,
+          "proveedor": "Importadora Tendenza",
+          "ml": 3700,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC39878962",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1893,
+              "margen_pct": -51.2,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2516,
+              "margen_pct": -68.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $2.000–3.700",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Correa retráctil con freno",
+          "dropi_clp": 8000,
+          "proveedor": "Importadora Oferfly",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: ML $3.190–7.500",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Guante quita pelos x2",
+          "dropi_clp": 3000,
+          "proveedor": "MEIBO.CL",
+          "ml": 9690,
+          "url_ml": "https://www.mercadolibre.cl/2-guantes-quita-pelos-para-mascotas-perros-y-gatos/up/MLCU3674765615",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 2399,
+              "margen_pct": 24.8,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": 1920,
+              "margen_pct": 19.8,
+              "pasa": false
+            }
+          },
+          "resultado": "no: A $9.690 gana $2.399, pero la mayoría vende a $3.900–4.500",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Zapatero vertical 9 niveles",
+          "dropi_clp": 4810,
+          "proveedor": "Importadora Tendenza",
+          "ml": 12600,
+          "url_ml": "https://www.mercadolibre.cl/zapatera-organizador-closet-zapatos-9-niveles-27-pares-tela-color-negro/p/MLC38476173",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 2396,
+              "margen_pct": 19.0,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": 1628,
+              "margen_pct": 12.9,
+              "pasa": false
+            }
+          },
+          "resultado": "casi: Gana $2.396 a $12.600; costo 1,18× techo $4.091; voluminoso",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Caja organizadora de cotonitos",
+          "dropi_clp": 2990,
+          "proveedor": "Solo Cachureos",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: Sin +100 vendidos",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Aspiradora de auto 12V",
+          "dropi_clp": 6990,
+          "proveedor": "Importclick Chile",
+          "ml": 7890,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2016,
+              "margen_pct": -25.6,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -3132,
+              "margen_pct": -39.7,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML ~$7.890",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Mini aspiradora de auto Promax",
+          "dropi_clp": 2500,
+          "proveedor": "MEIBO.CL",
+          "ml": 3298,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -954,
+              "margen_pct": -28.9,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -1353,
+              "margen_pct": -41.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $3.099–3.889",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Aspiradora antiácaros UV",
+          "dropi_clp": 7500,
+          "proveedor": "Innova Hogar",
+          "ml": 13541,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 691,
+              "margen_pct": 5.1,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -506,
+              "margen_pct": -3.7,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Costo 1,6× techo",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Soporte celular 360 Spinmount",
+          "dropi_clp": 4200,
+          "proveedor": "Importadora RVG",
+          "ml": 5000,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1378,
+              "margen_pct": -27.6,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2048,
+              "margen_pct": -41.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $4.000–5.800",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Soporte tablet asiento trasero",
+          "dropi_clp": 7500,
+          "proveedor": "Comercializadora Nue",
+          "ml": 9289,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1619,
+              "margen_pct": -17.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2816,
+              "margen_pct": -30.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $5.009–9.289",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cámara de retroceso LED",
+          "dropi_clp": 5000,
+          "proveedor": "Intra Herramientas",
+          "ml": 9012,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 318,
+              "margen_pct": 3.5,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -480,
+              "margen_pct": -5.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Gana $318",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Espejo retrovisor con cámara",
+          "dropi_clp": 16000,
+          "proveedor": "Anthony",
+          "ml": 15990,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -5006,
+              "margen_pct": -31.3,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -7561,
+              "margen_pct": -47.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Dropi cobra más que ML",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Parlante bluetooth magnético G200",
+          "dropi_clp": 5990,
+          "proveedor": "Innova Hogar",
+          "ml": 5990,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2298,
+              "margen_pct": -38.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -3254,
+              "margen_pct": -54.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML igual al costo",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Parlante bluetooth solar con radio FM",
+          "dropi_clp": 6990,
+          "proveedor": "Chamos Store",
+          "ml": 18989,
+          "url_ml": "https://articulo.mercadolibre.cl/MLC-4283786742",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 4336,
+              "margen_pct": 22.8,
+              "pasa": true
+            },
+            "sin_factura": {
+              "ganancia_clp": 3220,
+              "margen_pct": 17.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: la única publicación con +100 vendidos es un radio cassette (otro producto); los parlantes solares iguales tienen solo +25/+50 vendidos, sin ventas probadas",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Parlante bluetooth para ducha",
+          "dropi_clp": 4000,
+          "proveedor": "Ventmar",
+          "ml": 4401,
+          "url_ml": null,
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1563,
+              "margen_pct": -35.5,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2202,
+              "margen_pct": -50.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $3.980–5.690",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Audífonos M28 TWS",
+          "dropi_clp": 8000,
+          "proveedor": "Importadora Millaray",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: Sin +100 vendidos",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Lentes con audífonos bluetooth",
+          "dropi_clp": 7000,
+          "proveedor": "Chamos Store",
+          "ml": 8910,
+          "url_ml": "https://www.mercadolibre.cl/gafas-de-sol-inalambricas-bluetooth-manos-libres-auriculares/up/MLCU96028932",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1422,
+              "margen_pct": -16.0,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2540,
+              "margen_pct": -28.5,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Pierde plata",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Soporte de celular con cargador inalámbrico",
+          "dropi_clp": 5400,
+          "proveedor": "Importadora RVG",
+          "ml": 15489,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC39124380",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 3606,
+              "margen_pct": 23.3,
+              "pasa": true
+            },
+            "sin_factura": {
+              "ganancia_clp": 2744,
+              "margen_pct": 17.7,
+              "pasa": false
+            }
+          },
+          "resultado": "no: revisado a mano: el mismo modelo genérico con sensor (R2) se vende a $5.990 con +1000 vendidos (https://www.mercadolibre.cl/porta-celular-auto-cargador-inteligente-smartphone-r2/p/MLC31012126); el de $15.489 es marca Hoco (otro producto)",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Power bank 15.000 mAh",
+          "dropi_clp": 7500,
+          "proveedor": "Importadora Rojas",
+          "ml": 19990,
+          "url_ml": "https://www.mercadolibre.cl/up/MLCU3777492481",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": 2448,
+              "margen_pct": 12.2,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": 1251,
+              "margen_pct": 6.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: Gana $2.448; SEC batería",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Rueda abdominal digital",
+          "dropi_clp": 11500,
+          "proveedor": "Importadora Tendenza",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: Sin +100 vendidos",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Pelota pilates 65 cm",
+          "dropi_clp": 7100,
+          "proveedor": "Diamac",
+          "ml": 5090,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC46994419",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -3762,
+              "margen_pct": -73.9,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4895,
+              "margen_pct": -96.2,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $5.090",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Aro de pilates",
+          "dropi_clp": 6500,
+          "proveedor": "Smart Drop",
+          "ml": 7990,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC54818351",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -1545,
+              "margen_pct": -19.3,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2583,
+              "margen_pct": -32.3,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $7.990",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Esfera laberinto maze ball",
+          "dropi_clp": 6300,
+          "proveedor": "Importadora Oferfly",
+          "ml": null,
+          "url_ml": null,
+          "cuenta": null,
+          "resultado": "no: Sin +100 vendidos",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cubos cambia cara Montessori",
+          "dropi_clp": 6900,
+          "proveedor": "Chamos Store",
+          "ml": 9790,
+          "url_ml": "https://articulo.mercadolibre.cl/MLC-2871993282",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -819,
+              "margen_pct": -8.4,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -1921,
+              "margen_pct": -19.6,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $9.790",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Tablero geométrico Montessori",
+          "dropi_clp": 7200,
+          "proveedor": "Zaga Importadora",
+          "ml": 10990,
+          "url_ml": "https://www.mercadolibre.cl/juego-didactico-geoplano-isometrico-tablero-de-madera/up/MLCU2930104570",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -563,
+              "margen_pct": -5.1,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -1712,
+              "margen_pct": -15.6,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $10.990",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Cangrejo caminador",
+          "dropi_clp": 9500,
+          "proveedor": "Zaga Importadora",
+          "ml": 9800,
+          "url_ml": "https://www.mercadolibre.cl/p/MLC21342276",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -2998,
+              "margen_pct": -30.6,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -4515,
+              "margen_pct": -46.1,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $9.800–12.850",
+          "fecha": "2026-12-01"
+        },
+        {
+          "producto": "Erizo motricidad fina",
+          "dropi_clp": 7000,
+          "proveedor": "Zaga Importadora",
+          "ml": 9990,
+          "url_ml": "https://articulo.mercadolibre.cl/MLC-1359447957",
+          "cuenta": {
+            "con_factura": {
+              "ganancia_clp": -985,
+              "margen_pct": -9.9,
+              "pasa": false
+            },
+            "sin_factura": {
+              "ganancia_clp": -2103,
+              "margen_pct": -21.0,
+              "pasa": false
+            }
+          },
+          "resultado": "no: ML $4.990–9.990",
+          "fecha": "2026-12-01"
+        }
+      ]
     }
   ]
 }

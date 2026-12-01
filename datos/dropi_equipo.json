@@ -25,7 +25,13 @@
     "cesto ropa",
     "lampara velador"
    ],
-   "buscadas": []
+   "buscadas": [
+    "organizador closet",
+    "caja organizadora",
+    "colgador puerta",
+    "repisa adhesiva",
+    "zapatero"
+   ]
   },
   "cocina": {
    "nombre": "🍳 Cocina",
@@ -49,7 +55,13 @@
     "abrelatas",
     "freidora de aire"
    ],
-   "buscadas": []
+   "buscadas": [
+    "picador verduras",
+    "rallador",
+    "dispensador cereal",
+    "mandolina",
+    "molde silicona"
+   ]
   },
   "mascotas": {
    "nombre": "🐶 Mascotas (sin comida)",
@@ -73,7 +85,13 @@
     "cerco mascota",
     "dispensador snack"
    ],
-   "buscadas": []
+   "buscadas": [
+    "arnes perro",
+    "correa retractil",
+    "cepillo mascota",
+    "guante quita pelo",
+    "cortauñas mascota"
+   ]
   },
   "belleza": {
    "nombre": "💆 Belleza, cuidado y masajes",
@@ -97,7 +115,13 @@
     "masajeador pies",
     "cepillo electrico"
    ],
-   "buscadas": []
+   "buscadas": [
+    "masajeador",
+    "pistola masaje",
+    "masajeador cuello",
+    "cepillo alisador",
+    "rizador"
+   ]
   },
   "tecno": {
    "nombre": "📱 Tecnología y celular",
@@ -121,7 +145,13 @@
     "soporte notebook",
     "control remoto"
    ],
-   "buscadas": []
+   "buscadas": [
+    "audifonos bluetooth",
+    "parlante bluetooth",
+    "cargador inalambrico",
+    "soporte celular",
+    "power bank"
+   ]
   },
   "deporte": {
    "nombre": "🏋️ Deporte y aire libre",
@@ -145,7 +175,13 @@
     "silla camping",
     "cooler"
    ],
-   "buscadas": []
+   "buscadas": [
+    "banda elastica",
+    "mancuerna",
+    "rueda abdominal",
+    "cuerda saltar",
+    "mat yoga"
+   ]
   },
   "ninos": {
    "nombre": "🧸 Bebé y niños",
@@ -169,7 +205,13 @@
     "juego mesa",
     "disfraz"
    ],
-   "buscadas": []
+   "buscadas": [
+    "juguete didactico",
+    "bloques construccion",
+    "rompecabezas",
+    "pizarra magica",
+    "montessori"
+   ]
   },
   "auto": {
    "nombre": "🚗 Auto y herramientas",
@@ -193,8 +235,934 @@
     "limpiador tapiz",
     "sensor estacionamiento"
    ],
-   "buscadas": []
+   "buscadas": [
+    "aspiradora auto",
+    "soporte celular auto",
+    "organizador auto",
+    "cargador auto",
+    "camara retroceso"
+   ]
   }
  },
- "rondas": []
+ "rondas": [
+  {
+   "fecha": "2026-12-01",
+   "hora": "primera ronda (con el dueño)",
+   "palabras": 40,
+   "productos_vistos": "~400 leídos, 111 guardados (stock ≥30 y costo útil)",
+   "revisados_ml": 44,
+   "pasan": [],
+   "casi": [
+    "Masajeador térmico para rodillas",
+    "Zapatero vertical 9 niveles"
+   ],
+   "guardados_por_seccion": {
+    "belleza": [
+     {
+      "palabra": "masajeador",
+      "nombre": "Masajeador De Ventosas Recargable",
+      "costo_clp": 8900,
+      "sugerido_clp": 21990,
+      "stock": 238,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "masajeador",
+      "nombre": "Masajeadora Para Rodillas Termica",
+      "costo_clp": 8500,
+      "sugerido_clp": 19990,
+      "stock": 456,
+      "proveedor": "AIRAM PRODUCTS"
+     },
+     {
+      "palabra": "masajeador",
+      "nombre": "Masajeador Estimulador Muscular Espalda",
+      "costo_clp": 5990,
+      "sugerido_clp": 12990,
+      "stock": 85,
+      "proveedor": "WOWI"
+     },
+     {
+      "palabra": "masajeador",
+      "nombre": "Mini Pistola Masajeador Recargable",
+      "costo_clp": 2490,
+      "sugerido_clp": 12990,
+      "stock": 88,
+      "proveedor": "WOWI"
+     },
+     {
+      "palabra": "masajeador",
+      "nombre": "Ducha Masajeadora X2",
+      "costo_clp": 5000,
+      "sugerido_clp": null,
+      "stock": 300,
+      "proveedor": "DUMA-EXPRESS"
+     },
+     {
+      "palabra": "pistola masaje",
+      "nombre": "Pistola Masaje Muscular 4 Cabezales",
+      "costo_clp": 7000,
+      "sugerido_clp": null,
+      "stock": 299,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "pistola masaje",
+      "nombre": "Pistola Masajeadora Gun",
+      "costo_clp": 5990,
+      "sugerido_clp": 20000,
+      "stock": 119,
+      "proveedor": "ANACAONA"
+     },
+     {
+      "palabra": "pistola masaje",
+      "nombre": "Pistola Masajeadora Muscular Recargable",
+      "costo_clp": 5990,
+      "sugerido_clp": null,
+      "stock": 143,
+      "proveedor": "N-OFERTAS"
+     },
+     {
+      "palabra": "pistola masaje",
+      "nombre": "Pistola Masajeador 4 Cabezales",
+      "costo_clp": 7500,
+      "sugerido_clp": null,
+      "stock": 500,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "masajeador cuello",
+      "nombre": "Cojin Masajeador Cuello",
+      "costo_clp": 8500,
+      "sugerido_clp": 21990,
+      "stock": 99,
+      "proveedor": "CHILE MAYORISTA"
+     },
+     {
+      "palabra": "masajeador cuello",
+      "nombre": "Masajeador Cuello Hombro Cintura Electrico",
+      "costo_clp": 10990,
+      "sugerido_clp": 19990,
+      "stock": 1578,
+      "proveedor": "COMPRAFACIL"
+     },
+     {
+      "palabra": "cepillo alisador",
+      "nombre": "Cepillo Alisador Secador 5 En 1",
+      "costo_clp": 8500,
+      "sugerido_clp": 24990,
+      "stock": 283,
+      "proveedor": "DIAMAC"
+     },
+     {
+      "palabra": "cepillo alisador",
+      "nombre": "Cepillo Alisador Secador Y Rizador 3 en 1",
+      "costo_clp": 7800,
+      "sugerido_clp": 15600,
+      "stock": 493,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "cepillo alisador",
+      "nombre": "Cepillo Alisador Aire Caliente",
+      "costo_clp": 6500,
+      "sugerido_clp": 13000,
+      "stock": 500,
+      "proveedor": "TROPI MARKET"
+     },
+     {
+      "palabra": "cepillo alisador",
+      "nombre": "Cepillo Alisador One Step",
+      "costo_clp": 5850,
+      "sugerido_clp": 11700,
+      "stock": 963,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "rizador",
+      "nombre": "Rizador De Pelo Automatico Portatil",
+      "costo_clp": 10000,
+      "sugerido_clp": null,
+      "stock": 200,
+      "proveedor": "SMART DROP"
+     },
+     {
+      "palabra": "rizador",
+      "nombre": "Rizador Inalambrico Black Edition",
+      "costo_clp": 10990,
+      "sugerido_clp": null,
+      "stock": 834,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "rizador",
+      "nombre": "Rizador Ondulador Triple Barril",
+      "costo_clp": 9990,
+      "sugerido_clp": null,
+      "stock": 191,
+      "proveedor": "IMPORZA"
+     },
+     {
+      "palabra": "rizador",
+      "nombre": "Mini Plancha Vaporizador Ropa",
+      "costo_clp": 4990,
+      "sugerido_clp": 14990,
+      "stock": 474,
+      "proveedor": "AIRAM PRODUCTS"
+     },
+     {
+      "palabra": "rizador",
+      "nombre": "Escoba Giratoria 360 Con Pulverizador",
+      "costo_clp": 4550,
+      "sugerido_clp": 9100,
+      "stock": 494,
+      "proveedor": "TROPI MARKET"
+     }
+    ],
+    "cocina": [
+     {
+      "palabra": "picador verduras",
+      "nombre": "Cortador Picador Verduras Multifuncional",
+      "costo_clp": 7900,
+      "sugerido_clp": null,
+      "stock": 401,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "rallador",
+      "nombre": "Cortador Rallador De Verduras Y Frutas",
+      "costo_clp": 4000,
+      "sugerido_clp": 12000,
+      "stock": 155,
+      "proveedor": "VENTMAR"
+     },
+     {
+      "palabra": "rallador",
+      "nombre": "Rallador Giratorio 3 En 1",
+      "costo_clp": 5000,
+      "sugerido_clp": 15000,
+      "stock": 97,
+      "proveedor": "JACARANDA"
+     },
+     {
+      "palabra": "rallador",
+      "nombre": "Rallador Multiusos Con Deposito",
+      "costo_clp": 4990,
+      "sugerido_clp": 9980,
+      "stock": 1000,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "rallador",
+      "nombre": "Rallador De Cocina Todo En Uno 12 En 1",
+      "costo_clp": 6500,
+      "sugerido_clp": 13000,
+      "stock": 497,
+      "proveedor": "TROPI MARKET"
+     },
+     {
+      "palabra": "rallador",
+      "nombre": "Rallador Cortador 14 Piezas",
+      "costo_clp": 4990,
+      "sugerido_clp": 29990,
+      "stock": 100,
+      "proveedor": "RALI IMPORTACIONES"
+     },
+     {
+      "palabra": "dispensador cereal",
+      "nombre": "Dispensador Cereales Organizador Granos",
+      "costo_clp": 8990,
+      "sugerido_clp": 15990,
+      "stock": 688,
+      "proveedor": "DIAMAC"
+     },
+     {
+      "palabra": "mandolina",
+      "nombre": "Mandolina Cortadora De Verduras 9 En 1",
+      "costo_clp": 4500,
+      "sugerido_clp": null,
+      "stock": 426,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "mandolina",
+      "nombre": "Cortador De Verduras Mandolina 12 En 1",
+      "costo_clp": 6500,
+      "sugerido_clp": 13000,
+      "stock": 440,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "mandolina",
+      "nombre": "Picador 16 En 1 Mandolina Nicer Dicer",
+      "costo_clp": 4990,
+      "sugerido_clp": null,
+      "stock": 74,
+      "proveedor": "WOWI"
+     },
+     {
+      "palabra": "mandolina",
+      "nombre": "Rayador De Mandolina 3 En 1",
+      "costo_clp": 5850,
+      "sugerido_clp": 11700,
+      "stock": 958,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "mandolina",
+      "nombre": "Cortador Rebanador Mandolina Brava",
+      "costo_clp": 4290,
+      "sugerido_clp": 19990,
+      "stock": 50,
+      "proveedor": "DIAMAC"
+     },
+     {
+      "palabra": "molde silicona",
+      "nombre": "Molde Silicona Diseño Navidad 15 Cavidades",
+      "costo_clp": 2990,
+      "sugerido_clp": 12990,
+      "stock": 100,
+      "proveedor": "SOLO CACHUREOS"
+     },
+     {
+      "palabra": "molde silicona",
+      "nombre": "Set 24 Molde Silicona Tabla Chocolate",
+      "costo_clp": 3900,
+      "sugerido_clp": 7800,
+      "stock": 495,
+      "proveedor": "TROPI MARKET"
+     }
+    ],
+    "hogar": [
+     {
+      "palabra": "caja organizadora",
+      "nombre": "Caja Organizadora De Cotonitos",
+      "costo_clp": 2990,
+      "sugerido_clp": 14990,
+      "stock": 1000,
+      "proveedor": "SOLO CACHUREOS"
+     },
+     {
+      "palabra": "caja organizadora",
+      "nombre": "Canasta Caja Organizadora Plegable Ropa",
+      "costo_clp": 2300,
+      "sugerido_clp": null,
+      "stock": 2265,
+      "proveedor": "VIDA Y HOGAR SPA"
+     },
+     {
+      "palabra": "caja organizadora",
+      "nombre": "Caja Organizadora Plegable",
+      "costo_clp": 3290,
+      "sugerido_clp": null,
+      "stock": 1092,
+      "proveedor": "COMPRAFACIL"
+     },
+     {
+      "palabra": "caja organizadora",
+      "nombre": "Pack2 Canasta Caja Organizadora Plegable",
+      "costo_clp": 4990,
+      "sugerido_clp": null,
+      "stock": 150,
+      "proveedor": "SELECTO"
+     },
+     {
+      "palabra": "repisa adhesiva",
+      "nombre": "Porta Confort Baño Con Repisa Adhesiva",
+      "costo_clp": 2990,
+      "sugerido_clp": null,
+      "stock": 1000,
+      "proveedor": "TECNO ENVIO"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Zapatero Rack 4 Niveles",
+      "costo_clp": 4900,
+      "sugerido_clp": 4900,
+      "stock": 100,
+      "proveedor": "IMPORTADORA JV"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Organizador Colgante Ropa Zapatero 12 Espacios",
+      "costo_clp": 5990,
+      "sugerido_clp": 6990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Zapatero De 9 Niveles Vertical",
+      "costo_clp": 4810,
+      "sugerido_clp": 9620,
+      "stock": 499,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Zapatero Plegable Multicapa",
+      "costo_clp": 9500,
+      "sugerido_clp": null,
+      "stock": 92,
+      "proveedor": "IMPORTADORA RVG SPA"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Zapatero Plastico Blanco 6 Pares",
+      "costo_clp": 18000,
+      "sugerido_clp": 19000,
+      "stock": 1760,
+      "proveedor": "YUTU"
+     },
+     {
+      "palabra": "zapatero",
+      "nombre": "Zapatero 6 Niveles Rigido",
+      "costo_clp": 17500,
+      "sugerido_clp": null,
+      "stock": 545,
+      "proveedor": "MEIBO.CL"
+     }
+    ],
+    "mascotas": [
+     {
+      "palabra": "correa retractil",
+      "nombre": "Correa Retractil Mascotas Con Freno",
+      "costo_clp": 8000,
+      "sugerido_clp": 25990,
+      "stock": 187,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "cepillo mascota",
+      "nombre": "Cepillo Mascota Vapor",
+      "costo_clp": 3900,
+      "sugerido_clp": null,
+      "stock": 348,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "cepillo mascota",
+      "nombre": "Cepillo Mascota Flea Doctor",
+      "costo_clp": 3990,
+      "sugerido_clp": 12990,
+      "stock": 99,
+      "proveedor": "WOWI"
+     },
+     {
+      "palabra": "guante quita pelo",
+      "nombre": "Combo Guante Quita Pelos Negro X3",
+      "costo_clp": 3600,
+      "sugerido_clp": null,
+      "stock": 1500,
+      "proveedor": "VIDA Y HOGAR SPA"
+     },
+     {
+      "palabra": "guante quita pelo",
+      "nombre": "Guante Quita Pelos Famoso En Tiktok X2",
+      "costo_clp": 3000,
+      "sugerido_clp": null,
+      "stock": 965,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "guante quita pelo",
+      "nombre": "Guante Quita Pelos Viral Tiktok",
+      "costo_clp": 1400,
+      "sugerido_clp": null,
+      "stock": 3256,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "guante quita pelo",
+      "nombre": "Guante Quita Pelos Pelusas Mascotas",
+      "costo_clp": 4990,
+      "sugerido_clp": 5990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     }
+    ],
+    "tecno": [
+     {
+      "palabra": "audifonos bluetooth",
+      "nombre": "Audifonos Bluetooth Sonido Profesional",
+      "costo_clp": 7800,
+      "sugerido_clp": 15600,
+      "stock": 500,
+      "proveedor": "TROPI MARKET"
+     },
+     {
+      "palabra": "audifonos bluetooth",
+      "nombre": "Audifonos Bluetooth P47",
+      "costo_clp": 2000,
+      "sugerido_clp": null,
+      "stock": 1400,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "audifonos bluetooth",
+      "nombre": "Audifonos Bluetooth P9",
+      "costo_clp": 5500,
+      "sugerido_clp": null,
+      "stock": 94,
+      "proveedor": "CARAOTICA ONLINESALES"
+     },
+     {
+      "palabra": "audifonos bluetooth",
+      "nombre": "Lentes Audifonos Bluetooth",
+      "costo_clp": 7000,
+      "sugerido_clp": 14000,
+      "stock": 1477,
+      "proveedor": "CHAMOS STORE"
+     },
+     {
+      "palabra": "audifonos bluetooth",
+      "nombre": "Audifonos Bluetooth M28 TWS",
+      "costo_clp": 8000,
+      "sugerido_clp": 23000,
+      "stock": 99,
+      "proveedor": "IMPORTADORA MILLARAY"
+     },
+     {
+      "palabra": "parlante bluetooth",
+      "nombre": "Parlante Bluetooth Solar Radio FM 8W",
+      "costo_clp": 6990,
+      "sugerido_clp": 19990,
+      "stock": 2000,
+      "proveedor": "CHAMOS STORE"
+     },
+     {
+      "palabra": "parlante bluetooth",
+      "nombre": "Parlante Bluetooth A Prueba De Agua",
+      "costo_clp": 3900,
+      "sugerido_clp": 7800,
+      "stock": 493,
+      "proveedor": "TROPI MARKET"
+     },
+     {
+      "palabra": "parlante bluetooth",
+      "nombre": "Hielera LED 7L Con Parlante Bluetooth",
+      "costo_clp": 7500,
+      "sugerido_clp": null,
+      "stock": 416,
+      "proveedor": "VIDA Y HOGAR SPA"
+     },
+     {
+      "palabra": "parlante bluetooth",
+      "nombre": "Parlante Bluetooth Magnetico G200",
+      "costo_clp": 5990,
+      "sugerido_clp": 26990,
+      "stock": 188,
+      "proveedor": "INNOVA HOGAR SPA"
+     },
+     {
+      "palabra": "parlante bluetooth",
+      "nombre": "Parlante Bluetooth Portatil Para Ducha",
+      "costo_clp": 4000,
+      "sugerido_clp": 18000,
+      "stock": 91,
+      "proveedor": "VENTMAR"
+     },
+     {
+      "palabra": "cargador inalambrico",
+      "nombre": "Cargador Inalambrico LED Retractil",
+      "costo_clp": 7300,
+      "sugerido_clp": null,
+      "stock": 150,
+      "proveedor": "IMPORTADORA RVG SPA"
+     },
+     {
+      "palabra": "cargador inalambrico",
+      "nombre": "Soporte Con Cargador Inalambrico",
+      "costo_clp": 5400,
+      "sugerido_clp": 19990,
+      "stock": 106,
+      "proveedor": "IMPORTADORA RVG SPA"
+     },
+     {
+      "palabra": "cargador inalambrico",
+      "nombre": "Cargador Inalambrico Con Soporte",
+      "costo_clp": 5200,
+      "sugerido_clp": 10400,
+      "stock": 498,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "soporte celular",
+      "nombre": "Soporte Celular Magnetico Auto 360",
+      "costo_clp": 2990,
+      "sugerido_clp": null,
+      "stock": 1000,
+      "proveedor": "TECNO ENVIO"
+     },
+     {
+      "palabra": "soporte celular",
+      "nombre": "Soporte Celular Asiento Trasero Auto",
+      "costo_clp": 7500,
+      "sugerido_clp": null,
+      "stock": 162,
+      "proveedor": "COMERCIALIZADORA NUE SPA"
+     },
+     {
+      "palabra": "soporte celular",
+      "nombre": "Spinmount Soporte Celular 360 Auto",
+      "costo_clp": 4200,
+      "sugerido_clp": 19900,
+      "stock": 242,
+      "proveedor": "IMPORTADORA RVG SPA"
+     },
+     {
+      "palabra": "soporte celular",
+      "nombre": "Pack 4 Anillo Soporte Celular Dedo",
+      "costo_clp": 1990,
+      "sugerido_clp": null,
+      "stock": 1000,
+      "proveedor": "TECNO ENVIO"
+     },
+     {
+      "palabra": "power bank",
+      "nombre": "Power Bank Portatil 15.000 mAh Carga Rapida",
+      "costo_clp": 7500,
+      "sugerido_clp": 19990,
+      "stock": 96,
+      "proveedor": "IMPORTADORA ROJAS"
+     },
+     {
+      "palabra": "power bank",
+      "nombre": "Bateria Power Bank 10.000 mAh Solar",
+      "costo_clp": 9990,
+      "sugerido_clp": 13990,
+      "stock": 1002,
+      "proveedor": "PRO OUTDOOR GLOBAL"
+     },
+     {
+      "palabra": "power bank",
+      "nombre": "Power Bank Cargador Portatil",
+      "costo_clp": 7800,
+      "sugerido_clp": 19990,
+      "stock": 179,
+      "proveedor": "ANACAONA"
+     }
+    ],
+    "auto": [
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Aspiradora Automatica Antiacaros Uv",
+      "costo_clp": 7500,
+      "sugerido_clp": 25990,
+      "stock": 154,
+      "proveedor": "INNOVA HOGAR SPA"
+     },
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Aspiradora Auto 12 V Alta Calidad",
+      "costo_clp": 6990,
+      "sugerido_clp": 7990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Aspiradora Auto 12 V Alta Calidad Linterna",
+      "costo_clp": 7990,
+      "sugerido_clp": 9990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Aspiradora Auto Pro Con Bateria",
+      "costo_clp": 13500,
+      "sugerido_clp": 32990,
+      "stock": 991,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Mini Aspiradora Auto Promax",
+      "costo_clp": 2500,
+      "sugerido_clp": null,
+      "stock": 4808,
+      "proveedor": "MEIBO.CL"
+     },
+     {
+      "palabra": "aspiradora auto",
+      "nombre": "Kit Aspiradora Auto Portatil 12 V 120 W",
+      "costo_clp": 10990,
+      "sugerido_clp": 12990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "soporte celular auto",
+      "nombre": "Soporte Celular Auto Urbano",
+      "costo_clp": 2113,
+      "sugerido_clp": 9990,
+      "stock": 99,
+      "proveedor": "SOLO CACHUREOS"
+     },
+     {
+      "palabra": "soporte celular auto",
+      "nombre": "Soporte Celular Automovil Magnetico 360",
+      "costo_clp": 7990,
+      "sugerido_clp": 9990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "camara retroceso",
+      "nombre": "Camara Retroceso Led Vision Nocturna",
+      "costo_clp": 5000,
+      "sugerido_clp": null,
+      "stock": 50,
+      "proveedor": "INTRA HERRAMIENTAS"
+     },
+     {
+      "palabra": "camara retroceso",
+      "nombre": "Espejo Retrovisor Auto Camara Retroceso",
+      "costo_clp": 28990,
+      "sugerido_clp": 34990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "camara retroceso",
+      "nombre": "Espejo Retrovisor Con Camara Retroceso",
+      "costo_clp": 16000,
+      "sugerido_clp": 45000,
+      "stock": 2000,
+      "proveedor": "ANTHONY"
+     }
+    ],
+    "deporte": [
+     {
+      "palabra": "banda elastica",
+      "nombre": "Banda Elastica Resistencia",
+      "costo_clp": 4500,
+      "sugerido_clp": null,
+      "stock": 249,
+      "proveedor": "IMPORTADORA RVG SPA"
+     },
+     {
+      "palabra": "banda elastica",
+      "nombre": "Banda Elastica Tubular Ejercicio",
+      "costo_clp": 4800,
+      "sugerido_clp": 15000,
+      "stock": 80,
+      "proveedor": "CARAOTICA ONLINESALES"
+     },
+     {
+      "palabra": "banda elastica",
+      "nombre": "Pack 2 Rodillera Winner",
+      "costo_clp": 7990,
+      "sugerido_clp": null,
+      "stock": 1000,
+      "proveedor": "GOLDEN PROD"
+     },
+     {
+      "palabra": "mancuerna",
+      "nombre": "2 En 1 Juego De Mancuernas 20 Kg",
+      "costo_clp": 15490,
+      "sugerido_clp": null,
+      "stock": 960,
+      "proveedor": "CASA VITAL SPA"
+     },
+     {
+      "palabra": "rueda abdominal",
+      "nombre": "Rueda Abdominal Con Colchoneta",
+      "costo_clp": 3500,
+      "sugerido_clp": 19990,
+      "stock": 798,
+      "proveedor": "CHAMOS STORE"
+     },
+     {
+      "palabra": "rueda abdominal",
+      "nombre": "Rueda Abdominal Con Rebote Automatico",
+      "costo_clp": 11500,
+      "sugerido_clp": null,
+      "stock": 238,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "rueda abdominal",
+      "nombre": "Rueda Abdominal Digital",
+      "costo_clp": 11500,
+      "sugerido_clp": 27980,
+      "stock": 629,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "rueda abdominal",
+      "nombre": "Entrenador Rueda Abdominal Doble",
+      "costo_clp": 1950,
+      "sugerido_clp": 3900,
+      "stock": 499,
+      "proveedor": "TROPI MARKET"
+     },
+     {
+      "palabra": "cuerda saltar",
+      "nombre": "Cuerda Saltar Crossfit",
+      "costo_clp": 5990,
+      "sugerido_clp": 6990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     },
+     {
+      "palabra": "yoga",
+      "nombre": "Pelota Pilates 65 cm Con Inflador",
+      "costo_clp": 7100,
+      "sugerido_clp": 12990,
+      "stock": 225,
+      "proveedor": "DIAMAC"
+     },
+     {
+      "palabra": "yoga",
+      "nombre": "Aro De Resistencia Pilates",
+      "costo_clp": 6500,
+      "sugerido_clp": null,
+      "stock": 100,
+      "proveedor": "SMART DROP"
+     },
+     {
+      "palabra": "yoga",
+      "nombre": "Ladrillo Yoga X2",
+      "costo_clp": 6000,
+      "sugerido_clp": null,
+      "stock": 200,
+      "proveedor": "SMART DROP"
+     },
+     {
+      "palabra": "yoga",
+      "nombre": "Mat Yoga 8 mm",
+      "costo_clp": 11990,
+      "sugerido_clp": 13990,
+      "stock": 300,
+      "proveedor": "IMPORTCLICK CHILE"
+     }
+    ],
+    "ninos": [
+     {
+      "palabra": "juguete didactico",
+      "nombre": "Juguete Didactico 6 Huevos Montessori",
+      "costo_clp": 5500,
+      "sugerido_clp": 24990,
+      "stock": 116,
+      "proveedor": "ZAGA IMPORTADORA"
+     },
+     {
+      "palabra": "bloques construccion",
+      "nombre": "Bloques Construccion Magneticos 64 Piezas",
+      "costo_clp": 7200,
+      "sugerido_clp": null,
+      "stock": 408,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "rompecabezas",
+      "nombre": "Esfera Laberinto Maze Ball",
+      "costo_clp": 6300,
+      "sugerido_clp": null,
+      "stock": 507,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "rompecabezas",
+      "nombre": "Puzzle Montessori 3D Dinosaurio",
+      "costo_clp": 3000,
+      "sugerido_clp": 5990,
+      "stock": 100,
+      "proveedor": "CITYTECNO"
+     },
+     {
+      "palabra": "pizarra magica",
+      "nombre": "Pizarra Magica LCD Niños 8,5 pulgadas",
+      "costo_clp": 2000,
+      "sugerido_clp": 17990,
+      "stock": 680,
+      "proveedor": "IMPORTADORA OFERFLY"
+     },
+     {
+      "palabra": "pizarra magica",
+      "nombre": "Pizarra Magica LED Transparente",
+      "costo_clp": 3800,
+      "sugerido_clp": null,
+      "stock": 788,
+      "proveedor": "IMPORTADORA TENDENZA"
+     },
+     {
+      "palabra": "pizarra magica",
+      "nombre": "Pizarra Magica 3D Magic Pad",
+      "costo_clp": 3990,
+      "sugerido_clp": 12990,
+      "stock": 904,
+      "proveedor": "DIAMAC"
+     },
+     {
+      "palabra": "pizarra magica",
+      "nombre": "Pizarra Magica Luminosa",
+      "costo_clp": 4000,
+      "sugerido_clp": 19990,
+      "stock": 427,
+      "proveedor": "LAS DALIAS SPA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Juego Cubos Cambia Cara Montessori",
+      "costo_clp": 6900,
+      "sugerido_clp": 19990,
+      "stock": 1095,
+      "proveedor": "CHAMOS STORE"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Cuaderno Montessori Interactivo",
+      "costo_clp": 4700,
+      "sugerido_clp": 25990,
+      "stock": 303,
+      "proveedor": "ZAGA IMPORTADORA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Tablero Geometrico Montessori",
+      "costo_clp": 7200,
+      "sugerido_clp": 24990,
+      "stock": 141,
+      "proveedor": "ZAGA IMPORTADORA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Juguete Madera 7 En 1 Montessori",
+      "costo_clp": 7500,
+      "sugerido_clp": null,
+      "stock": 867,
+      "proveedor": "LAS DALIAS SPA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Cangrejo Caminador Con Pilas",
+      "costo_clp": 9500,
+      "sugerido_clp": 24990,
+      "stock": 217,
+      "proveedor": "ZAGA IMPORTADORA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Juguete Erizo Motricidad Fina",
+      "costo_clp": 7000,
+      "sugerido_clp": 14990,
+      "stock": 112,
+      "proveedor": "ZAGA IMPORTADORA"
+     },
+     {
+      "palabra": "montessori",
+      "nombre": "Tarjetas Sensoriales Montessori Bebes",
+      "costo_clp": 2100,
+      "sugerido_clp": null,
+      "stock": 597,
+      "proveedor": "ZAGA IMPORTADORA"
+     }
+    ]
+   },
+   "resumen": "8 buscadores leyeron unos 400 productos en 3 minutos y 4 verificadores revisaron 44 en ML en 4 minutos. Ninguno pasa limpio: en Dropi casi todo lo barato también es barato en ML (la competencia vende al costo de Dropi). Quedan 4 'casi' para confirmar. Revisados a mano: el soporte con cargador inalámbrico (el genérico se vende a $5.990) y el parlante solar (sin ventas probadas) no pasan. Quedan 2 'casi'."
+  }
+ ]
 }
