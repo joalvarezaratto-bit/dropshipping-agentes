@@ -6,6 +6,8 @@
   "hogar": {
    "nombre": "🏠 Hogar y orden",
    "palabras": [
+    "calefactor",
+    "termico",
     "lampara luna",
     "proyector galaxia",
     "cortina led",
@@ -59,6 +61,9 @@
   "cocina": {
    "nombre": "🍳 Cocina",
    "palabras": [
+    "arrocera",
+    "palomitas",
+    "cafetera",
     "batidora de mano",
     "molinillo electrico",
     "cafetera portatil",
@@ -112,6 +117,10 @@
   "mascotas": {
    "nombre": "🐶 Mascotas (sin comida)",
    "palabras": [
+    "comedero",
+    "rampa",
+    "lanzador",
+    "juguete gato",
     "fuente agua gato",
     "comedero automatico",
     "arenero",
@@ -126,7 +135,8 @@
     "cama ortopedica",
     "bolso transportador",
     "botella agua perro",
-    "collar led perro"
+    "collar led perro",
+    "bebedero"
    ],
    "buscadas": [
     "arnes perro",
@@ -143,7 +153,8 @@
     "rampa perro",
     "cepillo autolimpiante",
     "lanzador pelotas",
-    "juguete interactivo gato"
+    "juguete interactivo gato",
+    "bebedero"
    ],
    "palabras_generales_pausadas": [
     "bebedero fuente",
@@ -164,6 +175,9 @@
   "belleza": {
    "nombre": "💆 Belleza, cuidado y masajes",
    "palabras": [
+    "manicure",
+    "masajeador",
+    "afeitadora",
     "irrigador bucal",
     "limpiador ultrasonico",
     "espatula ultrasonica",
@@ -196,7 +210,8 @@
     "masajeador ojos",
     "masajeador pies",
     "almohada cervical",
-    "afeitadora corporal"
+    "afeitadora corporal",
+    "lampara uv"
    ],
    "palabras_generales_pausadas": [
     "secador pelo",
@@ -217,6 +232,11 @@
   "tecno": {
    "nombre": "📱 Tecnología y celular",
    "palabras": [
+    "estabilizador",
+    "teclado",
+    "barra led",
+    "cerradura",
+    "localizador",
     "camara wifi",
     "timbre inteligente",
     "cerradura digital",
@@ -270,6 +290,10 @@
   "deporte": {
    "nombre": "🏋️ Deporte y aire libre",
    "palabras": [
+    "inflador",
+    "chaleco",
+    "tobillera",
+    "pesas",
     "chaleco peso",
     "tobilleras peso",
     "tabla equilibrio",
@@ -319,6 +343,11 @@
   "ninos": {
    "nombre": "🧸 Bebé y niños",
    "palabras": [
+    "robot",
+    "proyector",
+    "reloj",
+    "piano",
+    "ciencia",
     "camara fotos niños",
     "walkie talkie",
     "microscopio",
@@ -1347,13 +1376,8 @@
    "palabras": 40,
    "productos_vistos": 215,
    "revisados_ml": 22,
-   "pasan": [
-    "Licuadora portátil recargable USB"
-   ],
-   "casi": [
-    "Fuente de agua eléctrica para gato",
-    "Lámpara UV/LED para uñas"
-   ],
+   "pasan": [],
+   "casi": [],
    "revisados": [
     {
      "nombre": "Mini cámara wifi A9",
@@ -1545,7 +1569,12 @@
    ],
    "fuera": "Deporte sin candidatos (todo sobre $15.000); oxímetro (salió en 'medidor laser') descartado por ser aparato médico (registro ISP); proyector galaxia y luz con sensor ya estaban en vistos.",
    "nota_tecnica": "Corrió como tarea programada desde la carpeta de inicio: los agentes dropi-buscador/dropi-verificador-ml no estaban cargados y se usaron agentes generales leyendo sus .md. No existe herramientas/dropi_lector.js; precios leídos de capturas (Dropi los dibuja en canvas). Los buscadores compartieron el grupo de pestañas y se pisaron al inicio.",
-   "resumen": "8 buscadores vieron 215 productos con 40 palabras específicas; 22 pasaron a ML. Pasa la mini licuadora portátil USB (costo $3.000, ML $11.990 con +100); casi la fuente de agua para gato y la lámpara UV de uñas."
+   "resumen": "8 buscadores vieron 215 productos con 40 palabras específicas; 22 pasaron a ML. Pasa la mini licuadora portátil USB (costo $3.000, ML $11.990 con +100); casi la fuente de agua para gato y la lámpara UV de uñas.",
+   "correccion_a_mano": {
+    "fecha": "2026-12-01",
+    "pasan_de_verdad": [],
+    "nota": "La licuadora no pasa: el modelo de Dropi (1 vaso, 380 ml) se vende en ML a $3.899. La fuente para gato de Dropi (Comprafacil $6.290, 2 L transparente) se vende igual en ML a $12.920 (+500): gana $1.341, no pasa. La lámpara de $3.990 es la mini plegable: en ML $1.982 (+1000), no pasa."
+   }
   },
   {
    "fecha": "2026-12-01",
@@ -2767,5 +2796,6 @@
    }
   }
  ],
- "criterio_palabras": "Desde 2026-12-01 (pedido del dueño): buscar productos ESPECÍFICOS que en MercadoLibre se vendan a $15.000–40.000 con pocos vendedores (no genéricos baratos tipo 'organizador', 'rallador': esos en ML se venden al mismo precio que cuestan en Dropi). Prioridad: aparatos y productos de nicho como la selladora (P-195), máquina de coser (P-196) y estirador cervical (P-197)."
+ "criterio_palabras": "Desde 2026-12-01 (pedido del dueño): buscar productos ESPECÍFICOS que en MercadoLibre se vendan a $15.000–40.000 con pocos vendedores (no genéricos baratos tipo 'organizador', 'rallador': esos en ML se venden al mismo precio que cuestan en Dropi). Prioridad: aparatos y productos de nicho como la selladora (P-195), máquina de coser (P-196) y estirador cervical (P-197).",
+ "nota_buscador_literal": "2026-12-01: el buscador de Dropi es literal. Palabras de 1–2 términos como las escriben los proveedores (bebedero, lampara uv). Las que no dieron nada se reintentan simplificadas."
 }

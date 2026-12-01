@@ -18262,17 +18262,22 @@
   {
    "id": "P-198",
    "nombre": "Mini licuadora portátil recargable USB (400 ml)",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": null,
    "carril": "mercadolibre",
-   "resumen": "Nuevo 2026-12-01 (equipo grande Dropi): Dropi Casa Vital SPA $3.000 (precio variable), stock 770. En ML la mini licuadora USB 400 ml con 2 vasos se vende a $11.990 (+100). A $11.990 gana ~$3.557 con factura (29,7%) y ~$3.078 sin factura (25,7%).",
-   "falta": "Confirmar en la ficha de Dropi que el precio $3.000 corresponde al modelo (era 'variable'), capacidad y si trae 1 o 2 vasos.",
+   "resumen": "Descartado 2026-12-01 al revisar la ficha: el de Dropi (Casa Vital, ID 71858, $3.000) es la licuadora clásica de 380 ml con 1 vaso. Ese mismo modelo se vende en ML a $3.899–4.367 con +500 vendidos; el de $11.990 trae 2 vasos y es otro producto.",
+   "falta": "",
    "revisar_en": "",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "equipo_dropi_grande",
      "nota": "Encontrada buscando 'licuadora portatil' en Dropi; verificador ML: PASA a $11.990 con y sin factura."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "Revisión a mano: el verificador comparó con la versión de 2 vasos. El modelo idéntico se vende a ~$3.899 en ML: pierde plata."
     }
    ],
    "precio_estimado_clp": 11990,
@@ -18284,18 +18289,18 @@
    "demanda_constante": "si (todo el año)",
    "nota_alimentos": "Es un electrodoméstico, no alimento ni bebida.",
    "url": "https://www.mercadolibre.cl/mini-licuadora-portatil-usb-recargable-400ml-con-2-vasos-rosa/p/MLC69139316",
-   "evidencia": "Real 2026-12-01: Dropi Casa Vital SPA $3.000 (variable), stock 770, búsqueda https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple. ML con ventas: $11.990 (+100, 2 vasos) https://www.mercadolibre.cl/mini-licuadora-portatil-usb-recargable-400ml-con-2-vasos-rosa/p/MLC69139316; otra a $11.212 (+500). Hay una 'Juice Cup' a $3.899 (+500) que puede presionar el precio.",
+   "evidencia": "Real 2026-12-01: Dropi https://app.dropi.cl/dashboard/product-details/71858/licuadora-portatil-recargable-por-usb ($3.000, 4 colores, stock 770). ML mismo modelo: $3.899 (+500) https://www.mercadolibre.cl/mini-licuadora-portatil-juice-cup-color-azul-cielo/p/MLC24232925 y $3.899 (+100) https://www.mercadolibre.cl/juguera-batidora-licuadora-usb-portatil-380ml-recargable-color-celeste/p/MLC24726697",
    "dropi": {
     "nombre": "Licuadora Portatil Recargable Por Usb",
-    "dropi_id": null,
-    "url": "https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple",
+    "dropi_id": 71858,
+    "url": "https://app.dropi.cl/dashboard/product-details/71858/licuadora-portatil-recargable-por-usb",
     "proveedor": "Casa Vital SPA",
     "bodega": null,
     "stock": 770,
     "precio_proveedor_clp": 3000,
     "precio_sugerido_clp": null,
     "fecha": "2026-12-01",
-    "parecido": "Por confirmar: en ML la de $11.990 trae 2 vasos.",
+    "parecido": "Clásica 380 ml, 1 vaso (no la de 2 vasos de $11.990).",
     "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
    },
    "proveedores": [
@@ -18338,7 +18343,8 @@
     "Genérico con mucha competencia: hay a $3.899 (+500); competir con fotos y ficha, no por precio",
     "El costo de $3.000 es 'variable' en Dropi: puede ser otra variante",
     "Sin promesas de salud ni nutrición en la ficha"
-   ]
+   ],
+   "motivo_descarte": "El mismo modelo se vende en ML a menos de $4.400; con costo $3.000 no deja ganancia."
   }
  ]
 }

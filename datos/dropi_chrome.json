@@ -3473,6 +3473,35 @@
           "resultado": "no"
         }
       ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "Revisión a mano de la ronda 15:40 (PASA y casi)",
+      "palabras": [
+        "licuadora portatil",
+        "bebedero",
+        "lampara uv"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Licuadora portátil USB 380 ml, 1 vaso (Casa Vital, ID 71858)",
+          "dropi_clp": 3000,
+          "ml": "$3.899 (+500) https://www.mercadolibre.cl/mini-licuadora-portatil-juice-cup-color-azul-cielo/p/MLC24232925",
+          "resultado": "no: mismo modelo se vende a ~costo"
+        },
+        {
+          "producto": "Fuente para gato 2 L transparente (Comprafacil, ID 99312)",
+          "dropi_clp": 6290,
+          "ml": "$12.920 (+500) https://www.mercadolibre.cl/fuente-para-gato-bebedero-para-mascotas-color-trasparente/up/MLCU3463661890",
+          "resultado": "no: gana $1.341 (10%)"
+        },
+        {
+          "producto": "Lámpara UV mini plegable (Futuro Style)",
+          "dropi_clp": 3990,
+          "ml": "$1.982 (+1000) https://www.mercadolibre.cl/secadora-uv-manicure-mini-sun-6-led-usb-plegable-color-rosa/p/MLC28099879",
+          "resultado": "no: ML más barato que Dropi"
+        }
+      ]
     }
   ]
 }
