@@ -17319,7 +17319,7 @@
    "creado": "2026-12-01",
    "evidencia": "Real 2026-12-01: Dropi $3.900 (stock 1000, Santiago) y ML $13.990-15.990 con +50/+100 vendidos (https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto).",
    "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
-   "estado": "juez",
+   "estado": "HOLD",
    "demanda_constante": "si (todo el año; sube en vacaciones)",
    "dropi": {
     "nombre": "Mesa Magica Para Pequenos Viajeros",
@@ -17376,6 +17376,11 @@
      "fecha": "2026-12-01",
      "etapa": "finanzas",
      "nota": "Fijador: $14.990 suelto (23% / $3.449 sin factura); pack con bolsa $17.990 solo si bolsa ≤$1.500. Pasa a juez (turno 23 UTC): costo producto real, envío y factura estimados, Tendenza dudoso, falta muestra."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "juez",
+     "nota": "Curador 3/10 ('peor': Tendenza negra y lisa vs las de colores con porta celular que venden en ML). Mentores: Cannobbio 5, Gerli 4, St-Germain 4, Mr. Click 3 (3 la prueban solo con la versión de colores). Juez HOLD 52/100: falta versión de colores ≤.196, segundo proveedor (R2) y muestra. Si al 2026-12-08 no aparece, KILL y reemplazo. Corrido a pedido del dueño desde el Mac."
     }
    ],
    "analisis": {
@@ -17504,7 +17509,166 @@
     "margen_pack_pct": 20.7,
     "dato": "real (mercado ML 2026-12-01) + estimado (envío, bolsa $1.500 sin cotizar)",
     "nota": "Pack de 2 bandejas descartado (>$19.990 sube envío, margen <20%). No bajar de $14.990 sin factura."
-   }
+   },
+   "diseno": {
+    "agente": "curador-de-diseno",
+    "fecha": "2026-12-01",
+    "id": "P-189",
+    "vista": true,
+    "fotos_vistas": [
+     "datos/fotos/P-189/dropi_1.jpg",
+     "datos/fotos/P-189/dropi_2.jpg",
+     "datos/fotos/P-189/ml_1.jpg",
+     "datos/ml_chrome.json (P-189, lectura 2026-12-01)"
+    ],
+    "calidad_percibida": {
+     "puntaje": 4,
+     "por_que": "En dropi_1 la bandeja de Tendenza ($3.900) es tela negra lisa y blanda, con bordes caídos y correas delgadas; no se ve rígida ni con terminaciones cuidadas, y la foto es chica, así que no se pueden juzgar las costuras."
+    },
+    "estetica_chile": {
+     "puntaje": 3,
+     "por_que": "En ml_1 todo lo que vende en Chile es de colores (azul, rosado, celeste) con dibujos infantiles, superficie transparente y porta celular; una bandeja negra sin dibujos no calza con lo que compran los papás para niños de 2 a 8 años."
+    },
+    "atractivo_en_video": {
+     "puntaje": 4,
+     "por_que": "El uso se entiende rápido en un video, pero el negro liso no llama la atención al lado de las bandejas de colores."
+    },
+    "fotos_del_proveedor": {
+     "puntaje": 2,
+     "por_que": "dropi_1 es una sola foto pequeña, de baja resolución; no muestra el producto puesto. Legal y la regla F3 prohíben usarla."
+    },
+    "nota_general": 3,
+    "vs_competencia": "peor",
+    "parecido_a_lo_buscado": "Distinto en lo que importa. La versión de Tendenza ($3.900) es negra y lisa, sin estampado, sin cubierta transparente y sin porta celular/tablet que tienen las de ML (incluido el líder Wawalandia). La que se parece es la de Importclick (dropi_2, azul/celeste con dibujos), pero cuesta $11.990, sobre el techo de $6.196.",
+    "como_presentarlo": [
+     "Con Tendenza solo se puede vender como 'sobria, para niños más grandes', con un pack con algo de color; aun así queda por debajo de lo que vende.",
+     "Pedir a Tendenza u otro proveedor de Dropi la versión de colores con dibujos y porta celular a menos de $6.196.",
+     "Portada propia en fondo blanco con la bandeja llena de juguetes, y una foto puesta en una silla real mostrando que no tapa el arnés."
+    ],
+    "alertas": [
+     "Se ve muy blanda y con bordes caídos: justo la queja del líder en ML.",
+     "No trae porta celular ni superficie transparente: el cliente puede sentir que recibió una versión más pobre.",
+     "Sin medidas: medir en la muestra.",
+     "Fotos de Dropi no se pueden usar (F3 y Legal)."
+    ],
+    "resumen": "La bandeja de Tendenza a $3.900 es negra y lisa; en ML Chile se venden las de colores con dibujos y porta celular, así que nuestra versión se ve peor. Buscar la versión de colores a menos de $6.196, o descartar si no aparece; la de Importclick se parece pero cuesta $11.990."
+   },
+   "mentores": [
+    {
+     "mentor": "st-germain",
+     "producto": "P-189",
+     "veredicto": "lo probaría con cambios",
+     "nota_0_10": 4,
+     "por_que": [
+      "Ya se vende: líder Wawalandia +500 vendidos a $13.990 con 86 opiniones; 4 del top 10 con +50 (ML 2026-12-01).",
+      "Falla en 'nuevo' y 'wow': 81 resultados con precios parejos; lo que se vende es la versión de colores; la de Tendenza (negra, lisa, Curador 3) no tiene prueba de venta.",
+      "Equilibrio en ML (estimado): ≈$4.649 por venta antes de publicidad; tras Ads 6% y devoluciones 2% quedan ≈$3.449 (23%), bajo el 30-40% que exige.",
+      "Regla 3X: 3,8X sobre el costo (pasa) pero 2,8X sobre costo puesto $5.400 (no pasa)."
+     ],
+     "revisaría_antes": [
+      "Versión de colores en Dropi a ≤$6.196 con muestra en mano.",
+      "Envío ML real según peso y factura de Dropi.",
+      "Tasa propia de visitas a compra en ML para cortes de Product Ads."
+     ],
+     "cambios": [
+      "Probar solo la versión de colores; no lanzar la negra lisa contra un líder de +500.",
+      "Antes de Product Ads, escribir cortes: $4.649 sin venta → bajar puja; $13.900-23.200 sin ventas → pausar.",
+      "Fotos y video propios en silla real; 3 portadas para probar."
+     ],
+     "fuera_de_area": "No habla de ML; su lógica solo aplica a Product Ads o a Meta/TikTok (ROAS de equilibrio ≈3,45).",
+     "frase": "Antes de gastar un peso, escribe tu CPA de equilibrio, unos $4.650, y cuándo vas a cortar; y prueba la bandeja que la gente ya compra, no una versión más pobre.",
+     "fecha": "2026-12-01"
+    },
+    {
+     "mentor": "mr-click",
+     "producto": "P-189",
+     "veredicto": "no lo probaría",
+     "nota_0_10": 3,
+     "por_que": [
+      "Canal tomado: el top 10 llega hoy o mañana con stock en Chile y el líder Wawalandia es MercadoLíder con +500 vendidos a $13.990 (ML 2026-12-01); desde Dropi no se cumple ese plazo.",
+      "Quejas del líder 'poco firme' y 'no es el de la foto'; la versión Tendenza es negra, lisa y blanda (Curador): alto riesgo de reclamos con menos de 41 ventas.",
+      "Sin espacio de servicio ni precio: $14.603-16.980 y ofertas a $6.990; margen estimado $3.449 (23%) no alcanza para Flex, Ads y cambios.",
+      "Postventa sin definir: Tendenza dudoso, sin reembolso por escrito, garantía legal de 6 meses sin responsable."
+     ],
+     "revisaría_antes": [
+      "Versión de colores con porta celular a ≤$6.196.",
+      "Muestra física con checklist, medidas y peso para envío real.",
+      "Por escrito: garantía, cambios y factura de Dropi."
+     ],
+     "cambios": [
+      "Solo con la versión de colores y lote chico (~10 u.) despachado con Flex desde Santiago; no por dropshipping.",
+      "Fotos propias en silla real, medidas y materiales en la ficha.",
+      "Una publicación por color, $14.990 sin bajar; si no aparece la versión de colores, descartar y reemplazar."
+     ],
+     "fuera_de_area": "Morgheinstern trabaja con stock propio y no enseña dropshipping; lo de Flex es deducción.",
+     "frase": "Vender esta bandeja es lo fácil; lo difícil es que llegue mañana y que el cliente no reclame porque era más blanda que la foto.",
+     "fecha": "2026-12-01"
+    },
+    {
+     "mentor": "cannobbio",
+     "producto": "P-189",
+     "veredicto": "lo probaría con cambios",
+     "nota_0_10": 5,
+     "por_que": [
+      "Buena distancia costo-valor: $3.900 vs $14.990; puesto ~$5.400 (estimado) ≈2,8X, sobre su piso de 2-2,5X. Demanda probada: Wawalandia +500 vendidos, 86 opiniones (~1.075 ventas estimadas por opiniones ÷ 0,08).",
+      "Cumple filtros: cabe en caja de zapatos, blando, no eléctrico, sin tallas, stock en Santiago; ticket $14.990 sobre su mínimo de $10.000.",
+      "Casi commodity: 81 resultados, precios parejos, top 10 llega mañana; la versión Tendenza es peor (Curador 3/10).",
+      "Margen 23% sin factura (estimado): pasa el 20% pero no el 25-30% que quiere; poco espacio para Ads."
+     ],
+     "revisaría_antes": [
+      "Versión de colores con porta celular a <$6.196; si $3.900 incluye IVA y factura.",
+      "Muestra en mano: firmeza, medidas, peso, olor, arnés.",
+      "Envío real de ML según peso (hoy estimado $1.500)."
+     ],
+     "cambios": [
+      "No salir con la negra lisa: conseguir la de colores bajo el techo o descartar/reemplazar.",
+      "Nada de dropshipping puro en Meli: comprar 3 unidades, probarlas, fotografiarlas y publicar con stock en mano.",
+      "Competir por calidad percibida: portada propia, infografía de medidas, clip de ~1 min en silla real; mantener $14.990."
+     ],
+     "fuera_de_area": "Bebé/viajes no es su categoría; seguridad infantil es tema de Legal.",
+     "frase": "Si vas a entrar a Meli con la versión más fea de la góndola, tráete primero la bonita, pruébala en la mano y ahí toma acción.",
+     "fecha": "2026-12-01"
+    },
+    {
+     "mentor": "gerli",
+     "producto": "P-189",
+     "veredicto": "lo probaría con cambios",
+     "nota_0_10": 4,
+     "por_que": [
+      "Problema claro y demanda real en ML (Wawalandia +500 vendidos a $13.990); bodega en Santiago, llega en 1-3 días.",
+      "Lo de Tendenza a $3.900 no es lo que compran en Chile: negra, lisa y blanda (Curador 3/10, 'peor'); la queja del líder ya es 'poco firme'.",
+      "No se puede hacer marca hoy: genérica, 81 publicaciones casi iguales, precios $14.603-16.980; margen fino $3.449 sin factura (23%).",
+      "No es del nicho elegido (mascotas): aceptable solo como prueba suelta en ML."
+     ],
+     "revisaría_antes": [
+      "Muestra física de Tendenza con el checklist completo.",
+      "Versión de colores con porta celular en Dropi a menos de $6.196.",
+      "Tarifa real de envío ML según peso y si Tendenza da factura."
+     ],
+     "cambios": [
+      "No publicar la negra lisa compitiendo de igual a igual: conseguir la de colores o venderla con otro ángulo y fotos propias en silla real.",
+      "Validar con 15-20 ventas reales antes de hablar de stock.",
+      "Probarla ya para el verano (stock local hasta ~20-dic) y cortarla si no vende."
+     ],
+     "fuera_de_area": "ML Chile y Dropi no son su especialidad (lo suyo es tienda propia + Meta).",
+     "frase": "Demanda hay, pero si le mandás una bandeja negra y blanda cuando esperaba la de colores, terminás reembolsando. Primero la muestra en la mano, después publicás.",
+     "fecha": "2026-12-01"
+    }
+   ],
+   "juez": {
+    "agente": "juez-go-no-go",
+    "fecha": "2026-12-01",
+    "puntaje": 52,
+    "veredicto": "HOLD",
+    "canal": "mercadolibre",
+    "proveedor": "local (Dropi, Importadora Tendenza, Santiago)",
+    "razones": "Demanda probada (ML 2026-12-01, https://articulo.mercadolibre.cl/MLC-638695326: Wawalandia $13.990, +500 vendidos, 86 opiniones; 4 del top 10 con +50) → P4 ok. Números pasan la fórmula del manual ML con costo real Dropi $3.900: a $14.990 gana $3.949 sin factura (26%) / $4.572 con factura; con envío estimado $1.500, $3.449 (23%). Pasa P1, P2, P3, P7 (nombre genérico), P10. No es TEST por: (1) Diseño: Curador nota 3, 'peor' (Tendenza negra, lisa, blanda, sin porta celular; en ML se vende la de colores) y P8 (commodity con versión más pobre); (2) R2: sin segundo proveedor válido (Importclick $11.990 estimado y sobre techo; China sin precio; Tendenza dudoso); (3) P6: queja 1★ del líder 'poco firme / no es como la foto'. No es KILL porque se arregla cambiando de versión/proveedor. Mentores: Cannobbio 5, Gerli 4, St-Germain 4, Mr. Click 3. Legal en_riesgo (rotular edad y advertencias).",
+    "demanda_constante": "parcial",
+    "falta": "1) Versión de colores con porta celular y superficie transparente, proveedor local, costo real ≤ $6.196 (link y fecha). 2) Segundo proveedor con precio real (R2). 3) Muestra con checklist de materiales, medidas y peso. 4) Si Tendenza/Dropi da factura y si $3.900 incluye IVA. 5) Precio en Falabella/Paris/Líder (P6). 6) Fotos propias (F3) y rotulado (Legal).",
+    "revisar_en": "2026-12-03; si al 2026-12-08 no aparece versión bajo $6.196 → KILL y reemplazo (ventana de verano, stock local hasta ~20-dic).",
+    "plan_salida_dropshipping": "Solo si pasa a TEST: sin dropshipping puro en ML (R5); muestra y luego 3-5 unidades de la versión de colores con fotos propias y Flex desde Santiago; lote 10-20 u. con proveedor directo o Full tras 15-20 ventas o 1-2 semanas sin reclamos; cortes de Product Ads escritos antes (CPA equilibrio ≈$4.650, pausar tras ~$14.000 sin ventas)."
+   },
+   "revisar_en": "2026-12-03"
   },
   {
    "id": "P-190",
