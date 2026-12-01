@@ -1467,6 +1467,78 @@
       "omitidos": [
         "Monitor de latidos fetal: aparato médico, no lo consideramos"
       ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "más productos que pasen (ronda 3): más vendidos de ML (bebés, instrumentos, consolas, otros) + búsquedas en Dropi",
+      "palabras": [
+        "lapiz 3d",
+        "soporte tv",
+        "trompo",
+        "squishy",
+        "control ps4",
+        "masajeador",
+        "almohada cervical",
+        "humidificador",
+        "lampara escritorio"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Estirador cervical de espuma (Zaga Importadora, id 22608)",
+          "dropi_clp": 3800,
+          "ml": "$14.990 (+100) y $18.990 (+100); iguales a $5.900–6.500",
+          "resultado": "PASA → P-197 (31% con factura, 27% sin factura a $14.990)"
+        },
+        {
+          "producto": "Soporte TV inclinable 23–65 (Vida y Hogar / Importadora Ping)",
+          "dropi_clp": 5000,
+          "ml": "mismo modelo $8.500–13.014; otras marcas $15.840–16.577 (+100)",
+          "resultado": "casi: el mismo modelo se vende bajo $14.600, donde deja de pasar"
+        },
+        {
+          "producto": "Lápiz 3D con filamentos (Diamac / Tecno Envío)",
+          "dropi_clp": 9990,
+          "ml": "$15.990 con +5mil",
+          "resultado": "no: techo ~$6.237; el de $3.800 (Liquidambar) tiene stock 3"
+        },
+        {
+          "producto": "Squishy sets (Wowi pack 5 / Busnec pack 3)",
+          "dropi_clp": 8000,
+          "ml": "sets de 8–9 a $18.600–18.981; sets chicos $4.000–8.990",
+          "resultado": "no: no calza cantidad/precio"
+        },
+        {
+          "producto": "Trompos Gyro",
+          "dropi_clp": null,
+          "ml": "$15.789 (+100)",
+          "resultado": "no hay en Dropi"
+        },
+        {
+          "producto": "Control inalámbrico compatible PS4",
+          "dropi_clp": null,
+          "ml": "$14.280 (+5mil)",
+          "resultado": "no hay en Dropi (solo cargador doble $8.990)"
+        },
+        {
+          "producto": "Humidificador difusor jarrón (Tendenza)",
+          "dropi_clp": 3900,
+          "ml": "$6.990–9.990, casi sin ventas",
+          "resultado": "no: bajo $9.990 no pasa"
+        },
+        {
+          "producto": "Humidificador nube de lluvia (Tendenza)",
+          "dropi_clp": 11700,
+          "ml": "$8.192–19.790",
+          "resultado": "no: necesitaría vender sobre $33.000"
+        },
+        {
+          "producto": "Almohada cervical viscoelástica (varios)",
+          "dropi_clp": 5890,
+          "ml": "$10.990 (+10mil)",
+          "resultado": "no: a $10.990 el costo máximo es ~$2.960"
+        }
+      ],
+      "omitidos": "masajeadores EMS y lápiz de acupuntura (aparatos de salud); pañales y toallitas (marcas)"
     }
   ]
 }
