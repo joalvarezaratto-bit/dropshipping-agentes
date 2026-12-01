@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T23:04:51Z",
+ "actualizado": "2026-12-01T15:00:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -16250,7 +16250,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "espera_costo",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16272,6 +16272,11 @@
      "fecha": "2026-11-30",
      "etapa": "ficha",
      "nota": "Redactor: proveedores. Ficha más limpia (Legal pasa/pasa); buscar costo ≤ ~$10.000 puesto"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Sin costo real: espera_costo. Techo $3996"
     }
    ],
    "legal": {
@@ -16315,6 +16320,13 @@
     "siguiente_estado": "proveedores",
     "motivo": "Ficha más limpia (Legal pasa/pasa); buscar costo ≤ ~$10.000 puesto",
     "fecha": "2026-11-30"
+   },
+   "techo_costo_clp": 3996,
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-12-01",
+    "nota": "Sin costo real publicado (solo categorías y precios al público). El Comprador (/comprador) lo busca en Dropi/mayoristas."
    }
   },
   {
@@ -16329,7 +16341,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "espera_costo",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16346,6 +16358,11 @@
      "fecha": "2026-11-30",
      "etapa": "analistas+redactor",
      "nota": "Pasa a proveedores: Objetivo $15.990 bajo retail ($21.990-24.990); recompra posible; pintura no tóxica e imágenes de dominio público"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Sin costo real: espera_costo. Techo $8996"
     }
    ],
    "legal": {
@@ -16385,6 +16402,13 @@
     "siguiente_estado": "proveedores",
     "motivo": "Objetivo $15.990 bajo retail ($21.990-24.990); recompra posible; pintura no tóxica e imágenes de dominio público",
     "fecha": "2026-11-30"
+   },
+   "techo_costo_clp": 8996,
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-12-01",
+    "nota": "Sin costo real publicado (solo categorías y precios al público). El Comprador (/comprador) lo busca en Dropi/mayoristas."
    }
   },
   {
@@ -16399,7 +16423,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: kits de varias marcas en Lider (géiser $29.990) y ML; precio genérico estimado.",
    "url": "https://www.mercadolibre.cl/shorts/clips/cZS3S2/kit-ciencia-14-1-experimentos-stem-laboratorio-ninos",
-   "estado": "proveedores",
+   "estado": "espera_costo",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16421,6 +16445,11 @@
      "fecha": "2026-11-30",
      "etapa": "ficha",
      "nota": "Redactor: proveedores. Solo con stock en Chile (Dropi/mayorista) antes del 17-dic; si no, se descarta"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Sin costo real: espera_costo. Techo $7174"
     }
    ],
    "legal": {
@@ -16464,6 +16493,13 @@
     "siguiente_estado": "proveedores",
     "motivo": "Solo con stock en Chile (Dropi/mayorista) antes del 17-dic; si no, se descarta",
     "fecha": "2026-11-30"
+   },
+   "techo_costo_clp": 7174,
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-12-01",
+    "nota": "Sin costo real publicado (solo categorías y precios al público). El Comprador (/comprador) lo busca en Dropi/mayoristas."
    }
   },
   {
@@ -16502,6 +16538,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Grado alimenticio / sin marcas"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "demanda_constante": "no",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 4,
+     "carril": "mercadolibre",
+     "dato": "estimado",
+     "resumen": "Sin ventas en top 10 ML ($28.349-39.990); frágil."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "554 resultados, mediana $29.990, sin ventas visibles."
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado",
+     "resumen": "Fugas en la llave y quiebre en despacho."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "Vidrio grueso, llave de acero, certificado alimentario."
+    }
    }
   },
   {
@@ -16592,7 +16656,7 @@
    "nicho": "Vuelta a clases y oficina",
    "publico": "Universitarios, profesionales, padres",
    "precio_estimado_clp": 24990,
-   "carril": "ambos",
+   "carril": "mercadolibre",
    "fuente": "temporada_chile",
    "evidencia": "Real: Rocketbook original $50.990 en Lider; genérico estimado.",
    "url": "https://www.lider.cl/ip/articulos-escolares/cuaderno-rocketbook-new-core-reutilizable-en-espiral-a4-gris/00081005688468",
@@ -16608,6 +16672,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "carril",
+     "nota": "Carril cambia de ambos a mercadolibre por el Espía"
     }
    ],
    "legal": {
@@ -16620,6 +16689,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Patente Rocketbook (Canadá); no usar marca ni app"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "demanda_constante": "parcial",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 5,
+     "carril": "mercadolibre",
+     "dato": "estimado",
+     "resumen": "Rocketbook original conocido; versión sin marca sin ventas probadas."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "+50 vendidos máx; mínimo $6.980, mediana $39.320."
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado",
+     "resumen": "Tinta no borra del todo; expectativa; riesgo de marca."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "Papel sintético, lápiz y paño probados; sin logo Rocketbook."
+    }
    }
   },
   {
@@ -16634,7 +16731,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: set tipo Waboba $19.990 en Easy.",
    "url": "https://www.falabella.com/falabella-cl/shop/beach-tenis",
-   "estado": "proveedores",
+   "estado": "espera_costo",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16656,6 +16753,11 @@
      "fecha": "2026-11-30",
      "etapa": "ficha",
      "nota": "Redactor: proveedores. Bajar objetivo a ≤ $19.990; pelota simple sin copiar Waboba"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Sin costo real: espera_costo. Techo $5217"
     }
    ],
    "legal": {
@@ -16699,6 +16801,13 @@
     "siguiente_estado": "proveedores",
     "motivo": "Bajar objetivo a ≤ $19.990; pelota simple sin copiar Waboba",
     "fecha": "2026-11-30"
+   },
+   "techo_costo_clp": 5217,
+   "cotizacion": {
+    "estado": "falta_cotizar",
+    "dato": "estimado",
+    "fecha": "2026-12-01",
+    "nota": "Sin costo real publicado (solo categorías y precios al público). El Comprador (/comprador) lo busca en Dropi/mayoristas."
    }
   },
   {
@@ -16709,7 +16818,7 @@
    "nicho": "Verano y patio",
    "publico": "Familias con patio",
    "precio_estimado_clp": 25990,
-   "carril": "anuncios",
+   "carril": "ambos",
    "fuente": "temporada_chile",
    "evidencia": "Real: existe en Easy y Paris; precio no leído. Voluminoso.",
    "url": "https://www.easy.cl/deslizador-tobogan-de-agua-con-borde-342mx213m-bestway-mkk8tzprn3/p",
@@ -16725,6 +16834,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "carril",
+     "nota": "Carril cambia de anuncios a ambos por el Espía"
     }
    ],
    "legal": {
@@ -16737,6 +16851,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Advertencias en español; sin marca Bestway"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 2,
+     "demanda_constante": "no",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 8,
+     "carril": "ambos",
+     "dato": "estimado",
+     "resumen": "Muy visual pero Bestway oficial $13.990 y alfombras desde $9.990 en Falabella."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "+50 máx; mínimo $13.990; voluminoso."
+    },
+    "resenas": {
+     "riesgo_devolucion": 3,
+     "dato": "estimado",
+     "resumen": "Aspersores fallan y se rasga por costura."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "PVC grueso sin ftalatos, soldadura de alta frecuencia."
+    }
    }
   },
   {
@@ -16775,6 +16917,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Grado alimenticio / sin marcas"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 3,
+     "demanda_constante": "no",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 7,
+     "carril": "anuncios",
+     "dato": "estimado",
+     "resumen": "Efecto wow, poca oferta local, viral fuera de Chile."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "+100 máx; mínimo $2.500, mediana $29.414; 754 resultados."
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "estimado",
+     "resumen": "Fuga por costura y demora 20-40 min."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "PP/PE grado alimentario sin BPA; prueba de fuga."
+    }
    }
   },
   {
@@ -16801,6 +16971,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtro-precio-ml",
+     "nota": "Estimado $15.990 supera 1,3x el precio con ventas $10.990 de ML; carril ya es anuncios: se deja con la nota"
     }
    ],
    "legal": {
@@ -16851,6 +17026,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Informe UPF real; sin promesas de salud"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 4,
+     "demanda_constante": "no",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 3,
+     "carril": "mercadolibre",
+     "dato": "estimado",
+     "resumen": "Local a $8.990 llega mañana; sin ventas visibles."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "9/10 internacionales, sin ventas visibles, mediana $13.943."
+    },
+    "resenas": {
+     "riesgo_devolucion": 5,
+     "dato": "estimado",
+     "resumen": "Clip débil, viento."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "UPF 50+ solo con informe de laboratorio."
+    }
    }
   },
   {
@@ -16865,7 +17068,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: genérico muy común, posible guerra de precios.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16877,6 +17080,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtro-precio-ml",
+     "nota": "Descartado: guerra de precios en ML: se vende a $6.687 y estimábamos $15.990 (https://listado.mercadolibre.cl/ lectura 2026-11-30 en ml_chrome.json)"
     }
    ],
    "legal": {
@@ -16927,6 +17135,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Certificado no toxicidad EN71-3/ASTM D-4236"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "demanda_constante": "parcial",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 4,
+     "puntaje_video": 5,
+     "carril": "mercadolibre",
+     "dato": "estimado",
+     "resumen": "Kits que venden cuestan $9.990-12.891, bajo nuestro $19.990."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "+50 máx; mínimo $9.900, mediana $28.120."
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado",
+     "resumen": "Sin reseñas del maletín; riesgo es el precio."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "Etiqueta no tóxico (EN 71-3), contar las 72 piezas."
+    }
    }
   },
   {
@@ -16937,7 +17173,7 @@
    "nicho": "Juegos de mesa adultos",
    "publico": "Adultos 20-40",
    "precio_estimado_clp": 15990,
-   "carril": "ambos",
+   "carril": "mercadolibre",
    "fuente": "temporada_chile",
    "evidencia": "Estimado: competencia fuerte, riesgo de precio bajo.",
    "url": "",
@@ -16953,6 +17189,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "carril",
+     "nota": "Carril cambia de ambos a mercadolibre por el Espía"
     }
    ],
    "legal": {
@@ -16965,6 +17206,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Contenido sin sexo explícito y original"
+   },
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "demanda_constante": "parcial",
+     "dato": "estimado"
+    },
+    "anuncios": {
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril": "mercadolibre",
+     "dato": "estimado",
+     "resumen": "Demanda probada solo en la marca Cultura Chupística ($19.992 +500); versión sin marca desde $3.786."
+    },
+    "marketplaces": {
+     "dato": "real",
+     "fecha": "2026-11-30",
+     "resumen": "+500 máx (marca); mínimo $3.786."
+    },
+    "resenas": {
+     "riesgo_devolucion": 6,
+     "dato": "estimado",
+     "resumen": "Sin reseñas; riesgo de copia de marca."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "Cartulina 300 g, textos revisados, sin marca copiada."
+    }
    }
   },
   {
@@ -16980,7 +17249,7 @@
    "creado": "2026-12-01",
    "evidencia": "Real 2026-12-01: Dropi $3.900 (stock 1000, Santiago) y ML $13.990-15.990 con +50/+100 vendidos (https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto).",
    "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
-   "estado": "proveedores",
+   "estado": "finanzas",
    "demanda_constante": "si (todo el año; sube en vacaciones)",
    "dropi": {
     "nombre": "Mesa Magica Para Pequenos Viajeros",
@@ -17017,8 +17286,283 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Encontrado por exploración del catálogo Dropi (sesión del dueño) + lectura de ML. Pasa la fórmula: gana ~$4572 con factura (31%) / ~$3949 sin factura. Entra al foco reemplazando a P-136 descartado."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Costo real Dropi $3.900 ≤ techo $6.196 → finanzas. Verificador: Tendenza dudoso (falta muestra)."
+    }
+   ],
+   "analisis": {
+    "demanda": {
+     "puntaje": 5,
+     "demanda_constante": "parcial",
+     "dato": "estimado",
+     "resumen": "Sin Google Trends Chile; sube en verano y feriados. Stock local hasta ~20-dic."
+    },
+    "anuncios": {
+     "puntaje_competencia": 5,
+     "puntaje_video": 7,
+     "carril": "ambos",
+     "dato": "estimado",
+     "resumen": "Video fácil de entender. Sin acceso a Ad Library."
+    },
+    "marketplaces": {
+     "puntaje": 6,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "resumen": "ML 2026-12-01: precios $14.603-16.980, mediana $15.490, 10/10 llegan mañana, líder Wawalandia $13.990 +500 vendidos. Falabella genérica $15.990/$17.990 (precio de buscador)."
+    },
+    "resenas": {
+     "riesgo_devolucion": 4,
+     "dato": "real",
+     "resumen": "Quejas del líder: blanda/poco firme, no es como la foto; evitable con muestra y fotos reales; colores en publicaciones separadas."
+    },
+    "materiales": {
+     "dato": "estimado",
+     "resumen": "Debe ser liviana y blanda (seguridad: proyectil en frenazo), sin olor, costuras firmes; pedir informe EN 71-3. Aviso: no reemplaza la silla ni el cinturón.",
+     "checklist_muestra": [
+      "Huele: sin olor químico",
+      "Borde blando, sin esquinas duras",
+      "Tira costuras, correas y velcro",
+      "Prueba en silla real: calza y no tapa arnés",
+      "Bolsillos sin piezas pequeñas",
+      "Frota con paño mojado: no destiñe",
+      "Mide y pesa"
+     ]
+    }
+   },
+   "techo_costo_clp": 6196,
+   "proveedores": [
+    {
+     "nombre": "Importadora Tendenza (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
+     "precio": 3900,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "dudoso",
+     "motivo": "Dropi lo marca verificado, stock 1000 en Santiago; sin capacidad ni reembolso por escrito; falta muestra"
+    },
+    {
+     "nombre": "Importclick Chile (Dropi)",
+     "tipo": "dropi",
+     "url": null,
+     "precio": 11990,
+     "dato": "estimado",
+     "fecha": "2026-12-01",
+     "veredicto": "dudoso",
+     "motivo": "3 veces el precio de Tendenza; sin link"
+    },
+    {
+     "nombre": "China (AliExpress)",
+     "tipo": "china",
+     "url": null,
+     "precio": null,
+     "dato": "estimado",
+     "veredicto": "sin precio",
+     "motivo": "sin ficha con precio; llega tarde para el verano"
+    }
+   ],
+   "cotizacion": {
+    "estado": "costo_real",
+    "dato": "real",
+    "fecha": "2026-12-01",
+    "mejor_costo_real_clp": 3900,
+    "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
+    "nota": "Dropi $3.900 real (sin envío). Envío ML estimado $1.500 → puesto $5.400 (estimado) bajo el techo $6.196. Ganancia estimada ~$3.745 (24%), ~$4.368 con factura. Falta confirmar peso, tarifa de envío ML y si Dropi da factura.",
+    "costo_puesto_clp": 5400
+   }
+  },
+  {
+   "id": "P-190",
+   "nombre": "Tabla push-up plegable multifuncional con agarres de colores",
+   "descripcion": "Tabla plegable con posiciones de agarre marcadas por color; se guarda plana.",
+   "problema": "Hacer ejercicio variado en casa sin máquinas",
+   "nicho": "fitness en casa",
+   "publico": "Adultos 20-45 que entrenan en casa",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "marketplaces_globales",
+   "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores",
+   "url": "https://www.mercadolibre.cl/shorts/clips/ulgoWU/tabla-plegable-flexiones-push-up-board-multifuncional",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "proveedores": [],
+   "cotizacion": {},
+   "costo_puesto": {},
+   "margen": {},
+   "precio": {},
+   "mentores": [],
+   "juez": {},
+   "abogado": {},
+   "muestra": {},
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Entra al tablero"
     }
    ]
+  },
+  {
+   "id": "P-191",
+   "nombre": "Organizador de tapas y sartenes de acero de 4 niveles",
+   "descripcion": "Rack de acero con divisores para tapas, sartenes y tablas.",
+   "problema": "Cocinas chicas con tapas apiladas",
+   "nicho": "orden de cocina",
+   "publico": "Hogares con cocina chica",
+   "precio_estimado_clp": 24990,
+   "carril": "mercadolibre",
+   "fuente": "marketplaces_globales",
+   "evidencia": "Estimado: modelos de acero $27.990-30.990 en Paris/Falabella (búsqueda 2026-12-01); plásticos <$15.000 no sirven; pesado/voluminoso",
+   "url": "https://www.paris.cl/estante-secar-tapas-organizador-ollas-sartenes-cocina-rondon-MKZ0D122O0.html",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "proveedores": [],
+   "cotizacion": {},
+   "costo_puesto": {},
+   "margen": {},
+   "precio": {},
+   "mentores": [],
+   "juez": {},
+   "abogado": {},
+   "muestra": {},
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Entra al tablero"
+    }
+   ]
+  },
+  {
+   "id": "P-192",
+   "nombre": "Termómetro de cocina de lectura instantánea con sonda plegable",
+   "descripcion": "Termómetro digital a pila con sonda plegable e imán.",
+   "problema": "No saber si la carne está cocida",
+   "nicho": "cocina y parrilla",
+   "publico": "Quienes hacen asados",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "marketplaces_globales",
+   "evidencia": "Falabella $10.990 (búsqueda 2026-12-01)",
+   "url": "https://www.falabella.com/falabella-cl/product/112886692/Termometro-Carne-Sonda/112886693",
+   "estado": "descartado",
+   "creado": "2026-12-01",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "proveedores": [],
+   "cotizacion": {},
+   "costo_puesto": {},
+   "margen": {},
+   "precio": {},
+   "mentores": [],
+   "juez": {},
+   "abogado": {},
+   "muestra": {},
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Descartado al entrar: precio estimado $15.990 supera 1,3x el precio de mercado $10.990 (Falabella 2026-12-01) y queda bajo el mínimo de $15.000"
+    }
+   ]
+  },
+  {
+   "id": "P-193",
+   "nombre": "Manta refrescante para mascotas (verano)",
+   "descripcion": "Manta de gel/tela fresca para perros y gatos.",
+   "problema": "Calor en mascotas",
+   "nicho": "mascotas",
+   "publico": "Dueños de perros y gatos",
+   "precio_estimado_clp": 13990,
+   "carril": "ambos",
+   "fuente": "catalogo_dropi",
+   "evidencia": "Real 2026-12-01: Dropi IMPORZA $5.400 (stock 526); ML mediana con ventas $13.990 +1000 vendidos. Temporada verano; ratio 2,59",
+   "url": "https://listado.mercadolibre.cl/manta-refrescante-mascotas",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "proveedores": [],
+   "cotizacion": {},
+   "costo_puesto": {},
+   "margen": {},
+   "precio": {},
+   "mentores": [],
+   "juez": {},
+   "abogado": {},
+   "muestra": {},
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Entra al tablero"
+    }
+   ],
+   "dropi": {
+    "nombre": "Verano Manta Refrescante Para Mascotas",
+    "proveedor": "IMPORZA",
+    "stock": 526,
+    "precio_proveedor_clp": 5400,
+    "url": "https://app.dropi.cl/dashboard/search?search=mascotas&search_type=simple",
+    "fecha": "2026-12-01",
+    "dato": "real",
+    "sin_envio": "envío de Dropi no se ve sin crear pedido"
+   }
+  },
+  {
+   "id": "P-194",
+   "nombre": "Cesta plegable para ropa / baño (plástico calado 46 cm)",
+   "descripcion": "Canasto plegable de plástico calado.",
+   "problema": "Orden de ropa sucia",
+   "nicho": "hogar",
+   "publico": "Hogares",
+   "precio_estimado_clp": 12471,
+   "carril": "mercadolibre",
+   "fuente": "catalogo_dropi",
+   "evidencia": "Real 2026-12-01: Dropi IMPORTCLICK $4.990 (stock 300); ML +5mil vendidos a $9.700, mediana con ventas $12.471, todos llegan mañana; ratio 2,5; el más vendido es de tela, no plástico",
+   "url": "https://listado.mercadolibre.cl/cesto-ropa-plegable-bano",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "legal": {},
+   "analisis": {},
+   "ficha": {},
+   "proveedores": [],
+   "cotizacion": {},
+   "costo_puesto": {},
+   "margen": {},
+   "precio": {},
+   "mentores": [],
+   "juez": {},
+   "abogado": {},
+   "muestra": {},
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Entra al tablero"
+    }
+   ],
+   "dropi": {
+    "nombre": "Cesta Bano Lavanderia Plegable Cafe 46x",
+    "proveedor": "IMPORTCLICK CHILE",
+    "stock": 300,
+    "precio_proveedor_clp": 4990,
+    "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+    "fecha": "2026-12-01",
+    "dato": "real",
+    "sin_envio": "envío de Dropi no se ve sin crear pedido"
+   }
   }
  ]
 }
