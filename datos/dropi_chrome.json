@@ -1385,6 +1385,166 @@
     {
       "palabra": "detector metales",
       "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "manta electrica",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cojin calefactor",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "deshumidificador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "purificador aire",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "humidificador llama",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "olla arrocera",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "waflera",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "sandwichera",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "maquina palomitas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "deshidratador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "comedero automatico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "rampa perro",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cepillo autolimpiante",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "lanzador pelotas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "juguete interactivo gato",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "kit manicure",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "masajeador ojos",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "masajeador pies",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "almohada cervical",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "afeitadora corporal",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "gimbal",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "microfono inalambrico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "teclado mecanico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "barra luz monitor",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "reloj despertador digital",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "candado bicicleta",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "soporte bicicleta",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "bomba bicicleta",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "silla plegable",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mesa camping",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "robot programable",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "scooter",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "proyector cuentos",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "reloj niño",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "maquina burbujas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "taladro percutor",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "esmeril angular",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "set dados",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "llave impacto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "multimetro",
+      "fecha": "2026-12-01"
     }
   ],
   "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'.",
@@ -3131,6 +3291,186 @@
           "costo_clp": 3990,
           "precio_ml_clp": 11990,
           "resultado": "casi"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "Equipo grande Dropi, ronda 16:03",
+      "palabras": [
+        "manta electrica",
+        "cojin calefactor",
+        "deshumidificador",
+        "purificador aire",
+        "humidificador llama",
+        "olla arrocera",
+        "waflera",
+        "sandwichera",
+        "maquina palomitas",
+        "deshidratador",
+        "comedero automatico",
+        "rampa perro",
+        "cepillo autolimpiante",
+        "lanzador pelotas",
+        "juguete interactivo gato",
+        "kit manicure",
+        "masajeador ojos",
+        "masajeador pies",
+        "almohada cervical",
+        "afeitadora corporal",
+        "gimbal",
+        "microfono inalambrico",
+        "teclado mecanico",
+        "barra luz monitor",
+        "reloj despertador digital",
+        "candado bicicleta",
+        "soporte bicicleta",
+        "bomba bicicleta",
+        "silla plegable",
+        "mesa camping",
+        "robot programable",
+        "scooter",
+        "proyector cuentos",
+        "reloj niño",
+        "maquina burbujas",
+        "taladro percutor",
+        "esmeril angular",
+        "set dados",
+        "llave impacto",
+        "multimetro"
+      ],
+      "comparados_ml": [
+        {
+          "nombre": "Micrófono inalámbrico lavalier K8 tipo C",
+          "costo_clp": 3500,
+          "precio_ml_clp": 6431,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Micrófono inalámbrico de mano karaoke (1 unidad)",
+          "costo_clp": 4200,
+          "precio_ml_clp": 11870,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Reloj despertador digital con espejo LED",
+          "costo_clp": 8900,
+          "precio_ml_clp": null,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Soporte bicicleta de pared plegable doble",
+          "costo_clp": 5500,
+          "precio_ml_clp": null,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Silla plegable de playa/camping/pesca",
+          "costo_clp": 6500,
+          "precio_ml_clp": 14490,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Cepillo autolimpiante para el cabello",
+          "costo_clp": 4500,
+          "precio_ml_clp": null,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Set dados para taladro y tuercas 14 piezas",
+          "costo_clp": 2650,
+          "precio_ml_clp": 5290,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Set puntas/dados con extensión flexible",
+          "costo_clp": 5990,
+          "precio_ml_clp": 8390,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Adaptador llave de impacto con portabrocas",
+          "costo_clp": 5990,
+          "precio_ml_clp": 11000,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Caja set dados herramientas 42 piezas",
+          "costo_clp": 7000,
+          "precio_ml_clp": 4490,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Set dados extractores de pernos y tuercas",
+          "costo_clp": 14000,
+          "precio_ml_clp": 8075,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Multímetro digital tester",
+          "costo_clp": 5000,
+          "precio_ml_clp": 3990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Pinza amperimétrica digital multímetro",
+          "costo_clp": 6500,
+          "precio_ml_clp": 17100,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Mini waflera eléctrica portátil",
+          "costo_clp": 6000,
+          "precio_ml_clp": 6100,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Mini sandwichera casera tostadora",
+          "costo_clp": 9990,
+          "precio_ml_clp": 15990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Plancha sandwichera grill eléctrica",
+          "costo_clp": 14000,
+          "precio_ml_clp": 29990,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Sandwichera multifuncional 3 en 1",
+          "costo_clp": 14990,
+          "precio_ml_clp": 29990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Mini manta eléctrica (calentador pequeño)",
+          "costo_clp": 5990,
+          "precio_ml_clp": 14990,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Almohada cervical viscoelástica (memory foam)",
+          "costo_clp": 5108,
+          "precio_ml_clp": 10990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Almohada cervical masajeadora (vibración)",
+          "costo_clp": 3800,
+          "precio_ml_clp": null,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Masajeador almohada cervical recargable",
+          "costo_clp": 9750,
+          "precio_ml_clp": 11155,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Pack almohada cervical + cojín para piernas",
+          "costo_clp": 9000,
+          "precio_ml_clp": 15999,
+          "resultado": "no"
         }
       ]
     }
