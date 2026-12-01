@@ -16514,7 +16514,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: publicado en Paris y Falabella; precio no leído. Frágil.",
    "url": "https://www.paris.cl/dispensador-bebidas-vidrio-soporte-grifo-5-litros-jugos-MKTMZQMI7O.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16526,6 +16526,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: puntajes clave ≤3 (demanda 3, competencia 3); frágil, de temporada, sin ventas visibles en ML"
     }
    ],
    "legal": {
@@ -16566,6 +16571,11 @@
      "dato": "estimado",
      "resumen": "Vidrio grueso, llave de acero, certificado alimentario."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: puntajes clave ≤3 (demanda 3, competencia 3); frágil, de temporada, sin ventas visibles en ML",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -16660,7 +16670,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: Rocketbook original $50.990 en Lider; genérico estimado.",
    "url": "https://www.lider.cl/ip/articulos-escolares/cuaderno-rocketbook-new-core-reutilizable-en-espiral-a4-gris/00081005688468",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16677,6 +16687,11 @@
      "fecha": "2026-12-01",
      "etapa": "carril",
      "nota": "Carril cambia de ambos a mercadolibre por el Espía"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: precio estimado $24.990 supera 1,3x el real con ventas ($9.999, ML 2026-11-30); riesgo de patente/marca Rocketbook"
     }
    ],
    "legal": {
@@ -16717,6 +16732,11 @@
      "dato": "estimado",
      "resumen": "Papel sintético, lápiz y paño probados; sin logo Rocketbook."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: precio estimado $24.990 supera 1,3x el real con ventas ($9.999, ML 2026-11-30); riesgo de patente/marca Rocketbook",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -16822,7 +16842,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Real: existe en Easy y Paris; precio no leído. Voluminoso.",
    "url": "https://www.easy.cl/deslizador-tobogan-de-agua-con-borde-342mx213m-bestway-mkk8tzprn3/p",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16839,6 +16859,11 @@
      "fecha": "2026-12-01",
      "etapa": "carril",
      "nota": "Carril cambia de anuncios a ambos por el Espía"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: demanda 2 y devolución 3; Bestway oficial $13.990 vs nuestro $25.990; voluminoso y de temporada"
     }
    ],
    "legal": {
@@ -16879,6 +16904,11 @@
      "dato": "estimado",
      "resumen": "PVC grueso sin ftalatos, soldadura de alta frecuencia."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: demanda 2 y devolución 3; Bestway oficial $13.990 vs nuestro $25.990; voluminoso y de temporada",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -16893,7 +16923,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: hipótesis por temporada, sin evidencia en Chile.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16905,6 +16935,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: demanda 3 y marketplaces 3; sin ventas del producto en ML; temporada"
     }
    ],
    "legal": {
@@ -16945,6 +16980,11 @@
      "dato": "estimado",
      "resumen": "PP/PE grado alimentario sin BPA; prueba de fuga."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: demanda 3 y marketplaces 3; sin ventas del producto en ML; temporada",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -17002,7 +17042,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: temporada de calor; sin precios.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -17014,6 +17054,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: precio $15.990 supera 1,3x el local $8.990 que llega mañana; sin ventas visibles"
     }
    ],
    "legal": {
@@ -17054,6 +17099,11 @@
      "dato": "estimado",
      "resumen": "UPF 50+ solo con informe de laboratorio."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: precio $15.990 supera 1,3x el local $8.990 que llega mañana; sin ventas visibles",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -17111,7 +17161,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: común en Chile; competencia de librerías.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -17123,6 +17173,11 @@
      "fecha": "2026-11-30",
      "etapa": "filtrado",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: precio $19.990 supera 1,3x el real con ventas $12.891 (kits $9.990-12.891)"
     }
    ],
    "legal": {
@@ -17163,6 +17218,11 @@
      "dato": "estimado",
      "resumen": "Etiqueta no tóxico (EN 71-3), contar las 72 piezas."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: precio $19.990 supera 1,3x el real con ventas $12.891 (kits $9.990-12.891)",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -17177,7 +17237,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: competencia fuerte, riesgo de precio bajo.",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -17194,6 +17254,11 @@
      "fecha": "2026-12-01",
      "etapa": "carril",
      "nota": "Carril cambia de ambos a mercadolibre por el Espía"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "redactor",
+     "nota": "Descartado: Redactor: la demanda es de la marca Cultura Chupística; la versión sin marca no vende; riesgo legal"
     }
    ],
    "legal": {
@@ -17234,6 +17299,11 @@
      "dato": "estimado",
      "resumen": "Cartulina 300 g, textos revisados, sin marca copiada."
     }
+   },
+   "ficha": {
+    "siguiente_estado": "descartado",
+    "motivo": "Redactor: la demanda es de la marca Cultura Chupística; la versión sin marca no vende; riesgo legal",
+    "dato": "real (ML 2026-11-30) + estimado"
    }
   },
   {
@@ -17291,6 +17361,16 @@
      "fecha": "2026-12-01",
      "etapa": "proveedores",
      "nota": "Costo real Dropi $3.900 ≤ techo $6.196 → finanzas. Verificador: Tendenza dudoso (falta muestra)."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "legal",
+     "nota": "Legal (reg: en_riesgo, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "finanzas",
+     "nota": "Calculadora y Margen: ganancia $3.449 sin factura (23%) / $4.072 con factura (27%) a $14.990, datos estimados en envío y comisión; espera Fijador"
     }
    ],
    "analisis": {
@@ -17372,6 +17452,45 @@
     "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
     "nota": "Dropi $3.900 real (sin envío). Envío ML estimado $1.500 → puesto $5.400 (estimado) bajo el techo $6.196. Ganancia estimada ~$3.745 (24%), ~$4.368 con factura. Falta confirmar peso, tarifa de envío ML y si Dropi da factura.",
     "costo_puesto_clp": 5400
+   },
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotular edad/advertencia en español; no decir seguro ni certificado; pedir ficha de materiales al proveedor.",
+     "dato": "estimado"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Nombre genérico; no usar \"Mesa Mágica\" ni fotos del proveedor; comparar con patente US 10052992 (no rige en Chile).",
+     "dato": "real (patentes USPTO 2026-12-01; INAPI no consultado)"
+    }
+   },
+   "ficha": {
+    "siguiente_estado": "proveedores",
+    "resumen": "Costo real Dropi $3.900 vs ML mediana $15.490 (2026-12-01); demanda probada (líder +500 a $13.990). Riesgos: precios parejos, top 10 llega mañana, quejas \"blanda/no es como la foto\", Tendenza dudoso sin muestra, falta segundo proveedor, envío ML y factura sin confirmar.",
+    "recompra": "Baja; regalo repetible y pack de 2.",
+    "packs": "Pack 2 bandejas ~$26.990 (estimado); una publicación por color.",
+    "dato": "real+estimado"
+   },
+   "costo_puesto": {
+    "producto_clp": 3900,
+    "envio_clp": 1500,
+    "iva_clp": 0,
+    "comisiones_clp": 2548,
+    "total_clp": 7948,
+    "dato": "estimado",
+    "nota": "Producto real; envío ML y comisión 17% estimados; falta confirmar peso y factura de Dropi."
+   },
+   "margen": {
+    "precio_clp": 14990,
+    "ganancia_sin_factura_clp": 3449,
+    "ganancia_con_factura_clp": 4072,
+    "margen_pct": 23.0,
+    "costo_max_venta_clp": 4348,
+    "roas_equilibrio": 3.45,
+    "holgura_meta": "no",
+    "dato": "estimado",
+    "nota": "Carril ML, no Meta. A $13.990 sin factura baja a $2.859 (no sirve). Si el envío real fuera $1.000, sube $500."
    }
   },
   {
@@ -17386,9 +17505,20 @@
    "fuente": "marketplaces_globales",
    "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores",
    "url": "https://www.mercadolibre.cl/shorts/clips/ulgoWU/tabla-plegable-flexiones-push-up-board-multifuncional",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
-   "legal": {},
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "No usar marca ni fotos de marca; sin promesas de salud.",
+     "dato": "estimado"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Patente US 11,491,368 y diseños recientes; confirmar modelo genérico y revisar INAPI antes de TEST.",
+     "dato": "real (patentes USPTO 2026-12-01; INAPI no consultado)"
+    }
+   },
    "analisis": {},
    "ficha": {},
    "proveedores": [],
@@ -17405,6 +17535,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Entra al tablero"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "legal",
+     "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
     }
    ]
   },
@@ -17420,9 +17555,20 @@
    "fuente": "marketplaces_globales",
    "evidencia": "Estimado: modelos de acero $27.990-30.990 en Paris/Falabella (búsqueda 2026-12-01); plásticos <$15.000 no sirven; pesado/voluminoso",
    "url": "https://www.paris.cl/estante-secar-tapas-organizador-ollas-sartenes-cocina-rondon-MKZ0D122O0.html",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
-   "legal": {},
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Rotular en español; no decir antióxido sin respaldo.",
+     "dato": "estimado"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Nombre genérico.",
+     "dato": "estimado"
+    }
+   },
    "analisis": {},
    "ficha": {},
    "proveedores": [],
@@ -17439,6 +17585,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Entra al tablero"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "legal",
+     "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
     }
    ]
   },
@@ -17488,9 +17639,20 @@
    "fuente": "catalogo_dropi",
    "evidencia": "Real 2026-12-01: Dropi IMPORZA $5.400 (stock 526); ML mediana con ventas $13.990 +1000 vendidos. Temporada verano; ratio 2,59",
    "url": "https://listado.mercadolibre.cl/manta-refrescante-mascotas",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
-   "legal": {},
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Ficha del gel/tela no tóxico; solo \"superficie fresca\", sin prometer evitar golpe de calor.",
+     "dato": "estimado"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Patente US 12,225,879 y marcas Green Pet Shop/Arf Pets; confirmar modelo sin marca.",
+     "dato": "real (patentes USPTO 2026-12-01; INAPI no consultado)"
+    }
+   },
    "analisis": {},
    "ficha": {},
    "proveedores": [],
@@ -17507,6 +17669,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Entra al tablero"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "legal",
+     "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
     }
    ],
    "dropi": {
@@ -17532,9 +17699,20 @@
    "fuente": "catalogo_dropi",
    "evidencia": "Real 2026-12-01: Dropi IMPORTCLICK $4.990 (stock 300); ML +5mil vendidos a $9.700, mediana con ventas $12.471, todos llegan mañana; ratio 2,5; el más vendido es de tela, no plástico",
    "url": "https://listado.mercadolibre.cl/cesto-ropa-plegable-bano",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
-   "legal": {},
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Rotular en español.",
+     "dato": "estimado"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Sin logo de marca.",
+     "dato": "estimado"
+    }
+   },
    "analisis": {},
    "ficha": {},
    "proveedores": [],
@@ -17551,6 +17729,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Entra al tablero"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "legal",
+     "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
     }
    ],
    "dropi": {
