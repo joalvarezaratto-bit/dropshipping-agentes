@@ -68,10 +68,10 @@
   {
    "id": "P-003",
    "nombre": "Funda cubre asiento trasero para perros",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": 34,
    "carril": "mercadolibre",
-   "resumen": "Reabierto 2026-12-01: apareció proveedor chileno en Dropi a $6.500 (el Juez pedía < ~$10.000). A $18.990 gana ~$4.750 con factura (25%).",
+   "resumen": "Descartado 2026-12-01 (revisión pedida por el dueño): Con costo Dropi $6.500, ni a $15.159 (+1000) pasa (gana $2.487, 16%). Las fundas parecidas con más ventas están a $11.999 (+500) y $12.445 (+1000).",
    "falta": "",
    "revisar_en": "",
    "historial": [
@@ -84,6 +84,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Reabierto: Dropi Las Dalias $6.500 (Juez lo pedía bajo ~$10.000). ML con ventas $12.436–23.125, dos con +1000. Pasa la fórmula a $18.990 con factura. Entra al foco por P-136 y P-084 (descartados)."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "Revisión del mismo modelo: se había comparado con una versión más cara. Con costo Dropi $6.500, ni a $15.159 (+1000) pasa (gana $2.487, 16%). Las fundas parecidas con más ventas están a $11.999 (+500) y $12.445 (+1000)."
     }
    ],
    "precio_estimado_clp": 18990,
@@ -94,7 +99,7 @@
    "publico": "Dueños de perros que salen en auto",
    "demanda_constante": "si (todo el año)",
    "url": "https://listado.mercadolibre.cl/cubre-asiento-auto-perro-hamaca",
-   "evidencia": "Real 2026-12-01: Dropi Las Dalias $6.500 (stock 258, Ñuñoa) y RVG $12.900; ML con ventas: $15.159 (+1000), $23.125 (+1000), $18.990 (+100), $18.900 (+50), $12.436 (+100) (https://listado.mercadolibre.cl/cubre-asiento-auto-perro-hamaca).",
+   "evidencia": "Real 2026-12-01: Dropi Las Dalias $6.500 (stock 258, Ñuñoa) y RVG $12.900; ML con ventas: $15.159 (+1000), $23.125 (+1000), $18.990 (+100), $18.900 (+50), $12.436 (+100) (https://listado.mercadolibre.cl/cubre-asiento-auto-perro-hamaca). | Revisión 2026-12-01: ML $12.445 (+1000) https://www.mercadolibre.cl/cubre-asiento-para-mascotas-con-cinturon-de-regalo-/p/MLC2094187196 ; $11.999 (+500) https://www.mercadolibre.cl/funda-asiento-auto-para-perro-impermeable-antideslizante/p/MLC2088724444",
    "dropi": {
     "nombre": "Cubre Asientos Especial Para Mascotas",
     "dropi_id": 12202,
@@ -148,7 +153,8 @@
     "Sin factura la ganancia queda en 19,5% (bajo el mínimo): confirmar factura de Dropi",
     "Producto de ~1 kg: confirmar peso y tarifa ML",
     "El segundo proveedor (RVG) cuesta el doble: falta un respaldo barato"
-   ]
+   ],
+   "motivo_descarte": "Con costo Dropi $6.500, ni a $15.159 (+1000) pasa (gana $2.487, 16%). Las fundas parecidas con más ventas están a $11.999 (+500) y $12.445 (+1000)."
   },
   {
    "id": "P-004",
@@ -18000,10 +18006,10 @@
   {
    "id": "P-195",
    "nombre": "Selladora al vacío para cocina (con 5 bolsas)",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": null,
    "carril": "mercadolibre",
-   "resumen": "Nuevo 2026-12-01: Dropi Las Dalias $4.800 con stock en Ñuñoa. En ML se vende a $13.700–18.300 con +500/+1000. A $14.990 gana ~$3.815 con factura (25%).",
+   "resumen": "Descartado 2026-12-01 (revisión pedida por el dueño): La selladora de Dropi (Las Dalias ID 7385, $4.800) es la básica delgada negra con 5 bolsas. Ese modelo se vende en ML a $4.690 (+1000) y $5.673 (+1000). La de $13.721 es una 120 W 6 en 1 con 50 bolsas, otro producto.",
    "falta": "",
    "revisar_en": "",
    "historial": [
@@ -18016,6 +18022,11 @@
      "fecha": "2026-12-01",
      "etapa": "dueño",
      "nota": "El dueño la mantiene en el foco junto a P-196."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "Revisión del mismo modelo: se había comparado con una versión más cara. La selladora de Dropi (Las Dalias ID 7385, $4.800) es la básica delgada negra con 5 bolsas. Ese modelo se vende en ML a $4.690 (+1000) y $5.673 (+1000). La de $13.721 es una 120 W 6 en 1 con 50 bolsas, otro producto."
     }
    ],
    "precio_estimado_clp": 14990,
@@ -18027,7 +18038,7 @@
    "demanda_constante": "si (todo el año)",
    "nota_alimentos": "Es un aparato de cocina, no un alimento: no choca con la regla 'nada de alimentos' del dueño.",
    "url": "https://listado.mercadolibre.cl/selladora-al-vacio",
-   "evidencia": "Real 2026-12-01: Dropi Las Dalias $4.800 (id 7385, stock 248, Ñuñoa); otros 15+ proveedores Dropi entre $3.990 y $11.990. ML con ventas: $13.721 (+500, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC67307972), $14.700 (+1000, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC80697265), $17.440 (+1000, https://www.mercadolibre.cl/maquina-selladora-al-vacio-8-en-1-multifuncion-120w-para-conservar-alimentos-de-cocina-incluye-50-bolsas-para-vacio-gris-oscuro-vida-buenas/p/MLC80474888), $14.530 (+100), $15.990 (+100), $18.291 (+500), $13.021 (+100).",
+   "evidencia": "Real 2026-12-01: Dropi Las Dalias $4.800 (id 7385, stock 248, Ñuñoa); otros 15+ proveedores Dropi entre $3.990 y $11.990. ML con ventas: $13.721 (+500, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC67307972), $14.700 (+1000, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC80697265), $17.440 (+1000, https://www.mercadolibre.cl/maquina-selladora-al-vacio-8-en-1-multifuncion-120w-para-conservar-alimentos-de-cocina-incluye-50-bolsas-para-vacio-gris-oscuro-vida-buenas/p/MLC80474888), $14.530 (+100), $15.990 (+100), $18.291 (+500), $13.021 (+100). | Revisión 2026-12-01: https://app.dropi.cl/dashboard/product-details/7385/selladora-al-vacio-curlerpro ; ML básica $4.690 (+1000) https://www.mercadolibre.cl/selladora-al-vacio-de-alimentos-70w-10-bolsas-color-caja-color/p/MLC29818111",
    "dropi": {
     "nombre": "Selladora Al Vacio Curlerpro",
     "dropi_id": 7385,
@@ -18091,15 +18102,16 @@
     "Las más vendidas de ML traen 50 bolsas; la nuestra trae 5: hay que sumar bolsas o competir con fotos y ficha",
     "Margen justo: si el precio de ML baja de $14.990 deja de pasar sin factura",
     "Aparato eléctrico: revisar si necesita certificación SEC antes de publicar"
-   ]
+   ],
+   "motivo_descarte": "La selladora de Dropi (Las Dalias ID 7385, $4.800) es la básica delgada negra con 5 bolsas. Ese modelo se vende en ML a $4.690 (+1000) y $5.673 (+1000). La de $13.721 es una 120 W 6 en 1 con 50 bolsas, otro producto."
   },
   {
    "id": "P-196",
    "nombre": "Mini máquina de coser portátil eléctrica (con pedal y adaptador)",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": null,
    "carril": "mercadolibre",
-   "resumen": "Nuevo 2026-12-01: el mismo modelo blanco/violeta se vende en el catálogo de ML a $23.069 con +5.000 ventas. Dropi Vida y Hogar $7.400 con 828 en stock. A $19.980 gana ~$4.576 con factura (22,9%).",
+   "resumen": "Descartado 2026-12-01 (revisión pedida por el dueño): La máquina de Dropi (Vida y Hogar ID 154752, $7.400) es la mini blanca/violeta con pedal y adaptador. Ese modelo se vende en ML a $6.664 (+1000) y $6.742 (+10mil). La de $23.069 es la Baibei 505A, más grande (12 puntadas), otro producto.",
    "falta": "",
    "revisar_en": "",
    "historial": [
@@ -18112,6 +18124,11 @@
      "fecha": "2026-12-01",
      "etapa": "dueño",
      "nota": "El dueño decide tener las dos (P-195 y P-196) en el foco: quedan 7 candidatos."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "Revisión del mismo modelo: se había comparado con una versión más cara. La máquina de Dropi (Vida y Hogar ID 154752, $7.400) es la mini blanca/violeta con pedal y adaptador. Ese modelo se vende en ML a $6.664 (+1000) y $6.742 (+10mil). La de $23.069 es la Baibei 505A, más grande (12 puntadas), otro producto."
     }
    ],
    "precio_estimado_clp": 19980,
@@ -18122,7 +18139,7 @@
    "publico": "Personas que hacen arreglos en casa, principiantes, regalo",
    "demanda_constante": "si (todo el año)",
    "url": "https://listado.mercadolibre.cl/mini-maquina-de-coser",
-   "evidencia": "Real 2026-12-01: Dropi Vida y Hogar SpA $7.400 (id 154752, stock 828, Lo Espejo); Vamos SpA $8.000 (stock 520, visto en búsqueda). ML catálogo: $23.069 con +5mil vendidos (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-color-blancovioleta/p/MLC44712096); versión rosada $22.436 con +500 (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-portable-color-blancorosa/p/MLC44712180); 'IRM' $22.888 (+500); un aviso pagado a $12.291 (+50).",
+   "evidencia": "Real 2026-12-01: Dropi Vida y Hogar SpA $7.400 (id 154752, stock 828, Lo Espejo); Vamos SpA $8.000 (stock 520, visto en búsqueda). ML catálogo: $23.069 con +5mil vendidos (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-color-blancovioleta/p/MLC44712096); versión rosada $22.436 con +500 (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-portable-color-blancorosa/p/MLC44712180); 'IRM' $22.888 (+500); un aviso pagado a $12.291 (+50). | Revisión 2026-12-01: https://app.dropi.cl/dashboard/product-details/154752/maquina-de-coser-portatil-hogar ; ML mismo modelo $6.664 (+1000) https://www.mercadolibre.cl/maquina-de-coser-portatil-con-pedal-electrica-color-blanco/p/MLC22024637 ; Baibei 505A $23.300 https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-color-blancovioleta/p/MLC44712096",
    "dropi": {
     "nombre": "Maquina De Coser Portatil Hogar",
     "dropi_id": 154752,
@@ -18176,15 +18193,16 @@
     "Aparato eléctrico con adaptador: revisar certificación SEC antes de publicar (mismo tema que tuvo P-136)",
     "Competimos en catálogo: ganar con precio $3.000 bajo el ganador ($23.069) y buena reputación",
     "Reseñas de 1-3★ aún no revisadas: /ml debe leerlas antes del Juez (no suponer las quejas)"
-   ]
+   ],
+   "motivo_descarte": "La máquina de Dropi (Vida y Hogar ID 154752, $7.400) es la mini blanca/violeta con pedal y adaptador. Ese modelo se vende en ML a $6.664 (+1000) y $6.742 (+10mil). La de $23.069 es la Baibei 505A, más grande (12 puntadas), otro producto."
   },
   {
    "id": "P-197",
    "nombre": "Estirador cervical de espuma (almohada de tracción para cuello)",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": null,
    "carril": "mercadolibre",
-   "resumen": "Nuevo 2026-12-01: Dropi Zaga Importadora $3.800 con stock en Cerrillos. En ML el mismo modelo se vende a $14.990 (+100) y $18.990 (+100). A $14.990 gana ~$4.655 con factura (31%) y ~$4.049 sin factura (27%).",
+   "resumen": "Descartado 2026-12-01 (lo detectó el dueño): el mismo estirador de espuma celeste se vende en ML a $4.990 (+100) y $5.590 (+500). Los de $14.990 y $18.990 son de marca (Oferfly/Howell). Con costo Dropi $3.800 pierde plata. En AliExpress el precio de $1.161 es solo para nuevos compradores (1 unidad); el normal es $18.554, inflado.",
    "falta": "",
    "revisar_en": "",
    "historial": [
@@ -18192,6 +18210,11 @@
      "fecha": "2026-12-01",
      "etapa": "cazador",
      "nota": "Encontrado buscando 'masajeador' en Dropi y comparado en ML. Pasa la fórmula a $14.990 con y sin factura. Entra al foco (sin límite de candidatos)."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "El dueño mostró que en AliExpress cuesta casi nada; al revisar ML, el modelo idéntico sin marca se vende a ~$5.000. Se comparó con versiones de marca."
     }
    ],
    "precio_estimado_clp": 14990,
@@ -18203,7 +18226,7 @@
    "demanda_constante": "si (todo el año)",
    "nota_alimentos": "No es alimento ni suplemento. No es aparato eléctrico (no necesita SEC).",
    "url": "https://listado.mercadolibre.cl/almohada-cervical-traccion-estirador-cuello",
-   "evidencia": "Real 2026-12-01: Dropi Zaga Importadora $3.800 (id 22608, stock 319, Cerrillos). ML con ventas: $14.990 (+100, vende Oferfly, https://www.mercadolibre.cl/almohada-terapeutica-de-traccion-cervical-cuello-cobrevida/up/MLCU17817193), $18.990 (+100, Howell, https://www.mercadolibre.cl/almohada-traccion-cervical-cuello-quiropractica-relajante-muscular-howell/p/MLC32163129). También hay iguales a $5.900 (+50), $6.500 y $6.527 (internacional) en la búsqueda.",
+   "evidencia": "Real 2026-12-01: Dropi Zaga Importadora $3.800 (id 22608, stock 319, Cerrillos). ML con ventas: $14.990 (+100, vende Oferfly, https://www.mercadolibre.cl/almohada-terapeutica-de-traccion-cervical-cuello-cobrevida/up/MLCU17817193), $18.990 (+100, Howell, https://www.mercadolibre.cl/almohada-traccion-cervical-cuello-quiropractica-relajante-muscular-howell/p/MLC32163129). También hay iguales a $5.900 (+50), $6.500 y $6.527 (internacional) en la búsqueda. | Revisión 2026-12-01: ML mismo modelo $4.990 (+100) https://www.mercadolibre.cl/almohada-de-masaje-para-cervical-quiropractica-de-traccion/up/MLCU376070235 y $5.590 (+500) https://www.mercadolibre.cl/almohada-de-traccion-quiropractica-cervical/p/MLC28841881",
    "dropi": {
     "nombre": "Almohada Cervical Masajeador",
     "dropi_id": 22608,
@@ -18257,7 +18280,8 @@
     "Está en la categoría 'Salud' de ML: no prometer que cura dolores ni usar palabras médicas en el título o fotos",
     "Oferfly, que vende la de $14.990 en ML, también es proveedor en Dropi: otros dropshippers pueden copiarla",
     "Producto liviano pero voluminoso: confirmar que el embalaje entra en el envío de ML sin recargo"
-   ]
+   ],
+   "motivo_descarte": "Mismo modelo en ML a ~$5.000: no deja ganancia."
   },
   {
    "id": "P-198",

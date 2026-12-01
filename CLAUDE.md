@@ -8,6 +8,7 @@ Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno
 - Antes de proponer o analizar, revisar `datos/tablero.json` y `datos/vistos.json` para no repetir.
 - Respetar los topes de búsqueda (`datos/config.json`).
 - Orden de trabajo: producto → proveedor → costos → decisión. Un costo estimado nunca da TEST.
+- **Mismo modelo, precio más bajo** (lección del 2026-12-01: el estirador cervical, la selladora, la máquina de coser y la licuadora parecían pasar y no): el precio de ML que vale es el de la publicación **más barata del modelo idéntico** con +100 vendidos (misma capacidad, piezas, potencia; sin marca si el de Dropi no tiene marca). Siempre abrir la ficha del proveedor para saber qué modelo es. En AliExpress, los precios "exclusivo para nuevos compradores" (máx. 1 unidad) y las ofertas Choice por tiempo limitado **no son costo**; usar el precio normal.
 - **El dueño solo decide si pone plata al final.** La búsqueda (proveedores, precios, mayoristas) la hace el equipo; en el Mac del dueño, `/comprador` (Dropi, AliExpress y mayoristas chilenos desde Chrome), `/tendencias` (productos virales en TikTok) y `/ml` (MercadoLibre).
 
 ## Quién escribe qué
