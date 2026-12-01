@@ -253,6 +253,96 @@
       "producto": "P-094",
       "fecha": "2026-11-30",
       "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'rompecabezas 3d madera'. No se inició sesión. Reintento en la corrida de las 19:00 (2026-11-30): sigue cerrada (app.dropi.cl/auth/login)."
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-01",
+      "buscado": [
+        "malla gatos",
+        "malla",
+        "gatos",
+        "balcon",
+        "malla proteccion mascotas"
+      ],
+      "nombre": "Malla Protecccion Mascotas",
+      "proveedor": "MEIBO.CL (verificado)",
+      "stock": 90,
+      "precio_proveedor_clp": 5500,
+      "precio_sugerido_clp": 11990,
+      "parecido": "Bajo: es una barrera/reja de malla para escaleras o puertas (foto con perro en escalera), no la malla de balcón 8x3 para gatos.",
+      "sirve": false,
+      "nota": "Ninguna malla de balcón para gatos en Dropi con 5 búsquedas (las demás son mosquiteros, malla sombra y raschel). Precio leído con zoom de la tarjeta.",
+      "foto": "datos/fotos/P-122/dropi_1.jpg"
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-01",
+      "buscado": [
+        "emergencia",
+        "primeros auxilios",
+        "supervivencia"
+      ],
+      "nombre": "Kit De Emergencias Sismos Y Terremotos",
+      "dropi_id": 157325,
+      "url": "https://app.dropi.cl/dashboard/product-details/157325/kit-de-emergencias-sismos-y-terremotos",
+      "proveedor": "PLANTAS VIVAS",
+      "bodega": "Ovalle",
+      "stock": 130,
+      "precio_proveedor_clp": 11990,
+      "precio_sugerido_clp": 34990,
+      "medidas": "14 x 21 x 6 cm, 300 g (según la ficha)",
+      "contenido": "estuche impermeable con 50 componentes de botiquín",
+      "parecido": "Bajo: es un botiquín de primeros auxilios en estuche, no una mochila de emergencia para 2 personas.",
+      "sirve": false,
+      "sec": "no aplica",
+      "nota": "Sin mochila de emergencia en Dropi. También hay botiquines de 36 y 75 piezas (IMPORTADORA JV, PRO OUTDOOR GLOBAL) y linternas/lámparas solares que podrían ir dentro de una mochila armada. Precio leído en la ficha.",
+      "foto": "datos/fotos/P-115/dropi_1.jpg"
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-01",
+      "buscado": [
+        "rompecabezas",
+        "puzzle 3d",
+        "madera 3d",
+        "canicas",
+        "maqueta"
+      ],
+      "nombre": null,
+      "precio_proveedor_clp": null,
+      "parecido": null,
+      "sirve": null,
+      "nota": "Sin kit 3D de madera con mecanismo en Dropi: solo puzzles infantiles, Montessori 3D, laberinto de canicas para bebés y rompecabezas de alambre."
+    },
+    {
+      "producto": "P-189",
+      "fecha": "2026-12-01",
+      "buscado": [
+        "mesa viaje",
+        "bandeja viaje"
+      ],
+      "nombre": "Mesa Magica Para Pequenos Viajeros",
+      "dropi_id": 49415,
+      "sku": "1000267CQH",
+      "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
+      "proveedor": "Importadora Tendenza (verificado)",
+      "bodega": "Santiago",
+      "stock": 1000,
+      "precio_proveedor_clp": 3900,
+      "precio_sugerido_clp": 7800,
+      "medidas": "no dice (la ficha no publica peso ni medidas)",
+      "parecido": "Alto: bandeja negra impermeable con bordes, bolsillos laterales de malla y correas ajustables. Ojo: en la foto no se ve portacelular ni estampado infantil, a diferencia del líder de ML.",
+      "sirve": true,
+      "alternativa": {
+        "nombre": "Mesa Viaje Infantil Automovil Azul / Celeste",
+        "proveedor": "IMPORTCLICK CHILE",
+        "stock": 300,
+        "precio_proveedor_clp": 11990,
+        "precio_sugerido_clp": 13990,
+        "parecido": "Alto (con estampado y portacelular) pero caro"
+      },
+      "nota": "Precios leídos en la ficha (Tendenza) y con zoom de tarjeta (Importclick). Sin techo_costo_clp en el tablero; con IVA $4.641, ~31% de la mediana ML $15.490.",
+      "foto": "datos/fotos/P-189/dropi_1.jpg"
     }
   ],
   "catalogo": [
@@ -633,6 +723,306 @@
       "ratio": 1.72,
       "prometedor": false,
       "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Ducha Bano Bidet Arabe Soporte Manguera",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 9990,
+      "precio_sugerido_clp": 11990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/ducha-bidet-manual-wc",
+        "precio_mediana_con_ventas_clp": 9980,
+        "max_vendidos": "+5mil",
+        "top10_llega_manana": 0,
+        "lectura": "Demanda fuerte (+1000 a $9.960, varios +100) pero precio de venta ≈ costo Dropi: sin margen."
+      },
+      "ratio": 1.0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Set 2 Barras Seguridad Bano Wc Pasamano",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 11990,
+      "precio_sugerido_clp": 13990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/barra-seguridad-bano",
+        "precio_mediana_con_ventas_clp": 7990,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 10,
+        "lectura": "Muy vendido (+1000 a $7.308–8.910, llegan mañana) pero más barato en ML que el costo Dropi."
+      },
+      "ratio": 0.67,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Soporte Organizador Pared Bano Multifun",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 12990,
+      "precio_sugerido_clp": 15990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/organizador-pared-bano-sin-perforar",
+        "precio_mediana_con_ventas_clp": 4497,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 2,
+        "lectura": "Repisas adhesivas +500 a $4.058–4.497: costo Dropi triplica el precio de venta."
+      },
+      "ratio": 0.35,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Cepillo En Silicon Para El Bano",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "LAS DALIAS SPA",
+      "stock": 100,
+      "precio_proveedor_clp": 7500,
+      "precio_sugerido_clp": null,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Organizador Bano Dispensador Automatic",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "DIAMAC",
+      "stock": 956,
+      "precio_proveedor_clp": 7700,
+      "precio_sugerido_clp": 20990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/dispensador-pasta-dientes-automatico-porta-cepillos",
+        "precio_mediana_con_ventas_clp": 3990,
+        "max_vendidos": "+10mil",
+        "top10_llega_manana": 1,
+        "lectura": "Dispensador de pasta +10mil a $1.890 y porta cepillos +500 a $3.990: guerra de precios bajo el costo."
+      },
+      "ratio": 0.52,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Cesta Bano Lavanderia Plegable Cafe 46x",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 4990,
+      "precio_sugerido_clp": 5990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/cesto-ropa-plegable-bano",
+        "precio_mediana_con_ventas_clp": 12471,
+        "max_vendidos": "+5mil",
+        "top10_llega_manana": 10,
+        "lectura": "Canastos plegables muy vendidos (+5mil a $9.700, +100 a $12.471), todos llegan mañana; ojo: el ML más vendido es de tela/malla y el de Dropi es plástico calado 46x: comparar modelo."
+      },
+      "ratio": 2.5,
+      "prometedor": true,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Alfombra De Bano Absorbente De Secado Ra",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "ROBOCELL STORE / OLINE",
+      "stock": 1493,
+      "precio_proveedor_clp": 6500,
+      "precio_sugerido_clp": 15000,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/alfombra-bano-absorbente-diatomita",
+        "precio_mediana_con_ventas_clp": 14724,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 10,
+        "lectura": "Alfombra de diatomita/secado rápido +1000 a $15.500 y +1000 a $4.950 (versión delgada); mediana con ventas $14.724; todas llegan mañana."
+      },
+      "ratio": 2.27,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "baño",
+      "nombre": "Set 3 Toallas Bano Viaje (Rosado/Zafiro/Verde)",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=baño&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 15990,
+      "precio_sugerido_clp": 18990,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Tienda De Campana De Playa Para Bebes",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "IMPORTADORA TENDENZA",
+      "stock": 475,
+      "precio_proveedor_clp": 13000,
+      "precio_sugerido_clp": 26000,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/carpa-playa-bebe-uv-piscina",
+        "precio_mediana_con_ventas_clp": 10735,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 1,
+        "lectura": "Carpa bebé con piscina +500 a $9.900: ML vende bajo el costo Dropi."
+      },
+      "ratio": 0.83,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Colchoneta Flotadora Para Playa",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "TROPI MARKET",
+      "stock": 500,
+      "precio_proveedor_clp": 3250,
+      "precio_sugerido_clp": 6500,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Manta Anti Arena Para Playa 200x150 Cm",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 127,
+      "precio_proveedor_clp": 5000,
+      "precio_sugerido_clp": 23990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/manta-playa-antiarena",
+        "precio_mediana_con_ventas_clp": 9990,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 8,
+        "lectura": "Demanda modesta (+100 a $3.500 y $9.990); ratio 2,0. Ya está en el tablero como P-058 (HOLD)."
+      },
+      "ratio": 2.0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Sombra Protectora Para Bebes En La Playa",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "TROPI MARKET",
+      "stock": 496,
+      "precio_proveedor_clp": 13000,
+      "precio_sugerido_clp": 26000,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Carpa De Playa Con Piscina Pop Up",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "MEIBO.CL",
+      "stock": 139,
+      "precio_proveedor_clp": 12500,
+      "precio_sugerido_clp": null,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Juego De Playa Balde Plegable Silicona C",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "CITYTECNO",
+      "stock": 200,
+      "precio_proveedor_clp": 4500,
+      "precio_sugerido_clp": 6990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/balde-playa-plegable-silicona",
+        "precio_mediana_con_ventas_clp": 7750,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 0,
+        "lectura": "Balde plegable de silicona +100 a $7.750; casi todo internacional (0 llegan mañana); ratio 1,7."
+      },
+      "ratio": 1.72,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "4 Bolsas Sumergibles Celular Playa",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "ANTHONY",
+      "stock": 2000,
+      "precio_proveedor_clp": 5600,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/bolsa-sumergible-celular",
+        "precio_mediana_con_ventas_clp": 6890,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 9,
+        "lectura": "Pack x4 +500 a $6.890; fundas sueltas a $2.190: margen bajo."
+      },
+      "ratio": 1.23,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "playa",
+      "nombre": "Juguete De Playa Palas Cubeta",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=playa&search_type=simple",
+      "proveedor": "DIAMAC",
+      "stock": 422,
+      "precio_proveedor_clp": 2500,
+      "precio_sugerido_clp": 4990,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
     }
   ],
   "exploradas": [
@@ -666,6 +1056,14 @@
     },
     {
       "palabra": "viaje",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "baño",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "playa",
       "fecha": "2026-12-01"
     }
   ],

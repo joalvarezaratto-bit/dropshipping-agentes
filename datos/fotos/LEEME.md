@@ -29,3 +29,8 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-084 ali_1.jpg: ficha AliExpress 1005013390868603 (kit ahumador de cócteles con virutas), leída el 2026-11-30.
 - P-122 ali_1.jpg: ficha AliExpress 1005012865623447 (red transparente para balcón para gatos), leída el 2026-11-30.
 - P-094 ali_1.jpg: ficha AliExpress 1005012796338738 (pista de canicas de madera 3D con engranajes), leída el 2026-11-30.
+- P-189/ml_1.jpg — listado ML "bandeja viaje niños silla auto" (2026-12-01)
+- P-189/dropi_1.jpg — Dropi Mesa Mágica para Pequeños Viajeros, Tendenza $3.900 (2026-12-01)
+- P-189/dropi_2.jpg — Dropi Mesa Viaje Infantil Azul/Celeste, Importclick $11.990 (2026-12-01)
+- P-122/dropi_1.jpg — Dropi Malla Protección Mascotas (barrera escalera, no sirve), MEIBO $5.500 (2026-12-01)
+- P-115/dropi_1.jpg — Dropi Kit de Emergencias Sismos (botiquín), Plantas Vivas $11.990 (2026-12-01)
