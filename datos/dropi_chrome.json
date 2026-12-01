@@ -1545,7 +1545,37 @@
     {
       "palabra": "multimetro",
       "fecha": "2026-12-01"
-    }
+    },
+    "pistola silicona",
+    "lijadora",
+    "sierra caladora",
+    "organizador maletero",
+    "purificador auto",
+    "estabilizador",
+    "teclado",
+    "barra led",
+    "cerradura",
+    "localizador",
+    "rampa",
+    "lanzador",
+    "torre rascador",
+    "cama ortopedica",
+    "collar led",
+    "inflador",
+    "chaleco",
+    "pesas",
+    "lampara camping",
+    "calefactor",
+    "dispensador pasta dental",
+    "calientacamas",
+    "manicure",
+    "secador ionico",
+    "arrocera",
+    "palomitas",
+    "cafetera",
+    "robot",
+    "proyector",
+    "piano"
   ],
   "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'.",
   "busquedas_dirigidas": [
@@ -3502,6 +3532,43 @@
           "resultado": "no: ML más barato que Dropi"
         }
       ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "Equipo grande Dropi, ronda 18:37 (sesión cerrada a mitad)",
+      "palabras": [
+        "pistola silicona",
+        "lijadora",
+        "sierra caladora",
+        "organizador maletero",
+        "purificador auto",
+        "estabilizador",
+        "teclado",
+        "barra led",
+        "cerradura",
+        "localizador",
+        "rampa",
+        "lanzador",
+        "torre rascador",
+        "cama ortopedica",
+        "collar led",
+        "inflador",
+        "chaleco",
+        "pesas",
+        "lampara camping",
+        "calefactor",
+        "dispensador pasta dental",
+        "calientacamas",
+        "manicure",
+        "secador ionico",
+        "arrocera",
+        "palomitas",
+        "cafetera",
+        "robot",
+        "proyector",
+        "piano"
+      ],
+      "comparados_ml": []
     }
   ]
 }
