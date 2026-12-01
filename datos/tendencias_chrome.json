@@ -1,6 +1,86 @@
 {
- "actualizado": "2026-11-30",
- "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
- "busquedas_usadas": [],
- "productos": []
+  "actualizado": "2026-12-01",
+  "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
+  "busquedas_usadas": [
+    {
+      "busqueda": "productos utiles casa",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "gadgets cocina",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "cosas utiles para el auto",
+      "fecha": "2026-12-01"
+    }
+  ],
+  "productos": [
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Cepillo para ollas y platos con dispensador de jabón",
+      "busqueda": "productos utiles casa",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 49900,
+        "links": [
+          "https://www.tiktok.com/@/video/7650823730859691271"
+        ],
+        "resumen": "Cepillo con mango-depósito que suelta detergente al fregar; el video lo vende como regalo práctico ('incluso mi suegra me felicitó'). Engancha por el antes/después de ollas sucias."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/cepillo-dispensador-jabon-lavar-ollas",
+        "precio_mediana_con_ventas_clp": 2959,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 0,
+        "lectura": "83 resultados, precios $2.959–6.349 (mediana $5.230); solo uno con +100 vendidos ($2.959) y casi todo sin entrega rápida. Demanda baja y precio bajo."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Sin proveedor en Chile: en Dropi solo hay cepillo de baño de silicona con dispensador (DIAMAC $900, otro producto) y cepillo de cocina 5 en 1."
+    },
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Prensa manual para hamburguesas (molde de aluminio)",
+      "busqueda": "gadgets cocina",
+      "tiktok": {
+        "videos": 2,
+        "max_me_gusta": 277800,
+        "links": [
+          "https://www.tiktok.com/@/video/7670966128629288205",
+          "https://www.tiktok.com/@/video/7677974418340990230"
+        ],
+        "resumen": "Videos tipo 'amazon home' formando hamburguesas y albóndigas parejas en segundos; engancha por lo satisfactorio del resultado."
+      },
+      "dropi": {
+        "nombre": "Prensa Molde Para Hamburguesas 113 Cm",
+        "url": "https://app.dropi.cl/dashboard/search?search=hamburguesa&search_type=simple",
+        "proveedor": "MEIBO.CL (verificado)",
+        "stock": 1000,
+        "precio_proveedor_clp": 2250
+      },
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/prensa-hamburguesas-manual",
+        "precio_mediana_con_ventas_clp": 3598,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 7,
+        "lectura": "552 resultados; varias con +100 vendidos a $3.263–6.354 (mediana con ventas $3.598); 7 de 10 llegan mañana. Producto barato y con mucha competencia."
+      },
+      "ratio": 1.6,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Otras en Dropi: WOWI $1.490 (stock 94), RVG $2.200, MEIBO molde $1.500, Importclick $4.990. Ticket muy bajo para el envío."
+    }
+  ],
+  "descartados_tiktok_2026-12-01": [
+    "Burlete bajo puerta (109.100 me gusta): ya está en vistos.json",
+    "Pulverizador/dispensador de aceite 2 en 1 (73.100): ya en tablero (P-074, P-108)",
+    "Pelador de frutas 'máquina de pelar' (151.500): eléctrico",
+    "Escurridor de platos 2 niveles (64.600): voluminoso",
+    "Dispensador de agua (35.900) y procesador de alimentos (51.100): eléctricos",
+    "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
+  ],
+  "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video."
 }
