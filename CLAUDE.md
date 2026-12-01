@@ -43,7 +43,7 @@ Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno
 ## Página
 `index.html` (GitHub Pages) lee los JSON de `datos/` y no necesita compilarse. Está pensada para el dueño, en pestañas:
 - **Hoy:** dónde estamos, el plan de 4 semanas, sus tareas con pasos y las decisiones de plata.
-- **Los 5:** los candidatos del modo foco (la búsqueda de productos nuevos nunca para; si uno se descarta o aparece uno mejor, entra un reemplazo): precio en ML, costo máximo, mejor costo real y en qué paso van, y una calculadora con la fórmula de `manuales/mercadolibre.md`.
+- **Candidatos:** los productos del modo foco, sin límite (decisión del dueño 2026-12-01: todo producto con costo real que pase la fórmula entra, y se compara para elegir el mejor; la búsqueda nunca para): precio en ML, costo máximo, mejor costo real y en qué paso van, y una calculadora con la fórmula de `manuales/mercadolibre.md`.
 - **Meiggs:** la lista de `lista_meiggs.json` para anotar precios en el celular y copiarlos al chat.
 - **Equipo**, **Aprende** (diccionario, manuales y mentores) y **Todo** (tablero completo, turnos, proveedores, caja y mejoras).
 

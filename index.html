@@ -210,7 +210,7 @@ pre{white-space:pre-wrap;background:#f6f8f7;border:1px solid var(--line);border-
 
 <!-- ============ CANDIDATOS ============ -->
 <section class="page" id="p-candidatos">
- <h2>Los 5 candidatos</h2>
+ <h2>Los candidatos</h2>
  <p class="lead">De estos sale el primer producto. Toca uno para ver todo su detalle.</p>
  <div class="help">Cómo leer cada tarjeta:
   <ul style="margin:6px 0 0;padding-left:20px">
@@ -356,7 +356,7 @@ const GLOS={
  "Director":"El agente jefe: coordina al equipo, escribe los informes y te pide las decisiones. Hablas con él con /director.",
  "Mentor":"Bot que razona como un experto real que estudiamos. Opina sobre los productos, no decide.",
  "Embudo":"Cuántos productos hay en cada etapa, desde la idea hasta la decisión.",
- "Modo foco":"El plan actual: el equipo trabaja primero los 5 candidatos, pero nunca deja de buscar productos nuevos; si aparece uno mejor o se descarta un candidato, entra un reemplazo.",
+ "Modo foco":"El plan actual: el equipo trabaja primero los candidatos (sin límite: entra todo producto que pase la fórmula con costo real) y nunca deja de buscar productos nuevos, para comparar y elegir el mejor.",
  "Publicador":"Agente que te deja lista la publicación de MercadoLibre para copiar: título, fotos a sacar, descripción y precio."
 };
 function T(word,label){return `<span class="t" data-t="${esc(word)}">${esc(label||word)}</span>`}
@@ -371,7 +371,7 @@ function pintarGlosario(){const q=(document.getElementById("glq").value||"").toL
  document.getElementById("glosario").innerHTML=L.length?L.map(([k,v])=>`<div class="gl"><b>${esc(k)}</b><span class="muted">${esc(v)}</span></div>`).join(""):'<p class="empty" style="margin:0">No está. Pregúntale al Director.</p>'}
 
 /* ---------- pestañas ---------- */
-const TABS=[["hoy","🏠","Hoy"],["candidatos","🎯","Los 5"],["meiggs","🛒","Meiggs"],["equipo","🤖","Equipo"],["aprender","📚","Aprende"],["todo","🗂️","Todo"]];
+const TABS=[["hoy","🏠","Hoy"],["candidatos","🎯","Candidatos"],["meiggs","🛒","Meiggs"],["equipo","🤖","Equipo"],["aprender","📚","Aprende"],["todo","🗂️","Todo"]];
 function irA(id){if(!TABS.some(t=>t[0]===id))id="hoy";
  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id==="p-"+id));
  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on",b.dataset.id===id));
@@ -578,8 +578,8 @@ function enCuanto(d){const m=Math.round((d-new Date())/6e4);return m<60?`en ${m}
  {const it=[],h=(a)=>a?(Date.now()-new Date(a))/36e5:null;const desde=F.desde_utc||"2026-11-30T17:43:00Z";
   const hU=h(U?.inicio);
   it.push(!reg?["wait","Turnos en la nube","No se pudo leer el registro (puede ser que GitHub se esté actualizando). Recarga la página en un minuto."]:hU==null?["bad","Turnos en la nube","No hay ningún turno registrado."]:hU<17?["ok","Turnos en la nube",`El último corrió ${fecha(U.inicio)} (hace ${Math.round(hU)} h). Corren a las 12:00 y 20:00.`]:hU<30?["warn","Turnos en la nube",`El último corrió hace ${Math.round(hU)} h: se saltó uno. Si pasa de nuevo, avísale al Director.`]:["bad","Turnos en la nube",`No corre hace ${Math.round(hU)} h. Algo falla: avísale al Director.`]);
-  if(F.activo){const tf=TU.filter(t=>t.inicio>=desde);const malos=tf.filter(t=>(t.agentes||[]).some(a=>/cazador|tiktok/.test(a)));
-   it.push(!tf.length?["wait","Respeta el plan (solo los 5)",`Todavía no hay turno con el plan activo. El primero es el ${fecha(proximos().find(e=>e[1].startsWith("Turno"))?.[0])}`]:malos.length?["bad","Respeta el plan (solo los 5)",`En ${malos.length} turno(s) buscó ideas nuevas aunque el plan lo prohíbe.`]:["ok","Respeta el plan (solo los 5)",`${tf.length} turno(s) con el plan: no trajo ideas nuevas.`])}
+  if(F.activo){const tf=TU.filter(t=>t.inicio>=desde);const buscan=tf.filter(t=>(t.agentes||[]).some(a=>/cazador|tiktok/.test(a)));
+   it.push(!tf.length?["wait","Sigue buscando productos","Todavía no hay turno con el plan activo."]:buscan.length?["ok","Sigue buscando productos",`${buscan.length} de ${tf.length} turno(s) buscaron productos nuevos.`]:["warn","Sigue buscando productos",`Ningún turno buscó productos nuevos (el Cazador y TikTok deben correr siempre).`])}
   const fechas=[ml,dropi,ali,may].map(x=>x?.actualizado).filter(Boolean).sort();const ult=fechas.slice(-1)[0];const dM=ult?diasHasta(ult)*-1:null;
   const ses=String(dropi?.nota_sesion||"");const cerr=/cerrad/i.test(ses)&&ses.startsWith(ult||"x");
   it.push(dM==null?["bad","Tu Mac (datos reales)","Todavía no trae datos."]:dM<=1&&!cerr?["ok","Tu Mac (datos reales)",`Trajo datos reales ${dM===0?"hoy":"ayer"}. Corre a las 11:00 y 19:00.`]:dM<=1?["warn","Tu Mac (datos reales)","Trajo datos de MercadoLibre, pero la sesión de Dropi estaba cerrada: sin precios de Dropi. Abre Dropi en Chrome antes de las 11:00."]:["bad","Tu Mac (datos reales)",`No trae datos hace ${dM} días. ¿El Mac está encendido y la app de Claude abierta?`]);
