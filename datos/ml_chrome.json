@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
@@ -3311,7 +3311,42 @@
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido.",
+      "competencia": {
+        "fecha": "2026-12-01",
+        "catalogo": {
+          "hay": false,
+          "url": null,
+          "precio_ganador_clp": null,
+          "vendedores": null,
+          "ganador_full": null
+        },
+        "competidores": [
+          {
+            "titulo": "Puzzle Madera 3d Classic Corredera Mecánica - Rolife",
+            "url": "https://www.mercadolibre.cl/puzzle-madera-3d-classic-corredera-mecanica--rolife/up/MLCU3360831279",
+            "precio_clp": 19980,
+            "vendidos": "+50",
+            "nota": 4.5,
+            "opiniones": 15,
+            "full": false,
+            "variante": "carrito/corredera mecánica Rolife (marca Robotime); llega hoy",
+            "resenas_bajas": [
+              {
+                "estrellas": 1,
+                "texto": "El producto es de pésima calidad... madera muy frágil y mal laminada. Las piezas se quiebran incluso al desprenderlas de la placa."
+              },
+              {
+                "estrellas": 3,
+                "texto": "Las piezas son débiles, una se quebró al intentar encajaría, quedó sin armar finalmente."
+              }
+            ],
+            "preguntas": null
+          }
+        ],
+        "nota": "Solo 1 competidor de la variante con mecanismo muestra ventas (+50). Los +500 (Rokr/Robotime $14.890) y +100 (flor de lirio $11.570) son anuncios de puzzles sin mecanismo de canicas y su ficha no cargó. Búsqueda 'kit-madera-3d-mecanico-canicas' (25 resultados): todo internacional o bloques plásticos, sin vendidos.",
+        "dato": "real"
+      }
     },
     "P-095": {
       "fecha": "2026-11-28",
@@ -7623,6 +7658,196 @@
           "internacional": true
         }
       ],
+      "dato": "real"
+    },
+    "P-189": {
+      "fecha": "2026-12-01",
+      "busqueda": "bandeja-viaje-ninos-silla-auto",
+      "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-silla-auto",
+      "resultados": "81 resultados",
+      "precio_min_clp": 14603,
+      "precio_mediana_clp": 15490,
+      "precio_mediana_con_ventas_clp": 0,
+      "top10_llega_manana": 10,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 0,
+      "max_vendidos": "+500 vendidos (en publicación promocionada, Wawalandia $13.990); en el top 10 orgánico máx. +50",
+      "lectura": "Demanda probada pero concentrada: la bandeja de Wawalandia (MercadoLíder) tiene +500 vendidos a $13.990 con 86 opiniones (≈1.075 ventas estimadas, es una estimación: opiniones ÷ 0,08); en el top 10 orgánico nadie pasa de +50, así que la mediana con ventas +100 es 0. Precios muy parejos $14.603–16.980 (mediana $15.490), los 10 llegan hoy/mañana con stock en Chile y sin internacionales: nuestro $14.990 queda en el rango, sin margen para cobrar más.",
+      "top10": [
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Coche Sillas Rosa",
+          "precio_clp": 14603,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Coche Sillas Azul",
+          "precio_clp": 15025,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Auto Coche Sillas",
+          "precio_clp": 15490,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja De Niños Viajes Silla De Automóvil",
+          "precio_clp": 16980,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja De Niños Viajes Silla De Automóvil O Coche",
+          "precio_clp": 14990,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Auto",
+          "precio_clp": 15490,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Auto",
+          "precio_clp": 15490,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja De Niños Viajes Silla De Automóvil",
+          "precio_clp": 14980,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Pack Auto Niño Cortina Protectora + Mesa Juegos",
+          "precio_clp": 24990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Coche",
+          "precio_clp": 14603,
+          "vendidos": "+50",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Mesa Bandeja De Niños Viajes Silla De Automóvil O Coche",
+          "precio_clp": 13990,
+          "vendidos": "+500",
+          "opiniones": 86,
+          "ventas_estimadas": 1075,
+          "url": "https://articulo.mercadolibre.cl/MLC-638695326"
+        },
+        {
+          "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Coche Sillas Rosa",
+          "precio_clp": 14603,
+          "vendidos": "+50",
+          "opiniones": 6,
+          "ventas_estimadas": 75,
+          "url": "https://www.mercadolibre.cl/mesa-organizador-silla-auto-viaje-para-bebe-color-rosa/p/MLC2082998375"
+        }
+      ],
+      "competencia": {
+        "fecha": "2026-12-01",
+        "catalogo": {
+          "hay": true,
+          "url": "https://www.mercadolibre.cl/mesa-organizador-silla-auto-viaje-para-bebe-color-rosa/p/MLC2082998375",
+          "precio_ganador_clp": 14603,
+          "vendedores": null,
+          "ganador_full": false
+        },
+        "competidores": [
+          {
+            "titulo": "Mesa Bandeja De Niños Viajes Silla De Automóvil O Coche",
+            "url": "https://articulo.mercadolibre.cl/MLC-638695326",
+            "precio_clp": 13990,
+            "vendidos": "+500",
+            "nota": 4.6,
+            "opiniones": 86,
+            "full": false,
+            "variante": "azul con portacelular (también negro y rosa en otras publicaciones); vendedor WAWALANDIA MercadoLíder, llega hoy",
+            "resenas_bajas": [
+              {
+                "estrellas": 1,
+                "texto": "Indeble, no cumple lo que ofrece pues se debe montar sobre los pies de los bebés... el portador de tablet o celular es pequeño"
+              },
+              {
+                "estrellas": 1,
+                "texto": "Diseño rexibido no es el da la foto."
+              },
+              {
+                "estrellas": 2,
+                "texto": "Es un poco indeble poco firme."
+              },
+              {
+                "estrellas": 3,
+                "texto": "El producto no es lo que esperaba la bandeja no tiene la suficiente rigidez."
+              },
+              {
+                "estrellas": 3,
+                "texto": "No es la calidad que esperaba."
+              }
+            ],
+            "preguntas": [
+              {
+                "p": "Que color es esta?",
+                "r": "¡Hola! El producto está disponible en tres colores: negro, rosa y azul..."
+              },
+              {
+                "p": "No aparece el botón para seleccionar color",
+                "r": "Si tenemos una publicacion de color azul exclusivamente, saludos"
+              },
+              {
+                "p": "Azul tiene? O otro color para niño?",
+                "r": "Si tenemos una publicacion de color azul exclusivamente, saludos"
+              },
+              {
+                "p": "Necesito una azul",
+                "r": "Hola buenos días, si en la publicación de la mesa azul puedes realizar la compra. Saludos"
+              }
+            ]
+          },
+          {
+            "titulo": "Mesa Bandeja Para Viaje Niño Multifunción Coche Sillas Rosa",
+            "url": "https://www.mercadolibre.cl/mesa-organizador-silla-auto-viaje-para-bebe-color-rosa/p/MLC2082998375",
+            "precio_clp": 14603,
+            "vendidos": "+50",
+            "nota": 4.3,
+            "opiniones": 6,
+            "full": false,
+            "variante": "rosa; vendedor JOHANANMARQUEZ, llega hoy",
+            "resenas_bajas": [],
+            "preguntas": []
+          }
+        ],
+        "dato": "real"
+      },
       "dato": "real"
     }
   }
