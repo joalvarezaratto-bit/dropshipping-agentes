@@ -1539,6 +1539,67 @@
         }
       ],
       "omitidos": "masajeadores EMS y lápiz de acupuntura (aparatos de salud); pañales y toallitas (marcas)"
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "masajeadores eléctricos (el dueño pidió considerarlos)",
+      "palabras": [
+        "masajeador",
+        "masajeador cuello",
+        "pistola masajeadora",
+        "masajeador ojos"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Alfombra masajeadora EMS pies (Meibo, negra)",
+          "dropi_clp": 2550,
+          "ml": "$9.990 (+25), $11.900–11.990 sin ventas visibles",
+          "resultado": "casi: a $11.990 pasa ($3.935 con factura) pero las ventas probadas son a $9.990, donde gana $2.754 (bajo el piso de $3.000)"
+        },
+        {
+          "producto": "Masajeador eléctrico de cuero cabelludo (Oferfly)",
+          "dropi_clp": 5000,
+          "ml": "$11.230–25.000 casi sin ventas visibles",
+          "resultado": "casi: a $14.990 pasa solo con factura ($3.647) y no hay prueba de demanda"
+        },
+        {
+          "producto": "Pistola masajeadora grande 4 cabezales (Diamac)",
+          "dropi_clp": 11990,
+          "ml": "$30.990 (+1000)",
+          "resultado": "casi: techo a $30.990 es ~$10.764; cuesta $1.226 más"
+        },
+        {
+          "producto": "Mini pistola masajeadora (N-Ofertas / Anaconda)",
+          "dropi_clp": 5990,
+          "ml": "$7.615–9.537 con +100/+500",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Mini masajeador EMS mariposa (Bentec 2x$4.900, Meibo pack 3 $4.800)",
+          "dropi_clp": 4800,
+          "ml": "$1.889–5.690",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Masajeador cuello y espalda shiatsu con calor (Vida y Hogar / Meibo)",
+          "dropi_clp": 11250,
+          "ml": "$11.620 (+10mil); Howell $24.990 (+10mil)",
+          "resultado": "no: techo a $24.990 es ~$7.977"
+        },
+        {
+          "producto": "Almohada masajeadora en U recargable (Tendenza $9.750 / Chile Mayorista $8.500)",
+          "dropi_clp": 8500,
+          "ml": "$12.999 (+50), $19.990 (+25)",
+          "resultado": "no: a $19.990 gana menos de $1.300"
+        },
+        {
+          "producto": "Masajeador de ojos",
+          "dropi_clp": null,
+          "ml": "$12.850–19.742 con +25/+50",
+          "resultado": "no hay en Dropi"
+        }
+      ],
+      "nota": "El dueño (2026-12-01) dijo que los masajeadores eléctricos sí pueden ser buena opción: ya no se omiten. Revisar SEC (aparato eléctrico) y no prometer efectos médicos."
     }
   ]
 }
