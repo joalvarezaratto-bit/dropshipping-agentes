@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-01T23:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -18436,6 +18436,86 @@
     "Aparato de medición: no prometer medir DC si es solo AC"
    ],
    "motivo_descarte": "El modelo de Dropi es DT266, que en ML se vende a ~$9.000 con pocas ventas."
+  },
+  {
+   "id": "P-200",
+   "nombre": "Multiherramienta alicate plegable de acero inoxidable 13 a 19 en 1",
+   "descripcion": "Alicate plegable con pinzas, cuchillo, sierra, destornilladores. Sin marca, con funda.",
+   "nicho": "herramientas, camping y pesca, auto",
+   "precio_estimado_clp": 17990,
+   "carril": "mercadolibre",
+   "fuente": "mercadolibre_chile",
+   "evidencia": "Estimado: Paris 13 en 1 $14.990 (búsqueda web 2026-12-01); ML sin confirmar. Falta /ml: si el modelo sin marca está bajo $15.000 se descarta.",
+   "url": "https://www.paris.cl/multiherramienta-con-alicate-MKENT8ULH8.html",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cola",
+     "nota": "Cazador (mercadolibre_chile)"
+    }
+   ]
+  },
+  {
+   "id": "P-201",
+   "nombre": "Kit de reparación de pinchazos con mechas para neumáticos de auto y moto",
+   "descripcion": "Kit con mechas, punzón y lima para pinchazos hasta 6 mm.",
+   "nicho": "auto y moto",
+   "precio_estimado_clp": 19990,
+   "carril": "ambos",
+   "fuente": "mercadolibre_chile",
+   "evidencia": "Estimado: Paris $19.990 (Protech, 2026-12-01); Falabella $15.990. Precio ML sin leer; necesita /ml.",
+   "url": "https://www.paris.cl/kit-de-reparacion-de-pinchazos-de-neumaticos-para-auto-y-moto-MK62MNN2UO.html",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cola",
+     "nota": "Cazador (mercadolibre_chile)"
+    }
+   ]
+  },
+  {
+   "id": "P-202",
+   "nombre": "Kit de herramientas para bicicleta con bombín, parches y bolso",
+   "descripcion": "Bolso con bombín, parches, cucharas, llave hexagonal y multiherramienta.",
+   "nicho": "ciclismo",
+   "precio_estimado_clp": 17990,
+   "carril": "mercadolibre",
+   "fuente": "mercadolibre_chile",
+   "evidencia": "Estimado: Falabella kit similar $15.990 (2026-12-01); mucha competencia, riesgo de guerra de precios; necesita /ml.",
+   "url": "https://www.easy.cl/kit-de-herramientas-para-bici-set-para-ciclistas-pinchazo-mkk5sk3vin/p",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cola",
+     "nota": "Cazador (mercadolibre_chile)"
+    }
+   ]
+  },
+  {
+   "id": "P-203",
+   "nombre": "Nivel láser de línea cruzada autonivelante (verde, sin marca)",
+   "descripcion": "Nivel láser de cruz a pilas, autonivelante, soporte magnético.",
+   "nicho": "herramientas de medición",
+   "precio_estimado_clp": 27990,
+   "carril": "mercadolibre",
+   "fuente": "mercadolibre_chile",
+   "evidencia": "Estimado: Ficha en ML sin precio ni ventas visibles; precio estimado, no dato de mercado; necesita /ml.",
+   "url": "https://articulo.mercadolibre.cl/MLC-2348092350-nivel-laser-nivel-laser-de-linea-cruzada-con-2-puntos-de-pl-_JM",
+   "estado": "cola",
+   "creado": "2026-12-01",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cola",
+     "nota": "Cazador (mercadolibre_chile)"
+    }
+   ]
   }
  ]
 }
