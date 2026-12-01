@@ -1322,6 +1322,151 @@
         "juguetes organizador",
         "casita (solo moldes)"
       ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "más productos que pasen (ronda 2, sin límite de candidatos); recorrido amplio de Dropi + más vendidos de ML (bebés seguridad, ciclismo, auto limpieza, textiles, seguridad)",
+      "palabras": [
+        "mascota",
+        "bebedero",
+        "cocina",
+        "baranda",
+        "espejo bebe",
+        "aspiradora auto",
+        "camara wifi",
+        "alfombra",
+        "bebe",
+        "auto"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Fuente de agua gatos 2,4 L con filtro (Meibo 'Sbebedero automático')",
+          "dropi_clp": 8500,
+          "ml": "$17.990 con +1000 (mismo modelo redondo)",
+          "resultado": "casi: techo a $17.990 es ~$7.166; a $19.980 queda en 18%"
+        },
+        {
+          "producto": "Fuente de agua cuadrada blanca (Meibo / N-Ofertas)",
+          "dropi_clp": 7500,
+          "ml": "$18.328 sin ventas visibles; otras a $13.990",
+          "resultado": "no: 18% y sin prueba de demanda"
+        },
+        {
+          "producto": "Limador/recortador de uñas mascotas (Oferfly)",
+          "dropi_clp": 7000,
+          "ml": "$11.990–17.279 con +100/+500",
+          "resultado": "no: bajo 20%"
+        },
+        {
+          "producto": "Cepillo a vapor mascotas (varios)",
+          "dropi_clp": 3800,
+          "ml": "$1.999–4.035 con +1000/+5mil",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Cepillo secador mascotas 2 en 1 (Casa Vital)",
+          "dropi_clp": 6990,
+          "ml": "$7.190–8.900 con +500/+1000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Mochila astronauta mascotas (Tendenza)",
+          "dropi_clp": 10400,
+          "ml": "$8.026–10.488",
+          "resultado": "no"
+        },
+        {
+          "producto": "Máquina cortapelo mascotas (Diamac)",
+          "dropi_clp": 11900,
+          "ml": "$7.890–9.000 con +10mil",
+          "resultado": "no"
+        },
+        {
+          "producto": "Afilador eléctrico (Tropi Market)",
+          "dropi_clp": 5200,
+          "ml": "$2.565–7.990",
+          "resultado": "no"
+        },
+        {
+          "producto": "Extensor grifo cascada 4 modos (Diamac)",
+          "dropi_clp": 4500,
+          "ml": "$2.990–9.196 sin ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Rack escurridor 85 cm (Meibo)",
+          "dropi_clp": 15000,
+          "ml": "$14.980–18.100 con +50",
+          "resultado": "no"
+        },
+        {
+          "producto": "Dispensador papel cocina 3 en 1 (Tendenza)",
+          "dropi_clp": 8450,
+          "ml": "$6.230–7.890 con +1000/+10mil",
+          "resultado": "no"
+        },
+        {
+          "producto": "Baranda cama niños (Pro Outdoor)",
+          "dropi_clp": 22990,
+          "ml": "$16.480–19.989 con +1000",
+          "resultado": "no: Dropi más caro"
+        },
+        {
+          "producto": "Aspiradora auto 12V (Importclick)",
+          "dropi_clp": 6990,
+          "ml": "$3.617–8.228 con +1000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Alfombra masajeadora EMS pies (Duma-Express)",
+          "dropi_clp": 5990,
+          "ml": "$4.000–11.990 sin ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Tendedero retráctil 80 cm (Tendenza)",
+          "dropi_clp": 14500,
+          "ml": "$13.990–19.990",
+          "resultado": "no"
+        },
+        {
+          "producto": "Compresor aire auto metálico (Innova)",
+          "dropi_clp": 9300,
+          "ml": "$7.970–16.990 sin ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Organizador asiento trasero (RVG)",
+          "dropi_clp": 6500,
+          "ml": "$2.288–10.990",
+          "resultado": "no"
+        },
+        {
+          "producto": "Calienta mamaderas USB (Airam)",
+          "dropi_clp": 9990,
+          "ml": "$6.974–13.990",
+          "resultado": "no"
+        },
+        {
+          "producto": "Aspirador nasal bebé (Tendenza)",
+          "dropi_clp": 9490,
+          "ml": "$9.899 con +5mil; $11.470 con +500",
+          "resultado": "no"
+        },
+        {
+          "producto": "Mopa giratoria con balde (Zazou)",
+          "dropi_clp": 9990,
+          "ml": "$6.970–14.990 sin ventas",
+          "resultado": "no"
+        }
+      ],
+      "sin_resultado": [
+        "baranda (solo 1 a $22.990)",
+        "espejo bebe"
+      ],
+      "omitidos": [
+        "Monitor de latidos fetal: aparato médico, no lo consideramos"
+      ]
     }
   ]
 }
