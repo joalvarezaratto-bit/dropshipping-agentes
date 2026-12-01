@@ -9858,7 +9858,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.falabella.com/falabella-cl/shop/dinamo",
-   "estado": "juez",
+   "estado": "HOLD",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -9900,6 +9900,11 @@
      "fecha": "2026-11-29",
      "etapa": "juez",
      "nota": "Finanzas completas con costo estimado; margen esperado -10% a $29.990; espera al Juez (no puede dar TEST)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "HOLD",
+     "nota": "Juez: HOLD 22/100; costo estimado, precio de modelo idéntico $18.990 probablemente deja margen negativo; revisar 2026-12-08"
     }
    ],
    "legal": {
@@ -10007,6 +10012,19 @@
     "compite": false,
     "nota": "Ningún precio que compita da 40%; costo estimado",
     "fecha": "2026-11-29"
+   },
+   "juez": {
+    "decision": "HOLD",
+    "puntaje": 22,
+    "fecha": "2026-12-01",
+    "revisar_en": "2026-12-08",
+    "falta": [
+     "costo real en Chile (Dropi/mayorista) del mismo modelo",
+     "comparar modelo con ML $18.990 (+1000 vendidos)",
+     "SEC y UN 38.3 de la batería",
+     "segundo proveedor con precio"
+    ],
+    "nota": "Costo y margen estimados; MEDING pide mínimo 500 u; ML más barata con +100 vendidos $18.990 deja margen negativo"
    }
   },
   {
