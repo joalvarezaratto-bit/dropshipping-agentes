@@ -493,7 +493,8 @@ function hojaHTML(x){const h=x.hoja;if(!h)return"";const S=h.semaforo,li=a=>(a||
   <tr><td>🟢 Excelente</td><td>hasta ${clp(S.verde.con)}</td><td>hasta ${clp(S.verde.sin)}</td></tr>
   <tr><td>🟡 Sirve</td><td>hasta ${clp(S.amarillo.con)}</td><td>hasta ${clp(S.amarillo.sin)}</td></tr>
   <tr><td>🔴 No comprar</td><td>más de ${clp(S.amarillo.con)}</td><td>más de ${clp(S.amarillo.sin)}</td></tr></table>
-  ${h.plan_b?`<p class="small">${esc(h.plan_b)}</p>`:""}
+  ${h.por_que?`<p class="small"><b>Por qué venderlo a ${clp(h.precio_venta_clp)}:</b> ${esc(h.por_que)}</p>`:""}
+  ${h.plan_b?`<p class="small"><b>Plan B:</b> ${esc(h.plan_b)}</p>`:""}
   <h5>Preguntas al vendedor</h5><ol>${li(h.preguntas)}</ol>
   <h5>Revisar con tus manos</h5><ul>${li(h.revisar)}</ul>
   <h5>Qué anotar y fotografiar</h5><ul>${li(h.anotar)}</ul>

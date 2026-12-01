@@ -66,48 +66,257 @@
       "buscar": "Mini inflador portátil recargable con manómetro digital (auto, bici, balones)",
       "precio_ml_clp": 25850,
       "vendidos_ml": "+1000 vendidos",
-      "precio_maximo_clp": 10340,
+      "precio_maximo_clp": 7550,
       "precio_ideal_clp": 7760,
       "demanda_constante": "si",
       "nota": "Candidato del plan. SOLO si trae sello SEC en la caja o el cargador. Sin SEC no se compra.",
       "ml_url": "https://listado.mercadolibre.cl/inflador-portatil-recargable",
-      "resultado": null
+      "resultado": null,
+      "hoja": {
+        "fecha": "2026-11-30",
+        "precio_venta_clp": 18990,
+        "por_que": "El ganador del catálogo vende a $18.930 con Full y más de 5 mil vendidos, y otro a $18.818. Somos cuenta nueva y no le vamos a ganar el catálogo, pero a $18.990 quedamos en su mismo rango y bajo $19.990, donde el envío cuesta $1.060 y no $3.400. Pasar de $19.990 no conviene: a $24.990 el costo máximo es casi igual ($7.560) y quedaríamos $6.000 más caros que el que más vende.",
+        "peso_supuesto": "Más de 0,3 kg con la caja (el mini inflador con batería, cable y boquillas suele pesar 0,4 a 0,6 kg; es estimado). Por eso se usa el envío de $1.060 (bajo $19.990) y $3.400 (desde $19.990). Si pesara 0,3 kg o menos, los máximos suben unos $50.",
+        "plan_b": "Es el mismo producto con otro nombre. Si no está el mini con pantalla, busca \"compresor portátil recargable\" o \"inflador inalámbrico con linterna/power bank\". Los máximos son los mismos: con factura $7.550 y sin factura $6.350 (verde $5.290 y $4.450). Si es la versión más grande (150 PSI con power bank) y se vendiera a $24.990, los máximos casi no cambian: $7.560 con factura y $6.350 sin factura. No subas el tope por ser \"más potente\". El inflador de 12V (al encendedor del auto) es otro producto. No tiene batería, así que tiene menos riesgo de SEC y de litio, pero no tenemos su competencia en ML. Solo anota precio y foto, no lo compres. MeiggsStore lo publica a $12.441 y $15.246 por internet, sobre el máximo. No hay piezas sueltas que sirvan. Referencia real: en MeiggsStore online los recargables están a $23.716 y $29.222 (mínimo 3), tres o cuatro veces el máximo. Hay que encontrar en el local uno mucho más barato.",
+        "semaforo": {
+          "verde": {
+            "con": 5290,
+            "sin": 4450
+          },
+          "amarillo": {
+            "con": 7550,
+            "sin": 6350
+          }
+        },
+        "preguntas": [
+          "¿Cuánto vale 1 unidad? ¿Y cuánto cada una si llevo 3 o 5?",
+          "¿Da factura o solo boleta? ¿El precio incluye IVA?",
+          "¿Tiene sello SEC? ¿Dónde está: en la caja, el equipo o el cable? ¿Tiene la certificación de la batería (UN38.3)?",
+          "¿Qué trae la caja? ¿Viene el cable USB-C y las boquillas para auto, bici y balón?",
+          "¿De cuántos mAh es la batería? ¿Cuántos neumáticos de auto infla con una carga?",
+          "¿Se apaga solo al llegar a la presión elegida? ¿Cuánto rato puede funcionar seguido sin calentarse?",
+          "¿Tiene garantía? Si falla en el primer mes, ¿me lo cambian?",
+          "¿Siempre tiene stock? ¿Cuánto se demora en reponer si vendo 10 o 20?",
+          "¿Tiene marca o viene sin logo? ¿Tiene un video o fotos propias del producto?"
+        ],
+        "revisar": [
+          "Busca el sello SEC en la caja, el equipo o el cable. Si no está, no se compra.",
+          "Abre la caja: que venga sellada y con el cable USB-C y las boquillas. En ML se quejan de cajas abiertas a las que les faltaba el cable.",
+          "Préndelo: que cargue, que la pantalla marque la presión, que cambien las unidades (PSI/BAR) y que funcionen los botones. En ML se quejan de que los botones dejan de funcionar.",
+          "Pruébalo inflando algo (una pelota o la rueda de una bici): que se corte solo al llegar a la presión y que no se caliente ni huela a quemado.",
+          "Revisa que la carcasa no tenga grietas, que la boquilla de rosca no tenga juego y que ningún logo copie una marca conocida (hay riesgo de patente en infladores)."
+        ],
+        "anotar": [
+          "Precio por 1 y por 3-5, si da factura o boleta, y nombre y número del local.",
+          "Foto del sello SEC y de la etiqueta de la batería (mAh, voltaje, UN38.3 si sale).",
+          "Foto de la caja por todos los lados y de todo lo que trae adentro.",
+          "Garantía, stock y plazo de reposición que te dijeron.",
+          "Peso aproximado con la caja (si pasa de 0,3 kg, como se supuso)."
+        ],
+        "si_sirve": "Si cuesta lo del verde o del amarillo, puedes llevar 1 muestra si decides. Si cuesta más, es rojo: no compres y anota igual. Sin sello SEC visible no se compra aunque sea barato. Tampoco si no trae cable o boquillas, si no se corta solo o si copia una marca.",
+        "falta": [
+          "Precio real en el local de Meiggs: solo tenemos MeiggsStore por internet ($23.716 y $29.222 los recargables, mínimo 3 unidades), todos sobre el máximo.",
+          "Si el producto de Meiggs tiene sello SEC y UN38.3: la ficha online no lo menciona.",
+          "Comisión real de la categoría en ML (se usó el 17% prudente) y peso real con la caja.",
+          "Costo en Dropi: la sesión estaba cerrada y no se pudo leer.",
+          "Número de vendedores en la ficha de catálogo MLC46418020.",
+          "Riesgo de patente en infladores: Legal lo marca en riesgo y nadie lo ha revisado.",
+          "El tablero tiene P-136 como descartado (costo $29.222 sobre el techo de $10.340). Ese techo es solo el 40% de $25.850. Con todas las reglas, a $18.990 el máximo real es $7.550."
+        ]
+      }
     },
     {
       "id": "P-115",
       "buscar": "Mochila de emergencia para sismos (o la mochila + linterna, manta térmica, silbato, botiquín por separado)",
       "precio_ml_clp": 33699,
       "vendidos_ml": "+100 vendidos",
-      "precio_maximo_clp": 13480,
+      "precio_maximo_clp": 9880,
       "precio_ideal_clp": 10110,
       "demanda_constante": "si",
       "nota": "Candidato del plan. Si no hay kit armado, pregunta precio de cada pieza: lo armamos nosotros.",
       "ml_url": "https://listado.mercadolibre.cl/mochila-de-emergencia",
-      "resultado": null
+      "resultado": null,
+      "hoja": {
+        "fecha": "2026-11-30",
+        "precio_venta_clp": 29990,
+        "por_que": "En ML las mochilas que más venden (+100) cuestan $29.990 a $37.270, con una mediana de $33.699 entre las que tienen ventas. Somos una cuenta nueva sin reputación, así que entramos al nivel de la más barata que vende bien ($29.990) y no sobre la líder. Bajar de $19.990 no se puede: un kit para 2 personas no vale tan poco. A $29.990 pagamos el envío gratis de $3.400 de todas formas.",
+        "peso_supuesto": "Más de 0,3 kg, así que usé la tarifa más alta de la fórmula: $3.400 a $29.990. Un kit para 2 personas probablemente pesa más de 1,5 kg (estimado). La tabla del manual llega solo hasta 1,5 kg, así que el envío real podría costar más y los topes bajarían. Pesa el kit en la tienda.",
+        "plan_b": "Si no hay kit armado, se cotiza pieza por pieza: mochila, linterna sin enchufe, silbato, manta térmica, botiquín sin medicamentos, poncho, guantes y mascarillas que no digan \"médica\". Los topes son los mismos y valen para la SUMA de todas las piezas más la mochila: $9.880 con factura y $8.300 sin factura (verde: $6.310 / $5.300). Si solo hay kit para 1 persona, sería otro producto más barato. Calculado a $24.990 (precio estimado: no hay competencia leída para kit de 1 persona), sirve hasta $7.560 con factura y $6.350 sin factura (verde: $4.580 / $3.850). Ese precio hay que confirmarlo en ML antes de comprar. Si solo venden la mochila vacía, no sirve sola: anotar el precio y nada más.",
+        "semaforo": {
+          "verde": {
+            "con": 6310,
+            "sin": 5300
+          },
+          "amarillo": {
+            "con": 9880,
+            "sin": 8300
+          }
+        },
+        "preguntas": [
+          "¿Cuánto vale 1 kit y cuánto por 3 y por 5?",
+          "¿Me da factura o solo boleta? ¿El precio cambia con factura?",
+          "¿Qué trae exactamente? ¿Me da la lista escrita, pieza por pieza y con cantidades?",
+          "¿Es para 1 o para 2 personas? ¿Cuánto pesa el kit armado?",
+          "La linterna o la radio: ¿usan pilas o batería recargable? Si es recargable, ¿tiene sello SEC? ¿Las pilas o baterías tienen certificado UN38.3?",
+          "El botiquín: ¿trae algún medicamento o pastilla? (lo necesito SIN medicamentos) ¿Las mascarillas dicen 'médica' o 'quirúrgica'?",
+          "¿De qué material es la mochila? ¿Es impermeable? ¿Cuántos litros tiene?",
+          "¿Tiene garantía o cambio si viene una pieza mala? ¿Puedo volver a comprar el mismo kit en 2-3 semanas? ¿Cuánto stock tiene?",
+          "Si no lo vende armado, ¿cuánto cuesta cada pieza por separado?"
+        ],
+        "revisar": [
+          "Abre un kit y cuenta las piezas contra la lista. Que no falte nada de lo que prometen.",
+          "Prende la linterna y la radio con sus pilas. Una reseña de la competencia dice: la linterna sirve, la radio no.",
+          "Busca el sello SEC en cualquier cosa recargable y mira si la pila trae marca o datos. Si es recargable y no tiene SEC, no sirve.",
+          "Revisa el botiquín: no debe traer remedios, y las gasas tienen que venir selladas y con fecha de vencimiento.",
+          "Tira de las costuras, las tiras y el cierre de la mochila. La competencia reconoce 'tela e insumos muy baratos'.",
+          "Revisa que la mochila no tenga marcas ni logos copiados."
+        ],
+        "anotar": [
+          "Nombre del local, número de puesto, vendedor y teléfono o WhatsApp.",
+          "Precio por 1, por 3 y por 5, y si es con factura o con boleta.",
+          "Foto de la lista de lo que trae y de todas las piezas puestas sobre una mesa.",
+          "Fotos de los sellos (SEC, UN38.3), de las pilas o baterías y de la etiqueta de la mochila.",
+          "Peso aproximado del kit armado, para calcular el envío real."
+        ],
+        "si_sirve": "Si el costo queda en verde o amarillo, puedes llevar 1 muestra si tú lo decides. Si queda en rojo (sobre $9.880 con factura o $8.300 sin factura), no lo compres, pero anota el precio igual. No se compra aunque sea barato si: trae medicamentos, algo recargable no tiene sello SEC, las mascarillas dicen \"médica\", trae comida o agua, o tiene una marca copiada.",
+        "falta": [
+          "Costo real: no hay ningún precio de proveedor. Dropi tenía la sesión cerrada, en AliExpress solo había la mochila vacía y no se encontraron mayoristas chilenos.",
+          "Peso real del kit y cargo de envío si pasa de 1,5 kg (no está en la tabla del manual).",
+          "Comisión exacta de la categoría en ML: usé 17%, que es lo prudente.",
+          "Precio de un kit para 1 persona en ML: no hay competencia leída. Los $24.990 del plan B son un estimado.",
+          "Si el UN38.3 y el SEC aplican a pilas comunes no recargables: confirmarlo con Legal."
+        ]
+      }
     },
     {
       "id": "P-084",
       "buscar": "Ahumador de cócteles manual (tapa de madera + chips de madera, sin soplete)",
       "precio_ml_clp": 18915,
       "vendidos_ml": "+100 vendidos",
-      "precio_maximo_clp": 7570,
+      "precio_maximo_clp": 5690,
       "precio_ideal_clp": 5670,
       "demanda_constante": "parcial",
       "nota": "Candidato del plan. Vende más como regalo.",
       "ml_url": "https://listado.mercadolibre.cl/ahumador-cocteles",
-      "resultado": null
+      "resultado": null,
+      "hoja": {
+        "fecha": "2026-11-30",
+        "precio_venta_clp": 14990,
+        "por_que": "En ML el ahumador más vendido del catálogo cuesta $12.990, y otros kits con +100 ventas están a $13.640 y $8.305. El kit de $18.915 trae soplete y el nuestro no. Con una cuenta nueva sin reputación no podemos cobrar más que ellos, así que $14.990 queda bajo $19.990 (envío barato de $1.060) y cerca de lo que vende. Este cálculo es mío: el informe del analista de competencia no estaba entre los archivos que tenía que leer. Por eso la estrategia completa (escenarios, catálogo y precio piso) no viene en esta hoja.",
+        "peso_supuesto": "Estimado: más de 0,3 kg por la tapa de madera, varios frascos de virutas y la caja de regalo, y además ML cobra por volumen. Por eso usé el envío alto: $1.060 si el precio es menor a $19.990 y $3.400 desde $19.990. Si pesa hasta 0,3 kg, los máximos suben unos $60.",
+        "plan_b": "Si solo hay el kit completo con soplete, véndelo a $18.990: máximo amarillo $7.550 con factura y $6.350 sin factura; verde (30%) $5.290 con factura y $4.450 sin factura. Ojo: el soplete usa gas butano, que suele venir sin carga, y el ML del dueño lo tiene que permitir (revisar Legal antes). Si venden solo la tapa de madera, sin virutas, el máximo de $5.690 (con factura) o $4.780 (sin factura) tiene que cubrir la tapa y además las virutas compradas aparte. El precio de las virutas en Meiggs no se conoce: pregúntalo. Si no llega, no sirve. En el plan B no cambia el precio de $14.990.",
+        "semaforo": {
+          "amarillo": {
+            "con": 5690,
+            "sin": 4780
+          },
+          "verde": {
+            "con": 3910,
+            "sin": 3290
+          }
+        },
+        "preguntas": [
+          "¿Cuánto cuesta 1 kit de ahumador de tapa de madera con virutas, y cuánto cada uno si llevo 3 o 5?",
+          "¿Me da factura o solo boleta? ¿Con factura cambia el precio?",
+          "¿Qué trae exactamente el kit: tapa, filtro o rejilla, cuántos frascos de virutas y de qué maderas, cuchara, cepillo, caja de regalo?",
+          "¿Las virutas vienen selladas, con etiqueta y origen? ¿Entraron con permiso SAG? (Legal pidió revisarlo)",
+          "¿La tapa es de madera maciza y con qué está tratada? ¿Tiene algún sello o certificado de uso con alimentos?",
+          "¿Funciona con encendedor común o necesita soplete? ¿Tienen la versión con soplete y cuánto cuesta?",
+          "¿Tiene alguna marca o logo (por ejemplo, Smoking Gun) o es genérico sin marca?",
+          "¿Qué garantía tiene si llega rajado o el filtro viene roto? ¿Me lo cambian?",
+          "¿Siempre tienen stock? ¿Puedo volver a comprar en 1 o 2 semanas al mismo precio?"
+        ],
+        "revisar": [
+          "Que la tapa no tenga grietas, astillas ni olor a barniz o a químico. Que asiente bien sobre un vaso (pide uno para probar).",
+          "Que el filtro o la rejilla de metal vengan bien fijos. El humo débil es la queja principal en ML.",
+          "Que los frascos de virutas estén bien cerrados, con etiqueta de la madera y sin humedad ni moho.",
+          "Que no tenga logo ni marca de otra empresa (ni Smoking Gun ni otra). Si lo tiene, no se compra.",
+          "Si trae soplete: que tenga traba de seguridad y que no quede encendido al soltarlo (otra queja real de ML).",
+          "Que la caja se vea bien para regalo y calcula el tamaño (el peso cambia el envío)."
+        ],
+        "anotar": [
+          "El precio por 1 y por 3-5, si es con factura o boleta, y el nombre, número y galería de la tienda.",
+          "Una foto del kit completo abierto, otra de la caja y otra de la etiqueta de las virutas (origen y SAG si aparece).",
+          "La foto de cualquier logo, marca o sello que traiga.",
+          "Las medidas de la caja y el peso aproximado del kit completo.",
+          "Si tienen la versión con soplete: su precio y qué trae."
+        ],
+        "si_sirve": "Si cae en verde o amarillo, puedes llevar 1 muestra si tú lo decides; si es rojo (más caro que el amarillo), no compres, pero anota todo igual. Se anula aunque sea barato si: tiene logo o marca de otra empresa (Smoking Gun u otra), las virutas vienen sin etiqueta ni origen, o la madera huele a químico.",
+        "falta": [
+          "No tengo el informe del analista de competencia: el precio y los máximos salen solo de ml_chrome. Falta la estrategia completa (escenarios, ganar el catálogo y precio piso).",
+          "No hay ningún precio real de Meiggs: es la primera cotización local. En Dropi no hay ahumadores y los mayoristas solo muestran precio al público (Lider $27.990).",
+          "El costo real de AliExpress ($10.100 con descuento para nuevos compradores, $12.019 con IVA) ya supera el máximo. Por eso el producto quedó descartado en el tablero.",
+          "El peso real y el tamaño de la caja.",
+          "Si las virutas de madera necesitan permiso SAG para venderse (Legal lo marcó en_riesgo, estimado).",
+          "La revisión de patente y marca Smoking Gun en INAPI (Legal en_riesgo).",
+          "Si el precio de $14.990 sin soplete se vende con una cuenta nueva: es estimado, no está probado."
+        ]
+      }
     },
     {
       "id": "P-094",
       "buscar": "Kit de armado 3D de madera con mecanismo (pista de canicas, caja musical)",
       "precio_ml_clp": 19980,
       "vendidos_ml": "+50 vendidos",
-      "precio_maximo_clp": 7990,
+      "precio_maximo_clp": 7550,
       "precio_ideal_clp": 5990,
       "demanda_constante": "parcial",
       "nota": "Candidato del plan, baja prioridad: en ML casi no se vende (máx. +50). Lo único que se vende (+50) es el de Robotime a $19.980: el techo se calcula con eso.",
       "ml_url": "https://listado.mercadolibre.cl/rompecabezas-3d-madera-mecanico",
-      "resultado": null
+      "resultado": null,
+      "hoja": {
+        "fecha": "2026-11-30",
+        "precio_venta_clp": 18990,
+        "por_que": "En ML lo único que se vende es el Robotime (de marca) a $19.980 con +50 vendidos (dato real, 28-11-2026). El resto está entre $40.000 y $44.000 y no muestra ventas. Somos cuenta nueva y vendemos un modelo genérico, así que conviene quedar $1.000 bajo la marca. Además quedamos bajo $19.990 y el envío cuesta $1.060 y no $3.400. Si lo subes a $19.990, el costo máximo baja a $5.230 con factura.",
+        "peso_supuesto": "Supuse más de 0,3 kg y usé la tarifa más alta (envío $1.060 a $18.990). Es un kit de madera en caja plana. Es un estimado: no hay peso real. ML cobra por el mayor entre el peso real y el volumétrico.",
+        "plan_b": "1) Si solo hay caja musical a manivela (sin pilas) en vez de pista de canicas, sirve igual, a $18.990 y con los mismos máximos: verde $5.290/$4.450 y amarillo $7.550/$6.350 (con/sin factura). 2) Si solo hay un kit más grande y \"premium\", parecido a ROKR, podría venderse a $24.990 con máximo $7.560 con factura y $6.350 sin factura. Pero a ese precio no hay ventas probadas en ML, así que no es mejor negocio que el de $18.990. 3) Si la caja es más chica y pesa menos de 0,3 kg, los máximos a $18.990 suben solo unos $60. 4) No sirve como reemplazo la pista de canicas de bloques plásticos (MeiggsStore, $5.702 y $12.355): es otro producto. 5) Si el kit trae logo Robotime o ROKR, no se compra (riesgo de marca). Pide el mismo modelo sin logo o pasa a otro local. 6) Si está sobre $7.550 con factura (o $6.350 sin factura), anota todo y no lo compres.",
+        "semaforo": {
+          "amarillo": {
+            "con": 7550,
+            "sin": 6350
+          },
+          "verde": {
+            "con": 5290,
+            "sin": 4450
+          }
+        },
+        "preguntas": [
+          "¿Cuánto vale 1 unidad? ¿Y cuánto cada una si llevo 3 o si llevo 5?",
+          "¿Me da factura? ¿El precio es con IVA o más IVA? Si es solo boleta, ¿cuánto queda?",
+          "¿Tiene este mismo kit sin logo ni marca (Robotime o ROKR) en la caja ni en las piezas?",
+          "¿Cuántas piezas trae y qué incluye? ¿Trae canicas, piezas de repuesto, lija, cera para los engranajes e instructivo con dibujos?",
+          "¿Es de plywood cortado a láser? ¿La caja dice edad 14+ y tiene sello CE o EN 71?",
+          "¿Funciona solo a manivela o lleva pilas o motor? Si es recargable o lleva USB, ¿tiene sello SEC?",
+          "Si faltan piezas o el mecanismo se traba, ¿me lo cambian? ¿Cuánto plazo de garantía tiene?",
+          "¿Tienen stock seguido para reponer de 3 a 5 por semana? ¿Lo traen todo el año o solo para Navidad?",
+          "¿Tienen versión pista de canicas y versión caja musical? ¿Cuánto vale cada una?"
+        ],
+        "revisar": [
+          "Que la caja y las piezas no tengan logo de marca (Robotime o ROKR). Tiene que ser genérico.",
+          "Calidad del plywood: que el corte láser esté limpio y sin quemaduras fuertes, que no se astille, y que las piezas salgan fácil de la plancha sin quebrarse.",
+          "Engranajes: que sean gruesos, con dientes parejos y sin piezas torcidas. Las quejas más comunes son que el mecanismo se traba y que faltan piezas.",
+          "Caja sellada y completa: cuenta las planchas contra el instructivo si te dejan abrir una. Busca la edad 14+ y el sello CE o EN 71.",
+          "Que el olor sea a madera y no a químico fuerte: el análisis habla de barniz sin formaldehído.",
+          "Tamaño y peso de la caja: que quepa en una caja de zapatos. Calcula si pasa de 0,3 kg."
+        ],
+        "anotar": [
+          "Precio por 1, por 3 y por 5. Anota si es con factura o boleta y si incluye IVA.",
+          "Nombre del local, número de local o galería, teléfono o WhatsApp, y si hace reposición.",
+          "Foto de la caja por delante y por detrás: modelo, número de piezas, edad, sellos y origen.",
+          "Foto de las planchas de madera y de los engranajes de cerca. Si te dejan, haz un video del mecanismo funcionando.",
+          "Medidas y peso de la caja (aunque sea a ojo) y si hay variante caja musical."
+        ],
+        "si_sirve": "Verde o amarillo: si tú decides, puedes llevar 1 muestra (no 3–5 todavía). Rojo: no compres, pero anota y fotografía igual. Hay cosas que anulan la compra aunque esté barato. Que tenga logo Robotime o ROKR. Que no diga edad 14+. Que sea recargable o lleve USB sin sello SEC. Que el mecanismo se trabe o le falten piezas en la muestra.",
+        "falta": [
+          "No hay precio real en Meiggs. La única cotización es AliExpress: $12.376 con IVA en oferta para nuevos compradores, sin valoraciones, y $31.872 en precio normal. Las dos están sobre el máximo amarillo, así que Meiggs tiene que salir más barato.",
+          "Demanda débil: el más vendido en ML tiene solo +50 ventas, y la regla P4 pide +100. Baja prioridad aunque el costo dé.",
+          "Peso y medidas reales de la caja.",
+          "Si hay versiones sin logo de marca y con sello EN 71 o CE en Meiggs.",
+          "Dropi no se pudo leer: la sesión estaba cerrada.",
+          "No sabemos si en ML ganamos alguna búsqueda contra Robotime siendo cuenta nueva. El precio de $18.990 es una propuesta, no está probado.",
+          "La comisión del 17% es prudente: la oficial puede variar entre 8% y 17% en publicación clásica."
+        ]
+      }
     },
     {
       "id": "P-079",
