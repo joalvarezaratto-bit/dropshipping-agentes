@@ -1225,6 +1225,166 @@
     {
       "palabra": "camara retroceso",
       "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "lampara luna",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "proyector galaxia",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cortina led",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "luz sensor movimiento",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "secador zapatos",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "batidora de mano",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "molinillo electrico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cafetera portatil",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "licuadora portatil",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "hervidor electrico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "fuente agua gato",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "arenero",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cortapelo mascota",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "secador mascota",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "camara mascota",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "irrigador bucal",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "limpiador ultrasonico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "espatula ultrasonica",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cepillo facial electrico",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "lampara uñas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "camara wifi",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "timbre inteligente",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cerradura digital",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mini impresora",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "localizador bluetooth",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "chaleco peso",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "tobilleras peso",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "tabla equilibrio",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "stepper",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "mochila hidratacion",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "camara fotos niños",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "walkie talkie",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "microscopio",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "piano alfombra",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "kit ciencia",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "partidor bateria",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "compresor portatil",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "pulidora inalambrica",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "medidor laser",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "detector metales",
+      "fecha": "2026-12-01"
     }
   ],
   "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'.",
@@ -2791,6 +2951,186 @@
           },
           "resultado": "no: ML $4.990–9.990",
           "fecha": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "Equipo grande Dropi, ronda 15:40",
+      "palabras": [
+        "lampara luna",
+        "proyector galaxia",
+        "cortina led",
+        "luz sensor movimiento",
+        "secador zapatos",
+        "batidora de mano",
+        "molinillo electrico",
+        "cafetera portatil",
+        "licuadora portatil",
+        "hervidor electrico",
+        "fuente agua gato",
+        "arenero",
+        "cortapelo mascota",
+        "secador mascota",
+        "camara mascota",
+        "irrigador bucal",
+        "limpiador ultrasonico",
+        "espatula ultrasonica",
+        "cepillo facial electrico",
+        "lampara uñas",
+        "camara wifi",
+        "timbre inteligente",
+        "cerradura digital",
+        "mini impresora",
+        "localizador bluetooth",
+        "chaleco peso",
+        "tobilleras peso",
+        "tabla equilibrio",
+        "stepper",
+        "mochila hidratacion",
+        "camara fotos niños",
+        "walkie talkie",
+        "microscopio",
+        "piano alfombra",
+        "kit ciencia",
+        "partidor bateria",
+        "compresor portatil",
+        "pulidora inalambrica",
+        "medidor laser",
+        "detector metales"
+      ],
+      "comparados_ml": [
+        {
+          "nombre": "Mini cámara wifi A9",
+          "costo_clp": 4790,
+          "precio_ml_clp": 7500,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Cámara wifi panorámica tipo ampolleta E27",
+          "costo_clp": 7650,
+          "precio_ml_clp": 6803,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Timbre inalámbrico con cámara wifi",
+          "costo_clp": 6000,
+          "precio_ml_clp": 12209,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Mini impresora térmica kawaii gatito",
+          "costo_clp": 6800,
+          "precio_ml_clp": 6100,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Compresor portátil de aire 12V",
+          "costo_clp": 9500,
+          "precio_ml_clp": 14990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Detector de metales pinpointer",
+          "costo_clp": 9000,
+          "precio_ml_clp": 9640,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Licuadora portátil recargable USB",
+          "costo_clp": 3000,
+          "precio_ml_clp": 11990,
+          "resultado": "PASA"
+        },
+        {
+          "nombre": "Lámpara luna RGB con control 18 cm",
+          "costo_clp": 5500,
+          "precio_ml_clp": 6890,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Secador de zapatos esterilizador",
+          "costo_clp": 10000,
+          "precio_ml_clp": 6401,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Batidora de mano portátil 7 velocidades",
+          "costo_clp": 6990,
+          "precio_ml_clp": 4903,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Molinillo eléctrico para café",
+          "costo_clp": 9750,
+          "precio_ml_clp": 9990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Hervidor eléctrico plegable de silicona 600 ml",
+          "costo_clp": 5500,
+          "precio_ml_clp": 6500,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Juguete cámara de fotos para niños",
+          "costo_clp": 7500,
+          "precio_ml_clp": 10920,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Walkie talkie niños pack 2",
+          "costo_clp": 12990,
+          "precio_ml_clp": 14899,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Microscopio infantil kit laboratorio",
+          "costo_clp": 7990,
+          "precio_ml_clp": 13980,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Arenero para gatos 3 bandejas con tamiz",
+          "costo_clp": 11700,
+          "precio_ml_clp": null,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Kit cortapelo mascotas 5 en 1",
+          "costo_clp": 11990,
+          "precio_ml_clp": 20460,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Fuente de agua eléctrica para gato",
+          "costo_clp": 6290,
+          "precio_ml_clp": 13811,
+          "resultado": "casi"
+        },
+        {
+          "nombre": "Irrigador bucal portátil recargable",
+          "costo_clp": 3990,
+          "precio_ml_clp": 6690,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Espátula ultrasónica facial",
+          "costo_clp": 5500,
+          "precio_ml_clp": 9990,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Cepillo facial eléctrico 5 en 1",
+          "costo_clp": 4200,
+          "precio_ml_clp": 2876,
+          "resultado": "no"
+        },
+        {
+          "nombre": "Lámpara UV/LED para uñas",
+          "costo_clp": 3990,
+          "precio_ml_clp": 11990,
+          "resultado": "casi"
         }
       ]
     }

@@ -28,7 +28,12 @@
     "caja organizadora",
     "colgador puerta",
     "repisa adhesiva",
-    "zapatero"
+    "zapatero",
+    "lampara luna",
+    "proyector galaxia",
+    "cortina led",
+    "luz sensor movimiento",
+    "secador zapatos"
    ],
    "palabras_generales_pausadas": [
     "organizador cables",
@@ -71,7 +76,12 @@
     "rallador",
     "dispensador cereal",
     "mandolina",
-    "molde silicona"
+    "molde silicona",
+    "batidora de mano",
+    "molinillo electrico",
+    "cafetera portatil",
+    "licuadora portatil",
+    "hervidor electrico"
    ],
    "palabras_generales_pausadas": [
     "frasco hermetico",
@@ -113,7 +123,12 @@
     "correa retractil",
     "cepillo mascota",
     "guante quita pelo",
-    "cortauñas mascota"
+    "cortauñas mascota",
+    "fuente agua gato",
+    "arenero",
+    "cortapelo mascota",
+    "secador mascota",
+    "camara mascota"
    ],
    "palabras_generales_pausadas": [
     "bebedero fuente",
@@ -156,7 +171,12 @@
     "pistola masaje",
     "masajeador cuello",
     "cepillo alisador",
-    "rizador"
+    "rizador",
+    "irrigador bucal",
+    "limpiador ultrasonico",
+    "espatula ultrasonica",
+    "cepillo facial electrico",
+    "lampara uñas"
    ],
    "palabras_generales_pausadas": [
     "secador pelo",
@@ -199,7 +219,12 @@
     "parlante bluetooth",
     "cargador inalambrico",
     "soporte celular",
-    "power bank"
+    "power bank",
+    "camara wifi",
+    "timbre inteligente",
+    "cerradura digital",
+    "mini impresora",
+    "localizador bluetooth"
    ],
    "palabras_generales_pausadas": [
     "aro de luz",
@@ -238,7 +263,12 @@
     "mancuerna",
     "rueda abdominal",
     "cuerda saltar",
-    "mat yoga"
+    "mat yoga",
+    "chaleco peso",
+    "tobilleras peso",
+    "tabla equilibrio",
+    "stepper",
+    "mochila hidratacion"
    ],
    "palabras_generales_pausadas": [
     "guantes gimnasio",
@@ -280,7 +310,12 @@
     "bloques construccion",
     "rompecabezas",
     "pizarra magica",
-    "montessori"
+    "montessori",
+    "camara fotos niños",
+    "walkie talkie",
+    "microscopio",
+    "piano alfombra",
+    "kit ciencia"
    ],
    "palabras_generales_pausadas": [
     "peluche",
@@ -322,7 +357,12 @@
     "soporte celular auto",
     "organizador auto",
     "cargador auto",
-    "camara retroceso"
+    "camara retroceso",
+    "partidor bateria",
+    "compresor portatil",
+    "pulidora inalambrica",
+    "medidor laser",
+    "detector metales"
    ],
    "palabras_generales_pausadas": [
     "parasol auto",
@@ -1260,6 +1300,212 @@
     ]
    },
    "resumen": "8 buscadores leyeron unos 400 productos en 3 minutos y 4 verificadores revisaron 44 en ML en 4 minutos. Ninguno pasa limpio: en Dropi casi todo lo barato también es barato en ML (la competencia vende al costo de Dropi). Quedan 4 'casi' para confirmar. Revisados a mano: el soporte con cargador inalámbrico (el genérico se vende a $5.990) y el parlante solar (sin ventas probadas) no pasan. Quedan 2 'casi'."
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "15:40",
+   "palabras": 40,
+   "productos_vistos": 215,
+   "revisados_ml": 22,
+   "pasan": [
+    "Licuadora portátil recargable USB"
+   ],
+   "casi": [
+    "Fuente de agua eléctrica para gato",
+    "Lámpara UV/LED para uñas"
+   ],
+   "revisados": [
+    {
+     "nombre": "Mini cámara wifi A9",
+     "seccion": "tecno",
+     "costo_clp": 4790,
+     "precio_ml_clp": 7500,
+     "resultado": "no",
+     "por_que": "En ML se vende a 5.801–8.990 (+100); con costo 4.790 se pierde plata."
+    },
+    {
+     "nombre": "Cámara wifi panorámica tipo ampolleta E27",
+     "seccion": "tecno",
+     "costo_clp": 7650,
+     "precio_ml_clp": 6803,
+     "resultado": "no",
+     "por_que": "El líder (+10mil) la vende a 6.803, bajo el costo."
+    },
+    {
+     "nombre": "Timbre inalámbrico con cámara wifi",
+     "seccion": "tecno",
+     "costo_clp": 6000,
+     "precio_ml_clp": 12209,
+     "resultado": "no",
+     "por_que": "A 12.209 (+1000) gana solo 1.165 con factura."
+    },
+    {
+     "nombre": "Mini impresora térmica kawaii gatito",
+     "seccion": "tecno",
+     "costo_clp": 6800,
+     "precio_ml_clp": 6100,
+     "resultado": "no",
+     "por_que": "La líder (+5mil) está a 6.100, bajo el costo."
+    },
+    {
+     "nombre": "Compresor portátil de aire 12V",
+     "seccion": "auto",
+     "costo_clp": 9500,
+     "precio_ml_clp": 14990,
+     "resultado": "no",
+     "por_que": "Se vende a ~14.990 (+10mil); queda en pérdida."
+    },
+    {
+     "nombre": "Detector de metales pinpointer",
+     "seccion": "auto",
+     "costo_clp": 9000,
+     "precio_ml_clp": 9640,
+     "resultado": "no",
+     "por_que": "Se vende a 6.757–9.640 (+100); costo casi igual al precio."
+    },
+    {
+     "nombre": "Licuadora portátil recargable USB",
+     "seccion": "cocina",
+     "costo_clp": 3000,
+     "precio_ml_clp": 11990,
+     "resultado": "PASA",
+     "por_que": "Mini licuadora USB 400 ml con 2 vasos a $11.990 (+100) y otra a $11.212 (+500); gana $3.557 con factura."
+    },
+    {
+     "nombre": "Lámpara luna RGB con control 18 cm",
+     "seccion": "hogar",
+     "costo_clp": 5500,
+     "precio_ml_clp": 6890,
+     "resultado": "no",
+     "por_que": "Con +100 vendidos está a $6.890; se pierde plata."
+    },
+    {
+     "nombre": "Secador de zapatos esterilizador",
+     "seccion": "hogar",
+     "costo_clp": 10000,
+     "precio_ml_clp": 6401,
+     "resultado": "no",
+     "por_que": "En ML con +100 a $5.415–8.836, bajo el costo."
+    },
+    {
+     "nombre": "Batidora de mano portátil 7 velocidades",
+     "seccion": "cocina",
+     "costo_clp": 6990,
+     "precio_ml_clp": 4903,
+     "resultado": "no",
+     "por_que": "Con ventas a $4.903–5.290, bajo el costo."
+    },
+    {
+     "nombre": "Molinillo eléctrico para café",
+     "seccion": "cocina",
+     "costo_clp": 9750,
+     "precio_ml_clp": 9990,
+     "resultado": "no",
+     "por_que": "Los más vendidos a $9.990–11.632; pérdida."
+    },
+    {
+     "nombre": "Hervidor eléctrico plegable de silicona 600 ml",
+     "seccion": "cocina",
+     "costo_clp": 5500,
+     "precio_ml_clp": 6500,
+     "resultado": "no",
+     "por_que": "Con +100 a $5.542–8.577; sin ganancia."
+    },
+    {
+     "nombre": "Juguete cámara de fotos para niños",
+     "seccion": "ninos",
+     "costo_clp": 7500,
+     "precio_ml_clp": 10920,
+     "resultado": "no",
+     "por_que": "Se vende a $8.790–10.920 (+500); pérdida."
+    },
+    {
+     "nombre": "Walkie talkie niños pack 2",
+     "seccion": "ninos",
+     "costo_clp": 12990,
+     "precio_ml_clp": 14899,
+     "resultado": "no",
+     "por_que": "Se vende a $11.900–18.000; costo 2× el techo."
+    },
+    {
+     "nombre": "Microscopio infantil kit laboratorio",
+     "seccion": "ninos",
+     "costo_clp": 7990,
+     "precio_ml_clp": 13980,
+     "resultado": "no",
+     "por_que": "Al precio más alto ($13.980) gana solo $539."
+    },
+    {
+     "nombre": "Arenero para gatos 3 bandejas con tamiz",
+     "seccion": "mascotas",
+     "costo_clp": 11700,
+     "precio_ml_clp": null,
+     "resultado": "no",
+     "por_que": "En ML a $12.100 sin ventas probadas."
+    },
+    {
+     "nombre": "Kit cortapelo mascotas 5 en 1",
+     "seccion": "mascotas",
+     "costo_clp": 11990,
+     "precio_ml_clp": 20460,
+     "resultado": "no",
+     "por_que": "Parecidos con ventas a $7.980–20.460; pérdida aun al más alto."
+    },
+    {
+     "nombre": "Fuente de agua eléctrica para gato",
+     "seccion": "mascotas",
+     "costo_clp": 6290,
+     "precio_ml_clp": 13811,
+     "resultado": "casi",
+     "por_que": "Con +100 a $12.311–13.811 gana $1.867; costo dentro de 1,3× techo ($4.942). Una de 2,4 L a $17.990 (+1000) pasaría: confirmar capacidad del modelo de Dropi."
+    },
+    {
+     "nombre": "Irrigador bucal portátil recargable",
+     "seccion": "belleza",
+     "costo_clp": 3990,
+     "precio_ml_clp": 6690,
+     "resultado": "no",
+     "por_que": "El más vendido a $6.490–6.690 (+1000); pérdida."
+    },
+    {
+     "nombre": "Espátula ultrasónica facial",
+     "seccion": "belleza",
+     "costo_clp": 5500,
+     "precio_ml_clp": 9990,
+     "resultado": "no",
+     "por_que": "Con +100 a $6.230–10.990; casi sin ganancia."
+    },
+    {
+     "nombre": "Cepillo facial eléctrico 5 en 1",
+     "seccion": "belleza",
+     "costo_clp": 4200,
+     "precio_ml_clp": 2876,
+     "resultado": "no",
+     "por_que": "En ML se vende a menos de $3.000."
+    },
+    {
+     "nombre": "Lámpara UV/LED para uñas",
+     "seccion": "belleza",
+     "costo_clp": 3990,
+     "precio_ml_clp": 11990,
+     "resultado": "casi",
+     "por_que": "Si es la cabina SUN 54W ($10.500–11.990, +100) gana $2.725; si es la mini, pierde. Confirmar modelo en Dropi."
+    }
+   ],
+   "sin_resultados_en_dropi": [
+    "cafetera portatil",
+    "cerradura digital",
+    "localizador bluetooth",
+    "piano alfombra",
+    "kit ciencia",
+    "chaleco peso",
+    "tobilleras peso",
+    "secador mascota",
+    "camara mascota"
+   ],
+   "fuera": "Deporte sin candidatos (todo sobre $15.000); oxímetro (salió en 'medidor laser') descartado por ser aparato médico (registro ISP); proyector galaxia y luz con sensor ya estaban en vistos.",
+   "nota_tecnica": "Corrió como tarea programada desde la carpeta de inicio: los agentes dropi-buscador/dropi-verificador-ml no estaban cargados y se usaron agentes generales leyendo sus .md. No existe herramientas/dropi_lector.js; precios leídos de capturas (Dropi los dibuja en canvas). Los buscadores compartieron el grupo de pestañas y se pisaron al inicio.",
+   "resumen": "8 buscadores vieron 215 productos con 40 palabras específicas; 22 pasaron a ML. Pasa la mini licuadora portátil USB (costo $3.000, ML $11.990 con +100); casi la fuente de agua para gato y la lámpara UV de uñas."
   }
  ],
  "criterio_palabras": "Desde 2026-12-01 (pedido del dueño): buscar productos ESPECÍFICOS que en MercadoLibre se vendan a $15.000–40.000 con pocos vendedores (no genéricos baratos tipo 'organizador', 'rallador': esos en ML se venden al mismo precio que cuestan en Dropi). Prioridad: aparatos y productos de nicho como la selladora (P-195), máquina de coser (P-196) y estirador cervical (P-197)."

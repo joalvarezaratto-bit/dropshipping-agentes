@@ -18258,6 +18258,87 @@
     "Oferfly, que vende la de $14.990 en ML, también es proveedor en Dropi: otros dropshippers pueden copiarla",
     "Producto liviano pero voluminoso: confirmar que el embalaje entra en el envío de ML sin recargo"
    ]
+  },
+  {
+   "id": "P-198",
+   "nombre": "Mini licuadora portátil recargable USB (400 ml)",
+   "estado": "proveedores",
+   "puntaje": null,
+   "carril": "mercadolibre",
+   "resumen": "Nuevo 2026-12-01 (equipo grande Dropi): Dropi Casa Vital SPA $3.000 (precio variable), stock 770. En ML la mini licuadora USB 400 ml con 2 vasos se vende a $11.990 (+100). A $11.990 gana ~$3.557 con factura (29,7%) y ~$3.078 sin factura (25,7%).",
+   "falta": "Confirmar en la ficha de Dropi que el precio $3.000 corresponde al modelo (era 'variable'), capacidad y si trae 1 o 2 vasos.",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "equipo_dropi_grande",
+     "nota": "Encontrada buscando 'licuadora portatil' en Dropi; verificador ML: PASA a $11.990 con y sin factura."
+    }
+   ],
+   "precio_estimado_clp": 11990,
+   "fuente": "equipo_dropi_grande",
+   "descripcion": "Licuadora tipo botella recargable por USB para batidos y jugos, portátil.",
+   "problema": "Preparar batidos fuera de casa (oficina, gimnasio) sin licuadora grande",
+   "nicho": "Cocina / vida activa",
+   "publico": "Adultos jóvenes, gimnasio y oficina",
+   "demanda_constante": "si (todo el año)",
+   "nota_alimentos": "Es un electrodoméstico, no alimento ni bebida.",
+   "url": "https://www.mercadolibre.cl/mini-licuadora-portatil-usb-recargable-400ml-con-2-vasos-rosa/p/MLC69139316",
+   "evidencia": "Real 2026-12-01: Dropi Casa Vital SPA $3.000 (variable), stock 770, búsqueda https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple. ML con ventas: $11.990 (+100, 2 vasos) https://www.mercadolibre.cl/mini-licuadora-portatil-usb-recargable-400ml-con-2-vasos-rosa/p/MLC69139316; otra a $11.212 (+500). Hay una 'Juice Cup' a $3.899 (+500) que puede presionar el precio.",
+   "dropi": {
+    "nombre": "Licuadora Portatil Recargable Por Usb",
+    "dropi_id": null,
+    "url": "https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple",
+    "proveedor": "Casa Vital SPA",
+    "bodega": null,
+    "stock": 770,
+    "precio_proveedor_clp": 3000,
+    "precio_sugerido_clp": null,
+    "fecha": "2026-12-01",
+    "parecido": "Por confirmar: en ML la de $11.990 trae 2 vasos.",
+    "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
+   },
+   "proveedores": [
+    {
+     "nombre": "Casa Vital SPA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple",
+     "precio": 3000,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "por verificar",
+     "motivo": "Precio variable en la tarjeta; falta abrir ficha y muestra"
+    },
+    {
+     "nombre": "Importadora Oferfly (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=licuadora%20portatil&search_type=simple",
+     "precio": 6900,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "respaldo",
+     "motivo": "Mini licuadora multifuncional, stock 232; a ese costo no pasa"
+    }
+   ],
+   "cuenta_ml": {
+    "precio_venta_clp": 11990,
+    "costo_clp": 3000,
+    "ganancia_con_factura_clp": 3557,
+    "ganancia_sin_factura_clp": 3078,
+    "margen_con_factura_pct": 29.7,
+    "margen_sin_factura_pct": 25.7,
+    "costo_maximo_con_factura_clp": 3662,
+    "pasa": true,
+    "formula": "herramientas/formula_ml.py",
+    "fecha": "2026-12-01",
+    "nota": "A $11.212 pasa con factura ($3.098) pero no sin factura. Margen justo: si el costo real sube de $3.662 ya no pasa."
+   },
+   "riesgos": [
+    "Aparato eléctrico con batería: revisar certificación SEC antes de vender",
+    "Genérico con mucha competencia: hay a $3.899 (+500); competir con fotos y ficha, no por precio",
+    "El costo de $3.000 es 'variable' en Dropi: puede ser otra variante",
+    "Sin promesas de salud ni nutrición en la ficha"
+   ]
   }
  ]
 }
