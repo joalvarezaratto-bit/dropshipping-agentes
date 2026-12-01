@@ -6,11 +6,31 @@
   "hogar": {
    "nombre": "🏠 Hogar y orden",
    "palabras": [
+    "lampara luna",
+    "proyector galaxia",
+    "cortina led",
+    "luz sensor movimiento",
+    "secador zapatos",
+    "manta electrica",
+    "cojin calefactor",
+    "deshumidificador",
+    "purificador aire",
+    "humidificador llama",
+    "dispensador pasta dental",
+    "calientacamas",
+    "ventilador torre",
+    "estufa electrica",
+    "lampara lava",
+    "reloj proyector"
+   ],
+   "buscadas": [
     "organizador closet",
     "caja organizadora",
     "colgador puerta",
     "repisa adhesiva",
-    "zapatero",
+    "zapatero"
+   ],
+   "palabras_generales_pausadas": [
     "organizador cables",
     "dispensador jabon",
     "alfombra baño",
@@ -24,23 +44,36 @@
     "mopa giratoria",
     "cesto ropa",
     "lampara velador"
-   ],
-   "buscadas": [
-    "organizador closet",
-    "caja organizadora",
-    "colgador puerta",
-    "repisa adhesiva",
-    "zapatero"
    ]
   },
   "cocina": {
    "nombre": "🍳 Cocina",
    "palabras": [
+    "batidora de mano",
+    "molinillo electrico",
+    "cafetera portatil",
+    "licuadora portatil",
+    "hervidor electrico",
+    "olla arrocera",
+    "waflera",
+    "sandwichera",
+    "maquina palomitas",
+    "deshidratador",
+    "lonchera electrica",
+    "afilador electrico",
+    "abrelatas electrico",
+    "espumador electrico",
+    "maquina pasta",
+    "dispensador agua electrico"
+   ],
+   "buscadas": [
     "picador verduras",
     "rallador",
     "dispensador cereal",
     "mandolina",
-    "molde silicona",
+    "molde silicona"
+   ],
+   "palabras_generales_pausadas": [
     "frasco hermetico",
     "porta especias",
     "escurridor",
@@ -54,23 +87,35 @@
     "cuchillos",
     "abrelatas",
     "freidora de aire"
-   ],
-   "buscadas": [
-    "picador verduras",
-    "rallador",
-    "dispensador cereal",
-    "mandolina",
-    "molde silicona"
    ]
   },
   "mascotas": {
    "nombre": "🐶 Mascotas (sin comida)",
    "palabras": [
+    "fuente agua gato",
+    "comedero automatico",
+    "arenero",
+    "cortapelo mascota",
+    "secador mascota",
+    "camara mascota",
+    "rampa perro",
+    "cepillo autolimpiante",
+    "lanzador pelotas",
+    "juguete interactivo gato",
+    "torre rascador",
+    "cama ortopedica",
+    "bolso transportador",
+    "botella agua perro",
+    "collar led perro"
+   ],
+   "buscadas": [
     "arnes perro",
     "correa retractil",
     "cepillo mascota",
     "guante quita pelo",
-    "cortauñas mascota",
+    "cortauñas mascota"
+   ],
+   "palabras_generales_pausadas": [
     "bebedero fuente",
     "comedero automatico",
     "cama mascota",
@@ -84,23 +129,36 @@
     "alfombra olfativa",
     "cerco mascota",
     "dispensador snack"
-   ],
-   "buscadas": [
-    "arnes perro",
-    "correa retractil",
-    "cepillo mascota",
-    "guante quita pelo",
-    "cortauñas mascota"
    ]
   },
   "belleza": {
    "nombre": "💆 Belleza, cuidado y masajes",
    "palabras": [
+    "irrigador bucal",
+    "limpiador ultrasonico",
+    "espatula ultrasonica",
+    "cepillo facial electrico",
+    "lampara uñas",
+    "kit manicure",
+    "masajeador ojos",
+    "masajeador pies",
+    "almohada cervical",
+    "afeitadora corporal",
+    "secador ionico",
+    "depiladora ipl",
+    "gua sha",
+    "rodillo frio",
+    "espejo aumento",
+    "corrector postura"
+   ],
+   "buscadas": [
     "masajeador",
     "pistola masaje",
     "masajeador cuello",
     "cepillo alisador",
-    "rizador",
+    "rizador"
+   ],
+   "palabras_generales_pausadas": [
     "secador pelo",
     "depiladora",
     "cortapelo",
@@ -114,23 +172,36 @@
     "cortauñas electrico",
     "masajeador pies",
     "cepillo electrico"
-   ],
-   "buscadas": [
-    "masajeador",
-    "pistola masaje",
-    "masajeador cuello",
-    "cepillo alisador",
-    "rizador"
    ]
   },
   "tecno": {
    "nombre": "📱 Tecnología y celular",
    "palabras": [
+    "camara wifi",
+    "timbre inteligente",
+    "cerradura digital",
+    "mini impresora",
+    "localizador bluetooth",
+    "gimbal",
+    "microfono inalambrico",
+    "teclado mecanico",
+    "barra luz monitor",
+    "reloj despertador digital",
+    "lampara rgb",
+    "proyector portatil",
+    "convertidor tv",
+    "mando gamer",
+    "ventilador notebook",
+    "hub multipuerto"
+   ],
+   "buscadas": [
     "audifonos bluetooth",
     "parlante bluetooth",
     "cargador inalambrico",
     "soporte celular",
-    "power bank",
+    "power bank"
+   ],
+   "palabras_generales_pausadas": [
     "aro de luz",
     "tripode",
     "hub usb",
@@ -144,23 +215,32 @@
     "lampara escritorio",
     "soporte notebook",
     "control remoto"
-   ],
-   "buscadas": [
-    "audifonos bluetooth",
-    "parlante bluetooth",
-    "cargador inalambrico",
-    "soporte celular",
-    "power bank"
    ]
   },
   "deporte": {
    "nombre": "🏋️ Deporte y aire libre",
    "palabras": [
+    "chaleco peso",
+    "tobilleras peso",
+    "tabla equilibrio",
+    "stepper",
+    "mochila hidratacion",
+    "candado bicicleta",
+    "soporte bicicleta",
+    "bomba bicicleta",
+    "silla plegable",
+    "mesa camping",
+    "lampara camping",
+    "bastones trekking"
+   ],
+   "buscadas": [
     "banda elastica",
     "mancuerna",
     "rueda abdominal",
     "cuerda saltar",
-    "mat yoga",
+    "mat yoga"
+   ],
+   "palabras_generales_pausadas": [
     "guantes gimnasio",
     "rodillera",
     "tobillera",
@@ -174,23 +254,35 @@
     "hamaca",
     "silla camping",
     "cooler"
-   ],
-   "buscadas": [
-    "banda elastica",
-    "mancuerna",
-    "rueda abdominal",
-    "cuerda saltar",
-    "mat yoga"
    ]
   },
   "ninos": {
    "nombre": "🧸 Bebé y niños",
    "palabras": [
+    "camara fotos niños",
+    "walkie talkie",
+    "microscopio",
+    "piano alfombra",
+    "kit ciencia",
+    "robot programable",
+    "scooter",
+    "proyector cuentos",
+    "reloj niño",
+    "maquina burbujas",
+    "mesa luz",
+    "slime",
+    "lampara estrellas",
+    "karaoke niños",
+    "caja registradora juguete"
+   ],
+   "buscadas": [
     "juguete didactico",
     "bloques construccion",
     "rompecabezas",
     "pizarra magica",
-    "montessori",
+    "montessori"
+   ],
+   "palabras_generales_pausadas": [
     "peluche",
     "auto control remoto",
     "burbujas",
@@ -204,23 +296,35 @@
     "pistola agua",
     "juego mesa",
     "disfraz"
-   ],
-   "buscadas": [
-    "juguete didactico",
-    "bloques construccion",
-    "rompecabezas",
-    "pizarra magica",
-    "montessori"
    ]
   },
   "auto": {
    "nombre": "🚗 Auto y herramientas",
    "palabras": [
+    "partidor bateria",
+    "compresor portatil",
+    "pulidora inalambrica",
+    "medidor laser",
+    "detector metales",
+    "taladro percutor",
+    "esmeril angular",
+    "set dados",
+    "llave impacto",
+    "multimetro",
+    "pistola silicona",
+    "lijadora",
+    "sierra caladora",
+    "organizador maletero",
+    "purificador auto"
+   ],
+   "buscadas": [
     "aspiradora auto",
     "soporte celular auto",
     "organizador auto",
     "cargador auto",
-    "camara retroceso",
+    "camara retroceso"
+   ],
+   "palabras_generales_pausadas": [
     "parasol auto",
     "compresor aire",
     "inflador portatil",
@@ -234,13 +338,6 @@
     "pulidora",
     "limpiador tapiz",
     "sensor estacionamiento"
-   ],
-   "buscadas": [
-    "aspiradora auto",
-    "soporte celular auto",
-    "organizador auto",
-    "cargador auto",
-    "camara retroceso"
    ]
   }
  },
@@ -1164,5 +1261,6 @@
    },
    "resumen": "8 buscadores leyeron unos 400 productos en 3 minutos y 4 verificadores revisaron 44 en ML en 4 minutos. Ninguno pasa limpio: en Dropi casi todo lo barato también es barato en ML (la competencia vende al costo de Dropi). Quedan 4 'casi' para confirmar. Revisados a mano: el soporte con cargador inalámbrico (el genérico se vende a $5.990) y el parlante solar (sin ventas probadas) no pasan. Quedan 2 'casi'."
   }
- ]
+ ],
+ "criterio_palabras": "Desde 2026-12-01 (pedido del dueño): buscar productos ESPECÍFICOS que en MercadoLibre se vendan a $15.000–40.000 con pocos vendedores (no genéricos baratos tipo 'organizador', 'rallador': esos en ML se venden al mismo precio que cuestan en Dropi). Prioridad: aparatos y productos de nicho como la selladora (P-195), máquina de coser (P-196) y estirador cervical (P-197)."
 }
