@@ -18345,6 +18345,49 @@
     "Sin promesas de salud ni nutrición en la ficha"
    ],
    "motivo_descarte": "El mismo modelo se vende en ML a menos de $4.400; con costo $3.000 no deja ganancia."
+  },
+  {
+   "id": "P-199",
+   "nombre": "Pinza amperimétrica digital ST181 (multímetro tenaza 4000 cuentas)",
+   "estado": "proveedores",
+   "puntaje": null,
+   "carril": "mercadolibre",
+   "resumen": "Nuevo 2026-12-01 (búsqueda en toda la web): Dropi Intra Herramientas $6.500 (stock 100). En ML la ST181 se vende a $17.100 (+100). Con factura gana $3.633 (21,2%) y pasa; sin factura $2.595 (no pasa). Desde China sale ~$10.392 puesta en Chile: Dropi es la mejor fuente.",
+   "falta": "Abrir la ficha de Dropi (Intra Herramientas) y confirmar que es la ST181 (o igual) y que la caja trae puntas. Ojo: la ST181 mide corriente solo AC; el título no debe prometer amperes DC.",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "internet",
+     "nota": "Equipo dropi grande la dejó 'casi' por modelo sin confirmar; la búsqueda en toda la web mostró que importar sale más caro y que Dropi pasa con factura."
+    }
+   ],
+   "precio_estimado_clp": 17100,
+   "fuente": "busqueda_internet",
+   "descripcion": "Pinza amperimétrica digital para medir voltaje, corriente AC, resistencia y continuidad.",
+   "problema": "Electricistas y aficionados necesitan medir sin cortar cables",
+   "nicho": "Herramientas / electricidad",
+   "publico": "Electricistas, técnicos, maestros y aficionados",
+   "demanda_constante": "si (todo el año)",
+   "url": "https://www.mercadolibre.cl/amperimetro-tenaza-tester-multimetro-st181-pinza-amp-dc-ac/p/MLC46945484",
+   "evidencia": "Real 2026-12-01: ML $17.100 (+100) https://www.mercadolibre.cl/amperimetro-tenaza-tester-multimetro-st181-pinza-amp-dc-ac/p/MLC46945484 ; Dropi Intra Herramientas $6.500 stock 100 (búsqueda del equipo grande, ficha por confirmar). China: Made-in-China TVCmall US$5,95 FOB (100 u) https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html",
+   "proveedores": [
+    {
+     "nombre": "Intra Herramientas (Dropi)",
+     "tipo": "dropi",
+     "url": null,
+     "precio": 6500,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "por verificar",
+     "motivo": "Confirmar modelo en la ficha"
+    }
+   ],
+   "riesgos": [
+    "Otra pinza con +100 se vende a $11.049: si la competencia baja, deja de pasar",
+    "Sin factura no pasa: hay que vender con boleta y comprar con factura",
+    "Aparato de medición: no prometer medir DC si es solo AC"
+   ]
   }
  ]
 }

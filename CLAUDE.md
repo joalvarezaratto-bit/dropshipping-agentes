@@ -30,6 +30,7 @@ Este repositorio es la oficina del equipo. Una rutina en la nube abre un **turno
 | `ali_chrome.json` | Precios públicos de AliExpress (con envío a Chile) leídos desde el Chrome del dueño; costo mínimo y máximo con IVA |
 | `dropi_chrome.json` | Precios de proveedor de Dropi Chile (stock en Chile) leídos desde el Chrome del dueño con su sesión; sin envío (se ve solo al crear pedido) |
 | `mayoristas_chrome.json` | Mayoristas y distribuidores chilenos (precio, mínimo, contacto público) leídos desde el Chrome del dueño; si no publican precio, queda null |
+| `internet_chrome.json` | Costo de productos que ya venden en ML buscado en toda la web (Alibaba, Made-in-China, AliExpress, Temu, mayoristas), puesto en Chile con flete e IVA |
 | `tendencias_chrome.json` | Productos virales en TikTok (búsquedas públicas, sin sesión) con costo de Dropi y precio de MercadoLibre; lo llena `/tendencias` en el Mac del dueño |
 | `equipo_tiktok.json` | Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos, Jefe de tendencias) |
 | `fotos/<id>/` | Capturas reales (MercadoLibre, Dropi, AliExpress) guardadas desde el Chrome del dueño para el Curador de diseño |

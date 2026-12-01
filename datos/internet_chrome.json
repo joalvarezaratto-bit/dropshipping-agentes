@@ -1,0 +1,104 @@
+{
+ "para_que": "Búsqueda de costo en toda la web (Alibaba, Made-in-China, AliExpress, Temu, mayoristas chilenos) de productos que ya venden en ML. Pedido del dueño 2026-12-01: 'busca en todas las plataformas'.",
+ "regla_costo": "AliExpress/Temu: (precio+envío)×1,19. Alibaba/Made-in-China: (FOB tramo 100 u + flete aéreo estimado US$8/kg o marítimo US$150/m³+US$300)×1,19×dólar; arancel 0% TLC Chile-China. Mayorista chileno: precio publicado con IVA.",
+ "rondas": [
+  {
+   "fecha": "2026-12-01",
+   "dolar_observado": 1034.97,
+   "productos": [
+    {
+     "producto": "Fuente agua gato 2 L transparente",
+     "precio_ml_clp": 12920,
+     "techo": 4316,
+     "mejor": "AliExpress 1,5 L $5.943 (real, oferta)",
+     "url": "https://es.aliexpress.com/item/1005007857255180.html",
+     "dropi_clp": 6290,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Fuente agua gato acero 2 L",
+     "precio_ml_clp": 24820,
+     "techo": 7899,
+     "mejor": "Made-in-China WF150 ~$23.401 (flete estimado)",
+     "url": "https://love-pet.en.made-in-china.com/product/tpUrvyjuXMWP/China-2L-Stainless-Steel-Automatic-Cat-Drinking-Fountain-Fuente-De-Agua-Para-Perros.html",
+     "dropi_clp": null,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Silla plegable playa con bolso",
+     "precio_ml_clp": 14490,
+     "techo": 5347,
+     "mejor": "Made-in-China marítimo ~$10.511 (estimado)",
+     "url": "https://dashingleisure.en.made-in-china.com/product/qRVpgtxCJEWs/China-Wholesale-Outdoor-Foldable-Portable-Camping-Beach-Chair-with-Carry-Bag.html",
+     "dropi_clp": 6500,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Pinza amperimétrica ST181",
+     "precio_ml_clp": 17100,
+     "techo": 6752,
+     "mejor": "Dropi $6.500 (China ~$10.392 estimado)",
+     "url": "https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html",
+     "dropi_clp": 6500,
+     "veredicto": "PASA con factura si el de Dropi es ST181 (falta confirmar ficha)"
+    },
+    {
+     "producto": "Almohada cervical viscoelástica",
+     "precio_ml_clp": 10990,
+     "techo": 2889,
+     "mejor": "Made-in-China marítimo ~$11.670 (estimado)",
+     "url": "https://mjsleep.en.made-in-china.com/product/GZHawJLvASTd/China-Wave-Shape-Memory-Foam-Pillow-Custom-Bed-Sleeping-Pillow-Ergonomic-Wave-Cervical-Neck-Pillow-for-Neck-Pain-Relief-Side-Sleeper-Pillow.html",
+     "dropi_clp": 5108,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Masajeador térmico rodilla",
+     "precio_ml_clp": 25900,
+     "techo": 8401,
+     "mejor": "AliExpress $8.568 (real, oferta temporal; normal $14.920×1,19)",
+     "url": "https://es.aliexpress.com/item/1005006782716954.html",
+     "dropi_clp": 8500,
+     "veredicto": "casi"
+    },
+    {
+     "producto": "Manta/chal calefacción USB",
+     "precio_ml_clp": 14990,
+     "techo": 5770,
+     "mejor": "Dropi $5.990 (China $16.500–29.000)",
+     "url": "https://es.aliexpress.com/item/1005008087536699.html",
+     "dropi_clp": 5990,
+     "veredicto": "casi"
+    },
+    {
+     "producto": "Micrófono inalámbrico UHF",
+     "precio_ml_clp": 11870,
+     "techo": 3578,
+     "mejor": "Dropi $4.200 (AliExpress $14.280)",
+     "url": "https://es.aliexpress.com/item/1005007173138616.html",
+     "dropi_clp": 4200,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Waflera/sandwichera 3 en 1 750 W",
+     "precio_ml_clp": 29990,
+     "techo": 9884,
+     "mejor": "Made-in-China marítimo MOQ 1.000 ~$16.147 (estimado)",
+     "url": "https://ubest-nb.en.made-in-china.com/product/jLApUwHrqJWn/China-3-in-1-Detachable-Plates-2-Slice-Household-Electric-Sandwich-Maker-Ub-826b.html",
+     "dropi_clp": 14990,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Lámpara uñas 54 W",
+     "precio_ml_clp": 10500,
+     "techo": 2616,
+     "mejor": "AliExpress $4.438 (real, oferta)",
+     "url": "https://es.aliexpress.com/item/1005012817907199.html",
+     "dropi_clp": 9990,
+     "veredicto": "no"
+    }
+   ],
+   "conclusion": "En productos de $10.000–30.000, importar de China no sale más barato que Dropi: el flete y el IVA se comen la diferencia, y los precios de ML ya están al costo de los grandes importadores. Lo único que pasa es la pinza amperimétrica (liviana y técnica) desde Dropi. Buscar productos livianos, técnicos o de nicho, donde ML paga más por gramo.",
+   "no_revisado": "Alibaba.com (captcha), Temu (pide sesión), DHgate (permiso de Chrome), Shein. Ningún mayorista chileno publica precio de estos productos."
+  }
+ ]
+}
