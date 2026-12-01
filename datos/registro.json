@@ -1,6 +1,233 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-01T15:03:33Z",
+   "fin": "2026-12-01T16:10:00Z",
+   "acciones": [
+    "Cazador (marketplaces_globales) + catálogo Dropi: 5 productos nuevos (P-190 a P-194; P-192 descartado al entrar)",
+    "Filtro precio ML: P-186 descartado; P-184 anotado",
+    "Analistas sobre 8 productos: 7 descartados por el Redactor",
+    "P-189 pasa proveedores y finanzas (Dropi $3.900 real) y queda en juez para las 23 UTC",
+    "P-175/176/177/181 a espera_costo sin costo real",
+    "Equipo TikTok: Radar débil, sin candidatos"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "tiktok-radar-global",
+    "buscador-de-proveedores",
+    "verificador-de-proveedores",
+    "cotizador-y-comparador",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas",
+    "calculadora-de-costo-puesto",
+    "analista-de-margen",
+    "fijador-de-precios"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "Fuente marketplaces_globales: 3 candidatos con precio estimado (1 descartado al entrar)"
+    },
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "3 productos débiles; sitios bloqueados desde la nube"
+    },
+    {
+     "agente": "buscador-de-proveedores",
+     "productos": [
+      "P-189",
+      "P-175",
+      "P-176",
+      "P-177",
+      "P-181"
+     ],
+     "resultado": "ok",
+     "nota": "P-189 con Dropi real; los otros 4 sin precio real → espera_costo"
+    },
+    {
+     "agente": "verificador-de-proveedores",
+     "productos": [
+      "P-189"
+     ],
+     "resultado": "ok",
+     "nota": "Tendenza y Importclick: dudoso"
+    },
+    {
+     "agente": "cotizador-y-comparador",
+     "productos": [
+      "P-189"
+     ],
+     "resultado": "ok",
+     "nota": "Mejor Tendenza $3.900 + envío ML estimado; bajo techo"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-189",
+      "P-190",
+      "P-191",
+      "P-193",
+      "P-194"
+     ],
+     "resultado": "ok",
+     "nota": "3 pasa, 2 en_riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-189",
+      "P-190",
+      "P-191",
+      "P-193",
+      "P-194"
+     ],
+     "resultado": "ok",
+     "nota": "3 pasa, 2 en_riesgo (patentes EE.UU.)"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-182",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "Todo estimado, sin Trends"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-182",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Ad Library; carriles"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-182",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "ML desde ml_chrome; retail solo P-189"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-182",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "Reseñas externas estimadas"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-182",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-189",
+      "P-178",
+      "P-180",
+      "P-182",
+      "P-183",
+      "P-185",
+      "P-187",
+      "P-188"
+     ],
+     "resultado": "ok",
+     "nota": "7 descartados, P-189 sigue"
+    },
+    {
+     "agente": "calculadora-de-costo-puesto",
+     "productos": [
+      "P-189"
+     ],
+     "resultado": "ok",
+     "nota": "Costo puesto estimado $7.948 con comisión"
+    },
+    {
+     "agente": "analista-de-margen",
+     "productos": [
+      "P-189"
+     ],
+     "resultado": "ok",
+     "nota": "23% sin factura / 27% con factura"
+    },
+    {
+     "agente": "fijador-de-precios",
+     "productos": [
+      "P-189"
+     ],
+     "resultado": "ok",
+     "nota": "$14.990; pack con bolsa $17.990"
+    }
+   ],
+   "fallas": [
+    "Radar TikTok: sitios de rankings (fastmoss, today.com, etc.) bloqueados desde la nube; Ola y Creativos no corrieron",
+    "Datos real sin respaldo → estimado: precios de retail leídos de buscador (Falabella/Paris) quedaron como estimado"
+   ],
+   "busquedas_aprox": 60,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 5,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 2,
+    "TEST": 0,
+    "HOLD": 13,
+    "KILL": 29,
+    "descartado": 111
+   },
+   "resumen": "P-189 bandeja de viaje avanzó hasta el Juez con costo real de Dropi ($3.900). Siete productos del lote cayeron por precio o falta de ventas. Entraron 4 candidatos nuevos y 1 descartado."
+  },
+  {
    "inicio": "2026-11-30T23:04:51Z",
    "fin": "2026-11-30T23:04:51Z",
    "acciones": [

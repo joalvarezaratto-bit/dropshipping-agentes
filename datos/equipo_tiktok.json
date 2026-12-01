@@ -1,5 +1,23 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "nota": "Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos y Jefe de tendencias). Lo escribe el Director en cada turno que corre el equipo.",
- "informes": []
+ "informes": [
+  {
+   "fecha": "2026-12-01",
+   "radar": [
+    "Cortador ondulado de papas",
+    "Sellador portátil de bolsas",
+    "Hidrolavadora inalámbrica a batería"
+   ],
+   "ola": [],
+   "creativos": [],
+   "elegidos": [],
+   "descartados": [
+    "Cortador ondulado (precio bajo $15.000)",
+    "Sellador portátil (saturado en ML, precio bajo)",
+    "Hidrolavadora a batería (batería de litio/SEC, voluminosa, sin precio ni proveedor)"
+   ],
+   "resumen": "Radar débil: 3 productos, ninguno cumple precio o ya está saturado; sitios de rankings bloqueados desde la nube. No se corrieron Ola ni Creativos. Sugerido al Explorador (/tendencias): sellador de bolsas e hidrolavadora inalámbrica."
+  }
+ ]
 }

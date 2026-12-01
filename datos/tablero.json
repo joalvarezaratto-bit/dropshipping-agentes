@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T15:00:00Z",
+ "actualizado": "2026-12-01T16:10:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -17319,7 +17319,7 @@
    "creado": "2026-12-01",
    "evidencia": "Real 2026-12-01: Dropi $3.900 (stock 1000, Santiago) y ML $13.990-15.990 con +50/+100 vendidos (https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto).",
    "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
-   "estado": "finanzas",
+   "estado": "juez",
    "demanda_constante": "si (todo el año; sube en vacaciones)",
    "dropi": {
     "nombre": "Mesa Magica Para Pequenos Viajeros",
@@ -17371,6 +17371,11 @@
      "fecha": "2026-12-01",
      "etapa": "finanzas",
      "nota": "Calculadora y Margen: ganancia $3.449 sin factura (23%) / $4.072 con factura (27%) a $14.990, datos estimados en envío y comisión; espera Fijador"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "finanzas",
+     "nota": "Fijador: $14.990 suelto (23% / $3.449 sin factura); pack con bolsa $17.990 solo si bolsa ≤$1.500. Pasa a juez (turno 23 UTC): costo producto real, envío y factura estimados, Tendenza dudoso, falta muestra."
     }
    ],
    "analisis": {
@@ -17491,6 +17496,14 @@
     "holgura_meta": "no",
     "dato": "estimado",
     "nota": "Carril ML, no Meta. A $13.990 sin factura baja a $2.859 (no sirve). Si el envío real fuera $1.000, sube $500."
+   },
+   "precio": {
+    "precio_clp": 14990,
+    "pack": "Bandeja + bolsa de viaje",
+    "precio_pack_clp": 17990,
+    "margen_pack_pct": 20.7,
+    "dato": "real (mercado ML 2026-12-01) + estimado (envío, bolsa $1.500 sin cotizar)",
+    "nota": "Pack de 2 bandejas descartado (>$19.990 sube envío, margen <20%). No bajar de $14.990 sin factura."
    }
   },
   {
