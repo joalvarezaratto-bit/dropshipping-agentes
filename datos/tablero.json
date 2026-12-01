@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:30:00Z",
+ "actualizado": "2026-12-01T23:50:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -18447,15 +18447,25 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Paris 13 en 1 $14.990 (búsqueda web 2026-12-01); ML sin confirmar. Falta /ml: si el modelo sin marca está bajo $15.000 se descarta.",
    "url": "https://www.paris.cl/multiherramienta-con-alicate-MKENT8ULH8.html",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo / marcas en_riesgo. hoja/sierra: solo para mayores de 18, sin marca, ficha 'herramienta de trabajo'; no copiar diseño patentado"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "en_riesgo",
+    "condiciones": "hoja/sierra: solo para mayores de 18, sin marca, ficha 'herramienta de trabajo'; no copiar diseño patentado"
+   }
   },
   {
    "id": "P-201",
@@ -18467,15 +18477,25 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Paris $19.990 (Protech, 2026-12-01); Falabella $15.990. Precio ML sin leer; necesita /ml.",
    "url": "https://www.paris.cl/kit-de-reparacion-de-pinchazos-de-neumaticos-para-auto-y-moto-MK62MNN2UO.html",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas pasa. sin pegamento inflamable ni gas; rotulado en español"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "pasa",
+    "condiciones": "sin pegamento inflamable ni gas; rotulado en español"
+   }
   },
   {
    "id": "P-202",
@@ -18487,15 +18507,25 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Falabella kit similar $15.990 (2026-12-01); mucha competencia, riesgo de guerra de precios; necesita /ml.",
    "url": "https://www.easy.cl/kit-de-herramientas-para-bici-set-para-ciclistas-pinchazo-mkk5sk3vin/p",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa / marcas en_riesgo. sin CO2 ni baterías; confirmar patentes US 9,194,385 / 11,518,011"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "pasa",
+    "marcas": "en_riesgo",
+    "condiciones": "sin CO2 ni baterías; confirmar patentes US 9,194,385 / 11,518,011"
+   }
   },
   {
    "id": "P-203",
@@ -18507,15 +18537,25 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Ficha en ML sin precio ni ventas visibles; precio estimado, no dato de mercado; necesita /ml.",
    "url": "https://articulo.mercadolibre.cl/MLC-2348092350-nivel-laser-nivel-laser-de-linea-cruzada-con-2-puntos-de-pl-_JM",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-01",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "cola",
      "nota": "Cazador (mercadolibre_chile)"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo / marcas pasa. pedir clase láser y mW (IEC 60825-1); sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": "en_riesgo",
+    "marcas": "pasa",
+    "condiciones": "pedir clase láser y mW (IEC 60825-1); sin marcas"
+   }
   }
  ]
 }

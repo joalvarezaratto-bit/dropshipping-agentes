@@ -1,6 +1,90 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-01T23:03:16Z",
+   "fin": "2026-12-01T23:50:00Z",
+   "acciones": [
+    "Cazador mercadolibre_chile: 4 candidatos (P-200 a P-203), no 12: ML bloquea desde la nube",
+    "Legal: los 4 pasan a filtrado (P-200 y P-203 en riesgo regulatorio, P-200 y P-202 en riesgo de marcas)",
+    "P-116 radio linterna: Juez HOLD 22/100, revisar 2026-12-08",
+    "Radar Dropi: pedido de 8 palabras para el Explorador (sesión de Dropi cerrada en el Mac)",
+    "Sin turno de equipos ali/mayoristas/TikTok/analistas/mentores: sin datos nuevos del Mac ni tiempo; turno recortado"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "dropi-radar",
+    "juez-go-no-go",
+    "filtro-regulatorio",
+    "filtro-de-marcas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-200",
+      "P-201",
+      "P-202",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "4 de 12 candidatos, todos precio estimado; necesitan /ml"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras sugeridas, 8 guardadas en pedidos"
+    },
+    {
+     "agente": "juez-go-no-go",
+     "productos": [
+      "P-116"
+     ],
+     "resultado": "ok",
+     "nota": "HOLD: costo estimado, margen negativo probable con ML a $18.990"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-200",
+      "P-201",
+      "P-202",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "2 pasa, 2 en_riesgo"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-200",
+      "P-201",
+      "P-202",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "2 pasa, 2 en_riesgo"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada en el Mac: sin lecturas nuevas",
+    "Turno recortado: no corrieron analistas, proveedores, finanzas ni equipos ali/mayoristas/TikTok"
+   ],
+   "busquedas_aprox": 30,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 9,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 15,
+    "KILL": 28,
+    "descartado": 117
+   },
+   "resumen": "Turno recortado. Entraron 4 productos técnicos nuevos que pasaron Legal. P-116 la radio quedó en HOLD porque el precio de ML ($18.990) deja poco o nada de margen. Dropi sigue con la sesión cerrada."
+  },
+  {
    "inicio": "2026-12-01T15:03:33Z",
    "fin": "2026-12-01T16:10:00Z",
    "acciones": [
