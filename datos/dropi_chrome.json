@@ -1067,5 +1067,44 @@
       "fecha": "2026-12-01"
     }
   ],
-  "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'."
+  "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'.",
+  "busquedas_dirigidas": [
+    {
+      "fecha": "2026-12-01",
+      "producto": "P-189",
+      "busco": "versión de colores de la bandeja de viaje (con dibujos/porta celular) a ≤ $6.196",
+      "palabras": [
+        "bandeja viaje",
+        "mesa viaje",
+        "bandeja",
+        "mesa infantil",
+        "mesa magica",
+        "organizador auto niños"
+      ],
+      "encontrado": [
+        {
+          "nombre": "Mesa Viaje Infantil Automovil Azul",
+          "proveedor": "Importclick Chile",
+          "stock": 300,
+          "precio_proveedor_clp": 11990,
+          "precio_sugerido": 13990
+        },
+        {
+          "nombre": "Mesa Viaje Infantil Automovil Celeste",
+          "proveedor": "Importclick Chile",
+          "stock": 300,
+          "precio_proveedor_clp": 11990,
+          "precio_sugerido": 13990
+        },
+        {
+          "nombre": "Mesa Magica Para Pequenos Viajeros (negra)",
+          "proveedor": "Importadora Tendenza (verificado)",
+          "stock": 1000,
+          "precio_proveedor_clp": 3900,
+          "precio_sugerido": 7800
+        }
+      ],
+      "resultado": "En Dropi no hay versión de colores bajo el techo: solo Importclick a $11.990 (sobre $6.196). Queda buscar en mayoristas (Meiggs) o confirmar con Tendenza si tiene colores."
+    }
+  ]
 }

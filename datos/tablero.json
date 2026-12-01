@@ -17381,6 +17381,11 @@
      "fecha": "2026-12-01",
      "etapa": "juez",
      "nota": "Curador 3/10 ('peor': Tendenza negra y lisa vs las de colores con porta celular que venden en ML). Mentores: Cannobbio 5, Gerli 4, St-Germain 4, Mr. Click 3 (3 la prueban solo con la versión de colores). Juez HOLD 52/100: falta versión de colores ≤.196, segundo proveedor (R2) y muestra. Si al 2026-12-08 no aparece, KILL y reemplazo. Corrido a pedido del dueño desde el Mac."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "proveedores",
+     "nota": "Búsqueda dirigida en Dropi (6 palabras): la versión de colores solo existe en Importclick a $11.990 (sobre techo $6.196). Sigue HOLD: buscar en mayoristas/Meiggs o versión de colores de Tendenza; plazo 2026-12-08."
     }
    ],
    "analisis": {
@@ -17437,12 +17442,12 @@
     {
      "nombre": "Importclick Chile (Dropi)",
      "tipo": "dropi",
-     "url": null,
+     "url": "https://app.dropi.cl/dashboard/search?search=mesa%20viaje&search_type=simple",
      "precio": 11990,
-     "dato": "estimado",
+     "dato": "real",
      "fecha": "2026-12-01",
      "veredicto": "dudoso",
-     "motivo": "3 veces el precio de Tendenza; sin link"
+     "motivo": "Versión azul/celeste con dibujos (la que se vende en ML), stock 300, $11.990: sobre el techo $6.196. Link es búsqueda de Dropi (sin ficha)."
     },
     {
      "nombre": "China (AliExpress)",
