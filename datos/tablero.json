@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T16:10:00Z",
+ "actualizado": "2026-12-01",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -17996,6 +17996,97 @@
     "dato": "real",
     "sin_envio": "envío de Dropi no se ve sin crear pedido"
    }
+  },
+  {
+   "id": "P-195",
+   "nombre": "Selladora al vacío para cocina (con 5 bolsas)",
+   "estado": "proveedores",
+   "puntaje": null,
+   "carril": "mercadolibre",
+   "resumen": "Nuevo 2026-12-01: Dropi Las Dalias $4.800 con stock en Ñuñoa. En ML se vende a $13.700–18.300 con +500/+1000. A $14.990 gana ~$3.815 con factura (25%).",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Encontrado en más vendidos de ML (cocina) + Dropi. Pasa la fórmula a $14.990 con y sin factura. Entra al foco como 6.º candidato."
+    }
+   ],
+   "precio_estimado_clp": 14990,
+   "fuente": "catalogo_dropi",
+   "descripcion": "Máquina selladora al vacío de mesa (tipo 'Vacuum Sealer'), saca el aire y sella la bolsa; trae 5 bolsas de 15x25 cm.",
+   "problema": "La comida guardada se echa a perder o se quema en el congelador",
+   "nicho": "Hogar / cocina",
+   "publico": "Familias que cocinan, compran por mayor o congelan porciones",
+   "demanda_constante": "si (todo el año)",
+   "nota_alimentos": "Es un aparato de cocina, no un alimento: no choca con la regla 'nada de alimentos' del dueño.",
+   "url": "https://listado.mercadolibre.cl/selladora-al-vacio",
+   "evidencia": "Real 2026-12-01: Dropi Las Dalias $4.800 (id 7385, stock 248, Ñuñoa); otros 15+ proveedores Dropi entre $3.990 y $11.990. ML con ventas: $13.721 (+500, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC67307972), $14.700 (+1000, https://www.mercadolibre.cl/maquina-selladora-vacio-alimentos-120w-6-en-1-con-50-bolsas-gris-oscuro/p/MLC80697265), $17.440 (+1000, https://www.mercadolibre.cl/maquina-selladora-al-vacio-8-en-1-multifuncion-120w-para-conservar-alimentos-de-cocina-incluye-50-bolsas-para-vacio-gris-oscuro-vida-buenas/p/MLC80474888), $14.530 (+100), $15.990 (+100), $18.291 (+500), $13.021 (+100).",
+   "dropi": {
+    "nombre": "Selladora Al Vacio Curlerpro",
+    "dropi_id": 7385,
+    "url": "https://app.dropi.cl/dashboard/product-details/7385/selladora-al-vacio-curlerpro",
+    "proveedor": "Las Dalias SpA (verificado)",
+    "bodega": "Ñuñoa",
+    "stock": 248,
+    "precio_proveedor_clp": 4800,
+    "precio_sugerido_clp": null,
+    "fecha": "2026-12-01",
+    "parecido": "Medio: misma selladora negra básica 'Vacuum Sealer', pero trae 5 bolsas; las más vendidas de ML son '6 en 1 120W' con 50 bolsas. Confirmar potencia, si sella seco/húmedo y qué trae.",
+    "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
+   },
+   "proveedores": [
+    {
+     "nombre": "Las Dalias SpA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/product-details/7385/selladora-al-vacio-curlerpro",
+     "precio": 4800,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "por verificar",
+     "motivo": "Verificado en Dropi, stock 248 en Ñuñoa (mismo proveedor de P-003); falta muestra"
+    },
+    {
+     "nombre": "TFL Supply (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=selladora%20al%20vacio&search_type=simple",
+     "precio": 4800,
+     "dato": "estimado",
+     "fecha": "2026-12-01",
+     "veredicto": "respaldo",
+     "motivo": "Visto en la búsqueda de Dropi (stock 500); link es búsqueda, no ficha"
+    },
+    {
+     "nombre": "Meibo.cl (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=selladora%20al%20vacio&search_type=simple",
+     "precio": 5800,
+     "dato": "estimado",
+     "fecha": "2026-12-01",
+     "veredicto": "respaldo (justo sobre el techo)",
+     "motivo": "Visto en la búsqueda de Dropi (stock 80); link es búsqueda"
+    }
+   ],
+   "cuenta_ml": {
+    "precio_venta_clp": 14990,
+    "costo_clp": 4800,
+    "ganancia_con_factura_clp": 3815,
+    "ganancia_sin_factura_clp": 3049,
+    "margen_con_factura_pct": 25.5,
+    "margen_sin_factura_pct": 20.3,
+    "costo_maximo_con_factura_clp": 5770,
+    "pasa": true,
+    "formula": "manuales/mercadolibre.md (IVA, 17% comisión, envío $1.000, Ads 6%, devoluciones 2%)",
+    "fecha": "2026-12-01",
+    "nota": "A $13.990 todavía pasa con factura ($3.225) pero no sin factura ($2.458). Precio piso: $14.990."
+   },
+   "riesgos": [
+    "Mucha competencia: más de 15 proveedores en Dropi la venden, así que muchos dropshippers la publican",
+    "Las más vendidas de ML traen 50 bolsas; la nuestra trae 5: hay que sumar bolsas o competir con fotos y ficha",
+    "Margen justo: si el precio de ML baja de $14.990 deja de pasar sin factura",
+    "Aparato eléctrico: revisar si necesita certificación SEC antes de publicar"
+   ]
   }
  ]
 }

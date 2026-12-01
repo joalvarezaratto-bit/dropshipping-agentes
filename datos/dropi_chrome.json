@@ -1199,6 +1199,88 @@
         }
       ],
       "resultado": "1 pasa (P-003), 1 casi (tapete de agua). Se saltó comida de mascotas y suplementos por decisión del dueño."
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "costo real de más vendidos de ML (hogar, juguetes, deportes, camping, auto, bebés, jardín), sin alimentos",
+      "palabras": [
+        "colgadores",
+        "caja zapatos",
+        "al vacio",
+        "cortina baño",
+        "canasto",
+        "organizador",
+        "selladora al vacio",
+        "casita",
+        "malla sombra",
+        "colecho",
+        "enredadera",
+        "ahuyenta",
+        "colchoneta",
+        "juguetes organizador"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Selladora al vacío (Las Dalias 7385)",
+          "dropi_clp": 4800,
+          "ml": "$13.721–18.291 con +500/+1000",
+          "resultado": "pasa a $14.990 → P-195"
+        },
+        {
+          "producto": "Canasto ropa plegable (Pro Outdoor)",
+          "dropi_clp": 4990,
+          "ml": "$4.491–14.299, muchos bajo $10.000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Organizador de ollas expandible (Meibo)",
+          "dropi_clp": 9000,
+          "ml": "$4.390–12.690 con +1000",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Pack 50 colgadores (Importclick)",
+          "dropi_clp": 27990,
+          "ml": "$14.164 con +1000",
+          "resultado": "no: Dropi más caro que ML"
+        },
+        {
+          "producto": "Caja zapatos armable (Chile Mayorista)",
+          "dropi_clp": 1650,
+          "ml": "set 6 a $14.097 (+10mil)",
+          "resultado": "casi: 6 x $1.650 = $9.900, sobre el techo; revisar precio por 6"
+        },
+        {
+          "producto": "Malla sombra 2x3 (Ping)",
+          "dropi_clp": 9990,
+          "ml": "toldo vela 3x5 a $17.990",
+          "resultado": "no"
+        },
+        {
+          "producto": "Enredadera solar con luces (Meibo)",
+          "dropi_clp": 5500,
+          "ml": "$9.980 (+1000); 3x3 a $14.320–15.388 (+100)",
+          "resultado": "casi: solo pasa con factura y es casi igual a luces solares ya vistas"
+        },
+        {
+          "producto": "Ahuyentador ultrasónico perros (Plantas Vivas)",
+          "dropi_clp": 6990,
+          "ml": "$6.990–8.049 con +100",
+          "resultado": "no"
+        },
+        {
+          "producto": "Repelente ultrasónico ratones (Diamac)",
+          "dropi_clp": 2500,
+          "ml": "$2.425–8.690; packs de 4 a $4.807",
+          "resultado": "no"
+        }
+      ],
+      "sin_resultado": [
+        "cortina baño",
+        "colecho",
+        "juguetes organizador",
+        "casita (solo moldes)"
+      ]
     }
   ]
 }
