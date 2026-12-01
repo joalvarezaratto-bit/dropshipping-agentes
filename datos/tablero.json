@@ -18349,17 +18349,22 @@
   {
    "id": "P-199",
    "nombre": "Pinza amperimétrica digital ST181 (multímetro tenaza 4000 cuentas)",
-   "estado": "proveedores",
+   "estado": "descartado",
    "puntaje": null,
    "carril": "mercadolibre",
-   "resumen": "Nuevo 2026-12-01 (búsqueda en toda la web): Dropi Intra Herramientas $6.500 (stock 100). En ML la ST181 se vende a $17.100 (+100). Con factura gana $3.633 (21,2%) y pasa; sin factura $2.595 (no pasa). Desde China sale ~$10.392 puesta en Chile: Dropi es la mejor fuente.",
-   "falta": "Abrir la ficha de Dropi (Intra Herramientas) y confirmar que es la ST181 (o igual) y que la caja trae puntas. Ojo: la ST181 mide corriente solo AC; el título no debe prometer amperes DC.",
+   "resumen": "Descartado 2026-12-01: la de Dropi (INTRA Herramientas ID 97820, $6.500) no es la ST181 sino la clásica DT266 naranja/negra con temperatura. La DT266 se vende en ML a $8.428–13.290 con solo +25/+50 vendidos: no deja ganancia.",
+   "falta": "",
    "revisar_en": "",
    "historial": [
     {
      "fecha": "2026-12-01",
      "etapa": "internet",
      "nota": "Equipo dropi grande la dejó 'casi' por modelo sin confirmar; la búsqueda en toda la web mostró que importar sale más caro y que Dropi pasa con factura."
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "descartado",
+     "nota": "Revisión de la ficha en Dropi: modelo DT266. Mismo modelo en ML a ~$9.192: no pasa."
     }
    ],
    "precio_estimado_clp": 17100,
@@ -18370,24 +18375,25 @@
    "publico": "Electricistas, técnicos, maestros y aficionados",
    "demanda_constante": "si (todo el año)",
    "url": "https://www.mercadolibre.cl/amperimetro-tenaza-tester-multimetro-st181-pinza-amp-dc-ac/p/MLC46945484",
-   "evidencia": "Real 2026-12-01: ML $17.100 (+100) https://www.mercadolibre.cl/amperimetro-tenaza-tester-multimetro-st181-pinza-amp-dc-ac/p/MLC46945484 ; Dropi Intra Herramientas $6.500 stock 100 (búsqueda del equipo grande, ficha por confirmar). China: Made-in-China TVCmall US$5,95 FOB (100 u) https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html",
+   "evidencia": "Real 2026-12-01: ML $17.100 (+100) https://www.mercadolibre.cl/amperimetro-tenaza-tester-multimetro-st181-pinza-amp-dc-ac/p/MLC46945484 ; Dropi Intra Herramientas $6.500 stock 100 (búsqueda del equipo grande, ficha por confirmar). China: Made-in-China TVCmall US$5,95 FOB (100 u) https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html | Ficha Dropi: https://app.dropi.cl/dashboard/product-details/97820/pinza-amperimetrica-digital-multimetro (DT266). ML DT266: $9.192 (+50) https://www.mercadolibre.cl/tester-pinza-multitester-amperimetro-digital-dt266-con-bolso/p/MLC27235940 ; $8.428 (+25) https://www.mercadolibre.cl/pinza-amperimetrica-tester-multimetro-digital-dt266-ac/p/MLC38662073",
    "proveedores": [
     {
      "nombre": "Intra Herramientas (Dropi)",
      "tipo": "dropi",
-     "url": null,
+     "url": "https://app.dropi.cl/dashboard/product-details/97820/pinza-amperimetrica-digital-multimetro",
      "precio": 6500,
      "dato": "real",
      "fecha": "2026-12-01",
-     "veredicto": "por verificar",
-     "motivo": "Confirmar modelo en la ficha"
+     "veredicto": "no sirve",
+     "motivo": "Es DT266, no ST181"
     }
    ],
    "riesgos": [
     "Otra pinza con +100 se vende a $11.049: si la competencia baja, deja de pasar",
     "Sin factura no pasa: hay que vender con boleta y comprar con factura",
     "Aparato de medición: no prometer medir DC si es solo AC"
-   ]
+   ],
+   "motivo_descarte": "El modelo de Dropi es DT266, que en ML se vende a ~$9.000 con pocas ventas."
   }
  ]
 }
