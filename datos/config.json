@@ -33,12 +33,11 @@
   "desde": "2026-11-30",
   "nombre": "Plan primera venta (4 semanas)",
   "productos": [
-   "P-136",
    "P-115",
-   "P-084",
    "P-122",
    "P-094",
-   "P-189"
+   "P-189",
+   "P-003"
   ],
   "elegido": null,
   "semanas": [
@@ -88,6 +87,12 @@
     "entra": "P-189",
     "sale": "P-136 (descartado por costo)",
     "motivo": "Primer producto con costo real de Dropi que pasa la fórmula de ML."
+   },
+   {
+    "fecha": "2026-12-01",
+    "entra": "P-003",
+    "sale": "P-136 y P-084 (descartados, seguían en la lista)",
+    "motivo": "Funda para perros con costo real Dropi $6.500 que pasa la fórmula de ML."
    }
   ]
  },

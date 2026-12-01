@@ -68,10 +68,10 @@
   {
    "id": "P-003",
    "nombre": "Funda cubre asiento trasero para perros",
-   "estado": "KILL",
+   "estado": "proveedores",
    "puntaje": 34,
-   "carril": "",
-   "resumen": "Desde China pierde (-16,5%) por ~1 kg. Los $3.581 en ML salen de un costo local inventado. Solo se reabre con un mayorista chileno bajo ~$10.000",
+   "carril": "mercadolibre",
+   "resumen": "Reabierto 2026-12-01: apareció proveedor chileno en Dropi a $6.500 (el Juez pedía < ~$10.000). A $18.990 gana ~$4.750 con factura (25%).",
    "falta": "",
    "revisar_en": "",
    "historial": [
@@ -79,7 +79,75 @@
      "fecha": "2026-11-27",
      "etapa": "juez",
      "nota": "KILL 34"
+    },
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Reabierto: Dropi Las Dalias $6.500 (Juez lo pedía bajo ~$10.000). ML con ventas $12.436–23.125, dos con +1000. Pasa la fórmula a $18.990 con factura. Entra al foco por P-136 y P-084 (descartados)."
     }
+   ],
+   "precio_estimado_clp": 18990,
+   "fuente": "catalogo_dropi",
+   "descripcion": "Funda tipo hamaca impermeable para el asiento trasero, protege de pelos, barro y rasguños; se amarra a los apoyacabezas.",
+   "problema": "Pelos, barro y rasguños del perro en el asiento del auto",
+   "nicho": "Mascotas",
+   "publico": "Dueños de perros que salen en auto",
+   "demanda_constante": "si (todo el año)",
+   "url": "https://listado.mercadolibre.cl/cubre-asiento-auto-perro-hamaca",
+   "evidencia": "Real 2026-12-01: Dropi Las Dalias $6.500 (stock 258, Ñuñoa) y RVG $12.900; ML con ventas: $15.159 (+1000), $23.125 (+1000), $18.990 (+100), $18.900 (+50), $12.436 (+100) (https://listado.mercadolibre.cl/cubre-asiento-auto-perro-hamaca).",
+   "dropi": {
+    "nombre": "Cubre Asientos Especial Para Mascotas",
+    "dropi_id": 12202,
+    "url": "https://app.dropi.cl/dashboard/product-details/12202/cubre-asientos-especial-para-mascotas",
+    "proveedor": "Las Dalias SpA (verificado)",
+    "bodega": "Ñuñoa",
+    "stock": 258,
+    "precio_proveedor_clp": 6500,
+    "precio_sugerido_clp": null,
+    "fecha": "2026-12-01",
+    "parecido": "Alto: hamaca negra tipo oxford para asiento trasero (misma foto que usa RVG). Falta confirmar medidas, peso, si es impermeable de verdad y si trae anclajes de asiento.",
+    "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
+   },
+   "proveedores": [
+    {
+     "nombre": "Las Dalias SpA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/product-details/12202/cubre-asientos-especial-para-mascotas",
+     "precio": 6500,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "por verificar",
+     "motivo": "Verificado en Dropi, stock 258 en Ñuñoa; falta muestra"
+    },
+    {
+     "nombre": "Importadora RVG SpA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/product-details/26314/cubre-asientos-especial-para-mascotas",
+     "precio": 12900,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "segundo proveedor (caro)",
+     "motivo": "Mismo producto, stock 189 en La Granja; sirve de respaldo pero a $12.900 no da margen"
+    }
+   ],
+   "cuenta_ml": {
+    "precio_venta_clp": 18990,
+    "costo_clp": 6500,
+    "ganancia_con_factura_clp": 4748,
+    "ganancia_sin_factura_clp": 3710,
+    "margen_con_factura_pct": 25.0,
+    "margen_sin_factura_pct": 19.5,
+    "costo_maximo_con_factura_clp": 7630,
+    "pasa": true,
+    "formula": "manuales/mercadolibre.md (IVA, 17% comisión, envío $1.000, Ads 6%, devoluciones 2%)",
+    "fecha": "2026-12-01",
+    "nota": "Sin factura queda justo bajo el 20% ($3.710): pedir factura o boleta a Dropi."
+   },
+   "riesgos": [
+    "Hay publicaciones a $6.990 y $12.436 con ventas: competir con fotos propias y ficha, no por precio",
+    "Sin factura la ganancia queda en 19,5% (bajo el mínimo): confirmar factura de Dropi",
+    "Producto de ~1 kg: confirmar peso y tarifa ML",
+    "El segundo proveedor (RVG) cuesta el doble: falta un respaldo barato"
    ]
   },
   {

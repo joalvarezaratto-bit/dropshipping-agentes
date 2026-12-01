@@ -36,7 +36,7 @@ Traer candidatos de producto nuevos.
    - Antes de buscar, revisa en `datos/tablero.json` los candidatos que salieron de tu misma fuente en turnos anteriores: si más de la mitad cayó por precio (guerra de precios o margen), dilo en `notas` y pide al Director rotar a otra fuente la próxima vez.
 3. **Demanda constante (decisión del dueño 2026-11-30):** prefiere productos que se compran **todo el año**: de uso diario, de reposición o recompra (repuestos, consumibles no regulados, accesorios que se gastan), o que resuelven un problema que no depende de la estación (mascotas, auto, hogar, orden, seguridad). Por cada candidato agrega `demanda_constante`: "si" | "parcial" (picos en fechas, pero se vende todo el año) | "no" (se vende en menos de 4 meses del año), y `recompra`: "si" | "no". Al menos **2 de cada 3** candidatos deben ser "si". Los de temporada pura ("no") solo si la fuente es `temporada_chile`.
 4. Marca el carril: **anuncios** (tiene un "wow" que se ve en un video de 10 s) o **mercadolibre** (se compra por búsqueda) o **ambos**.
-5. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. Evita también:
+5. Evita lo obviamente regulado: nada que se enchufe, cosméticos, suplementos, alimentos, antiparasitarios. **Nunca alimentos de ningún tipo** (tampoco comida o snacks para mascotas ni bebidas; decisión del dueño 2026-12-01). Evita también:
    - Productos voluminosos o pesados: prefiere lo que cabe en una caja de zapatos.
    - Productos con tallas (ropa moldeadora y similares): traen devoluciones.
    - Productos que ya perdieron el "wow" (se ven en anuncios hace años).

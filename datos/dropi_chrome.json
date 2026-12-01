@@ -1105,6 +1105,100 @@
         }
       ],
       "resultado": "En Dropi no hay versión de colores bajo el techo: solo Importclick a $11.990 (sobre $6.196). Queda buscar en mayoristas (Meiggs) o confirmar con Tendenza si tiene colores."
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "costo real de productos con demanda en ML (espera_costo y más vendidos de ML)",
+      "palabras": [
+        "dardos",
+        "cortina",
+        "tapete",
+        "pintura numeros",
+        "experimentos",
+        "binocular",
+        "lanzador pelotas",
+        "yoga",
+        "mate",
+        "telescopio",
+        "carpa",
+        "pesca",
+        "pedal",
+        "mochila maternal",
+        "almohada",
+        "escurridor",
+        "push up",
+        "globos agua",
+        "vino",
+        "mapa",
+        "lavadora",
+        "equilibrio",
+        "rompecabezas 3d",
+        "pistola agua",
+        "patines",
+        "bloques magneticos",
+        "toalla microfibra",
+        "termo",
+        "funda asiento",
+        "lamina",
+        "cubre asiento"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Almohada para piernas",
+          "dropi_clp": 3500,
+          "ml": "$3.390–6.305 con +1000",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Juego de pesca magnético",
+          "dropi_clp": 4000,
+          "ml": "$6.440–6.990 con +100/+500",
+          "resultado": "no"
+        },
+        {
+          "producto": "Monocular 16x52",
+          "dropi_clp": 6300,
+          "ml": "$4.970–8.990 con +500/+1000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Tapete mágico de agua (Meibo 39890)",
+          "dropi_clp": 5950,
+          "ml": "$10.990–12.990 la mayoría; $18.990 con +100",
+          "resultado": "casi: solo pasa a $18.990 y la mayoría vende a $11–13 mil"
+        },
+        {
+          "producto": "Tabla push-up",
+          "dropi_clp": 6000,
+          "ml": "$5.002–6.922 con +100/+1000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Set vino + ajedrez",
+          "dropi_clp": 7700,
+          "ml": "$11.990–34.648 sin ventas visibles",
+          "resultado": "no: sin prueba de demanda"
+        },
+        {
+          "producto": "Abridor de vino eléctrico",
+          "dropi_clp": 5250,
+          "ml": "$4.599–9.219 con +1000",
+          "resultado": "no"
+        },
+        {
+          "producto": "Pistola de agua eléctrica",
+          "dropi_clp": 6700,
+          "ml": "$7.990–8.534 con +100/+500",
+          "resultado": "no"
+        },
+        {
+          "producto": "Funda hamaca auto para perros (Las Dalias 12202)",
+          "dropi_clp": 6500,
+          "ml": "$12.436–23.125, dos con +1000",
+          "resultado": "pasa a $18.990 con factura → P-003 reabierto"
+        }
+      ],
+      "resultado": "1 pasa (P-003), 1 casi (tapete de agua). Se saltó comida de mascotas y suplementos por decisión del dueño."
     }
   ]
 }
