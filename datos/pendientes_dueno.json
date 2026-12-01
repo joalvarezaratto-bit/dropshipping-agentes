@@ -1,622 +1,622 @@
 {
- "mensajes_proveedores": [
-  {
-   "id": "P-094",
-   "proveedor": "Importadora JK Global SpA (Falabella)",
-   "mensaje": "Hola, busco kits de armado 3D de madera con mecanismo, sin marca, para mayores de 14. ¿Modelos, precio para 10/30/50, stock en Chile, informe de seguridad de juguetes y despacho? Objetivo $12.000 por unidad.",
-   "fecha": "2026-11-29",
-   "estado": "por enviar"
-  },
-  {
-   "id": "P-122",
-   "proveedor": "genérico (sin contacto inventado)",
-   "fecha": "2026-11-29",
-   "estado": "por enviar",
-   "asunto": "Cotización y muestra",
-   "mensaje": "Alibaba: cotización 50/100/200 u., envío a Chile, muestra, reporte UV y carga. Objetivo costo puesto < $9.000.",
-   "nota": "Borrador del Negociador; nada fue enviado."
-  },
-  {
-   "id": "P-115",
-   "proveedor": "genérico (sin contacto inventado)",
-   "fecha": "2026-11-29",
-   "estado": "por enviar",
-   "asunto": "Cotización y muestra",
-   "mensaje": "Fabricante/mayorista: lista exacta, UN38.3 si hay baterías, MOQ, muestra. Objetivo < $20.000.",
-   "nota": "Borrador del Negociador; nada fue enviado."
-  },
-  {
-   "id": "P-136",
-   "proveedor": "Builder Commerce / Grand Prix",
-   "fecha": "2026-11-29",
-   "estado": "por enviar",
-   "asunto": "Cotización por mayor: mini inflador",
-   "mensaje": "Precio por 5/10/30/50 (neto e IVA), mínimo, stock, garantía, certificación SEC/batería litio, envío y muestra. Antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
-   "nota": "Borrador del Negociador; nada fue enviado."
-  },
-  {
-   "id": null,
-   "producto": "Termómetro infrarrojo",
-   "proveedor": "xalonn (Made-in-China)",
-   "url": "https://xalonn.en.made-in-china.com/product/xOiaTAFohlGw/China-Non-Contact-Digital-Laser-Infrared-Thermometer-and-Temperature-Gun.html",
-   "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
-   "fecha": "2026-12-01",
-   "estado": "por enviar",
-   "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
-  },
-  {
-   "id": null,
-   "producto": "Linterna táctica XHP90",
-   "proveedor": "sztuliang (Made-in-China)",
-   "url": "https://sztuliang.en.made-in-china.com/product/LUNpsDOPfbWu/China-Helius-Xhp90-Camouflage-USB-Zoomable-Power-Display-Rechargeable-LED-Flashlight.html",
-   "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
-   "fecha": "2026-12-01",
-   "estado": "por enviar",
-   "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
-  },
-  {
-   "id": null,
-   "producto": "Luz delantera bici 2400 mAh",
-   "proveedor": "youlaixin (Made-in-China)",
-   "url": "https://youlaixin.en.made-in-china.com/product/WfXUQOwxHoRu/China-Rechargeable-2400mAh-Adjustable-Front-Bike-Light-for-Safety.html",
-   "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
-   "fecha": "2026-12-01",
-   "estado": "por enviar",
-   "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
-  },
-  {
-   "id": null,
-   "producto": "Tarjeta de sonido V8",
-   "proveedor": "esaker (Made-in-China)",
-   "url": "https://esaker.en.made-in-china.com/product/kaxpCiDKHPhc/China-V8-USB-Live-Recording-Studio-Sound-Multi-Function-Computer-Android-Mixer-Shaking-Broadcasting-Audio-Interface-Sound-Card.html",
-   "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
-   "fecha": "2026-12-01",
-   "estado": "por enviar",
-   "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
-  },
-  {
-   "id": null,
-   "producto": "Intercomunicador moto EJEAS V6 PRO",
-   "proveedor": "tienda AliExpress",
-   "url": "https://es.aliexpress.com/item/1005006737907603.html",
-   "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
-   "fecha": "2026-12-01",
-   "estado": "por enviar",
-   "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
-  }
- ],
- "ordenes_muestra": [],
- "revisar_en_dropi": [
-  "P-115 mochila emergencia sismos (buscar 'kit emergencia', 'mochila emergencia', 'botiquin')",
-  "P-122 malla/red balcón gatos (buscar 'malla gatos', 'red balcon')",
-  "P-136 Mini inflador portátil recargable con manómetro (auto, bici,: buscar precio de proveedor y stock en Chile"
- ],
- "planes_de_prueba": [],
- "archivados": {
-  "nota": "Archivado el 2026-11-30 por pedido del dueño: no son de los 5 candidatos del foco. Se guardan por si un producto vuelve.",
   "mensajes_proveedores": [
-   {
-    "id": "P-035",
-    "proveedor": "Metinca SpA (Lumax)",
-    "fecha": "2026-11-27",
-    "estado": "cancelado (producto KILL)",
-    "asunto": "Cotización mayorista y dropshipping",
-    "mensaje": "Pedir precio mayorista (1-10, 11-50, 50+), stock, dropshipping a todo Chile, muestra de 1 unidad. Meta: costo puesto ≤ ~$20.000 para vender a $39.990.",
-    "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
-   },
-   {
-    "id": "P-035",
-    "proveedor": "Diseños Creer Des Chile SpA",
-    "fecha": "2026-11-27",
-    "estado": "cancelado (producto KILL)",
-    "asunto": "Cotización mayorista y dropshipping",
-    "mensaje": "Igual que Metinca: precio mayorista, stock/plazo, dropshipping, muestra. Meta ≤ ~$20.000 puesto.",
-    "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
-   },
-   {
-    "id": "P-036",
-    "proveedor": "Tesa Tape Chile (contact.chile@tesa.com, correo sin verificar)",
-    "fecha": "2026-11-27",
-    "estado": "cancelado (producto KILL)",
-    "asunto": "Cotización mayorista y dropshipping",
-    "mensaje": "Preguntar distribuidor oficial, precio por volumen (10/50/100 kits), dropshipping, muestra. Meta ≤ ~$9.600 puesto para vender a $15.990.",
-    "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
-   },
-   {
-    "id": "P-052",
-    "proveedor": "ONWHEELS (fabricante en Chile); plan B CJ",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor: bolso de cuadro con ventana táctil, sin logo",
-    "mensaje": "Pedir precio 10/30/100, dropshipping, muestra, plazo. Meta ≤ $7.200 puesto (estimado). Sin logos, TPU, cierre sellado, celular hasta 6,7\".",
-    "nota": "Borrador resumido del Negociador; no enviado."
-   },
-   {
-    "id": "P-041",
-    "proveedor": "MundoShop (ML) y CJ Dropshipping",
-    "fecha": "2026-11-28",
-    "estado": "cancelado (producto KILL)",
-    "asunto": "Cotización por mayor: chaleco de pesca de malla, sin logo",
-    "mensaje": "Precio 10/30/100, tabla de tallas en cm, confirmar NO salvavidas, sin logos, muestra. Meta ≤ $9.200 puesto (estimado).",
-    "nota": "Borrador resumido del Negociador; no enviado."
-   },
-   {
-    "id": "P-044",
-    "proveedor": "CJ Dropshipping (en inglés)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Quote request: double camping hammock 210T with carabiners, no logo",
-    "mensaje": "Informe de carga, kN en mosquetones, sin logo, precio 10/50/100, envío a Chile, muestra. Meta ≤ CLP 8.000 puesto (estimado).",
-    "nota": "Borrador resumido del Negociador; no enviado."
-   },
-   {
-    "id": "P-049",
-    "proveedor": "Centec / Paris; plan B CJ",
-    "fecha": "2026-11-28",
-    "estado": "cancelado (producto KILL)",
-    "asunto": "Cotización por mayor: prensa francesa acero 304 doble pared",
-    "mensaje": "Certificado alimenticio 304, doble pared real, precio 12/36/100, dropshipping. Meta $8.000-9.200 puesto (estimado).",
-    "nota": "Borrador resumido del Negociador; no enviado."
-   },
-   {
-    "id": "P-028",
-    "proveedor": "CJ Dropshipping (en inglés)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Quote and sample: portable door lock, pack of 2",
-    "mensaje": "Precio pack 10/50/100, material y grosor, envío a Chile, muestra. Meta ≤ CLP 6.400 puesto por pack (estimado).",
-    "nota": "Borrador resumido del Negociador; no enviado."
-   },
-   {
-    "id": "P-038",
-    "proveedor": "Cleber Chile",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización zapatera 6 cubos",
-    "mensaje": "Hola, buenas tardes. Les escribo desde una tienda online en Chile. Me interesa la zapatera apilable modular de plástico (set de 6 cubos) de su tienda. Quisiera comprar varios sets de forma recurrente y vender con despacho directo a mis clientes (dropshipping, también por Dropi si trabajan con ellos). ¿Me pueden informar? 1) Precio por set al por mayor con IVA y descuentos desde 10, 30 y 50 sets. 2) Si trabajan con Dropi o despachan directo al cliente con mi nombre, sin su publicidad. 3) Costo de despacho a Santiago y regiones, y plazo. 4) Stock y si entregan boleta o factura. 5) Ficha del material (tipo de plástico, grosor, peso máximo por cubo) y medidas del set armado. 6) Si pueden enviar 1 set de muestra y su costo. Necesito un precio cercano a $6.500 por set con despacho incluido, o que no pase de $8.000 puesto en mi cliente. Gracias, quedo atento(a).",
-    "precio_objetivo": "Estimado (no es precio real): costo puesto ≤ $8.000, sale de venta $15.990 y margen ≥40%"
-   },
-   {
-    "id": "P-038",
-    "proveedor": "CJ Dropshipping",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización zapatera 6 cubos",
-    "mensaje": "Hola, equipo de CJ Dropshipping. Quiero vender en Chile una zapatera apilable modular de plástico, set de 6 cubos. Necesito cotización para dropshipping a Chile: 1) Precio unitario y por volumen (1, 10, 50, 100). 2) Pedido mínimo (idealmente 1). 3) Peso real y volumétrico con embalaje y medidas de caja. 4) Envío más barato a Chile, plazo y seguimiento. 5) Si el precio incluye IVA 19% de Chile o se paga aparte. 6) Stock y si hay bodega fuera de China. 7) Ficha del material (plástico, grosor, carga máxima por cubo, certificados). 8) Costo de una muestra con envío a Chile. Mi objetivo es un costo total puesto en Chile (producto, envío e IVA) de máximo $8.000 CLP por set. Gracias, quedo atento(a).",
-    "precio_objetivo": "Estimado (no es precio real): costo puesto ≤ $8.000, sale de venta $15.990 y margen ≥40%"
-   },
-   {
-    "id": "P-047",
-    "proveedor": "Inversiones Haustier SpA",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización limpiapatas de silicona para perros",
-    "mensaje": "Hola, buenas tardes. Armo una tienda online de accesorios para mascotas y me interesa el limpiapatas portátil de silicona (vaso con cerdas). ¿Lo tienen? Necesito: 1) precio por mayor para 50, 100 y 300 unidades (neto y con IVA); 2) descuento por volumen; 3) una muestra con costo y despacho; 4) silicona grado alimenticio (FDA o LFGB); 5) plazo y si despachan directo al cliente. Con transparencia: en MercadoLibre se vende cerca de $5.975, así que necesito un costo cercano a $2.500 (si no baja de ~$3.000 no me sirve). ¿Qué precio me pueden ofrecer? Gracias."
-   },
-   {
-    "id": "P-047",
-    "proveedor": "Chilat (respaldo)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Quote paw cleaner cup",
-    "mensaje": "Hello, small online seller in Chile. Please quote a portable silicone dog paw cleaner cup: 1) price per unit for 100/300/500 pcs; 2) MOQ; 3) sample price + shipping to Chile; 4) food-grade silicone certificate FDA/LFGB; 5) lead time and shipping (air/sea); 6) private label; 7) your intermediary fee. Landed cost above ~CLP 3,000 per unit does not work for us."
-   },
-   {
-    "id": "P-050",
-    "proveedor": "Cabildo Café",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización kit de café de filtro",
-    "mensaje": "Hola. Quiero armar un kit de café de filtro: dripper + jarra de vidrio + filtros reutilizables. ¿Venden el kit o las piezas por mayor? 1) precio por mayor para 20, 50 y 100; 2) descuento por volumen; 3) muestra con costo y despacho; 4) jarra de vidrio borosilicato (ficha o certificado); 5) reposición de piezas rotas y embalaje reforzado; 6) plazo y despacho directo al cliente. Referencia: un kit parecido se vende a ~$19.270 en ML; busco un costo cercano a $9.000."
-   },
-   {
-    "id": "P-050",
-    "proveedor": "Café D'lara",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor kit de café",
-    "mensaje": "Hola. Quiero comprar por mayor un kit de café de filtro (dripper + jarra borosilicato + filtros reutilizables). 1) precio por mayor para 20, 50 y 100; 2) descuento por volumen; 3) muestra con costo y envío; 4) reposición de piezas rotas y embalaje reforzado; 5) plazo y despacho directo. Mi precio objetivo es ~$9.000 por kit."
-   },
-   {
-    "id": "P-050",
-    "proveedor": "Chilat (respaldo)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Quote pour-over coffee kit",
-    "mensaje": "Hello, pour-over kit for Chile: dripper + borosilicate glass server + reusable filters (304 steel or cloth). Quote per kit for 100/300/500, MOQ, sample + shipping to Chile, borosilicate test report, reinforced packaging and 3-5% breakage replacement, lead time, intermediary fee. Target landed cost in Chile under ~CLP 11,000."
-   },
-   {
-    "id": "P-055",
-    "proveedor": "Metinca / MT SpA (Sodimac)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos quitasol UV50 de 180 cm con base en espiral. ¿Lo venden al por mayor o con modalidad dropshipping? Por favor indíquennos: 1) precio por unidad con IVA y por volumen (10, 50 y 100 unidades), 2) pedido mínimo, 3) peso y medidas embalado, 4) plazo de entrega y stock, 5) ficha o certificación del factor UV50. Nuestro precio objetivo es $12.000 por unidad puesto en bodega, ¿es posible por volumen? También queremos comprar 1 muestra. Gracias.",
-    "precio_objetivo_clp": 12000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-055",
-    "proveedor": "Punta Ranco SpA (Kano, Paris)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y queremos cotizar quitasol UV50 de 180 cm con base en espiral. ¿Trabajan venta al por mayor o dropshipping? Nos sirve saber: 1) precio por unidad con IVA y descuento por volumen (10, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) respaldo del factor UV50. Buscamos llegar a $12.000 por unidad puesto en bodega. Además queremos 1 muestra. Gracias.",
-    "precio_objetivo_clp": 12000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-055",
-    "proveedor": "Chilat",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Queremos importar quitasol UV50 de 180 cm con base en espiral y debemos hacer el pedido a China antes del 5 de diciembre. ¿Pueden cotizarlo? Indíquennos: 1) precio por unidad y por volumen (50, 100, 200), 2) pedido mínimo, 3) peso y medidas por unidad y caja, 4) plazo de producción y llegada a Chile, 5) costo total puesto en Chile con envío e impuestos, 6) muestra y su costo. Costo objetivo: $12.000 por unidad puesto en Chile. Gracias.",
-    "precio_objetivo_clp": 12000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-058",
-    "proveedor": "Global Latin Group",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos manta de picnic antiarena de 200x200 cm. ¿La tienen o pueden conseguirla, al por mayor o con dropshipping? Indíquennos: 1) precio por unidad con IVA y por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Necesitamos un costo de unos $6.000 por unidad puesto en bodega. ¿Podemos llegar a ese valor por volumen? Gracias.",
-    "precio_objetivo_clp": 6000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-058",
-    "proveedor": "EKOL",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Buscamos manta de picnic antiarena de 200x200 cm para vender en Chile. ¿Venden por mayor o dropshipping? Nos interesa: 1) precio por unidad con IVA y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra y su costo. Costo objetivo: $6.000 por unidad puesto en bodega. Gracias.",
-    "precio_objetivo_clp": 6000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-060",
-    "proveedor": "BL Importaciones (tienda ML)",
-    "fecha": "2026-11-28",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor/dropshipping",
-    "mensaje": "Hola, buenas tardes. Nos interesa su botella tritan de 1 litro con infusor y marcador de consumo. ¿Venden al por mayor o con dropshipping? Indíquennos: 1) precio por unidad y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Muy importante: certificado FDA o LFGB de TODA la botella (cuerpo, tapa, infusor y sellos). Costo objetivo: $9.000 por unidad puesto en bodega. Gracias.",
-    "precio_objetivo_clp": 9000,
-    "dato": "objetivo estimado"
-   },
-   {
-    "id": "P-081",
-    "proveedor": "Importador Yes4All/ProSource (ML)",
-    "mensaje": "Hola, buenas tardes. Vi su tabla de equilibrio de madera con rodillo; tengo una tienda online en Chile y quiero comprar por volumen. ¿Precio neto por unidad para 10, 30 y 50 (con/sin IVA), stock, plazo, despacho o envío directo al cliente, y si la venden sin marca? Mi objetivo es $15.000 puesta en bodega.",
-    "fecha": "2026-11-29",
-    "estado": "por enviar"
-   },
-   {
-    "id": "P-093",
-    "proveedor": "Artesanías Chilenas (Falabella)",
-    "mensaje": "Hola, vi su kit de tejido amigurumi Conejita Haru. ¿Precio por volumen para 10, 25, 50 y 100 kits, packaging neutro, stock y plazo antes de Navidad, y despacho? Necesito llegar a $5.500 por unidad.",
-    "fecha": "2026-11-29",
-    "estado": "por enviar"
-   },
-   {
-    "id": "P-101",
-    "proveedor": "Proveedor directorio Accio (gel limpiador)",
-    "mensaje": "Hello, I sell in Chile and want your reusable car cleaning gel. Please send MOQ and price for 500/1,000/3,000 pcs, unit weight, shipping to Santiago, neutral packaging, MSDS and sample cost. Target USD 0.60/unit at 1,000 pcs.",
-    "fecha": "2026-11-29",
-    "estado": "por enviar"
-   },
-   {
-    "id": "P-116",
-    "proveedor": "MEDING (Alibaba)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización",
-    "mensaje": "Pedir muestra 1-3 u, precios a 100/300/500 u, flete y días a Chile, UN 38.3 y MSDS, caja individual con etiqueta en español. Objetivo ≤US$9 sin flete.",
-    "nota": "Borrador resumido del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-118",
-    "proveedor": "wincar (Alibaba)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización",
-    "mensaje": "Precio 18 y 22 L con grifo a 50-500 u, mínimo, muestra, flete, certificado alimenticio. Objetivo ≤US$3 sin flete.",
-    "nota": "Borrador resumido del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-111",
-    "proveedor": "CJ Dropshipping",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización",
-    "mensaje": "Precio y precio puesto en Chile, informe EN 71 e info de imanes, muestra. Objetivo ≤$8.000 CLP puesto.",
-    "nota": "Borrador resumido del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-096",
-    "proveedor": "Vendedor local o CJ",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización",
-    "mensaje": "Precio por mayor 10/50/100, stock Chile, envío directo, densidad de espuma. Objetivo ~$5.500 CLP.",
-    "nota": "Borrador resumido del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-107",
-    "proveedor": "Vendedor local o CJ",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización",
-    "mensaje": "Precio por mayor, certificado alimenticio, acero 304. Objetivo ~$5.000 CLP.",
-    "nota": "Borrador resumido del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-119",
-    "proveedor": "genérico (sin contacto inventado)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización y muestra",
-    "mensaje": "CJ/AliExpress/1688: cortina 100x210, precio, envío, muestra. Objetivo < $9.000.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-134",
-    "proveedor": "CJ Dropshipping / AliExpress",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Quote request: dog ball launcher",
-    "mensaje": "Hello, I sell pet products in Chile. Dog ball launcher (stick with cup, 2 balls): 1) price for 10/50/100 units, 2) MOQ, 3) shipping cost and time to Santiago by air/express (needed before Dec 17), 4) dropshipping with no logo, 5) photos/video. Target ≈ USD 3.5/unit for 50+.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-134",
-    "proveedor": "Mayorista chileno de mascotas (por definir)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor: lanzador de pelotas",
-    "mensaje": "Precio neto y con IVA por 10/25/50, mínimo, stock, despacho y factura. Necesito antes del 17-dic. Objetivo ≈ $4.500 con IVA.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-139",
-    "proveedor": "Chilat (China)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Quote: cheese board with drawer and 4 knives",
-    "mensaje": "Unit price 20/50/100, MOQ, material and food-safe certificate, shipping to Santiago before Dec 17, sample. Target ≈ USD 4.5 FOB for 100.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-139",
-    "proveedor": "Mayorista chileno de menaje (por definir)",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor: tabla de quesos",
-    "mensaje": "Precio por 12/24/48 (neto e IVA), mínimo, stock, fotos reales, despacho antes del 17-dic. Objetivo ≈ $5.000 con IVA.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-140",
-    "proveedor": "Chilat / Yiwu Zunqiang",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Wine gift set: MOQ below 50 and decanter version",
-    "mensaje": "MOQ menor a 50 (20-30), versión con decantador, caja sin logo, envío a Santiago antes del 17-dic, muestra. Objetivo ≈ USD 6 con decantador.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-141",
-    "proveedor": "Waos",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor: bolso matero",
-    "mensaje": "Precio 6/12/24 (neto e IVA), mínimo, stock, fotos, envío y plazo antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-141",
-    "proveedor": "Tesoros Andinos / M&T",
-    "fecha": "2026-11-29",
-    "estado": "por enviar",
-    "asunto": "Cotización por mayor: bolso matero",
-    "mensaje": "6/12/24 unidades, neto e IVA, mínimo, stock, despacho antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-145",
-    "proveedor": "TCHILE",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización: telescopio refractor 70 mm",
-    "mensaje": "Precio unitario, mínimo, stock en Chile, entrega antes del 17-dic, reembolso por escrito. Costo puesto objetivo ≈$24.000 (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-145",
-    "proveedor": "Alibaba / Barride",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Quote: 70mm refractor telescope",
-    "mensaje": "Precio FOB/DDP, MOQ y muestra, entrega antes del 17-dic, garantía. Objetivo ≈$24.000 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-145",
-    "proveedor": "CJ Dropshipping",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Quote: refractor telescope",
-    "mensaje": "Precio+envío a Chile, stock cercano, días, muestra. Objetivo ≈$24.000 (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-146",
-    "proveedor": "TCHILE",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización: binoculares 10x25",
-    "mensaje": "Precio unitario, mínimo, stock, entrega antes del 17-dic, descuento por volumen. Objetivo ≈$11.400 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-146",
-    "proveedor": "Barride Optics",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Quote: 10x25 binoculars",
-    "mensaje": "FOB y entregado a Chile, MOQ, muestra, plazo, garantía. Objetivo ≈$11.400 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-152",
-    "proveedor": "Metinca SpA (Falabella)",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "Precio mayorista 1/10/50, mínimo, stock Chile, envío por unidad, reembolso. Objetivo ≤$10.000 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-152",
-    "proveedor": "Alibaba Diaper Bag Backpack",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "FOB 1/10/50, MOQ, flete a Chile, sin PVC, sin logo. Objetivo ≤$10.000 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-155",
-    "proveedor": "Metinca SpA (mapa rascable, Falabella)",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "Precio 1/10/50, stock, envío, sin marca. Objetivo ≤$7.000 puesto (estimado); llegada antes de San Valentín.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-155",
-    "proveedor": "CJ Dropshipping scratch map",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "USD/unidad, envío a Chile, entrega antes del 5-ene. Objetivo ≤$7.000 puesto.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-158",
-    "proveedor": "Je Import Spa (Sodimac)",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "Precio 1/10/50, stock, envío. Objetivo ≤$6.500 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-158",
-    "proveedor": "CJ Dropshipping bamboo tray",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "USD/unidad, envío, ancho del clip, bambú real. Objetivo ≤$6.500 puesto.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-161",
-    "proveedor": "Importclick Chile SpA (Falabella)",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "¿Tienen modelo de pistón? Precio 1/10/50, stock, envío. Objetivo ≤$7.500 puesto (estimado).",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-161",
-    "proveedor": "CJ Dropshipping plunger washer",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "asunto": "Cotización mayorista",
-    "mensaje": "USD/unidad, envío, material, patente US12152333. Pedir antes del 10-dic. Objetivo ≤$7.500 puesto.",
-    "nota": "Borrador del Negociador; nada fue enviado."
-   },
-   {
-    "id": "P-169",
-    "proveedor": "Máxima Design",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "objetivo": "Costo puesto ≤ $11.000 (estimado, objetivo); pedir mínimo, stock antes del 15-dic, EN71, despacho por unidad.",
-    "nota": "Reemplaza [nombre de tu tienda]; venta $22.990.",
-    "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
-   },
-   {
-    "id": "P-166",
-    "proveedor": "Click Ventas / Todo Store",
-    "fecha": "2026-11-30",
-    "estado": "por enviar",
-    "objetivo": "Costo puesto ≤ $14.000 (estimado, objetivo); solo pilas.",
-    "nota": "Reemplaza [nombre de tu tienda]; venta $29.990.",
-    "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
-   }
+    {
+      "id": "P-094",
+      "proveedor": "Importadora JK Global SpA (Falabella)",
+      "mensaje": "Hola, busco kits de armado 3D de madera con mecanismo, sin marca, para mayores de 14. ¿Modelos, precio para 10/30/50, stock en Chile, informe de seguridad de juguetes y despacho? Objetivo $12.000 por unidad.",
+      "fecha": "2026-11-29",
+      "estado": "por enviar"
+    },
+    {
+      "id": "P-122",
+      "proveedor": "genérico (sin contacto inventado)",
+      "fecha": "2026-11-29",
+      "estado": "por enviar",
+      "asunto": "Cotización y muestra",
+      "mensaje": "Alibaba: cotización 50/100/200 u., envío a Chile, muestra, reporte UV y carga. Objetivo costo puesto < $9.000.",
+      "nota": "Borrador del Negociador; nada fue enviado."
+    },
+    {
+      "id": "P-115",
+      "proveedor": "genérico (sin contacto inventado)",
+      "fecha": "2026-11-29",
+      "estado": "por enviar",
+      "asunto": "Cotización y muestra",
+      "mensaje": "Fabricante/mayorista: lista exacta, UN38.3 si hay baterías, MOQ, muestra. Objetivo < $20.000.",
+      "nota": "Borrador del Negociador; nada fue enviado."
+    },
+    {
+      "id": "P-136",
+      "proveedor": "Builder Commerce / Grand Prix",
+      "fecha": "2026-11-29",
+      "estado": "por enviar",
+      "asunto": "Cotización por mayor: mini inflador",
+      "mensaje": "Precio por 5/10/30/50 (neto e IVA), mínimo, stock, garantía, certificación SEC/batería litio, envío y muestra. Antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+      "nota": "Borrador del Negociador; nada fue enviado."
+    },
+    {
+      "id": null,
+      "producto": "Termómetro infrarrojo",
+      "proveedor": "xalonn (Made-in-China)",
+      "url": "https://xalonn.en.made-in-china.com/product/xOiaTAFohlGw/China-Non-Contact-Digital-Laser-Infrared-Thermometer-and-Temperature-Gun.html",
+      "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
+      "fecha": "2026-12-01",
+      "estado": "por enviar",
+      "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
+    },
+    {
+      "id": null,
+      "producto": "Linterna táctica XHP90",
+      "proveedor": "sztuliang (Made-in-China)",
+      "url": "https://sztuliang.en.made-in-china.com/product/LUNpsDOPfbWu/China-Helius-Xhp90-Camouflage-USB-Zoomable-Power-Display-Rechargeable-LED-Flashlight.html",
+      "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
+      "fecha": "2026-12-01",
+      "estado": "por enviar",
+      "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
+    },
+    {
+      "id": null,
+      "producto": "Luz delantera bici 2400 mAh",
+      "proveedor": "youlaixin (Made-in-China)",
+      "url": "https://youlaixin.en.made-in-china.com/product/WfXUQOwxHoRu/China-Rechargeable-2400mAh-Adjustable-Front-Bike-Light-for-Safety.html",
+      "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
+      "fecha": "2026-12-01",
+      "estado": "por enviar",
+      "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
+    },
+    {
+      "id": null,
+      "producto": "Tarjeta de sonido V8",
+      "proveedor": "esaker (Made-in-China)",
+      "url": "https://esaker.en.made-in-china.com/product/kaxpCiDKHPhc/China-V8-USB-Live-Recording-Studio-Sound-Multi-Function-Computer-Android-Mixer-Shaking-Broadcasting-Audio-Interface-Sound-Card.html",
+      "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
+      "fecha": "2026-12-01",
+      "estado": "por enviar",
+      "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
+    },
+    {
+      "id": null,
+      "producto": "Intercomunicador moto EJEAS V6 PRO",
+      "proveedor": "tienda AliExpress",
+      "url": "https://es.aliexpress.com/item/1005006737907603.html",
+      "mensaje": "Ver texto en inglés en cotizaciones/2026-12-01_cinco_productos.md",
+      "fecha": "2026-12-01",
+      "estado": "por enviar",
+      "para_que": "Cotización real (100–500 u + flete a Chile) para ver si pasa la fórmula; no compromete compra"
+    }
   ],
+  "ordenes_muestra": [],
   "revisar_en_dropi": [
-   "P-028 Cerrojo portátil pack de 2 (buscar 'cerrojo portátil'; acero no zinc, grosor, puertas compatibles, precio del pack)",
-   "P-038 Zapatera modular 6 cubos (precio, carga por cubo, conectores, peso del paquete)",
-   "P-044 hamaca camping doble nylon paracaídas; peso, kN mosquetones, costo puesto",
-   "P-052 bolso cuadro bicicleta pantalla táctil; TPU, cierre sellado, sin logo, costo puesto",
-   "P-047 Limpiapatas portátil para perros (silicona, pack 2-3; exigir FDA/LFGB)",
-   "P-050 Kit para café de filtro (dripper + jarra borosilicato + filtro acero 304)",
-   "P-038 Zapatera apilable 6 cubos (precio por set)",
-   "P-055 Quitasol de playa UV50 180 cm con base en espiral",
-   "P-058 Manta de picnic antiarena 200x200",
-   "P-060 Botella tritan 1 L con infusor y marcador de tiempo",
-   {
-    "id": "P-044",
-    "nota": "Crear pedido de prueba (sin pagar) de Hamaca Doble De Verano, Importadora Ping, dropi_id 93278: confirmar envío a Santiago/regiones e IVA; confirmar que $4.900 sigue tras Black Friday. También pedir muestra y ensayo de carga.",
-    "fecha": "2026-11-28"
-   },
-   "P-063 Dispensador de arroz y cereales 10 kg: buscar 'dispensador', 'arroz', 'cereal'",
-   "P-066 Estante extensible bajo lavaplatos: buscar 'organizador lavaplatos', 'estante extensible'",
-   "P-068 Brazo flexible celular/tablet: buscar 'soporte celular', 'brazo flexible'",
-   "P-070 Tabla de cortar acero y trigo: buscar 'tabla de cortar', 'acero inoxidable'",
-   "P-096 (turno 2026-11-29: buscar precio mayorista en Dropi)",
-   "P-107 (turno 2026-11-29: buscar precio mayorista en Dropi)",
-   "P-111 (turno 2026-11-29: buscar precio mayorista en Dropi)",
-   "P-116 (turno 2026-11-29: buscar precio mayorista en Dropi)",
-   "P-118 (turno 2026-11-29: buscar precio mayorista en Dropi)",
-   "P-119 cortina térmica magnética (buscar 'cortina termica', 'cortina magnetica')",
-   "P-133 Kit punch needle / aguja mágica de bordado: buscar 'punch needle', 'aguja mágica', 'kit bordado' en Dropi Chile y anotar precio y stock",
-   "P-134 Lanzador manual de pelotas para perro (con 2 pelotas): buscar precio de proveedor y stock en Chile",
-   "P-139 Tabla de quesos y picoteo de madera con cuchillos y cajón de: buscar precio de proveedor y stock en Chile",
-   "P-140 Set de vino: decantador de vidrio con aireador, sacacorchos : buscar precio de proveedor y stock en Chile",
-   "P-141 Bolso matero con termo, mate y espacio para bombilla: buscar precio de proveedor y stock en Chile",
-   "P-145 Telescopio refractor para niños y principiantes con trípode: buscar precio de proveedor y stock en Chile",
-   "P-146 Binoculares compactos 10x25 con estuche: buscar precio de proveedor y stock en Chile",
-   "P-152 Mochila maternal: precio de proveedor y stock en Chile",
-   "P-155 Mapa rascable 80x60: precio de proveedor y stock en Chile",
-   "P-158 Bandeja de clip para sofá: precio de proveedor y stock en Chile",
-   "P-161 Lavadora manual de pistón: precio de proveedor y stock en Chile",
-   "P-157 Juego Plinko de madera: buscar plinko / juego de destreza en Dropi (precio y stock en Chile)",
-   {
-    "id": "P-159",
-    "buscar": "pala plegable, hacha, multiherramienta camping"
-   },
-   {
-    "id": "P-163",
-    "buscar": "barco en botella, terrario, kit manualidades"
-   },
-   {
-    "id": "P-166",
-    "buscar": "pedalera, mini bicicleta"
-   },
-   {
-    "id": "P-169",
-    "buscar": "carpa tipi, carpa infantil"
-   },
-   {
-    "id": "P-174",
-    "buscar": "caña de pescar, set pesca, carrete"
-   }
-  ]
- }
+    "P-115 mochila emergencia sismos (buscar 'kit emergencia', 'mochila emergencia', 'botiquin')",
+    "P-122 malla/red balcón gatos (buscar 'malla gatos', 'red balcon')",
+    "P-136 Mini inflador portátil recargable con manómetro (auto, bici,: buscar precio de proveedor y stock en Chile"
+  ],
+  "planes_de_prueba": [],
+  "archivados": {
+    "nota": "Archivado el 2026-11-30 por pedido del dueño: no son de los 5 candidatos del foco. Se guardan por si un producto vuelve.",
+    "mensajes_proveedores": [
+      {
+        "id": "P-035",
+        "proveedor": "Metinca SpA (Lumax)",
+        "fecha": "2026-11-27",
+        "estado": "cancelado (producto KILL)",
+        "asunto": "Cotización mayorista y dropshipping",
+        "mensaje": "Pedir precio mayorista (1-10, 11-50, 50+), stock, dropshipping a todo Chile, muestra de 1 unidad. Meta: costo puesto ≤ ~$20.000 para vender a $39.990.",
+        "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+      },
+      {
+        "id": "P-035",
+        "proveedor": "Diseños Creer Des Chile SpA",
+        "fecha": "2026-11-27",
+        "estado": "cancelado (producto KILL)",
+        "asunto": "Cotización mayorista y dropshipping",
+        "mensaje": "Igual que Metinca: precio mayorista, stock/plazo, dropshipping, muestra. Meta ≤ ~$20.000 puesto.",
+        "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+      },
+      {
+        "id": "P-036",
+        "proveedor": "Tesa Tape Chile (contact.chile@tesa.com, correo sin verificar)",
+        "fecha": "2026-11-27",
+        "estado": "cancelado (producto KILL)",
+        "asunto": "Cotización mayorista y dropshipping",
+        "mensaje": "Preguntar distribuidor oficial, precio por volumen (10/50/100 kits), dropshipping, muestra. Meta ≤ ~$9.600 puesto para vender a $15.990.",
+        "nota": "Borrador resumido del Negociador; el texto completo se redacta al enviar."
+      },
+      {
+        "id": "P-052",
+        "proveedor": "ONWHEELS (fabricante en Chile); plan B CJ",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor: bolso de cuadro con ventana táctil, sin logo",
+        "mensaje": "Pedir precio 10/30/100, dropshipping, muestra, plazo. Meta ≤ $7.200 puesto (estimado). Sin logos, TPU, cierre sellado, celular hasta 6,7\".",
+        "nota": "Borrador resumido del Negociador; no enviado."
+      },
+      {
+        "id": "P-041",
+        "proveedor": "MundoShop (ML) y CJ Dropshipping",
+        "fecha": "2026-11-28",
+        "estado": "cancelado (producto KILL)",
+        "asunto": "Cotización por mayor: chaleco de pesca de malla, sin logo",
+        "mensaje": "Precio 10/30/100, tabla de tallas en cm, confirmar NO salvavidas, sin logos, muestra. Meta ≤ $9.200 puesto (estimado).",
+        "nota": "Borrador resumido del Negociador; no enviado."
+      },
+      {
+        "id": "P-044",
+        "proveedor": "CJ Dropshipping (en inglés)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Quote request: double camping hammock 210T with carabiners, no logo",
+        "mensaje": "Informe de carga, kN en mosquetones, sin logo, precio 10/50/100, envío a Chile, muestra. Meta ≤ CLP 8.000 puesto (estimado).",
+        "nota": "Borrador resumido del Negociador; no enviado."
+      },
+      {
+        "id": "P-049",
+        "proveedor": "Centec / Paris; plan B CJ",
+        "fecha": "2026-11-28",
+        "estado": "cancelado (producto KILL)",
+        "asunto": "Cotización por mayor: prensa francesa acero 304 doble pared",
+        "mensaje": "Certificado alimenticio 304, doble pared real, precio 12/36/100, dropshipping. Meta $8.000-9.200 puesto (estimado).",
+        "nota": "Borrador resumido del Negociador; no enviado."
+      },
+      {
+        "id": "P-028",
+        "proveedor": "CJ Dropshipping (en inglés)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Quote and sample: portable door lock, pack of 2",
+        "mensaje": "Precio pack 10/50/100, material y grosor, envío a Chile, muestra. Meta ≤ CLP 6.400 puesto por pack (estimado).",
+        "nota": "Borrador resumido del Negociador; no enviado."
+      },
+      {
+        "id": "P-038",
+        "proveedor": "Cleber Chile",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización zapatera 6 cubos",
+        "mensaje": "Hola, buenas tardes. Les escribo desde una tienda online en Chile. Me interesa la zapatera apilable modular de plástico (set de 6 cubos) de su tienda. Quisiera comprar varios sets de forma recurrente y vender con despacho directo a mis clientes (dropshipping, también por Dropi si trabajan con ellos). ¿Me pueden informar? 1) Precio por set al por mayor con IVA y descuentos desde 10, 30 y 50 sets. 2) Si trabajan con Dropi o despachan directo al cliente con mi nombre, sin su publicidad. 3) Costo de despacho a Santiago y regiones, y plazo. 4) Stock y si entregan boleta o factura. 5) Ficha del material (tipo de plástico, grosor, peso máximo por cubo) y medidas del set armado. 6) Si pueden enviar 1 set de muestra y su costo. Necesito un precio cercano a $6.500 por set con despacho incluido, o que no pase de $8.000 puesto en mi cliente. Gracias, quedo atento(a).",
+        "precio_objetivo": "Estimado (no es precio real): costo puesto ≤ $8.000, sale de venta $15.990 y margen ≥40%"
+      },
+      {
+        "id": "P-038",
+        "proveedor": "CJ Dropshipping",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización zapatera 6 cubos",
+        "mensaje": "Hola, equipo de CJ Dropshipping. Quiero vender en Chile una zapatera apilable modular de plástico, set de 6 cubos. Necesito cotización para dropshipping a Chile: 1) Precio unitario y por volumen (1, 10, 50, 100). 2) Pedido mínimo (idealmente 1). 3) Peso real y volumétrico con embalaje y medidas de caja. 4) Envío más barato a Chile, plazo y seguimiento. 5) Si el precio incluye IVA 19% de Chile o se paga aparte. 6) Stock y si hay bodega fuera de China. 7) Ficha del material (plástico, grosor, carga máxima por cubo, certificados). 8) Costo de una muestra con envío a Chile. Mi objetivo es un costo total puesto en Chile (producto, envío e IVA) de máximo $8.000 CLP por set. Gracias, quedo atento(a).",
+        "precio_objetivo": "Estimado (no es precio real): costo puesto ≤ $8.000, sale de venta $15.990 y margen ≥40%"
+      },
+      {
+        "id": "P-047",
+        "proveedor": "Inversiones Haustier SpA",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización limpiapatas de silicona para perros",
+        "mensaje": "Hola, buenas tardes. Armo una tienda online de accesorios para mascotas y me interesa el limpiapatas portátil de silicona (vaso con cerdas). ¿Lo tienen? Necesito: 1) precio por mayor para 50, 100 y 300 unidades (neto y con IVA); 2) descuento por volumen; 3) una muestra con costo y despacho; 4) silicona grado alimenticio (FDA o LFGB); 5) plazo y si despachan directo al cliente. Con transparencia: en MercadoLibre se vende cerca de $5.975, así que necesito un costo cercano a $2.500 (si no baja de ~$3.000 no me sirve). ¿Qué precio me pueden ofrecer? Gracias."
+      },
+      {
+        "id": "P-047",
+        "proveedor": "Chilat (respaldo)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Quote paw cleaner cup",
+        "mensaje": "Hello, small online seller in Chile. Please quote a portable silicone dog paw cleaner cup: 1) price per unit for 100/300/500 pcs; 2) MOQ; 3) sample price + shipping to Chile; 4) food-grade silicone certificate FDA/LFGB; 5) lead time and shipping (air/sea); 6) private label; 7) your intermediary fee. Landed cost above ~CLP 3,000 per unit does not work for us."
+      },
+      {
+        "id": "P-050",
+        "proveedor": "Cabildo Café",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización kit de café de filtro",
+        "mensaje": "Hola. Quiero armar un kit de café de filtro: dripper + jarra de vidrio + filtros reutilizables. ¿Venden el kit o las piezas por mayor? 1) precio por mayor para 20, 50 y 100; 2) descuento por volumen; 3) muestra con costo y despacho; 4) jarra de vidrio borosilicato (ficha o certificado); 5) reposición de piezas rotas y embalaje reforzado; 6) plazo y despacho directo al cliente. Referencia: un kit parecido se vende a ~$19.270 en ML; busco un costo cercano a $9.000."
+      },
+      {
+        "id": "P-050",
+        "proveedor": "Café D'lara",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor kit de café",
+        "mensaje": "Hola. Quiero comprar por mayor un kit de café de filtro (dripper + jarra borosilicato + filtros reutilizables). 1) precio por mayor para 20, 50 y 100; 2) descuento por volumen; 3) muestra con costo y envío; 4) reposición de piezas rotas y embalaje reforzado; 5) plazo y despacho directo. Mi precio objetivo es ~$9.000 por kit."
+      },
+      {
+        "id": "P-050",
+        "proveedor": "Chilat (respaldo)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Quote pour-over coffee kit",
+        "mensaje": "Hello, pour-over kit for Chile: dripper + borosilicate glass server + reusable filters (304 steel or cloth). Quote per kit for 100/300/500, MOQ, sample + shipping to Chile, borosilicate test report, reinforced packaging and 3-5% breakage replacement, lead time, intermediary fee. Target landed cost in Chile under ~CLP 11,000."
+      },
+      {
+        "id": "P-055",
+        "proveedor": "Metinca / MT SpA (Sodimac)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos quitasol UV50 de 180 cm con base en espiral. ¿Lo venden al por mayor o con modalidad dropshipping? Por favor indíquennos: 1) precio por unidad con IVA y por volumen (10, 50 y 100 unidades), 2) pedido mínimo, 3) peso y medidas embalado, 4) plazo de entrega y stock, 5) ficha o certificación del factor UV50. Nuestro precio objetivo es $12.000 por unidad puesto en bodega, ¿es posible por volumen? También queremos comprar 1 muestra. Gracias.",
+        "precio_objetivo_clp": 12000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-055",
+        "proveedor": "Punta Ranco SpA (Kano, Paris)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y queremos cotizar quitasol UV50 de 180 cm con base en espiral. ¿Trabajan venta al por mayor o dropshipping? Nos sirve saber: 1) precio por unidad con IVA y descuento por volumen (10, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) respaldo del factor UV50. Buscamos llegar a $12.000 por unidad puesto en bodega. Además queremos 1 muestra. Gracias.",
+        "precio_objetivo_clp": 12000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-055",
+        "proveedor": "Chilat",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Queremos importar quitasol UV50 de 180 cm con base en espiral y debemos hacer el pedido a China antes del 5 de diciembre. ¿Pueden cotizarlo? Indíquennos: 1) precio por unidad y por volumen (50, 100, 200), 2) pedido mínimo, 3) peso y medidas por unidad y caja, 4) plazo de producción y llegada a Chile, 5) costo total puesto en Chile con envío e impuestos, 6) muestra y su costo. Costo objetivo: $12.000 por unidad puesto en Chile. Gracias.",
+        "precio_objetivo_clp": 12000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-058",
+        "proveedor": "Global Latin Group",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Somos un emprendimiento chileno y buscamos manta de picnic antiarena de 200x200 cm. ¿La tienen o pueden conseguirla, al por mayor o con dropshipping? Indíquennos: 1) precio por unidad con IVA y por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Necesitamos un costo de unos $6.000 por unidad puesto en bodega. ¿Podemos llegar a ese valor por volumen? Gracias.",
+        "precio_objetivo_clp": 6000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-058",
+        "proveedor": "EKOL",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Buscamos manta de picnic antiarena de 200x200 cm para vender en Chile. ¿Venden por mayor o dropshipping? Nos interesa: 1) precio por unidad con IVA y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra y su costo. Costo objetivo: $6.000 por unidad puesto en bodega. Gracias.",
+        "precio_objetivo_clp": 6000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-060",
+        "proveedor": "BL Importaciones (tienda ML)",
+        "fecha": "2026-11-28",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor/dropshipping",
+        "mensaje": "Hola, buenas tardes. Nos interesa su botella tritan de 1 litro con infusor y marcador de consumo. ¿Venden al por mayor o con dropshipping? Indíquennos: 1) precio por unidad y descuento por volumen (20, 50, 100), 2) pedido mínimo, 3) peso y medidas con embalaje, 4) plazo y stock, 5) muestra. Muy importante: certificado FDA o LFGB de TODA la botella (cuerpo, tapa, infusor y sellos). Costo objetivo: $9.000 por unidad puesto en bodega. Gracias.",
+        "precio_objetivo_clp": 9000,
+        "dato": "objetivo estimado"
+      },
+      {
+        "id": "P-081",
+        "proveedor": "Importador Yes4All/ProSource (ML)",
+        "mensaje": "Hola, buenas tardes. Vi su tabla de equilibrio de madera con rodillo; tengo una tienda online en Chile y quiero comprar por volumen. ¿Precio neto por unidad para 10, 30 y 50 (con/sin IVA), stock, plazo, despacho o envío directo al cliente, y si la venden sin marca? Mi objetivo es $15.000 puesta en bodega.",
+        "fecha": "2026-11-29",
+        "estado": "por enviar"
+      },
+      {
+        "id": "P-093",
+        "proveedor": "Artesanías Chilenas (Falabella)",
+        "mensaje": "Hola, vi su kit de tejido amigurumi Conejita Haru. ¿Precio por volumen para 10, 25, 50 y 100 kits, packaging neutro, stock y plazo antes de Navidad, y despacho? Necesito llegar a $5.500 por unidad.",
+        "fecha": "2026-11-29",
+        "estado": "por enviar"
+      },
+      {
+        "id": "P-101",
+        "proveedor": "Proveedor directorio Accio (gel limpiador)",
+        "mensaje": "Hello, I sell in Chile and want your reusable car cleaning gel. Please send MOQ and price for 500/1,000/3,000 pcs, unit weight, shipping to Santiago, neutral packaging, MSDS and sample cost. Target USD 0.60/unit at 1,000 pcs.",
+        "fecha": "2026-11-29",
+        "estado": "por enviar"
+      },
+      {
+        "id": "P-116",
+        "proveedor": "MEDING (Alibaba)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización",
+        "mensaje": "Pedir muestra 1-3 u, precios a 100/300/500 u, flete y días a Chile, UN 38.3 y MSDS, caja individual con etiqueta en español. Objetivo ≤US$9 sin flete.",
+        "nota": "Borrador resumido del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-118",
+        "proveedor": "wincar (Alibaba)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización",
+        "mensaje": "Precio 18 y 22 L con grifo a 50-500 u, mínimo, muestra, flete, certificado alimenticio. Objetivo ≤US$3 sin flete.",
+        "nota": "Borrador resumido del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-111",
+        "proveedor": "CJ Dropshipping",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización",
+        "mensaje": "Precio y precio puesto en Chile, informe EN 71 e info de imanes, muestra. Objetivo ≤$8.000 CLP puesto.",
+        "nota": "Borrador resumido del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-096",
+        "proveedor": "Vendedor local o CJ",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización",
+        "mensaje": "Precio por mayor 10/50/100, stock Chile, envío directo, densidad de espuma. Objetivo ~$5.500 CLP.",
+        "nota": "Borrador resumido del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-107",
+        "proveedor": "Vendedor local o CJ",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización",
+        "mensaje": "Precio por mayor, certificado alimenticio, acero 304. Objetivo ~$5.000 CLP.",
+        "nota": "Borrador resumido del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-119",
+        "proveedor": "genérico (sin contacto inventado)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización y muestra",
+        "mensaje": "CJ/AliExpress/1688: cortina 100x210, precio, envío, muestra. Objetivo < $9.000.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-134",
+        "proveedor": "CJ Dropshipping / AliExpress",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Quote request: dog ball launcher",
+        "mensaje": "Hello, I sell pet products in Chile. Dog ball launcher (stick with cup, 2 balls): 1) price for 10/50/100 units, 2) MOQ, 3) shipping cost and time to Santiago by air/express (needed before Dec 17), 4) dropshipping with no logo, 5) photos/video. Target ≈ USD 3.5/unit for 50+.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-134",
+        "proveedor": "Mayorista chileno de mascotas (por definir)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor: lanzador de pelotas",
+        "mensaje": "Precio neto y con IVA por 10/25/50, mínimo, stock, despacho y factura. Necesito antes del 17-dic. Objetivo ≈ $4.500 con IVA.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-139",
+        "proveedor": "Chilat (China)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Quote: cheese board with drawer and 4 knives",
+        "mensaje": "Unit price 20/50/100, MOQ, material and food-safe certificate, shipping to Santiago before Dec 17, sample. Target ≈ USD 4.5 FOB for 100.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-139",
+        "proveedor": "Mayorista chileno de menaje (por definir)",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor: tabla de quesos",
+        "mensaje": "Precio por 12/24/48 (neto e IVA), mínimo, stock, fotos reales, despacho antes del 17-dic. Objetivo ≈ $5.000 con IVA.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-140",
+        "proveedor": "Chilat / Yiwu Zunqiang",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Wine gift set: MOQ below 50 and decanter version",
+        "mensaje": "MOQ menor a 50 (20-30), versión con decantador, caja sin logo, envío a Santiago antes del 17-dic, muestra. Objetivo ≈ USD 6 con decantador.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-141",
+        "proveedor": "Waos",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor: bolso matero",
+        "mensaje": "Precio 6/12/24 (neto e IVA), mínimo, stock, fotos, envío y plazo antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-141",
+        "proveedor": "Tesoros Andinos / M&T",
+        "fecha": "2026-11-29",
+        "estado": "por enviar",
+        "asunto": "Cotización por mayor: bolso matero",
+        "mensaje": "6/12/24 unidades, neto e IVA, mínimo, stock, despacho antes del 17-dic. Objetivo ≈ $9.000 con IVA.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-145",
+        "proveedor": "TCHILE",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización: telescopio refractor 70 mm",
+        "mensaje": "Precio unitario, mínimo, stock en Chile, entrega antes del 17-dic, reembolso por escrito. Costo puesto objetivo ≈$24.000 (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-145",
+        "proveedor": "Alibaba / Barride",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Quote: 70mm refractor telescope",
+        "mensaje": "Precio FOB/DDP, MOQ y muestra, entrega antes del 17-dic, garantía. Objetivo ≈$24.000 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-145",
+        "proveedor": "CJ Dropshipping",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Quote: refractor telescope",
+        "mensaje": "Precio+envío a Chile, stock cercano, días, muestra. Objetivo ≈$24.000 (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-146",
+        "proveedor": "TCHILE",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización: binoculares 10x25",
+        "mensaje": "Precio unitario, mínimo, stock, entrega antes del 17-dic, descuento por volumen. Objetivo ≈$11.400 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-146",
+        "proveedor": "Barride Optics",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Quote: 10x25 binoculars",
+        "mensaje": "FOB y entregado a Chile, MOQ, muestra, plazo, garantía. Objetivo ≈$11.400 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-152",
+        "proveedor": "Metinca SpA (Falabella)",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "Precio mayorista 1/10/50, mínimo, stock Chile, envío por unidad, reembolso. Objetivo ≤$10.000 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-152",
+        "proveedor": "Alibaba Diaper Bag Backpack",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "FOB 1/10/50, MOQ, flete a Chile, sin PVC, sin logo. Objetivo ≤$10.000 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-155",
+        "proveedor": "Metinca SpA (mapa rascable, Falabella)",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "Precio 1/10/50, stock, envío, sin marca. Objetivo ≤$7.000 puesto (estimado); llegada antes de San Valentín.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-155",
+        "proveedor": "CJ Dropshipping scratch map",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "USD/unidad, envío a Chile, entrega antes del 5-ene. Objetivo ≤$7.000 puesto.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-158",
+        "proveedor": "Je Import Spa (Sodimac)",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "Precio 1/10/50, stock, envío. Objetivo ≤$6.500 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-158",
+        "proveedor": "CJ Dropshipping bamboo tray",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "USD/unidad, envío, ancho del clip, bambú real. Objetivo ≤$6.500 puesto.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-161",
+        "proveedor": "Importclick Chile SpA (Falabella)",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "¿Tienen modelo de pistón? Precio 1/10/50, stock, envío. Objetivo ≤$7.500 puesto (estimado).",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-161",
+        "proveedor": "CJ Dropshipping plunger washer",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "asunto": "Cotización mayorista",
+        "mensaje": "USD/unidad, envío, material, patente US12152333. Pedir antes del 10-dic. Objetivo ≤$7.500 puesto.",
+        "nota": "Borrador del Negociador; nada fue enviado."
+      },
+      {
+        "id": "P-169",
+        "proveedor": "Máxima Design",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "objetivo": "Costo puesto ≤ $11.000 (estimado, objetivo); pedir mínimo, stock antes del 15-dic, EN71, despacho por unidad.",
+        "nota": "Reemplaza [nombre de tu tienda]; venta $22.990.",
+        "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
+      },
+      {
+        "id": "P-166",
+        "proveedor": "Click Ventas / Todo Store",
+        "fecha": "2026-11-30",
+        "estado": "por enviar",
+        "objetivo": "Costo puesto ≤ $14.000 (estimado, objetivo); solo pilas.",
+        "nota": "Reemplaza [nombre de tu tienda]; venta $29.990.",
+        "mensaje": "Borrador del Negociador (ver turno 2026-11-30 15 UTC): pedir precio mayorista, mínimo, stock, despacho por unidad y garantía; reemplazar [nombre de tu tienda]."
+      }
+    ],
+    "revisar_en_dropi": [
+      "P-028 Cerrojo portátil pack de 2 (buscar 'cerrojo portátil'; acero no zinc, grosor, puertas compatibles, precio del pack)",
+      "P-038 Zapatera modular 6 cubos (precio, carga por cubo, conectores, peso del paquete)",
+      "P-044 hamaca camping doble nylon paracaídas; peso, kN mosquetones, costo puesto",
+      "P-052 bolso cuadro bicicleta pantalla táctil; TPU, cierre sellado, sin logo, costo puesto",
+      "P-047 Limpiapatas portátil para perros (silicona, pack 2-3; exigir FDA/LFGB)",
+      "P-050 Kit para café de filtro (dripper + jarra borosilicato + filtro acero 304)",
+      "P-038 Zapatera apilable 6 cubos (precio por set)",
+      "P-055 Quitasol de playa UV50 180 cm con base en espiral",
+      "P-058 Manta de picnic antiarena 200x200",
+      "P-060 Botella tritan 1 L con infusor y marcador de tiempo",
+      {
+        "id": "P-044",
+        "nota": "Crear pedido de prueba (sin pagar) de Hamaca Doble De Verano, Importadora Ping, dropi_id 93278: confirmar envío a Santiago/regiones e IVA; confirmar que $4.900 sigue tras Black Friday. También pedir muestra y ensayo de carga.",
+        "fecha": "2026-11-28"
+      },
+      "P-063 Dispensador de arroz y cereales 10 kg: buscar 'dispensador', 'arroz', 'cereal'",
+      "P-066 Estante extensible bajo lavaplatos: buscar 'organizador lavaplatos', 'estante extensible'",
+      "P-068 Brazo flexible celular/tablet: buscar 'soporte celular', 'brazo flexible'",
+      "P-070 Tabla de cortar acero y trigo: buscar 'tabla de cortar', 'acero inoxidable'",
+      "P-096 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+      "P-107 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+      "P-111 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+      "P-116 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+      "P-118 (turno 2026-11-29: buscar precio mayorista en Dropi)",
+      "P-119 cortina térmica magnética (buscar 'cortina termica', 'cortina magnetica')",
+      "P-133 Kit punch needle / aguja mágica de bordado: buscar 'punch needle', 'aguja mágica', 'kit bordado' en Dropi Chile y anotar precio y stock",
+      "P-134 Lanzador manual de pelotas para perro (con 2 pelotas): buscar precio de proveedor y stock en Chile",
+      "P-139 Tabla de quesos y picoteo de madera con cuchillos y cajón de: buscar precio de proveedor y stock en Chile",
+      "P-140 Set de vino: decantador de vidrio con aireador, sacacorchos : buscar precio de proveedor y stock en Chile",
+      "P-141 Bolso matero con termo, mate y espacio para bombilla: buscar precio de proveedor y stock en Chile",
+      "P-145 Telescopio refractor para niños y principiantes con trípode: buscar precio de proveedor y stock en Chile",
+      "P-146 Binoculares compactos 10x25 con estuche: buscar precio de proveedor y stock en Chile",
+      "P-152 Mochila maternal: precio de proveedor y stock en Chile",
+      "P-155 Mapa rascable 80x60: precio de proveedor y stock en Chile",
+      "P-158 Bandeja de clip para sofá: precio de proveedor y stock en Chile",
+      "P-161 Lavadora manual de pistón: precio de proveedor y stock en Chile",
+      "P-157 Juego Plinko de madera: buscar plinko / juego de destreza en Dropi (precio y stock en Chile)",
+      {
+        "id": "P-159",
+        "buscar": "pala plegable, hacha, multiherramienta camping"
+      },
+      {
+        "id": "P-163",
+        "buscar": "barco en botella, terrario, kit manualidades"
+      },
+      {
+        "id": "P-166",
+        "buscar": "pedalera, mini bicicleta"
+      },
+      {
+        "id": "P-169",
+        "buscar": "carpa tipi, carpa infantil"
+      },
+      {
+        "id": "P-174",
+        "buscar": "caña de pescar, set pesca, carrete"
+      }
+    ]
+  }
 }
