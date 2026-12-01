@@ -1665,6 +1665,68 @@
         }
       ],
       "omitidos": "alimentos y suplementos de mascotas, pañales, aceites de motor, antiparasitarios (marcas o consumibles prohibidos); adornos navideños (temporada)"
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "más productos que pasen (ronda 5): aparatos de $8–40 mil en Dropi (lavadoras portátiles, proyectores, aspiradoras, plegables)",
+      "palabras": [
+        "lavadora",
+        "lavadora portatil",
+        "proyector",
+        "proyector led mini",
+        "aspiradora"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Lavadora portátil plegable 10 L (Comprafacil $10.990 / Vamos SpA $11.000)",
+          "dropi_clp": 10990,
+          "ml": "$17.990–24.245 con +100; $33.999 (+100) modelo con luz",
+          "resultado": "no: a $24.245 gana ~$2.000"
+        },
+        {
+          "producto": "Mini proyector YG300 amarillo (Punto Stock $15.990 / Oferfly $18.990)",
+          "dropi_clp": 15990,
+          "ml": "$24.990 (+1000), $15.888–18.990 (+100)",
+          "resultado": "no: techo a $24.990 es ~$7.977"
+        },
+        {
+          "producto": "Proyector astronauta galaxia (Ventmar)",
+          "dropi_clp": 5500,
+          "ml": "$5.120–9.205 con +1000/+10mil",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Robot mopa cuadrado (Tendenza)",
+          "dropi_clp": 13000,
+          "ml": "$13.253–21.990 casi sin ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Aspiradora inalámbrica de mano / auto (varios)",
+          "dropi_clp": 7990,
+          "ml": "(no se buscó: costo ≥ $7.990 y ML típico bajo $15.000)",
+          "resultado": "no"
+        },
+        {
+          "producto": "Lámpara acordeón plegable recargable (Chamos Store)",
+          "dropi_clp": 10900,
+          "ml": "$9.799 o importadas $16.000–60.000 sin ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Bolso cooler térmico plegable (N-Ofertas)",
+          "dropi_clp": 8300,
+          "ml": "$8.890–9.643 con +100/+500",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Perchero plegable de pared (Tropi Market)",
+          "dropi_clp": 7990,
+          "ml": "$4.588–10.790",
+          "resultado": "no"
+        }
+      ],
+      "nota": "Patrón: lo barato en Dropi también es barato en ML; los aparatos caros (proyector, lavadora) cuestan en Dropi más del 40% del precio de ML."
     }
   ]
 }
