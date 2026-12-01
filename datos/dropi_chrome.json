@@ -1600,6 +1600,71 @@
         }
       ],
       "nota": "El dueño (2026-12-01) dijo que los masajeadores eléctricos sí pueden ser buena opción: ya no se omiten. Revisar SEC (aparato eléctrico) y no prometer efectos médicos."
+    },
+    {
+      "fecha": "2026-12-01",
+      "busco": "más productos que pasen (ronda 4): más vendidos de ML (construcción, relojes, autos, salud, mascotas, arte, cámaras) + búsquedas amplias en Dropi",
+      "palabras": [
+        "smartwatch",
+        "escalera",
+        "escalera inodoro",
+        "reloj infantil",
+        "plegable",
+        "magnetico",
+        "pizarra",
+        "drone"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Smartwatch T800/T7000 Ultra (Oferfly $5.000 / Tendenza $6.400)",
+          "dropi_clp": 5000,
+          "ml": "$9.990–11.941 con +100",
+          "resultado": "no: ML más barato que el techo"
+        },
+        {
+          "producto": "Asiento adaptador WC con escalera para niños (Oferfly $11.990 / Tendenza $14.300)",
+          "dropi_clp": 11990,
+          "ml": "$11.041 (+500), $12.260 (+1000), $16.989–19.889 (+100)",
+          "resultado": "no: el costo es casi el precio de venta"
+        },
+        {
+          "producto": "Limpiavidrios magnético doble cara (Riavi)",
+          "dropi_clp": 3500,
+          "ml": "$2.484–5.690 con +1000",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Tren de madera magnético con números (Meibo)",
+          "dropi_clp": 6000,
+          "ml": "$3.100–11.518; uno a $15.900 (+100)",
+          "resultado": "no: la mayoría bajo $11.000"
+        },
+        {
+          "producto": "Barra magnética para cuchillos 50 cm (Tropi Market)",
+          "dropi_clp": 4500,
+          "ml": "$2.103–5.990 con +10mil",
+          "resultado": "no: ML más barato"
+        },
+        {
+          "producto": "Pizarra LED acrílica con plumones / Magic Pad 3D (Rali / Diamac)",
+          "dropi_clp": 3990,
+          "ml": "$5.952–11.790 con +100/+1000",
+          "resultado": "no: precio normal bajo $10.000"
+        },
+        {
+          "producto": "Drone 998 Pro 4K (varios)",
+          "dropi_clp": 10000,
+          "ml": "$12.990 (+5mil)",
+          "resultado": "no: costo casi igual al precio"
+        },
+        {
+          "producto": "Escalera tres pasos plegable",
+          "dropi_clp": null,
+          "ml": "$17.000 (+1000)",
+          "resultado": "no hay en Dropi (solo escaleras de extensión $270.000)"
+        }
+      ],
+      "omitidos": "alimentos y suplementos de mascotas, pañales, aceites de motor, antiparasitarios (marcas o consumibles prohibidos); adornos navideños (temporada)"
     }
   ]
 }
