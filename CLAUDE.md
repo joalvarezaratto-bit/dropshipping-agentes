@@ -58,6 +58,7 @@ Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el
 - `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.
 - `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.
 - `manuales/fotos_ml.md`: cómo sacar las fotos con celular, dejar el fondo blanco gratis, hacer las infografías en Canva gratis y grabar el Clip.
+- `manuales/abrir_negocio.md`: dejar el negocio listo antes de la primera venta (inicio de actividades en el SII, persona natural, boletas, F29 mensual, cuenta de vendedor, Mercado Pago, patente y preguntas para el contador).
 - `manuales/operacion_ml.md`: el día a día después de una venta (etiqueta, embalaje, centro de envío, plazos, boleta, mensajes, reclamos, devoluciones, cancelaciones y rutina diaria).
 ## Equipo MercadoLibre (desde el 2026-11-30)
 Ocho agentes `ml-*` se especializan en vender el producto elegido en MercadoLibre. El procedimiento está en `.claude/commands/equipo-ml.md` (`/equipo-ml P-NNN`).

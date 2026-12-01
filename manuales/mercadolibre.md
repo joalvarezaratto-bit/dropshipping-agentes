@@ -238,7 +238,7 @@ Que las ventas, la conversión o el tiempo de respuesta pesen directo en el orde
 - [ ] Segundo proveedor identificado.
 - [ ] Fotos e infografías propias, título y ficha técnica completos, ortografía revisada.
 - [ ] Respuestas listas para las 5 preguntas más comunes y para un reclamo (Mr. Click, Andrey).
-- [ ] Inicio de actividades en el SII y forma de emitir la boleta resuelta. **Es obligatorio:** por la Ley 21.713, ML y Mercado Pago deben verificar que el vendedor tenga inicio de actividades vigente (Res. SII 99/2025).
+- [ ] Inicio de actividades en el SII y forma de emitir la boleta resuelta (paso a paso en `manuales/abrir_negocio.md`). **Es obligatorio:** por la Ley 21.713, ML y Mercado Pago deben verificar que el vendedor tenga inicio de actividades vigente (Res. SII 99/2025).
 - [ ] Título de **60 caracteres como máximo**, sin color, sin "oferta" ni "envío gratis", y definitivo (sección 3b).
 - [ ] Marca "Genérica" y código universal vacío con el motivo "no tiene código registrado"; ficha técnica al 100%.
 - [ ] Stock real de 2 o más unidades. Impresora, bolsas y centro de envío listos (`manuales/operacion_ml.md`).
