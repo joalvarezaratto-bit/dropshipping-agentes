@@ -1217,7 +1217,12 @@
         "enredadera",
         "ahuyenta",
         "colchoneta",
-        "juguetes organizador"
+        "juguetes organizador",
+        "laminadora",
+        "secaplatos",
+        "ecocuero",
+        "protector colchon",
+        "hogar"
       ],
       "comparados_ml": [
         {
@@ -1272,6 +1277,42 @@
           "producto": "Repelente ultrasónico ratones (Diamac)",
           "dropi_clp": 2500,
           "ml": "$2.425–8.690; packs de 4 a $4.807",
+          "resultado": "no"
+        },
+        {
+          "producto": "Mini máquina de coser (Vida y Hogar 154752)",
+          "dropi_clp": 7400,
+          "ml": "$23.069 con +5mil (catálogo); $22.436 con +500",
+          "resultado": "pasa a $19.980 con factura → P-196"
+        },
+        {
+          "producto": "Estante 3 niveles microondas (Tropi Market 24771)",
+          "dropi_clp": 5850,
+          "ml": "$18.990 (+1000) pero muchos racks a $8.990–11.862 con +1000/+10mil",
+          "resultado": "casi: a $18.990 pasa, pero el precio normal es $9–12 mil y ahí no pasa"
+        },
+        {
+          "producto": "Termolaminadora A4 (Comprafacil)",
+          "dropi_clp": 12990,
+          "ml": "$13.990–17.990 con +5mil",
+          "resultado": "no"
+        },
+        {
+          "producto": "Secaplatos acero 2 niveles (Comprafacil)",
+          "dropi_clp": 13990,
+          "ml": "$13.264 con +10mil",
+          "resultado": "no: Dropi más caro que ML"
+        },
+        {
+          "producto": "Lámpara de lava (Tendenza)",
+          "dropi_clp": 8450,
+          "ml": "$9.999–19.990, pocas ventas",
+          "resultado": "no"
+        },
+        {
+          "producto": "Set rodillo pintura (Vida y Hogar)",
+          "dropi_clp": 2500,
+          "ml": "$6.990–8.990 sin ventas visibles",
           "resultado": "no"
         }
       ],

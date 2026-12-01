@@ -18087,6 +18087,86 @@
     "Margen justo: si el precio de ML baja de $14.990 deja de pasar sin factura",
     "Aparato eléctrico: revisar si necesita certificación SEC antes de publicar"
    ]
+  },
+  {
+   "id": "P-196",
+   "nombre": "Mini máquina de coser portátil eléctrica (con pedal y adaptador)",
+   "estado": "proveedores",
+   "puntaje": null,
+   "carril": "mercadolibre",
+   "resumen": "Nuevo 2026-12-01: el mismo modelo blanco/violeta se vende en el catálogo de ML a $23.069 con +5.000 ventas. Dropi Vida y Hogar $7.400 con 828 en stock. A $19.980 gana ~$4.576 con factura (22,9%).",
+   "falta": "",
+   "revisar_en": "",
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Encontrado en Dropi (búsqueda 'hogar'). Producto idéntico al catálogo de ML MLC44712096 (+5mil vendidos). Pasa la fórmula a $19.980 solo con factura. Foco lleno (6): queda en cola para que el turno decida si reemplaza a otro."
+    }
+   ],
+   "precio_estimado_clp": 19980,
+   "fuente": "catalogo_dropi",
+   "descripcion": "Mini máquina de coser de mesa (modelo blanco/violeta tipo FHSM-202), 2 velocidades, con pedal, adaptador 220V y accesorios; para arreglos de ropa en casa.",
+   "problema": "Hacer arreglos simples de ropa (bastas, costuras) sin comprar una máquina grande ni ir a la costurera",
+   "nicho": "Hogar / manualidades",
+   "publico": "Personas que hacen arreglos en casa, principiantes, regalo",
+   "demanda_constante": "si (todo el año)",
+   "url": "https://listado.mercadolibre.cl/mini-maquina-de-coser",
+   "evidencia": "Real 2026-12-01: Dropi Vida y Hogar SpA $7.400 (id 154752, stock 828, Lo Espejo); Vamos SpA $8.000 (stock 520, visto en búsqueda). ML catálogo: $23.069 con +5mil vendidos (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-color-blancovioleta/p/MLC44712096); versión rosada $22.436 con +500 (https://www.mercadolibre.cl/mini-maquina-de-coser-portatil-generica-portable-color-blancorosa/p/MLC44712180); 'IRM' $22.888 (+500); un aviso pagado a $12.291 (+50).",
+   "dropi": {
+    "nombre": "Maquina De Coser Portatil Hogar",
+    "dropi_id": 154752,
+    "url": "https://app.dropi.cl/dashboard/product-details/154752/maquina-de-coser-portatil-hogar",
+    "proveedor": "Vida y Hogar SpA (Premium)",
+    "bodega": "Lo Espejo",
+    "stock": 828,
+    "precio_proveedor_clp": 7400,
+    "precio_sugerido_clp": null,
+    "fecha": "2026-12-01",
+    "parecido": "Alto: misma máquina blanca/violeta con pedal, adaptador y caja morada que la del catálogo de ML. Falta confirmar voltaje del adaptador (220V Chile), enchufe y qué accesorios trae.",
+    "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
+   },
+   "proveedores": [
+    {
+     "nombre": "Vida y Hogar SpA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/product-details/154752/maquina-de-coser-portatil-hogar",
+     "precio": 7400,
+     "dato": "real",
+     "fecha": "2026-12-01",
+     "veredicto": "por verificar",
+     "motivo": "Proveedor Premium, stock 828 en Lo Espejo; falta muestra"
+    },
+    {
+     "nombre": "Vamos SpA (Dropi)",
+     "tipo": "dropi",
+     "url": "https://app.dropi.cl/dashboard/search?search=hogar&search_type=simple",
+     "precio": 8000,
+     "dato": "estimado",
+     "fecha": "2026-12-01",
+     "veredicto": "respaldo",
+     "motivo": "Mismo producto visto en la búsqueda (stock 520); link es búsqueda, no ficha"
+    }
+   ],
+   "cuenta_ml": {
+    "precio_venta_clp": 19980,
+    "costo_clp": 7400,
+    "ganancia_con_factura_clp": 4576,
+    "ganancia_sin_factura_clp": 3394,
+    "margen_con_factura_pct": 22.9,
+    "margen_sin_factura_pct": 17.0,
+    "costo_maximo_con_factura_clp": 8090,
+    "pasa": true,
+    "formula": "manuales/mercadolibre.md (IVA, 17% comisión, envío $1.000, Ads 6%, devoluciones 2%)",
+    "fecha": "2026-12-01",
+    "nota": "Precio bajo $19.990 a propósito: sobre eso el envío sube a $3.050 y a $22.990 queda en 18,7% (no pasa). Sin factura no pasa (17%): pedir factura o boleta a Dropi."
+   },
+   "riesgos": [
+    "Solo pasa con factura y a $19.980 o menos; sobre $19.990 el envío de ML se come el margen",
+    "Aparato eléctrico con adaptador: revisar certificación SEC antes de publicar (mismo tema que tuvo P-136)",
+    "Competimos en catálogo: ganar con precio $3.000 bajo el ganador ($23.069) y buena reputación",
+    "Máquina de juguete para algunos clientes: las reseñas de 1-3★ suelen quejarse de que se traba con telas gruesas; decirlo claro en la ficha"
+   ]
   }
  ]
 }

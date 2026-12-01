@@ -101,6 +101,13 @@
     "sale": "nadie (queda 6 de 6)",
     "motivo": "Selladora al vacío con costo real Dropi $4.800 que pasa la fórmula de ML a $14.990."
    }
+  ],
+  "cola": [
+   {
+    "fecha": "2026-12-01",
+    "id": "P-196",
+    "motivo": "Pasa la fórmula con costo real (Dropi $7.400, ML catálogo +5mil ventas). El foco está lleno (6): el turno decide si reemplaza al más débil."
+   }
   ]
  },
  "regla_demanda_constante": {
