@@ -17,7 +17,32 @@
  },
  "informes": {
   "dropi": [],
-  "aliexpress": [],
-  "mayoristas": []
+  "aliexpress": [
+   {
+    "fecha": "2026-12-01",
+    "elegidos": [],
+    "descartados": [
+     "Lápiz 3D",
+     "Pistola masajeadora grande",
+     "Soporte TV brazo",
+     "Masajeador cuello shiatsu",
+     "Mini proyector YG300"
+    ],
+    "resumen": "Primera prueba: en AliExpress (precio al público) los 5 productos cuestan más que su precio máximo y varios más que en Dropi. AliExpress al detalle no baja el costo; habría que mirar precios por volumen (Alibaba/1688), que piden compra grande."
+   }
+  ],
+  "mayoristas": [
+   {
+    "fecha": "2026-12-01",
+    "elegidos": [],
+    "descartados": [
+     "Pistola masajeadora",
+     "Masajeador shiatsu",
+     "Lápiz 3D",
+     "Soporte TV brazo"
+    ],
+    "resumen": "Primera prueba: ningún mayorista chileno publica precio para estos productos; solo aparecen tiendas al detalle. Hay que pedir cotización (decisión del dueño) o ir a Meiggs."
+   }
+  ]
  }
 }
