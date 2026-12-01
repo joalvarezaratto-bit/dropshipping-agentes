@@ -61,6 +61,9 @@ Cada fuente de costos tiene su equipo, igual que TikTok: un **explorador** en el
 - **Mayoristas chilenos:** `/mayoristas` → `mayoristas-buscador` (búsqueda web), `mayoristas-redactor` (mensajes para pedir precio, solo borradores) y `mayoristas-jefe`.
 - Lo que piden los equipos y lo que decidieron queda en `datos/equipos_paginas.json`. AliExpress y mayoristas obligan a comprar stock antes de vender: eso siempre llega al dueño como decisión de plata.
 
+## Equipo grande de Dropi (desde el 2026-12-01, pedido del dueño: más velocidad)
+En el Mac, cada 3 horas (tarea programada `dropi-equipo-grande`, procedimiento `.claude/commands/dropi-equipo.md`): el **Jefe** reparte 5 palabras a cada uno de **8 buscadores** (`dropi-buscador`, uno por sección: hogar, cocina, mascotas, belleza y masajes, tecnología, deporte, niños, auto y herramientas) que buscan a la vez en su propia pestaña; luego **2 verificadores** (`dropi-verificador-ml`) miran MercadoLibre y la fórmula. Las secciones, palabras y rondas están en `datos/dropi_equipo.json`. Lo que pasa entra al tablero en estado `proveedores` y al foco. Necesita la sesión de Dropi abierta en el Chrome del dueño y el Mac despierto.
+
 ## Manuales (lo aprendido de los 19 mentores)
 - `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.
 - `manuales/mercadolibre.md`: cómo vendemos en MercadoLibre (método de Raimundo Cannobbio + Mr. Click y otros): qué productos, fórmula de ganancia por unidad, publicación (título, 7 fotos, Clip, descripción), lista de chequeo, Mercado Ads, reputación y cuándo crecer.

@@ -538,6 +538,39 @@
    "que_hace": "Elige lo que pasa con precio mayorista real.",
    "entrega": "Candidatos y cotizaciones pendientes",
    "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo grande de Dropi",
+   "id": "dropi-equipo-jefe",
+   "nombre": "Jefe del equipo grande",
+   "icono": "🧑‍💼",
+   "cuando": "Cada 3 horas en el Mac (/dropi-equipo)",
+   "etapa": "buscar",
+   "que_hace": "Reparte 8 secciones de Dropi, junta lo encontrado y guarda lo que pasa.",
+   "entrega": "Productos nuevos que pasan la fórmula",
+   "modelo": "en el Mac"
+  },
+  {
+   "area": "Equipo grande de Dropi",
+   "id": "dropi-buscador",
+   "nombre": "8 buscadores de Dropi",
+   "icono": "🔎",
+   "cuando": "Cada 3 horas, los 8 a la vez",
+   "etapa": "buscar",
+   "que_hace": "Cada uno busca 5 palabras en su sección: hogar, cocina, mascotas, belleza y masajes, tecnología, deporte, niños, auto y herramientas.",
+   "entrega": "Productos con costo, stock y proveedor",
+   "modelo": "sonnet"
+  },
+  {
+   "area": "Equipo grande de Dropi",
+   "id": "dropi-verificador-ml",
+   "nombre": "2 verificadores de MercadoLibre",
+   "icono": "✅",
+   "cuando": "Cada 3 horas, después de los buscadores",
+   "etapa": "buscar",
+   "que_hace": "Miran a cuánto se vende cada producto en ML con +100 vendidos y lo pasan por la fórmula.",
+   "entrega": "Pasa / casi / no, con link",
+   "modelo": "sonnet"
   }
  ]
 }
