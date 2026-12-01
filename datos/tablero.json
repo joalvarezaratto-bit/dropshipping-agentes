@@ -16966,6 +16966,59 @@
     },
     "condicion": "Contenido sin sexo explícito y original"
    }
+  },
+  {
+   "id": "P-189",
+   "nombre": "Bandeja de viaje para niños (mesa para silla de auto, con bolsillos)",
+   "descripcion": "Bandeja acolchada que se amarra a la silla de auto del niño, con bordes y bolsillos laterales para juguetes y colaciones.",
+   "problema": "Niños aburridos y desorden en viajes largos en auto (vacaciones de verano)",
+   "nicho": "Bebé / viajes",
+   "publico": "Padres con niños de 2 a 8 años",
+   "precio_estimado_clp": 14990,
+   "carril": "mercadolibre",
+   "fuente": "catalogo_dropi",
+   "creado": "2026-12-01",
+   "evidencia": "Real 2026-12-01: Dropi $3.900 (stock 1000, Santiago) y ML $13.990-15.990 con +50/+100 vendidos (https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto).",
+   "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
+   "estado": "proveedores",
+   "demanda_constante": "si (todo el año; sube en vacaciones)",
+   "dropi": {
+    "nombre": "Mesa Magica Para Pequenos Viajeros",
+    "dropi_id": 49415,
+    "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
+    "proveedor": "Importadora Tendenza (verificado)",
+    "bodega": "Santiago",
+    "stock": 1000,
+    "precio_proveedor_clp": 3900,
+    "precio_sugerido_clp": 7800,
+    "fecha": "2026-12-01",
+    "parecido": "Alto: bandeja negra con bordes, bolsillos laterales y correas para la silla de auto. Falta confirmar medidas y si los bordes son rígidos.",
+    "sin_envio": "El envío de Dropi al cliente no se ve sin crear pedido; para MercadoLibre usamos el envío de ML."
+   },
+   "cuenta_ml": {
+    "precio_venta_clp": 14990,
+    "costo_clp": 3900,
+    "ganancia_con_factura_clp": 4572,
+    "ganancia_sin_factura_clp": 3949,
+    "margen_con_factura_pct": 30.5,
+    "margen_sin_factura_pct": 26.3,
+    "costo_maximo_con_factura_clp": 5770,
+    "pasa": true,
+    "formula": "manuales/mercadolibre.md (IVA, 17% comisión, envío $1.000, Ads 6%, devoluciones 2%)",
+    "fecha": "2026-12-01"
+   },
+   "riesgos": [
+    "Hay vendedores a $6.990 con +100 vendidos: competir por diseño y fotos, no por precio",
+    "Demanda moderada (+50/+100 por publicación, 216 resultados)",
+    "Verificar que el precio de Dropi incluya IVA y que no sea precio de liquidación"
+   ],
+   "historial": [
+    {
+     "fecha": "2026-12-01",
+     "etapa": "cazador",
+     "nota": "Encontrado por exploración del catálogo Dropi (sesión del dueño) + lectura de ML. Pasa la fórmula: gana ~$4572 con factura (31%) / ~$3949 sin factura. Entra al foco reemplazando a P-136 descartado."
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "fuente": "Catálogo de Dropi Chile (app.dropi.cl) leído desde el Chrome del dueño con SU sesión iniciada por él. Solo lectura: no se creó ningún pedido ni se pidió muestra.",
   "nota": "Precio proveedor = lo que Dropi cobra al dropshipper por unidad, con stock en bodega en Chile. NO incluye el envío al cliente: Dropi lo muestra solo al crear un pedido, y eso no se hizo. La página no dice si el precio incluye IVA. Algunos proveedores avisan que el precio es de liquidación o Black Friday. Antes de decidir: el dueño confirma el envío a su comuna con un pedido de prueba o preguntando al proveedor.",
   "lecturas": [
@@ -255,7 +255,419 @@
       "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) al buscar 'rompecabezas 3d madera'. No se inició sesión. Reintento en la corrida de las 19:00 (2026-11-30): sigue cerrada (app.dropi.cl/auth/login)."
     }
   ],
-  "catalogo": [],
-  "exploradas": [],
-  "nota_sesion": "2026-11-30 (19:00): sesión de Dropi cerrada; se necesita que el dueño la deje abierta en Chrome para leer costos del foco."
+  "catalogo": [
+    {
+      "fecha": "2026-12-01",
+      "palabra": "viaje",
+      "nombre": "Mesa Magica Para Pequenos Viajeros",
+      "dropi_id": 49415,
+      "url": "https://app.dropi.cl/dashboard/product-details/49415/mesa-magica-para-pequenos-viajeros",
+      "proveedor": "Importadora Tendenza",
+      "stock": 1000,
+      "precio_proveedor_clp": 3900,
+      "precio_sugerido_clp": 7800,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
+        "precio_mediana_con_ventas_clp": 14603,
+        "max_vendidos": "+100 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Bandejas de viaje a $13.990-15.990 con +50/+100; una a $6.990 con +100. PASA la fórmula a $14.990 (gana ~$4.572 con factura). → P-189"
+      },
+      "ratio": 3.74,
+      "prometedor": true,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "mascotas",
+      "nombre": "Verano Manta Refrescante Para Mascotas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=mascotas&search_type=simple",
+      "proveedor": "IMPORZA",
+      "stock": 526,
+      "precio_proveedor_clp": 5400,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/manta-refrescante-mascotas",
+        "precio_mediana_con_ventas_clp": 13990,
+        "max_vendidos": "+5mil vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Muchas a $13.990 con +1000. Casi pasa: a $13.990 el costo máximo es ~$5.070 y Dropi cobra $5.400 (talla menor). Producto de temporada (verano)."
+      },
+      "ratio": 2.59,
+      "prometedor": true,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "organizador",
+      "nombre": "Organizador Asiento Auto",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=organizador&search_type=simple",
+      "proveedor": "IMPORZA",
+      "stock": 247,
+      "precio_proveedor_clp": 3990,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/organizador-asiento-auto",
+        "precio_mediana_con_ventas_clp": 4910,
+        "max_vendidos": "+5mil vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $2.300-8.600: no deja margen."
+      },
+      "ratio": 1.23,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "cocina",
+      "nombre": "Rallador De Cocina Todo En Uno 12 En 1",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=cocina&search_type=simple",
+      "proveedor": "TROPI MARKET",
+      "stock": 497,
+      "precio_proveedor_clp": 6500,
+      "precio_sugerido_clp": 13000,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/rallador-picador-verduras-12-en-1",
+        "precio_mediana_con_ventas_clp": 6791,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Los que venden están a $6.800-7.600: costo sobre el precio."
+      },
+      "ratio": 1.04,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "mascotas",
+      "nombre": "Guante 24x17 Cm Pelo Mascotas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=mascotas&search_type=simple",
+      "proveedor": "ZAGA IMPORTADORA",
+      "stock": 201,
+      "precio_proveedor_clp": 2700,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/guante-quita-pelo-mascotas",
+        "precio_mediana_con_ventas_clp": 4502,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $1.300-9.700; mediana ~$4.500: no deja $3.000."
+      },
+      "ratio": 1.67,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "mascotas",
+      "nombre": "Cepillo De Pelos Y Pelusas Para Mascotas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=mascotas&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 150,
+      "precio_proveedor_clp": 4990,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/rodillo-quita-pelos-mascotas-reutilizable",
+        "precio_mediana_con_ventas_clp": 2324,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Rodillos a $2.200-3.800 con ventas: no sirve."
+      },
+      "ratio": 0.47,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "auto",
+      "nombre": "Llave Auto 48 En 1",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=auto&search_type=simple",
+      "proveedor": "WOWI",
+      "stock": 964,
+      "precio_proveedor_clp": 5500,
+      "precio_sugerido_clp": 12990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/llave-48-en-1",
+        "precio_mediana_con_ventas_clp": 3990,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $3.600-7.000: no sirve."
+      },
+      "ratio": 0.73,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "cocina",
+      "nombre": "Kit Set De Cuchillos Cocina 6 Piezas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=cocina&search_type=simple",
+      "proveedor": "VAMOS SPA",
+      "stock": 499,
+      "precio_proveedor_clp": 5990,
+      "precio_sugerido_clp": 12990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/set-cuchillos-cocina-6-piezas",
+        "precio_mediana_con_ventas_clp": 13183,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Sets genéricos a $9.500-14.000: gana ~$2.200, bajo $3.000."
+      },
+      "ratio": 2.2,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "limpieza",
+      "nombre": "Limpieza De Auto Kit Grandprix 16 Piezas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=limpieza&search_type=simple",
+      "proveedor": "VIDA Y HOGAR SPA",
+      "stock": 544,
+      "precio_proveedor_clp": 6990,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/kit-cepillos-limpieza-taladro",
+        "precio_mediana_con_ventas_clp": 4740,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Kits que venden a $4.100-9.200: no sirve."
+      },
+      "ratio": 0.68,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "organizador",
+      "nombre": "Caja Joyero Organizadora Doble Capa",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=organizador&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 189,
+      "precio_proveedor_clp": 6200,
+      "precio_sugerido_clp": 21990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/caja-joyero-organizador-doble-capa",
+        "precio_mediana_con_ventas_clp": 14239,
+        "max_vendidos": "+100 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Casi todo internacional; poca demanda probada."
+      },
+      "ratio": 2.3,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "camping",
+      "nombre": "Set De Picnic Para Camping Portatil",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=camping&search_type=simple",
+      "proveedor": "N-OFERTAS",
+      "stock": 155,
+      "precio_proveedor_clp": 8000,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/set-picnic-camping-platos",
+        "precio_mediana_con_ventas_clp": 13955,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Set 32 piezas a ~$13.955: gana ~$500."
+      },
+      "ratio": 1.74,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "auto",
+      "nombre": "Parasol Quitasol De Auto",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=auto&search_type=simple",
+      "proveedor": "IMPORTADORA ROJAS",
+      "stock": 100,
+      "precio_proveedor_clp": 4200,
+      "precio_sugerido_clp": 15990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/parasol-auto-paraguas",
+        "precio_mediana_con_ventas_clp": 4672,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $4.200-7.000: costo igual al precio."
+      },
+      "ratio": 1.11,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "camping",
+      "nombre": "Sofa Inflable Largo De Camping",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=camping&search_type=simple",
+      "proveedor": "IMPORTADORA TENDENZA",
+      "stock": 998,
+      "precio_proveedor_clp": 5200,
+      "precio_sugerido_clp": 10400,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/sofa-inflable-lazy-bag",
+        "precio_mediana_con_ventas_clp": 17490,
+        "max_vendidos": "+50 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Casi todo internacional y sin ventas probadas."
+      },
+      "ratio": 3.36,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "cocina",
+      "nombre": "Kit Utensilios Cocina Silicona 19 Piezas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=cocina&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": null,
+      "precio_proveedor_clp": 10000,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/set-utensilios-cocina-silicona-19-piezas",
+        "precio_mediana_con_ventas_clp": 14273,
+        "max_vendidos": "+500 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Sets a $12.000-16.500: costo $10.000 pasa el 40%."
+      },
+      "ratio": 1.43,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "organizador",
+      "nombre": "M Organizador De Ollas Expandible",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=organizador&search_type=simple",
+      "proveedor": "MEIBO.CL",
+      "stock": 155,
+      "precio_proveedor_clp": 9000,
+      "precio_sugerido_clp": 30,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/organizador-tapas-ollas-expandible",
+        "precio_mediana_con_ventas_clp": 8270,
+        "max_vendidos": "+5mil vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $4.400-12.700: costo sobre la mediana."
+      },
+      "ratio": 0.92,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "cocina",
+      "nombre": "Especieros Frascos Condimentos Cocina",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=cocina&search_type=simple",
+      "proveedor": "SOLO CACHUREOS",
+      "stock": 300,
+      "precio_proveedor_clp": 3500,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/especiero-organizador-condimentos-acrilico",
+        "precio_mediana_con_ventas_clp": 6850,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $2.800-11.800: no deja margen."
+      },
+      "ratio": 1.96,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "viaje",
+      "nombre": "Set De 6 Bolsas De Viaje Organizadoras",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=viaje&search_type=simple",
+      "proveedor": "WOWI",
+      "stock": 198,
+      "precio_proveedor_clp": 3990,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/set-6-bolsas-organizadoras-viaje",
+        "precio_mediana_con_ventas_clp": 4442,
+        "max_vendidos": "+5mil vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Se vende a $3.000-6.700: no sirve."
+      },
+      "ratio": 1.11,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "palabra": "viaje",
+      "nombre": "Mochila De Viaje Expandible Viral Tiktok",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=viaje&search_type=simple",
+      "proveedor": "N-OFERTAS",
+      "stock": 77,
+      "precio_proveedor_clp": 16990,
+      "precio_sugerido_clp": 1,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/mochila-viaje-expandible",
+        "precio_mediana_con_ventas_clp": 29288,
+        "max_vendidos": "+1000 vendidos",
+        "top10_llega_manana": null,
+        "lectura": "Genéricas a $15.100-29.300: costo >40% salvo vender a $49.990 como marcas."
+      },
+      "ratio": 1.72,
+      "prometedor": false,
+      "nota": "Leído desde el Chrome del dueño (sesión de Dropi abierta por él), solo lectura. Precio leído de la tarjeta del catálogo; sin envío."
+    }
+  ],
+  "exploradas": [
+    {
+      "palabra": "mascotas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "organizador",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "cocina",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "limpieza",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "camping",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "bebe",
+      "fecha": "2026-12-01"
+    },
+    {
+      "palabra": "viaje",
+      "fecha": "2026-12-01"
+    }
+  ],
+  "nota_sesion": "2026-12-01 10:00: sesión de Dropi abierta por el dueño con 'Recordarme'."
 }
