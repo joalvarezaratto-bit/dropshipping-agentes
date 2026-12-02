@@ -19,7 +19,13 @@
         "sonometro",
         "buscapolo"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "multimetro",
+        "pinza amperimetrica",
+        "tester",
+        "medidor laser",
+        "termometro infrarrojo"
+      ],
       "palabras_generales_pausadas": []
     },
     "electronica": {
@@ -38,7 +44,13 @@
         "desoldador",
         "pistola calor"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "cautin",
+        "estacion soldar",
+        "soldador",
+        "lupa luz",
+        "fuente poder"
+      ],
       "palabras_generales_pausadas": []
     },
     "celular": {
@@ -57,7 +69,13 @@
         "hub usb",
         "gps"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "destornillador precision",
+        "kit reparacion",
+        "microscopio usb",
+        "separador pantalla",
+        "endoscopio"
+      ],
       "palabras_generales_pausadas": []
     },
     "auto": {
@@ -76,7 +94,13 @@
         "intercomunicador",
         "soporte moto"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "escaner obd2",
+        "obd2",
+        "probador bateria",
+        "camara retroceso",
+        "sensor presion"
+      ],
       "palabras_generales_pausadas": []
     },
     "bicicleta": {
@@ -95,7 +119,13 @@
         "soporte celular bici",
         "kit parches"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "luz bicicleta",
+        "velocimetro",
+        "bombin",
+        "multiherramienta",
+        "candado"
+      ],
       "palabras_generales_pausadas": []
     },
     "pesca": {
@@ -114,7 +144,13 @@
         "silbato",
         "pedernal"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "señuelo",
+        "carrete",
+        "linterna frontal",
+        "linterna tactica",
+        "brujula"
+      ],
       "palabras_generales_pausadas": []
     },
     "audio": {
@@ -133,7 +169,13 @@
         "tarjeta sonido",
         "luz video"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "microfono corbatero",
+        "aro luz",
+        "tripode",
+        "control remoto",
+        "transmisor fm"
+      ],
       "palabras_generales_pausadas": []
     },
     "taller": {
@@ -152,7 +194,13 @@
         "vernier",
         "punta imantada"
       ],
-      "buscadas": [],
+      "buscadas": [
+        "juego dados",
+        "llave torque",
+        "remachadora",
+        "sacabocado",
+        "grabador"
+      ],
       "palabras_generales_pausadas": []
     }
   },
@@ -3299,6 +3347,203 @@
         }
       ],
       "resumen": "La sesión de Dropi se cerró a mitad de la ronda (pantalla de login): se leyeron 30 de 40 palabras y 143 productos; no se revisó MercadoLibre. Quedan 106 productos de costo ≤ $15.000 en pendientes_ml para la próxima ronda; el dueño debe volver a entrar a Dropi."
+    },
+    {
+      "fecha": "2026-12-01",
+      "hora": "21:38",
+      "palabras": 40,
+      "productos_vistos": 184,
+      "revisados_ml": 24,
+      "pasan": [],
+      "casi": [],
+      "resumen": "Ninguno pasa ni queda casi: 24 productos técnicos revisados en ML y en casi todos el mismo modelo se vende a menos o casi lo mismo que cuesta en Dropi. Lo más cerca fue la llave torque de aguja 0–300 Nm ($9.086 vs $14.990 en ML, ganancia con factura $214).",
+      "palabras_sin_resultado_dropi": [
+        "termometro infrarrojo",
+        "medidor laser (solo oxímetros)",
+        "estacion soldar",
+        "lupa luz",
+        "microscopio usb",
+        "separador pantalla",
+        "escaner obd2",
+        "probador bateria",
+        "sensor presion",
+        "luz bicicleta",
+        "señuelo (1, stock 28)",
+        "carrete (solo mangueras)",
+        "brujula (solo relojes)"
+      ],
+      "quedaron_fuera": "Ya vistos o en tablero: multímetro y pinza (P-199), destornilladores de precisión, kit pinchazos (P-201), nivel láser (P-203), cámara retroceso y espejo con cámara, linterna frontal, trípode con control, micrófono lavalier, sets de dados, candado con alarma, traba de volante, bombín/inflador. Médicos: oxímetros, termómetro de frente, limpiador de oídos. Costo > $15.000: lector OBD2 $26.000, microscopio USB $28.990, remachadora de tuercas, llave torque 3/8. Genéricos baratos: aro de luz, lupa de pantalla, disparador bluetooth, carretes de manguera.",
+      "nota": "Los tipos dropi-buscador/dropi-verificador-ml no están cargados en sesión programada; se usaron agentes generales (sonnet) con las instrucciones de esos archivos. Se usaron 4 verificadores según el procedimiento actualizado. No existe herramientas/dropi_lector.js: precios leídos con capturas.",
+      "revisados": [
+        {
+          "nombre": "Scanner OBD2 ELM327 bluetooth",
+          "costo_clp": 6000,
+          "precio_ml_clp": 2790,
+          "resultado": "no",
+          "por_que": "mismo ELM327 V2.1 a $2.790 (+1.000), bajo el costo"
+        },
+        {
+          "nombre": "Cargador de batería 12V para auto",
+          "costo_clp": 6500,
+          "precio_ml_clp": 9690,
+          "resultado": "no",
+          "por_que": "el más barato con +1.000 a $9.690; pierde $542 con factura"
+        },
+        {
+          "nombre": "Proyector velocímetro HUD para auto",
+          "costo_clp": 7000,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "ningún HUD con +100 vendidos (máx +25 a $12.590)"
+        },
+        {
+          "nombre": "Traba de rueda / candado de llanta",
+          "costo_clp": 9990,
+          "precio_ml_clp": 7890,
+          "resultado": "no",
+          "por_que": "ML $7.890 (+500), bajo el costo"
+        },
+        {
+          "nombre": "Llave torque de aguja 1/2 0–300 Nm",
+          "costo_clp": 9086,
+          "precio_ml_clp": 14990,
+          "resultado": "no",
+          "por_que": "ML $14.990 (+100); ganancia con factura solo $214"
+        },
+        {
+          "nombre": "Juego dados adaptadores reductores 8 pz",
+          "costo_clp": 13000,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "8 piezas solo +50 a $12.690; bajo el costo"
+        },
+        {
+          "nombre": "Kit soldador electrónico 60W tipo pistola",
+          "costo_clp": 7300,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "kit idéntico $12.980 solo +25 vendidos; el +100 es otro modelo y pierde"
+        },
+        {
+          "nombre": "Pistola soldadora de plásticos (aire caliente)",
+          "costo_clp": 11000,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "sin ventas probadas del mismo tipo; las +100 son pistolas de calor simples bajo el costo"
+        },
+        {
+          "nombre": "Soldadora grapadora de plásticos (reparar parachoques)",
+          "costo_clp": 10500,
+          "precio_ml_clp": 11990,
+          "resultado": "no",
+          "por_que": "ML $11.990 (+500); pierde $2.745 con factura"
+        },
+        {
+          "nombre": "Máscara de soldar fotosensible",
+          "costo_clp": 7000,
+          "precio_ml_clp": 8412,
+          "resultado": "no",
+          "por_que": "ML $8.412 (+500); pierde $1.716"
+        },
+        {
+          "nombre": "Lupa de mano con luz LED",
+          "costo_clp": 3700,
+          "precio_ml_clp": 3990,
+          "resultado": "no",
+          "por_que": "ML $3.990 (+100), casi igual al costo"
+        },
+        {
+          "nombre": "Fuente de poder regulable 3–12V",
+          "costo_clp": 7340,
+          "precio_ml_clp": 4300,
+          "resultado": "no",
+          "por_que": "ML $4.300 (+1.000), bajo el costo"
+        },
+        {
+          "nombre": "Cámara endoscopio para celular",
+          "costo_clp": 7310,
+          "precio_ml_clp": 8499,
+          "resultado": "no",
+          "por_que": "ML $8.499 (+1.000); pierde $1.926"
+        },
+        {
+          "nombre": "Tester probador de fusibles de auto",
+          "costo_clp": 5000,
+          "precio_ml_clp": 2800,
+          "resultado": "no",
+          "por_que": "ML $2.800 (+500), bajo el costo"
+        },
+        {
+          "nombre": "Kit crimpeadora RJ45 + tester de red",
+          "costo_clp": 11000,
+          "precio_ml_clp": 12990,
+          "resultado": "no",
+          "por_que": "ML $12.990 (+1.000); pierde $2.575"
+        },
+        {
+          "nombre": "Termómetro higrómetro / estación ambiente",
+          "costo_clp": 6990,
+          "precio_ml_clp": 4790,
+          "resultado": "no",
+          "por_que": "ML $4.790 (+1.000), bajo el costo"
+        },
+        {
+          "nombre": "Transmisor FM bluetooth con carga PD tipo C",
+          "costo_clp": 5990,
+          "precio_ml_clp": 6640,
+          "resultado": "no",
+          "por_que": "ML $6.640 (+100); sin margen"
+        },
+        {
+          "nombre": "Kit trípode vlogging con micrófono y luz",
+          "costo_clp": 5400,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "sin +100 vendidos del mismo kit"
+        },
+        {
+          "nombre": "Mini linterna táctica LED recargable (zoom)",
+          "costo_clp": 2500,
+          "precio_ml_clp": 1545,
+          "resultado": "no",
+          "por_que": "ML $1.545 (+1.000 vendidos), bajo el costo"
+        },
+        {
+          "nombre": "Linterna táctica de emergencia con martillo rompevidrios",
+          "costo_clp": 10000,
+          "precio_ml_clp": 8690,
+          "resultado": "no",
+          "por_que": "ML $8.690 (+100), bajo el costo"
+        },
+        {
+          "nombre": "Candado anti-Napoleón 90 mm",
+          "costo_clp": 8590,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "genéricos sin +100 vendidos; solo marca Total $22.140"
+        },
+        {
+          "nombre": "Pistola remachadora manual pop con 50 remaches",
+          "costo_clp": 4990,
+          "precio_ml_clp": 2855,
+          "resultado": "no",
+          "por_que": "ML $2.855 (+1.000), bajo el costo"
+        },
+        {
+          "nombre": "Sacabocado / alicate de ojetillos para cuero",
+          "costo_clp": 4886,
+          "precio_ml_clp": 3289,
+          "resultado": "no",
+          "por_que": "ML $3.289 (+100), bajo el costo"
+        },
+        {
+          "nombre": "Lápiz grabador eléctrico de patentes",
+          "costo_clp": 2990,
+          "precio_ml_clp": null,
+          "resultado": "no",
+          "por_que": "ninguno con +100 vendidos (máx +25 a $3.500)"
+        }
+      ]
     }
   ],
   "criterio_palabras": "Desde 2026-12-01 noche (pedido del dueño: 'Sí, reorienta'): productos LIVIANOS (menos de 0,5 kg ideal, máximo 1 kg) y TÉCNICOS o de nicho, que la gente busca por modelo (ej.: pinza amperimétrica ST181, P-199). Precio en ML $12.000–40.000. Nada de hogar genérico, cocina, almohadas ni muebles: la búsqueda en toda la web mostró que ahí el flete y la competencia se comen el margen. Palabras de 1–2 términos como las escriben los proveedores de Dropi.",
