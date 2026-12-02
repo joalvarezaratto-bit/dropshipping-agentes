@@ -17104,7 +17104,7 @@
    "precio_estimado_clp": 15990,
    "carril": "anuncios",
    "fuente": "temporada_chile",
-   "evidencia": "Estimado: viral afuera, sin verificar en Chile.",
+   "evidencia": "Estimado: viral afuera, sin verificar en Chile. [ML 2026-12-02: mediana $10990]",
    "url": "",
    "estado": "filtrado",
    "creado": "2026-11-30",
@@ -17795,7 +17795,7 @@
    "nicho": "fitness en casa",
    "publico": "Adultos 20-45 que entrenan en casa",
    "precio_estimado_clp": 24990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "marketplaces_globales",
    "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores",
    "url": "https://www.mercadolibre.cl/shorts/clips/ulgoWU/tabla-plegable-flexiones-push-up-board-multifuncional",
@@ -17834,6 +17834,11 @@
      "fecha": "2026-12-01",
      "etapa": "legal",
      "nota": "Pasa Legal (reg: pasa, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML se vende a $11990, estimado $24990"
     }
    ]
   },
@@ -17849,7 +17854,7 @@
    "fuente": "marketplaces_globales",
    "evidencia": "Estimado: modelos de acero $27.990-30.990 en Paris/Falabella (búsqueda 2026-12-01); plásticos <$15.000 no sirven; pesado/voluminoso",
    "url": "https://www.paris.cl/estante-secar-tapas-organizador-ollas-sartenes-cocina-rondon-MKZ0D122O0.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "legal": {
     "regulatorio": {
@@ -17884,8 +17889,14 @@
      "fecha": "2026-12-01",
      "etapa": "legal",
      "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $5512 y estimábamos $24990 (https://listado.mercadolibre.cl/organizador-tapas-sartenes)"
     }
-   ]
+   ],
+   "motivo_descarte": "guerra de precios en ML: se vende a $5512 y estimábamos $24990 (https://listado.mercadolibre.cl/organizador-tapas-sartenes)"
   },
   {
    "id": "P-192",
@@ -18467,7 +18478,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Paris 13 en 1 $14.990 (búsqueda web 2026-12-01); ML sin confirmar. Falta /ml: si el modelo sin marca está bajo $15.000 se descarta.",
    "url": "https://www.paris.cl/multiherramienta-con-alicate-MKENT8ULH8.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "historial": [
     {
@@ -18479,13 +18490,19 @@
      "fecha": "2026-12-01",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas en_riesgo. hoja/sierra: solo para mayores de 18, sin marca, ficha 'herramienta de trabajo'; no copiar diseño patentado"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $9690 y estimábamos $17990 (https://listado.mercadolibre.cl/multiherramienta-alicate-plegable)"
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "en_riesgo",
     "condiciones": "hoja/sierra: solo para mayores de 18, sin marca, ficha 'herramienta de trabajo'; no copiar diseño patentado"
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $9690 y estimábamos $17990 (https://listado.mercadolibre.cl/multiherramienta-alicate-plegable)"
   },
   {
    "id": "P-201",
@@ -18493,7 +18510,7 @@
    "descripcion": "Kit con mechas, punzón y lima para pinchazos hasta 6 mm.",
    "nicho": "auto y moto",
    "precio_estimado_clp": 19990,
-   "carril": "ambos",
+   "carril": "anuncios",
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Paris $19.990 (Protech, 2026-12-01); Falabella $15.990. Precio ML sin leer; necesita /ml.",
    "url": "https://www.paris.cl/kit-de-reparacion-de-pinchazos-de-neumaticos-para-auto-y-moto-MK62MNN2UO.html",
@@ -18509,6 +18526,11 @@
      "fecha": "2026-12-01",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas pasa. sin pegamento inflamable ni gas; rotulado en español"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "filtro-precio-ml",
+     "nota": "carril ambos→anuncios: ML se vende a $8990, estimado $19990"
     }
    ],
    "legal": {
@@ -18527,7 +18549,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Falabella kit similar $15.990 (2026-12-01); mucha competencia, riesgo de guerra de precios; necesita /ml.",
    "url": "https://www.easy.cl/kit-de-herramientas-para-bici-set-para-ciclistas-pinchazo-mkk5sk3vin/p",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "historial": [
     {
@@ -18539,13 +18561,19 @@
      "fecha": "2026-12-01",
      "etapa": "filtrado",
      "nota": "Legal: pasa / marcas en_riesgo. sin CO2 ni baterías; confirmar patentes US 9,194,385 / 11,518,011"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "filtro-precio-ml",
+     "nota": "guerra de precios en ML: se vende a $9259 y estimábamos $17990 (https://listado.mercadolibre.cl/kit-herramientas-bicicleta-bombin)"
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "en_riesgo",
     "condiciones": "sin CO2 ni baterías; confirmar patentes US 9,194,385 / 11,518,011"
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $9259 y estimábamos $17990 (https://listado.mercadolibre.cl/kit-herramientas-bicicleta-bombin)"
   },
   {
    "id": "P-203",
