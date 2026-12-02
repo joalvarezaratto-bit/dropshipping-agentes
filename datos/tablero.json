@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T15:30:00Z",
+ "actualizado": "2026-12-02T23:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -14779,7 +14779,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado: video de 10 s funciona; voluminoso.",
    "url": "",
-   "estado": "proveedores",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -14801,6 +14801,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Buscador: 3 proveedores sin precio real; falta verificar y cotizar (siguiente turno)"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "director",
+     "nota": "ML sin demanda probada: ninguna publicación del top 10 muestra ventas (lectura 2026-11-30)"
     }
    ],
    "legal": {
@@ -14863,7 +14868,8 @@
      "dato": "pista, no hay Plinko de madera chileno visto; Lider Buffalo Plinko (no madera) $55.990 como referencia",
      "verificacion": "pendiente"
     }
-   ]
+   ],
+   "motivo_descarte": "ML sin demanda probada: ninguna publicación del top 10 muestra ventas (lectura 2026-11-30)"
   },
   {
    "id": "P-158",
@@ -17830,7 +17836,7 @@
    "precio_estimado_clp": 24990,
    "carril": "anuncios",
    "fuente": "marketplaces_globales",
-   "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores",
+   "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores | 2026-12-02 filtro precio ML: estimado $24.990 vs ML con ventas $11.990 (https://listado.mercadolibre.cl/tabla-push-up-plegable); queda solo en anuncios.",
    "url": "https://www.mercadolibre.cl/shorts/clips/ulgoWU/tabla-plegable-flexiones-push-up-board-multifuncional",
    "estado": "filtrado",
    "creado": "2026-12-01",
@@ -18009,7 +18015,7 @@
    "fuente": "catalogo_dropi",
    "evidencia": "Real 2026-12-01: Dropi IMPORZA $5.400 (stock 526); ML mediana con ventas $13.990 +1000 vendidos. Temporada verano; ratio 2,59",
    "url": "https://listado.mercadolibre.cl/manta-refrescante-mascotas",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "legal": {
     "regulatorio": {
@@ -18076,6 +18082,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "demanda fuerte (+5mil) pero temporada verano; techo Dropi $5.067 vs costo $5.400; riesgo gel (ASPCA). Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "director",
+     "nota": "costo real Dropi $5.400 supera el techo $5.067 (precio ML $13.990, ganancia $2.721 = 19,4%, no pasa la fórmula)"
     }
    ],
    "dropi": {
@@ -18087,7 +18098,8 @@
     "fecha": "2026-12-01",
     "dato": "real",
     "sin_envio": "envío de Dropi no se ve sin crear pedido"
-   }
+   },
+   "motivo_descarte": "costo real Dropi $5.400 supera el techo $5.067 (precio ML $13.990, ganancia $2.721 = 19,4%, no pasa la fórmula)"
   },
   {
    "id": "P-194",
@@ -18101,7 +18113,7 @@
    "fuente": "catalogo_dropi",
    "evidencia": "Real 2026-12-01: Dropi IMPORTCLICK $4.990 (stock 300); ML +5mil vendidos a $9.700, mediana con ventas $12.471, todos llegan mañana; ratio 2,5; el más vendido es de tela, no plástico",
    "url": "https://listado.mercadolibre.cl/cesto-ropa-plegable-bano",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "legal": {
     "regulatorio": {
@@ -18168,6 +18180,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "demanda del bambú/tela, no del plástico calado; costo Dropi $4.990 sobre techo $4.000. Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "director",
+     "nota": "costo real Dropi $4.990 supera el techo $4.000 (precio ML $12.471, ganancia $2.169 = 17,4%, no pasa la fórmula)"
     }
    ],
    "dropi": {
@@ -18179,7 +18196,8 @@
     "fecha": "2026-12-01",
     "dato": "real",
     "sin_envio": "envío de Dropi no se ve sin crear pedido"
-   }
+   },
+   "motivo_descarte": "costo real Dropi $4.990 supera el techo $4.000 (precio ML $12.471, ganancia $2.169 = 17,4%, no pasa la fórmula)"
   },
   {
    "id": "P-195",
@@ -18643,7 +18661,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Paris $19.990 (Protech, 2026-12-01); Falabella $15.990. Precio ML sin leer; necesita /ml.",
    "url": "https://www.paris.cl/kit-de-reparacion-de-pinchazos-de-neumaticos-para-auto-y-moto-MK62MNN2UO.html",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "historial": [
     {
@@ -18665,6 +18683,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "guerra de precios con China; ML $8.990 vs retail $19.990; reparación temporal. Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "director",
+     "nota": "guerra de precios en ML: se vende a $8.990 (mediana con ventas; mínimo $2.063 con +1000 vendidos) y estimábamos $19.990"
     }
    ],
    "legal": {
@@ -18699,7 +18722,8 @@
      "fecha": "2026-12-02",
      "dato": "checklist de muestra generada; mayormente estimado"
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $8.990 (mediana con ventas; mínimo $2.063 con +1000 vendidos) y estimábamos $19.990"
   },
   {
    "id": "P-202",

@@ -1,6 +1,54 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-02T23:03:47Z",
+   "fin": "2026-12-02T23:30:00Z",
+   "acciones": [
+    "P-193 descartado: costo real Dropi $5.400 supera el techo $5.067 (precio ML $13.990, ganancia $2.721 = 19,4%, no pasa la fórmula)",
+    "P-194 descartado: costo real Dropi $4.990 supera el techo $4.000 (precio ML $12.471, ganancia $2.169 = 17,4%, no pasa la fórmula)",
+    "P-201 descartado: guerra de precios en ML: se vende a $8.990 (mediana con ventas; mínimo $2.063 con +1000 vendidos) y estimábamos $19.990",
+    "P-157 descartado: ML sin demanda probada: ninguna publicación del top 10 muestra ventas (lectura 2026-11-30)",
+    "P-190 sigue en anuncios: precio estimado 2x el de ML",
+    "Sin agentes: Dropi con sesión cerrada, sin lecturas nuevas; ali/mayoristas del 12-02 sin precio de mayorista; cola vacía"
+   ],
+   "agentes": [
+    "director"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-157",
+      "P-190",
+      "P-201"
+     ],
+     "resultado": "ok",
+     "nota": "2 descartados por precio/demanda, 1 queda en anuncios"
+    },
+    {
+     "agente": "formula_ml",
+     "productos": [
+      "P-193",
+      "P-194"
+     ],
+     "resultado": "ok",
+     "nota": "costo real de Dropi sobre el techo: descartados"
+    }
+   ],
+   "fallas": [
+    "Sesión de Dropi cerrada en el Mac (sin lecturas nuevas desde 2026-12-01): hace falta que el dueño la abra"
+   ],
+   "busquedas_aprox": 0,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 14,
+    "descartado": 125,
+    "espera_costo": 33,
+    "filtrado": 3
+   },
+   "resumen": "Turno de Juez muy recortado: no hay productos en finanzas ni juez. Cayeron 4 productos (manta mascotas, cesta plegable, kit pinchazos y Plinko) por costo sobre el techo, guerra de precios o falta de demanda. Dropi sigue cerrado, sin costos reales nuevos."
+  },
+  {
    "inicio": "2026-12-02T15:03:46Z",
    "fin": "2026-12-02T15:35:00Z",
    "acciones": [
