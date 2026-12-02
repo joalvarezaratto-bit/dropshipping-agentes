@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -620,6 +620,38 @@
       "nota": "Solo retail (Líder tapete reutilizable $6.990, Paris alfombra mágica). Ningún mayorista chileno en la web.",
       "sirve": null,
       "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar el tapete mágico para dibujar con agua (con lápiz) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "nuevo: Enredadera solar con luces (hojas de hiedra)",
+      "empresa": "sin mayorista encontrado",
+      "nombre": "Guirnalda solar de hiedra (enredadera con LED)",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "url": "https://www.falabella.com/falabella-cl/product/149118873/guirnalda-hojas-de-hiedra-solar/149118875",
+      "fecha": "2026-12-02",
+      "fuente": "Explorador mayoristas 2026-12-02 19:00 (casi de busquedas_dirigidas Dropi; búsqueda web, sin sesión)",
+      "techo_clp": 5299,
+      "nota": "3 búsquedas web (por mayor Chile, Meiggs): solo retail (Falabella 5 m a $12.990 según el buscador, Easy set 2x7 m, Sodimac 5 m ~$11.690). Ningún mayorista ni importador con precio público.",
+      "sirve": null,
+      "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar la guirnalda solar de hojas de hiedra con luces LED (5 m o cortina 3x3 m) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "nuevo: Estante 3 niveles para microondas",
+      "empresa": "sin mayorista encontrado",
+      "nombre": "Estante / rack extensible para microondas 3 niveles",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "url": "https://www.falabella.com/falabella-cl/product/156056049/estante-repisa-extensible-horno-microondas-3-niveles-cocina",
+      "fecha": "2026-12-02",
+      "fuente": "Explorador mayoristas 2026-12-02 19:00 (casi de busquedas_dirigidas Dropi; búsqueda web, sin sesión)",
+      "techo_clp": 7596,
+      "nota": "2 búsquedas web: solo retail (Falabella, Ripley, Paris, Easy ~$22.990 el extensible). En Falabella venden importadoras (Importadora Waos SpA, IMPORTADORA IMPACTO) pero al detalle, sin precio mayorista público.",
+      "sirve": null,
+      "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar el estante/rack extensible para microondas de 3 niveles (acero negro) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
     }
   ]
 }
