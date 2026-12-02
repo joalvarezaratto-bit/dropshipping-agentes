@@ -35,8 +35,7 @@
   "productos": [
    "P-115",
    "P-122",
-   "P-094",
-   "P-189"
+   "P-094"
   ],
   "elegido": null,
   "semanas": [
@@ -110,6 +109,12 @@
     "entra": "—",
     "sale": "—",
     "motivo": "Decisión del dueño: se quita el límite de candidatos. Tener la mayor cantidad de productos que pasan y ver cuál es el mejor."
+   },
+   {
+    "fecha": "2026-12-02",
+    "entra": "—",
+    "sale": "P-189, P-195, P-196, P-003, P-197, P-198, P-199 (descartados)",
+    "motivo": "Regla mismo modelo: comparados con el modelo idéntico más barato en ML, no pasan."
    }
   ],
   "cola": [],

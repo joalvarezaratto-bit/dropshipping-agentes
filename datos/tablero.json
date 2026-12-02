@@ -7847,7 +7847,7 @@
    "problema": "",
    "nicho": "manualidades / regalos",
    "publico": "Adolescentes y adultos 14-50",
-   "precio_estimado_clp": 29990,
+   "precio_estimado_clp": 14890,
    "carril": "ambos",
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Patrón de kits DIY de CJ; sin cifras",
@@ -7904,6 +7904,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Sigue en espera_costo: solo baja del techo en el escenario optimista de AliExpress; falta confirmar precio."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "espera_costo",
+     "nota": "Revisión mismo modelo: los kits con +100 vendidos son de marca (Robotime/Rokr $14.890 +500, Rolife $19.980 +100 https://www.mercadolibre.cl/puzzle-madera-3d-classic-corredera-mecanica-rolife/up/MLCU3360831279). El precio supuesto $29.990 no existe. Techo con factura $5.700 a $14.890. Uno sin marca tendría que costar menos que eso; chance baja."
     }
    ],
    "legal": {
@@ -9722,7 +9727,7 @@
    "nombre": "Mochila de emergencia para sismos, 2 personas (sin comida ni agua)",
    "descripcion": "Mochila con linterna, silbato, manta térmica, botiquín básico, poncho, guantes y mascarillas.",
    "nicho": "Seguridad del hogar",
-   "precio_estimado_clp": 39990,
+   "precio_estimado_clp": 29990,
    "carril": "ambos",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
@@ -9774,6 +9779,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Sigue en espera_costo: sin proveedor con costo real parecido (Ali solo mochila vacía, parecido Bajo)."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "espera_costo",
+     "nota": "Revisión mismo modelo: mochila de emergencia equipada desde $29.990 (+100) https://www.mercadolibre.cl/mochila-sos-sismokit-elite-emergencias-apagon-y-terremoto/up/MLCU3972833902 (otra $33.699 +100). Contenido varía: comparar pieza por pieza al tener costo. Techo con factura $10.300. Sin costo real."
     }
    ],
    "legal": {
@@ -10507,7 +10517,7 @@
    "nombre": "Malla de seguridad para gatos 8x3 m (balcón y ventana, con kit de fijación y guía)",
    "descripcion": "Malla transparente de nylon con cuerda y ganchos.",
    "nicho": "Mascotas",
-   "precio_estimado_clp": 17990,
+   "precio_estimado_clp": 12590,
    "carril": "ambos",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
@@ -10564,6 +10574,11 @@
      "fecha": "2026-11-30",
      "etapa": "proveedores",
      "nota": "Sigue en espera_costo: costo real retail $6.990 apenas sobre techo; falta precio mayorista de Lira (requiere registro)."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "espera_costo",
+     "nota": "Revisión mismo modelo: 8x3 m sin marca $12.590 (+50) https://www.mercadolibre.cl/malla-balcon-mascotas-8x3-m-nailon-transparente-alta-resiste/up/MLCU4377204250 ; Wonder Cat 8x3 $16.990 (+100). Techo de costo con factura $4.084 (a $12.590) a $6.701 (a $16.990). Sin costo real todavía; chance baja."
     }
    ],
    "legal": {
@@ -17405,13 +17420,13 @@
    "problema": "Niños aburridos y desorden en viajes largos en auto (vacaciones de verano)",
    "nicho": "Bebé / viajes",
    "publico": "Padres con niños de 2 a 8 años",
-   "precio_estimado_clp": 14990,
+   "precio_estimado_clp": 3390,
    "carril": "mercadolibre",
    "fuente": "catalogo_dropi",
    "creado": "2026-12-01",
    "evidencia": "Real 2026-12-01: Dropi $3.900 (stock 1000, Santiago) y ML $13.990-15.990 con +50/+100 vendidos (https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto).",
    "url": "https://listado.mercadolibre.cl/bandeja-viaje-ninos-auto",
-   "estado": "HOLD",
+   "estado": "descartado",
    "demanda_constante": "si (todo el año; sube en vacaciones)",
    "dropi": {
     "nombre": "Mesa Magica Para Pequenos Viajeros",
@@ -17478,6 +17493,11 @@
      "fecha": "2026-12-01",
      "etapa": "proveedores",
      "nota": "Búsqueda dirigida en Dropi (6 palabras): la versión de colores solo existe en Importclick a $11.990 (sobre techo $6.196). Sigue HOLD: buscar en mayoristas/Meiggs o versión de colores de Tendenza; plazo 2026-12-08."
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "descartado",
+     "nota": "Revisión mismo modelo: en ML la misma bandeja se vende a $3.390 (+100) https://www.mercadolibre.cl/mesa-para-ninos-viajes-bandeja-comida-snacks-bebes/up/MLCU5994771161 y $3.590 (+100) https://www.mercadolibre.cl/bandeja-de-auto-para-ninos-mesa-coche/up/MLCU6052896002 ; costo Dropi $3.900 (ID 49415). No pasa."
     }
    ],
    "analisis": {
