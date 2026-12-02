@@ -1,176 +1,270 @@
 {
- "actualizado": "2026-12-01",
- "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
- "busquedas_usadas": [
-  {
-   "busqueda": "productos utiles casa",
-   "fecha": "2026-12-01"
-  },
-  {
-   "busqueda": "gadgets cocina",
-   "fecha": "2026-12-01"
-  },
-  {
-   "busqueda": "cosas utiles para el auto",
-   "fecha": "2026-12-01"
-  },
-  {
-   "busqueda": "productos para mascotas virales",
-   "fecha": "2026-12-01"
-  },
-  {
-   "busqueda": "organizacion hogar ideas",
-   "fecha": "2026-12-01"
-  },
-  {
-   "busqueda": "regalos originales",
-   "fecha": "2026-12-01"
-  }
- ],
- "productos": [
-  {
-   "fecha": "2026-12-01",
-   "nombre": "Cepillo para ollas y platos con dispensador de jabón",
-   "busqueda": "productos utiles casa",
-   "tiktok": {
-    "videos": 1,
-    "max_me_gusta": 49900,
-    "links": [
-     "https://www.tiktok.com/@/video/7650823730859691271"
-    ],
-    "resumen": "Cepillo con mango-depósito que suelta detergente al fregar; el video lo vende como regalo práctico ('incluso mi suegra me felicitó'). Engancha por el antes/después de ollas sucias."
-   },
-   "dropi": null,
-   "ml": {
-    "busqueda": "https://listado.mercadolibre.cl/cepillo-dispensador-jabon-lavar-ollas",
-    "precio_mediana_con_ventas_clp": 2959,
-    "max_vendidos": "+100",
-    "top10_llega_manana": 0,
-    "lectura": "83 resultados, precios $2.959–6.349 (mediana $5.230); solo uno con +100 vendidos ($2.959) y casi todo sin entrega rápida. Demanda baja y precio bajo."
-   },
-   "ratio": 0,
-   "prometedor": false,
-   "carril_sugerido": "mercadolibre",
-   "nota": "Sin proveedor en Chile: en Dropi solo hay cepillo de baño de silicona con dispensador (DIAMAC $900, otro producto) y cepillo de cocina 5 en 1."
-  },
-  {
-   "fecha": "2026-12-01",
-   "nombre": "Prensa manual para hamburguesas (molde de aluminio)",
-   "busqueda": "gadgets cocina",
-   "tiktok": {
-    "videos": 2,
-    "max_me_gusta": 277800,
-    "links": [
-     "https://www.tiktok.com/@/video/7670966128629288205",
-     "https://www.tiktok.com/@/video/7677974418340990230"
-    ],
-    "resumen": "Videos tipo 'amazon home' formando hamburguesas y albóndigas parejas en segundos; engancha por lo satisfactorio del resultado."
-   },
-   "dropi": {
-    "nombre": "Prensa Molde Para Hamburguesas 113 Cm",
-    "url": "https://app.dropi.cl/dashboard/search?search=hamburguesa&search_type=simple",
-    "proveedor": "MEIBO.CL (verificado)",
-    "stock": 1000,
-    "precio_proveedor_clp": 2250
-   },
-   "ml": {
-    "busqueda": "https://listado.mercadolibre.cl/prensa-hamburguesas-manual",
-    "precio_mediana_con_ventas_clp": 3598,
-    "max_vendidos": "+100",
-    "top10_llega_manana": 7,
-    "lectura": "552 resultados; varias con +100 vendidos a $3.263–6.354 (mediana con ventas $3.598); 7 de 10 llegan mañana. Producto barato y con mucha competencia."
-   },
-   "ratio": 1.6,
-   "prometedor": false,
-   "carril_sugerido": "mercadolibre",
-   "nota": "Otras en Dropi: WOWI $1.490 (stock 94), RVG $2.200, MEIBO molde $1.500, Importclick $4.990. Ticket muy bajo para el envío."
-  },
-  {
-   "fecha": "2026-12-01",
-   "nombre": "Pelota flor / pelota mágica plegable para perros (se abre como flor)",
-   "busqueda": "productos para mascotas virales",
-   "tiktok": {
-    "videos": 2,
-    "max_me_gusta": 484600,
-    "links": [
-     "https://www.tiktok.com/@/video/7674690114227834133",
-     "https://www.tiktok.com/@/video/7710633301219888392"
-    ],
-    "resumen": "Pelota de goma que se aplasta como platillo y se abre como flor al lanzarla ('pelota sin aire'); el perro la persigue feliz. Engancha por la transformación visual. Un video tiene 484,6 mil me gusta; el otro (tienda) 7.571."
-   },
-   "dropi": null,
-   "ml": {
-    "busqueda": "pelota-flor-perro",
-    "precio_mediana_con_ventas_clp": 8890,
-    "max_vendidos": "+500 (Pelota Kong reforzada $14.490, otro producto)",
-    "top10_llega_manana": 6,
-    "lectura": "La pelota flor misma solo aparece con 2 vendedores internacionales ($8.915–9.499) sin ventas visibles; el resto del top 10 son otras pelotas ($2.300–14.490), la mediana con +100 vendidos es $8.890. Demanda de la variante flor sin probar en Chile y pocos vendedores locales."
-   },
-   "ratio": 0,
-   "prometedor": false,
-   "carril_sugerido": "anuncios",
-   "nota": "Dropi no revisado (sesión cerrada). Si aparece en Dropi bajo ~$3.500 vale la pena revisarlo: hoy no hay vendedor chileno con stock."
-  },
-  {
-   "fecha": "2026-12-01",
-   "nombre": "Botella de agua portátil para perros 2 en 1 (agua + comida)",
-   "busqueda": "productos para mascotas virales",
-   "tiktok": {
-    "videos": 2,
-    "max_me_gusta": 136400,
-    "links": [
-     "https://www.tiktok.com/@/video/7488814235200392454",
-     "https://www.tiktok.com/@/video/7640873454589316383"
-    ],
-    "resumen": "Botella con bebedero abatible para paseos; una versión trae compartimento de comida ('water, food, storage – all in one'). 136,4 mil y 13,3 mil me gusta."
-   },
-   "dropi": null,
-   "ml": {
-    "busqueda": "botella-agua-portatil-perro",
-    "precio_mediana_con_ventas_clp": 3990,
-    "max_vendidos": "+500 (Bebedero botella de agua para perro $2.990)",
-    "top10_llega_manana": 5,
-    "lectura": "Demanda probada (+500 y varias +100) pero precios muy bajos: $2.241–6.454 (mediana $4.100; con ventas $3.990). La 2 en 1 agua+comida está a $4.100 con +100 vendidos. 5 internacionales: guerra de precios, margen chico."
-   },
-   "ratio": 0,
-   "prometedor": false,
-   "carril_sugerido": "mercadolibre",
-   "nota": "Dropi no revisado (sesión cerrada). Ticket muy bajo para la fórmula de ML."
-  },
-  {
-   "fecha": "2026-12-01",
-   "nombre": "Estante organizador extensible para alacena / repisa elevadora",
-   "busqueda": "organizacion hogar ideas",
-   "tiktok": {
-    "videos": 1,
-    "max_me_gusta": 19700,
-    "links": [
-     "https://www.tiktok.com/@/video/7656322264161455382"
-    ],
-    "resumen": "Video de afiliada con organizadores de cocina; se ve una repisa blanca que crea un segundo nivel dentro del mueble. 19,7 mil me gusta. La búsqueda trajo sobre todo consejos, pocos productos."
-   },
-   "dropi": null,
-   "ml": {
-    "busqueda": "estante-organizador-alacena-extensible",
-    "precio_mediana_con_ventas_clp": 9990,
-    "max_vendidos": "+1000 (Estante repisa extensible horno microondas $9.990, tienda oficial)",
-    "top10_llega_manana": 3,
-    "lectura": "Solo una con ventas fuertes (repisa extensible para microondas, +1000 a $9.990); las repisas de alacena son casi todas internacionales ($15.453–78.498) sin ventas. Demanda poco probada para el modelo del video."
-   },
-   "ratio": 0,
-   "prometedor": false,
-   "carril_sugerido": "mercadolibre",
-   "nota": "Dropi no revisado (sesión cerrada)."
-  }
- ],
- "descartados_tiktok_2026-12-01": [
-  "Burlete bajo puerta (109.100 me gusta): ya está en vistos.json",
-  "Pulverizador/dispensador de aceite 2 en 1 (73.100): ya en tablero (P-074, P-108)",
-  "Pelador de frutas 'máquina de pelar' (151.500): eléctrico",
-  "Escurridor de platos 2 niveles (64.600): voluminoso",
-  "Dispensador de agua (35.900) y procesador de alimentos (51.100): eléctricos",
-  "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
- ],
- "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
- "nota_ultima_corrida": "2026-12-01 ~19:40: 'regalos originales' trajo solo videos de ideas/personalizados sin producto concreto claro (el de 136 mil me gusta es una caja regalo con flor, no se identificó el producto). Almohadilla de hielo (244 mil) ya está en el tablero (P-193). Descartados por talla: botines, faja macho, calzones de celo. Dropi con sesión cerrada."
+  "actualizado": "2026-12-02",
+  "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
+  "busquedas_usadas": [
+    {
+      "busqueda": "productos utiles casa",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "gadgets cocina",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "cosas utiles para el auto",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "productos para mascotas virales",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "organizacion hogar ideas",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "regalos originales",
+      "fecha": "2026-12-01"
+    },
+    {
+      "busqueda": "cosas para camping",
+      "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "productos para la playa",
+      "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "accesorios bicicleta",
+      "fecha": "2026-12-02"
+    }
+  ],
+  "productos": [
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Cepillo para ollas y platos con dispensador de jabón",
+      "busqueda": "productos utiles casa",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 49900,
+        "links": [
+          "https://www.tiktok.com/@/video/7650823730859691271"
+        ],
+        "resumen": "Cepillo con mango-depósito que suelta detergente al fregar; el video lo vende como regalo práctico ('incluso mi suegra me felicitó'). Engancha por el antes/después de ollas sucias."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/cepillo-dispensador-jabon-lavar-ollas",
+        "precio_mediana_con_ventas_clp": 2959,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 0,
+        "lectura": "83 resultados, precios $2.959–6.349 (mediana $5.230); solo uno con +100 vendidos ($2.959) y casi todo sin entrega rápida. Demanda baja y precio bajo."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Sin proveedor en Chile: en Dropi solo hay cepillo de baño de silicona con dispensador (DIAMAC $900, otro producto) y cepillo de cocina 5 en 1."
+    },
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Prensa manual para hamburguesas (molde de aluminio)",
+      "busqueda": "gadgets cocina",
+      "tiktok": {
+        "videos": 2,
+        "max_me_gusta": 277800,
+        "links": [
+          "https://www.tiktok.com/@/video/7670966128629288205",
+          "https://www.tiktok.com/@/video/7677974418340990230"
+        ],
+        "resumen": "Videos tipo 'amazon home' formando hamburguesas y albóndigas parejas en segundos; engancha por lo satisfactorio del resultado."
+      },
+      "dropi": {
+        "nombre": "Prensa Molde Para Hamburguesas 113 Cm",
+        "url": "https://app.dropi.cl/dashboard/search?search=hamburguesa&search_type=simple",
+        "proveedor": "MEIBO.CL (verificado)",
+        "stock": 1000,
+        "precio_proveedor_clp": 2250
+      },
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/prensa-hamburguesas-manual",
+        "precio_mediana_con_ventas_clp": 3598,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 7,
+        "lectura": "552 resultados; varias con +100 vendidos a $3.263–6.354 (mediana con ventas $3.598); 7 de 10 llegan mañana. Producto barato y con mucha competencia."
+      },
+      "ratio": 1.6,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Otras en Dropi: WOWI $1.490 (stock 94), RVG $2.200, MEIBO molde $1.500, Importclick $4.990. Ticket muy bajo para el envío."
+    },
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Pelota flor / pelota mágica plegable para perros (se abre como flor)",
+      "busqueda": "productos para mascotas virales",
+      "tiktok": {
+        "videos": 2,
+        "max_me_gusta": 484600,
+        "links": [
+          "https://www.tiktok.com/@/video/7674690114227834133",
+          "https://www.tiktok.com/@/video/7710633301219888392"
+        ],
+        "resumen": "Pelota de goma que se aplasta como platillo y se abre como flor al lanzarla ('pelota sin aire'); el perro la persigue feliz. Engancha por la transformación visual. Un video tiene 484,6 mil me gusta; el otro (tienda) 7.571."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "pelota-flor-perro",
+        "precio_mediana_con_ventas_clp": 8890,
+        "max_vendidos": "+500 (Pelota Kong reforzada $14.490, otro producto)",
+        "top10_llega_manana": 6,
+        "lectura": "La pelota flor misma solo aparece con 2 vendedores internacionales ($8.915–9.499) sin ventas visibles; el resto del top 10 son otras pelotas ($2.300–14.490), la mediana con +100 vendidos es $8.890. Demanda de la variante flor sin probar en Chile y pocos vendedores locales."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi no revisado (sesión cerrada). Si aparece en Dropi bajo ~$3.500 vale la pena revisarlo: hoy no hay vendedor chileno con stock."
+    },
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Botella de agua portátil para perros 2 en 1 (agua + comida)",
+      "busqueda": "productos para mascotas virales",
+      "tiktok": {
+        "videos": 2,
+        "max_me_gusta": 136400,
+        "links": [
+          "https://www.tiktok.com/@/video/7488814235200392454",
+          "https://www.tiktok.com/@/video/7640873454589316383"
+        ],
+        "resumen": "Botella con bebedero abatible para paseos; una versión trae compartimento de comida ('water, food, storage – all in one'). 136,4 mil y 13,3 mil me gusta."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "botella-agua-portatil-perro",
+        "precio_mediana_con_ventas_clp": 3990,
+        "max_vendidos": "+500 (Bebedero botella de agua para perro $2.990)",
+        "top10_llega_manana": 5,
+        "lectura": "Demanda probada (+500 y varias +100) pero precios muy bajos: $2.241–6.454 (mediana $4.100; con ventas $3.990). La 2 en 1 agua+comida está a $4.100 con +100 vendidos. 5 internacionales: guerra de precios, margen chico."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi no revisado (sesión cerrada). Ticket muy bajo para la fórmula de ML."
+    },
+    {
+      "fecha": "2026-12-01",
+      "nombre": "Estante organizador extensible para alacena / repisa elevadora",
+      "busqueda": "organizacion hogar ideas",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 19700,
+        "links": [
+          "https://www.tiktok.com/@/video/7656322264161455382"
+        ],
+        "resumen": "Video de afiliada con organizadores de cocina; se ve una repisa blanca que crea un segundo nivel dentro del mueble. 19,7 mil me gusta. La búsqueda trajo sobre todo consejos, pocos productos."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "estante-organizador-alacena-extensible",
+        "precio_mediana_con_ventas_clp": 9990,
+        "max_vendidos": "+1000 (Estante repisa extensible horno microondas $9.990, tienda oficial)",
+        "top10_llega_manana": 3,
+        "lectura": "Solo una con ventas fuertes (repisa extensible para microondas, +1000 a $9.990); las repisas de alacena son casi todas internacionales ($15.453–78.498) sin ventas. Demanda poco probada para el modelo del video."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi no revisado (sesión cerrada)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "nombre": "Fregadero / lavaplatos portátil plegable para camping",
+      "busqueda": "cosas para camping",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 11900,
+        "links": [
+          "https://www.tiktok.com/@/video/7672065152065359136"
+        ],
+        "resumen": "Video de 'Camping Lab': 'El fregadero portátil que facilita acampar'. 11,9 mil me gusta. El resto de la búsqueda fueron outlets de camping de Meiggs, cocinillas a gas y sillas (voluminosos o a gas)."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "lavaplatos-portatil-camping",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": "ninguno con ventas visibles en el top 10",
+        "top10_llega_manana": 2,
+        "lectura": "278 resultados; los fregaderos plegables son casi todos internacionales caros ($41.272–$90.719) y sin ventas visibles. No hay demanda probada en ML Chile."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi no revisado (sesión cerrada)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "nombre": "Luz trasera LED para bicicleta con direccionales y control remoto (recargable USB)",
+      "busqueda": "accesorios bicicleta",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 44500,
+        "links": [
+          "https://www.tiktok.com/@/video/7663371108594339092"
+        ],
+        "resumen": "'Que no vea esto un viciado al ciclismo': muestra una luz trasera con flechas de giro y su control en el manubrio, sobre una bici roja. 44,5 mil me gusta. Engancha por seguridad y por lo visual."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "luz-trasera-bicicleta-direccionales-control",
+        "precio_mediana_con_ventas_clp": 11990,
+        "max_vendidos": "+100 (Luz Led Bicicleta Trasero Señalizador Direccional, $11.990, llega mañana)",
+        "top10_llega_manana": 6,
+        "lectura": "Solo 90 resultados (pocos vendedores). Una con +100 vendidos a $11.990 y otra +50 a $13.990, ambas llegan mañana; las internacionales parten en $3.378 sin ventas. Demanda probada pero chica; si se consigue a ~$4.000 en Chile podría servir. Es recargable: revisar certificación SEC."
+      },
+      "ratio": 0,
+      "prometedor": true,
+      "carril_sugerido": "ambos",
+      "nota": "Sin costo: Dropi no revisado (sesión cerrada). Prometedor por demanda probada y pocos vendedores; falta proveedor en Chile."
+    },
+    {
+      "fecha": "2026-12-02",
+      "nombre": "Reflectantes para rayos de bicicleta (tubos/clips reflectivos)",
+      "busqueda": "accesorios bicicleta",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 16100,
+        "links": [
+          "https://www.tiktok.com/@/video/7617348505681562901"
+        ],
+        "resumen": "'Reflectantes para bicicleta, auto o motocicleta': muestra tiras reflectivas azules que brillan con luz en la rueda. 16,1 mil me gusta."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "reflectantes-rayos-bicicleta",
+        "precio_mediana_con_ventas_clp": 1914,
+        "max_vendidos": "+100 (Par de cintas reflectantes retráctiles, $1.914) — no es el reflectante de rayos",
+        "top10_llega_manana": 3,
+        "lectura": "700 resultados, precios muy bajos ($1.914–$10.000, mediana $4.722). Los reflectantes de rayos no pasan de +50 vendidos ($4.356 por 2). Ticket demasiado bajo para la fórmula de ML."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi no revisado (sesión cerrada)."
+    }
+  ],
+  "descartados_tiktok_2026-12-01": [
+    "Burlete bajo puerta (109.100 me gusta): ya está en vistos.json",
+    "Pulverizador/dispensador de aceite 2 en 1 (73.100): ya en tablero (P-074, P-108)",
+    "Pelador de frutas 'máquina de pelar' (151.500): eléctrico",
+    "Escurridor de platos 2 niveles (64.600): voluminoso",
+    "Dispensador de agua (35.900) y procesador de alimentos (51.100): eléctricos",
+    "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
+  ],
+  "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
+  "nota_ultima_corrida": "2026-12-02 ~11:30: TikTok mostró 'Hubo un problema' en la primera búsqueda; con 'Intentar de nuevo' cargó. 3 búsquedas leídas sin sesión; Dropi cerrado.",
+  "descartados_tiktok_2026-12-02": [
+    "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
+    "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
+    "Mesas y sillas de camping: voluminosas",
+    "Productos de playa: casi todo cosméticos y protector solar",
+    "Luz de buje ROCKBROS (40,5 mil): marca"
+  ]
 }
