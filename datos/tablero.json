@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:50:00Z",
+ "actualizado": "2026-12-02T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -17123,6 +17123,11 @@
      "fecha": "2026-12-01",
      "etapa": "filtro-precio-ml",
      "nota": "Estimado $15.990 supera 1,3x el precio con ventas $10.990 de ML; carril ya es anuncios: se deja con la nota"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "imán: riesgo de seguridad infantil, exige prueba EN71; ML $10.990 bajo estimado $15.990. Pendiente: Redactor de fichas (turno recortado)."
     }
    ],
    "legal": {
@@ -17135,6 +17140,34 @@
      "fecha": "2026-11-30"
     },
     "condicion": "Imán encapsulado con ensayo de juguetes o no pasa; patentes Zuru"
+   },
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 4,
+     "demanda_constante": "no",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 5,
+     "puntaje_video": 9,
+     "carril_recomendado": "anuncios"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 3,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 4,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
    }
   },
   {
@@ -17813,7 +17846,34 @@
      "dato": "real (patentes USPTO 2026-12-01; INAPI no consultado)"
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 6,
+     "demanda_constante": "si",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 4,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 3,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 5,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
+   },
    "ficha": {},
    "proveedores": [],
    "cotizacion": {},
@@ -17839,6 +17899,11 @@
      "fecha": "2026-12-02",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML se vende a $11990, estimado $24990"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "ML vende a $11.990, estimado $24.990 no se sostiene; reseñas estimadas. Pendiente: Redactor de fichas (turno recortado)."
     }
    ]
   },
@@ -17958,7 +18023,34 @@
      "dato": "real (patentes USPTO 2026-12-01; INAPI no consultado)"
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 7,
+     "demanda_constante": "no",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 6,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 6,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 5,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
+   },
    "ficha": {},
    "proveedores": [],
    "cotizacion": {},
@@ -17979,6 +18071,11 @@
      "fecha": "2026-12-01",
      "etapa": "legal",
      "nota": "Pasa Legal (reg: en_riesgo, marcas: en_riesgo)"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "demanda fuerte (+5mil) pero temporada verano; techo Dropi $5.067 vs costo $5.400; riesgo gel (ASPCA). Pendiente: Redactor de fichas (turno recortado)."
     }
    ],
    "dropi": {
@@ -18018,7 +18115,34 @@
      "dato": "estimado"
     }
    },
-   "analisis": {},
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 8,
+     "demanda_constante": "si",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 4,
+     "puntaje_video": 3,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 4,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 6,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
+   },
    "ficha": {},
    "proveedores": [],
    "cotizacion": {},
@@ -18039,6 +18163,11 @@
      "fecha": "2026-12-01",
      "etapa": "legal",
      "nota": "Pasa Legal (reg: pasa, marcas: pasa)"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "demanda del bambú/tela, no del plástico calado; costo Dropi $4.990 sobre techo $4.000. Pendiente: Redactor de fichas (turno recortado)."
     }
    ],
    "dropi": {
@@ -18531,12 +18660,45 @@
      "fecha": "2026-12-02",
      "etapa": "filtro-precio-ml",
      "nota": "carril ambos→anuncios: ML se vende a $8990, estimado $19990"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "guerra de precios con China; ML $8.990 vs retail $19.990; reparación temporal. Pendiente: Redactor de fichas (turno recortado)."
     }
    ],
    "legal": {
     "regulatorio": "pasa",
     "marcas": "pasa",
     "condiciones": "sin pegamento inflamable ni gas; rotulado en español"
+   },
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 6,
+     "demanda_constante": "si",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 3,
+     "puntaje_video": 6,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 2,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 5,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
    }
   },
   {
@@ -18597,12 +18759,45 @@
      "fecha": "2026-12-01",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo / marcas pasa. pedir clase láser y mW (IEC 60825-1); sin marcas"
+    },
+    {
+     "fecha": "2026-12-02",
+     "etapa": "analistas",
+     "nota": "marcas oficiales dominan; modelo idéntico más barato $17.990; exige muestra medida. Pendiente: Redactor de fichas (turno recortado)."
     }
    ],
    "legal": {
     "regulatorio": "en_riesgo",
     "marcas": "pasa",
     "condiciones": "pedir clase láser y mW (IEC 60825-1); sin marcas"
+   },
+   "analisis": {
+    "demanda": {
+     "fecha": "2026-12-02",
+     "puntaje": 6,
+     "demanda_constante": "parcial",
+     "dato": "estimado (sin Trends)"
+    },
+    "anuncios": {
+     "fecha": "2026-12-02",
+     "puntaje_competencia": 4,
+     "puntaje_video": 5,
+     "carril_recomendado": "mercadolibre"
+    },
+    "marketplaces": {
+     "fecha": "2026-12-02",
+     "puntaje": 4,
+     "fuente": "ml_chrome real"
+    },
+    "resenas": {
+     "fecha": "2026-12-02",
+     "riesgo": 4,
+     "dato": "mayormente estimado"
+    },
+    "materiales": {
+     "fecha": "2026-12-02",
+     "dato": "checklist de muestra generada; mayormente estimado"
+    }
    }
   }
  ]

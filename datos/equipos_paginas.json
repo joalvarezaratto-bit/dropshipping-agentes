@@ -3,16 +3,18 @@
  "nota": "Equipos por página (pedido del dueño 2026-12-01): Dropi, AliExpress y Mayoristas chilenos. 'pedidos' lo escribe el Director con lo que piden el Radar de Dropi, el Buscador de AliExpress y el Buscador de mayoristas; lo leen los exploradores del Mac (/dropi, /aliexpress, /mayoristas). 'informes' guarda lo que decidió cada equipo (últimos 14 por equipo).",
  "pedidos": {
   "dropi": {
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "palabras": [
-    "enchufe inteligente wifi",
-    "cortadora de pelo",
-    "alarma antirrobo moto",
-    "estacion meteorologica",
-    "bascula digital colgante",
-    "cinta led rgb control",
-    "cargador pilas recargables",
-    "detector de humo"
+    "dashcam",
+    "espejo led maquillaje",
+    "lampara antimosquitos",
+    "ukelele",
+    "inversor 12v 220v",
+    "atornillador inalambrico 12v",
+    "anafe portatil",
+    "monitor bebe",
+    "inflador electrico colchon",
+    "mini sierra circular"
    ]
   },
   "aliexpress": {
@@ -31,6 +33,12 @@
     "elegidos": [],
     "descartados": [],
     "resumen": "Sesión de Dropi cerrada en el Mac; solo se dejó el pedido de 8 palabras nuevas para la próxima pasada."
+   },
+   {
+    "fecha": "2026-12-02",
+    "elegidos": [],
+    "descartados": [],
+    "resumen": "Sesión de Dropi cerrada: sin lecturas nuevas. Calculador: 6 pasan (P-189,195,196,197 + funda hamaca y licuadora por revisar), 19 casi; todo del 2026-12-01 y con precios ML mayormente estimados."
    }
   ],
   "aliexpress": [

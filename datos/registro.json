@@ -1,6 +1,146 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-02T15:03:46Z",
+   "fin": "2026-12-02T15:35:00Z",
+   "acciones": [
+    "Filtro precio ML: P-191, P-200, P-202 descartados; P-190 y P-201 pasan a carril anuncios",
+    "Análisis de 6 productos filtrados",
+    "Pedido de 10 palabras nuevas a Dropi",
+    "Radar TikTok sin candidatos"
+   ],
+   "agentes": [
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "tiktok-radar-global",
+    "dropi-radar",
+    "dropi-calculador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-191",
+      "P-200",
+      "P-202",
+      "P-190",
+      "P-201"
+     ],
+     "resultado": "ok",
+     "nota": "3 descartados, 2 cambian a anuncios"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-193",
+      "P-194",
+      "P-201",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "sin Trends: datos estimados"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-193",
+      "P-194",
+      "P-201",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "anuncios no verificables desde la nube"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-193",
+      "P-194",
+      "P-201",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "usó ml_chrome"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-193",
+      "P-194",
+      "P-201",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "mayormente estimado"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-193",
+      "P-194",
+      "P-201",
+      "P-203"
+     ],
+     "resultado": "ok",
+     "nota": "checklists de muestra"
+    },
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "listas débiles, 0 candidatos"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras estimadas"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [
+      "P-189",
+      "P-195",
+      "P-196",
+      "P-197"
+     ],
+     "resultado": "ok",
+     "nota": "6 pasan, 19 casi; datos del 12-01"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada en el Mac: sin lecturas nuevas",
+    "Turno recortado: no corrieron Redactor, proveedores, finanzas, Juez ni equipos AliExpress/mayoristas/TikTok completo",
+    "Radar TikTok: sitios de rankings bloqueados desde la nube"
+   ],
+   "busquedas_aprox": 50,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 6,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 121
+   },
+   "resumen": "Turno recortado. El filtro de precio de ML descartó 3 productos y seis recibieron análisis (casi todo estimado). Dropi sigue cerrado y el radar TikTok no trajo candidatos."
+  },
+  {
    "inicio": "2026-12-01T23:03:16Z",
    "fin": "2026-12-01T23:50:00Z",
    "acciones": [
