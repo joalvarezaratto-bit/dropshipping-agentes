@@ -37,6 +37,18 @@
     {
       "busqueda": "accesorios bicicleta",
       "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "productos utiles para bebe",
+      "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "limpieza hogar trucos",
+      "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "cosas para la oficina",
+      "fecha": "2026-12-02"
     }
   ],
   "productos": [
@@ -248,6 +260,31 @@
       "prometedor": false,
       "carril_sugerido": "mercadolibre",
       "nota": "Dropi no revisado (sesión cerrada)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "nombre": "Mochila antigolpes para bebé (protector de cabeza al gatear/caminar, forma de animal)",
+      "busqueda": "productos utiles para bebe",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 105700,
+        "links": [
+          "https://www.tiktok.com/@/video/7614104341116390678"
+        ],
+        "resumen": "Video de una mochila acolchada verde en forma de rana que protege la cabeza del bebé si se cae hacia atrás (#antigolpes #madreprimeriza). Engancha por el miedo de los padres primerizos a los golpes al aprender a caminar."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/protector-cabeza-bebe-antigolpes",
+        "precio_mediana_con_ventas_clp": 11293,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 9,
+        "lectura": "297 resultados. Hay demanda probada: mochila protectora 'dlik2 kids' a $11.293 (+100 vendidos), casco acolchado a $6.330 (+500) y casco anticaídas a $13.990 (+100). Casi todo llega mañana y hay muchos vendedores con descuentos de 35–47% (mochilas desde $7.949): guerra de precios. Costo Dropi no leído (sesión cerrada)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi cerrado: sin costo. No es 'prometedor' por regla: no hay costo Dropi y ML tiene muchos vendedores. El carro organizador de 3 pisos (49,7 mil y 12,4 mil me gusta) se omitió: ya está en vistos.json. Las búsquedas 'limpieza hogar trucos' y 'cosas para la oficina' mostraron trucos caseros y recopilaciones, sin un producto concreto."
     }
   ],
   "descartados_tiktok_2026-12-01": [
