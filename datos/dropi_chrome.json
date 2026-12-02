@@ -343,6 +343,12 @@
       },
       "nota": "Precios leídos en la ficha (Tendenza) y con zoom de tarjeta (Importclick). Sin techo_costo_clp en el tablero; con IVA $4.641, ~31% de la mediana ML $15.490.",
       "foto": "datos/fotos/P-189/dropi_1.jpg"
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-02",
+      "busqueda": "mochila emergencia",
+      "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) el 2026-12-02 ~11:15. Tampoco se buscó P-122 ni P-094."
     }
   ],
   "catalogo": [
@@ -1617,7 +1623,7 @@
     "sacabocado",
     "grabador"
   ],
-  "nota_sesion": "2026-12-01 ~19:30: sesión de Dropi cerrada (la búsqueda abre la página de inicio de sesión). Comprador no leyó Dropi ni exploró el catálogo (Parte B). Explorador Dropi (Parte 4) tampoco pudo buscar: pedido del Radar vacío y sesión cerrada.",
+  "nota_sesion": "2026-12-02 ~11:15: sesión de Dropi cerrada (la búsqueda abre la página de inicio de sesión). Comprador no leyó Dropi ni exploró el catálogo (Parte B); Explorador Dropi (Parte 4) y búsqueda de costo Dropi de /tendencias tampoco pudieron correr.",
   "busquedas_dirigidas": [
     {
       "fecha": "2026-12-01",

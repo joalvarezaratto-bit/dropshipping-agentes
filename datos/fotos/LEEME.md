@@ -47,3 +47,8 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-196/ali_1.jpg — AliExpress 202Mini con pedal $28.000 (2026-12-01)
 - P-197/ali_1.jpg — AliExpress almohada tracción cervical $4.798 (2026-12-01)
 - P-199/ali_1.jpg — AliExpress ANENG ST181 + VC1010 $5.700 (2026-12-01)
+- P-200/ml_1.jpg — MercadoLibre listado multiherramienta alicate plegable (2026-12-02)
+- P-201/ml_1.jpg — MercadoLibre listado kit reparación pinchazos con mechas (2026-12-02)
+- P-202/ml_1.jpg — MercadoLibre listado kit herramientas bicicleta con bombín (2026-12-02)
+- P-203/ml_1.jpg — MercadoLibre listado nivel láser verde autonivelante (2026-12-02)
+- P-122/ali_2.jpg — AliExpress red para gatos 2x1,5 m: $8.400 solo nuevos compradores, normal $26.988 (2026-12-02)
