@@ -761,6 +761,32 @@
       "nota": "1 búsqueda web: solo retail (Sodimac KUANGYE 400A $21.990; Lider Uni-T). Tiendas ML (Molychile, Improtek) sin precio mayorista público.",
       "sirve": null,
       "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar la pinza amperimétrica digital compacta (tipo ANENG ST180 / Uni-T UT202A) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "nuevo: Aspiradora portátil para auto 6000Pa",
+      "fecha": "2026-12-03",
+      "fuente": "Explorador mayoristas 2026-12-03 19:00 (casi de busquedas_dirigidas Dropi; pedido vacío)",
+      "nombre": "Aspiradora de mano para auto 120W",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "sirve": false,
+      "techo_costo_clp": 1258,
+      "nota": "Búsqueda 'por mayor Chile importadora mayorista': ningún mayorista chileno con precio público. Aparecen retail (Sodimac $8.990 la de 12V; Ripley/Falabella con vendedores IMPORTCLICK CHILE SPA, FIGO STORE SPA, EMITRI SPA) y Chilat (plataforma de compra en China, US$1,38–2,13 de fábrica sin flete, mínimo ni aduana: no es costo puesto en Chile). Con techo de $1.258 no hay forma de que pase; no se armó mensaje_sugerido."
+    },
+    {
+      "producto": "nuevo: Masajeador eléctrico de cuero cabelludo",
+      "fecha": "2026-12-03",
+      "fuente": "Explorador mayoristas 2026-12-03 19:00 (casi de busquedas_dirigidas Dropi; pedido vacío)",
+      "nombre": "Masajeador eléctrico de cuero cabelludo",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "sirve": false,
+      "techo_costo_clp": 3129,
+      "nota": "Búsqueda 'por mayor Chile mayorista': solo retail (Lider, Jumbo, Easy) y publicaciones de otros países; Yapo tiene sección 'Mercadería Mayorista' sin proveedor específico. Ningún mayorista chileno con precio público. Techo $3.129 muy bajo frente al costo AliExpress (≥$9.282)."
     }
   ]
 }
