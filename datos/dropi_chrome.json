@@ -1621,7 +1621,47 @@
     "llave torque",
     "remachadora",
     "sacabocado",
-    "grabador"
+    "grabador",
+    "nivel laser",
+    "detector voltaje",
+    "luxometro",
+    "higrometro",
+    "medidor ph",
+    "arduino",
+    "osciloscopio",
+    "pelacables",
+    "crimpeadora",
+    "tester cables",
+    "capturadora",
+    "convertidor hdmi",
+    "adaptador otg",
+    "lector tarjetas",
+    "cable programador",
+    "cargador bateria",
+    "arrancador",
+    "manometro",
+    "gata",
+    "luz led moto",
+    "timbre bicicleta",
+    "luz trasera",
+    "espejo bicicleta",
+    "portabotella",
+    "cubre asiento",
+    "cuchillo multiuso",
+    "sonda pesca",
+    "caja pesca",
+    "anzuelo",
+    "boya",
+    "receptor bluetooth",
+    "webcam",
+    "gimbal",
+    "teleprompter",
+    "microfono usb",
+    "mini taladro",
+    "dremel",
+    "set brocas",
+    "escuadra",
+    "calibre"
   ],
   "nota_sesion": "2026-12-03 ~11:00: sesión de Dropi cerrada (la búsqueda abre la página de inicio de sesión). Comprador no leyó Dropi ni exploró el catálogo (Parte B); Explorador Dropi y costo Dropi de /tendencias tampoco pudieron correr. Hace falta que el dueño abra Dropi en Chrome.",
   "busquedas_dirigidas": [
@@ -3686,6 +3726,297 @@
         "Pistola remachadora manual pop con 50 remaches",
         "Sacabocado / alicate de ojetillos para cuero",
         "Lápiz grabador eléctrico de patentes"
+      ]
+    },
+    {
+      "fecha": "2026-12-03",
+      "busco": "Equipo grande Dropi, ronda 12:52",
+      "palabras": [
+        "nivel laser",
+        "detector voltaje",
+        "luxometro",
+        "higrometro",
+        "medidor ph",
+        "arduino",
+        "osciloscopio",
+        "pelacables",
+        "crimpeadora",
+        "tester cables",
+        "capturadora",
+        "convertidor hdmi",
+        "adaptador otg",
+        "lector tarjetas",
+        "cable programador",
+        "cargador bateria",
+        "arrancador",
+        "manometro",
+        "gata",
+        "luz led moto",
+        "timbre bicicleta",
+        "luz trasera",
+        "espejo bicicleta",
+        "portabotella",
+        "cubre asiento",
+        "cuchillo multiuso",
+        "sonda pesca",
+        "caja pesca",
+        "anzuelo",
+        "boya",
+        "receptor bluetooth",
+        "webcam",
+        "gimbal",
+        "teleprompter",
+        "microfono usb",
+        "mini taladro",
+        "dremel",
+        "set brocas",
+        "escuadra",
+        "calibre"
+      ],
+      "comparados_ml": [
+        {
+          "nombre": "Cuchillo tarjeta supervivencia",
+          "costo_clp": 1200,
+          "precio_ml_clp": 1190,
+          "vendidos_ml": "+1000",
+          "url_ml": "https://www.mercadolibre.cl/cuchillo-tarjeta-herramienta-de-emergencia-camping/p/MLC79204325",
+          "resultado": "no",
+          "por_que": "Mismo cuchillo tarjeta a $1.190 con +1000, bajo el costo."
+        },
+        {
+          "nombre": "Escuadra magnética de soldar 50 lbs",
+          "costo_clp": 1690,
+          "precio_ml_clp": 3700,
+          "vendidos_ml": "+100",
+          "url_ml": "https://www.mercadolibre.cl/escuadra-magnetica-4-total-tamwh50042/p/MLC25413840",
+          "resultado": "no",
+          "por_que": "Suelta más barata con +100 a $3.700: -$36 con factura."
+        },
+        {
+          "nombre": "Set adaptadores OTG 6 en 1 tipo C (estuche)",
+          "costo_clp": 1680,
+          "precio_ml_clp": null,
+          "vendidos_ml": null,
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Sin set idéntico con +100 vendidos en ML."
+        },
+        {
+          "nombre": "Afilador de brocas portátil para taladro",
+          "costo_clp": 1800,
+          "precio_ml_clp": 2190,
+          "vendidos_ml": "+1000",
+          "url_ml": "https://www.mercadolibre.cl/afilador-de-brocas-metal-concreto-taladro-portatil-madera/p/MLC55544887",
+          "resultado": "no",
+          "por_que": "Se vende a $2.190 con +1000; pérdida."
+        },
+        {
+          "nombre": "Receptor bluetooth para auto manos libres (aux 3.5)",
+          "costo_clp": 1800,
+          "precio_ml_clp": 1890,
+          "vendidos_ml": "+1000",
+          "url_ml": "https://www.mercadolibre.cl/receptor-bluetooth-auto-audifonos-plug-35-aux-manos-libres/p/MLC36426464",
+          "resultado": "no",
+          "por_que": "Mismo receptor a $1.890 con +1000; sin margen."
+        },
+        {
+          "nombre": "Luz trasera LED para bicicleta (proyector)",
+          "costo_clp": 1990,
+          "precio_ml_clp": null,
+          "vendidos_ml": null,
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Ninguna luz trasera con proyector tiene +100 vendidos."
+        },
+        {
+          "nombre": "Guante de pesca (anticorte)",
+          "costo_clp": 1990,
+          "precio_ml_clp": 4668,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Sin guante de pesca con +100; el anticorte más barato deja $283."
+        },
+        {
+          "nombre": "Micrófono USB 2.0 flexible (cuello de ganso) para PC/notebook",
+          "costo_clp": 3000,
+          "precio_ml_clp": null,
+          "vendidos_ml": null,
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "No hay el mismo modelo con +100 vendidos en ML."
+        },
+        {
+          "nombre": "Splitter HDMI 2x1 duplicador de señal",
+          "costo_clp": 3340,
+          "precio_ml_clp": 3821,
+          "vendidos_ml": "+500",
+          "url_ml": "https://www.mercadolibre.cl/splitter-hdmi-2x1-full-hd-switch-multiplicador-hdmi-1080p/p/MLC37646550",
+          "resultado": "no",
+          "por_que": "Mismo splitter a $3.821 con +500; pierde plata."
+        },
+        {
+          "nombre": "Medidor de pH digital tipo lápiz",
+          "costo_clp": 3489,
+          "precio_ml_clp": 6990,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Más barato con +100 a $6.990: deja $395 con factura."
+        },
+        {
+          "nombre": "Alicate pelacables automático multifuncional",
+          "costo_clp": 3600,
+          "precio_ml_clp": 4699,
+          "vendidos_ml": "+10mil",
+          "url_ml": "https://www.mercadolibre.cl/alicate-pelacables-automatico-multifuncional-con-crimpadora-para-02-60-mm/p/MLC24345829",
+          "resultado": "no",
+          "por_que": "Mismo alicate a $4.699 (+10mil), desde $3.952; saturado."
+        },
+        {
+          "nombre": "Máquina detectora de billetes falsos (lámpara UV de escritorio)",
+          "costo_clp": 3900,
+          "precio_ml_clp": 4190,
+          "vendidos_ml": "+1000",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Se vende a $4.190 con +1000; pierde plata."
+        },
+        {
+          "nombre": "Cobertor cubre sillín de bicicleta acolchado",
+          "costo_clp": 3900,
+          "precio_ml_clp": 3942,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Desde $3.942 (+100) y forro gel $2.388 (+5mil); pierde."
+        },
+        {
+          "nombre": "Sierra caladora adaptador para taladro",
+          "costo_clp": 3950,
+          "precio_ml_clp": 9490,
+          "vendidos_ml": "+100",
+          "url_ml": "https://www.mercadolibre.cl/sierra-caladora-para-taladro-3hojas-madera-y-metal-pvc-uss/up/MLCU213718",
+          "resultado": "no",
+          "por_que": "Más barato con +100 a $9.490: gana $1.483 con factura, bajo el mínimo."
+        },
+        {
+          "nombre": "Cortador de placas para taladro",
+          "costo_clp": 3950,
+          "precio_ml_clp": 4390,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "El mismo cortador más barato con +100 vendidos está a $4.390; da pérdida."
+        },
+        {
+          "nombre": "Hub USB tipo C OTG 4 puertos USB 3.0",
+          "costo_clp": 4000,
+          "precio_ml_clp": 2990,
+          "vendidos_ml": "+1000",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "En ML se vende a $2.990 (+1000), menos que el costo."
+        },
+        {
+          "nombre": "Metro nivel láser 3 en 1 (huincha + nivel + láser)",
+          "costo_clp": 4800,
+          "precio_ml_clp": 4644,
+          "vendidos_ml": "+500",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "El mismo modelo con +500 vendidos está a $4.644, menos que el costo."
+        },
+        {
+          "nombre": "Adaptador angular 90° para taladro",
+          "costo_clp": 4990,
+          "precio_ml_clp": 2842,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Se vende a $2.842 (+100) y $3.775 (+1000)."
+        },
+        {
+          "nombre": "Brocas escalonadas estuche 6 piezas",
+          "costo_clp": 6500,
+          "precio_ml_clp": 7577,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "El set de 6 más barato con +100 está a $7.577; da pérdida."
+        },
+        {
+          "nombre": "Set 5 brocas Forstner para madera",
+          "costo_clp": 6800,
+          "precio_ml_clp": 6756,
+          "vendidos_ml": "+5mil",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Mismo set con +5mil vendidos a $6.756, menos que el costo."
+        },
+        {
+          "nombre": "Prensa escuadra esquinera para madera (90°)",
+          "costo_clp": 9000,
+          "precio_ml_clp": 9016,
+          "vendidos_ml": "+25",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Unidad suelta sin ventas (+25 a $9.016); los packs de 4 se venden a $4.890."
+        },
+        {
+          "nombre": "Webcam Full HD 1080p USB",
+          "costo_clp": 9000,
+          "precio_ml_clp": 9189,
+          "vendidos_ml": "+1000",
+          "url_ml": "https://www.mercadolibre.cl/webcam-wesdar-usb-full-hd-1080p/p/MLC20653262",
+          "resultado": "no",
+          "por_que": "Webcam 1080p con +1000 a $9.189 (genérica $6.004); pérdida."
+        },
+        {
+          "nombre": "Alicate crimpeadora prensa de terminales + 1200 terminales",
+          "costo_clp": 9500,
+          "precio_ml_clp": 8509,
+          "vendidos_ml": "+10mil",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Mismo kit a $8.509 (+10mil), bajo el costo."
+        },
+        {
+          "nombre": "Manómetro digital de aire para neumáticos",
+          "costo_clp": 9500,
+          "precio_ml_clp": null,
+          "vendidos_ml": null,
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Sin mismo modelo con +100 vendidos."
+        },
+        {
+          "nombre": "Adaptador WiFi HDMI transmisor streaming",
+          "costo_clp": 10400,
+          "precio_ml_clp": 11990,
+          "vendidos_ml": "+100",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Se vende a $11.990 (+100); costo muy alto."
+        },
+        {
+          "nombre": "Medidor de compresión de motor 300 PSI kit",
+          "costo_clp": 11186,
+          "precio_ml_clp": 9388,
+          "vendidos_ml": "+1000",
+          "url_ml": null,
+          "resultado": "no",
+          "por_que": "Desde $6.990 (+100) y $9.388 (+1000), bajo el costo."
+        },
+        {
+          "nombre": "Arrancador de baterías portátil 6V/12V (partidor)",
+          "costo_clp": 12350,
+          "precio_ml_clp": 30290,
+          "vendidos_ml": "+100",
+          "url_ml": "https://www.mercadolibre.cl/arrancador-portatil-figo-tm15-auto-camioneta-12v-usb-led-negro/p/MLC53851487",
+          "resultado": "casi",
+          "por_que": "Más barato con +100 a $30.290: gana $4.453 con factura (14,7 %); costo 1,18× techo. Falta confirmar amperaje del modelo de Dropi."
+        }
       ]
     }
   ]

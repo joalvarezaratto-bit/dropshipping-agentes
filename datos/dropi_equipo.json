@@ -24,7 +24,12 @@
         "pinza amperimetrica",
         "tester",
         "medidor laser",
-        "termometro infrarrojo"
+        "termometro infrarrojo",
+        "nivel laser",
+        "detector voltaje",
+        "luxometro",
+        "higrometro",
+        "medidor ph"
       ],
       "palabras_generales_pausadas": []
     },
@@ -49,7 +54,12 @@
         "estacion soldar",
         "soldador",
         "lupa luz",
-        "fuente poder"
+        "fuente poder",
+        "arduino",
+        "osciloscopio",
+        "pelacables",
+        "crimpeadora",
+        "tester cables"
       ],
       "palabras_generales_pausadas": []
     },
@@ -74,7 +84,12 @@
         "kit reparacion",
         "microscopio usb",
         "separador pantalla",
-        "endoscopio"
+        "endoscopio",
+        "capturadora",
+        "convertidor hdmi",
+        "adaptador otg",
+        "lector tarjetas",
+        "cable programador"
       ],
       "palabras_generales_pausadas": []
     },
@@ -99,7 +114,12 @@
         "obd2",
         "probador bateria",
         "camara retroceso",
-        "sensor presion"
+        "sensor presion",
+        "cargador bateria",
+        "arrancador",
+        "manometro",
+        "gata",
+        "luz led moto"
       ],
       "palabras_generales_pausadas": []
     },
@@ -124,7 +144,12 @@
         "velocimetro",
         "bombin",
         "multiherramienta",
-        "candado"
+        "candado",
+        "timbre bicicleta",
+        "luz trasera",
+        "espejo bicicleta",
+        "portabotella",
+        "cubre asiento"
       ],
       "palabras_generales_pausadas": []
     },
@@ -149,7 +174,12 @@
         "carrete",
         "linterna frontal",
         "linterna tactica",
-        "brujula"
+        "brujula",
+        "cuchillo multiuso",
+        "sonda pesca",
+        "caja pesca",
+        "anzuelo",
+        "boya"
       ],
       "palabras_generales_pausadas": []
     },
@@ -174,7 +204,12 @@
         "aro luz",
         "tripode",
         "control remoto",
-        "transmisor fm"
+        "transmisor fm",
+        "receptor bluetooth",
+        "webcam",
+        "gimbal",
+        "teleprompter",
+        "microfono usb"
       ],
       "palabras_generales_pausadas": []
     },
@@ -199,7 +234,12 @@
         "llave torque",
         "remachadora",
         "sacabocado",
-        "grabador"
+        "grabador",
+        "mini taladro",
+        "dremel",
+        "set brocas",
+        "escuadra",
+        "calibre"
       ],
       "palabras_generales_pausadas": []
     }
@@ -3666,6 +3706,20 @@
       "pasan": [],
       "casi": [],
       "resumen": "Dropi redirigió a /auth/login: no se buscó nada. La sesión sigue cerrada desde el 2026-12-02 (varias rondas seguidas); el dueño debe volver a entrar a Dropi en Chrome."
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "12:52",
+      "palabras": 40,
+      "productos_vistos": 169,
+      "revisados_ml": 27,
+      "pasan": [],
+      "casi": [
+        "Arrancador de baterías portátil 6V/12V (partidor) · Dropi $12.350 (TROPI MARKET) · ML $30.290 +100 · gana $4.453 con factura (14.7 %)"
+      ],
+      "quedaron_fuera": 0,
+      "nota": "Sesión de Dropi abierta otra vez (tras rondas con sesion_cerrada). Sin resultados en Dropi: detector voltaje, luxometro, higrometro, arduino, osciloscopio, capturadora, lector tarjetas, cable programador, luz led moto, timbre/espejo bicicleta, portabotella, gimbal, teleprompter, anzuelo, caja pesca, mini taladro. Los agentes dropi-buscador/verificador no estaban cargados en la sesión: se usaron agentes generales que leyeron sus instrucciones.",
+      "resumen": "Se buscaron 40 palabras en 8 secciones: 169 productos vistos y 27 revisados en ML; ninguno pasa y solo el arrancador portátil queda casi. En casi todo lo técnico liviano y barato ML ya vende el mismo modelo al costo de Dropi o menos."
     }
   ],
   "criterio_palabras": "Desde 2026-12-01 noche (pedido del dueño: 'Sí, reorienta'): productos LIVIANOS (menos de 0,5 kg ideal, máximo 1 kg) y TÉCNICOS o de nicho, que la gente busca por modelo (ej.: pinza amperimétrica ST181, P-199). Precio en ML $12.000–40.000. Nada de hogar genérico, cocina, almohadas ni muebles: la búsqueda en toda la web mostró que ahí el flete y la competencia se comen el margen. Palabras de 1–2 términos como las escriben los proveedores de Dropi.",
