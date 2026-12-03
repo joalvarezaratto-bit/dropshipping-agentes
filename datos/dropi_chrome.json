@@ -1949,6 +1949,42 @@
     {
       "palabra": "deporte",
       "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "pulidora inalambrica",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "hidrolavadora",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "pistola silicona",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "dremel",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "aspiradora inalambrica",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "cortapelo",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "plancha vapor",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "freidora aire",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "cinta led",
+      "fecha": "2026-12-03"
     }
   ],
   "nota_sesion": "2026-12-03 ~19:00: sesión de Dropi ABIERTA (en la corrida de las 11:00 estaba cerrada). Comprador leyó Dropi y exploró 'verano' y 'deporte'.",
@@ -4377,6 +4413,97 @@
         "Porta puntas magnético cardán (Dropi $4.990 · sin +100 en ML)",
         "Kit cautín ajustable 200–450 °C (Dropi $10.500 · ML $10.670)"
       ]
+    },
+    {
+      "fecha": "2026-12-03",
+      "busco": "Explorador Dropi, corrida Mac 19:00 (pedido del Radar 2026-12-03)",
+      "palabras": [
+        "pulidora inalambrica",
+        "hidrolavadora",
+        "pistola silicona",
+        "mini taladro",
+        "dremel",
+        "aspiradora inalambrica",
+        "cortapelo",
+        "plancha vapor",
+        "freidora aire",
+        "cinta led"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Pulidora inalámbrica para auto 2 baterías (IMPORTADORA PING, stock 679)",
+          "dropi_clp": 24990,
+          "dropi_id": null,
+          "ml": 29690,
+          "url_ml": "https://listado.mercadolibre.cl/pulidora-inalambrica-auto",
+          "cuenta": "ganancia -$6.523 (-22%)",
+          "resultado": "no: el mismo kit de 2 baterías se vende a $29.690 (+100 vendidos); techo $10.161"
+        },
+        {
+          "producto": "Hidrolavadora inalámbrica 2 baterías 48V (COMPRAFACIL, stock 1275)",
+          "dropi_clp": 11500,
+          "dropi_id": null,
+          "ml": 11476,
+          "url_ml": "https://listado.mercadolibre.cl/hidrolavadora-inalambrica-2-baterias",
+          "cuenta": "ganancia -$3.889 (-34%)",
+          "resultado": "no: ML vende la de 2 baterías a $11.476 con +5mil vendidos; techo $3.301"
+        },
+        {
+          "producto": "Pistola de silicona 20W (DIAMAC, stock 100)",
+          "dropi_clp": 3400,
+          "dropi_id": null,
+          "ml": 3052,
+          "url_ml": "https://listado.mercadolibre.cl/pistola-silicona-20w",
+          "cuenta": "ganancia -$1.855",
+          "resultado": "no: ML $2.990–3.890 con +100/+500 vendidos, bajo el costo"
+        },
+        {
+          "producto": "Kit caja 211 piezas mini torno (INTRA HERRAMIENTAS, stock 95)",
+          "dropi_clp": 23000,
+          "dropi_id": null,
+          "ml": 26990,
+          "url_ml": "https://listado.mercadolibre.cl/mini-torno-dremel-recargable",
+          "cuenta": "ganancia -$6.445 (-24%)",
+          "resultado": "no: kit minitorno inalámbrico +1000 vendidos a $26.990; techo $8.907. El 'Mini Dremel' rosado de $3.800 es para manicure (con cable), no calza con el mini torno recargable de ML ($13.990–15.990)"
+        },
+        {
+          "producto": "Aspiradora portátil para auto 6000Pa (DIAMAC, stock 255)",
+          "dropi_clp": 3500,
+          "dropi_id": null,
+          "ml": 8228,
+          "url_ml": "https://listado.mercadolibre.cl/aspiradora-portatil-auto-inalambrica",
+          "cuenta": "ganancia +$1.116 (13,6%), no llega al mínimo; techo $1.258",
+          "resultado": "casi: ML 'Aspiradora Inalámbrica Portátil Auto' $8.228 con +1000 vendidos; falta confirmar que sea el mismo modelo"
+        },
+        {
+          "producto": "Mini plancha vaporizador de ropa (AIRAM PRODUCTS, stock 474)",
+          "dropi_clp": 4990,
+          "dropi_id": null,
+          "ml": 8787,
+          "url_ml": "https://listado.mercadolibre.cl/vaporizador-ropa-portatil",
+          "cuenta": "ganancia +$194 (2,2%); techo $1.650",
+          "resultado": "no: la mini plancha de mano se vende a $8.787 (+100 vendidos)"
+        },
+        {
+          "producto": "Cinta LED neón RGB musical IP68 (OFERFLY, stock 526)",
+          "dropi_clp": 6000,
+          "dropi_id": null,
+          "ml": 9990,
+          "url_ml": "https://listado.mercadolibre.cl/cinta-led-rgb-5-metros-control",
+          "cuenta": "ganancia -$145 a $9.990 (y -$895 a $8.380); techo $2.257",
+          "resultado": "no: neón RGB bluetooth 5 m a $8.380–10.713 con +100/+1000 vendidos"
+        },
+        {
+          "producto": "Cinta LED flexible RGB con control (TROPI MARKET, stock 500)",
+          "dropi_clp": 4550,
+          "dropi_id": null,
+          "ml": 4897,
+          "url_ml": "https://listado.mercadolibre.cl/cinta-led-rgb-5-metros-control",
+          "cuenta": "no se corrió: ML más barato que el costo",
+          "resultado": "no: tira 5050 RGB 5 m a $4.897 con +5mil vendidos"
+        }
+      ],
+      "omitidos": "'pistola calor' ya comparada hoy en la ronda 15:54 (no se repitió). 'mini taladro' sin resultados (se buscó 'dremel'). Cortapelos: el de Dropi (N-OFERTAS $7.500) no calza con un modelo vendido en ML (los que venden son Kemei/Wahl/Philips, marcas); los de mascotas ($5.500) son otra categoría. Freidora de aire: solo ollas de 6 L ($42.900+), voluminosas. Todos son eléctricos/recargables (pedido del Radar); recordar revisar SEC si alguno avanza. Sin fotos: ninguno pasó."
     }
   ]
 }
