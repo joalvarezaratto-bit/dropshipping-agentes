@@ -17,7 +17,10 @@
         "higrometro",
         "medidor ph",
         "sonometro",
-        "buscapolo"
+        "buscapolo",
+        "anemometro",
+        "medidor humedad",
+        "gramera"
       ],
       "buscadas": [
         "multimetro",
@@ -29,7 +32,12 @@
         "detector voltaje",
         "luxometro",
         "higrometro",
-        "medidor ph"
+        "medidor ph",
+        "sonometro",
+        "buscapolo",
+        "anemometro",
+        "medidor humedad",
+        "gramera"
       ],
       "palabras_generales_pausadas": []
     },
@@ -47,7 +55,10 @@
         "crimpeadora",
         "tester cables",
         "desoldador",
-        "pistola calor"
+        "pistola calor",
+        "tercera mano",
+        "cargador 18650",
+        "kit electronica"
       ],
       "buscadas": [
         "cautin",
@@ -59,7 +70,12 @@
         "osciloscopio",
         "pelacables",
         "crimpeadora",
-        "tester cables"
+        "tester cables",
+        "desoldador",
+        "pistola calor",
+        "tercera mano",
+        "cargador 18650",
+        "kit electronica"
       ],
       "palabras_generales_pausadas": []
     },
@@ -77,7 +93,10 @@
         "lector tarjetas",
         "cable programador",
         "hub usb",
-        "gps"
+        "gps",
+        "tester usb",
+        "adaptador tipo c",
+        "mouse vertical"
       ],
       "buscadas": [
         "destornillador precision",
@@ -89,7 +108,12 @@
         "convertidor hdmi",
         "adaptador otg",
         "lector tarjetas",
-        "cable programador"
+        "cable programador",
+        "hub usb",
+        "gps",
+        "tester usb",
+        "adaptador tipo c",
+        "mouse vertical"
       ],
       "palabras_generales_pausadas": []
     },
@@ -107,7 +131,10 @@
         "gata",
         "luz led moto",
         "intercomunicador",
-        "soporte moto"
+        "soporte moto",
+        "camara auto",
+        "hud",
+        "alarma moto"
       ],
       "buscadas": [
         "escaner obd2",
@@ -119,7 +146,12 @@
         "arrancador",
         "manometro",
         "gata",
-        "luz led moto"
+        "luz led moto",
+        "intercomunicador",
+        "soporte moto",
+        "camara auto",
+        "hud",
+        "alarma moto"
       ],
       "palabras_generales_pausadas": []
     },
@@ -137,7 +169,10 @@
         "portabotella",
         "cubre asiento",
         "soporte celular bici",
-        "kit parches"
+        "kit parches",
+        "guantes ciclismo",
+        "tronchacadenas",
+        "luz rueda"
       ],
       "buscadas": [
         "luz bicicleta",
@@ -149,7 +184,12 @@
         "luz trasera",
         "espejo bicicleta",
         "portabotella",
-        "cubre asiento"
+        "cubre asiento",
+        "soporte celular bici",
+        "kit parches",
+        "guantes ciclismo",
+        "tronchacadenas",
+        "luz rueda"
       ],
       "palabras_generales_pausadas": []
     },
@@ -167,7 +207,10 @@
         "anzuelo",
         "boya",
         "silbato",
-        "pedernal"
+        "pedernal",
+        "filtro agua",
+        "hornillo",
+        "radio emergencia"
       ],
       "buscadas": [
         "señuelo",
@@ -179,7 +222,12 @@
         "sonda pesca",
         "caja pesca",
         "anzuelo",
-        "boya"
+        "boya",
+        "silbato",
+        "pedernal",
+        "filtro agua",
+        "hornillo",
+        "radio emergencia"
       ],
       "palabras_generales_pausadas": []
     },
@@ -197,7 +245,10 @@
         "teleprompter",
         "microfono usb",
         "tarjeta sonido",
-        "luz video"
+        "luz video",
+        "brazo microfono",
+        "luz rgb",
+        "microfono condensador"
       ],
       "buscadas": [
         "microfono corbatero",
@@ -209,7 +260,12 @@
         "webcam",
         "gimbal",
         "teleprompter",
-        "microfono usb"
+        "microfono usb",
+        "tarjeta sonido",
+        "luz video",
+        "brazo microfono",
+        "luz rgb",
+        "microfono condensador"
       ],
       "palabras_generales_pausadas": []
     },
@@ -227,7 +283,10 @@
         "escuadra",
         "calibre",
         "vernier",
-        "punta imantada"
+        "punta imantada",
+        "atornillador",
+        "goniometro",
+        "kit puntas"
       ],
       "buscadas": [
         "juego dados",
@@ -239,7 +298,12 @@
         "dremel",
         "set brocas",
         "escuadra",
-        "calibre"
+        "calibre",
+        "vernier",
+        "punta imantada",
+        "atornillador",
+        "goniometro",
+        "kit puntas"
       ],
       "palabras_generales_pausadas": []
     }
@@ -3720,6 +3784,84 @@
       "quedaron_fuera": 0,
       "nota": "Sesión de Dropi abierta otra vez (tras rondas con sesion_cerrada). Sin resultados en Dropi: detector voltaje, luxometro, higrometro, arduino, osciloscopio, capturadora, lector tarjetas, cable programador, luz led moto, timbre/espejo bicicleta, portabotella, gimbal, teleprompter, anzuelo, caja pesca, mini taladro. Los agentes dropi-buscador/verificador no estaban cargados en la sesión: se usaron agentes generales que leyeron sus instrucciones.",
       "resumen": "Se buscaron 40 palabras en 8 secciones: 169 productos vistos y 27 revisados en ML; ninguno pasa y solo el arrancador portátil queda casi. En casi todo lo técnico liviano y barato ML ya vende el mismo modelo al costo de Dropi o menos."
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "15:54",
+      "palabras": 40,
+      "productos_vistos": 255,
+      "revisados_ml": 23,
+      "pasan": [],
+      "casi": [],
+      "quedaron_fuera": 0,
+      "revisados": [
+        "Pesa gramera joyería 0,01 g/500 g (Dropi $4.000 · ML $2.999)",
+        "Pie de metro digital 0–150 mm (Dropi $10.000 · ML $8.390)",
+        "Regla multiángulo de aluminio (Dropi $4.600 · ML $3.870)",
+        "Llave universal 360° 8 en 1 (Dropi $5.800 · ML $5.890)",
+        "Pistola de calor 2000 W (Dropi $8.990 · ML $8.154)",
+        "Mini GPS magnético GF-07 (Dropi $5.000 · ML $3.101)",
+        "Mouse vertical inalámbrico (Dropi $8.990 · ML $6.490)",
+        "Intercomunicador Bluetooth casco moto (Dropi $13.000 · ML $9.450–13.156)",
+        "Cámara de retroceso LED visión nocturna (Dropi $5.000 · ML $3.490)",
+        "Sensores de retroceso con alarma (Dropi $7.150 · ML $5.787)",
+        "Atornillador inalámbrico 47 piezas (Dropi $7.000 · ML $7.390)",
+        "Kit herramientas bicicleta 6 piezas (Dropi $5.500 · ML $6.640)",
+        "Tapas de válvula con luz LED (Dropi $5.850 · ML $1.939)",
+        "Encendedor chispero USB de plasma (Dropi $1.750 · ML $2.990)",
+        "Mini cocinilla camping a cartucho (Dropi $6.990 · ML $5.850)",
+        "Kit grabación trípode + micrófono celular (Dropi $3.900 · ML $4.406)",
+        "Soporte araña para micrófono (Dropi $10.990 · sin +100 en ML)",
+        "Micrófono USB cuello flexible PC (Dropi $3.000 · ML $3.501)",
+        "Estación meteorológica termómetro/higrómetro (Dropi $6.990 · ML $8.900)",
+        "Soporte celular moto con cargador USB (Dropi $3.000 · ML $5.954)",
+        "Kit estabilizador + luz + micrófono vlog (Dropi $10.500 · ML $6.291)",
+        "Porta puntas magnético cardán (Dropi $4.990 · sin +100 en ML)",
+        "Kit cautín ajustable 200–450 °C (Dropi $10.500 · ML $10.670)"
+      ],
+      "sin_resultados_en_dropi": [
+        "sonometro",
+        "buscapolo",
+        "anemometro",
+        "medidor humedad",
+        "desoldador",
+        "tercera mano",
+        "cargador 18650",
+        "kit electronica",
+        "tester usb",
+        "adaptador tipo c",
+        "soporte moto",
+        "hud",
+        "alarma moto",
+        "guantes ciclismo",
+        "tronchacadenas",
+        "luz rueda",
+        "pedernal",
+        "hornillo",
+        "radio emergencia",
+        "vernier",
+        "punta imantada",
+        "goniometro",
+        "kit puntas"
+      ],
+      "sinonimos_que_funcionaron": {
+        "buscapolo": "tester/multimetro",
+        "medidor humedad": "termometro",
+        "desoldador": "cautin/soldador",
+        "hornillo": "cocinilla",
+        "radio emergencia": "radio solar/radio portatil",
+        "vernier": "pie de metro",
+        "punta imantada": "imantado/puntas",
+        "goniometro": "multiangulo",
+        "kit puntas": "puntas",
+        "hud": "velocimetro",
+        "alarma moto": "alarma",
+        "luz rueda": "valvula",
+        "guantes ciclismo": "guante",
+        "soporte celular bici": "soporte bici/bicicleta"
+      },
+      "nota": "Las 8 secciones se habían quedado con 2 palabras sin buscar; el Jefe agregó 3 por sección según criterio_palabras (técnicas, livianas, 1–2 términos) sin abrir los más vendidos de ML. Los agentes dropi-buscador/verificador no estaban cargados en la sesión: se usaron agentes generales que leyeron sus instrucciones. Se usaron 2 verificadores (lo pide la tarea programada). No existe herramientas/dropi_lector.js: los precios se leyeron con zoom en capturas (Dropi los dibuja como imagen). Las cartas tienen data-cy='catalog-product-card-<id>'. Ya vistos antes y no repetidos: kit soldador 60w, soldadora de plásticos, hub OTG, set OTG 6 en 1, HUD, lavalier K8, radio solar, candado con alarma, cuchillo tarjeta, tester fusibles.",
+      "resumen": "Se buscaron 40 palabras en 8 secciones: 255 productos vistos y 23 revisados en ML; ninguno pasa ni queda casi. En lo técnico liviano de Dropi, ML vende el mismo producto al costo de Dropi o menos (gramera $2.999, pie de metro $8.390, GPS $3.101)."
     }
   ],
   "criterio_palabras": "Desde 2026-12-01 noche (pedido del dueño: 'Sí, reorienta'): productos LIVIANOS (menos de 0,5 kg ideal, máximo 1 kg) y TÉCNICOS o de nicho, que la gente busca por modelo (ej.: pinza amperimétrica ST181, P-199). Precio en ML $12.000–40.000. Nada de hogar genérico, cocina, almohadas ni muebles: la búsqueda en toda la web mostró que ahí el flete y la competencia se comen el margen. Palabras de 1–2 términos como las escriben los proveedores de Dropi.",
