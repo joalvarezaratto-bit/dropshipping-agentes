@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T23:30:00Z",
+ "actualizado": "2026-12-03T15:06:07Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -18821,6 +18821,216 @@
     "materiales": {
      "fecha": "2026-12-02",
      "dato": "checklist de muestra generada; mayormente estimado"
+    }
+   }
+  },
+  {
+   "id": "P-204",
+   "nombre": "Pistola destapa cañerías de aire a presión",
+   "descripcion": "Pistola destapa cañerías de aire a presión",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 15890,
+   "carril": "ambos",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Easy $15.890 (2026-12-03). Borde bajo del rango; sin ficha ML.",
+   "url": "https://www.easy.cl/pistola-de-aire-a-presion-destapa-canerias-e-inodoros-puntostore-mkc48iwev3/p",
+   "dato_precio": "real",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: pasa. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo aire manual (sin CO2/gas); advertencias en español; no venderlo como arma.",
+     "fecha": "2026-12-03"
+    }
+   }
+  },
+  {
+   "id": "P-205",
+   "nombre": "Detector de vigas, metal y cables en pared 3 en 1",
+   "descripcion": "Detector de vigas, metal y cables en pared 3 en 1",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 29990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Easy $29.990 (2026-12-03); modelos simples $14.990 en Lider: riesgo guerra de precios.",
+   "url": "https://www.easy.cl/detector-metal-madera-vigas-cableado-3-en-1-detector-pared-mk4kibu5hq/p",
+   "dato_precio": "real",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotulado, pila 9V, no prometer seguridad eléctrica; sin cargador (si no, SEC).",
+     "fecha": "2026-12-03"
+    }
+   }
+  },
+  {
+   "id": "P-206",
+   "nombre": "Medidor de humedad digital para paredes y madera",
+   "descripcion": "Medidor de humedad digital para paredes y madera",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Ancla Sodimac $16.990 en listado (estimado).",
+   "url": "https://www.sodimac.cl/sodimac-cl/b/higrometro",
+   "dato_precio": "estimado",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Solo para materiales, sin promesas de salud.",
+     "fecha": "2026-12-03"
+    }
+   }
+  },
+  {
+   "id": "P-207",
+   "nombre": "Medidor de distancia láser 40 m recargable USB",
+   "descripcion": "Medidor de distancia láser 40 m recargable USB",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 29990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Easy MK-H40 $30.990 (2026-12-03). Recargable: revisar SEC.",
+   "url": "https://www.easy.cl/medidor-de-distancia-laser-40-mts-mk-h40-distanciometro-mk4lixj7n5/p",
+   "dato_precio": "real",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Pedir clase láser 1-2 y cable USB sin cargador de pared; revisar SEC/batería.",
+     "fecha": "2026-12-03"
+    }
+   }
+  },
+  {
+   "id": "P-208",
+   "nombre": "Termómetro infrarrojo industrial de pistola (no para personas)",
+   "descripcion": "Termómetro infrarrojo industrial de pistola (no para personas)",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Sin precio chileno; estimado.",
+   "url": "",
+   "dato_precio": "estimado",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Decir 'NO para personas ni fiebre'; láser clase 1-2.",
+     "fecha": "2026-12-03"
+    }
+   }
+  },
+  {
+   "id": "P-209",
+   "nombre": "Alarma magnética puerta/ventana con control remoto, pack x2",
+   "descripcion": "Alarma magnética puerta/ventana con control remoto, pack x2",
+   "problema": "",
+   "nicho": "herramientas/hogar",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "problemas_cotidianos_chile",
+   "evidencia": "Unidad suelta ML $12.990: alto riesgo de guerra de precios.",
+   "url": "https://www.mercadolibre.cl/shorts/clips/srSDli/alarma-casa-puerta-ventana-con-control-remoto-130db-sensor",
+   "dato_precio": "estimado",
+   "estado": "filtrado",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (problemas_cotidianos_chile)"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "filtrado",
+     "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Solo pilas; control remoto: revisar Subtel.",
+     "fecha": "2026-12-03"
     }
    }
   }

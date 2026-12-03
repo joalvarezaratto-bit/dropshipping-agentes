@@ -3,6 +3,21 @@
  "nota": "Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos y Jefe de tendencias). Lo escribe el Director en cada turno que corre el equipo.",
  "informes": [
   {
+   "fecha": "2026-12-03",
+   "radar": [
+    "Caja esterilizadora UV",
+    "Exprimidor de cítricos"
+   ],
+   "ola": [],
+   "creativos": [],
+   "elegidos": [],
+   "descartados": [
+    "Caja esterilizadora UV (dato débil, sin ML)",
+    "Exprimidor de cítricos (saturado)"
+   ],
+   "resumen": "Radar débil otra vez: sin evidencia real. No corrieron Ola ni Creativos."
+  },
+  {
    "fecha": "2026-12-02",
    "radar": [
     "Triturador de ajos",

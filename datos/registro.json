@@ -1,6 +1,83 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-03T15:03:42Z",
+   "fin": "2026-12-03T15:06:07Z",
+   "acciones": [
+    "Cazador (problemas_cotidianos_chile): 6 candidatos P-204..P-209",
+    "Legal regulatorio: 1 pasa, 5 en_riesgo",
+    "Filtro de marcas, analistas, proveedores, finanzas y Juez no corrieron (turno recortado; faltan lecturas de ML y costos reales)",
+    "Radar Dropi: 10 palabras nuevas",
+    "Calculador Dropi: 4 'casi'"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "tiktok-radar-global",
+    "dropi-radar",
+    "dropi-calculador",
+    "filtro-regulatorio"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-204",
+      "P-205",
+      "P-206",
+      "P-207",
+      "P-208",
+      "P-209"
+     ],
+     "resultado": "ok",
+     "nota": "6 candidatos, 3 con precio real de Easy"
+    },
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "Sin evidencia real; no entró ninguno"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras estimadas"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "4 casi; sin lecturas nuevas de Dropi"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-204",
+      "P-205",
+      "P-206",
+      "P-207",
+      "P-208",
+      "P-209"
+     ],
+     "resultado": "ok",
+     "nota": "1 pasa, 5 en_riesgo"
+    }
+   ],
+   "fallas": [
+    "Sesión de Dropi cerrada (repetida varios turnos)",
+    "Pasos 1c (Ali/mayoristas/jefes), 3, 4, 5 no corrieron por tiempo"
+   ],
+   "busquedas_aprox": 30,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 14,
+    "descartado": 125,
+    "espera_costo": 33,
+    "filtrado": 9
+   },
+   "resumen": "Turno recortado. Entraron 6 productos de herramientas que pasaron Legal; nada avanzó a costos porque Dropi sigue cerrado y TikTok no trajo evidencia."
+  },
+  {
    "inicio": "2026-12-02T23:03:47Z",
    "fin": "2026-12-02T23:30:00Z",
    "acciones": [
