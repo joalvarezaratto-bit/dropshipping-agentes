@@ -61,6 +61,18 @@
     {
       "busqueda": "me lo compre por tiktok",
       "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "productos utiles casa",
+      "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "gadgets cocina",
+      "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "productos para mascotas virales",
+      "fecha": "2026-12-03"
     }
   ],
   "productos": [
@@ -347,6 +359,138 @@
       "prometedor": false,
       "carril_sugerido": "ambos",
       "nota": "Dropi cerrado: sin costo. Es recargable (USB): no se enchufa a la pared, pero tiene batería; revisar tamaño de caja (1:24 cabe en caja de zapatos, 1:18–1:20 probablemente no) y temporada (regalo navideño)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Funda antipolvo para el techo del refrigerador (cubierta protectora)",
+      "busqueda": "productos utiles casa",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 13400,
+        "links": [
+          "https://www.tiktok.com/@/video/7662678295577627911"
+        ],
+        "resumen": "'¿Cansado de que se acumula polvo encima de tu nevera...? Prueba esta funda antipolvo': cubierta para la parte de arriba del refrigerador. Engancha por el dolor de limpiar arriba de la nevera."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/funda-protectora-refrigerador",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": null,
+        "top10_llega_manana": 2,
+        "lectura": "289 resultados; ninguna del top 10 muestra vendidos. Precios $2.900 a ~$9.800. Sin demanda probada; no está en Dropi ('funda refrigerador' sin resultados)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios"
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Máquina para formar albóndigas",
+      "busqueda": "productos utiles casa",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 11000,
+        "links": [
+          "https://www.tiktok.com/@/video/7677974418340990230"
+        ],
+        "resumen": "'Las albóndigas saben mejor cuando se les da forma. Con esta máquina para hacer albóndigas...': aparato que forma albóndigas parejas."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/maquina-para-hacer-albondigas",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": null,
+        "top10_llega_manana": 0,
+        "lectura": "937 resultados pero ninguna del top 10 con vendidos; mediana $45.974 (son máquinas automáticas, probablemente eléctricas), mínimo $4.709 (formadoras manuales). Sin demanda probada; no está en Dropi."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios"
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Picador/triturador manual de ajo y verduras (de tirar, 5 cuchillas)",
+      "busqueda": "gadgets cocina",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 16000,
+        "links": [
+          "https://www.tiktok.com/@/video/7713888242818387207"
+        ],
+        "resumen": "'Nueva actualización: trituradora multifuncional de ajo y verduras, trituradora de alimentos de prensa manual'. Parecido al 'Cortador picador de verduras multifuncional' ya visto."
+      },
+      "dropi": {
+        "nombre": "Picador Manual De Ajo Y Verduras 5 Cuchi",
+        "url": "https://app.dropi.cl/dashboard/search?search=ajo&search_type=simple",
+        "proveedor": "ZAGA IMPORTADORA",
+        "stock": 299,
+        "precio_proveedor_clp": 3300
+      },
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/picador-manual-ajo-verduras",
+        "precio_mediana_con_ventas_clp": 4719,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 9,
+        "lectura": "234 resultados; demanda probada (+1000, +500). Mediana con ventas $4.719, mínimo $2.350; 9 de 10 llegan mañana: guerra de precios con stock local."
+      },
+      "ratio": 1.43,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre"
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Mini mopa plegable de esponja (cocina/vidrios)",
+      "busqueda": "gadgets cocina",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 62100,
+        "links": [
+          "https://www.tiktok.com/@/video/7694442132957826335"
+        ],
+        "resumen": "'This mini foldable mop is such a smart little kitchen cleaning must-have. It's compact, easy to store...': mopa chica plegable para la cocina."
+      },
+      "dropi": {
+        "nombre": "Mini Mopa Con Esponja Lisa",
+        "url": "https://app.dropi.cl/dashboard/search?search=mopa&search_type=simple",
+        "proveedor": "IMPORTADORA TENDENZA",
+        "stock": 990,
+        "precio_proveedor_clp": 2600
+      },
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/mini-mopa-esponja-plegable",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": null,
+        "top10_llega_manana": 7,
+        "lectura": "183 resultados; ninguna del top 10 muestra vendidos. Precios $4.661 a ~$5.747. Sin demanda probada en ML."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios"
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Pelota interactiva automática para perros (se mueve sola, recargable)",
+      "busqueda": "productos para mascotas virales",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 69700,
+        "links": [
+          "https://www.tiktok.com/@/video/7590415326257433878"
+        ],
+        "resumen": "'Tu perro también tiene batería infinita... La pelota viral que se mueve sola': pelota que rueda sola para que el perro juegue."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/pelota-interactiva-perro-automatica",
+        "precio_mediana_con_ventas_clp": 4365,
+        "max_vendidos": "+100",
+        "top10_llega_manana": 5,
+        "lectura": "378 resultados; demanda baja (máx +100). Mediana con ventas $4.365, mínimo $2.000. No está en Dropi ('pelota interactiva' sin resultados)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios"
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -358,12 +502,22 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-02 ~11:30: TikTok mostró 'Hubo un problema' en la primera búsqueda; con 'Intentar de nuevo' cargó. 3 búsquedas leídas sin sesión; Dropi cerrado.",
+  "nota_ultima_corrida": "2026-12-03 ~19:30: rotación de 15 búsquedas agotada (todas usadas en los últimos 10 días); se repitieron las 3 más antiguas (01-12). /search dio 'Hubo un problema'; se usó /search/video sin sesión. Dropi abierto.",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
     "Mesas y sillas de camping: voluminosas",
     "Productos de playa: casi todo cosméticos y protector solar",
     "Luz de buje ROCKBROS (40,5 mil): marca"
+  ],
+  "descartados_tiktok_2026-12-03": [
+    "Escurridor de platos de 2 niveles (12,8 mil): voluminoso",
+    "Cepillo para ollas con dispensador (49,9 mil): ya está en tendencias",
+    "Pelador de fruta eléctrico (151,5 mil): se enchufa/eléctrico",
+    "Selladora al vacío (10,2 mil): ya descartada (P-195)",
+    "Dispensador de aceite en spray 2 en 1 (19,7 mil): ya visto (Pulverizador de aceite)",
+    "Calzón para perras en celo (59,1 mil) y chaleco antiansiedad (18 mil): tallas",
+    "Manta refrescante para mascotas (14,6 mil) y quitapelos (24,9 mil): ya vistos",
+    "Botella agua+comida para perros (13,4 mil): ya está en tendencias"
   ]
 }
