@@ -465,6 +465,53 @@
      "nota": "$54.310 (+100) https://www.mercadolibre.cl/intercomunicador-para-motociclismo-manos-libres-ejeas-v6-pro/up/MLCU113932549"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "que": "Prueba de nichos (repuestos y accesorios compatibles), pedido del dueño. Reglas: +100 vendidos, pocos vendedores, ML >= 3x costo puesto en Chile, comprar 5-10 u.",
+   "productos": [
+    {
+     "producto": "Set 5 tapas reutilizables Nespresso Vertuo (iCafilas)",
+     "precio_ml_clp": 29370,
+     "vendidos_ml": "+100",
+     "url_ml": "https://articulo.mercadolibre.cl/MLC-1506462067-nespresso-vertuo-set-de-5-capsulas-reutilizables-con-tapa-_JM",
+     "costo": "AliExpress iCafilas 5pcs $24.300 + envío $3.430 = $33.000 con IVA",
+     "url": "https://es.aliexpress.com/item/1005003653024932.html",
+     "veredicto": "no"
+    },
+    {
+     "producto": "Rueda sólida 8,5\" scooter Xiaomi M365",
+     "precio_ml_clp": 21972,
+     "vendidos_ml": "+100",
+     "costo": "AliExpress $18.700 (593 vendidos) = $22.253 con IVA",
+     "url": "https://es.aliexpress.com/item/1005005036666842.html",
+     "veredicto": "no"
+    },
+    {
+     "producto": "Cargador scooter 42V 2A",
+     "precio_ml_clp": 7178,
+     "vendidos_ml": "+100",
+     "url_ml": "https://www.mercadolibre.cl/cargador-para-patineta-electrica-hoverboard-scooter-42v-2a-negro/p/MLC74317999",
+     "costo": "AliExpress precio normal $19.078 ($4.855 es solo nuevos compradores, máx. 1 u); además necesita SEC",
+     "url": "https://es.aliexpress.com/item/1005007399244710.html",
+     "veredicto": "no"
+    },
+    {
+     "producto": "Filtro HEPA aspiradora Thomas 1216/1516 (Chile)",
+     "precio_ml_clp": 13207,
+     "vendidos_ml": "+100",
+     "costo": "AliExpress solo tiene filtros de Thomas alemana (otro modelo)",
+     "veredicto": "no (sin mismo modelo)"
+    },
+    {
+     "producto": "Cepillos laterales robot aspiradora / tapón cebador termo",
+     "precio_ml_clp": 5990,
+     "vendidos_ml": "+100 a +500",
+     "costo": "no se cotizó: precio ML bajo (techo < $2.300)",
+     "veredicto": "no"
+    }
+   ],
+   "conclusion": "0 de 5 nichos pasan. También en repuestos y accesorios con demanda probada, los vendedores de ML venden cerca del precio normal de AliExpress; los precios bajos de AliExpress son ofertas de nuevo comprador."
   }
  ]
 }
