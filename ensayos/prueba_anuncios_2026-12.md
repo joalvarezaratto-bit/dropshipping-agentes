@@ -1,6 +1,6 @@
 # Prueba chica: anuncios + Dropi contra entrega (plan, 2026-12-03)
 
-**Estado:** propuesta. No se gasta nada hasta que el dueño elija el presupuesto y diga "partimos".
+**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). Producto elegido por los agentes. No se gasta nada hasta que el dueño diga "partimos".
 
 ## Qué queremos saber (una sola cosa)
 **Cuánto cuesta en anuncios conseguir cada pedido** (CPA). Todo lo demás depende de eso.
@@ -14,13 +14,16 @@ Además se miden: % de pedidos confirmados, % entregados (rechazos) y el flete r
 
 Cuenta hecha con `herramientas/formula_anuncios.py` (con factura del proveedor; flete $5.000, rechazo 20% y recaudo 3% siguen estimados hasta tener datos).
 
-## Productos (2, ambos baratos en Dropi y con precio de competencia real)
-| | Producto Dropi | Costo Dropi | Precio de prueba | Competencia que ya lo vende con anuncios |
-|---|---|---|---|---|
-| A | Masajeador facial con microcorriente (IMPORTADORA RVG) | $4.500 | $24.990 | rayzer.shop: masajeador facial $24.990 |
-| B | Masajeador anticelulitis giratorio (MEIBO.CL) | $6.500 | $27.990 | tiendavalkyria.com: masajeador corporal $27.990 |
+## Producto elegido (decisión de los agentes, 2026-12-03)
+**Pizarra mágica LED acrílica 20x30 cm + 7 plumones** — Importadora JV, Dropi ID 199698, SKU IRM-14026.
+- Costo Dropi $5.000 · stock 200 · bodega Santiago · garantía del proveedor 10 días (incompleto, mal funcionamiento, roto, diferente).
+- Se conecta por USB (no trae batería): decirlo claro en el anuncio para evitar rechazos.
+- Precio de prueba $24.990 (tiendavalkyria.com la vende a $24.990 con anuncios y pago al recibir).
+- Reseñas del tipo de producto en AliExpress: 4,7 en 257 opiniones, sin quejas repetidas (https://es.aliexpress.com/item/1005012582383877.html).
+- Cuenta (con factura): gana $4.799 (19%) si cada pedido cuesta $3.000 en anuncios; $3.549 (14%) con $4.000; $1.049 con $6.000. Llega al 20% con ~$2.900 por pedido.
 
-Riesgos: son eléctricos (posible certificación SEC: preguntar al proveedor) y **no se puede prometer nada médico** ("quema grasa", "quita arrugas"); se habla de sensación y uso ("masaje relajante", "rutina de cuidado").
+Por qué JV y no los otros: Tendenza ($3.800) describe una "pantalla LCD" (texto copiado de otro producto, riesgo de "producto diferente"); Solo Cachureos ($5.990) cuesta más y dice menos; María ($4.000) tiene 5 de stock.
+Descartados en la revisión: masajeador facial (queja n.º 1 "no funcional"), anticelulitis (3,4 estrellas y promesa médica), luces con sensor y cámara ampolleta quedan de reserva.
 
 ## Cómo se vende (lo más simple para una prueba)
 1. Anuncio en Instagram/Facebook con un video corto del producto en uso.
