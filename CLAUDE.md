@@ -85,3 +85,6 @@ Ocho agentes `ml-*` se especializan en vender el producto elegido en MercadoLibr
 
 ## Consejo de mentores
 En `mentores/` hay una base de conocimiento por cada tutor estudiado (Fogarty, St-Germain, Mr. Click, Ben Heath, etc.) y en `.claude/agents/mentor-*.md` un bot que razona con sus criterios públicos. Opinan sobre los productos antes del Juez y el dueño puede hablar con ellos con `/mentor <nombre>` o reunirlos con `/mentor consejo P-NNN`. **Los mentores opinan, no deciden**, y no son las personas reales.
+
+## Carril anuncios con Dropi (desde el 2026-12-03, decisión del dueño)
+Después de probar Dropi, AliExpress, fábricas, nichos y packs para MercadoLibre (casi nada pasa: el mismo modelo ya se vende en ML a costo), el dueño eligió probar **anuncios en TikTok/Instagram con Dropi enviando y cobrando contra entrega**. La cuenta es `herramientas/formula_anuncios.py PRECIO COSTO` (supuestos estimados: flete $5.000, 20% de rechazos, anuncio $6.000 por pedido). Con esos costos fijos (~$15.000 por pedido entregado) solo sirven productos que se vendan a **$34.990 o más** y cuesten **un cuarto del precio o menos**, con efecto "wow" en video. Los supuestos se reemplazan por datos reales al hacer la primera prueba.
