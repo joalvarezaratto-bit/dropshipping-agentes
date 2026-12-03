@@ -5,25 +5,47 @@
   "dropi": {
    "fecha": "2026-12-03",
    "palabras": [
-    "pulidora inalambrica auto",
-    "hidrolavadora portatil",
-    "pistola calor",
-    "pistola silicona electrica",
-    "mini taladro dremel",
-    "aspiradora inalambrica mano",
-    "maquina cortapelo barbero",
-    "plancha vapor ropa portatil",
-    "mini freidora aire",
-    "cinta led tira"
+    "medidor consumo electrico enchufe",
+    "enchufe inteligente wifi",
+    "temporizador enchufe digital",
+    "bascula colgante digital",
+    "tester cable red rj45",
+    "pistola engrasadora",
+    "cargador pilas recargables aa aaa",
+    "detector cables pared",
+    "cortador tubos pvc",
+    "set llaves allen hexagonales"
    ]
   },
   "aliexpress": {
-   "fecha": null,
-   "buscar": []
+   "fecha": "2026-12-03",
+   "buscar": [
+    {
+     "nombre": "Arrancador de baterías portátil 12V sin marca",
+     "precio_ml_clp": 30290,
+     "techo_con_factura_clp": 10440
+    },
+    {
+     "nombre": "Sierra caladora adaptador para taladro",
+     "precio_ml_clp": 9490,
+     "techo_con_factura_clp": 2144
+    }
+   ]
   },
   "mayoristas": {
-   "fecha": null,
-   "buscar": []
+   "fecha": "2026-12-03",
+   "buscar": [
+    {
+     "nombre": "Arrancador de baterías portátil 12V sin marca",
+     "precio_ml_clp": 30290,
+     "techo_con_factura_clp": 10440
+    },
+    {
+     "nombre": "Sierra caladora adaptador para taladro",
+     "precio_ml_clp": 9490,
+     "techo_con_factura_clp": 2144
+    }
+   ]
   }
  },
  "informes": {
@@ -45,6 +67,20 @@
     "elegidos": [],
     "descartados": [],
     "resumen": "Sesión de Dropi cerrada: sin lecturas nuevas. Calculador: zapatero, micrófono karaoke, pinza amperimétrica y silla quedan 'casi' (la pinza pasa con factura a $6.500 vs techo $6.752 pero falta link ML y ventas del modelo idéntico)."
+   },
+   {
+    "fecha": "2026-12-03",
+    "elegidos": [],
+    "descartados": [
+     "aspiradora auto",
+     "mini plancha vapor",
+     "medidor pH",
+     "malla sombra",
+     "piscina",
+     "estación meteorológica",
+     "soporte moto"
+    ],
+    "resumen": "Con la sesión abierta: ninguna pasa; 2 casi (arrancador de baterías, techo $10.440; sierra caladora para taladro, techo $2.144) van a AliExpress y mayoristas. Radar pide 10 palabras técnicas nuevas."
    }
   ],
   "aliexpress": [

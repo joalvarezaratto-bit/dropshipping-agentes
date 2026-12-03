@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T23:30:00Z",
+ "actualizado": "2026-12-03T23:50:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -19076,15 +19076,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella kit A3+rotatorio $16.000 (snippet búsqueda 2026-12-03, sin ficha) → estimado",
    "url": "https://www.falabella.com/falabella-cl/brand/RD",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Solo adultos, sin lenguaje de arma, advertencia de uso"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Solo adultos, sin lenguaje de arma, advertencia de uso"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin marcas Olfa/Fiskars; revisar patentes"
+    }
+   }
   },
   {
    "id": "P-211",
@@ -19098,15 +19113,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella kit 66 accesorios $25.990 (snippet 2026-12-03, sin ficha) → estimado",
    "url": "https://www.mercadolibre.cl/shorts/clips/urSmw4/kit-accesorios-guitarra-acustica",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Rotulado, garantía, aviso de pila"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotulado, garantía, aviso de pila"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-212",
@@ -19120,15 +19150,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella carrete MA6000 $27.800 (snippet 2026-12-03) → estimado; competencia de marcas alta",
    "url": "https://www.falabella.com/falabella-cl/shop/carretes-de-pesca",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-213",
@@ -19142,15 +19187,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella $14.590, Lider $42.990 (snippets 2026-12-03) → estimado; demanda parcial",
    "url": "https://www.easy.cl/lona-carpa-toldo-impermeable-uv-camping-3x3-tarp-outdoor-mkg9yzk04t/p",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-214",
@@ -19164,15 +19224,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella $18.990, Sodimac desde $11.990 (snippets 2026-12-03) → estimado; guerra de precios probable",
    "url": "https://www.sodimac.cl/sodimac-cl/articulo/149836625/Set-10-Juguetes-Para-Mascotas,-Pelota-De-Cuerda,-Disco-Y-Mas/149836626",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Descartado por Legal: Material sin detallar, posible origen animal (SAG)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "no_pasa",
+     "condicion": "Material sin detallar, posible origen animal (SAG)"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "condicion": "Sin formas de marca ni licencias"
+    }
+   }
   },
   {
    "id": "P-215",
@@ -19186,15 +19261,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-216",
@@ -19208,15 +19298,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Rotulado textil; si es infantil, normativa de juguetes"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotulado textil; si es infantil, normativa de juguetes"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-217",
@@ -19230,15 +19335,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-218",
@@ -19252,15 +19372,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-219",
@@ -19274,15 +19409,30 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Pasa Legal: Genérico, sin marcas"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": ""
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "condicion": "Genérico, sin marcas"
+    }
+   }
   },
   {
    "id": "P-220",
@@ -19296,13 +19446,56 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno; no nombrar TRX",
    "url": "",
-   "estado": "cola",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Cazador (nichos_pasion), dato estimado"
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "legal",
+     "nota": "Descartado por Legal: Patentes y marca TRX vigentes (juicios ganados); se trata como patente vigente"
+    }
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Producto de seguridad: exigir certificado de carga; sin promesas de salud"
+    },
+    "marcas": {
+     "veredicto": "no_pasa",
+     "condicion": "Patentes y marca TRX vigentes (juicios ganados); se trata como patente vigente"
+    }
+   }
+  },
+  {
+   "id": "P-221",
+   "nombre": "Luz trasera LED para bicicleta con direccionales y control remoto (recargable USB)",
+   "descripcion": "Luz trasera con flechas de giro y freno, control en el manubrio, carga USB.",
+   "problema": "Que los autos vean cuándo la bici dobla o frena.",
+   "nicho": "ciclismo urbano",
+   "publico": "Ciclistas urbanos",
+   "precio_estimado_clp": 11990,
+   "carril": "mercadolibre",
+   "fuente": "equipo_tiktok",
+   "evidencia": "ML: modelo parecido $11.990 con +100 vendidos (tendencias_chrome 2026-12-03, real). Ola 'subiendo' ~10 semanas (estimado). Tiene batería USB: revisar SEC.",
+   "tiktok": {
+    "etapa": "subiendo",
+    "ventana_semanas": 10,
+    "puntaje_video": 7,
+    "fuente": "datos/tendencias_chrome.json"
+   },
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Equipo TikTok: único que sigue (ola subiendo)"
     }
    ]
   }

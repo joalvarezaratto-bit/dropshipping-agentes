@@ -1,6 +1,96 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-03T23:03:07Z",
+   "fin": "2026-12-03T23:50:00Z",
+   "acciones": [
+    "Cazador nichos_pasion: 11 a cola",
+    "Legal: 9 filtrado, 2 descartados",
+    "TikTok: 1 candidato (luz bici) a cola",
+    "Pedidos nuevos a Dropi, AliExpress y mayoristas"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "dropi-radar",
+    "dropi-calculador",
+    "tiktok-radar-global",
+    "tiktok-analista-de-ola",
+    "tiktok-analista-de-creativos",
+    "filtro-regulatorio",
+    "filtro-de-marcas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "nichos_pasion"
+     ],
+     "resultado": "ok",
+     "nota": "11 candidatos, todos estimados"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras técnicas nuevas"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "0 pasan, 2 casi"
+    },
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "débil: 2 productos sin cifras"
+    },
+    {
+     "agente": "tiktok-analista-de-ola",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "2 siguen"
+    },
+    {
+     "agente": "tiktok-analista-de-creativos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "8 analizados"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-210..P-220"
+     ],
+     "resultado": "ok",
+     "nota": "P-214 no pasa"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-210..P-220"
+     ],
+     "resultado": "ok",
+     "nota": "P-220 no pasa (TRX)"
+    }
+   ],
+   "fallas": [
+    "No corrieron: analistas, proveedores, finanzas, Juez, jefes y exploradores AliExpress/mayoristas (sin trabajo en finanzas/juez; tiempo)",
+    "Radar TikTok: sitios de rankings bloqueados desde la nube"
+   ],
+   "busquedas_aprox": 45,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 14,
+    "descartado": 131,
+    "espera_costo": 35,
+    "filtrado": 12,
+    "cola": 1
+   },
+   "resumen": "Turno de Juez recortado. Entraron 11 productos (2 cayeron en Legal) y 1 de TikTok; Dropi con sesión abierta no tiene ninguno que pase la fórmula."
+  },
+  {
    "inicio": "2026-12-03T15:03:42Z",
    "fin": "2026-12-03T15:06:07Z",
    "acciones": [
