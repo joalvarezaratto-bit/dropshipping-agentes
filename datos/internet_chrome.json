@@ -588,6 +588,53 @@
     }
    ],
    "conclusion": "El masajeador facial se descarta por reseñas. El anticelulitis (B) no tiene aún el mismo modelo verificado. Falta elegir el producto de la prueba con el orden producto → proveedores → reseñas/materiales."
+  },
+  {
+   "fecha": "2026-12-03",
+   "que": "PA-01: candidatos para la prueba de $60.000 (producto → proveedores Dropi → reseñas). Ideas tomadas de lo que ya venden con anuncios tiendas chilenas contra entrega.",
+   "productos": [
+    {
+     "producto": "Pizarra mágica LED para niños",
+     "costo": "Dropi $3.800 (Tendenza, transparente) / $4.000 (Maria) / $4.200 (Oferfly)",
+     "precio_competencia": "tiendavalkyria.com $24.990",
+     "resenas": "AliExpress https://es.aliexpress.com/item/1005012582383877.html 4,7 (257): diseño atractivo 16, calidad satisfactoria 12, funciona correctamente 10; sin etiqueta negativa. Ojo: ese modelo 35x23 recargable cuesta $25.500 normal: revisar tamaño y batería del de Dropi",
+     "cuenta": "a $24.990 con costo $3.800: gana $5.807 (23%) si anuncio $3.000/pedido; $4.557 (18%) si $4.000",
+     "veredicto": "candidato 1"
+    },
+    {
+     "producto": "Luz LED con sensor de movimiento, pack x3",
+     "costo": "Dropi $4.500 (Ventmar)",
+     "precio_competencia": "tiendavalkyria.com pack 3 $24.990",
+     "resenas": "AliExpress https://es.aliexpress.com/item/1005007709713617.html 4,4 (19.641; 1.565 de Chile): funciona bien 911, muy práctico 396, pero 'bastante pequeño' 917 → mostrar tamaño real en el video",
+     "cuenta": "a $24.990: $5.219 (21%) con anuncio $3.000; $3.969 (16%) con $4.000",
+     "veredicto": "candidato 2"
+    },
+    {
+     "producto": "Cámara WiFi tipo ampolleta 360",
+     "costo": "Dropi $7.850 (Diamac)",
+     "precio_competencia": "rayzer.shop Cam360Pro $28.990",
+     "resenas": "AliExpress: notas de 2,5 a 4,5 según fabricante; requiere app y WiFi (reclamos de configuración)",
+     "cuenta": "a $28.990: $5.645 (19,5%) con anuncio $3.000",
+     "veredicto": "candidato 3, más riesgoso"
+    },
+    {
+     "producto": "Masajeador anticelulitis",
+     "veredicto": "descartado: modelo de mano más cercano 3,4 estrellas; promesa 'anticelulitis' es médica"
+    },
+    {
+     "producto": "Lámpara solar proyector mandala 2x1",
+     "veredicto": "descartado: 2 x $4.000 = $8.000 a $26.990 deja 0-14%"
+    },
+    {
+     "producto": "Picador eléctrico",
+     "veredicto": "descartado: Dropi $8.200-9.990 y competencia lo vende a $19.990"
+    },
+    {
+     "producto": "Consola retro",
+     "veredicto": "descartado: Dropi $15.500-17.490 y competencia $27.990"
+    }
+   ],
+   "conclusion": "3 candidatos con reseñas aceptables. Recomendado para la prueba: pizarra mágica LED (revisar antes en Dropi tamaño, si es recargable y stock)."
   }
  ]
 }
