@@ -52,3 +52,6 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-202/ml_1.jpg — MercadoLibre listado kit herramientas bicicleta con bombín (2026-12-02)
 - P-203/ml_1.jpg — MercadoLibre listado nivel láser verde autonivelante (2026-12-02)
 - P-122/ali_2.jpg — AliExpress red para gatos 2x1,5 m: $8.400 solo nuevos compradores, normal $26.988 (2026-12-02)
+- P-115/ali_2.jpg — AliExpress mochila naranja de rescate (solo mochila 38x28x15): $10.800, lista $21.600, envío $14.142 (2026-12-03)
+- P-122/ali_3.jpg — AliExpress red para gatos variante 8x3 m: $26.200 solo nuevos compradores, lista $80.927 (2026-12-03)
+- P-094/ali_2.jpg — AliExpress rompecabezas 3D madera mármol Type B (Teluaby): $18.900 nuevos compradores, lista $47.193 (2026-12-03)

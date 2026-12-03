@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -652,6 +652,51 @@
       "nota": "2 búsquedas web: solo retail (Falabella, Ripley, Paris, Easy ~$22.990 el extensible). En Falabella venden importadoras (Importadora Waos SpA, IMPORTADORA IMPACTO) pero al detalle, sin precio mayorista público.",
       "sirve": null,
       "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar el estante/rack extensible para microondas de 3 niveles (acero negro) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-03",
+      "fuente": "búsqueda web de mayoristas (sin sesión), Comprador 2026-12-03",
+      "empresa": "sin mayorista encontrado",
+      "nombre": "Mochila de emergencia 2 personas",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "url": null,
+      "nota": "Búsqueda 'venta por mayor distribuidor empresas': solo retail (Sodimac/Falabella Perú, Promart) y un kit en MercadoLibre Chile sin datos de vendedor. Ningún mayorista chileno con precio público.",
+      "sirve": null,
+      "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar una mochila de emergencia para 2 personas (sin comida ni agua) sin logo: precio unitario por mayor con IVA, contenido del kit, pedido mínimo, plazo y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-03",
+      "fuente": "búsqueda web de mayoristas (sin sesión), Comprador 2026-12-03",
+      "empresa": "Vitrineon (vendedor genérico en Falabella)",
+      "nombre": "Malla balcón 8x3 m nailon transparente reforzada",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "Alto: misma medida 8x3 m, nylon transparente",
+      "url": "https://www.falabella.com/falabella-cl/product/153074799/malla-vitrineon-cl-balcon-8x3m-nailon-transparente-reforzada/153074800",
+      "nota": "Retail con origen China; Easy vende Wonder Cat 4x3 y 6x3 (una a $15.990). Ningún importador con precio mayorista público.",
+      "sirve": null,
+      "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar la malla de nylon transparente 8x3 m para balcón (con kit de fijación) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo y si despachan por unidad? Gracias."
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-03",
+      "fuente": "búsqueda web de mayoristas (sin sesión), Comprador 2026-12-03",
+      "empresa": "sin mayorista encontrado (Robotime/ROKR solo retail: GBP Colecciones, Nailil Store en Falabella)",
+      "nombre": "Kit 3D de madera con mecanismo",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "Medio",
+      "url": "https://www.falabella.com/falabella-cl/brand/ROBOTIME",
+      "nota": "Sin distribuidor oficial Robotime/ROKR en Chile con precio por volumen en la web.",
+      "sirve": null,
+      "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos podrían cotizar kits 3D de madera con mecanismo (pista de canicas o caja de música) sin logo: precio unitario por mayor con IVA, pedido mínimo, plazo y si despachan por unidad? Gracias."
     }
   ]
 }
