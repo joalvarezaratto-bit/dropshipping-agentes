@@ -91,7 +91,17 @@
     "P-122 malla/red balcón gatos (buscar 'malla gatos', 'red balcon')",
     "P-136 Mini inflador portátil recargable con manómetro (auto, bici,: buscar precio de proveedor y stock en Chile"
   ],
-  "planes_de_prueba": [],
+  "planes_de_prueba": [
+    {
+      "id": "PA-01",
+      "fecha": "2026-12-03",
+      "que": "Prueba chica anuncios + Dropi contra entrega: masajeador facial microcorriente ($4.500 → $24.990) y anticelulitis ($6.500 → $27.990)",
+      "plan": "ensayos/prueba_anuncios_2026-12.md",
+      "decision_del_dueno": "elegir presupuesto: $60.000 / $100.000 (recomendado) / $150.000",
+      "estado": "esperando decisión",
+      "mide": "costo de anuncio por pedido (sirve si ≤ $3.000; se para si > $7.000)"
+    }
+  ],
   "archivados": {
     "nota": "Archivado el 2026-11-30 por pedido del dueño: no son de los 5 candidatos del foco. Se guardan por si un producto vuelve.",
     "mensajes_proveedores": [
