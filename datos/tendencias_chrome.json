@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -49,6 +49,18 @@
     {
       "busqueda": "cosas para la oficina",
       "fecha": "2026-12-02"
+    },
+    {
+      "busqueda": "accesorios celular utiles",
+      "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "productos virales tiktok",
+      "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "me lo compre por tiktok",
+      "fecha": "2026-12-03"
     }
   ],
   "productos": [
@@ -285,6 +297,56 @@
       "prometedor": false,
       "carril_sugerido": "mercadolibre",
       "nota": "Dropi cerrado: sin costo. No es 'prometedor' por regla: no hay costo Dropi y ML tiene muchos vendedores. El carro organizador de 3 pisos (49,7 mil y 12,4 mil me gusta) se omitió: ya está en vistos.json. Las búsquedas 'limpieza hogar trucos' y 'cosas para la oficina' mostraron trucos caseros y recopilaciones, sin un producto concreto."
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Lente microscopio con clip para celular (60x)",
+      "busqueda": "me lo compre por tiktok",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 587200,
+        "links": [
+          "https://www.tiktok.com/@/video/7207454682866863402"
+        ],
+        "resumen": "Unboxing de un 'case-microscopio' (lente de aumento que se pone sobre la cámara del celular) presentado como compra impulsiva de TikTok. Engancha por la curiosidad de ver cosas en grande con el propio celular. Ojo: el video es de marzo de 2023, no es una ola nueva."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/lente-microscopio-celular",
+        "precio_mediana_con_ventas_clp": 4990,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 3,
+        "lectura": "126 resultados. Demanda probada pero barata: 'Lupa Microscopio 60x Clip' a $4.990 (+1000 vendidos) y a $4.370 (+100); el 'Microscopio universal 60x con luz LED' a $12.990 (+50). La mitad del top 10 es internacional (hasta $66.345 un Apexel 200x). Precio muy bajo para dejar margen tras comisión y envío. Costo Dropi no leído (sesión cerrada)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi cerrado: sin costo. Ticket de ~$5.000 en ML: difícil que pase la fórmula aunque Dropi fuera barato."
+    },
+    {
+      "fecha": "2026-12-03",
+      "nombre": "Excavadora a control remoto de juguete (escala 1:20–1:24, recargable)",
+      "busqueda": "me lo compre por tiktok",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 357500,
+        "links": [
+          "https://www.tiktok.com/@/video/7613564986337529108"
+        ],
+        "resumen": "'La mejor compra que he hecho en TikTok Shop' con #excavadora #excavadoracontrolremoto #juguete: excavadora RC que mueve la pala. Engancha como regalo para niños (y adultos) en Navidad."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "https://listado.mercadolibre.cl/excavadora-control-remoto",
+        "precio_mediana_con_ventas_clp": 25990,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 7,
+        "lectura": "718 resultados. Demanda probada: retroexcavadora RC 1:18 a $13.290 (+500 vendidos), excavadora 1:20 de 11 canales a $33.457 (+500), otra de 11 canales a $25.990 (+100) y una Hoso de 14 canales a $45.500 (+100). Rango $10.124–$45.500; 7 de 10 llegan mañana y hay 3 oficiales/MercadoLíder: competencia fuerte con stock en Chile. Costo Dropi no leído (sesión cerrada)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "ambos",
+      "nota": "Dropi cerrado: sin costo. Es recargable (USB): no se enchufa a la pared, pero tiene batería; revisar tamaño de caja (1:24 cabe en caja de zapatos, 1:18–1:20 probablemente no) y temporada (regalo navideño)."
     }
   ],
   "descartados_tiktok_2026-12-01": [
