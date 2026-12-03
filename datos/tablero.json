@@ -18831,13 +18831,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 15890,
+   "precio_estimado_clp": 5810,
    "carril": "ambos",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Easy $15.890 (2026-12-03). Borde bajo del rango; sin ficha ML.",
    "url": "https://www.easy.cl/pistola-de-aire-a-presion-destapa-canerias-e-inodoros-puntostore-mkc48iwev3/p",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18849,6 +18849,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: pasa. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "descartado",
+     "nota": "Revisión Dropi + ML mismo modelo: Dropi: Sopapo presión aire $5.800 (WOWI, stock 72) / $5.980 (Tendenza, stock 450). ML mismo modelo $5.810 (+1000) https://www.mercadolibre.cl/sopapo-con-presion-destapador-de-wc-lavaplatos-importado/p/MLC2042942463 . Pierde plata."
     }
    ],
    "legal": {
@@ -18866,13 +18871,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 29990,
+   "precio_estimado_clp": 11790,
    "carril": "mercadolibre",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Easy $29.990 (2026-12-03); modelos simples $14.990 en Lider: riesgo guerra de precios.",
    "url": "https://www.easy.cl/detector-metal-madera-vigas-cableado-3-en-1-detector-pared-mk4kibu5hq/p",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18884,6 +18889,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "espera_costo",
+     "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi. ML detector 3 en 1 $11.790 (+10mil) https://www.mercadolibre.cl/detector-de-metales-y-vigas-3-en-1-para-cableado-en-paredes/p/MLC51762688 . Techo con factura $3.522: chance muy baja; solo si AliExpress/fábrica lo deja bajo eso."
     }
    ],
    "legal": {
@@ -18901,13 +18911,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 19990,
+   "precio_estimado_clp": 11828,
    "carril": "mercadolibre",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Ancla Sodimac $16.990 en listado (estimado).",
    "url": "https://www.sodimac.cl/sodimac-cl/b/higrometro",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18919,6 +18929,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "descartado",
+     "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi. ML sin demanda probada: higrómetro de madera $11.828 con solo +50 https://www.mercadolibre.cl/medidor-digital-humedad-higrometro-madera-carton-papel/p/MLC2056830201 ."
     }
    ],
    "legal": {
@@ -18936,13 +18951,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 29990,
+   "precio_estimado_clp": 17499,
    "carril": "mercadolibre",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Easy MK-H40 $30.990 (2026-12-03). Recargable: revisar SEC.",
    "url": "https://www.easy.cl/medidor-de-distancia-laser-40-mts-mk-h40-distanciometro-mk4lixj7n5/p",
    "dato_precio": "real",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18954,6 +18969,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "espera_costo",
+     "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi (el \"Metro láser 4 en 1\" $4.400 es huincha con nivel, otro producto). ML 40 m $17.499 (+100) https://www.mercadolibre.cl/medidor-de-distancia-laser-digital-40-metros/p/MLC2042199969 , $18.990 (+1000). Techo con factura $6.938."
     }
    ],
    "legal": {
@@ -18971,13 +18991,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 19990,
+   "precio_estimado_clp": 7590,
    "carril": "mercadolibre",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Sin precio chileno; estimado.",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18989,6 +19009,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "descartado",
+     "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi (solo termómetros clínicos de frente). ML genérico 380 °C $7.590 (+1000) https://www.mercadolibre.cl/termometro-infrarrojo-generica-digital-laser-380c/p/MLC2042941976 y $4.460 (+100). Techo $809: imposible."
     }
    ],
    "legal": {
@@ -19006,13 +19031,13 @@
    "problema": "",
    "nicho": "herramientas/hogar",
    "publico": "",
-   "precio_estimado_clp": 19990,
+   "precio_estimado_clp": 1700,
    "carril": "mercadolibre",
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Unidad suelta ML $12.990: alto riesgo de guerra de precios.",
    "url": "https://www.mercadolibre.cl/shorts/clips/srSDli/alarma-casa-puerta-ventana-con-control-remoto-130db-sensor",
    "dato_precio": "estimado",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19024,6 +19049,11 @@
      "fecha": "2026-12-03",
      "etapa": "filtrado",
      "nota": "Legal regulatorio: en_riesgo. Marcas no corrió (genéricos sin marca)."
+    },
+    {
+     "fecha": "2026-12-03",
+     "etapa": "descartado",
+     "nota": "Revisión Dropi + ML mismo modelo: Dropi: alarma magnética $1.300 (RVG, stock 528). ML mismo tipo $1.700 (+1000) https://www.mercadolibre.cl/alarma-seguridad-hogar-para-puerta-ventana-domiciliaria-color-blanco/p/MLC37696169 y $2.552 (+1000). Precio demasiado bajo para la fórmula."
     }
    ],
    "legal": {

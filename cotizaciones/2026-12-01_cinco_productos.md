@@ -1,5 +1,7 @@
 # Pedidos de cotización: 5 productos "casi" (2026-12-01)
 
+> **ACTUALIZACIÓN 2026-12-03 — enviar solo el n.º 5 (EJEAS).** Al comparar con el mismo modelo en ML, los precios de los n.º 1 a 4 eran de versiones de marca: el termómetro genérico se vende a $7.590, la linterna parecida a $17.727, la luz de bici genérica a ~$7.000 y la tarjeta V8 genérica a $6.680–12.367. Con esos precios no dan margen.
+
 **Para qué:** saber el precio real por 100 unidades y el flete a Chile. Con eso sabremos si pasan la fórmula. Escribir **no compromete a comprar nada**.
 
 **Cómo enviarlos (lo hace el dueño, los agentes no pueden escribir a vendedores):**

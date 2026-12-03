@@ -1,439 +1,470 @@
 {
-  "para_que": "Búsqueda de costo en toda la web (Alibaba, Made-in-China, AliExpress, Temu, mayoristas chilenos) de productos que ya venden en ML. Pedido del dueño 2026-12-01: 'busca en todas las plataformas'.",
-  "regla_costo": "AliExpress/Temu: (precio+envío)×1,19. Alibaba/Made-in-China: (FOB tramo 100 u + flete aéreo estimado US$8/kg o marítimo US$150/m³+US$300)×1,19×dólar; arancel 0% TLC Chile-China. Mayorista chileno: precio publicado con IVA.",
-  "rondas": [
+ "para_que": "Búsqueda de costo en toda la web (Alibaba, Made-in-China, AliExpress, Temu, mayoristas chilenos) de productos que ya venden en ML. Pedido del dueño 2026-12-01: 'busca en todas las plataformas'.",
+ "regla_costo": "AliExpress/Temu: (precio+envío)×1,19. Alibaba/Made-in-China: (FOB tramo 100 u + flete aéreo estimado US$8/kg o marítimo US$150/m³+US$300)×1,19×dólar; arancel 0% TLC Chile-China. Mayorista chileno: precio publicado con IVA.",
+ "rondas": [
+  {
+   "fecha": "2026-12-01",
+   "dolar_observado": 1034.97,
+   "productos": [
     {
-      "fecha": "2026-12-01",
-      "dolar_observado": 1034.97,
-      "productos": [
-        {
-          "producto": "Fuente agua gato 2 L transparente",
-          "precio_ml_clp": 12920,
-          "techo": 4316,
-          "mejor": "AliExpress 1,5 L $5.943 (real, oferta)",
-          "url": "https://es.aliexpress.com/item/1005007857255180.html",
-          "dropi_clp": 6290,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Fuente agua gato acero 2 L",
-          "precio_ml_clp": 24820,
-          "techo": 7899,
-          "mejor": "Made-in-China WF150 ~$23.401 (flete estimado)",
-          "url": "https://love-pet.en.made-in-china.com/product/tpUrvyjuXMWP/China-2L-Stainless-Steel-Automatic-Cat-Drinking-Fountain-Fuente-De-Agua-Para-Perros.html",
-          "dropi_clp": null,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Silla plegable playa con bolso",
-          "precio_ml_clp": 14490,
-          "techo": 5347,
-          "mejor": "Made-in-China marítimo ~$10.511 (estimado)",
-          "url": "https://dashingleisure.en.made-in-china.com/product/qRVpgtxCJEWs/China-Wholesale-Outdoor-Foldable-Portable-Camping-Beach-Chair-with-Carry-Bag.html",
-          "dropi_clp": 6500,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Pinza amperimétrica ST181",
-          "precio_ml_clp": 17100,
-          "techo": 6752,
-          "mejor": "Dropi $6.500 (China ~$10.392 estimado)",
-          "url": "https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html",
-          "dropi_clp": 6500,
-          "veredicto": "no: la de Dropi es DT266 (ficha 97820), que en ML se vende a ~$9.192"
-        },
-        {
-          "producto": "Almohada cervical viscoelástica",
-          "precio_ml_clp": 10990,
-          "techo": 2889,
-          "mejor": "Made-in-China marítimo ~$11.670 (estimado)",
-          "url": "https://mjsleep.en.made-in-china.com/product/GZHawJLvASTd/China-Wave-Shape-Memory-Foam-Pillow-Custom-Bed-Sleeping-Pillow-Ergonomic-Wave-Cervical-Neck-Pillow-for-Neck-Pain-Relief-Side-Sleeper-Pillow.html",
-          "dropi_clp": 5108,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Masajeador térmico rodilla",
-          "precio_ml_clp": 25900,
-          "techo": 8401,
-          "mejor": "AliExpress $8.568 (real, oferta temporal; normal $14.920×1,19)",
-          "url": "https://es.aliexpress.com/item/1005006782716954.html",
-          "dropi_clp": 8500,
-          "veredicto": "casi"
-        },
-        {
-          "producto": "Manta/chal calefacción USB",
-          "precio_ml_clp": 14990,
-          "techo": 5770,
-          "mejor": "Dropi $5.990 (China $16.500–29.000)",
-          "url": "https://es.aliexpress.com/item/1005008087536699.html",
-          "dropi_clp": 5990,
-          "veredicto": "casi"
-        },
-        {
-          "producto": "Micrófono inalámbrico UHF",
-          "precio_ml_clp": 11870,
-          "techo": 3578,
-          "mejor": "Dropi $4.200 (AliExpress $14.280)",
-          "url": "https://es.aliexpress.com/item/1005007173138616.html",
-          "dropi_clp": 4200,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Waflera/sandwichera 3 en 1 750 W",
-          "precio_ml_clp": 29990,
-          "techo": 9884,
-          "mejor": "Made-in-China marítimo MOQ 1.000 ~$16.147 (estimado)",
-          "url": "https://ubest-nb.en.made-in-china.com/product/jLApUwHrqJWn/China-3-in-1-Detachable-Plates-2-Slice-Household-Electric-Sandwich-Maker-Ub-826b.html",
-          "dropi_clp": 14990,
-          "veredicto": "no"
-        },
-        {
-          "producto": "Lámpara uñas 54 W",
-          "precio_ml_clp": 10500,
-          "techo": 2616,
-          "mejor": "AliExpress $4.438 (real, oferta)",
-          "url": "https://es.aliexpress.com/item/1005012817907199.html",
-          "dropi_clp": 9990,
-          "veredicto": "no"
-        }
-      ],
-      "conclusion": "En productos de $10.000–30.000, importar de China no sale más barato que Dropi: el flete y el IVA se comen la diferencia, y los precios de ML ya están al costo de los grandes importadores. Lo único que pasa es la pinza amperimétrica (liviana y técnica) desde Dropi. Buscar productos livianos, técnicos o de nicho, donde ML paga más por gramo.",
-      "no_revisado": "Alibaba.com (captcha), Temu (pide sesión), DHgate (permiso de Chrome), Shein. Ningún mayorista chileno publica precio de estos productos."
+     "producto": "Fuente agua gato 2 L transparente",
+     "precio_ml_clp": 12920,
+     "techo": 4316,
+     "mejor": "AliExpress 1,5 L $5.943 (real, oferta)",
+     "url": "https://es.aliexpress.com/item/1005007857255180.html",
+     "dropi_clp": 6290,
+     "veredicto": "no"
     },
     {
-      "fecha": "2026-12-01",
-      "busco": "Nichos livianos y técnicos (medición, celular/audio, auto/taller, bici/pesca)",
-      "dolar_observado": 1034.97,
-      "productos": [
-        {
-          "nicho": "medicion",
-          "producto": "Termómetro infrarrojo industrial (genérico vs Mestek IR03B)",
-          "precio_ml_clp": 29432,
-          "vendidos_ml": "+500",
-          "techo": 10041,
-          "mejor_costo_clp": 12316,
-          "fuente": "Made-in-China xalonn US$8 FOB (estimado)",
-          "url": "https://xalonn.en.made-in-china.com/product/xOiaTAFohlGw/China-Non-Contact-Digital-Laser-Infrared-Thermometer-and-Temperature-Gun.html",
-          "veredicto": "casi"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Medidor láser 100 m",
-          "precio_ml_clp": 29990,
-          "vendidos_ml": "+1000",
-          "techo": 10300,
-          "mejor_costo_clp": 16713,
-          "fuente": "Made-in-China (estimado)",
-          "url": "https://tianjinxiongshi.en.made-in-china.com/product/qAoRxPgTIapO/China-50m-70m-100m-Laser-Distance-Meter.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Multímetro UNI-T UT33C+",
-          "precio_ml_clp": 21990,
-          "vendidos_ml": "+5 mil",
-          "techo": 6584,
-          "mejor_costo_clp": 31297,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005013409733982.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Pinza UNI-T UT202A+",
-          "precio_ml_clp": 36037,
-          "vendidos_ml": "+1000",
-          "techo": 13109,
-          "mejor_costo_clp": 38105,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/4000150035894.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Pinza ANENG PN106",
-          "precio_ml_clp": 37636,
-          "vendidos_ml": "+100",
-          "techo": 13852,
-          "mejor_costo_clp": 36652,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005008562667718.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Detector voltaje UNI-T UT12D",
-          "precio_ml_clp": 14453,
-          "vendidos_ml": "+500",
-          "techo": 5393,
-          "mejor_costo_clp": 12019,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/33036736656.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "medicion",
-          "producto": "Soldadora por puntos 18650",
-          "precio_ml_clp": 36990,
-          "vendidos_ml": "+100",
-          "techo": 13552,
-          "mejor_costo_clp": 25347,
-          "fuente": "AliExpress (oferta)",
-          "url": "https://es.aliexpress.com/item/1005010538188353.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Boya BY-V10",
-          "precio_ml_clp": 35928,
-          "vendidos_ml": "+1000",
-          "techo": 13059,
-          "mejor_costo_clp": 29631,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005005042094333.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Boya BY-V1",
-          "precio_ml_clp": 33399,
-          "vendidos_ml": "+1000",
-          "techo": 11884,
-          "mejor_costo_clp": 29631,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005005042094333.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Boya BY-M1",
-          "precio_ml_clp": 14900,
-          "vendidos_ml": "+100",
-          "techo": 5707,
-          "mejor_costo_clp": 24293,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005003568374586.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Ugreen CM403 receptor/transmisor BT",
-          "precio_ml_clp": 24742,
-          "vendidos_ml": "+1000",
-          "techo": 7863,
-          "mejor_costo_clp": 31892,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005013126868926.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Ugreen hub USB-C 5 en 1",
-          "precio_ml_clp": 16990,
-          "vendidos_ml": "+1000",
-          "techo": 6701,
-          "mejor_costo_clp": 29869,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005013195482764.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Tarjeta de sonido V8",
-          "precio_ml_clp": 16577,
-          "vendidos_ml": "+1000",
-          "techo": 6510,
-          "mejor_costo_clp": 8868,
-          "fuente": "Made-in-China esaker US$4 FOB (estimado)",
-          "url": "https://esaker.en.made-in-china.com/product/kaxpCiDKHPhc/China-V8-USB-Live-Recording-Studio-Sound-Multi-Function-Computer-Android-Mixer-Shaking-Broadcasting-Audio-Interface-Sound-Card.html",
-          "veredicto": "casi"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Microscopio USB 1600X",
-          "precio_ml_clp": 24431,
-          "vendidos_ml": "+100",
-          "techo": 7718,
-          "mejor_costo_clp": 22390,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/32968704164.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "celular",
-          "producto": "Endoscopio 8 mm 3 en 1",
-          "precio_ml_clp": 23990,
-          "vendidos_ml": "+100",
-          "techo": 7513,
-          "mejor_costo_clp": 13090,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005006562492451.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Intercomunicador moto EJEAS V6 PRO",
-          "precio_ml_clp": 49990,
-          "vendidos_ml": "+500",
-          "techo": 19590,
-          "mejor_costo_clp": 19040,
-          "fuente": "AliExpress (oferta temporal)",
-          "url": "https://es.aliexpress.com/item/1005006737907603.html",
-          "veredicto": "casi"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Escáner OBD2 KONNWEI KW808",
-          "precio_ml_clp": 26949,
-          "vendidos_ml": "+1000",
-          "techo": 8888,
-          "mejor_costo_clp": 47957,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005010385427760.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Probador batería AUTOOL BT360",
-          "precio_ml_clp": 23451,
-          "vendidos_ml": "+500",
-          "techo": 7263,
-          "mejor_costo_clp": 30009,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/32775787737.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Torquímetro digital adaptador",
-          "precio_ml_clp": 30910,
-          "vendidos_ml": "+500",
-          "techo": 10728,
-          "mejor_costo_clp": 26479,
-          "fuente": "Made-in-China (estimado)",
-          "url": "https://torquewrench-factory.en.made-in-china.com/product/DZvACNnuEYei/China-Digital-Torque-Wrench-Adapter-1-2-1-4-3-8-Adapters-Hand-Tool-for-Automotive.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Adaptador remachadora taladro",
-          "precio_ml_clp": 18990,
-          "vendidos_ml": "+100",
-          "techo": 7596,
-          "mejor_costo_clp": 10793,
-          "fuente": "AliExpress (oferta)",
-          "url": "https://es.aliexpress.com/item/1005012910616022.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Manómetro digital neumáticos",
-          "precio_ml_clp": 20271,
-          "vendidos_ml": "+100",
-          "techo": 5786,
-          "mejor_costo_clp": 11781,
-          "fuente": "AliExpress",
-          "url": "https://es.aliexpress.com/item/1005010402006348.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "auto",
-          "producto": "Escáner OBD2 AT100",
-          "precio_ml_clp": 16997,
-          "vendidos_ml": "+500",
-          "techo": null,
-          "mejor_costo_clp": null,
-          "fuente": null,
-          "url": null,
-          "veredicto": "no"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Linterna táctica XHP90 recargable",
-          "precio_ml_clp": 28701,
-          "vendidos_ml": "+500",
-          "techo": 9702,
-          "mejor_costo_clp": 12525,
-          "fuente": "Made-in-China sztuliang US$6,97 FOB (estimado)",
-          "url": "https://sztuliang.en.made-in-china.com/product/LUNpsDOPfbWu/China-Helius-Xhp90-Camouflage-USB-Zoomable-Power-Display-Rechargeable-LED-Flashlight.html",
-          "veredicto": "casi"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Luz delantera bici 600 lm (genérico vs Rockbros RHL600)",
-          "precio_ml_clp": 29742,
-          "vendidos_ml": "+100",
-          "techo": 10185,
-          "mejor_costo_clp": 12685,
-          "fuente": "Made-in-China (estimado)",
-          "url": "https://youlaixin.en.made-in-china.com/product/WfXUQOwxHoRu/China-Rechargeable-2400mAh-Adjustable-Front-Bike-Light-for-Safety.html",
-          "veredicto": "casi"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Velocímetro Rockbros BC18",
-          "precio_ml_clp": 23589,
-          "vendidos_ml": "+500",
-          "techo": 7327,
-          "mejor_costo_clp": 16257,
-          "fuente": "Made-in-China (estimado)",
-          "url": "https://nbeasyget02.en.made-in-china.com/product/TOsGlNHjLYfZ/China-Multifunctional-Speedometer-Wireless-Bike-Computer-Water-Resistant-Bicycle-Odometer-Wyz23838.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Luz trasera freno Rockbros",
-          "precio_ml_clp": 14054,
-          "vendidos_ml": "+100",
-          "techo": 5112,
-          "mejor_costo_clp": 10641,
-          "fuente": "Made-in-China (estimado)",
-          "url": "https://goodseller-bike.en.made-in-china.com/product/gQbYlpEDqIRd/China-Hot-Sale-Smart-Brake-Light-Mountain-Bike-Sensor-Light.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Carrete Yumoshi LC2000",
-          "precio_ml_clp": 14980,
-          "vendidos_ml": "+100",
-          "techo": 5763,
-          "mejor_costo_clp": 7476,
-          "fuente": "Made-in-China (estimado, dudoso)",
-          "url": "https://bluewhaletackles.en.made-in-china.com/product/jtkpYfLrjRUQ/China-Lightweight-1000-7000-Models-All-Metal-Gear-Spinning-Reel-with-8kg-Drag-CNC-Aluminum-Spool-Handle-for-Salt-Freshwater-Bass-Trout-Fishing.html",
-          "veredicto": "no"
-        },
-        {
-          "nicho": "bici",
-          "producto": "Mini compresor recargable 50W",
-          "precio_ml_clp": 13910,
-          "vendidos_ml": "+100",
-          "techo": 5011,
-          "mejor_costo_clp": 17107,
-          "fuente": "Made-in-China (estimado)",
-          "url": null,
-          "veredicto": "no"
-        }
-      ],
-      "conclusion": "28 productos, 0 pasan, 5 casi (termómetro IR, tarjeta V8, intercomunicador EJEAS, linterna XHP90, luz bici 600 lm). Las marcas chinas (UNI-T, Boya, Ugreen, Rockbros, Konnwei) se venden en ML al precio de AliExpress o menos: vendedores internacionales venden directo. Los genéricos de fábrica quedan $2.000–3.000 sobre el techo por el flete aéreo estimado; con cotización real o flete marítimo podrían pasar.",
-      "siguiente": "Pedir cotización real (precio por 100 u y flete) para los 5 'casi': lo debe enviar el dueño o quedar como borrador; y comparar con precios mayoristas de Meiggs en persona."
+     "producto": "Fuente agua gato acero 2 L",
+     "precio_ml_clp": 24820,
+     "techo": 7899,
+     "mejor": "Made-in-China WF150 ~$23.401 (flete estimado)",
+     "url": "https://love-pet.en.made-in-china.com/product/tpUrvyjuXMWP/China-2L-Stainless-Steel-Automatic-Cat-Drinking-Fountain-Fuente-De-Agua-Para-Perros.html",
+     "dropi_clp": null,
+     "veredicto": "no"
     },
     {
-      "fecha": "2026-12-03",
-      "busco": "Costo fuera de Dropi para los casi del equipo grande Dropi (ronda 12:52)",
-      "productos": [
-        {
-          "nicho": "auto",
-          "producto": "Arrancador de baterías portátil 6V/12V (partidor)",
-          "precio_ml_clp": 30290,
-          "vendidos_ml": "+100",
-          "costo_dropi_clp": 12350,
-          "aliexpress": "Los más vendidos con envío gratis a Chile cuestan $67.200–$133.559 (UTRAI, Baseus; modelos de 1200–8000 A, más grandes). No se halló el mismo modelo chico; baterías de litio tienen envío restringido.",
-          "mejor_costo_clp": 12350,
-          "fuente": "Dropi (TROPI MARKET)",
-          "url": "https://es.aliexpress.com/w/wholesale-arrancador-bateria-coche-12v-portatil.html",
-          "veredicto": "casi"
-        }
-      ]
+     "producto": "Silla plegable playa con bolso",
+     "precio_ml_clp": 14490,
+     "techo": 5347,
+     "mejor": "Made-in-China marítimo ~$10.511 (estimado)",
+     "url": "https://dashingleisure.en.made-in-china.com/product/qRVpgtxCJEWs/China-Wholesale-Outdoor-Foldable-Portable-Camping-Beach-Chair-with-Carry-Bag.html",
+     "dropi_clp": 6500,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Pinza amperimétrica ST181",
+     "precio_ml_clp": 17100,
+     "techo": 6752,
+     "mejor": "Dropi $6.500 (China ~$10.392 estimado)",
+     "url": "https://tvcmall.en.made-in-china.com/product/yEPrBczKXpWV/China-Aneng-St181-4000-Counts-Digital-Clamp-Meter-Multimeter.html",
+     "dropi_clp": 6500,
+     "veredicto": "no: la de Dropi es DT266 (ficha 97820), que en ML se vende a ~$9.192"
+    },
+    {
+     "producto": "Almohada cervical viscoelástica",
+     "precio_ml_clp": 10990,
+     "techo": 2889,
+     "mejor": "Made-in-China marítimo ~$11.670 (estimado)",
+     "url": "https://mjsleep.en.made-in-china.com/product/GZHawJLvASTd/China-Wave-Shape-Memory-Foam-Pillow-Custom-Bed-Sleeping-Pillow-Ergonomic-Wave-Cervical-Neck-Pillow-for-Neck-Pain-Relief-Side-Sleeper-Pillow.html",
+     "dropi_clp": 5108,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Masajeador térmico rodilla",
+     "precio_ml_clp": 25900,
+     "techo": 8401,
+     "mejor": "AliExpress $8.568 (real, oferta temporal; normal $14.920×1,19)",
+     "url": "https://es.aliexpress.com/item/1005006782716954.html",
+     "dropi_clp": 8500,
+     "veredicto": "casi"
+    },
+    {
+     "producto": "Manta/chal calefacción USB",
+     "precio_ml_clp": 14990,
+     "techo": 5770,
+     "mejor": "Dropi $5.990 (China $16.500–29.000)",
+     "url": "https://es.aliexpress.com/item/1005008087536699.html",
+     "dropi_clp": 5990,
+     "veredicto": "casi"
+    },
+    {
+     "producto": "Micrófono inalámbrico UHF",
+     "precio_ml_clp": 11870,
+     "techo": 3578,
+     "mejor": "Dropi $4.200 (AliExpress $14.280)",
+     "url": "https://es.aliexpress.com/item/1005007173138616.html",
+     "dropi_clp": 4200,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Waflera/sandwichera 3 en 1 750 W",
+     "precio_ml_clp": 29990,
+     "techo": 9884,
+     "mejor": "Made-in-China marítimo MOQ 1.000 ~$16.147 (estimado)",
+     "url": "https://ubest-nb.en.made-in-china.com/product/jLApUwHrqJWn/China-3-in-1-Detachable-Plates-2-Slice-Household-Electric-Sandwich-Maker-Ub-826b.html",
+     "dropi_clp": 14990,
+     "veredicto": "no"
+    },
+    {
+     "producto": "Lámpara uñas 54 W",
+     "precio_ml_clp": 10500,
+     "techo": 2616,
+     "mejor": "AliExpress $4.438 (real, oferta)",
+     "url": "https://es.aliexpress.com/item/1005012817907199.html",
+     "dropi_clp": 9990,
+     "veredicto": "no"
     }
-  ]
+   ],
+   "conclusion": "En productos de $10.000–30.000, importar de China no sale más barato que Dropi: el flete y el IVA se comen la diferencia, y los precios de ML ya están al costo de los grandes importadores. Lo único que pasa es la pinza amperimétrica (liviana y técnica) desde Dropi. Buscar productos livianos, técnicos o de nicho, donde ML paga más por gramo.",
+   "no_revisado": "Alibaba.com (captcha), Temu (pide sesión), DHgate (permiso de Chrome), Shein. Ningún mayorista chileno publica precio de estos productos."
+  },
+  {
+   "fecha": "2026-12-01",
+   "busco": "Nichos livianos y técnicos (medición, celular/audio, auto/taller, bici/pesca)",
+   "dolar_observado": 1034.97,
+   "productos": [
+    {
+     "nicho": "medicion",
+     "producto": "Termómetro infrarrojo industrial (genérico vs Mestek IR03B)",
+     "precio_ml_clp": 29432,
+     "vendidos_ml": "+500",
+     "techo": 10041,
+     "mejor_costo_clp": 12316,
+     "fuente": "Made-in-China xalonn US$8 FOB (estimado)",
+     "url": "https://xalonn.en.made-in-china.com/product/xOiaTAFohlGw/China-Non-Contact-Digital-Laser-Infrared-Thermometer-and-Temperature-Gun.html",
+     "veredicto": "casi"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Medidor láser 100 m",
+     "precio_ml_clp": 29990,
+     "vendidos_ml": "+1000",
+     "techo": 10300,
+     "mejor_costo_clp": 16713,
+     "fuente": "Made-in-China (estimado)",
+     "url": "https://tianjinxiongshi.en.made-in-china.com/product/qAoRxPgTIapO/China-50m-70m-100m-Laser-Distance-Meter.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Multímetro UNI-T UT33C+",
+     "precio_ml_clp": 21990,
+     "vendidos_ml": "+5 mil",
+     "techo": 6584,
+     "mejor_costo_clp": 31297,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005013409733982.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Pinza UNI-T UT202A+",
+     "precio_ml_clp": 36037,
+     "vendidos_ml": "+1000",
+     "techo": 13109,
+     "mejor_costo_clp": 38105,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/4000150035894.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Pinza ANENG PN106",
+     "precio_ml_clp": 37636,
+     "vendidos_ml": "+100",
+     "techo": 13852,
+     "mejor_costo_clp": 36652,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005008562667718.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Detector voltaje UNI-T UT12D",
+     "precio_ml_clp": 14453,
+     "vendidos_ml": "+500",
+     "techo": 5393,
+     "mejor_costo_clp": 12019,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/33036736656.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "medicion",
+     "producto": "Soldadora por puntos 18650",
+     "precio_ml_clp": 36990,
+     "vendidos_ml": "+100",
+     "techo": 13552,
+     "mejor_costo_clp": 25347,
+     "fuente": "AliExpress (oferta)",
+     "url": "https://es.aliexpress.com/item/1005010538188353.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Boya BY-V10",
+     "precio_ml_clp": 35928,
+     "vendidos_ml": "+1000",
+     "techo": 13059,
+     "mejor_costo_clp": 29631,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005005042094333.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Boya BY-V1",
+     "precio_ml_clp": 33399,
+     "vendidos_ml": "+1000",
+     "techo": 11884,
+     "mejor_costo_clp": 29631,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005005042094333.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Boya BY-M1",
+     "precio_ml_clp": 14900,
+     "vendidos_ml": "+100",
+     "techo": 5707,
+     "mejor_costo_clp": 24293,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005003568374586.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Ugreen CM403 receptor/transmisor BT",
+     "precio_ml_clp": 24742,
+     "vendidos_ml": "+1000",
+     "techo": 7863,
+     "mejor_costo_clp": 31892,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005013126868926.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Ugreen hub USB-C 5 en 1",
+     "precio_ml_clp": 16990,
+     "vendidos_ml": "+1000",
+     "techo": 6701,
+     "mejor_costo_clp": 29869,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005013195482764.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Tarjeta de sonido V8",
+     "precio_ml_clp": 16577,
+     "vendidos_ml": "+1000",
+     "techo": 6510,
+     "mejor_costo_clp": 8868,
+     "fuente": "Made-in-China esaker US$4 FOB (estimado)",
+     "url": "https://esaker.en.made-in-china.com/product/kaxpCiDKHPhc/China-V8-USB-Live-Recording-Studio-Sound-Multi-Function-Computer-Android-Mixer-Shaking-Broadcasting-Audio-Interface-Sound-Card.html",
+     "veredicto": "casi"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Microscopio USB 1600X",
+     "precio_ml_clp": 24431,
+     "vendidos_ml": "+100",
+     "techo": 7718,
+     "mejor_costo_clp": 22390,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/32968704164.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "celular",
+     "producto": "Endoscopio 8 mm 3 en 1",
+     "precio_ml_clp": 23990,
+     "vendidos_ml": "+100",
+     "techo": 7513,
+     "mejor_costo_clp": 13090,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005006562492451.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Intercomunicador moto EJEAS V6 PRO",
+     "precio_ml_clp": 49990,
+     "vendidos_ml": "+500",
+     "techo": 19590,
+     "mejor_costo_clp": 19040,
+     "fuente": "AliExpress (oferta temporal)",
+     "url": "https://es.aliexpress.com/item/1005006737907603.html",
+     "veredicto": "casi"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Escáner OBD2 KONNWEI KW808",
+     "precio_ml_clp": 26949,
+     "vendidos_ml": "+1000",
+     "techo": 8888,
+     "mejor_costo_clp": 47957,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005010385427760.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Probador batería AUTOOL BT360",
+     "precio_ml_clp": 23451,
+     "vendidos_ml": "+500",
+     "techo": 7263,
+     "mejor_costo_clp": 30009,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/32775787737.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Torquímetro digital adaptador",
+     "precio_ml_clp": 30910,
+     "vendidos_ml": "+500",
+     "techo": 10728,
+     "mejor_costo_clp": 26479,
+     "fuente": "Made-in-China (estimado)",
+     "url": "https://torquewrench-factory.en.made-in-china.com/product/DZvACNnuEYei/China-Digital-Torque-Wrench-Adapter-1-2-1-4-3-8-Adapters-Hand-Tool-for-Automotive.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Adaptador remachadora taladro",
+     "precio_ml_clp": 18990,
+     "vendidos_ml": "+100",
+     "techo": 7596,
+     "mejor_costo_clp": 10793,
+     "fuente": "AliExpress (oferta)",
+     "url": "https://es.aliexpress.com/item/1005012910616022.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Manómetro digital neumáticos",
+     "precio_ml_clp": 20271,
+     "vendidos_ml": "+100",
+     "techo": 5786,
+     "mejor_costo_clp": 11781,
+     "fuente": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005010402006348.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "auto",
+     "producto": "Escáner OBD2 AT100",
+     "precio_ml_clp": 16997,
+     "vendidos_ml": "+500",
+     "techo": null,
+     "mejor_costo_clp": null,
+     "fuente": null,
+     "url": null,
+     "veredicto": "no"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Linterna táctica XHP90 recargable",
+     "precio_ml_clp": 28701,
+     "vendidos_ml": "+500",
+     "techo": 9702,
+     "mejor_costo_clp": 12525,
+     "fuente": "Made-in-China sztuliang US$6,97 FOB (estimado)",
+     "url": "https://sztuliang.en.made-in-china.com/product/LUNpsDOPfbWu/China-Helius-Xhp90-Camouflage-USB-Zoomable-Power-Display-Rechargeable-LED-Flashlight.html",
+     "veredicto": "casi"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Luz delantera bici 600 lm (genérico vs Rockbros RHL600)",
+     "precio_ml_clp": 29742,
+     "vendidos_ml": "+100",
+     "techo": 10185,
+     "mejor_costo_clp": 12685,
+     "fuente": "Made-in-China (estimado)",
+     "url": "https://youlaixin.en.made-in-china.com/product/WfXUQOwxHoRu/China-Rechargeable-2400mAh-Adjustable-Front-Bike-Light-for-Safety.html",
+     "veredicto": "casi"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Velocímetro Rockbros BC18",
+     "precio_ml_clp": 23589,
+     "vendidos_ml": "+500",
+     "techo": 7327,
+     "mejor_costo_clp": 16257,
+     "fuente": "Made-in-China (estimado)",
+     "url": "https://nbeasyget02.en.made-in-china.com/product/TOsGlNHjLYfZ/China-Multifunctional-Speedometer-Wireless-Bike-Computer-Water-Resistant-Bicycle-Odometer-Wyz23838.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Luz trasera freno Rockbros",
+     "precio_ml_clp": 14054,
+     "vendidos_ml": "+100",
+     "techo": 5112,
+     "mejor_costo_clp": 10641,
+     "fuente": "Made-in-China (estimado)",
+     "url": "https://goodseller-bike.en.made-in-china.com/product/gQbYlpEDqIRd/China-Hot-Sale-Smart-Brake-Light-Mountain-Bike-Sensor-Light.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Carrete Yumoshi LC2000",
+     "precio_ml_clp": 14980,
+     "vendidos_ml": "+100",
+     "techo": 5763,
+     "mejor_costo_clp": 7476,
+     "fuente": "Made-in-China (estimado, dudoso)",
+     "url": "https://bluewhaletackles.en.made-in-china.com/product/jtkpYfLrjRUQ/China-Lightweight-1000-7000-Models-All-Metal-Gear-Spinning-Reel-with-8kg-Drag-CNC-Aluminum-Spool-Handle-for-Salt-Freshwater-Bass-Trout-Fishing.html",
+     "veredicto": "no"
+    },
+    {
+     "nicho": "bici",
+     "producto": "Mini compresor recargable 50W",
+     "precio_ml_clp": 13910,
+     "vendidos_ml": "+100",
+     "techo": 5011,
+     "mejor_costo_clp": 17107,
+     "fuente": "Made-in-China (estimado)",
+     "url": null,
+     "veredicto": "no"
+    }
+   ],
+   "conclusion": "28 productos, 0 pasan, 5 casi (termómetro IR, tarjeta V8, intercomunicador EJEAS, linterna XHP90, luz bici 600 lm). Las marcas chinas (UNI-T, Boya, Ugreen, Rockbros, Konnwei) se venden en ML al precio de AliExpress o menos: vendedores internacionales venden directo. Los genéricos de fábrica quedan $2.000–3.000 sobre el techo por el flete aéreo estimado; con cotización real o flete marítimo podrían pasar.",
+   "siguiente": "Pedir cotización real (precio por 100 u y flete) para los 5 'casi': lo debe enviar el dueño o quedar como borrador; y comparar con precios mayoristas de Meiggs en persona."
+  },
+  {
+   "fecha": "2026-12-03",
+   "busco": "Costo fuera de Dropi para los casi del equipo grande Dropi (ronda 12:52)",
+   "productos": [
+    {
+     "nicho": "auto",
+     "producto": "Arrancador de baterías portátil 6V/12V (partidor)",
+     "precio_ml_clp": 30290,
+     "vendidos_ml": "+100",
+     "costo_dropi_clp": 12350,
+     "aliexpress": "Los más vendidos con envío gratis a Chile cuestan $67.200–$133.559 (UTRAI, Baseus; modelos de 1200–8000 A, más grandes). No se halló el mismo modelo chico; baterías de litio tienen envío restringido.",
+     "mejor_costo_clp": 12350,
+     "fuente": "Dropi (TROPI MARKET)",
+     "url": "https://es.aliexpress.com/w/wholesale-arrancador-bateria-coche-12v-portatil.html",
+     "veredicto": "casi"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "que": "Revisión mismo modelo de los 5 \"casi\" de las cotizaciones",
+   "productos": [
+    {
+     "producto": "Termómetro infrarrojo",
+     "veredicto": "no",
+     "nota": "El $29.432 era la marca Mestek; el genérico se vende a $7.590 (+1000) https://www.mercadolibre.cl/termometro-infrarrojo-generica-digital-laser-380c/p/MLC2042941976"
+    },
+    {
+     "producto": "Linterna XHP90",
+     "veredicto": "dudoso",
+     "nota": "Linterna táctica 2500 lm con zoom y power bank $17.727 (+500) https://www.mercadolibre.cl/linterna-tactica-led-de-2500-lm-con-zoom-y-power-bank-recargable-usb/p/MLC21308418 ; techo ~$6.900, no $9.702"
+    },
+    {
+     "producto": "Luz delantera bici",
+     "veredicto": "dudoso",
+     "nota": "Genérica 1000 lm $7.074 (+25) https://www.mercadolibre.cl/foco-bici-frontal-recargable-timbre-para-circulacion-rojo/p/MLC2061434757 ; el $29.742 parece de marca"
+    },
+    {
+     "producto": "Tarjeta de sonido V8",
+     "veredicto": "dudoso",
+     "nota": "V8 genérica $6.680–12.367 (+25) https://www.mercadolibre.cl/tarjeta-de-sonido-v8-voice-change-transmision-en-vivo-/p/MLC2058639785 ; el $16.577 (+1000) es otra tarjeta"
+    },
+    {
+     "producto": "Intercomunicador EJEAS V6 PRO",
+     "veredicto": "casi (se mantiene)",
+     "nota": "$54.310 (+100) https://www.mercadolibre.cl/intercomunicador-para-motociclismo-manos-libres-ejeas-v6-pro/up/MLCU113932549"
+    }
+   ]
+  }
+ ]
 }
