@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:06:07Z",
+ "actualizado": "2026-12-03T23:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -19063,6 +19063,248 @@
      "fecha": "2026-12-03"
     }
    }
+  },
+  {
+   "id": "P-210",
+   "nombre": "Kit tapete de corte autocurativo A3 con cortador rotatorio y 3 cuchillas",
+   "descripcion": "Base de corte PVC 45x30 cm con cuadrícula y cortador rotatorio de 45 mm con cuchillas de repuesto.",
+   "problema": "Cortar tela, papel y cartón recto sin rayar la mesa.",
+   "nicho": "manualidades / costura",
+   "publico": "Mujeres 25-60 que cosen o hacen manualidades",
+   "precio_estimado_clp": 16000,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Falabella kit A3+rotatorio $16.000 (snippet búsqueda 2026-12-03, sin ficha) → estimado",
+   "url": "https://www.falabella.com/falabella-cl/brand/RD",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-211",
+   "nombre": "Kit de accesorios para guitarra acústica (afinador clip, capo, cuerdas, púas, correa) 40-66 piezas",
+   "descripcion": "Caja con afinador digital, capo, cuerdas, púas, correa y cortador.",
+   "problema": "Principiantes sin accesorios para afinar y mantener la guitarra.",
+   "nicho": "música",
+   "publico": "Principiantes 12-40 y padres que regalan",
+   "precio_estimado_clp": 25990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Falabella kit 66 accesorios $25.990 (snippet 2026-12-03, sin ficha) → estimado",
+   "url": "https://www.mercadolibre.cl/shorts/clips/urSmw4/kit-accesorios-guitarra-acustica",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-212",
+   "nombre": "Carrete de pesca spinning metálico 4000-6000 (sin marca)",
+   "descripcion": "Carrete frontal de aluminio con rodamientos para pesca de orilla.",
+   "problema": "Carretes de marca cuestan sobre $40.000.",
+   "nicho": "pesca",
+   "publico": "Hombres 20-55 que pescan los fines de semana",
+   "precio_estimado_clp": 27800,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Falabella carrete MA6000 $27.800 (snippet 2026-12-03) → estimado; competencia de marcas alta",
+   "url": "https://www.falabella.com/falabella-cl/shop/carretes-de-pesca",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-213",
+   "nombre": "Lona impermeable tarp 3x3 m con ojetillos, 6 cuerdas y 6 estacas",
+   "descripcion": "Lona con ojetillos reforzados para techo de camping o cubrir leña.",
+   "problema": "Sombra y lluvia en camping y patio.",
+   "nicho": "camping",
+   "publico": "Campistas y dueños de casa con patio",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Falabella $14.590, Lider $42.990 (snippets 2026-12-03) → estimado; demanda parcial",
+   "url": "https://www.easy.cl/lona-carpa-toldo-impermeable-uv-camping-3x3-tarp-outdoor-mkg9yzk04t/p",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-214",
+   "nombre": "Set de 15 juguetes para perro (cuerdas, pelotas, mordedores)",
+   "descripcion": "Pack de juguetes de goma y algodón.",
+   "problema": "Perros que se aburren en departamento.",
+   "nicho": "mascotas",
+   "publico": "Dueños de perros",
+   "precio_estimado_clp": 18990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Falabella $18.990, Sodimac desde $11.990 (snippets 2026-12-03) → estimado; guerra de precios probable",
+   "url": "https://www.sodimac.cl/sodimac-cl/articulo/149836625/Set-10-Juguetes-Para-Mascotas,-Pelota-De-Cuerda,-Disco-Y-Mas/149836626",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-215",
+   "nombre": "Alicate de pesca de aluminio con funda y cordón retráctil",
+   "descripcion": "Alicate anticorrosión sacaanzuelos con cortalíneas.",
+   "problema": "Sacar el anzuelo sin lastimarse.",
+   "nicho": "pesca",
+   "publico": "Pescadores de orilla y bote",
+   "precio_estimado_clp": 15990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-216",
+   "nombre": "Kit macramé DIY (cuerda de algodón, aros de madera, varillas y guía)",
+   "descripcion": "Kit para hacer colgadores y portamacetas.",
+   "problema": "Manualidad decorativa sin experiencia.",
+   "nicho": "manualidades",
+   "publico": "Mujeres 20-45, regalo",
+   "precio_estimado_clp": 17990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-217",
+   "nombre": "Alforja trasera impermeable para bicicleta 20-25 L con ganchos",
+   "descripcion": "Bolso para parrilla trasera, impermeable, con correa de hombro.",
+   "problema": "Ir al trabajo en bici sin mochila sudada.",
+   "nicho": "ciclismo",
+   "publico": "Ciclistas urbanos 22-45",
+   "precio_estimado_clp": 19990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-218",
+   "nombre": "Bolso transportador plegable para gato o perro pequeño (hasta 6 kg)",
+   "descripcion": "Bolso de tela con malla, base rígida y correa, plegable.",
+   "problema": "Llevar la mascota al veterinario o en transporte público.",
+   "nicho": "mascotas",
+   "publico": "Dueños de gatos y perros chicos",
+   "precio_estimado_clp": 21990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-219",
+   "nombre": "Kit de herramientas de jardinería de aluminio de 10 piezas con bolso",
+   "descripcion": "Pala, rastrillo, trasplantador, tijera y guantes en bolso.",
+   "problema": "Herramientas sueltas y oxidadas para macetas y balcón.",
+   "nicho": "jardinería",
+   "publico": "Aficionados a plantas",
+   "precio_estimado_clp": 17990,
+   "carril": "mercadolibre",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
+  },
+  {
+   "id": "P-220",
+   "nombre": "Entrenador de suspensión con correas y anclaje de puerta (genérico, sin marca)",
+   "descripcion": "Correas regulables con asas y anclaje para puerta.",
+   "problema": "Ejercicio completo en casa sin máquinas.",
+   "nicho": "fitness",
+   "publico": "Personas 20-45 que entrenan en casa",
+   "precio_estimado_clp": 24990,
+   "carril": "ambos",
+   "fuente": "nichos_pasion",
+   "evidencia": "Estimado del Cazador, sin precio chileno; no nombrar TRX",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-03",
+   "historial": [
+    {
+     "fecha": "2026-12-03",
+     "etapa": "cola",
+     "nota": "Cazador (nichos_pasion), dato estimado"
+    }
+   ]
   }
  ]
 }
