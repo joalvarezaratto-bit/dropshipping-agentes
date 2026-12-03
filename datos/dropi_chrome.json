@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-03T19:30:00-03:00",
   "fuente": "Catálogo de Dropi Chile (app.dropi.cl) leído desde el Chrome del dueño con SU sesión iniciada por él. Solo lectura: no se creó ningún pedido ni se pidió muestra.",
   "nota": "Precio proveedor = lo que Dropi cobra al dropshipper por unidad, con stock en bodega en Chile. NO incluye el envío al cliente: Dropi lo muestra solo al crear un pedido, y eso no se hizo. La página no dice si el precio incluye IVA. Algunos proveedores avisan que el precio es de liquidación o Black Friday. Antes de decidir: el dueño confirma el envío a su comuna con un pedido de prueba o preguntando al proveedor.",
   "lecturas": [
@@ -349,6 +349,27 @@
       "fecha": "2026-12-02",
       "busqueda": "mochila emergencia",
       "nota": "No leído: Dropi redirigió a la página de inicio de sesión (sesión del dueño cerrada) el 2026-12-02 ~11:15. Tampoco se buscó P-122 ni P-094."
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-03",
+      "busqueda": "malla gatos; red proteccion gatos; gatos; balcon; malla",
+      "nota": "Sesión de Dropi abierta (19:00). Ninguna malla/red de balcón para gatos: 'malla gatos', 'red proteccion gatos' y 'balcon' sin resultados; 'gatos' solo trae cepillos, juguetes, bebederos y una cama-hamaca de ventana; 'malla' solo mosquiteros, malla sombra y portaequipajes.",
+      "sirve": false
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-03",
+      "busqueda": "emergencia; terremoto; supervivencia; mochila",
+      "nota": "Sesión abierta (19:00). Sin mochila de emergencia para 2 personas. 'emergencia' trae lámparas, linternas y kits solares; 'terremoto' solo el Kit De Emergencias Sismos Y Terremotos de PLANTAS VIVAS ($11.990, stock 130, es un botiquín: parecido Bajo, ya leído el 01-12); 'supervivencia' solo un cuchillo tarjeta; 'mochila' solo mochilas urbanas/portabebés/mascotas.",
+      "sirve": false
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-03",
+      "busqueda": "3d; canicas; rompecabezas; maqueta; madera",
+      "nota": "Sesión abierta (19:00). Sin kit 3D de madera con mecanismo. 'canicas' trae un Laberinto Mágico con Canicas para bebés (plástico, TROPI MARKET, $18.200, parecido Bajo) y kits de herramientas; 'rompecabezas' solo puzzles infantiles, Montessori 3D, rompecabezas de alambre y esfera laberinto; 'maqueta' sin resultados; 'madera' sin kits mecánicos.",
+      "sirve": false
     }
   ],
   "catalogo": [
@@ -1029,6 +1050,225 @@
       "ratio": 0,
       "prometedor": false,
       "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Verano Naranja Mini Fuente De Agua Solar",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "IMPORZA",
+      "stock": 287,
+      "precio_proveedor_clp": 6500,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "fuente-de-agua-solar-flotante",
+        "precio_mediana_con_ventas_clp": 4606,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 3,
+        "lectura": "356 resultados; solo 2 del top 10 con ventas (+500 a $4.606). Mediana $10.995. Se vende más barato que el costo Dropi."
+      },
+      "ratio": 0.71,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Precio sugerido figura $1."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Hamaca Flotador Verano",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "MEIBO.CL",
+      "stock": 381,
+      "precio_proveedor_clp": 4700,
+      "precio_sugerido_clp": 0,
+      "ml": {
+        "busqueda": "hamaca-flotador-piscina",
+        "precio_mediana_con_ventas_clp": 3915,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 10,
+        "lectura": "378 resultados; demanda probada (+1000 y +500), pero la mediana con ventas es $3.915, bajo el costo Dropi. Los 10 llegan mañana: guerra de precios con stock local."
+      },
+      "ratio": 0.83,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Piscina Inflable Para Ninos Verano 60 Cm",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "IMPORTADORA TENDENZA",
+      "stock": 999,
+      "precio_proveedor_clp": 3900,
+      "precio_sugerido_clp": 7800,
+      "ml": {
+        "busqueda": "piscina-inflable-ninos-60-cm",
+        "precio_mediana_con_ventas_clp": 10193,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 10,
+        "lectura": "266 resultados; demanda probada (+1000, +500). Mediana con ventas $10.193, mínimo $3.450. Los 10 llegan mañana."
+      },
+      "ratio": 2.61,
+      "prometedor": true,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Producto de temporada pura (verano): no sirve como primer producto. Falta comparar el mismo modelo de 60 cm (mínimo en ML $3.450)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Mopa Triangular 360 Verano",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "VENTMAR",
+      "stock": 238,
+      "precio_proveedor_clp": 4000,
+      "precio_sugerido_clp": 10000,
+      "ml": {
+        "busqueda": "mopa-triangular-360",
+        "precio_mediana_con_ventas_clp": 38990,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 6,
+        "lectura": "99 resultados; solo 2 del top 10 con ventas (+1000 y +500); la mediana con ventas sale $38.990 por un modelo más caro. Mínimo $3.639, mediana $6.780."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Ratio no confiable (basado en 2 publicaciones de otro modelo); el más barato en ML ($3.639) está bajo el costo: no pasa la regla mismo modelo."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Verano Malla Sombra 2x3 Negro",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "IMPORTADORA PING",
+      "stock": 298,
+      "precio_proveedor_clp": 9990,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "malla-sombra-2x3",
+        "precio_mediana_con_ventas_clp": 19590,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 7,
+        "lectura": "108 resultados; demanda probada (+500, +100). Mediana con ventas $19.590, mínimo $8.990."
+      },
+      "ratio": 1.96,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Hamaca Doble De Verano",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "IMPORTADORA PING",
+      "stock": 167,
+      "precio_proveedor_clp": 4900,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "hamaca-doble-colgante",
+        "precio_mediana_con_ventas_clp": 35990,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 4,
+        "lectura": "528 resultados; demanda probada (+500, varias +100). Mediana $35.990 pero mínimo $7.074: hay hamacas de tela muy distintas."
+      },
+      "ratio": 7.34,
+      "prometedor": true,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Ratio alto por mezcla de modelos (hamacas premium); falta comparar el mismo modelo de tela rayada (mínimo $7.074). Stock leído ~167."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "deporte",
+      "nombre": "Cuerda Saltar Cardio Crossfit Deporte",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=deporte&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 5990,
+      "precio_sugerido_clp": 6990,
+      "ml": {
+        "busqueda": "cuerda-saltar-crossfit",
+        "precio_mediana_con_ventas_clp": 6990,
+        "max_vendidos": "+10mil",
+        "top10_llega_manana": 8,
+        "lectura": "427 resultados; demanda muy fuerte (+10mil, +5mil). Mediana con ventas $6.990, mínimo $2.000."
+      },
+      "ratio": 1.17,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "deporte",
+      "nombre": "Pelota Yoga Deportes Pilates 60 Cm Azul",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=deporte&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 12990,
+      "precio_sugerido_clp": 15990,
+      "ml": {
+        "busqueda": "pelota-pilates-yoga-60-cm",
+        "precio_mediana_con_ventas_clp": 8990,
+        "max_vendidos": "+1000",
+        "top10_llega_manana": 9,
+        "lectura": "621 resultados; demanda probada (+1000). Mediana con ventas $8.990, bajo el costo Dropi."
+      },
+      "ratio": 0.69,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "deporte",
+      "nombre": "Rinonera De Brazo Para Deportes",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=deporte&search_type=simple",
+      "proveedor": "SOLO CACHUREOS",
+      "stock": 300,
+      "precio_proveedor_clp": 4990,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "brazalete-deportivo-celular",
+        "precio_mediana_con_ventas_clp": 6551,
+        "max_vendidos": "+500",
+        "top10_llega_manana": 6,
+        "lectura": "478 resultados; demanda probada (+500). Mediana con ventas $6.551, mínimo $2.990."
+      },
+      "ratio": 1.31,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "deporte",
+      "nombre": "Chaleco Para Gimnasio Deporte Trotar",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=deporte&search_type=simple",
+      "proveedor": "AIRAM PRODUCTS IMPORTACIONES SPA",
+      "stock": 698,
+      "precio_proveedor_clp": 6500,
+      "precio_sugerido_clp": 14990,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML en esta corrida (tope de 10)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "palabra": "verano",
+      "nombre": "Relax Piscina Verano (hamaca flotante)",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=verano&search_type=simple",
+      "proveedor": "ONLINESALES",
+      "stock": 200,
+      "precio_proveedor_clp": 5000,
+      "precio_sugerido_clp": 21000,
+      "ml": null,
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML (tope de 10); parecido a la Hamaca Flotador, cuya mediana con ventas es $3.915."
     }
   ],
   "exploradas": [
@@ -1701,9 +1941,17 @@
     "punta imantada",
     "atornillador",
     "goniometro",
-    "kit puntas"
+    "kit puntas",
+    {
+      "palabra": "verano",
+      "fecha": "2026-12-03"
+    },
+    {
+      "palabra": "deporte",
+      "fecha": "2026-12-03"
+    }
   ],
-  "nota_sesion": "2026-12-03 ~11:00: sesión de Dropi cerrada (la búsqueda abre la página de inicio de sesión). Comprador no leyó Dropi ni exploró el catálogo (Parte B); Explorador Dropi y costo Dropi de /tendencias tampoco pudieron correr. Hace falta que el dueño abra Dropi en Chrome.",
+  "nota_sesion": "2026-12-03 ~19:00: sesión de Dropi ABIERTA (en la corrida de las 11:00 estaba cerrada). Comprador leyó Dropi y exploró 'verano' y 'deporte'.",
   "busquedas_dirigidas": [
     {
       "fecha": "2026-12-01",
