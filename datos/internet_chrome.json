@@ -512,6 +512,31 @@
     }
    ],
    "conclusion": "0 de 5 nichos pasan. También en repuestos y accesorios con demanda probada, los vendedores de ML venden cerca del precio normal de AliExpress; los precios bajos de AliExpress son ofertas de nuevo comprador."
+  },
+  {
+   "fecha": "2026-12-03",
+   "que": "Prueba de packs propios en ML con productos de Dropi (pedido del dueño). Regla: el pack debe venderse a ~3 veces su costo (a $29.990 el costo máximo es $10.300; a $19.990, $5.655).",
+   "productos": [
+    {
+     "producto": "Kit destape (sopapo a presión + laucha + guantes)",
+     "costo": "Dropi sopapo $5.800; laucha no está en Dropi",
+     "precio_ml_clp": "kit laucha+sonda+sopapo 10 m+guantes $15.596 (+100); sopapo solo $5.810 (+1000)",
+     "veredicto": "no: techo a $14.990 es $5.770 y solo el sopapo ya cuesta $5.800"
+    },
+    {
+     "producto": "Kit emergencia auto 7 piezas",
+     "costo": "Dropi $8.500 (MEIBO, OFERFLY) / $9.500 (IMPORZA)",
+     "precio_ml_clp": "kits 6-7 piezas $12.755-12.990 (+50) https://www.mercadolibre.cl/kit-de-seguridad-para-auto-y-camioneta-con-balizas-extintor-y-cables-de-puente-6-piezas-okshop/p/MLC62886185",
+     "veredicto": "no"
+    },
+    {
+     "producto": "Set parrillero de regalo (cuchillo + tenedor + tabla/delantal)",
+     "costo": "Dropi cuchillo+tenedor $2.800 (N-OFERTAS); tri-pack $24.990",
+     "precio_ml_clp": "genéricos 3-11 piezas $5.810-11.990 (+500/+1000); los caros son de marca chilena: Wayu tabla+cuchillo+pincho $19.181 (+5mil), Feroz $28.800 (+100), cajas de regalo Wayu $43.690-55.900 (+25/+50)",
+     "veredicto": "no como genérico; el margen existe solo con marca y presentación propia"
+    }
+   ],
+   "conclusion": "0 de 3 packs pasan. Cada pieza ya se vende en ML cerca del costo de Dropi, así que el pack no puede cobrar 3 veces su costo. En ML el margen aparece en marcas con presentación (Wayu, Feroz), no en reventa genérica."
   }
  ]
 }
