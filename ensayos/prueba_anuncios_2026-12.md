@@ -1,6 +1,6 @@
 # Prueba chica: anuncios + Dropi contra entrega (plan, 2026-12-03)
 
-**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). Producto **en revisión (2026-12-04)**: la pizarra depende de la ola de Navidad y ya hay 6+ tiendas bajando el precio a $19.990; se está revisando el foco solar tipo cámara con sensor (pack 3), con anuncios activos hace casi 4 meses en Chile. No pedir la muestra de la pizarra todavía. No se gasta nada hasta que el dueño diga "partimos".
+**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). **Producto elegido por los agentes (2026-12-04): foco solar tipo cámara con sensor** (reemplaza a la pizarra). Falta que el dueño pida la muestra y diga "partimos". No se gasta nada antes.
 
 ## Qué queremos saber (una sola cosa)
 **Cuánto cuesta en anuncios conseguir cada pedido** (CPA). Todo lo demás depende de eso.
@@ -14,16 +14,18 @@ Además se miden: % de pedidos confirmados, % entregados (rechazos) y el flete r
 
 Cuenta hecha con `herramientas/formula_anuncios.py` (con factura del proveedor; flete $5.000, rechazo 20% y recaudo 3% siguen estimados hasta tener datos).
 
-## Producto elegido (decisión de los agentes, 2026-12-03)
-**Pizarra mágica LED acrílica 20x30 cm + 7 plumones** — Importadora JV, Dropi ID 199698, SKU IRM-14026.
-- Costo Dropi $5.000 · stock 200 · bodega Santiago · garantía del proveedor 10 días (incompleto, mal funcionamiento, roto, diferente).
-- Se conecta por USB (no trae batería): decirlo claro en el anuncio para evitar rechazos.
-- Precio de prueba $24.990 (tiendavalkyria.com la vende a $24.990 con anuncios y pago al recibir).
-- Reseñas del tipo de producto en AliExpress: 4,7 en 257 opiniones, sin quejas repetidas (https://es.aliexpress.com/item/1005012582383877.html).
-- Cuenta (con factura): gana $4.799 (19%) si cada pedido cuesta $3.000 en anuncios; $3.549 (14%) con $4.000; $1.049 con $6.000. Llega al 20% con ~$2.900 por pedido.
+## Producto elegido (decisión de los agentes, 2026-12-04)
+**Foco solar LED tipo cámara de seguridad con sensor de movimiento**: Chamos Store, Dropi ID 191968, SKU 2178T.
+- Costo Dropi $4.200 · stock 1.995 · bodega Macul · proveedor verificado · garantía 10 días (incompleto, mal funcionamiento, roto, diferente).
+- Ficha: carga solar, se enciende al detectar movimiento, plástico, pared o techo, 1 W, sin WiFi, "incluye 1 foco". La foto muestra un control remoto que la descripción no nombra: no prometerlo hasta ver la muestra.
+- **Por qué este (señal de ganador):** en la Biblioteca de anuncios de Meta (Chile) Looma Chile lo anuncia desde el 14-ago-2026 (casi 4 meses seguidos) a $26.990 el pack de 3 (https://tukimarket.com/products/foco-solar-tipo-camara); TruCompra desde septiembre (3x$29.990, 1 a $23.990, https://trucompra.cl); Tienda Savia desde noviembre. Sirve todo el año (patio, entrada, estacionamiento).
+- Reseñas del mismo modelo en AliExpress: 4,6 estrellas en 641 calificaciones, solo etiquetas positivas (https://es.aliexpress.com/item/1005008841412966.html).
+- **Oferta: 1 foco $23.990 · 2 focos $29.990.** No se copia el 3x de la competencia: a nuestro costo deja ~10%.
+- Cuenta (con factura, flete $5.000 y rechazo 20% estimados): 1 foco gana $4.661 (19,4%) con anuncio de $3.000 por pedido y $3.411 (14%) con $4.000. 2 focos gana $5.993 (20%) con $3.000 y $4.743 (16%) con $4.000. Llega al 20% con ~$2.900 por pedido, igual que la pizarra, pero con demanda probada de 4 meses.
+- Material: `ensayos/prueba_anuncios_foco_material.md` · planilla: `ensayos/prueba_anuncios_foco_planilla.csv`.
 
-Por qué JV y no los otros: Tendenza ($3.800) describe una "pantalla LCD" (texto copiado de otro producto, riesgo de "producto diferente"); Solo Cachureos ($5.990) cuesta más y dice menos; María ($4.000) tiene 5 de stock.
-Descartados en la revisión: masajeador facial (queja n.º 1 "no funcional"), anticelulitis (3,4 estrellas y promesa médica), luces con sensor y cámara ampolleta quedan de reserva.
+Por qué Chamos Store: mismo modelo que las tiendas que venden, mucho stock y descripción que calza con la foto. Anthony ($4.200) es igual; Tropi Market ($3.900) e Innosam/Rali ($4.990) quedan de respaldo.
+**Pizarra LED (antes elegida): en pausa.** Sus anuncios en Chile son una ola de Navidad (desde el 4-nov) y ya hay tiendas a $19.990, donde casi no deja ganancia. Su material queda en `ensayos/prueba_anuncios_pizarra_material.md`.
 
 ## Cómo se vende (lo más simple para una prueba)
 1. Anuncio en Instagram/Facebook con un video corto del producto en uso.
@@ -52,9 +54,9 @@ Parte de esa plata vuelve como ventas; la pérdida máxima real es menor que el 
 - Flete real contra entrega a Santiago y regiones.
 
 ## Pasos del dueño antes de partir (en orden; los agentes no pueden hacerlos)
-1. **Pedir la muestra** de la pizarra en Dropi (ficha 199698 → "Solicitar muestra"). Anotar cuánto cobraron de envío y cuántos días tardó (son el flete y plazo reales).
+1. **Pedir la muestra** del foco solar en Dropi (ficha 191968, Chamos Store → "Solicitar muestra"). Revisar si trae control remoto. Anotar cuánto cobraron de envío y cuántos días tardó (son el flete y plazo reales).
 2. **WhatsApp Business** (app gratis) en un celular con un número para la tienda. Poner nombre, horario y un mensaje de bienvenida.
 3. **Página de Facebook + cuenta de Instagram** de la tienda (nombre neutro, no de marca ajena). Conectar el WhatsApp Business a la página.
 4. **Cuenta publicitaria en Meta** (desde Meta Business Suite) con tu tarjeta. No lanzar nada todavía.
 5. **Boletas**: para cobrar ventas hay que estar al día con el SII (ver `manuales/abrir_negocio.md`).
-6. Con la muestra en la mano: grabar los 3 videos de `ensayos/prueba_anuncios_pizarra_material.md` y mandarlos al chat. Los agentes revisan y arman la campaña (1 campaña, mensajes a WhatsApp, tope $60.000, 7–10 días).
+6. Con la muestra en la mano: cargarlo al sol un día y grabar de noche los 3 videos de `ensayos/prueba_anuncios_foco_material.md` y mandarlos al chat. Los agentes revisan y arman la campaña (1 campaña, mensajes a WhatsApp, tope $60.000, 7–10 días).
