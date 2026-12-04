@@ -50,3 +50,11 @@ Parte de esa plata vuelve como ventas; la pérdida máxima real es menor que el 
 ## Antes de partir (pendiente de revisar en Dropi)
 - Ficha de cada producto: stock real, si el proveedor da factura, garantía y videos/fotos disponibles.
 - Flete real contra entrega a Santiago y regiones.
+
+## Pasos del dueño antes de partir (en orden; los agentes no pueden hacerlos)
+1. **Pedir la muestra** de la pizarra en Dropi (ficha 199698 → "Solicitar muestra"). Anotar cuánto cobraron de envío y cuántos días tardó (son el flete y plazo reales).
+2. **WhatsApp Business** (app gratis) en un celular con un número para la tienda. Poner nombre, horario y un mensaje de bienvenida.
+3. **Página de Facebook + cuenta de Instagram** de la tienda (nombre neutro, no de marca ajena). Conectar el WhatsApp Business a la página.
+4. **Cuenta publicitaria en Meta** (desde Meta Business Suite) con tu tarjeta. No lanzar nada todavía.
+5. **Boletas**: para cobrar ventas hay que estar al día con el SII (ver `manuales/abrir_negocio.md`).
+6. Con la muestra en la mano: grabar los 3 videos de `ensayos/prueba_anuncios_pizarra_material.md` y mandarlos al chat. Los agentes revisan y arman la campaña (1 campaña, mensajes a WhatsApp, tope $60.000, 7–10 días).
