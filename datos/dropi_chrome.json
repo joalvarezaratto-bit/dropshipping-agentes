@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T19:30:00-03:00",
+  "actualizado": "2026-12-04",
   "fuente": "Catálogo de Dropi Chile (app.dropi.cl) leído desde el Chrome del dueño con SU sesión iniciada por él. Solo lectura: no se creó ningún pedido ni se pidió muestra.",
   "nota": "Precio proveedor = lo que Dropi cobra al dropshipper por unidad, con stock en bodega en Chile. NO incluye el envío al cliente: Dropi lo muestra solo al crear un pedido, y eso no se hizo. La página no dice si el precio incluye IVA. Algunos proveedores avisan que el precio es de liquidación o Black Friday. Antes de decidir: el dueño confirma el envío a su comuna con un pedido de prueba o preguntando al proveedor.",
   "lecturas": [
@@ -369,6 +369,27 @@
       "fecha": "2026-12-03",
       "busqueda": "3d; canicas; rompecabezas; maqueta; madera",
       "nota": "Sesión abierta (19:00). Sin kit 3D de madera con mecanismo. 'canicas' trae un Laberinto Mágico con Canicas para bebés (plástico, TROPI MARKET, $18.200, parecido Bajo) y kits de herramientas; 'rompecabezas' solo puzzles infantiles, Montessori 3D, rompecabezas de alambre y esfera laberinto; 'maqueta' sin resultados; 'madera' sin kits mecánicos.",
+      "sirve": false
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-04",
+      "busqueda": "kit supervivencia; bolso emergencia; radio emergencia; kit terremoto; manta termica",
+      "nota": "Sesión abierta (corrida 19:00). Sin mochila de emergencia para 2 personas: 'kit supervivencia', 'bolso emergencia', 'radio emergencia' y 'kit terremoto' sin resultados; 'manta termica' solo trae mantas eléctricas USB/sauna y una manta para mascotas (no sirven). El único parecido sigue siendo el Kit De Emergencias Sismos Y Terremotos de PLANTAS VIVAS ($11.990, botiquín, parecido Bajo, leído el 01-12).",
+      "sirve": false
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-04",
+      "busqueda": "red gatos; proteccion balcon; malla seguridad",
+      "nota": "Sesión abierta (19:00). Ninguna malla/red de balcón para gatos: las tres búsquedas sin resultados.",
+      "sirve": false
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-04",
+      "busqueda": "kit madera; maqueta madera; puzzle 3d madera; caja musical",
+      "nota": "Sesión abierta (19:00). Sin kit 3D de madera con mecanismo: tres búsquedas sin resultados; 'caja musical' solo trae una 'Caja Musical Diseño Carrusel Giratorio' (SOLO CACHUREOS), que no es un kit de armado (parecido Bajo).",
       "sirve": false
     }
   ],
@@ -1269,6 +1290,216 @@
       "ratio": 0,
       "prometedor": false,
       "nota": "Leído con zoom de la tarjeta (sesión de Dropi del dueño, solo lectura). Sin lectura ML (tope de 10); parecido a la Hamaca Flotador, cuya mediana con ventas es $3.915."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "herramienta",
+      "nombre": "Afilador De Cuchillo Y Herramientas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=herramienta&search_type=simple",
+      "proveedor": "ZAGA IMPORTADORA",
+      "stock": 118,
+      "precio_proveedor_clp": 3000,
+      "precio_sugerido_clp": 9990,
+      "ml": {
+        "busqueda": "afilador-cuchillos-tijeras-electrico",
+        "precio_mediana_con_ventas_clp": 3890,
+        "max_vendidos": "+500 vendidos (Afilador eléctrico portátil Dblue, $3.890)",
+        "top10_llega_manana": 10,
+        "lectura": "Afilador a pilas tipo Swifty Sharp: se vende a $3.451–$6.990; solo uno con +500 vendidos a $3.890, el resto +25/+50. Todos llegan mañana. Margen casi nulo sobre $3.000 de Dropi."
+      },
+      "ratio": 1.3,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "herramienta",
+      "nombre": "Caja Set Dados Herramientas 42 Piezas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=herramienta&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 197,
+      "precio_proveedor_clp": 7000,
+      "precio_sugerido_clp": 24990,
+      "ml": {
+        "busqueda": "caja-set-dados-42-piezas",
+        "precio_mediana_con_ventas_clp": 3860,
+        "max_vendidos": "+50mil vendidos (Set Caja Juego Herramienta Dados 46 Piezas, $3.860)",
+        "top10_llega_manana": 9,
+        "lectura": "El set genérico de dados de 42-46 piezas se vende a $3.860 con +50mil vendidos; los de marca (Force, Yato, Tolsen) van de $23.580 a $59.990. Dropi a $7.000 queda sobre el precio de venta del genérico."
+      },
+      "ratio": 0.55,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "herramienta",
+      "nombre": "Set Maletin Plateado 21 Herramientas",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=herramienta&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 16990,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "set-herramientas-maletin-21-piezas",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": "+500 vendidos (Juego dados chicharra 3/4 Osmao 21 piezas, $52.794: otro producto)",
+        "top10_llega_manana": 7,
+        "lectura": "No se encontró el mismo maletín plateado de 21 herramientas con ventas; lo más parecido (juego de herramientas 43 piezas con maletín) está a $17.671–$19.890 con +25 o sin ventas. Sin demanda probada del mismo producto."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "herramienta",
+      "nombre": "Herramienta De Afilado De Broca",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=herramienta&search_type=simple",
+      "proveedor": "IMPORTADORA RVG SPA",
+      "stock": 325,
+      "precio_proveedor_clp": 2500,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "afilador-brocas-taladro",
+        "precio_mediana_con_ventas_clp": 2190,
+        "max_vendidos": "+1000 vendidos (Afilador De Brocas Metal Concreto Taladro Portátil, $2.190, tienda oficial)",
+        "top10_llega_manana": 9,
+        "lectura": "El afilador de brocas azul que se monta en el taladro (mismo de Dropi) tiene +1000 vendidos a $2.190 en tienda oficial que llega mañana. Los de $7.599–$9.879 con +100 son eléctricos con muelas (otro producto). Se usa $2.190 como precio del mismo producto: queda bajo el costo de Dropi."
+      },
+      "ratio": 0.88,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "herramienta",
+      "nombre": "Set De Herramientas Para Redes Rj45rj11",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=herramienta&search_type=simple",
+      "proveedor": "VIDA Y HOGAR SPA",
+      "stock": 289,
+      "precio_proveedor_clp": 9990,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "kit-herramientas-redes-rj45-crimpeadora",
+        "precio_mediana_con_ventas_clp": 13900,
+        "max_vendidos": "+1000 vendidos (Kit Herramientas Cableado Tester Rj45 Utp Lan Crimpeadora, $12.990)",
+        "top10_llega_manana": 10,
+        "lectura": "Demanda probada: 4 kits de crimpeadora RJ45 con +100 o +1000 vendidos entre $12.490 y $14.648; todos llegan mañana y 2 son tiendas oficiales. Ratio bajo (1,4) frente a $9.990 de Dropi."
+      },
+      "ratio": 1.39,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "jardin",
+      "nombre": "Aspersor Riego Giratorio Cesped Jardin",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=jardin&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 189,
+      "precio_proveedor_clp": 4000,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "aspersor-riego-giratorio",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": "+1000 vendidos (aspersores de impacto, otro producto; el giratorio de 3 brazos tiene +50 a $7.900)",
+        "top10_llega_manana": 9,
+        "lectura": "El aspersor giratorio de 3 brazos (como el de Dropi) solo tiene +50 vendidos a $7.900; los que venden +100/+1000 son aspersores de impacto ($5.490–$22.990), otro producto. Sin demanda probada del mismo."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "jardin",
+      "nombre": "Luces Solares Led Margaritas Jardin",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=jardin&search_type=simple",
+      "proveedor": "CHAMOS STORE",
+      "stock": 2000,
+      "precio_proveedor_clp": 3490,
+      "precio_sugerido_clp": 19990,
+      "ml": {
+        "busqueda": "luces-solares-flores-jardin",
+        "precio_mediana_con_ventas_clp": 3990,
+        "max_vendidos": "+100 vendidos (Guirnalda Solar 20 Luces Flores Cerezo Led 6m, $3.990)",
+        "top10_llega_manana": 3,
+        "lectura": "Guirnaldas solares de flores: la única con +100 vendidos está a $3.990 (tienda oficial). Muchos internacionales baratos ($4.035–$5.798). Ratio 1,1: no deja margen."
+      },
+      "ratio": 1.14,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "jardin",
+      "nombre": "Regadera Solar Decorativas Jardin (cascada de luces)",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=jardin&search_type=simple",
+      "proveedor": "IMPORTADORA OFERFLY",
+      "stock": 610,
+      "precio_proveedor_clp": 6000,
+      "precio_sugerido_clp": null,
+      "ml": {
+        "busqueda": "regadera-solar-cascada-luces",
+        "precio_mediana_con_ventas_clp": 7192,
+        "max_vendidos": "+1000 vendidos (Regadera Solar Hueca Agua Led Impermeable, $7.192)",
+        "top10_llega_manana": 5,
+        "lectura": "Hay demanda probada (+1000 vendidos) pero a $7.192; el resto está a $8.392–$13.990 sin ventas visibles. Solo 57 resultados. Ratio 1,2 frente a $6.000 de Dropi."
+      },
+      "ratio": 1.2,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "jardin",
+      "nombre": "Kit Molde Para Cemento Set Jardineria",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=jardin&search_type=simple",
+      "proveedor": "MEIBO.CL",
+      "stock": 812,
+      "precio_proveedor_clp": 5000,
+      "precio_sugerido_clp": 14990,
+      "ml": {
+        "busqueda": "molde-camino-cemento-jardin",
+        "precio_mediana_con_ventas_clp": 10058,
+        "max_vendidos": "+100 vendidos (Molde Manual De Bricolaje Para Jardín, $7.125; y Molde de cemento para sendero 40x40, $12.990)",
+        "top10_llega_manana": 8,
+        "lectura": "Dos moldes de sendero con +100 vendidos: $7.125 y $12.990 (mediana de ambos $10.058). Muchos vendedores repiten el mismo molde a $11.484 sin ventas. Ratio ~2,0 con Dropi a $5.000: no llega a 2,5 y el molde es plano y grande (más que una caja de zapatos)."
+      },
+      "ratio": 2.01,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
+    },
+    {
+      "fecha": "2026-12-04",
+      "palabra": "jardin",
+      "nombre": "Set 3 Herramientas Jardin Huerto Pala R",
+      "dropi_id": null,
+      "url": "https://app.dropi.cl/dashboard/search?search=jardin&search_type=simple",
+      "proveedor": "IMPORTCLICK CHILE",
+      "stock": 300,
+      "precio_proveedor_clp": 6990,
+      "precio_sugerido_clp": 7990,
+      "ml": {
+        "busqueda": "set-3-herramientas-jardin-mano",
+        "precio_mediana_con_ventas_clp": 3390,
+        "max_vendidos": "+5mil vendidos (Kit Jardinería Steeltools SL17040, $2.990, de marca); genérico +100 a $3.390",
+        "top10_llega_manana": 8,
+        "lectura": "El set de 3 herramientas de mano se vende a $2.990–$4.655 con mucha demanda (+5mil la marca Steeltools). Dropi a $6.990 queda sobre el precio de venta: no sirve."
+      },
+      "ratio": 0.48,
+      "prometedor": false,
+      "nota": "Leído con screenshot de la grilla (precios dibujados), sesión del dueño, solo lectura. ML: lectura rápida del listado público."
     }
   ],
   "exploradas": [
@@ -2025,9 +2256,17 @@
     "engrapadora",
     "cortador vidrio",
     "extractor tornillos",
-    "nivel digital"
+    "nivel digital",
+    {
+      "palabra": "herramienta",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "jardin",
+      "fecha": "2026-12-04"
+    }
   ],
-  "nota_sesion": "2026-12-03 ~19:00: sesión de Dropi ABIERTA (en la corrida de las 11:00 estaba cerrada). Comprador leyó Dropi y exploró 'verano' y 'deporte'.",
+  "nota_sesion": "2026-12-04 ~19:00: sesión de Dropi ABIERTA. Comprador buscó el foco con 12 palabras nuevas (sin hallazgos) y exploró 'herramienta' y 'jardin' (10 comparados con ML, ninguno prometedor). Otros que cumplían filtros pero no se leyeron en ML (tope de 10): Juego Caja Set Dados Chich (IMPORTCLICK, $13.990, stock 300), Kit Herramientas Redes Crimpeadora (ROSA, $10.990, stock 100), Pack 2 lámparas solares (OFERFLY, $3.700, stock 738), Kit 4 estaca solar (TENDENZA, $9.500, stock 915), Set Jardinería Herramientas (COMPRAFACIL, $8.990, stock 300), Regadera de jardín solar (TENDENZA, $9.750, stock 475), Luces solares lirio (TROPI MARKET, $4.500, stock 414).",
   "busquedas_dirigidas": [
     {
       "fecha": "2026-12-01",

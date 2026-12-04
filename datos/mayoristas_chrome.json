@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -787,6 +787,42 @@
       "sirve": false,
       "techo_costo_clp": 3129,
       "nota": "Búsqueda 'por mayor Chile mayorista': solo retail (Lider, Jumbo, Easy) y publicaciones de otros países; Yapo tiene sección 'Mercadería Mayorista' sin proveedor específico. Ningún mayorista chileno con precio público. Techo $3.129 muy bajo frente al costo AliExpress (≥$9.282)."
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-04",
+      "fuente": "Comprador 2026-12-04 19:00 (modo foco)",
+      "nombre": "sin mayorista nuevo encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "Alto (retail, misma categoría)",
+      "sirve": false,
+      "nota": "Búsqueda web 'malla protección gatos balcón venta por mayor Chile distribuidor': solo retail. Nuevo: Easy.cl vende malla de seguridad para gatos 4x3 m (vendedor Vinipets) a $15.990 y una 6x3 m Wonder Cat; Sodimac tiene mallas de seguridad Vector; Resistex (tienda en MercadoLibre) y Vitrineon (Falabella, 8x3 m) sin precio mayorista público. Ningún mayorista nuevo con precio."
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-04",
+      "fuente": "Comprador 2026-12-04 19:00 (modo foco)",
+      "nombre": "sin mayorista nuevo encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "sin dato",
+      "sirve": false,
+      "nota": "Búsqueda web 'mochila de emergencia terremoto mayorista Chile venta por volumen': solo retail de Perú (Sodimac/Falabella PE) y notas de prensa (Senapred). Ningún mayorista chileno con precio público."
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-04",
+      "fuente": "Comprador 2026-12-04 19:00 (modo foco)",
+      "nombre": "sin mayorista nuevo encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "parecido": "Medio (retail)",
+      "sirve": false,
+      "nota": "Búsqueda web 'rompecabezas 3D madera mecánico distribuidor mayorista Chile ROKR Robotime': solo retail (Falabella marca ROBOTIME, Lider con kits Magideal de engranajes, packs de vendedores chinos en MercadoLibre). Sin importador ni mayorista con precio."
     }
   ]
 }
