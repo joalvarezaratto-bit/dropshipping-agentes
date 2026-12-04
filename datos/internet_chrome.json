@@ -711,6 +711,17 @@
     }
    ],
    "conclusion": "Ningún producto con demanda probada llega a 20% neto si cada pedido cuesta $5.000 en anuncios: las tiendas que venden así compran más barato que el precio Dropi. El carril solo funciona si el anuncio cuesta ≤ ~$3.000 por pedido."
+  },
+  {
+   "fecha": "2026-12-04",
+   "que": "Precios mayoristas / importación para cortadora inalámbrica 2 baterías y limpiadora a vapor 2500W (para bajar el costo vs Dropi)",
+   "hallazgos": [
+    "Cortadora 2 baterías: Importadora Dalí la vende al público a $18.450 (normal $20.500, sin stock) https://importadoradali.cl/producto/cortadora-pasto-inalambrica-48vf/ (2026-12-04): igual que Dropi Chamos Store $18.500. No muestra precio por cantidad.",
+    "Limpiadora vapor 2500W: Easy (vendedor Innovarte) al público $24.990 (normal $34.990) https://www.easy.cl/limpiador-a-vapor-2500w-1-2l-6-niveles-blanco-mkvsv4im5e/p (2026-12-04); Paris $31.990–38.990. Dropi $17.990.",
+    "Alibaba (resultados de búsqueda, estimado): limpiadora 2500W ~US$24–26 por 1–2 unidades, ~US$14–21 desde 500–1.000 unidades; cortadora 21V 2 baterías ~US$26 + envío. Con flete, arancel e IVA, en cantidades chicas sale igual o más caro que Dropi.",
+    "No se encontró mayorista chileno con lista de precios por volumen para estos productos (búsquedas web 2026-12-04)."
+   ],
+   "conclusion": "Comprar por mayor no baja el costo a nuestra escala: Dropi ya está cerca del precio de importador. Las tiendas con anuncios ganan cobrando ~2 veces (Valkyria $42.990 vs Easy $24.990). La única incógnita real es cuánto cuesta cada pedido en anuncios."
   }
  ]
 }
