@@ -4532,5 +4532,118 @@
         "sensor estacionamiento"
       ]
     }
+  },
+  "anuncios": {
+    "tiendas_revisadas": [
+      "smartket.cl",
+      "coloresshop.com",
+      "compraquisantiago.com",
+      "alinclusivechile.com",
+      "hogarychicheschile.cl"
+    ],
+    "ideas_buscadas": [
+      "Picador eléctrico 2 L de acero (4 cuchillas)",
+      "Mini afilador eléctrico de cuchillos",
+      "Removedor de callos eléctrico recargable",
+      "Pistola lanzadora de burbujas tipo bazooka",
+      "Baliza/luz de advertencia LED para auto (LightGuardian)",
+      "Ventilador con foco 2 en 1 (ampolleta ventilador)",
+      "Juego de mesa Basta 2.0 electrónico",
+      "Boquilla de alta presión para manguera (Hidromax)",
+      "Raspador removedor de silicona / calafateo",
+      "Lámpara de escritorio conejito/vaquita con sacapuntas",
+      "Repelente ultrasónico de plagas (Pest Reject, 220V)",
+      "Esponja/cepillo antiempañante para vidrios de auto"
+    ],
+    "rondas": [
+      {
+        "fecha": "2026-12-04",
+        "hora": "12:38",
+        "tiendas": [
+          "smartket.cl",
+          "coloresshop.com",
+          "compraquisantiago.com",
+          "alinclusivechile.com"
+        ],
+        "ideas": 12,
+        "en_dropi": 9,
+        "pasan": [],
+        "descartados": [
+          {
+            "producto": "Picador eléctrico 2 L de acero (4 cuchillas)",
+            "precio_tienda": "smartket.cl $19.990 (https://smartket.cl/products/picador-electrico-2-litros); anuncio activo desde 12-may-2026",
+            "dropi": "Dropi Tropi Market $8.990 stock 310",
+            "por_que": "no pasa cuenta: -13% con CPA $3.000 (costo 45% del precio)"
+          },
+          {
+            "producto": "Mini afilador eléctrico de cuchillos",
+            "precio_tienda": "coloresshop.com $21.990 (https://coloresshop.com/products/mini-afilador-electrico-profesional)",
+            "dropi": "Dropi Importadora Tendenza $1.990 stock 172 (verificado)",
+            "por_que": "pasa cuenta (22,3%) pero sin señal de ganador: en Biblioteca de Meta Chile no hay tiendas chilenas con anuncios de afilador eléctrico ≥30 días (solo páginas extranjeras en inglés desde oct-2026)"
+          },
+          {
+            "producto": "Removedor de callos eléctrico recargable",
+            "precio_tienda": "smartket.cl $12.990, compraquisantiago.com $19.990, coloresshop.com $20.990–22.990",
+            "dropi": "Dropi Anacaona $3.500 stock 451 / Oferfly (lápiz) $2.700 stock 511",
+            "por_que": "no pasa: 10% a $19.990 y negativo a $12.990 (competencia a $12.990)"
+          },
+          {
+            "producto": "Pistola lanzadora de burbujas tipo bazooka",
+            "precio_tienda": "compraquisantiago.com $19.990",
+            "dropi": "Dropi Tendenza $5.990 agotado; Diamac $5.990 stock 1",
+            "por_que": "sin stock ≥50 en Dropi"
+          },
+          {
+            "producto": "Baliza/luz de advertencia LED para auto (LightGuardian)",
+            "precio_tienda": "coloresshop.com $22.990",
+            "dropi": "no encontrado (solo baliza parabrisas $12.990, otro producto)",
+            "por_que": "no está en Dropi"
+          },
+          {
+            "producto": "Ventilador con foco 2 en 1 (ampolleta ventilador)",
+            "precio_tienda": "compraquisantiago.com $19.990",
+            "dropi": "Dropi Meibo.cl $7.900 stock 158",
+            "por_que": "no pasa cuenta: -8,5%"
+          },
+          {
+            "producto": "Juego de mesa Basta 2.0 electrónico",
+            "precio_tienda": "smartket.cl $12.990",
+            "dropi": "Dropi Casa Vital $4.990 stock 726",
+            "por_que": "no pasa cuenta (-38%) y marca registrada"
+          },
+          {
+            "producto": "Boquilla de alta presión para manguera (Hidromax)",
+            "precio_tienda": "smartket.cl $14.990",
+            "dropi": "no encontrado",
+            "por_que": "no está en Dropi"
+          },
+          {
+            "producto": "Raspador removedor de silicona / calafateo",
+            "precio_tienda": "coloresshop.com $20.990",
+            "dropi": "no encontrado",
+            "por_que": "no está en Dropi"
+          },
+          {
+            "producto": "Lámpara de escritorio conejito/vaquita con sacapuntas",
+            "precio_tienda": "coloresshop.com $21.990 (https://coloresshop.com/products/lampara-escritorio-conejito-sacapuntas)",
+            "dropi": "Dropi Importadora Tendenza $2.600 stock 996",
+            "por_que": "no pasa por poco: 19,9% con CPA $3.000 (necesita ≥20%)"
+          },
+          {
+            "producto": "Repelente ultrasónico de plagas (Pest Reject, 220V)",
+            "precio_tienda": "hogarychicheschile.cl 2x1 $19.990; coloresshop.com 2x1 $21.990",
+            "dropi": "Dropi Importadora Oferfly $1.650 c/u stock 247",
+            "por_que": "señal fuerte (Hogar y Chiches anuncia desde 27-ene-2026 + 6 tiendas en nov-2026) pero el mercado lo vende 2x1: costo $3.300 → 11% a $19.990 y 17% a $21.990; no pasa"
+          },
+          {
+            "producto": "Esponja/cepillo antiempañante para vidrios de auto",
+            "precio_tienda": "coloresshop.com $19.990",
+            "dropi": "Dropi Millaray pack 2 $3.250 stock 87",
+            "por_que": "no pasa cuenta: 11%"
+          }
+        ],
+        "resumen": "12 ideas de 4 tiendas chilenas con 'paga al recibir' (Smartket, Colores Shop, Compraquí Santiago, AllInclusive); 9 están en Dropi con stock pero ninguna pasa todo. El mini afilador pasa la cuenta pero no tiene anuncios chilenos de 30+ días, y el repelente tiene la mejor señal pero el mercado lo vende 2x1 y deja ~11%."
+      }
+    ]
   }
 }
