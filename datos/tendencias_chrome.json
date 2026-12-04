@@ -85,6 +85,18 @@
     {
       "busqueda": "regalos originales",
       "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "cosas para camping",
+      "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "productos para la playa",
+      "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "limpieza hogar trucos",
+      "fecha": "2026-12-04"
     }
   ],
   "productos": [
@@ -503,6 +515,31 @@
       "ratio": 0,
       "prometedor": false,
       "carril_sugerido": "anuncios"
+    },
+    {
+      "fecha": "2026-12-04",
+      "nombre": "Bolso organizador de camping con compartimentos (para cocinilla, cartuchos y utensilios)",
+      "busqueda": "cosas para camping",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 164500,
+        "links": [
+          "https://www.tiktok.com/@/video/7574648148002475294"
+        ],
+        "resumen": "Video 'Ideal para llevar de acampada o picnic' (2025-11-20): bolso tipo caja de lona verde oliva con divisiones donde caben cocinilla, cartuchos de gas, ollas y utensilios; engancha por el orden 'todo en su lugar' de la estética camping/glamping."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "bolso-organizador-camping",
+        "precio_mediana_con_ventas_clp": 19980,
+        "max_vendidos": "+100 vendidos",
+        "top10_llega_manana": 2,
+        "lectura": "1.251 resultados. La única publicación con +100 vendidos es otro producto: 'Bolso Organizador Gigante 150 l para camping y hogar' a $19.980 (tipo bolsa de mudanza). Los bolsos organizadores de camping con compartimentos como el del video son internacionales de $9.047 a $124.523 sin vendidos visibles: no hay demanda probada del modelo exacto."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Sin costo Dropi: sesión de Dropi cerrada en esta corrida. La mediana con ventas ($19.980) es de otro producto, por eso ratio 0."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -514,7 +551,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-04 19:00: las 15 búsquedas de la rotación se usaron en los últimos 10 días, así que se tomaron las 3 más antiguas (usadas el 01-12): 'cosas utiles para el auto', 'organizacion hogar ideas', 'regalos originales'. TikTok mostró 'Hubo un problema' en la primera carga (se reintentó una vez con su botón, sin sesión). Ningún producto concreto nuevo con 10.000+ me gusta que pase los filtros: solo recopilaciones, luces LED/portavasos eléctricos y un estante que ya estaba. Sugerencia: ampliar la rotación con búsquedas nuevas.",
+  "nota_ultima_corrida": "2026-12-04 19:15: rotación agotada (las 15 búsquedas usadas en los últimos 10 días); se usaron las 3 más antiguas (del 2026-12-02). 1 producto nuevo, no prometedor. Dropi cerrado. Captcha de TikTok en la 3ª búsqueda (no resuelto).",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -586,6 +623,11 @@
       "me_gusta": 62200,
       "producto": "Ideas de regalos originales parte 3",
       "motivo": "recopilación de regalos personalizados"
-    }
+    },
+    "Cocinilla de camping 1000/10 (18.600 me gusta, video 7701063667659722004): ya vista ('mini cocinilla camping a cartucho')",
+    "Manta/toalla de playa antiarena (47.700 me gusta, video 7532879359443488022, colaboración pagada): ya vista",
+    "Mesita de camping Decathlon (13.400): marca y voluminosa",
+    "Esenciales de belleza para la playa (28.700): cosméticos",
+    "Búsqueda 'limpieza hogar trucos': videos de trucos caseros (vinagre, bicarbonato), no productos; TikTok mostró captcha de deslizador y no se resolvió"
   ]
 }
