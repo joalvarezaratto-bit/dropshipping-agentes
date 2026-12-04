@@ -1,6 +1,69 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-04T15:03:20Z",
+   "fin": "2026-12-04T15:30:00Z",
+   "acciones": [
+    "Dropi: 0 pasan; arrancador casi",
+    "Legal P-221 en_riesgo → filtrado",
+    "Mayoristas: arrancador sin precio",
+    "Sin Cazador (cola+filtrado=13≥10); sin TikTok nuevo; analistas y Juez no corrieron (Juez a las 23 UTC)"
+   ],
+   "agentes": [
+    "dropi-radar",
+    "dropi-calculador",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "mayoristas-buscador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras nuevas"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "0 pasan, 1 casi"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-221"
+     ],
+     "resultado": "ok",
+     "nota": "en_riesgo SEC/Subtel"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-221"
+     ],
+     "resultado": "ok",
+     "nota": "pasa"
+    },
+    {
+     "agente": "mayoristas-buscador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "sin precio mayorista"
+    }
+   ],
+   "fallas": [],
+   "busquedas_aprox": 25,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 14,
+    "descartado": 131,
+    "espera_costo": 35,
+    "filtrado": 13
+   },
+   "resumen": "Turno recortado: ningún producto de Dropi pasa la fórmula; P-221 pasó Legal con riesgo y el arrancador no tiene costo bajo el techo."
+  },
+  {
    "inicio": "2026-12-03T23:03:07Z",
    "fin": "2026-12-03T23:50:00Z",
    "acciones": [

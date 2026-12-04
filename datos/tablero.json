@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T23:50:00Z",
+ "actualizado": "2026-12-04T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -19489,15 +19489,30 @@
     "fuente": "datos/tendencias_chrome.json"
    },
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-03",
    "historial": [
     {
      "fecha": "2026-12-03",
      "etapa": "cola",
      "nota": "Equipo TikTok: único que sigue (ola subiendo)"
+    },
+    {
+     "fecha": "2026-12-04",
+     "etapa": "legal",
+     "nota": "Regulatorio en_riesgo (SEC/Subtel por confirmar), marcas pasa → filtrado"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "nota": "Batería de litio USB sin cargador de pared; sin protocolo SEC propio hallado (no confirmado); control remoto podría requerir homologación Subtel; vender solo con cable USB y pedir UN38.3/IEC 62133 al proveedor. No pasa a TEST sin confirmar."
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "nota": "Genérico sin marca; patentes solo estimadas."
+    }
+   }
   }
  ]
 }

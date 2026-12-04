@@ -3,53 +3,49 @@
  "nota": "Equipos por página (pedido del dueño 2026-12-01): Dropi, AliExpress y Mayoristas chilenos. 'pedidos' lo escribe el Director con lo que piden el Radar de Dropi, el Buscador de AliExpress y el Buscador de mayoristas; lo leen los exploradores del Mac (/dropi, /aliexpress, /mayoristas). 'informes' guarda lo que decidió cada equipo (últimos 14 por equipo).",
  "pedidos": {
   "dropi": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "palabras": [
-    "medidor consumo electrico enchufe",
-    "enchufe inteligente wifi",
-    "temporizador enchufe digital",
-    "bascula colgante digital",
-    "tester cable red rj45",
-    "pistola engrasadora",
-    "cargador pilas recargables aa aaa",
-    "detector cables pared",
-    "cortador tubos pvc",
-    "set llaves allen hexagonales"
+    "compresor aire portatil inflador electrico",
+    "limpiador ultrasonico joyas lentes",
+    "mini proyector portatil",
+    "impresora termica etiquetas",
+    "camara seguridad wifi interior",
+    "timbre inalambrico",
+    "sensor movimiento luz led",
+    "lampara uv secador uñas",
+    "localizador llaves bluetooth",
+    "sierra circular mini inalambrica"
    ]
   },
   "aliexpress": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "buscar": [
-    {
-     "nombre": "Arrancador de baterías portátil 12V sin marca",
-     "precio_ml_clp": 30290,
-     "techo_con_factura_clp": 10440
-    },
-    {
-     "nombre": "Sierra caladora adaptador para taladro",
-     "precio_ml_clp": 9490,
-     "techo_con_factura_clp": 2144
-    }
+    "jump starter portátil 12V",
+    "car jump starter power bank"
    ]
   },
   "mayoristas": {
-   "fecha": "2026-12-03",
+   "fecha": "2026-12-04",
    "buscar": [
-    {
-     "nombre": "Arrancador de baterías portátil 12V sin marca",
-     "precio_ml_clp": 30290,
-     "techo_con_factura_clp": 10440
-    },
-    {
-     "nombre": "Sierra caladora adaptador para taladro",
-     "precio_ml_clp": 9490,
-     "techo_con_factura_clp": 2144
-    }
+    "arrancador de batería auto",
+    "partidor batería portátil"
    ]
   }
  },
  "informes": {
   "dropi": [
+   {
+    "fecha": "2026-12-04",
+    "elegidos": [],
+    "descartados": [
+     "Aspiradora auto 6000Pa",
+     "Piscina inflable 60cm",
+     "Hamaca doble verano",
+     "Kit crimpeadora RJ45",
+     "~50 más del 03-04/12"
+    ],
+    "resumen": "Ninguno pasa. Solo el arrancador de baterías es casi (Dropi $12.350 vs techo $10.440); se pidió a AliExpress y mayoristas."
+   },
    {
     "fecha": "2026-12-01",
     "elegidos": [],
@@ -98,6 +94,14 @@
    }
   ],
   "mayoristas": [
+   {
+    "fecha": "2026-12-04",
+    "elegidos": [],
+    "descartados": [
+     "Arrancador baterías: sin mayorista con precio público"
+    ],
+    "resumen": "Solo retail ≥$30.000; sin costo real bajo $10.440."
+   },
    {
     "fecha": "2026-12-01",
     "elegidos": [],
