@@ -2264,6 +2264,46 @@
     {
       "palabra": "jardin",
       "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "medidor consumo",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "enchufe inteligente",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "temporizador",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "bascula",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "tester",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "engrasadora",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "cargador pilas",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "detector",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "cortador tubos",
+      "fecha": "2026-12-04"
+    },
+    {
+      "palabra": "llaves allen",
+      "fecha": "2026-12-04"
     }
   ],
   "nota_sesion": "2026-12-04 ~19:00: sesión de Dropi ABIERTA. Comprador buscó el foco con 12 palabras nuevas (sin hallazgos) y exploró 'herramienta' y 'jardin' (10 comparados con ML, ninguno prometedor). Otros que cumplían filtros pero no se leyeron en ML (tope de 10): Juego Caja Set Dados Chich (IMPORTCLICK, $13.990, stock 300), Kit Herramientas Redes Crimpeadora (ROSA, $10.990, stock 100), Pack 2 lámparas solares (OFERFLY, $3.700, stock 738), Kit 4 estaca solar (TENDENZA, $9.500, stock 915), Set Jardinería Herramientas (COMPRAFACIL, $8.990, stock 300), Regadera de jardín solar (TENDENZA, $9.750, stock 475), Luces solares lirio (TROPI MARKET, $4.500, stock 414).",
@@ -4844,6 +4884,70 @@
         "Casco bicicleta profesional ruta/MTB (Dropi $13.990 · ML $14.657)",
         "Parlante Bluetooth para bicicleta (Dropi $6.000 · ML $8.557)"
       ]
+    },
+    {
+      "fecha": "2026-12-04",
+      "busco": "Explorador Dropi, corrida Mac 19:00 (pedido del Radar 2026-12-03)",
+      "palabras": [
+        "medidor consumo electrico enchufe",
+        "enchufe inteligente wifi",
+        "temporizador enchufe digital",
+        "bascula colgante digital",
+        "tester cable red rj45",
+        "pistola engrasadora",
+        "cargador pilas recargables aa aaa",
+        "detector cables pared",
+        "cortador tubos pvc",
+        "set llaves allen hexagonales"
+      ],
+      "palabras_cortas_probadas": [
+        "medidor consumo",
+        "enchufe inteligente",
+        "temporizador",
+        "bascula",
+        "tester",
+        "engrasadora",
+        "cargador pilas",
+        "detector",
+        "cortador tubos",
+        "llaves allen"
+      ],
+      "comparados_ml": [
+        {
+          "producto": "Crimpeadora Cableado Tester Rj45 Utp (kit en estuche)",
+          "dropi_clp": 11000,
+          "dropi_id": null,
+          "proveedor": "INTRA HERRAMIENTAS",
+          "stock": 99,
+          "ml": 12990,
+          "url_ml": "https://listado.mercadolibre.cl/tester-cable-red-rj45",
+          "cuenta": "formula_ml 12990 11000 → con factura -$2.575 (-19,8%); techo $4.365",
+          "resultado": "no: el mismo kit se vende a $10.995–$13.900 con +1000 vendidos; Dropi casi al precio de venta"
+        },
+        {
+          "producto": "Tester Digital Crimpeadora Rj45 Cat6",
+          "dropi_clp": 12500,
+          "dropi_id": null,
+          "proveedor": "INTRA HERRAMIENTAS",
+          "stock": 88,
+          "ml": 12938,
+          "url_ml": "https://listado.mercadolibre.cl/tester-cable-red-rj45",
+          "cuenta": "formula_ml 12938 12500 → con factura -$3.866 (-29,9%); techo $4.328",
+          "resultado": "no: en ML se vende a $12.076 (+500) y $12.938 (+1000), tiendas oficiales"
+        },
+        {
+          "producto": "Llaves Allen y Torx plegables 8 piezas (navaja)",
+          "dropi_clp": 2290,
+          "dropi_id": null,
+          "proveedor": "CHAMOS STORE / ANTHONY",
+          "stock": 200,
+          "ml": null,
+          "url_ml": "https://listado.mercadolibre.cl/llaves-allen-torx-plegable",
+          "cuenta": null,
+          "resultado": "no: sin demanda probada en ML (ninguna del top 10 con +100 vendidos; Kendo $7.790–$9.568 sin ventas visibles, el resto internacionales $7.199–$9.958)"
+        }
+      ],
+      "omitidos": "Sin resultados en Dropi: medidor de consumo, enchufe inteligente/wifi, temporizador de enchufe (solo temporizadores de cocina, visual para niños y de riego), báscula colgante (solo básculas de cocina/corporales), pistola engrasadora, cargador de pilas, detector de cables (solo detectores de billetes, oxímetro y un detector de metales puntero), cortador de tubos. Multímetros y pinza amperimétrica aparecen ('tester') pero no estaban pedidos; la pinza ya se cotizó el 03-12."
     }
   ]
 }
