@@ -19524,7 +19524,7 @@
    "precio_estimado_clp": 39990,
    "carril": "anuncios",
    "fuente": "ronda_anuncios",
-   "estado": "candidato_anuncios",
+   "estado": "prueba_PA-01",
    "evidencia": "Biblioteca de anuncios Meta Chile 2026-12-04: Atrevitty (atrevity.com) anuncia 'Collar Corazón A mi Hija + Caja Rosa Eterna' a $39.990 desde 31-jul-2025 (24 anuncios activos; collar distinto, con tarjeta); Moments Love 14 anuncios desde 15-jun-2026; Luxury Love Shop 9 desde 2-sep-2026 (collares $32.300-52.300); Detodo.cl (bienbuenochile.com) Abrazo Infinito 2x1 $19.990.",
    "costo_dropi": {
     "collar": "Importadora Oferfly, ID 99438, $3.500, stock 234, Ñuñoa",
@@ -19575,6 +19575,11 @@
      "fecha": "2026-12-04",
      "etapa": "juez+mentores",
      "nota": "mejor puntaje del carril anuncios (58 vs foco 38, vapor 24)"
+    },
+    {
+     "fecha": "2026-12-04",
+     "etapa": "dueño",
+     "nota": "elegido para PA-01; el dueño pide la muestra del set (collar + caja juntos)"
     }
    ]
   }

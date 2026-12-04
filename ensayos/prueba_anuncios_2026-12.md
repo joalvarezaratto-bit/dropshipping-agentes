@@ -1,6 +1,6 @@
 # Prueba chica: anuncios + Dropi contra entrega (plan, 2026-12-03)
 
-**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). **Producto elegido por los agentes (2026-12-04): foco solar tipo cámara con sensor** (reemplaza a la pizarra). Juez: HOLD (ver abajo). Falta la muestra; no se gasta en anuncios hasta revisarla.
+**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). **Producto elegido (2026-12-04): set collar "Te amo en 100 idiomas" + caja rosa eterna LED (P-222)**, el mejor puntaje del equipo (Juez HOLD 58). El dueño dijo el 2026-12-04 que pide la muestra. El foco solar queda en pausa (Juez HOLD 38). No se gasta en anuncios hasta revisar la muestra.
 
 ## Qué queremos saber (una sola cosa)
 **Cuánto cuesta en anuncios conseguir cada pedido** (CPA). Todo lo demás depende de eso.
@@ -14,7 +14,7 @@ Además se miden: % de pedidos confirmados, % entregados (rechazos) y el flete r
 
 Cuenta hecha con `herramientas/formula_anuncios.py` (con factura del proveedor; flete $5.000, rechazo 20% y recaudo 3% siguen estimados hasta tener datos).
 
-## Producto elegido (decisión de los agentes, 2026-12-04)
+## Foco solar (elegido primero el 2026-12-04; en pausa desde que entró el set P-222)
 **Foco solar LED tipo cámara de seguridad con sensor de movimiento**: Chamos Store, Dropi ID 191968, SKU 2178T.
 - Costo Dropi $4.200 · stock 1.995 · bodega Macul · proveedor verificado · garantía 10 días (incompleto, mal funcionamiento, roto, diferente).
 - Ficha: carga solar, se enciende al detectar movimiento, plástico, pared o techo, 1 W, sin WiFi, "incluye 1 foco". La foto muestra un control remoto que la descripción no nombra: no prometerlo hasta ver la muestra.
@@ -80,9 +80,9 @@ Parte de esa plata vuelve como ventas; la pérdida máxima real es menor que el 
 - Flete real contra entrega a Santiago y regiones.
 
 ## Pasos del dueño antes de partir (en orden; los agentes no pueden hacerlos)
-1. **Pedir la muestra** del foco solar en Dropi (ficha 191968, Chamos Store → "Solicitar muestra"). Revisar si trae control remoto. Anotar cuánto cobraron de envío y cuántos días tardó (son el flete y plazo reales).
+1. **Pedir la muestra del set** en Dropi: collar ficha 99438 + caja ficha 50072, los dos de Importadora Oferfly, **en el mismo pedido** si Dropi lo permite. Anotar: ¿llegó en 1 paquete o 2?, cuánto cobraron de envío, cuántos días tardó y si Oferfly da factura. Si llega antes del 12-dic y está bien, se alcanza Navidad; si no, se lanza a fines de enero (San Valentín).
 2. **WhatsApp Business** (app gratis) en un celular con un número para la tienda. Poner nombre, horario y un mensaje de bienvenida.
 3. **Página de Facebook + cuenta de Instagram** de la tienda (nombre neutro, no de marca ajena). Conectar el WhatsApp Business a la página.
 4. **Cuenta publicitaria en Meta** (desde Meta Business Suite) con tu tarjeta. No lanzar nada todavía.
 5. **Boletas**: para cobrar ventas hay que estar al día con el SII (ver `manuales/abrir_negocio.md`).
-6. Con la muestra en la mano: cargarlo al sol un día y grabar de noche los 3 videos de `ensayos/prueba_anuncios_foco_material.md` y mandarlos al chat. Los agentes revisan y arman la campaña (1 campaña, mensajes a WhatsApp, tope $60.000, 7–10 días).
+6. Con la muestra en la mano: revisar que la caja llegue entera, la luz prenda, el "te amo" se lea y el metal no manche; grabar los 3 videos de `ensayos/prueba_anuncios_set_material.md` y mandarlos al chat. Los agentes revisan y arman la campaña (1 campaña, mensajes a WhatsApp, tope $60.000, 7–10 días).
