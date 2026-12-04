@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -73,6 +73,18 @@
     {
       "busqueda": "productos para mascotas virales",
       "fecha": "2026-12-03"
+    },
+    {
+      "busqueda": "cosas utiles para el auto",
+      "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "organizacion hogar ideas",
+      "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "regalos originales",
+      "fecha": "2026-12-04"
     }
   ],
   "productos": [
@@ -502,7 +514,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-03 ~19:30: rotación de 15 búsquedas agotada (todas usadas en los últimos 10 días); se repitieron las 3 más antiguas (01-12). /search dio 'Hubo un problema'; se usó /search/video sin sesión. Dropi abierto.",
+  "nota_ultima_corrida": "2026-12-04 19:00: las 15 búsquedas de la rotación se usaron en los últimos 10 días, así que se tomaron las 3 más antiguas (usadas el 01-12): 'cosas utiles para el auto', 'organizacion hogar ideas', 'regalos originales'. TikTok mostró 'Hubo un problema' en la primera carga (se reintentó una vez con su botón, sin sesión). Ningún producto concreto nuevo con 10.000+ me gusta que pase los filtros: solo recopilaciones, luces LED/portavasos eléctricos y un estante que ya estaba. Sugerencia: ampliar la rotación con búsquedas nuevas.",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -519,5 +531,61 @@
     "Calzón para perras en celo (59,1 mil) y chaleco antiansiedad (18 mil): tallas",
     "Manta refrescante para mascotas (14,6 mil) y quitapelos (24,9 mil): ya vistos",
     "Botella agua+comida para perros (13,4 mil): ya está en tendencias"
+  ],
+  "descartados_tiktok_2026-12-04": [
+    {
+      "video": "https://www.tiktok.com/@/video/7558150893359664440",
+      "me_gusta": 11200,
+      "producto": "Portavasos que calienta y enfría para el auto",
+      "motivo": "se enchufa (12V)"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7639154398454615318",
+      "me_gusta": 110800,
+      "producto": "Luces LED de ambiente para el interior del auto (NexRide)",
+      "motivo": "eléctrico/recargable con luces; se enchufa"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7383370229226671402",
+      "me_gusta": 363900,
+      "producto": "Recopilación 'car must haves' de Amazon",
+      "motivo": "no es un producto concreto"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7586781811292917013",
+      "me_gusta": 58600,
+      "producto": "'Mejores productos para autos de 2025' (Sam Ugalde)",
+      "motivo": "recopilación; el texto no dice qué producto"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7656322264161455382",
+      "me_gusta": 19800,
+      "producto": "Estante organizador extensible (Sara Blázquiz)",
+      "motivo": "ya está en productos (Estante organizador extensible para alacena)"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7705526753720044832",
+      "me_gusta": 11300,
+      "producto": "'Cosas que me ayudan en casa a tenerlo organizado'",
+      "motivo": "recopilación; la miniatura no deja ver un producto claro"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7678025285534518550",
+      "me_gusta": 82000,
+      "producto": "Ideas de regalos originales parte 1",
+      "motivo": "recopilación de regalos personalizados; temporada Navidad"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7700568431808023830",
+      "me_gusta": 80500,
+      "producto": "Regalos sentimentales para la pareja",
+      "motivo": "recopilación de regalos personalizados"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7681313534415850774",
+      "me_gusta": 62200,
+      "producto": "Ideas de regalos originales parte 3",
+      "motivo": "recopilación de regalos personalizados"
+    }
   ]
 }
