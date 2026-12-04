@@ -19513,6 +19513,70 @@
      "nota": "Genérico sin marca; patentes solo estimadas."
     }
    }
+  },
+  {
+   "id": "P-222",
+   "nombre": "Set regalo: collar 'Te amo en 100 idiomas' + caja rosa eterna con luz LED",
+   "descripcion": "Collar con dije corazón que proyecta 'te amo' en 100 idiomas, dentro de un set con caja de rosa eterna iluminada (LED a pila).",
+   "problema": "Qué regalar a la pareja, mamá o hija con algo emotivo y listo para entregar.",
+   "nicho": "regalos emocionales",
+   "publico": "Hombres y mujeres 20-50 que buscan regalo",
+   "precio_estimado_clp": 39990,
+   "carril": "anuncios",
+   "fuente": "ronda_anuncios",
+   "estado": "candidato_anuncios",
+   "evidencia": "Biblioteca de anuncios Meta Chile 2026-12-04: Atrevitty (atrevity.com) anuncia 'Collar Corazón A mi Hija + Caja Rosa Eterna' a $39.990 desde 31-jul-2025 (24 anuncios activos; collar distinto, con tarjeta); Moments Love 14 anuncios desde 15-jun-2026; Luxury Love Shop 9 desde 2-sep-2026 (collares $32.300-52.300); Detodo.cl (bienbuenochile.com) Abrazo Infinito 2x1 $19.990.",
+   "costo_dropi": {
+    "collar": "Importadora Oferfly, ID 99438, $3.500, stock 234, Ñuñoa",
+    "caja": "Importadora Oferfly, ID 50072, $2.800, stock 205, Ñuñoa",
+    "total": 6300,
+    "respaldo": "collar: Power Ecom 'Collar Trébol 100 Idiomas 18k' $4.000; caja: Tropi Market 'Osito rosa LED en cúpula' $3.900 (otro proveedor = otro paquete)",
+    "fecha": "2026-12-04"
+   },
+   "competencia_barata": "collar solo: Falabella $9.990-11.990, ML $7.090-9.990; set: insidestorechile.cl $16.990 (1 en stock, sin reseñas). Vender solo como set.",
+   "resenas": "AliExpress collar 100 idiomas 4,7★ 143 calificaciones, +1.000 vendidos (https://es.aliexpress.com/item/1005005522783254.html); set con caja 4,9★ 33 (https://es.aliexpress.com/item/1005005801992900.html), 2026-12-04",
+   "cuenta": "formula_anuncios.py $39.990 costo $6.300 con factura: CPA $3.000 39,7%; $6.000 30,3% ($12.111); $8.000 24,0%. Con 2 fletes: 11,5% (falla).",
+   "juez": {
+    "fecha": "2026-12-04",
+    "puntaje": 58,
+    "veredicto": "HOLD",
+    "falta": "1) Dropi/Oferfly confirman 1 paquete y 1 flete ≤ $7.000; 2) muestra del set en mano; 3) segundo proveedor (anotado arriba); 4) vender solo como set, sin 'plata 925', color de rosa surtido; 5) saber si Oferfly da factura",
+    "revisar_en": "al llegar la muestra (~2026-12-10/12); si no se puede lanzar al 12-dic, se pasa a enero para San Valentín"
+   },
+   "mentores": [
+    {
+     "mentor": "st-germain",
+     "nota": 6,
+     "veredicto": "lo probaría con cambios"
+    },
+    {
+     "mentor": "ben-heath",
+     "nota": 6,
+     "veredicto": "lo probaría con cambios"
+    },
+    {
+     "mentor": "andrey-rojas",
+     "nota": 6,
+     "veredicto": "lo probaría con cambios (con 35% de rechazo solo pasa si CPA < $5.000)"
+    },
+    {
+     "mentor": "cannobbio",
+     "nota": 6,
+     "veredicto": "lo probaría con cambios, primero la muestra"
+    },
+    {
+     "agente": "abogado-del-diablo",
+     "veredicto": "no sobrevive hoy: Navidad llega tarde y collar en Falabella a $9.990; revive para San Valentín con muestra y 1 paquete"
+    }
+   ],
+   "riesgos": "2 productos en 1 paquete sin confirmar; 'plata 925' dudosa (no decirlo); metal puede oscurecer; color de rosa al azar; caja puede llegar rota; ola de Navidad saturada.",
+   "historial": [
+    {
+     "fecha": "2026-12-04",
+     "etapa": "juez+mentores",
+     "nota": "mejor puntaje del carril anuncios (58 vs foco 38, vapor 24)"
+    }
+   ]
   }
  ]
 }

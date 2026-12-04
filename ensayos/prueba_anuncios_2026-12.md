@@ -34,6 +34,12 @@ Por qué Chamos Store: mismo modelo que las tiendas que venden, mucho stock y de
 - El Juez dijo que en Falabella/Sodimac estaba a ~$10.000-12.000, pero no lo confirmó. Revisado en sodimac.cl el 2026-12-04: lo más parecido es "Reflector Solar Cámara con Sensor 3.5 W" de Halux a $19.990 (15 opiniones).
 - Falta: muestra en mano (SEC, control, brillo, duración de noche), flete real de Dropi y confirmar que Chamos da factura. Si con datos reales y anuncio de $5.000 el neto queda bajo 20%, se descarta para anuncios. Revisar ~2026-12-14.
 
+### Nuevo candidato (2026-12-04): set collar "Te amo en 100 idiomas" + caja rosa eterna LED (P-222)
+Oferfly en Dropi: collar ID 99438 $3.500 + caja ID 50072 $2.800 = $6.300 → venta $39.990 (lo que cobra Atrevitty, que lo anuncia desde jul-2025). Con $6.000 de anuncio por pedido gana $12.111 (30%).
+**Juez: HOLD 58/100** (el mejor del carril). Mentores St-Germain, Ben Heath, Andrey Rojas y Cannobbio: 6/10, "lo probaría con cambios". Abogado del diablo: no para Navidad, sí para San Valentín si se cumple lo de abajo.
+Para pasar a TEST: (1) Dropi confirma que collar y caja van en **1 paquete y 1 flete ≤ $7.000**; (2) **muestra** del set en mano (llega entera, LED funciona, proyección se lee, metal no mancha); (3) segundo proveedor: Power Ecom collar trébol 100 idiomas $4.000 / Tropi Market osito rosa LED $3.900; (4) vender solo como set, sin decir "plata 925", "color de rosa surtido"; (5) saber si Oferfly da factura.
+Si no está listo para lanzar el 12-dic, se lanza a fines de enero para San Valentín.
+
 ### Consejo sobre la limpiadora a vapor 2500W (2026-12-04): NO
 Propuesta: Dropi Selecto $17.990 → $42.990 (Valkyria la anuncia desde mar-2026). Resultado:
 | Quién | Veredicto | Razón principal |
