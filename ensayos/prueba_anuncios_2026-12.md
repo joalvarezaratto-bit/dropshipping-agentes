@@ -1,6 +1,6 @@
 # Prueba chica: anuncios + Dropi contra entrega (plan, 2026-12-03)
 
-**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). Producto elegido por los agentes. No se gasta nada hasta que el dueño diga "partimos".
+**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). Producto **en revisión (2026-12-04)**: la pizarra depende de la ola de Navidad y ya hay 6+ tiendas bajando el precio a $19.990; se está revisando el foco solar tipo cámara con sensor (pack 3), con anuncios activos hace casi 4 meses en Chile. No pedir la muestra de la pizarra todavía. No se gasta nada hasta que el dueño diga "partimos".
 
 ## Qué queremos saber (una sola cosa)
 **Cuánto cuesta en anuncios conseguir cada pedido** (CPA). Todo lo demás depende de eso.
