@@ -20,7 +20,12 @@
         "buscapolo",
         "anemometro",
         "medidor humedad",
-        "gramera"
+        "gramera",
+        "detector gas",
+        "medidor co2",
+        "refractometro",
+        "medidor tds",
+        "medidor emf"
       ],
       "buscadas": [
         "multimetro",
@@ -37,7 +42,12 @@
         "buscapolo",
         "anemometro",
         "medidor humedad",
-        "gramera"
+        "gramera",
+        "detector gas",
+        "medidor co2",
+        "refractometro",
+        "medidor tds",
+        "medidor emf"
       ],
       "palabras_generales_pausadas": []
     },
@@ -58,7 +68,12 @@
         "pistola calor",
         "tercera mano",
         "cargador 18650",
-        "kit electronica"
+        "kit electronica",
+        "protoboard",
+        "estaño",
+        "termocontraible",
+        "esp32",
+        "cargador lipo"
       ],
       "buscadas": [
         "cautin",
@@ -75,7 +90,12 @@
         "pistola calor",
         "tercera mano",
         "cargador 18650",
-        "kit electronica"
+        "kit electronica",
+        "protoboard",
+        "estaño",
+        "termocontraible",
+        "esp32",
+        "cargador lipo"
       ],
       "palabras_generales_pausadas": []
     },
@@ -96,7 +116,12 @@
         "gps",
         "tester usb",
         "adaptador tipo c",
-        "mouse vertical"
+        "mouse vertical",
+        "repetidor wifi",
+        "adaptador ethernet",
+        "switch hdmi",
+        "lapiz optico",
+        "tableta grafica"
       ],
       "buscadas": [
         "destornillador precision",
@@ -113,7 +138,12 @@
         "gps",
         "tester usb",
         "adaptador tipo c",
-        "mouse vertical"
+        "mouse vertical",
+        "repetidor wifi",
+        "adaptador ethernet",
+        "switch hdmi",
+        "lapiz optico",
+        "tableta grafica"
       ],
       "palabras_generales_pausadas": []
     },
@@ -134,7 +164,12 @@
         "soporte moto",
         "camara auto",
         "hud",
-        "alarma moto"
+        "alarma moto",
+        "ampolleta led",
+        "detector radar",
+        "dashcam",
+        "carplay",
+        "radio auto"
       ],
       "buscadas": [
         "escaner obd2",
@@ -151,7 +186,12 @@
         "soporte moto",
         "camara auto",
         "hud",
-        "alarma moto"
+        "alarma moto",
+        "ampolleta led",
+        "detector radar",
+        "dashcam",
+        "carplay",
+        "radio auto"
       ],
       "palabras_generales_pausadas": []
     },
@@ -172,7 +212,12 @@
         "kit parches",
         "guantes ciclismo",
         "tronchacadenas",
-        "luz rueda"
+        "luz rueda",
+        "casco bicicleta",
+        "inflador co2",
+        "pedales",
+        "luz casco",
+        "alarma bicicleta"
       ],
       "buscadas": [
         "luz bicicleta",
@@ -189,7 +234,12 @@
         "kit parches",
         "guantes ciclismo",
         "tronchacadenas",
-        "luz rueda"
+        "luz rueda",
+        "casco bicicleta",
+        "inflador co2",
+        "pedales",
+        "luz casco",
+        "alarma bicicleta"
       ],
       "palabras_generales_pausadas": []
     },
@@ -210,7 +260,12 @@
         "pedernal",
         "filtro agua",
         "hornillo",
-        "radio emergencia"
+        "radio emergencia",
+        "kit supervivencia",
+        "visor nocturno",
+        "telemetro",
+        "linterna uv",
+        "bolsa estanca"
       ],
       "buscadas": [
         "señuelo",
@@ -227,7 +282,12 @@
         "pedernal",
         "filtro agua",
         "hornillo",
-        "radio emergencia"
+        "radio emergencia",
+        "kit supervivencia",
+        "visor nocturno",
+        "telemetro",
+        "linterna uv",
+        "bolsa estanca"
       ],
       "palabras_generales_pausadas": []
     },
@@ -248,7 +308,12 @@
         "luz video",
         "brazo microfono",
         "luz rgb",
-        "microfono condensador"
+        "microfono condensador",
+        "microfono inalambrico",
+        "metronomo",
+        "mezcladora",
+        "pedal guitarra",
+        "interfaz audio"
       ],
       "buscadas": [
         "microfono corbatero",
@@ -265,7 +330,12 @@
         "luz video",
         "brazo microfono",
         "luz rgb",
-        "microfono condensador"
+        "microfono condensador",
+        "microfono inalambrico",
+        "metronomo",
+        "mezcladora",
+        "pedal guitarra",
+        "interfaz audio"
       ],
       "palabras_generales_pausadas": []
     },
@@ -286,7 +356,12 @@
         "punta imantada",
         "atornillador",
         "goniometro",
-        "kit puntas"
+        "kit puntas",
+        "pirograbador",
+        "engrapadora",
+        "cortador vidrio",
+        "extractor tornillos",
+        "nivel digital"
       ],
       "buscadas": [
         "juego dados",
@@ -303,7 +378,12 @@
         "punta imantada",
         "atornillador",
         "goniometro",
-        "kit puntas"
+        "kit puntas",
+        "pirograbador",
+        "engrapadora",
+        "cortador vidrio",
+        "extractor tornillos",
+        "nivel digital"
       ],
       "palabras_generales_pausadas": []
     }
@@ -3873,6 +3953,65 @@
       "pasan": [],
       "casi": [],
       "resumen": "Dropi redirigió a /auth/login: no se buscó nada. El dueño debe volver a entrar a Dropi en Chrome. Además, las 8 secciones ya agotaron sus palabras: la próxima ronda con sesión debe sacar 5 nuevas por sección de los más vendidos de ML."
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "21:42",
+      "palabras": 40,
+      "productos_vistos": 137,
+      "revisados_ml": 13,
+      "pasan": [],
+      "casi": [],
+      "quedaron_fuera": 0,
+      "revisados": [
+        "Medidor TDS pureza agua lápiz (Dropi $3.000 · ML $2.754)",
+        "Duplicador de contornos 120 mm (Dropi $2.500 · ML $2.509)",
+        "Medidor presión neumáticos digital (Dropi $5.490 · ML $6.472)",
+        "Medidor torque angular 1/2\" (Dropi $5.500 · ML $4.745)",
+        "Medidor remarcador de agua 1/2\" (Dropi $7.990 · ML $5.813)",
+        "Micrófono inalámbrico solapa dual 2 TX (Dropi $12.990 · ML $8.090)",
+        "Repetidor WiFi tipo enchufe (Dropi $4.900 · ML $6.689)",
+        "Lápiz táctil capacitivo doble punta (Dropi $2.000 · ML $4.491)",
+        "Ampolleta LED faros auto C6 36W (Dropi $9.990 · ML $4.490)",
+        "Engrapadora profesional 414 metal (Dropi $10.990 · ML $5.600)",
+        "Set extractor de tornillos rotos (Dropi $5.500 · ML $4.890)",
+        "Casco bicicleta profesional ruta/MTB (Dropi $13.990 · ML $14.657)",
+        "Parlante Bluetooth para bicicleta (Dropi $6.000 · ML $8.557)"
+      ],
+      "sin_resultado_en_dropi": [
+        "detector gas",
+        "medidor co2",
+        "refractometro",
+        "medidor tds",
+        "medidor emf",
+        "protoboard",
+        "termocontraible",
+        "esp32",
+        "cargador lipo",
+        "repetidor wifi",
+        "adaptador ethernet",
+        "switch hdmi",
+        "lapiz optico",
+        "detector radar",
+        "dashcam",
+        "inflador co2",
+        "pedales",
+        "luz casco",
+        "alarma bicicleta",
+        "kit supervivencia",
+        "visor nocturno",
+        "telemetro",
+        "linterna uv",
+        "bolsa estanca",
+        "metronomo",
+        "pedal guitarra",
+        "interfaz audio",
+        "pirograbador",
+        "cortador vidrio",
+        "nivel digital"
+      ],
+      "nota": "Las 8 secciones estaban sin palabras: el Jefe eligió 40 nuevas técnicas/nicho. Los tipos dropi-buscador/dropi-verificador-ml no estaban cargados en la sesión: se usaron agentes general-purpose (sonnet) con esas mismas instrucciones; 2 verificadores (lo que pide la tarea programada) porque fueron solo 13 productos.",
+      "resumen": "30 de las 40 palabras no existen en Dropi (no hay refractómetros, dashcams, pedales ni pedales de guitarra); lo técnico que sí hay se vende en ML al mismo precio o más barato que el costo de Dropi. 0 pasan y 0 casi: ninguno de los 13 revisados dio ganancia positiva con factura."
     }
   ],
   "criterio_palabras": "Desde 2026-12-01 noche (pedido del dueño: 'Sí, reorienta'): productos LIVIANOS (menos de 0,5 kg ideal, máximo 1 kg) y TÉCNICOS o de nicho, que la gente busca por modelo (ej.: pinza amperimétrica ST181, P-199). Precio en ML $12.000–40.000. Nada de hogar genérico, cocina, almohadas ni muebles: la búsqueda en toda la web mostró que ahí el flete y la competencia se comen el margen. Palabras de 1–2 términos como las escriben los proveedores de Dropi.",
