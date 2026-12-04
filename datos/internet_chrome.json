@@ -670,6 +670,47 @@
      "veredicto": "elegido para PA-01 (reemplaza a la pizarra)"
     }
    ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "que": "Buscar reemplazo del foco solar (Juez HOLD): productos con anuncios 'paga al recibir' activos hace meses en Chile, precio de la tienda vs costo Dropi, cuenta con anuncio de $5.000 por pedido",
+   "regla": "para 20% neto con anuncio de $5.000: precio $29.990 con costo ≤ $5.000, o $34.990–39.990 con costo ≤ $8.000 (formula_anuncios.py)",
+   "productos": [
+    {
+     "producto": "Consola retro (game stick)",
+     "tienda": "Smartket.cl $27.990, anuncios desde 14-ago-2026 (7 versiones)",
+     "dropi": "$17.000–20.000 (Oferfly, Importadora RVG)",
+     "veredicto": "no: costo cerca del precio"
+    },
+    {
+     "producto": "Cortadora/podadora inalámbrica 48V con 2 baterías",
+     "tienda": "tiendavalkyria.com $39.990 (/products/cortacesped-inalambrica-88v2bat), anuncios desde 7-dic-2025 (~27 versiones)",
+     "dropi": "Chamos Store $18.500; Oferfly $20.000",
+     "cuenta": "14% con anuncio $3.000; 7,8% con $5.000",
+     "veredicto": "no: demanda muy probada pero costo Dropi ~46% del precio"
+    },
+    {
+     "producto": "Limpiadora a vapor 2500W",
+     "tienda": "tiendavalkyria.com $42.990, anuncios desde 19-mar-2026 (11 versiones); allinclusivechile desde 2-jun-2026",
+     "dropi": "Selecto $17.990; Vida y Hogar $19.500",
+     "cuenta": "19,7% con $3.000; 13,9% con $5.000",
+     "veredicto": "casi: el mejor de la ronda pero no llega a 20% con $5.000; eléctrico (SEC)"
+    },
+    {
+     "producto": "Perchero mágico para pantalones, lleva 3 paga 1",
+     "tienda": "tiendavalkyria.com $24.990, anuncios desde 16-jun-2026 (9 versiones)",
+     "dropi": "Meibo x3 $4.800; Ventmar 1 u $2.300",
+     "cuenta": "19,9% con $3.000; 9,9% con $5.000",
+     "veredicto": "no con $5.000"
+    },
+    {
+     "producto": "Cepillo a vapor para mascotas",
+     "tienda": "anuncios de 7 tiendas, casi todos desde nov-dic 2026, a $14.990–22.990",
+     "dropi": "Wowi $2.100; Diamac $3.500",
+     "veredicto": "no: ola de Navidad y guerra de precios"
+    }
+   ],
+   "conclusion": "Ningún producto con demanda probada llega a 20% neto si cada pedido cuesta $5.000 en anuncios: las tiendas que venden así compran más barato que el precio Dropi. El carril solo funciona si el anuncio cuesta ≤ ~$3.000 por pedido."
   }
  ]
 }
