@@ -1,6 +1,6 @@
 # Prueba chica: anuncios + Dropi contra entrega (plan, 2026-12-03)
 
-**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). **Producto elegido por los agentes (2026-12-04): foco solar tipo cámara con sensor** (reemplaza a la pizarra). Falta que el dueño pida la muestra y diga "partimos". No se gasta nada antes.
+**Estado:** presupuesto elegido por el dueño: **$60.000** (1 producto). **Producto elegido por los agentes (2026-12-04): foco solar tipo cámara con sensor** (reemplaza a la pizarra). Juez: HOLD (ver abajo). Falta la muestra; no se gasta en anuncios hasta revisarla.
 
 ## Qué queremos saber (una sola cosa)
 **Cuánto cuesta en anuncios conseguir cada pedido** (CPA). Todo lo demás depende de eso.
@@ -26,6 +26,13 @@ Cuenta hecha con `herramientas/formula_anuncios.py` (con factura del proveedor; 
 
 Por qué Chamos Store: mismo modelo que las tiendas que venden, mucho stock y descripción que calza con la foto. Anthony ($4.200) es igual; Tropi Market ($3.900) e Innosam/Rali ($4.990) quedan de respaldo.
 **Pizarra LED (antes elegida): en pausa.** Sus anuncios en Chile son una ola de Navidad (desde el 4-nov) y ya hay tiendas a $19.990, donde casi no deja ganancia. Su material queda en `ensayos/prueba_anuncios_pizarra_material.md`.
+
+### Juez (2026-12-04): HOLD, 38/100 — no se gasta en anuncios todavía
+- Margen neto con la cuenta: 19,4% con anuncio de $3.000 por pedido y 3,8% con $6.000 (valor normal de Meta Chile según la herramienta). El Juez exige 20% neto para TEST: no llega.
+- La competencia vende 3 por $26.990; nosotros 2 por $29.990.
+- Riesgos: control remoto (la foto lo muestra), sello SEC de la batería, poca carga solar en invierno, rechazos contra entrega.
+- El Juez dijo que en Falabella/Sodimac estaba a ~$10.000-12.000, pero no lo confirmó. Revisado en sodimac.cl el 2026-12-04: lo más parecido es "Reflector Solar Cámara con Sensor 3.5 W" de Halux a $19.990 (15 opiniones).
+- Falta: muestra en mano (SEC, control, brillo, duración de noche), flete real de Dropi y confirmar que Chamos da factura. Si con datos reales y anuncio de $5.000 el neto queda bajo 20%, se descarta para anuncios. Revisar ~2026-12-14.
 
 ## Cómo se vende (lo más simple para una prueba)
 1. Anuncio en Instagram/Facebook con un video corto del producto en uso.
