@@ -1,6 +1,79 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-04T23:03:09Z",
+   "fin": "2026-12-04T23:20:00Z",
+   "acciones": [
+    "Equipo TikTok: 6 productos analizados, 0 candidatos",
+    "Equipo Dropi: radar pidió 10 palabras; calculador 0 pasan, 2 casi",
+    "Pedidos nuevos a AliExpress y mayoristas (arrancador, malla sombra)",
+    "Sin Juez: ningún producto en etapa juez"
+   ],
+   "agentes": [
+    "tiktok-radar-global",
+    "tiktok-analista-de-ola",
+    "tiktok-analista-de-creativos",
+    "tiktok-jefe-de-tendencias",
+    "dropi-radar",
+    "dropi-calculador"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "1 idea sin confirmar y 3 repetidos; sitios sin acceso"
+    },
+    {
+     "agente": "tiktok-analista-de-ola",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "solo el bolso de camping con ventana abierta"
+    },
+    {
+     "agente": "tiktok-analista-de-creativos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "puntajes 6-8, links de video incompletos"
+    },
+    {
+     "agente": "tiktok-jefe-de-tendencias",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "cola vacía, ningún candidato"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras estimadas, sin búsquedas web"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "0 pasan, 2 casi, 17 no"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada en corridas anteriores; sin costo real nuevo",
+    "Turno recortado: sin Legal/analistas/Juez por falta de productos en esas etapas"
+   ],
+   "busquedas_aprox": 28,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 13,
+    "proveedores": 0,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 131
+   },
+   "resumen": "Turno recortado. Dropi 0 pasan y 2 casi; TikTok sin candidatos (bolso de camping espera costo Dropi). No hubo Juez."
+  },
+  {
    "inicio": "2026-12-04T15:03:20Z",
    "fin": "2026-12-04T15:30:00Z",
    "acciones": [
