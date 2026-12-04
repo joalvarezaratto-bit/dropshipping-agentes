@@ -34,6 +34,19 @@ Por qué Chamos Store: mismo modelo que las tiendas que venden, mucho stock y de
 - El Juez dijo que en Falabella/Sodimac estaba a ~$10.000-12.000, pero no lo confirmó. Revisado en sodimac.cl el 2026-12-04: lo más parecido es "Reflector Solar Cámara con Sensor 3.5 W" de Halux a $19.990 (15 opiniones).
 - Falta: muestra en mano (SEC, control, brillo, duración de noche), flete real de Dropi y confirmar que Chamos da factura. Si con datos reales y anuncio de $5.000 el neto queda bajo 20%, se descarta para anuncios. Revisar ~2026-12-14.
 
+### Consejo sobre la limpiadora a vapor 2500W (2026-12-04): NO
+Propuesta: Dropi Selecto $17.990 → $42.990 (Valkyria la anuncia desde mar-2026). Resultado:
+| Quién | Veredicto | Razón principal |
+|---|---|---|
+| Juez | KILL 24/100 | se enchufa (SEC, P2), pesada (P1), Easy la vende a $24.990 (P6); 19,7% en el mejor caso |
+| Abogado del diablo | no sobrevive | a $6.000 por pedido gana 11%; con flete real de un aparato grande, casi 0 |
+| St-Germain | 4/10 no | precio 2,4x el costo (pide 3x) y está en tiendas grandes |
+| Ben Heath | 5/10 con cambios | "si te la venden más barata en Easy, ningún anuncio te salva"; $60.000 da solo una señal gruesa |
+| Andrey Rojas | 3/10 no | pesada, cara para contra entrega, Easy más barata → rechazos en la puerta |
+| Cannobbio | 2/10 no | sin brecha de valor y sin camino a importar más barato |
+**Regla nueva para el carril:** el producto tiene que pasar la cuenta con **$6.000** de anuncio por pedido (no solo con $3.000), ser liviano, no enchufarse y no estar más barato en Easy, Paris, Sodimac o Líder.
+**Pendiente del Director:** los manuales chocan. `errores_a_evitar.md` §8 y A5 dicen Mercado Libre primero y Meta después; la hoja de ruta del 2026-12-03 dice Meta + contra entrega.
+
 ## Cómo se vende (lo más simple para una prueba)
 1. Anuncio en Instagram/Facebook con un video corto del producto en uso.
 2. El botón lleva a **WhatsApp** (no hace falta tienda online para probar).
