@@ -55,3 +55,6 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-115/ali_2.jpg — AliExpress mochila naranja de rescate (solo mochila 38x28x15): $10.800, lista $21.600, envío $14.142 (2026-12-03)
 - P-122/ali_3.jpg — AliExpress red para gatos variante 8x3 m: $26.200 solo nuevos compradores, lista $80.927 (2026-12-03)
 - P-094/ali_2.jpg — AliExpress rompecabezas 3D madera mármol Type B (Teluaby): $18.900 nuevos compradores, lista $47.193 (2026-12-03)
+- P-122/ali_4.jpg — AliExpress red para gatos (Pet Fence Nylon Mesh) variante 8x3 m: $20.900 (-29%, lista $29.857), envío gratis (2026-12-05)
+- P-094/ali_3.jpg — AliExpress rompecabezas 3D madera carrera de mármol 4 bolas: $19.500 solo nuevos compradores, normal $45.735 (2026-12-05)
+- P-115/ali_3.jpg — AliExpress mochila de supervivencia vacía (D.Timer): $35.100, envío gratis (2026-12-05)

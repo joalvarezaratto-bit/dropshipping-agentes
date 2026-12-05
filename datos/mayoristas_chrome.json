@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -903,6 +903,45 @@
       "techo_costo_clp": 10440,
       "nota": "Búsqueda web 'partidor de batería portátil auto por mayor importadora Chile' (pedido nuevo: 'partidor batería portátil'): solo retail — Easy.cl (vendedores terceros, ej. partidor 12V a $73.990), Falabella (Magicstore, Global Trade, Top Shop; ~$30.000–65.000), Sodimac, Lider, Ripley. Ningún importador con precio mayorista público. Con techo $10.440 y retail desde ~$30.000, un mayorista chileno difícilmente llega bajo el techo.",
       "mensaje_sugerido": "Hola, somos una tienda online en Chile. ¿Nos pueden cotizar el partidor/arrancador de batería portátil 12V (sin compresor, sin marca visible): precio unitario con IVA, pedido mínimo, plazo de entrega y si despachan por unidad? Gracias."
+    },
+    {
+      "fecha": "2026-12-05",
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco)",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "producto": "P-115",
+      "nombre": "sin mayorista nuevo encontrado",
+      "parecido": "—",
+      "techo_costo_clp": 13480,
+      "nota": "Búsqueda web 'mochila de emergencia sismo kit por mayor distribuidor Chile precio': Solo retail y prensa (Sodimac Chile kit de emergencia, Falabella Perú en soles, guía Senapred). Ningún distribuidor con precio público."
+    },
+    {
+      "fecha": "2026-12-05",
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco)",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "producto": "P-122",
+      "nombre": "sin mayorista nuevo encontrado",
+      "parecido": "—",
+      "techo_costo_clp": 5934,
+      "nota": "Búsqueda web 'malla protección gatos balcón venta por mayor Chile distribuidor': Solo retail ya conocido (Easy Wonder Cat 4x3 $15.990 de Vinipets, Falabella Vitrineon 8x3, Sodimac 3x6 genérico). Ningún importador con precio público."
+    },
+    {
+      "fecha": "2026-12-05",
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco)",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "producto": "P-094",
+      "nombre": "sin mayorista nuevo encontrado",
+      "parecido": "—",
+      "techo_costo_clp": 15596,
+      "nota": "Búsqueda web 'rompecabezas 3D madera mecánico pista canicas mayorista Chile importadora': Solo retail: en Falabella venden puzzles 3D de madera empresas como Comercial e Importadora Pellitos Ltda., MDR SpA y Distribuidora Rainforest SpA (sin precio mayorista ni pista de canicas confirmada); Lider con envío desde China."
     }
   ]
 }

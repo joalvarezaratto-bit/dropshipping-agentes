@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "fuente": "AliExpress leído desde el Chrome del dueño, sin iniciar sesión. Precios en CLP con destino detectado por la página.",
   "nota": "Sin sesión, AliExpress puede mostrar precios de oferta (Black Friday hasta el 3-dic) o de primer pedido. Por eso se guardan dos costos: mínimo (precio mostrado) y máximo (precio de lista), ambos + envío + IVA 19%. Para decidir usa el máximo hasta que el dueño confirme el precio con su cuenta.",
   "cotizaciones": [
@@ -1672,6 +1672,63 @@
       "nota": "Pedido del Buscador 2026-12-04 ('car jump starter power bank'). Listado ordenado por ventas: es el más barato de la primera fila ($30.500 con 'Dto. Bienvenida' de nuevo comprador, verificado con zoom; lista $72.278; envío gratis desde China, llega 04-feb). Otros de la fila: Baseus 20000mAh $112.600, UTRAI 1500A $99.100 (ya cotizado), UTRAI 7000A $120.600, Baseus supercondensador $168.900. Incluso con descuento queda 3,5 veces sobre el techo $10.440. Listado: https://es.aliexpress.com/w/wholesale-car-jump-starter-power-bank.html",
       "sirve": false,
       "fuente": "Explorador AliExpress 2026-12-04 19:20 (pedido del Buscador 2026-12-04)"
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-05",
+      "url": "https://es.aliexpress.com/item/1005011763427166.html",
+      "titulo": "Red de seguridad para mascotas en balcones, malla anticaídas para gatos — variante 8x3m",
+      "precio_mostrado_clp": 20900,
+      "precio_lista_clp": 29857,
+      "envio_clp": 0,
+      "entrega": "16 - 22 dic",
+      "vendidos": "103 vendido(s)",
+      "valoracion": "4.6 (11 valoraciones)",
+      "vendedor": null,
+      "costo_puesto_min_clp": 24871,
+      "costo_puesto_max_clp": 35530,
+      "parecido": "Alto: misma medida 8x3 m, red de nylon para balcón; no se ve si trae kit de fijación completo",
+      "nota": "Zoom: 4x3 $16.900, 6x3 $18.900, 8x3 $20.900 (-29%, no es precio de nuevo comprador). Envío gratis. Más de 4 veces el techo $5.934.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco; Dropi con sesión cerrada)"
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-05",
+      "url": "https://es.aliexpress.com/item/1005006599798079.html",
+      "titulo": "Rompecabezas de madera 3D, kit mecánico DIY, carrera de mármol con 4 bolas (sin caja)",
+      "precio_mostrado_clp": 19500,
+      "precio_lista_clp": 45735,
+      "envio_clp": 0,
+      "entrega": "14 - 21 dic",
+      "vendidos": "1.000+ vendido(s)",
+      "valoracion": "4.8 (184 valoraciones)",
+      "vendedor": null,
+      "costo_puesto_min_clp": 54425,
+      "costo_puesto_max_clp": 54425,
+      "parecido": "Alto: kit de madera 3D de pista de canicas con mecanismo",
+      "nota": "Zoom: $19.500 es 'Dto. Bienvenida — Nuevo comprador' (no es costo); normal $45.735 → con IVA $54.425. Muy sobre el techo $15.596. La búsqueda muestra tarjetas a $5.417 con 'Combo Ahorro' (exige varias unidades), no tomadas como costo.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco; Dropi con sesión cerrada)"
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-05",
+      "url": "https://es.aliexpress.com/item/1005013375851288.html",
+      "titulo": "Mochila de supervivencia para emergencias, bolsa de evacuación a prueba de terremotos (color negro)",
+      "precio_mostrado_clp": 35100,
+      "precio_lista_clp": 35111,
+      "envio_clp": 0,
+      "entrega": "16 - 23 dic",
+      "vendidos": "10.000+ vendido(s)",
+      "valoracion": "4.8",
+      "vendedor": "D.Timer",
+      "costo_puesto_min_clp": 41769,
+      "costo_puesto_max_clp": 41782,
+      "parecido": "Bajo: mochila táctica vacía, sin contenido de kit para 2 personas",
+      "nota": "Búsqueda 'mochila emergencia terremoto kit': repite la mochila naranja de rescate (ya leída 12-03), mochilas tácticas vacías y botiquines. Nada parecido al kit de 2 personas bajo el techo $13.480.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-05 11:00 (modo foco; Dropi con sesión cerrada)"
     }
   ]
 }
