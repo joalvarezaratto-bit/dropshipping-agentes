@@ -1,104 +1,115 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05T11:15:00-03:00",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
     "P-035": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-05",
       "busqueda": "biombo-separador-de-ambientes",
       "url": "https://listado.mercadolibre.cl/biombo-separador-de-ambientes",
-      "resultados": "118 resultados",
-      "precio_min_clp": 36666,
-      "precio_mediana_clp": 75000,
+      "resultados": "124 resultados",
+      "precio_min_clp": 47990,
+      "precio_mediana_clp": 91190,
+      "precio_mediana_con_ventas_clp": 69990,
       "top10_llega_manana": 2,
-      "top10_oficial_o_lider": 1,
-      "top10_internacional": 1,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 0,
       "max_vendidos": "+500 vendidos",
-      "lectura": "Hay demanda probada (una publicación +500 vendidos a $47.990 y dos +100 a $69.990). Precios de $36.666 a $160.157; mediana ~$75.000. Solo 2 de 10 llegan mañana: no se necesita FULL para competir.",
+      "lectura": "Hay demanda probada: biombo café +500 vendidos a $47.990 (150 opiniones, ~1.875 ventas estimadas) y blanco hueso +100 a $69.990 (66 opiniones, ~825). Precios de $47.990 a $258.000 (lo leído del top 10). La mediana con ventas ($69.990) queda muy sobre el precio estimado de $39.990: hay espacio de precio. Pocas llegan mañana (3 de 9). Ventas estimadas = opiniones ÷ 0,08: es una estimación.",
       "top10": [
         {
-          "precio_clp": 69990,
-          "vendidos": "+100 vendidos",
-          "llega_manana": true,
-          "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Biombo Separador De Ambientes Divisor Co"
-        },
-        {
+          "titulo": "Biombo Separador De Ambientes Color Blanco Hueso",
           "precio_clp": 69990,
           "vendidos": "+100 vendidos",
           "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Biombo Separador De Ambientes Color Blan"
+          "internacional": false
         },
         {
+          "titulo": "Biombo Decoracion Y Separador De Ambientes Café",
           "precio_clp": 47990,
           "vendidos": "+500 vendidos",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Biombo Decoracion Y Separador De Ambient"
+          "internacional": false
         },
         {
-          "precio_clp": 55197,
+          "titulo": "Biombo Separador Ambiente Café Madera Tela 4 paneles",
+          "precio_clp": 91990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Biombo Separador Oficina Biombo Separador Ambiente",
+          "precio_clp": 108990,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Separador De Ambientes De Mimbre Beige De 4 Paneles",
+          "precio_clp": 90195,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Separador De Ambientes Decory Lop 1x2m"
+          "internacional": false
         },
         {
-          "precio_clp": 83799,
+          "titulo": "Biombo Separador De Ambiente 2x1 Metro",
+          "precio_clp": 91190,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Biombo Separador De Ambiente 2x1 Metro"
+          "internacional": false
         },
         {
+          "titulo": "Biombo Separador De Ambientes Diseño Mandala",
           "precio_clp": 122990,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Biombo Separador De Ambientes Diseño Man"
+          "internacional": false
         },
         {
-          "precio_clp": 75000,
+          "titulo": "Separador De Ambientes Decory Lop 1x2m",
+          "precio_clp": 55197,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Biombo Separador De Ambientes Para Exter"
+          "internacional": false
         },
         {
-          "precio_clp": 36666,
+          "titulo": "Biombo Divisor Separadores De Ambientes Oriental",
+          "precio_clp": 258000,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Separador De Ambiente A Medida"
-        },
-        {
-          "precio_clp": 160157,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": true,
-          "titulo": "Separador De Ambientes C-hopetree De 3 P"
-        },
-        {
-          "precio_clp": 99000,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Separador De Ambientes Blanco De 4 Panel"
+          "internacional": false
         }
       ],
-      "dato": "real",
-      "precio_mediana_con_ventas_clp": 69990
+      "competidores": [
+        {
+          "titulo": "Biombo Decoracion Y Separador De Ambientes Café",
+          "precio_clp": 47990,
+          "vendidos": "+500 vendidos",
+          "opiniones": 150,
+          "ventas_estimadas": 1875,
+          "url": "https://www.mercadolibre.cl/biombo-decoracion-y-separador-de-ambientes-cafe/p/MLC38444631"
+        },
+        {
+          "titulo": "Biombo Separador De Ambientes Color Blanco Hueso",
+          "precio_clp": 69990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 66,
+          "ventas_estimadas": 825,
+          "url": "https://www.mercadolibre.cl/biombo-separador-de-ambientes-color-blanco-hueso/p/MLC60404380"
+        }
+      ],
+      "foto": "datos/fotos/P-035/ml_1.jpg",
+      "dato": "real"
     },
     "P-036": {
       "fecha": "2026-11-27",
@@ -489,101 +500,128 @@
       "precio_mediana_con_ventas_clp": 17993
     },
     "P-002": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-05",
       "busqueda": "collar-relicario-sobre",
       "url": "https://listado.mercadolibre.cl/collar-relicario-sobre",
-      "resultados": "382 resultados",
-      "precio_min_clp": 8870,
-      "precio_mediana_clp": 22990,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 1,
+      "resultados": "307 resultados",
+      "precio_min_clp": 6990,
+      "precio_mediana_clp": 12990,
+      "precio_mediana_con_ventas_clp": 12590,
+      "top10_llega_manana": 9,
+      "top10_oficial_o_lider": 2,
       "top10_internacional": 1,
       "max_vendidos": "+100 vendidos",
-      "lectura": "Relicarios en general venden poco (máximo +100). El modelo 'sobre' aparece una vez, importado a $8.870 sin ventas visibles. En ML no hay prueba de demanda del modelo exacto; su carril es anuncios.",
+      "lectura": "Demanda modesta y no del modelo sobre: los únicos +100 vendidos son relicarios de corazón ($6.990 y $12.590, ~450 y ~210 ventas estimadas). El collar con forma de sobre casi no se vende en ML (una publicación internacional a $8.429 sin ventas; la búsqueda 'collar sobre carta te amo' da solo 6 resultados y ganan los 'Te amo en 100 idiomas'). 9 de 10 llegan mañana. Sin precio estimado en el tablero para comparar. Ventas estimadas = opiniones ÷ 0,08: es una estimación.",
       "top10": [
         {
+          "titulo": "Collar Relicario Plata 925 Camafeo Guardapelo Corazón",
           "precio_clp": 50430,
           "vendidos": "+50 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Relicario Plata 925 Camafeo Guardapelo"
+          "internacional": false
         },
         {
-          "precio_clp": 9990,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Importado Relicario En Forma De Libro"
-        },
-        {
+          "titulo": "Joya Collar Plata 925 Relicario Camafeo Guardapelo Baño",
           "precio_clp": 55791,
           "vendidos": "+25 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Joya Collar Plata 925 Relicario Camafeo Guard"
+          "internacional": false
         },
         {
-          "precio_clp": 29990,
+          "titulo": "Collar Relicario Sobre Carta I Love You Acero Novios",
+          "precio_clp": 8429,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Relicario Porta Foto Plata 925 Corazón"
+          "internacional": true
         },
         {
-          "precio_clp": 8870,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": true,
-          "titulo": "Collar Relicario Sobre Carta I Love You Acero"
-        },
-        {
+          "titulo": "Collar Relicario Corazón Locket Portafoto Camafeo Acero",
           "precio_clp": 10990,
           "vendidos": "+50 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Relicario Corazón Locket Portafoto Cam"
+          "internacional": false
         },
         {
-          "precio_clp": 12900,
-          "vendidos": "+50 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Porta Foto Relicario Para Dama Plata 9"
-        },
-        {
+          "titulo": "Collar Relicario Locket Virgen Guadalupe Acero",
           "precio_clp": 11990,
           "vendidos": "+50 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Relicario Locket Virgen Guadalupe Acer"
+          "internacional": false
         },
         {
-          "precio_clp": 35180,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
+          "titulo": "Collar Cremación Dije Urna Ceniza Acero Corazón",
+          "precio_clp": 16590,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Collar Plata 925 Relicario Foto Tallado Arbol"
+          "internacional": false
         },
         {
-          "precio_clp": 22990,
+          "titulo": "Colgante Collar Corazón Relicario Camafeo Guardapelo",
+          "precio_clp": 6990,
           "vendidos": "+100 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Collar Relicario Foto Plata 925 Corazón Piedr"
+          "internacional": false
+        },
+        {
+          "titulo": "Cadena Relicario Guardafoto Redondo Chapado En Oro 18k",
+          "precio_clp": 29520,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Collar Locket Corazón Portafoto Acero Enchape Oro 18k",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Collar Relicario Corazón Locket Portafoto Acero Baño Oro",
+          "precio_clp": 12590,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
         }
       ],
-      "dato": "real",
-      "precio_mediana_con_ventas_clp": 35180
+      "competidores": [
+        {
+          "titulo": "Colgante Collar Corazón Relicario Camafeo Guardapelo Fotos Color Plateado",
+          "precio_clp": 6990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 36,
+          "ventas_estimadas": 450,
+          "url": "https://www.mercadolibre.cl/colgante-collar-corazon-relicario-camafeo-guardapelo-fotos-color-plateado/p/MLC60706918"
+        },
+        {
+          "titulo": "Collar Relicario Corazón Locket Portafoto Acero Baño Oro",
+          "precio_clp": 12590,
+          "vendidos": "+100 vendidos",
+          "opiniones": 17,
+          "ventas_estimadas": 212,
+          "url": "https://www.mercadolibre.cl/collar-relicario-corazon-locket-portafoto-acero-bano-oro/up/MLCU164183278"
+        },
+        {
+          "titulo": "Collar Relicario Corazón Locket Portafoto Camafeo Acero",
+          "precio_clp": 10990,
+          "vendidos": "+50 vendidos",
+          "opiniones": 13,
+          "ventas_estimadas": 162,
+          "url": "https://www.mercadolibre.cl/collar-relicario-corazon-locket-portafoto-camafeo-acero/up/MLCU2798085162"
+        }
+      ],
+      "foto": "datos/fotos/P-002/ml_1.jpg",
+      "dato": "real"
     },
     "P-040": {
       "fecha": "2026-11-27",
@@ -974,101 +1012,120 @@
       "precio_mediana_con_ventas_clp": 19990
     },
     "P-044": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-05",
       "busqueda": "hamaca-camping-doble",
       "url": "https://listado.mercadolibre.cl/hamaca-camping-doble",
-      "resultados": "263 resultados",
-      "precio_min_clp": 6977,
-      "precio_mediana_clp": 32290,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 4,
+      "resultados": "246 resultados",
+      "precio_min_clp": 7141,
+      "precio_mediana_clp": 18450,
+      "precio_mediana_con_ventas_clp": 25990,
+      "top10_llega_manana": 7,
+      "top10_oficial_o_lider": 5,
       "top10_internacional": 1,
       "max_vendidos": "+500 vendidos",
-      "lectura": "Demanda media: una hamaca con mosquitero +500 vendidos a $13.579 y marcas chilenas (Atakama, Nahuelbuta, Fray Jorge) +100 a $24.990-$42.990. Nadie llega mañana. Nuestro $19.990 cabe.",
+      "lectura": "Hay demanda probada: con mosquitero +500 vendidos a $18.450 (~1.660 ventas estimadas) y dobles de marca (Kano, Atakama) +100 a $25.990–29.990 (~720–750 cada una). Precios de $7.141 (internacional) a $33.990; mediana con ventas $25.990, sobre el estimado de $19.990. Dominan tiendas oficiales chilenas que llegan mañana (7 de 9). Ventas estimadas = opiniones ÷ 0,08: es una estimación.",
       "top10": [
         {
-          "precio_clp": 6977,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": true,
-          "titulo": "Hamacas Colgantes De Alta Resistencia Para Ca"
-        },
-        {
-          "precio_clp": 35990,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Hamaca Doble Atakama Outdoor Sauce Nylon Rips"
-        },
-        {
-          "precio_clp": 13579,
+          "titulo": "Hamaca Portatil De Camping Con Mosquitero Camuflaje",
+          "precio_clp": 18450,
           "vendidos": "+500 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Hamaca Portatil De Camping Con Mosquitero Cam"
+          "internacional": false
         },
         {
-          "precio_clp": 11999,
+          "titulo": "Hamaca Doble Nahuelbuta",
+          "precio_clp": 25990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": false,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Hamaca Camping Portátil 270 X 140 Cm",
+          "precio_clp": 7141,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial_o_lider": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Hamaca Doble Atakama Outdoor Sauce Nylon Ripstop",
+          "precio_clp": 29990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Hamaca Colgante Portátil Con Mosquitero Camping",
+          "precio_clp": 15822,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": true,
+          "internacional": false
+        },
+        {
+          "titulo": "Hamaca Naturehike Doble, Ultra Liviana",
+          "precio_clp": 33990,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Pack X2 Hamacas Silla Hamaca Camping",
+          "precio_clp": 16615,
           "vendidos": "+25 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Hamaca Columpio Algodón 190*150cm Cómoda Para"
-        },
-        {
-          "precio_clp": 14734,
-          "vendidos": "",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Hamaca Colgante Doble Arcashopping Algodón Az"
+          "internacional": false
         },
         {
-          "precio_clp": 42990,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
+          "titulo": "Hamaca Colgante Doble Arcashopping Algodón",
+          "precio_clp": 15190,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Hamaca Doble Fray Jorge"
+          "internacional": false
         },
         {
-          "precio_clp": 36990,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Hamaca Doble Camping Ultralight Hammock"
-        },
-        {
-          "precio_clp": 32290,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Hamaca Naturehike Doble, Ultra Liviana Portab"
-        },
-        {
+          "titulo": "Hamaca De Camping Individual Y Doble Con Mosquitero",
           "precio_clp": 24990,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Hamaca Doble Nahuelbuta"
-        },
-        {
-          "precio_clp": 36702,
           "vendidos": "",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Hamaca Ntk Doble 2p / Camping Montaña / Hikin"
+          "internacional": false
         }
       ],
-      "dato": "real",
-      "precio_mediana_con_ventas_clp": 35990
+      "competidores": [
+        {
+          "titulo": "Hamaca Portatil De Camping Con Mosquitero Camuflaje",
+          "precio_clp": 18450,
+          "vendidos": "+500 vendidos",
+          "opiniones": 133,
+          "ventas_estimadas": 1662,
+          "url": "https://www.mercadolibre.cl/hamaca-portatil-de-camping-con-mosquitero-camuflaje/p/MLC23220229"
+        },
+        {
+          "titulo": "Hamaca Doble Nahuelbuta",
+          "precio_clp": 25990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 60,
+          "ventas_estimadas": 750,
+          "url": "https://www.mercadolibre.cl/hamaca-doble-nahuelbuta/up/MLCU17803537"
+        },
+        {
+          "titulo": "Hamaca Doble Atakama Outdoor Sauce Nylon Ripstop 300kg Celeste Camping",
+          "precio_clp": 29990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 58,
+          "ventas_estimadas": 725,
+          "url": "https://www.mercadolibre.cl/hamaca-doble-atakama-outdoor-sauce-nylon-ripstop-300kg-celeste-camping/p/MLC27351986"
+        }
+      ],
+      "foto": "datos/fotos/P-044/ml_1.jpg",
+      "dato": "real"
     },
     "P-045": {
       "fecha": "2026-11-27",
@@ -1265,101 +1322,128 @@
       "precio_mediana_con_ventas_clp": 6990
     },
     "P-047": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-05",
       "busqueda": "limpiapatas-perro",
       "url": "https://listado.mercadolibre.cl/limpiapatas-perro",
-      "resultados": "412 resultados",
+      "resultados": "403 resultados",
       "precio_min_clp": 3500,
-      "precio_mediana_clp": 5990,
-      "top10_llega_manana": 4,
-      "top10_oficial_o_lider": 1,
-      "top10_internacional": 0,
-      "max_vendidos": "+100 vendidos",
-      "lectura": "En ML se vende a $3.500-$7.980 y el máximo es +100 vendidos. Confirma que en ML no da para $15.990; solo podría funcionar en anuncios con buen video.",
+      "precio_mediana_clp": 5975,
+      "precio_mediana_con_ventas_clp": 5975,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 2,
+      "top10_internacional": 1,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Hay demanda del vaso limpiapatas, pero es guerra de precios: el más vendido (+100, 204 opiniones, ~2.550 ventas estimadas) cuesta $3.500 y los demás vasos van de $4.190 a $5.990. El precio estimado de $15.990 está muy por encima de lo que se vende (mediana con ventas $5.975, que incluye espumas). Dos de los +100 son espumas Bioline, otro producto. Ventas estimadas = opiniones ÷ 0,08: es una estimación.",
       "top10": [
         {
+          "titulo": "Espuma Limpia Y Cuidado De Patas Para Perros Bioline",
           "precio_clp": 5975,
-          "vendidos": "+100 vendidos",
+          "vendidos": "+500 vendidos",
           "llega_manana": true,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Espuma Limpia Y Cuidado De Patas Para Perros"
+          "internacional": false
         },
         {
+          "titulo": "Limpia Patas M Para Mascotas",
           "precio_clp": 4500,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Limpia Patas M Para Mascotas"
+          "internacional": false
         },
         {
-          "precio_clp": 5990,
+          "titulo": "Limpiador De Patas Para Perros Portatil",
+          "precio_clp": 5040,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Limpia Patas Portátil Pet Animal Wash",
+          "precio_clp": 10990,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Limpia Patas Hipoalergénico De Silicona Xl Ro"
+          "internacional": false
         },
         {
-          "precio_clp": 7980,
+          "titulo": "Espuma Limpia Patita, Cuidado De Patas Bioline",
+          "precio_clp": 7990,
           "vendidos": "+100 vendidos",
           "llega_manana": true,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Espuma Limpia Patita, Cuidado De Patas Para P"
+          "oficial_o_lider": true,
+          "internacional": false
         },
         {
+          "titulo": "Limpia Patas Para Perro, Set Limpiador",
+          "precio_clp": 11612,
+          "vendidos": "",
+          "llega_manana": false,
+          "oficial_o_lider": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Limpiador De Patas Pará Perro Mascotas Portátil",
           "precio_clp": 3500,
           "vendidos": "+100 vendidos",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Limpiador De Patas Pará Perro Mascotas Portát"
+          "internacional": false
         },
         {
+          "titulo": "Lavadora de patas para mascotas",
+          "precio_clp": 4190,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Limpiador De Patas Perros Grandes",
           "precio_clp": 4600,
           "vendidos": "+50 vendidos",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Limpiador De Patas Perros Grandes Limpia Pati"
+          "internacional": false
         },
         {
+          "titulo": "Limpia Patas Hipoalergénico De Silicona",
           "precio_clp": 5990,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Limpia Patas Hipoalergénico De Silicona Xl Ve"
-        },
-        {
-          "precio_clp": 6951,
-          "vendidos": "",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Espuma Seca Shampoo Perro Gato Baño Seco Limp"
-        },
-        {
-          "precio_clp": 12990,
-          "vendidos": "",
-          "llega_manana": true,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Espuma Limpia Patas Con Cepillo Mascotas Perr"
-        },
-        {
-          "precio_clp": 4840,
-          "vendidos": "",
-          "llega_manana": true,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Limpiador De Patas Perros Gato Limpia Patitas"
+          "internacional": false
         }
       ],
-      "dato": "real",
-      "precio_mediana_con_ventas_clp": 5975
+      "competidores": [
+        {
+          "titulo": "Limpiador De Patas Pará Perro Mascotas Portátil Fácil Uso",
+          "precio_clp": 3500,
+          "vendidos": "+100 vendidos",
+          "opiniones": 204,
+          "ventas_estimadas": 2550,
+          "url": "https://www.mercadolibre.cl/limpiador-de-patas-para-perro-mascotas-portatil-facil-uso/p/MLC2115294517"
+        },
+        {
+          "titulo": "Limpiador De Patas Perros Grandes Limpia Patitas Mascotas",
+          "precio_clp": 4600,
+          "vendidos": "+50 vendidos",
+          "opiniones": 15,
+          "ventas_estimadas": 188,
+          "url": "https://www.mercadolibre.cl/up/MLCU2922137481"
+        },
+        {
+          "titulo": "Limpiador De Patas Para Perros Portatil Limpia Patitas Masc",
+          "precio_clp": 5040,
+          "vendidos": "+25 vendidos",
+          "opiniones": 4,
+          "ventas_estimadas": 50,
+          "url": "https://articulo.mercadolibre.cl/MLC-4170194776-limpiador-de-patas-para-perros-portatil-limpia-patitas-masc-_JM"
+        }
+      ],
+      "foto": "datos/fotos/P-047/ml_1.jpg",
+      "dato": "real"
     },
     "P-048": {
       "fecha": "2026-11-27",
@@ -1556,101 +1640,128 @@
       "precio_mediana_con_ventas_clp": 22990
     },
     "P-050": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-05",
       "busqueda": "dripper-cafe-filtro",
       "url": "https://listado.mercadolibre.cl/dripper-cafe-filtro",
-      "resultados": "908 resultados",
-      "precio_min_clp": 3661,
-      "precio_mediana_clp": 10989,
-      "top10_llega_manana": 0,
+      "resultados": "839 resultados",
+      "precio_min_clp": 2554,
+      "precio_mediana_clp": 20073,
+      "precio_mediana_con_ventas_clp": 32000,
+      "top10_llega_manana": 5,
       "top10_oficial_o_lider": 2,
       "top10_internacional": 2,
-      "max_vendidos": "+1000 vendidos",
-      "lectura": "Demanda media: un kit V60 (cafetera + dripper) +50 vendidos a $19.270; lo que más vende son filtros de papel (+1000). Nuestro $24.990 queda sobre el kit comparable.",
+      "max_vendidos": "+500 vendidos",
+      "lectura": "La demanda probada es de marca Hario: kit V60 +500 a $32.000 (~1.825 ventas estimadas) y set +100 a $32.790. Los kits genéricos de vidrio + dripper van de $13.990 a $20.073 con pocas ventas (+25/+50). Mediana con ventas $32.000 (Hario), sobre el estimado $24.990; el genérico comparable está bajo ese estimado. Filtros reutilizables internacionales a $2.554–3.340. Ventas estimadas = opiniones ÷ 0,08: es una estimación.",
       "top10": [
         {
-          "precio_clp": 13570,
-          "vendidos": "",
-          "llega_manana": false,
+          "titulo": "Cafetera V60 Dripper Vidrio 600ml Base",
+          "precio_clp": 15990,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Cafetera Dripper V60 Cafeteras Vidrio Borosil"
+          "internacional": false
         },
         {
+          "titulo": "100 Filtros Para Dripper V60 01 Marca Hario",
           "precio_clp": 9990,
           "vendidos": "+100 vendidos",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "100 Filtros Para Dripper V60 01 Marca Hario"
+          "internacional": false
         },
         {
-          "precio_clp": 3661,
-          "vendidos": "+50 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": true,
-          "titulo": "Filtro De Café Inoxidable Doble Malla Sin Pap"
-        },
-        {
-          "precio_clp": 8729,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Gotero De Café Con Filtro Reutilizable Acero"
-        },
-        {
-          "precio_clp": 19990,
+          "titulo": "Cafetera Dripper V60 Cafeteras Vidrio",
+          "precio_clp": 13990,
           "vendidos": "+25 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Cafetera Manual Dripper Vidrio V60 01 Elf Caf"
-        },
-        {
-          "precio_clp": 10990,
-          "vendidos": "+100 vendidos",
-          "llega_manana": false,
-          "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "100 Filtros Para Dripper V60 02 Marca Hario"
-        },
-        {
-          "precio_clp": 10989,
-          "vendidos": "",
-          "llega_manana": false,
+          "llega_manana": true,
           "oficial_o_lider": true,
-          "internacional": false,
-          "titulo": "Soporte para Gotero de Café Redondo con Base"
+          "internacional": false
         },
         {
-          "precio_clp": 19270,
+          "titulo": "Kit Cafe V60 Cafetera Vidrio 600ml + Dripper",
+          "precio_clp": 20073,
           "vendidos": "+50 vendidos",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Kit Cafe V60 Cafetera Vidrio 600ml + Dripper"
+          "internacional": false
         },
         {
-          "precio_clp": 9205,
-          "vendidos": "+1000 vendidos",
+          "titulo": "Filtro Café Cono Acero Inoxidable Reutilizable",
+          "precio_clp": 3340,
+          "vendidos": "+50 vendidos",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": false,
-          "titulo": "Filtro De Papel 100 Und De 400ml"
+          "internacional": true
         },
         {
-          "precio_clp": 5575,
+          "titulo": "Set Cafetera Hario V60 02 700ml Dripper + 40 filtros",
+          "precio_clp": 32790,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Filtro Café Reutilizable Acero Inoxidable",
+          "precio_clp": 2554,
+          "vendidos": "+50 vendidos",
+          "llega_manana": false,
+          "oficial_o_lider": false,
+          "internacional": true
+        },
+        {
+          "titulo": "Asistente Cafetera Fijador Filtro",
+          "precio_clp": 24500,
           "vendidos": "",
           "llega_manana": false,
           "oficial_o_lider": false,
-          "internacional": true,
-          "titulo": "Gotero De Café Cónico De Acero Inoxidable, Fi"
+          "internacional": false
+        },
+        {
+          "titulo": "Cafetera Hario V60 Negro VCSD 4 Tazas",
+          "precio_clp": 32000,
+          "vendidos": "+500 vendidos",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
+        },
+        {
+          "titulo": "Dripper Cerámico Hario 02 Para Café",
+          "precio_clp": 36500,
+          "vendidos": "",
+          "llega_manana": true,
+          "oficial_o_lider": false,
+          "internacional": false
         }
       ],
-      "dato": "real",
-      "precio_mediana_con_ventas_clp": 9990
+      "competidores": [
+        {
+          "titulo": "Cafetera Hario V60 Negro VCSD 4 Tazas Filtro Descartable Vidrio",
+          "precio_clp": 32000,
+          "vendidos": "+500 vendidos",
+          "opiniones": 146,
+          "ventas_estimadas": 1825,
+          "url": "https://www.mercadolibre.cl/cafetera-hario-v60-negro-vcsd-4-tazas-filtro-descartable-vidrio/p/MLC39344512"
+        },
+        {
+          "titulo": "Set Cafetera Hario V60 02 700ml Dripper + 40 Filtros",
+          "precio_clp": 32790,
+          "vendidos": "+100 vendidos",
+          "opiniones": 32,
+          "ventas_estimadas": 400,
+          "url": "https://www.mercadolibre.cl/set-cafetera-hario-v60-02-700ml-dripper-40-filtros/p/MLC70141182"
+        },
+        {
+          "titulo": "Kit Cafe V60 Cafetera Vidrio 600ml + Dripper Bambu +100 Filt",
+          "precio_clp": 20073,
+          "vendidos": "+50 vendidos",
+          "opiniones": 8,
+          "ventas_estimadas": 100,
+          "url": "https://www.mercadolibre.cl/up/MLCU3956591938"
+        }
+      ],
+      "foto": "datos/fotos/P-050/ml_1.jpg",
+      "dato": "real"
     },
     "P-051": {
       "fecha": "2026-11-27",
