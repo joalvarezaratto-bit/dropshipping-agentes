@@ -1,6 +1,68 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-05T15:03:05Z",
+   "fin": "2026-12-05T15:25:00Z",
+   "acciones": [
+    "Cazador catálogo Dropi: 1 candidato no apto, no entra",
+    "Radar Dropi: 10 palabras nuevas",
+    "Calculador Dropi: nada nuevo (sesión cerrada)",
+    "Radar global TikTok: 0 productos",
+    "Sin Legal/analistas/Juez: cola vacía, sin lecturas nuevas; turno no es del Juez"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "dropi-radar",
+    "dropi-calculador",
+    "tiktok-radar-global"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "1 candidato (piscina 60 cm) descartado por precio y temporada; catálogo agotado"
+    },
+    {
+     "agente": "dropi-radar",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "10 palabras estimadas"
+    },
+    {
+     "agente": "dropi-calculador",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "sin lecturas nuevas"
+    },
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "sin evidencia real; sitios sin acceso"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costo real nuevo",
+    "Turno recortado: sin analistas ni equipos Ali/mayoristas/TikTok (sin insumos nuevos)"
+   ],
+   "busquedas_aprox": 20,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 13,
+    "proveedores": 0,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 131,
+    "espera_costo": 35,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno recortado: sin costos reales nuevos ni productos que entren. Quedan 10 palabras pedidas a Dropi para cuando se abra la sesión."
+  },
+  {
    "inicio": "2026-12-04T23:03:09Z",
    "fin": "2026-12-04T23:20:00Z",
    "acciones": [
