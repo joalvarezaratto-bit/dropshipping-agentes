@@ -1,6 +1,35 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-05T23:03:06Z",
+   "fin": "2026-12-05T23:03:30Z",
+   "acciones": [
+    "Revisión de insumos: Dropi con sesión cerrada (4 rondas seguidas), mayoristas sin precio nuevo (P-115, P-122, P-094, malla sombra, arrancador)",
+    "Tendencias trajo 2 productos nuevos (plato de bebé con ventosa, copa térmica) que quedan para el equipo TikTok de mañana",
+    "Sin Juez: no hay productos en 'juez' y los HOLD no tienen datos nuevos"
+   ],
+   "agentes": [],
+   "detalle_agentes": [],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costo real nuevo (se repite varios turnos)"
+   ],
+   "busquedas_aprox": 0,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 13,
+    "proveedores": 0,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 131,
+    "espera_costo": 35,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno recortado: sin costos reales nuevos ni productos que avancen. No se lanzaron agentes porque no había insumos nuevos. Falta abrir la sesión de Dropi en el Chrome del Mac."
+  },
+  {
    "inicio": "2026-12-05T15:03:05Z",
    "fin": "2026-12-05T15:25:00Z",
    "acciones": [
