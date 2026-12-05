@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-05T19:20:00-03:00",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -108,6 +108,18 @@
     },
     {
       "busqueda": "productos utiles para bebe",
+      "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "accesorios celular utiles",
+      "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "productos virales tiktok",
+      "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "me lo compre por tiktok",
       "fecha": "2026-12-05"
     }
   ],
@@ -577,6 +589,31 @@
       "prometedor": false,
       "carril_sugerido": "anuncios",
       "nota": "Sin costo Dropi: sesión de Dropi cerrada en esta corrida."
+    },
+    {
+      "fecha": "2026-12-05",
+      "nombre": "Copa de vino térmica de acero inoxidable con tapa (colores pastel)",
+      "busqueda": "me lo compre por tiktok",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 148500,
+        "links": [
+          "https://www.tiktok.com/@/video/7704642505480129822"
+        ],
+        "resumen": "Video de snappypick (11-5) mostrando una copa de vino térmica con tapa, rosada/verde, frente a un árbol de Navidad; engancha como regalo de fin de año y por mantener frío el vino en verano."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "copa-de-vino-termica-con-tapa",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": "+25 vendidos (el modelo de copa térmica); el +500 de la búsqueda es un pack de copas plásticas",
+        "top10_llega_manana": 0,
+        "lectura": "194 resultados, pero las copas térmicas del top 10 no tienen +100 vendidos: 8 de 10 son compra internacional ($3.518–16.062, mediana $14.990) y ninguna llega mañana. No hay demanda probada; lo que vende es vaso térmico (Owild set 2 $13.990 +100) y copas de vidrio o plástico. 'Copa Térmica Rise Wine 295 ml' $19.992 sin ventas visibles."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi no leído: sesión cerrada. Sin demanda probada en ML; podría servir solo como regalo en carril anuncios si aparece costo bajo en Dropi."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -711,5 +748,11 @@
       "motivo": "voluminoso, no es un producto concreto"
     },
     "Búsqueda 'cosas para la oficina': solo hauls de escritorio (Amazon, SHEIN) sin un producto concreto; 'accesorios bicicleta': manubrios y repuestos de tienda, nada nuevo."
+  ],
+  "descartados_corrida": [
+    {
+      "fecha": "2026-12-05",
+      "nota": "Rotación agotada (las 15 búsquedas usadas en los últimos 10 días): se repitieron las 3 más antiguas (03-12). 'accesorios celular utiles' no devolvió videos. Descartados: ducha/cabezal viral (302 mil, ya visto), almohadilla de hielo para mascotas (244,6 mil, ya vista como manta refrescante), botella de agua para perros (123,8 mil, ya vista), escurridor 2 niveles (64,7 mil, voluminoso y visto), mini ventilador BRYZY (20,1 mil, eléctrico), extensor de enchufe (21 mil, eléctrico), encendedor recargable (2,3 M, de 2020 y eléctrico), jeans (14,8 mil, tallas). Dropi con sesión cerrada."
+    }
   ]
 }
