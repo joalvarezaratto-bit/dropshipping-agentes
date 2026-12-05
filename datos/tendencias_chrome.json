@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -97,6 +97,18 @@
     {
       "busqueda": "limpieza hogar trucos",
       "fecha": "2026-12-04"
+    },
+    {
+      "busqueda": "cosas para la oficina",
+      "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "accesorios bicicleta",
+      "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "productos utiles para bebe",
+      "fecha": "2026-12-05"
     }
   ],
   "productos": [
@@ -540,6 +552,31 @@
       "prometedor": false,
       "carril_sugerido": "anuncios",
       "nota": "Sin costo Dropi: sesión de Dropi cerrada en esta corrida. La mediana con ventas ($19.980) es de otro producto, por eso ratio 0."
+    },
+    {
+      "fecha": "2026-12-05",
+      "nombre": "Plato de acero inoxidable con divisiones y ventosa de silicona para bebé (antivuelco)",
+      "busqueda": "productos utiles para bebe",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 10500,
+        "links": [
+          "https://www.tiktok.com/@/video/7676176500055411976"
+        ],
+        "resumen": "Video de una tienda peruana (KidsLab) que muestra un set de platos de acero con divisiones y borde/base de silicona para bebés; engancha por lo 'premium' y durable frente al plástico."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "plato-acero-inoxidable-bebe-ventosa",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": "+25 vendidos",
+        "top10_llega_manana": 5,
+        "lectura": "123 resultados. Ninguna publicación con +100 vendidos: lo más vendido es +25 (plato antivuelco silicona-acero a $9.376 y plato osito a $4.990). Precios de $4.990 a $55.958; la mitad del top 10 son internacionales. Sin demanda probada en ML."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Sin costo Dropi: sesión de Dropi cerrada en esta corrida."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -551,7 +588,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-04 19:15: rotación agotada (las 15 búsquedas usadas en los últimos 10 días); se usaron las 3 más antiguas (del 2026-12-02). 1 producto nuevo, no prometedor. Dropi cerrado. Captcha de TikTok en la 3ª búsqueda (no resuelto).",
+  "nota_ultima_corrida": "2026-12-05 11:20: rotación agotada (las 15 búsquedas usadas en los últimos 10 días); se usaron las 3 más antiguas (del 2026-12-02). 1 producto nuevo, no prometedor. Dropi cerrado. TikTok dio 'Hubo un problema' en la primera carga; se reintentó con el botón y cargó.",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -629,5 +666,50 @@
     "Mesita de camping Decathlon (13.400): marca y voluminosa",
     "Esenciales de belleza para la playa (28.700): cosméticos",
     "Búsqueda 'limpieza hogar trucos': videos de trucos caseros (vinagre, bicarbonato), no productos; TikTok mostró captcha de deslizador y no se resolvió"
+  ],
+  "descartados_tiktok_2026-12-05": [
+    {
+      "video": "https://www.tiktok.com/@/video/7663371108594339092",
+      "me_gusta": 44600,
+      "producto": "Luz trasera de bicicleta con direccionales y control remoto",
+      "motivo": "ya está en tendencias (2026-12-02)"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7617348505681562901",
+      "me_gusta": 16100,
+      "producto": "Reflectantes para bicicleta/auto/moto",
+      "motivo": "ya está en tendencias (reflectantes para rayos)"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7632460165815520533",
+      "me_gusta": 92300,
+      "producto": "Mecedora/hamaca para bebé",
+      "motivo": "voluminosa y normalmente eléctrica"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7711524116666371349",
+      "me_gusta": 12700,
+      "producto": "Columpio para bebé con sombrilla",
+      "motivo": "voluminoso"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7586468895268146462",
+      "me_gusta": 49700,
+      "producto": "Carrito organizador de 3 niveles con ruedas (pañales)",
+      "motivo": "ya visto (carrito delgado con ruedas en el tablero) y voluminoso"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7676619641019501832",
+      "me_gusta": 23900,
+      "producto": "Bañera plegable Baby Panda",
+      "motivo": "marca y voluminosa"
+    },
+    {
+      "video": "https://www.tiktok.com/@/video/7600866036044287252",
+      "me_gusta": 61000,
+      "producto": "Opciones de cuna/moisés para dormir al bebé",
+      "motivo": "voluminoso, no es un producto concreto"
+    },
+    "Búsqueda 'cosas para la oficina': solo hauls de escritorio (Amazon, SHEIN) sin un producto concreto; 'accesorios bicicleta': manubrios y repuestos de tienda, nada nuevo."
   ]
 }
