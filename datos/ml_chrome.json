@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T11:15:00-03:00",
+  "actualizado": "2026-12-06T12:10:00-03:00",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
@@ -2793,330 +2793,875 @@
       "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado). top10 resumido."
     },
     "P-055": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "quitasol-playa-uv50",
       "url": "https://listado.mercadolibre.cl/quitasol-playa-uv50",
-      "resultados": "368 resultados",
-      "precio_min_clp": 7490,
+      "resultados": "359 resultados",
+      "precio_min_clp": 7590,
       "precio_mediana_clp": 39990,
-      "precio_mediana_con_ventas_clp": 0,
-      "top10_llega_manana": 4,
-      "top10_oficial_o_lider": 3,
-      "top10_internacional": 3,
-      "max_vendidos": "+50 vendidos",
-      "lectura": "Demanda floja en los no promocionados: nada con +100 vendidos (lo más vendido orgánico es una carpa Kano a $44.990 con +50); en anuncios pagados aparecen el Kano Black Out a $34.990 y una sombrilla Impowick a $14.990 con +100. Rango muy amplio $7.490–$77.000 (mediana $39.990) y quitasoles de 150 cm a ~$11.000–12.000 que llegan mañana; nuestro $24.990 queda al medio, sin referencia clara de ventas.",
+      "precio_mediana_con_ventas_clp": 8934,
+      "top10_llega_manana": 3,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 4,
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada débil: solo 1 orgánico con +100 vendidos (quitasol Marin 1,6 m a $8.934, 42 opiniones → ~525 ventas estimadas); en anuncios pagados aparecen sombrillas con +100 a $11.990–14.990. Rango enorme $7.590–$136.177 (mediana $39.990, inflada por 4 internacionales caros); los que venden están a ~$9.000–15.000, muy por debajo de nuestro $24.990. Estimación de ventas = opiniones ÷ 0,08.",
       "top10": [
         {
-          "titulo": "Quitasol Proteccion Uv Paragua De Sol Playa Verano 150cm",
-          "precio_clp": 11193,
-          "vendidos": ""
+          "titulo": "Quitasol Grande de Playa con Protección UV, Plegable 1.5 m",
+          "precio_clp": 7590,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Carpa Toldo Quitasol Playa Kano Cahuil Uv50+",
-          "precio_clp": 44990,
-          "vendidos": "+50"
+          "titulo": "Quitasol Cassuf De Playa Multicolor 150 Cm",
+          "precio_clp": 29990,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
         },
         {
           "titulo": "Quitasol Paragua Klimber Playa Uv50 Con Estaca",
           "precio_clp": 39990,
-          "vendidos": ""
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Quitasol Con Protección Uv 150 Cm",
-          "precio_clp": 11992,
-          "vendidos": ""
+          "titulo": "Quitasol de Playa Marin con Protección UV 1.6 m",
+          "precio_clp": 8934,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Quitasol Playa Sombrilla 2.20mts",
-          "precio_clp": 15990,
-          "vendidos": ""
+          "titulo": "Sombrilla De Playa Lottafun 1,5 M UV50",
+          "precio_clp": 57685,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
         },
         {
-          "titulo": "Quitasol Cassuf De Playa 150 Cm",
+          "titulo": "Paraguas Sombrilla Quitasol Filtro Uv Playa 160cm",
+          "precio_clp": 11490,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Sombrilla De Playa Arcoíris 2,0 M Uv50+",
+          "precio_clp": 51403,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Quitasol Plegable De Playa Con Protección Uv 100 cm",
+          "precio_clp": 19890,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Ammsun Sombrilla Playa 7ft",
+          "precio_clp": 124429,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Qtree Sombrilla De Playa 2 Pack",
+          "precio_clp": 136177,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Quitasol de Playa Marin con Protección UV 1.6 m",
+          "precio_clp": 8934,
+          "vendidos": "+100 vendidos",
+          "opiniones": 42,
+          "nota": 3.8,
+          "ventas_estimadas": 525,
+          "url": "https://www.mercadolibre.cl/quitasol-de-playa-marin-con-proteccion-uv-16-m-plegable-y-verde-musgo/p/MLC42645819"
+        },
+        {
+          "titulo": "Quitasol Grande de Playa con Protección UV, Plegable 1.5 m",
+          "precio_clp": 7590,
+          "vendidos": "+25 vendidos",
+          "opiniones": 4,
+          "nota": 4.0,
+          "ventas_estimadas": 50,
+          "url": "https://www.mercadolibre.cl/quitasol-grande-de-playa-con-proteccion-uv-plegable-y-de-15-m/p/MLC63117615"
+        },
+        {
+          "titulo": "Quitasol Cassuf De Playa Multicolor 150 Cm",
           "precio_clp": 29990,
-          "vendidos": ""
-        },
-        {
-          "titulo": "Sombrilla De Playa Lottafun 1,5 M Uv50+ (internacional)",
-          "precio_clp": 51684,
-          "vendidos": ""
+          "vendidos": "",
+          "opiniones": 0,
+          "nota": null,
+          "ventas_estimadas": null,
+          "url": "https://www.mercadolibre.cl/quitasol-cassuf-de-playa-multicolor-150-cm-ajustable/up/MLCU5293805583"
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-058": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "manta-picnic-impermeable",
       "url": "https://listado.mercadolibre.cl/manta-picnic-impermeable",
-      "resultados": "1.341 resultados",
-      "precio_min_clp": 4990,
-      "precio_mediana_clp": 10990,
-      "precio_mediana_con_ventas_clp": 12990,
+      "resultados": "1.405 resultados",
+      "precio_min_clp": 5352,
+      "precio_mediana_clp": 11599,
+      "precio_mediana_con_ventas_clp": 12622,
       "top10_llega_manana": 10,
-      "top10_oficial_o_lider": 4,
+      "top10_oficial_o_lider": 0,
       "top10_internacional": 0,
-      "max_vendidos": "+1000 vendidos",
-      "lectura": "Demanda probada fuerte: varias con +100 vendidos (Global Latin Group 200x150 a $10.990–12.990) y una alfombra básica con +1000 a $4.990. Las 10 llegan el lunes (stock en Chile) y la mediana con ventas es $12.990, bajo nuestro $18.990: habría que justificar el 200x200 antiarena o bajar precio.",
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: 5 de 10 orgánicos con +100 vendidos y todos llegan mañana (stock en Chile). Rango $5.352–$13.013, los que venden a ~$11.600–13.000; en anuncios mantas Lavanda a ~$10.500–11.200 con +500. Nuestro $18.990 queda ~45% sobre la mediana con ventas. Las 3 primeras con +100 son colores del mismo catálogo y comparten 54 opiniones (~675 ventas estimadas en total, no 3 veces).",
       "top10": [
+        {
+          "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Negro",
+          "precio_clp": 12803,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Rojo",
+          "precio_clp": 12622,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Azul",
+          "precio_clp": 13013,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Impermeable Modelos Variados 130",
+          "precio_clp": 7559,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Plegable de Picnic y Playa Impermeable",
+          "precio_clp": 5352,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Playa Xxl Impermeable Anti-arena",
+          "precio_clp": 11599,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Para Camping O Playa Impermeable",
+          "precio_clp": 9990,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Plegable Okshop Tejido Oxford",
+          "precio_clp": 6090,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Impermeable Linea Azul 150 X 180",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Manta Picnic Impermeable Modelos Variados 150",
+          "precio_clp": 9479,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
         {
           "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Con Asa Negro",
-          "precio_clp": 10990,
-          "vendidos": "+100"
+          "precio_clp": 12803,
+          "vendidos": "+100 vendidos",
+          "opiniones": 54,
+          "nota": 4.8,
+          "ventas_estimadas": 675,
+          "url": "https://www.mercadolibre.cl/manta-picnic-impermeable-200x150-cm-plegable-con-asa-negro/p/MLC79148279"
         },
         {
-          "titulo": "Manta Picnic Impermeable 200x150 Asa Rojo",
-          "precio_clp": 12990,
-          "vendidos": "+100"
+          "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Con Asa Rojo",
+          "precio_clp": 12622,
+          "vendidos": "+100 vendidos",
+          "opiniones": 54,
+          "nota": 4.8,
+          "ventas_estimadas": 675,
+          "url": "https://www.mercadolibre.cl/manta-picnic-impermeable-200x150-cm-plegable-con-asa-rojo/p/MLC79051834"
         },
         {
-          "titulo": "Manta Picnic Impermeable 200x150 Asa Azul Claro",
-          "precio_clp": 12990,
-          "vendidos": "+100"
-        },
-        {
-          "titulo": "Manta Picnic Impermeable Modelos Variados 120x150cm",
-          "precio_clp": 6479,
-          "vendidos": ""
-        },
-        {
-          "titulo": "Alfombra Manta Para Picnic Camping O Playa Impermeable",
-          "precio_clp": 4990,
-          "vendidos": "+1000"
-        },
-        {
-          "titulo": "Pack 3 Manta Picnic Impermeable 130x150cm",
-          "precio_clp": 19871,
-          "vendidos": ""
-        },
-        {
-          "titulo": "Manta De Picnic Impermeable 150x180 Flores",
-          "precio_clp": 10080,
-          "vendidos": ""
-        },
-        {
-          "titulo": "Manta de Picnic Impermeable Mashini 1.8x1.5m",
-          "precio_clp": 12990,
-          "vendidos": "+50"
+          "titulo": "Manta Picnic Impermeable 200x150 Cm Plegable Con Asa Azul Claro",
+          "precio_clp": 13013,
+          "vendidos": "+100 vendidos",
+          "opiniones": 54,
+          "nota": 4.8,
+          "ventas_estimadas": 675,
+          "url": "https://www.mercadolibre.cl/manta-picnic-impermeable-200x150-cm-plegable-con-asa-azul-claro/p/MLC79365269"
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-060": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "botella-con-infusor-de-frutas",
       "url": "https://listado.mercadolibre.cl/botella-con-infusor-de-frutas",
-      "resultados": "162 resultados",
-      "precio_min_clp": 7883,
-      "precio_mediana_clp": 41391,
-      "precio_mediana_con_ventas_clp": 9481,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 2,
-      "top10_internacional": 4,
+      "resultados": "156 resultados",
+      "precio_min_clp": 7895,
+      "precio_mediana_clp": 27261,
+      "precio_mediana_con_ventas_clp": 27261,
+      "top10_llega_manana": 5,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 5,
       "max_vendidos": "+100 vendidos",
-      "lectura": "Lo que se vende (+100 vendidos) son botellas de vidrio con infusor de té de 550 ml a $7.900–10.700; las de infusor de frutas de 1 litro son casi todas internacionales a ~$41.000 sin ventas. Primera búsqueda 'botella-infusor-frutas-1-litro' dio solo 49 resultados. Nuestro $29.990 está muy sobre la mediana con ventas ($9.481): demanda local no probada para este formato.",
+      "lectura": "Demanda probada solo en infusores de té (no de frutas): 2 con +100 vendidos, botella de vidrio 410 ml a $10.990 (78 opiniones → ~975 ventas est.) y termo con infusor a $27.262 (191 → ~2.400 ventas est.). Las de infusor de frutas son internacionales a $41.000–58.000 sin ventas visibles. Rango $7.895–$58.083; nuestro $29.990 solo se sostiene al nivel del termo. Solo 2 publicaciones con +100, por eso 2 competidores.",
       "top10": [
         {
-          "titulo": "Botella Infusor De Vidrio Infusor De Te Con Funda 550ml",
-          "precio_clp": 9481,
-          "vendidos": "+100"
+          "titulo": "Botella De Agua Con Infusor De Frutas Aquafru",
+          "precio_clp": 41434,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
         },
         {
-          "titulo": "Botella Infusor Vidrio 550cc Difusor Te - Norplat",
-          "precio_clp": 7883,
-          "vendidos": "+100"
+          "titulo": "Botella De Agua Brimma Con Infusor De Frutas",
+          "precio_clp": 41549,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
         },
         {
-          "titulo": "Botella De Vidrio Con Infusor Té Hierbas",
-          "precio_clp": 10660,
-          "vendidos": "+100"
+          "titulo": "Infusion Pro 32 Oz Botella Con Infusor",
+          "precio_clp": 44544,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
         },
         {
-          "titulo": "Botella De Agua Con Infusor De Frutas Aquafrut 24 Oz (internacional)",
-          "precio_clp": 41391,
-          "vendidos": ""
+          "titulo": "Infusion Pro Botella De Agua Con Infusor",
+          "precio_clp": 58083,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
         },
         {
-          "titulo": "Botella De Agua Brimma Con Infusor De Frutas 32 Oz (internacional)",
-          "precio_clp": 41506,
-          "vendidos": ""
+          "titulo": "Botella Agua Con Infusor Frutas Antideslizante",
+          "precio_clp": 7895,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Botella De Vidrio Con Infusor Té Hierbas 410ml",
+          "precio_clp": 10990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Botellas De Agua Con Infusor De Frutas",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Botellas De Agua Con Infusor De Frutas",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Botella De Agua Con Infusor De Té Termo Con Vaso",
+          "precio_clp": 27261,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Botella De Vidrio Con Infusor Té Hierbas 410ml",
+          "precio_clp": 9990,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Botella De Vidrio Con Infusor Té Hierbas 410ml Keep Negro",
+          "precio_clp": 10990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 78,
+          "nota": 4.8,
+          "ventas_estimadas": 975,
+          "url": "https://www.mercadolibre.cl/botella-de-vidrio-con-infusor-te-hierbas-410ml-keep-color-negro/p/MLC59518196"
+        },
+        {
+          "titulo": "Botella De Agua Con Infusor De Té Termo Con Vaso Energético",
+          "precio_clp": 27262,
+          "vendidos": "+100 vendidos",
+          "opiniones": 191,
+          "nota": 4.7,
+          "ventas_estimadas": 2388,
+          "url": "https://articulo.mercadolibre.cl/MLC-1692384840-botella-de-agua-con-infusor-de-te-termo-con-vaso-energetico-_JM"
         }
       ],
       "dato": "real",
-      "nota": "2º intento; primer intento botella-infusor-frutas-1-litro (49 resultados, 6/10 internacionales). llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-063": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "dispensador-arroz-cereales",
       "url": "https://listado.mercadolibre.cl/dispensador-arroz-cereales",
-      "resultados": "747 resultados",
-      "precio_min_clp": 3033,
-      "precio_mediana_clp": 9434,
-      "precio_mediana_con_ventas_clp": 3970,
-      "top10_llega_manana": 6,
-      "top10_oficial_o_lider": 1,
-      "top10_internacional": 2,
-      "max_vendidos": "+100 vendidos",
-      "lectura": "Demanda modesta: solo uno con +100 vendidos (de pared, $3.970); el doble de cereales Nubeta tiene +50 a $9.434. No apareció el formato 10 kg con tapa dosificadora en el top; rango $3.000–15.000 y 6 de 10 llegan el lunes. Nuestro $24.990 queda muy sobre lo que se vende.",
+      "resultados": "775 resultados",
+      "precio_min_clp": 3214,
+      "precio_mediana_clp": 9110,
+      "precio_mediana_con_ventas_clp": 8200,
+      "top10_llega_manana": 8,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 1,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Demanda probada en dispensadores de cereal baratos: 3 con +100 vendidos a $5.202–8.429 (Jayma 112 opiniones → ~1.400 ventas est.). La búsqueda trae sobre todo dispensadores de cereal de mesa, no el de arroz 10 kg; en anuncios hay un contenedor de arroz 12 kg a $24.900 sin ventas visibles y un giratorio con +500 a $15.300. Nuestro $24.990 está muy sobre la mediana con ventas ($8.200).",
       "top10": [
         {
-          "titulo": "Dispensador Doble Para Cereales 2 Litros - Nubeta",
-          "precio_clp": 9434,
-          "vendidos": "+50"
+          "titulo": "Dispensador Doble Para Cereales 2 L",
+          "precio_clp": 9025,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Dispensador De Mesa Cereal Granos Frutos",
-          "precio_clp": 10126,
-          "vendidos": "+25"
+          "titulo": "Dispensador De Cereales Doble Jayma",
+          "precio_clp": 8429,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Dispensador de Pared para Cereal y Grano",
-          "precio_clp": 3970,
-          "vendidos": "+100"
+          "titulo": "Dispensador De Cereales Baoma Sencillo",
+          "precio_clp": 16759,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Contenedor Hermético Para Arroz 870 Ml (internacional)",
-          "precio_clp": 3033,
-          "vendidos": ""
+          "titulo": "Dispensador De Cereal Simple De Mesa",
+          "precio_clp": 5202,
+          "vendidos": "+500 vendidos",
+          "llega_manana": false,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Dispensador De Alimentos Secos 5 Compartimentos",
-          "precio_clp": 14990,
-          "vendidos": ""
+          "titulo": "Dispensador De Cereal Despachador Doble",
+          "precio_clp": 14231,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Dispensador de Alimentos 6 rejillas",
+          "precio_clp": 8200,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Dispensador Granos Cereales Giratorio",
+          "precio_clp": 18031,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Dispensador de Cereales 6 en 1 Tton",
+          "precio_clp": 14642,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Contenedor Hermético Para Arroz 870",
+          "precio_clp": 3214,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Contenedor Dispensador Hermético Multiuso Arroz",
+          "precio_clp": 9110,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Dispensador De Cereales Doble Cereal Jayma Blanco",
+          "precio_clp": 8429,
+          "vendidos": "+100 vendidos",
+          "opiniones": 112,
+          "nota": 4.3,
+          "ventas_estimadas": 1400,
+          "url": "https://www.mercadolibre.cl/dispensador-de-cereales-doble-cereal-jayma-color-blanco/p/MLC33978451"
+        },
+        {
+          "titulo": "Dispensador De Cereal Simple De Mesa Alimentos Secos",
+          "precio_clp": 5202,
+          "vendidos": "+500 vendidos",
+          "opiniones": 39,
+          "nota": 4.3,
+          "ventas_estimadas": 488,
+          "url": "https://www.mercadolibre.cl/dispensador-de-cereal-simple-de-mesa-alimentos-secos/p/MLC25920482"
+        },
+        {
+          "titulo": "Dispensador de Alimentos 6 rejillas",
+          "precio_clp": 8200,
+          "vendidos": "+100 vendidos",
+          "opiniones": 21,
+          "nota": 4.1,
+          "ventas_estimadas": 262,
+          "url": "https://www.mercadolibre.cl/dispensador-de-alimentos-cereales-frutos-secosgranos-largos-y-redondas-de-6-rejillas/p/MLC28607289"
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-066": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "estante-extensible-bajo-lavaplatos",
       "url": "https://listado.mercadolibre.cl/estante-extensible-bajo-lavaplatos",
-      "resultados": "201 resultados",
-      "precio_min_clp": 12990,
-      "precio_mediana_clp": 13990,
+      "resultados": "206 resultados",
+      "precio_min_clp": 8990,
+      "precio_mediana_clp": 13890,
       "precio_mediana_con_ventas_clp": 14944,
-      "top10_llega_manana": 0,
+      "top10_llega_manana": 10,
       "top10_oficial_o_lider": 0,
-      "top10_internacional": 1,
+      "top10_internacional": 0,
       "max_vendidos": "+100 vendidos",
-      "lectura": "Demanda probada: uno con +100 vendidos a $14.944 y otros con +50/+25 a ~$14.000. Precios muy apretados ($12.990–14.990), sin tiendas oficiales ni 'llega mañana' en el top. Nuestro $22.990 está ~$8.000 sobre la mediana con ventas.",
+      "lectura": "Demanda moderada: 2 con +100 vendidos en el listado, todos los top 10 llegan mañana (stock local) y precios muy parejos $8.990–15.790 (mediana $13.890). Las opiniones son pocas (5 y 21 → ~60–260 ventas est.). Nuestro $22.990 queda ~50% sobre la competencia; en anuncios hay un pack x2 deslizable a $18.981 con +500.",
       "top10": [
         {
           "titulo": "Repisa Organizador Fregadero Lavaplatos Expandible",
-          "precio_clp": 14550,
-          "vendidos": "+50"
+          "precio_clp": 15790,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
           "titulo": "Estante Organizador Bajo Lavaplatos Ajustable",
           "precio_clp": 13990,
-          "vendidos": "+25"
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
           "titulo": "Organizador Extensible Bajo Lavaplatos De 2 Niveles",
           "precio_clp": 13690,
-          "vendidos": ""
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
           "titulo": "Organizador Estante De Cocina Bajo Lavaplatos 2 Niveles",
           "precio_clp": 14944,
-          "vendidos": "+100"
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Repisa Organizadora Extensible Bajo Lavaplato",
+          "precio_clp": 13890,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Estante Organizador Bajo Lavaplatos Ajustable",
+          "precio_clp": 12990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Repisa Organizadora Extensible Bajo Lavaplato",
+          "precio_clp": 13890,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Estante Organizador Extensible Bajo Lavaplato",
+          "precio_clp": 14990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Organizador Extensible Bajo Lavaplatos De 2 Niveles",
+          "precio_clp": 13690,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Organizador Estante Expandible Dentro Del Fregadero",
+          "precio_clp": 8990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Organizador Estante De Cocina Bajo Lavaplatos 2 Niveles",
+          "precio_clp": 14944,
+          "vendidos": "+25 vendidos (en el listado +100)",
+          "opiniones": 5,
+          "nota": 5.0,
+          "ventas_estimadas": 62,
+          "url": "https://www.mercadolibre.cl/organizador-estante-de-cocina-bajo-lavaplatos-2-niveles/up/MLCU3656348472"
+        },
+        {
+          "titulo": "Organizador Estante Expandible Dentro Del Fregadero Blanco",
+          "precio_clp": 8990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 21,
+          "nota": 4.5,
+          "ventas_estimadas": 262,
+          "url": "https://www.mercadolibre.cl/organizador-estante-expandible-dentro-del-fregadero-multiuso-color-blanco/p/MLC33998773"
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-068": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "soporte-celular-brazo-flexible",
       "url": "https://listado.mercadolibre.cl/soporte-celular-brazo-flexible",
-      "resultados": "347 resultados",
-      "precio_min_clp": 2953,
-      "precio_mediana_clp": 6589,
-      "precio_mediana_con_ventas_clp": 6990,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 3,
-      "top10_internacional": 2,
-      "max_vendidos": "+1000 vendidos",
-      "lectura": "Demanda probada: brazo para tablet/celular con +500 vendidos a $7.920 y cuello de cisne para cama con +100 a $6.589. Precios bajos ($3.000–8.000); la primera búsqueda 'brazo-flexible-celular-cama' dio 45 resultados, todos internacionales. Nuestro $15.990 duplica lo que se vende.",
+      "resultados": "336 resultados",
+      "precio_min_clp": 2440,
+      "precio_mediana_clp": 4740,
+      "precio_mediana_con_ventas_clp": 4740,
+      "top10_llega_manana": 10,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 0,
+      "max_vendidos": "+500 vendidos",
+      "lectura": "Demanda alta: 6 de 10 con +100 vendidos (2 con +500) y todos llegan mañana. Pero es guerra de precios: pinzas flexibles a $2.440–6.640; el brazo para tablet/celular de escritorio (lo más parecido al nuestro) tiene +500 a $10.990. Nuestro $15.990 está sobre todo el top 10; las notas bajas (3,5–3,7) muestran que los baratos decepcionan.",
       "top10": [
+        {
+          "titulo": "Soporte Celular Con Pinzas Sujeta Celular Brazo",
+          "precio_clp": 3315,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Porta Celular Cassuf Con Brazo Flexible Imán",
+          "precio_clp": 6990,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
         {
           "titulo": "Soporte Brazo Flexible Para Telefono / iPhone",
           "precio_clp": 7590,
-          "vendidos": "+25"
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Soporte Cama Cuello Cisne Ajustable Brazo Largo",
-          "precio_clp": 6589,
-          "vendidos": "+100"
+          "titulo": "Soporte Celular Pinza Brazo Flexible Sujeta Celular",
+          "precio_clp": 6640,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Soporte Brazo Flexible Para Tablet/ipad Escritorio",
-          "precio_clp": 7920,
-          "vendidos": "+500"
+          "titulo": "Soporte Porta Celular Pinza Brazo Flexible",
+          "precio_clp": 2440,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Soporte Celular Auto Ventosa (otro producto)",
-          "precio_clp": 2953,
-          "vendidos": "+1000"
+          "titulo": "Soporte Celular Pinzas Brazo Flexible Sujeta",
+          "precio_clp": 3990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Atril Soporte Brazo Plegable Celular Tablet",
-          "precio_clp": 4890,
-          "vendidos": "+500"
+          "titulo": "Soporte Celular Pinzas Brazo Flexible Sujeta",
+          "precio_clp": 2511,
+          "vendidos": "+500 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Soporte Flexible Para Teléfono En Cuello",
+          "precio_clp": 4740,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Soporte Brazo Flexible Para Tablet / iPad / Celular",
+          "precio_clp": 10990,
+          "vendidos": "+500 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Soporte Celular Brazo Flexible Con Pinzas",
+          "precio_clp": 3281,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Soporte Celular Pinza Brazo Flexible Sujeta Celular",
+          "precio_clp": 6640,
+          "vendidos": "+100 vendidos",
+          "opiniones": 13,
+          "nota": 4.3,
+          "ventas_estimadas": 162,
+          "url": "https://www.mercadolibre.cl/soporte-celular-pinza-brazo-flexible-sujeta-celular/up/MLCU87135613"
+        },
+        {
+          "titulo": "Soporte Porta Celular Pinza Brazo Flexible",
+          "precio_clp": 2440,
+          "vendidos": "+100 vendidos",
+          "opiniones": 24,
+          "nota": 3.7,
+          "ventas_estimadas": 300,
+          "url": "https://www.mercadolibre.cl/soporte-porta-celular-pinza-brazo-flexible/up/MLCU2102104798"
+        },
+        {
+          "titulo": "Soporte Celular Pinzas Brazo Flexible Sujeta Celular",
+          "precio_clp": 3990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 47,
+          "nota": 3.5,
+          "ventas_estimadas": 588,
+          "url": "https://www.mercadolibre.cl/soporte-celular-pinzas-brazo-flexible-sujeta-celular/up/MLCU55938356"
         }
       ],
       "dato": "real",
-      "nota": "2º intento; el +1000 del top es un soporte de auto (otro producto). llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-070": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-06",
       "busqueda": "tabla-cortar-acero-inoxidable-doble-cara",
       "url": "https://listado.mercadolibre.cl/tabla-cortar-acero-inoxidable-doble-cara",
-      "resultados": "279 resultados",
-      "precio_min_clp": 3357,
-      "precio_mediana_clp": 10990,
-      "precio_mediana_con_ventas_clp": 11799,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 5,
+      "resultados": "267 resultados",
+      "precio_min_clp": 3560,
+      "precio_mediana_clp": 11990,
+      "precio_mediana_con_ventas_clp": 12450,
+      "top10_llega_manana": 7,
+      "top10_oficial_o_lider": 0,
       "top10_internacional": 3,
-      "max_vendidos": "+1000 vendidos",
-      "lectura": "Demanda probada fuerte: Leforge con +1000 vendidos a $12.990 y varias con +100 a $7.600–12.000. Dominan tiendas oficiales (5 de 10); mediana con ventas $11.799, bajo nuestro $17.990.",
+      "max_vendidos": "+100 vendidos",
+      "lectura": "Demanda probada: 3 con +100 vendidos a $6.999–13.990 (mediana con ventas $12.450), todos llegan mañana; hay internacionales a ~$3.500 (presión de precio). La tabla 304+PP 41x27 tiene 32 opiniones → ~400 ventas est.; la de $6.999 tiene 45 → ~560. Nuestro $17.990 queda ~45% sobre la mediana con ventas; en anuncios aparece una de +1000 vendidos a $8.628 (internacional).",
       "top10": [
         {
-          "titulo": "Tabla De Cortar Picar Reversible Acero Inoxidable 304 - Leforge",
-          "precio_clp": 12990,
-          "vendidos": "+1000"
+          "titulo": "Tabla De Cortar Y Picar Reversible Acero Inox 304 41x27",
+          "precio_clp": 13990,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Tabla De Cortar Y Picar Reversible Acero Inox - Leforge",
+          "titulo": "Tabla De Cortar Picar doble cara reversible",
+          "precio_clp": 12450,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Cortar Acero Inoxidable 304 Doble Cara",
+          "precio_clp": 11340,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Cortar Picar Reversible Acero Inoxidable",
           "precio_clp": 11990,
-          "vendidos": "+100"
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Tabla De Cortar Picar doble cara Acero 304 - Emmehome",
-          "precio_clp": 11799,
-          "vendidos": "+100"
+          "titulo": "Tabla para Picar Acero Inoxidable y Paja de Trigo",
+          "precio_clp": 9190,
+          "vendidos": "+50 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Tabla De Cortar Picar Reversible Acero I",
-          "precio_clp": 10990,
-          "vendidos": "+50"
+          "titulo": "Tabla Cortar Doble Cara Acero Inox 36.5x25cm",
+          "precio_clp": 24025,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Tabla para Picar Acero Inoxidable y Paja de trigo",
-          "precio_clp": 8914,
-          "vendidos": "+50"
+          "titulo": "Tabla De Picar Para Cortar Doble Cara En Acero",
+          "precio_clp": 6999,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
         },
         {
-          "titulo": "Tabla De Picar Doble Cara",
-          "precio_clp": 7599,
-          "vendidos": "+100"
+          "titulo": "Tabla De Cortar Reversible De Acero Inoxidable",
+          "precio_clp": 12897,
+          "vendidos": "",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Cortar Acero Inoxidable Doble Cara",
+          "precio_clp": 3570,
+          "vendidos": "",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        },
+        {
+          "titulo": "Tabla De Cortar De Acero Inoxidable 304",
+          "precio_clp": 3560,
+          "vendidos": "+25 vendidos",
+          "llega_manana": false,
+          "internacional": true,
+          "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Tabla De Cortar Y Picar Reversible Acero Inox 304 y PP 41x27cm",
+          "precio_clp": 13990,
+          "vendidos": "+100 vendidos",
+          "opiniones": 32,
+          "nota": 4.9,
+          "ventas_estimadas": 400,
+          "url": "https://www.mercadolibre.cl/tabla-de-cortar-y-picar-reversible-acero-inox-304-y-pp-diseno-geometrico-3d-41x27cm/p/MLC78863488"
+        },
+        {
+          "titulo": "Tabla De Cortar Picar doble cara reversible Acero Inoxidable 304 y propileno",
+          "precio_clp": 12450,
+          "vendidos": "+100 vendidos",
+          "opiniones": null,
+          "nota": null,
+          "ventas_estimadas": null,
+          "url": "https://www.mercadolibre.cl/tabla-de-cortar-picar-doble-cara-reversible-en-acero-inoxidable-304-y-propileno-producto-de-cocina-de-alta-calidad/p/MLC80596334"
+        },
+        {
+          "titulo": "Tabla De Picar Para Cortar Doble Cara En Acero Inoxidable",
+          "precio_clp": 6999,
+          "vendidos": "+100 vendidos",
+          "opiniones": 45,
+          "nota": 4.3,
+          "ventas_estimadas": 562,
+          "url": "https://www.mercadolibre.cl/tabla-de-picar-para-cortar-doble-cara-en-acero-inoxidable/up/MLCU3681501257"
         }
       ],
       "dato": "real",
-      "nota": "llega_manana cuenta 'Llega hoy/mañana/el lunes' (sábado); top10 resumido."
+      "nota": "Top 10 sin promocionados; ventas_estimadas = opiniones ÷ 0,08 (estimación). llega_manana cuenta hoy/mañana."
     },
     "P-071": {
       "fecha": "2026-11-28",
