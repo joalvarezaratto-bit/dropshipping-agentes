@@ -1,6 +1,77 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-06T23:03:12Z",
+   "fin": "2026-12-06T23:42:00Z",
+   "acciones": [
+    "Semanal: reglas legales actualizadas (Ley 21.855, SERNAC)",
+    "Auditoría: 5 datos 'real' pasados a estimado (P-115, P-122, P-155, P-158, P-189, P-180)",
+    "6 mejoras nuevas (C-029…C-034) en cambios_sugeridos",
+    "Informe del Tesorero guardado",
+    "Equipo TikTok, Cazador y equipos por página no corrieron: sin datos nuevos (Dropi cerrado)"
+   ],
+   "agentes": [
+    "vigia-normativo",
+    "auditor-de-datos",
+    "escritor-de-sops",
+    "tesorero"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "vigia-normativo",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "Cambió Ley 21.719 (vigencia 15-10-2027) y SERNAC garantía; fuente de prensa"
+    },
+    {
+     "agente": "auditor-de-datos",
+     "productos": [
+      "P-115",
+      "P-122",
+      "P-155",
+      "P-158",
+      "P-189",
+      "P-180"
+     ],
+     "resultado": "ok",
+     "nota": "15 de 20 no verificables; 6 datos reales sin respaldo → estimado"
+    },
+    {
+     "agente": "escritor-de-sops",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "6 cambios sugeridos (C-029 a C-034)"
+    },
+    {
+     "agente": "tesorero",
+     "productos": [
+      "P-222"
+     ],
+     "resultado": "ok",
+     "nota": "Caja $1.000.000, sin gasto comprometido"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costos reales nuevos",
+    "Auditoría: 12 dominios bloqueados en la nube"
+   ],
+   "busquedas_aprox": 25,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 13,
+    "proveedores": 0,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 131,
+    "espera_costo": 35,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno recortado del domingo: solo tareas semanales (legal, auditoría, mejoras, caja). Ningún producto avanzó porque falta la sesión de Dropi."
+  },
+  {
    "inicio": "2026-12-06T15:03:07Z",
    "fin": "2026-12-06T15:15:00Z",
    "acciones": [

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:03:07Z",
+ "actualizado": "2026-12-06T23:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -9784,6 +9784,11 @@
      "fecha": "2026-12-02",
      "etapa": "espera_costo",
      "nota": "Revisión mismo modelo: mochila de emergencia equipada desde $29.990 (+100) https://www.mercadolibre.cl/mochila-sos-sismokit-elite-emergencias-apagon-y-terremoto/up/MLCU3972833902 (otra $33.699 +100). Contenido varía: comparar pieza por pieza al tener costo. Techo con factura $10.300. Sin costo real."
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: proveedores 'real parcial' sin link → estimado"
     }
    ],
    "legal": {
@@ -9812,7 +9817,7 @@
    "proveedores": [
     {
      "nota": "Tienda ML todoventaschile22 (local, falta_cotizar); Made-in-China kit terremoto 1 persona (china, falta_cotizar)",
-     "dato": "real parcial, verificacion pendiente",
+     "dato": "estimado (auditoría 2026-12-06: sin link)",
      "fecha": "2026-11-29"
     }
    ],
@@ -10579,6 +10584,11 @@
      "fecha": "2026-12-02",
      "etapa": "espera_costo",
      "nota": "Revisión mismo modelo: 8x3 m sin marca $12.590 (+50) https://www.mercadolibre.cl/malla-balcon-mascotas-8x3-m-nailon-transparente-alta-resiste/up/MLCU4377204250 ; Wonder Cat 8x3 $16.990 (+100). Techo de costo con factura $4.084 (a $12.590) a $6.701 (a $16.990). Sin costo real todavía; chance baja."
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: proveedores 'real parcial' sin link → estimado"
     }
    ],
    "legal": {
@@ -10607,7 +10617,7 @@
    "proveedores": [
     {
      "nota": "Vinipets/Easy Wonder Cat 4x3 $15.990 (local); Easy kit 1,5x1,5 $19.990; Alibaba red anti-UV USD 5,64-6,44 MOQ 200 (china); GoldSupplier kit (falta_cotizar)",
-     "dato": "real parcial, verificacion pendiente",
+     "dato": "estimado (auditoría 2026-12-06: sin link)",
      "fecha": "2026-11-29"
     }
    ],
@@ -14669,6 +14679,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (4/10)"
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: link de CJ es portada → estimado"
     }
    ],
    "legal": {
@@ -14697,7 +14712,7 @@
      "tipo": "china",
      "url": "https://cjdropshipping.com",
      "precio_publicado": null,
-     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "dato": "estimado (auditoría 2026-12-06: link es la portada de CJ, no una ficha)",
      "verificacion": "dudoso"
     }
    ],
@@ -14920,6 +14935,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (3/10)"
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: link de CJ es portada → estimado"
     }
    ],
    "legal": {
@@ -14948,7 +14968,7 @@
      "tipo": "china",
      "url": "https://cjdropshipping.com",
      "precio_publicado": null,
-     "dato": "real el listado, sin precio mayorista; estimado todo costo",
+     "dato": "estimado (auditoría 2026-12-06: link es la portada de CJ, no una ficha)",
      "verificacion": "dudoso"
     }
    ],
@@ -16805,6 +16825,11 @@
      "fecha": "2026-12-01",
      "etapa": "redactor",
      "nota": "Descartado: Redactor: precio estimado $24.990 supera 1,3x el real con ventas ($9.999, ML 2026-11-30); riesgo de patente/marca Rocketbook"
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: lectura ML sin link → estimado"
     }
    ],
    "legal": {
@@ -16832,7 +16857,7 @@
      "resumen": "Rocketbook original conocido; versión sin marca sin ventas probadas."
     },
     "marketplaces": {
-     "dato": "real",
+     "dato": "estimado (auditoría 2026-12-06: sin link)",
      "fecha": "2026-11-30",
      "resumen": "+50 vendidos máx; mínimo $6.980, mediana $39.320."
     },
@@ -17537,6 +17562,11 @@
      "fecha": "2026-12-02",
      "etapa": "descartado",
      "nota": "Revisión mismo modelo: en ML la misma bandeja se vende a $3.390 (+100) https://www.mercadolibre.cl/mesa-para-ninos-viajes-bandeja-comida-snacks-bebes/up/MLCU5994771161 y $3.590 (+100) https://www.mercadolibre.cl/bandeja-de-auto-para-ninos-mesa-coche/up/MLCU6052896002 ; costo Dropi $3.900 (ID 49415). No pasa."
+    },
+    {
+     "fecha": "2026-12-06",
+     "etapa": "auditoria",
+     "nota": "Auditor: link de Dropi es búsqueda → estimado"
     }
    ],
    "analisis": {
@@ -17595,7 +17625,7 @@
      "tipo": "dropi",
      "url": "https://app.dropi.cl/dashboard/search?search=mesa%20viaje&search_type=simple",
      "precio": 11990,
-     "dato": "real",
+     "dato": "estimado (auditoría 2026-12-06: link es una búsqueda, no una ficha)",
      "fecha": "2026-12-01",
      "veredicto": "dudoso",
      "motivo": "Versión azul/celeste con dibujos (la que se vende en ML), stock 300, $11.990: sobre el techo $6.196. Link es búsqueda de Dropi (sin ficha)."

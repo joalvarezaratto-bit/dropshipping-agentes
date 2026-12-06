@@ -1,15 +1,18 @@
 {
- "actualizado": "2026-12-06T15:03:07Z",
+ "actualizado": "2026-12-06T23:40:00Z",
  "informe": {
-  "titulo": "Turno 15 UTC: sin avances; Dropi sigue cerrado",
-  "resumen": "La sesión de Dropi sigue cerrada, así que no hay costos reales nuevos y nada avanza. El Radar global de TikTok trajo 4 ideas sin datos verificables y ninguna entra. PA-01 (collar + caja LED, $60.000 en anuncios) sigue como la prueba elegida. El Juez y las revisiones semanales corren en el turno de las 23 UTC.",
+  "titulo": "Domingo: semanal hecho, sin productos nuevos que avancen",
+  "resumen": "Turno recortado: la sesión de Dropi sigue cerrada y no hay costos reales nuevos, así que ningún producto avanzó. Se hizo la revisión semanal: el Auditor no pudo abrir 15 de 20 datos (dominios bloqueados en la nube, ML 403, Dropi sin sesión) y de los 5 que pudo juzgar los 5 fallaban (sin link o link a portada); los bajé a estimado. Se actualizaron las reglas legales y hay 6 mejoras nuevas propuestas.",
   "destacados": [
-   "0 productos nuevos entran al tablero",
-   "13 en filtrado y 35 en espera de costo real",
-   "PA-01 sigue como prueba elegida"
+   "48% de los datos 'reales' (62 de 129) no tienen link: se propone una puerta de calidad (C-033)",
+   "Ley de datos personales: la prórroga ya es ley, nueva vigencia 15-10-2027 (por prensa; confirmar en BCN)",
+   "Caja $1.000.000 sin gasto comprometido; PA-01 costaría ~$73.300 y necesita luz verde antes del 12-dic",
+   "13 productos siguen en 'filtrado' esperando costo real"
   ],
   "riesgos": [
-   "Dropi con sesión cerrada: sin costo real no avanza nada (abrir sesión en el Chrome del Mac)"
+   "Dropi con sesión cerrada desde el 05-dic: no entran costos reales",
+   "Caja.json sin actualizar desde el 27-nov",
+   "Auditoría desde la nube casi no puede verificar: conviene hacerla en el Mac"
   ]
  },
  "decisiones_pendientes": [
@@ -68,63 +71,72 @@
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Enviar cotizaciones a proveedores",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-004",
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Confirmar precios de AliExpress",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-005",
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Enviar mensajes a proveedores de limpiapatas y kit de café",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-006",
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Mensajes para quitasol, manta y botella",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-007",
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Pedido de prueba en Dropi (hamaca P-044)",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-006",
    "fecha": "2026-11-28",
    "decision": "No es decisión del dueño: Leer Dropi y AliExpress para 7 productos",
    "por": "dueño",
-   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás."
+   "efecto": "El dueño solo decide si pone plata al final (indicación 2026-11-28). Leer Dropi/AliExpress/mayoristas lo hace el Comprador; mensajes, pedidos de prueba o revisiones con su cuenta se le piden solo dentro de una decisión de plata, cuando el producto ya pasó todo lo demás.",
+   "aplicada": true
   },
   {
    "id": "D-004",
    "fecha": "2026-11-30",
    "decision": "Aplicar las 5 mejoras de impacto alto (C-017, C-018, C-019, C-020, C-024)",
    "por": "dueño",
-   "efecto": "Aplicadas en los agentes; nuevo estado espera_ml. Las de impacto medio/bajo (C-021, C-022, C-023, C-025, C-026) siguen pendientes en cambios_sugeridos.json sin decisión pendiente."
+   "efecto": "Aplicadas en los agentes; nuevo estado espera_ml. Las de impacto medio/bajo (C-021, C-022, C-023, C-025, C-026) siguen pendientes en cambios_sugeridos.json sin decisión pendiente.",
+   "aplicada": true
   },
   {
    "id": "D-008",
    "fecha": "2026-11-30",
    "tema": "Plan primera venta (4 semanas)",
    "decision": "Aprobado",
-   "detalle": "1 producto; tope $175.000 (muestra ~$25.000 + 10 unidades ~$150.000); el resto de reserva."
+   "detalle": "1 producto; tope $175.000 (muestra ~$25.000 + 10 unidades ~$150.000); el resto de reserva.",
+   "aplicada": true
   },
   {
    "id": "D-009",
    "fecha": "2026-11-30",
    "tema": "Ajustes al plan primera venta (consejos de Cannobbio)",
    "decision": "Aprobado",
-   "detalle": "Semana 3: 3-5 unidades (~$80.000); semana 4: Mercado Ads ~$20.000 desde la primera venta; revisar SEC del inflador P-136; tope del plan $125.000."
+   "detalle": "Semana 3: 3-5 unidades (~$80.000); semana 4: Mercado Ads ~$20.000 desde la primera venta; revisar SEC del inflador P-136; tope del plan $125.000.",
+   "aplicada": true
   }
  ],
  "indicaciones_dueno": [

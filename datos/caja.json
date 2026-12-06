@@ -3,13 +3,15 @@
  "actualizado": "2026-11-27",
  "nota": "Lo edita solo el dueño. El Tesorero solo lee.",
  "ultimo_informe": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-12-06",
   "caja_disponible_clp": 1000000,
-  "resumen": "Sin TEST: no hay gasto comprometido. Muchos borradores por enviar, ninguno con precio real. Urgente por fecha: P-055 (China antes del 5-dic).",
+  "resumen": "Sin TEST ni gasto comprometido. PA-01 (collar + caja LED) cuesta ~$73.300 si se hace (anuncios $60.000 + muestra ~$13.300), sin luz verde aún. Peor caso con el plan foco: queda ~$801.700.",
   "alertas": [
-   "Metas de costo del Negociador son estimadas",
-   "P-101 pide MOQ 500-3.000 u: puede superar la prueba chica",
-   "Caja actualizada por última vez el 2026-11-27"
+   "Caja sin actualizar desde 2026-11-27: confirmar saldo real",
+   "PA-01: falta paquete/flete ≤$7.000, factura de Oferfly y revisar la muestra; límite 12-dic, si no San Valentín",
+   "Costos de flete, rechazo y recaudo son estimados",
+   "Dropi con sesión cerrada: sin costos nuevos",
+   "D-010 (Despegue ML) pide $48.000 de garantía fuera del tope"
   ]
  }
 }

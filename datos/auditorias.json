@@ -1,4 +1,28 @@
 {
-  "nota": "Informes semanales del Auditor de datos (los últimos 12).",
-  "informes": []
+ "nota": "Informes semanales del Auditor de datos (los últimos 12).",
+ "informes": [
+  {
+   "fecha": "2026-12-06",
+   "revisados": 20,
+   "se_sostiene": 0,
+   "no_coincide": 2,
+   "sin_respaldo": 3,
+   "muerto": 0,
+   "bloqueado": 15,
+   "pct_no_se_sostiene": 100,
+   "aviso": "Solo 5 de 20 se pudieron juzgar; 15 no se abrieron (12 dominios bloqueados en la nube, 2 con 403 de ML, 5 de Dropi sin sesión). Medida poco confiable.",
+   "problemas": [
+    "P-115 y P-122 proveedores 'real parcial' sin link",
+    "P-180 lectura ML 'real' sin link",
+    "P-155 y P-158 link a portada de CJ",
+    "P-189 Dropi con link de búsqueda",
+    "P-122 link de PetHome parece cortado (revisar en el Mac)"
+   ],
+   "incoherencias": "129 datos reales en tablero y proveedores; solo 67 con link (48% sin respaldo).",
+   "agentes_con_mas_problemas": [
+    "Comprador",
+    "Cazador"
+   ]
+  }
+ ]
 }
