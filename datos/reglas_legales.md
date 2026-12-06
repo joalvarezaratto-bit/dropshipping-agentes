@@ -1,6 +1,6 @@
 # Reglas legales vigentes (Chile) — las mantiene el Vigía normativo
 
-Última revisión: 29-11-2026.
+Última revisión: 06-12-2026.
 
 ## No pasa (descarte directo)
 - **SEC:** productos que se enchufan a la red, cargadores, baterías grandes, artefactos a gas.
@@ -22,6 +22,6 @@
 
 ## Reglas comerciales que afectan los números
 - **IVA 19%** en compras al extranjero de hasta US$500 desde el 25-10-2025.
-- **Ley del Consumidor / SERNAC:** retracto de 10 días en compras online (90 días sin confirmación escrita); garantía legal de 6 meses; DS 6/2021 sobre comercio electrónico (información de precio total, despacho y plazos).
+- **Ley del Consumidor / SERNAC:** retracto de 10 días en compras online (90 días sin confirmación escrita); garantía legal de 6 meses; DS 6/2021 sobre comercio electrónico (información de precio total, despacho y plazos). SERNAC fiscaliza que las tiendas online informen la garantía legal (sept-oct 2026): mostrarla en la ficha y en el sitio.
 - **MercadoLibre Chile:** comisión 13-17% según categoría; envío a cargo del vendedor aprox. ~$800 (<$9.990), ~$1.000 ($9.990-19.989), ~$3.050 (≥$19.990), valores oct-2026. La reputación castiga demoras: se exige despacho rápido desde Chile.
-- **Ley 21.719 de datos personales:** el Congreso aprobó la prórroga el 17-11-2026 (Boletín 18.623-07); nueva vigencia 15-10-2027. Al 29-11-2026 no hay publicación confirmada en el Diario Oficial: mientras no se publique, la fecha formal sigue siendo el 01-12-2026. Vigilar y no asumir plazo extra hasta confirmarlo. Tener política de privacidad y consentimiento claro.
+- **Ley 21.719 de datos personales:** la prórroga ya es ley (Ley 21.855, publicada según prensa jurídica el 23-11-2026). La nueva vigencia es el **15-10-2027** (antes 01-12-2026). Las obligaciones no cambian, solo la fecha. Confirmar número y fecha en BCN/Diario Oficial cuando se pueda (dato de prensa, no del texto oficial). Igual conviene tener política de privacidad y consentimiento claro desde ya.
