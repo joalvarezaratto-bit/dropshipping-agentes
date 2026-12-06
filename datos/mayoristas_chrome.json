@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06T12:45:00-03:00",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -1022,6 +1022,45 @@
       "parecido": "sin dato",
       "techo_costo_clp": 10440,
       "nota": "Búsqueda web 'jump starter partidor batería distribuidor mayorista Chile lista de precios ferreterías': solo retail (Lider GOOLOO GT4000S $161.990 y A9 2000 A $70.990 enviados desde EE.UU.; Easy Einhell 400A $139.990; Sodimac Black+Decker $99.990–119.990 y genéricos bajo $40.000). Ninguna lista de precios mayorista pública."
+    },
+    {
+      "fecha": "2026-12-06",
+      "fuente": "Comprador 2026-12-06 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-122",
+      "techo_costo_clp": 5934,
+      "nota": "Búsqueda web 'malla gatos balcón rollo por metro venta mayorista Chile ferretería': solo retail (Sodimac malla balcón 2x10 m y 3x6 m; Easy 6x3 $18.990 de marketplace; Falabella Vitrineon 8x3). Ningún precio por metro ni distribuidor mayorista; Mimbral aparece como marca de mallas/cierres en Sodimac (posible importador, sin lista pública)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "fuente": "Comprador 2026-12-06 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-115",
+      "techo_costo_clp": 13480,
+      "nota": "Búsqueda web 'mochila emergencia equipada 2 personas proveedor empresas Chile precio por volumen': solo Perú (Emergency Kit Perú en Falabella Perú, 'Básica 1-2 personas' S/ 149,90) y mochilas de camping en Chile. Ningún proveedor chileno con precio por volumen."
+    },
+    {
+      "fecha": "2026-12-06",
+      "fuente": "Comprador 2026-12-06 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-094",
+      "techo_costo_clp": 15596,
+      "nota": "Búsqueda web 'puzzle 3D madera mecánico importadora juguetes al por mayor Chile catálogo': solo retail (Vyseglobal en Falabella con ROKR $62.990–123.990; Lider caballo mecánico $32.284). Importadora JK Global SpA vende puzzles simples de madera, no mecánicos. Sin catálogo mayorista público."
     }
   ]
 }
