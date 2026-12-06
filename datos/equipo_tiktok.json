@@ -3,6 +3,25 @@
  "nota": "Informes del equipo TikTok (Radar global, Analista de ola, Analista de creativos y Jefe de tendencias). Lo escribe el Director en cada turno que corre el equipo.",
  "informes": [
   {
+   "fecha": "2026-12-06",
+   "radar": [
+    "Organizador de cubiertos de bambú",
+    "Organizador de snacks acrílico",
+    "Estante bajo fregadero 2 niveles",
+    "Dispensador de arroz"
+   ],
+   "ola": [],
+   "creativos": [],
+   "elegidos": [],
+   "descartados": [
+    "Organizador de cubiertos de bambú (dato estimado, sin ML ni costo)",
+    "Organizador de snacks acrílico (estimado, precio bajo $15.000)",
+    "Estante bajo fregadero (repetido)",
+    "Dispensador de arroz (repetido)"
+   ],
+   "resumen": "Radar débil: solo notas sin fecha ni cifras verificables; ningún candidato entra. No corrieron Ola ni Creativos."
+  },
+  {
    "fecha": "2026-12-03",
    "radar": [
     "Caja esterilizadora UV",

@@ -1,6 +1,44 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-06T15:03:07Z",
+   "fin": "2026-12-06T15:15:00Z",
+   "acciones": [
+    "Equipo TikTok: Radar global sin candidatos reales",
+    "Sin Legal/analistas/Juez: cola vacía y sin costos reales nuevos",
+    "No es turno del Juez (15 UTC): semanal del domingo queda para el turno 23 UTC"
+   ],
+   "agentes": [
+    "tiktok-radar-global"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "tiktok-radar-global",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "4 ideas, todas estimadas (sin fecha/cifras); 3 repetidas o bajo precio mínimo; 0 entran. FastMoss y AfterShip no accesibles desde la nube."
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costo real nuevo (se repite varios turnos)"
+   ],
+   "busquedas_aprox": 8,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 14,
+    "descartado": 131,
+    "espera_costo": 35,
+    "filtrado": 13,
+    "prueba_PA-01": 1,
+    "cola": 0,
+    "proveedores": 0,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0
+   },
+   "resumen": "Turno recortado: Radar global flojo (0 candidatos), sin datos nuevos de Dropi/Ali/mayoristas. Nada avanza; falta abrir la sesión de Dropi en el Mac."
+  },
+  {
    "inicio": "2026-12-05T23:03:06Z",
    "fin": "2026-12-05T23:03:30Z",
    "acciones": [
