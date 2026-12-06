@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T19:20:00-03:00",
+  "actualizado": "2026-12-06T13:05:00-03:00",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -121,6 +121,18 @@
     {
       "busqueda": "me lo compre por tiktok",
       "fecha": "2026-12-05"
+    },
+    {
+      "busqueda": "productos utiles casa",
+      "fecha": "2026-12-06"
+    },
+    {
+      "busqueda": "gadgets cocina",
+      "fecha": "2026-12-06"
+    },
+    {
+      "busqueda": "productos para mascotas virales",
+      "fecha": "2026-12-06"
     }
   ],
   "productos": [
@@ -614,6 +626,56 @@
       "prometedor": false,
       "carril_sugerido": "anuncios",
       "nota": "Dropi no leído: sesión cerrada. Sin demanda probada en ML; podría servir solo como regalo en carril anuncios si aparece costo bajo en Dropi."
+    },
+    {
+      "fecha": "2026-12-06",
+      "nombre": "Bowl ensaladera con ralladores intercambiables (tazón rebanador de preparación rápida)",
+      "busqueda": "gadgets cocina",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 22000,
+        "links": [
+          "https://www.tiktok.com/@/video/7709936665330011406"
+        ],
+        "resumen": "Video de UFORU Haven (#saladspinner #KitchenHacks) mostrando un bowl con varios ralladores que se cambian sobre la tapa para hacer ensaladas rápido; engancha por el ahorro de tiempo y de loza."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "bowl-ensaladera-con-ralladores",
+        "precio_mediana_con_ventas_clp": 29990,
+        "max_vendidos": "+500 vendidos",
+        "top10_llega_manana": 5,
+        "lectura": "Lo que vende (+500) son sets de 6 bowls de acero con tapa y ralladores a $28.990–29.990 que llegan mañana; el tazón rebanador del video solo aparece como internacional a $11.382 sin ventas visibles. Demanda probada para el set de bowls, no para el modelo exacto del video."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi sin leer: sesión del dueño cerrada. Comparar con el modelo idéntico: el set de 6 bowls no es el mismo producto."
+    },
+    {
+      "fecha": "2026-12-06",
+      "nombre": "Orejeras antirruido para perros (protector auditivo para cohetes/fuegos artificiales)",
+      "busqueda": "productos para mascotas virales",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 18400,
+        "links": [
+          "https://www.tiktok.com/@/video/7697190912836898068"
+        ],
+        "resumen": "Video de Dac: un perro que temblaba con los cohetes se calma con un protector para los oídos; engancha por la emoción y por la fecha (Año Nuevo y fuegos artificiales)."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "orejeras-para-perros",
+        "precio_mediana_con_ventas_clp": 16104,
+        "max_vendidos": "+100 vendidos",
+        "top10_llega_manana": 1,
+        "lectura": "Demanda chica: 2 con +100 vendidos (internacional a $4.261 y una local a $16.104 que llega mañana). 8 de 10 son internacionales a $3.162–7.623: guerra de precios desde China. Producto de temporada (fiestas) y con tallas/ajuste."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi sin leer: sesión del dueño cerrada. Ojo: estacional (Año Nuevo/Fiestas Patrias) y con tallas."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -749,5 +811,23 @@
     },
     "Búsqueda 'cosas para la oficina': solo hauls de escritorio (Amazon, SHEIN) sin un producto concreto; 'accesorios bicicleta': manubrios y repuestos de tienda, nada nuevo.",
     "Corrida 19:00: Rotación agotada (las 15 búsquedas usadas en los últimos 10 días): se repitieron las 3 más antiguas (03-12). 'accesorios celular utiles' no devolvió videos. Descartados: ducha/cabezal viral (302 mil, ya visto), almohadilla de hielo para mascotas (244,6 mil, ya vista como manta refrescante), botella de agua para perros (123,8 mil, ya vista), escurridor 2 niveles (64,7 mil, voluminoso y visto), mini ventilador BRYZY (20,1 mil, eléctrico), extensor de enchufe (21 mil, eléctrico), encendedor recargable (2,3 M, de 2020 y eléctrico), jeans (14,8 mil, tallas). Dropi con sesión cerrada."
+  ],
+  "descartados_tiktok_2026-12-06": [
+    "Corrida 11:00: rotación agotada; se repitieron las 3 más antiguas (03-12). TikTok mostró 'Hubo un problema' al primer intento y cargó al reintentar. Dropi con sesión cerrada.",
+    "Burlete bajo puerta (109,1 mil): ya en vistos.json",
+    "Cepillo con dispensador de jabón (88,1 mil): ya en tendencias",
+    "Dispensador de aceite 2 en 1 (73,2 mil y 19,7 mil): ya en tablero (P-074, P-108)",
+    "Pelador de frutas 'máquina de pelar' (151,5 mil): eléctrico y ya descartado",
+    "Máquina para hamburguesas (277,9 mil): ya en tendencias",
+    "Ice Cube Maker (389,7 mil): moldes de hielo ya en tablero (P-113)",
+    "Procesador/picador eléctrico (51,2 mil, 84 mil, 12,2 mil): se enchufa",
+    "Sistema 5 en 1 de picado y guardado (76,7 mil): procesador de alimentos de marca (Amazon)",
+    "Pelota para perros (485,3 mil) y pelota que se mueve sola (69,7 mil): ya en tendencias",
+    "Almohadilla de hielo para mascotas (244,6 mil): ya vista",
+    "Botella agua+comida para perros (123,9 mil y 13,4 mil): ya en tendencias",
+    "Botas LED para perros (80,7 mil): tallas",
+    "Calzón para perras en celo (59,1 mil): tallas",
+    "Pañales reutilizables Pish (26,2 mil): marca y tallas",
+    "Videos recopilatorios sin producto identificable (61,8 mil, 49,9 mil, 37,8 mil, 67,3 mil Amazon)"
   ]
 }
