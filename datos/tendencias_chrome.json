@@ -145,6 +145,18 @@
     {
       "busqueda": "organizacion hogar ideas",
       "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "regalo para mi novia",
+      "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "joyas virales",
+      "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "regalo para mamá",
+      "fecha": "2026-12-07"
     }
   ],
   "productos": [
@@ -763,6 +775,104 @@
       "prometedor": false,
       "carril_sugerido": "mercadolibre",
       "nota": "Dropi no leído: sesión cerrada. Precio de venta ~$5.000 deja poco margen tras comisión y envío."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Set collar + pulsera mariposa azul que brilla en la oscuridad",
+      "busqueda": "joyas virales",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 10200,
+        "links": [
+          "https://www.tiktok.com/@yuyali.q/video/7639118107709066504"
+        ],
+        "resumen": "'El set más viral y más pedido de TikTok': collar y pulsera con mariposa que brilla de día y más de noche; se entiende en segundos al apagar la luz."
+      },
+      "meta": {
+        "tiendas": [
+          {
+            "tienda": "Sieterna",
+            "url": "https://sieterna.com/products/destello-azul",
+            "precio_clp": 29990,
+            "desde": "2026-09-01"
+          }
+        ],
+        "anuncios": 8,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20mariposa&search_type=keyword_unordered&media_type=all · 2026-12-07 (Sieterna: 1 set $29.990, 'compra 1 lleva 1 gratis' $34.990, envío gratis; dice 4,9★ en 2.840 reseñas, dato de la propia tienda, no verificado)"
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella 2026-12-07: no está el set luminoso; collares mariposa normales desde $16.990 (https://www.falabella.com/falabella-cl/search?Ntt=collar+mariposa+brilla+oscuridad)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": null
+      },
+      "prometedor": true,
+      "por_que": "Condicional: Sieterna lo anuncia hace 97 días seguidos (señal de ganador), joyería de fantasía liviana, sin enchufe ni talla, regalo todo el año y no está en Falabella. Falta el costo en Dropi (sesión cerrada hoy): para pasar necesita costo del set ≤ ~$6.000 a $29.990. Siguiente corrida: buscar 'mariposa' / 'brilla oscuridad' en Dropi."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Pulsera de rosas pequeñas (Dainty Rose Bracelet)",
+      "busqueda": "joyas virales",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 305500,
+        "links": [
+          "https://www.tiktok.com/@mocgi.com/video/7578033763041463555"
+        ],
+        "resumen": "Tienda extranjera (mocgi.com) muestra una pulsera fina de rosas como regalo de Navidad; video en inglés."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=pulsera%20rosas&search_type=keyword_unordered&media_type=all (~90 resultados, casi todos minidramas/apps; solo Joyería Casa Italy desde 2026-12-03) y https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=pulsera%20rosa%20eterna&search_type=keyword_unordered&media_type=all (0) · 2026-12-07"
+      },
+      "dropi": null,
+      "tiendas_grandes": "no revisado (descartado antes por Meta)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": null
+      },
+      "prometedor": false,
+      "por_que": "Sin tiendas chilenas que la anuncien hace 30 días o más."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Tarjeta desplegable (pop-up) de flores",
+      "busqueda": "regalo para mi novia",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 976200,
+        "links": [
+          "https://www.tiktok.com/@/video/7582209863166610720"
+        ],
+        "resumen": "Tutorial para HACER una tarjeta pop-up de flores a mano (#regalohechoamano): el viral es la manualidad, no un producto comprado."
+      },
+      "meta": {
+        "tiendas": [
+          {
+            "tienda": "Neutral Nature (tienda argentina, impultienda.ar)",
+            "url": "https://tarjetas-que-sorprenden.impultienda.ar/",
+            "precio_clp": null,
+            "desde": "2026-11-08"
+          }
+        ],
+        "anuncios": 40,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tarjeta%20pop%20up%20flores&search_type=keyword_unordered&media_type=all · 2026-12-07"
+      },
+      "dropi": null,
+      "tiendas_grandes": "no revisado (descartado antes por Meta)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": null
+      },
+      "prometedor": false,
+      "por_que": "Ninguna tienda chilena la anuncia; el único anunciante es argentino y lleva 29 días. Tarjeta de papel: precio de venta bajo, difícil llegar a 5x con flete contra entrega."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -916,5 +1026,10 @@
     "Calzón para perras en celo (59,1 mil): tallas",
     "Pañales reutilizables Pish (26,2 mil): marca y tallas",
     "Videos recopilatorios sin producto identificable (61,8 mil, 49,9 mil, 37,8 mil, 67,3 mil Amazon)"
+  ],
+  "descartados_tiktok_2026-12-07": [
+    "regalo para mamá: casi todo manualidades (cajas, tarjetas, nubes DIY), sin producto concreto vendible",
+    "regalo para mi novia: listas de ideas con marcas (Pandora, Dior, perfumes) y anillo Pandora: marca, no sirve",
+    "Dropi: sesión cerrada en la corrida de la tarde del 2026-12-07"
   ]
 }
