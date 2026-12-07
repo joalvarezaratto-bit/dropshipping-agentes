@@ -1,4 +1,67 @@
 {
   "producto": "P-222",
-  "lecturas": []
+  "lecturas": [
+    {
+      "fecha": "2026-12-07",
+      "hora": "19:12",
+      "meta": [
+        {
+          "tienda": "Atrevitty",
+          "url": "https://atrevity.com/products/collar-corazon-a-mi-hija-caja-rosa-eterna",
+          "precio_clp": 39990,
+          "desde": "2025-11-12",
+          "anuncios": 62,
+          "nota": "Sigue anunciando el set collar corazón + caja rosa eterna a $39.990 (también $49.990/$54.990/$69.990 en packs). Búsqueda q=atrevitty ~62 resultados; el más antiguo cargado es del 12-nov-2025; 7 anuncios nuevos el 6-dic con precio visible.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=atrevitty&search_type=keyword_unordered&media_type=all · 2026-12-07"
+        },
+        {
+          "tienda": "Caleni (calenishop.com)",
+          "url": "https://calenishop.com/es-cl/products/caja-regalo-eternal-rose-collar-con-doble-corazon-grabado",
+          "precio_clp": 44990,
+          "desde": "2026-10-05",
+          "anuncios": 9,
+          "nota": "Caja regalo Eternal Rose + collar doble corazón grabado; $44.990 (tachado $89.990). Collar distinto (no 100 idiomas).",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-07"
+        },
+        {
+          "tienda": "Shopytic (red de páginas 'creadoras': Julieta tendencias top 137, Carolina Ramos 30, Gabriela tendencias 12, Cristina recomienda 8, Gonza 5, Sofía 4, Marina 4, Genesis 2, Jose Marambio 1, Josefina 1)",
+          "url": "https://www.shopytic.org/products/collar-rosa-eterna",
+          "precio_clp": 29990,
+          "desde": "2026-10-23",
+          "anuncios": 204,
+          "nota": "Producto distinto: collar con dije de rosa 'oro 18K', 2x1 a $29.990, paga al recibir. No es el set collar+caja. Mucho volumen de anuncios desde fines de octubre: compite por el mismo regalo 'rosa eterna'.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-07"
+        }
+      ],
+      "meta_busquedas": {
+        "te amo en 100 idiomas": "0 anuncios activos en Chile",
+        "collar 100 idiomas": "0 anuncios activos en Chile",
+        "collar rosa eterna": "~320 resultados (ver tiendas)",
+        "100 idiomas": "~210 resultados, todos cursos de idiomas/apps: ninguno vende el collar"
+      },
+      "dropi": "sesion_cerrada",
+      "mayoristas": [
+        {
+          "sitio": "Sin mayorista chileno con precios públicos",
+          "url": null,
+          "precio_1": null,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Búsquedas 'collar te amo 100 idiomas por mayor Chile', 'rosa eterna caja por mayor Santiago', 'bisuteria por mayor Meiggs': solo minoristas (Falabella, ML, Líder) y catálogos de importación (chilat.com, accio.com) sin precio verificado. Referencia minorista: Líder 'Rosa eterna LED de madera' $11.090 (vendedor pasteleriacl, 0 opiniones) https://www.lider.cl/ip/decoracion/rosa-eterna-rosas-eternas-rosa-preservada-led-san-valentin-rojo-rosa-roja-de-madera-led/00079396974218"
+        }
+      ],
+      "cuenta": {
+        "costo_set": 6300,
+        "margen_pct": 30.3,
+        "ganancia_clp": 12111,
+        "nota": "Costo Dropi del 2026-12-04 (99438 $3.500 + 50072 $2.800); hoy no se pudo releer porque la sesión de Dropi está cerrada. formula_anuncios.py 39990 6300 --cpa 6000, con factura."
+      },
+      "alertas": [
+        "Dropi pide iniciar sesión: no se pudo revisar precio ni stock de 99438 / 50072 ni respaldos. El dueño debe volver a abrir la sesión en Chrome.",
+        "Nadie anuncia en Chile el set collar+caja bajo $29.990. Shopytic vende un collar de rosa (otro producto, sin caja LED) 2x1 a $29.990 con ~204 anuncios desde 23-oct: competencia fuerte en el ángulo 'rosa eterna'."
+      ],
+      "resumen": "Atrevitty sigue anunciando el set a $39.990 (anuncios nuevos el 6-dic) y Caleni vende un set parecido a $44.990; nadie anuncia el 'te amo en 100 idiomas' en Chile. Dropi no se pudo leer (sesión cerrada); la cuenta con el costo del 4-dic sigue en 30,3% con CPA $6.000."
+    }
+  ]
 }
