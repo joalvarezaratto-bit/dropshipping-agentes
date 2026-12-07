@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:30:00Z",
+ "actualizado": "2026-12-07T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -18801,7 +18801,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Ficha en ML sin precio ni ventas visibles; precio estimado, no dato de mercado; necesita /ml.",
    "url": "https://articulo.mercadolibre.cl/MLC-2348092350-nivel-laser-nivel-laser-de-linea-cruzada-con-2-puntos-de-pl-_JM",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-12-01",
    "historial": [
     {
@@ -18818,6 +18818,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "marcas oficiales dominan; modelo idéntico más barato $17.990; exige muestra medida. Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "proveedores",
+     "nota": "Redactor: pasa a proveedores; techo de costo $7.196 (40% del modelo idéntico $17.990). Sin costo real aún."
     }
    ],
    "legal": {
@@ -18826,33 +18831,11 @@
     "condiciones": "pedir clase láser y mW (IEC 60825-1); sin marcas"
    },
    "analisis": {
-    "demanda": {
-     "fecha": "2026-12-02",
-     "puntaje": 6,
-     "demanda_constante": "parcial",
-     "dato": "estimado (sin Trends)"
-    },
-    "anuncios": {
-     "fecha": "2026-12-02",
-     "puntaje_competencia": 4,
-     "puntaje_video": 5,
-     "carril_recomendado": "mercadolibre"
-    },
-    "marketplaces": {
-     "fecha": "2026-12-02",
-     "puntaje": 4,
-     "fuente": "ml_chrome real"
-    },
-    "resenas": {
-     "fecha": "2026-12-02",
-     "riesgo": 4,
-     "dato": "mayormente estimado"
-    },
-    "materiales": {
-     "fecha": "2026-12-02",
-     "dato": "checklist de muestra generada; mayormente estimado"
-    }
-   }
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: pasa a proveedores; techo de costo $7.196 (40% del modelo idéntico $17.990). Sin costo real aún."
+   },
+   "techo_costo_clp": 7196
   },
   {
    "id": "P-204",
@@ -19192,7 +19175,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella carrete MA6000 $27.800 (snippet 2026-12-03) → estimado; competencia de marcas alta",
    "url": "https://www.falabella.com/falabella-cl/shop/carretes-de-pesca",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19204,6 +19187,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "Redactor: sin demanda probada en ML (máx +50), marketplaces 1,5, competencia 3"
     }
    ],
    "legal": {
@@ -19215,6 +19203,12 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
+   },
+   "motivo_descarte": "Redactor: sin demanda probada en ML (máx +50), marketplaces 1,5, competencia 3",
+   "analisis": {
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: sin demanda probada en ML (máx +50), marketplaces 1,5, competencia 3"
    }
   },
   {
@@ -19309,7 +19303,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19321,6 +19315,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "Redactor: sin +100 vendidos en ML (máx +50), mercado chico"
     }
    ],
    "legal": {
@@ -19332,6 +19331,12 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
+   },
+   "motivo_descarte": "Redactor: sin +100 vendidos en ML (máx +50), mercado chico",
+   "analisis": {
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: sin +100 vendidos en ML (máx +50), mercado chico"
    }
   },
   {
@@ -19346,7 +19351,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "proveedores",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19358,6 +19363,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Rotulado textil; si es infantil, normativa de juguetes"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "proveedores",
+     "nota": "Redactor: pasa a proveedores (mejor del lote, puntaje 5); techo de costo ~$5.100 (40% de $12.749). Sin costo real aún."
     }
    ],
    "legal": {
@@ -19369,6 +19379,12 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
+   },
+   "techo_costo_clp": 5100,
+   "analisis": {
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: pasa a proveedores (mejor del lote, puntaje 5); techo de costo ~$5.100 (40% de $12.749). Sin costo real aún."
    }
   },
   {
@@ -19383,7 +19399,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19395,6 +19411,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "Redactor: sin alforja 20-25 L con +100 vendidos; Falabella vende a $19.990 igual que nuestro precio"
     }
    ],
    "legal": {
@@ -19406,6 +19427,12 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
+   },
+   "motivo_descarte": "Redactor: sin alforja 20-25 L con +100 vendidos; Falabella vende a $19.990 igual que nuestro precio",
+   "analisis": {
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: sin alforja 20-25 L con +100 vendidos; Falabella vende a $19.990 igual que nuestro precio"
    }
   },
   {
@@ -19463,7 +19490,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19475,6 +19502,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "Redactor: sin demanda probada, temporada pasada, kit de acero +500 a $15.990 es el modelo que vende"
     }
    ],
    "legal": {
@@ -19486,6 +19518,12 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
+   },
+   "motivo_descarte": "Redactor: sin demanda probada, temporada pasada, kit de acero +500 a $15.990 es el modelo que vende",
+   "analisis": {
+    "fecha": "2026-12-07",
+    "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
+    "redactor": "Redactor: sin demanda probada, temporada pasada, kit de acero +500 a $15.990 es el modelo que vende"
    }
   },
   {

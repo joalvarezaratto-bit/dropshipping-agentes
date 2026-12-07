@@ -1,18 +1,15 @@
 {
- "actualizado": "2026-12-06T23:40:00Z",
+ "actualizado": "2026-12-07T15:35:00Z",
  "informe": {
-  "titulo": "Domingo: semanal hecho, sin productos nuevos que avancen",
-  "resumen": "Turno recortado: la sesión de Dropi sigue cerrada y no hay costos reales nuevos, así que ningún producto avanzó. Se hizo la revisión semanal: el Auditor no pudo abrir 15 de 20 datos (dominios bloqueados en la nube, ML 403, Dropi sin sesión) y de los 5 que pudo juzgar los 5 fallaban (sin link o link a portada); los bajé a estimado. Se actualizaron las reglas legales y hay 6 mejoras nuevas propuestas.",
+  "titulo": "Dos candidatos nuevos esperan costo real; Dropi sigue sin sesión",
+  "resumen": "Pasamos por el equipo 6 productos filtrados. P-216 (kit macramé, +1000 vendidos en ML a $12.749) y P-203 (nivel láser verde, modelo igual a $17.990) pasan a buscar proveedor. Cuatro cayeron por poca demanda o precio. Ningún producto tiene costo real todavía.",
   "destacados": [
-   "48% de los datos 'reales' (62 de 129) no tienen link: se propone una puerta de calidad (C-033)",
-   "Ley de datos personales: la prórroga ya es ley, nueva vigencia 15-10-2027 (por prensa; confirmar en BCN)",
-   "Caja $1.000.000 sin gasto comprometido; PA-01 costaría ~$73.300 y necesita luz verde antes del 12-dic",
-   "13 productos siguen en 'filtrado' esperando costo real"
+   "P-216 macramé: techo de costo ~$5.100 puesto en Chile; riesgo de devolución bajo",
+   "P-203 nivel láser: techo ~$7.196; hay que pedir clase láser y mW",
+   "Cayeron P-212, P-215, P-217, P-219 y 4 por precio ML (P-210, P-211, P-213, P-218)"
   ],
   "riesgos": [
-   "Dropi con sesión cerrada desde el 05-dic: no entran costos reales",
-   "Caja.json sin actualizar desde el 27-nov",
-   "Auditoría desde la nube casi no puede verificar: conviene hacerla en el Mac"
+   "La sesión de Dropi en el Chrome del Mac está cerrada desde el 2026-12-05: sin costos reales nuevos nada avanza. Hay que volver a iniciar sesión."
   ]
  },
  "decisiones_pendientes": [

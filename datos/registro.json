@@ -1,6 +1,134 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-07T15:03:00Z",
+   "fin": "2026-12-07T15:35:00Z",
+   "acciones": [
+    "Filtro precio ML: 4 descartados",
+    "Analistas sobre 6 productos: 2 a proveedores (P-203, P-216), 4 descartados",
+    "Sin lanzar Cazador, Equipo TikTok ni equipos de página: Dropi con sesión cerrada y sin datos nuevos",
+    "Proveedores/finanzas/Juez no corridos este turno (sin costos reales; P-116 se revisa el 12-08)"
+   ],
+   "agentes": [
+    "filtro-precio-ml",
+    "validador-de-demanda",
+    "espia-de-anuncios",
+    "analista-de-marketplaces",
+    "analista-de-resenas",
+    "analista-de-materiales",
+    "redactor-de-fichas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-precio-ml",
+     "productos": [
+      "P-184",
+      "P-190",
+      "P-210",
+      "P-211",
+      "P-213",
+      "P-218"
+     ],
+     "resultado": "ok",
+     "nota": "P-210, P-211, P-213, P-218 descartados por guerra de precios; P-184 y P-190 siguen en anuncios"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Trends de Chile; demanda estimada con ML real"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "Sin Ad Library por búsqueda; P-216 el mejor"
+    },
+    {
+     "agente": "analista-de-marketplaces",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "Falabella/Paris; P-216 puntaje 60"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "Riesgo devolución P-216 7, P-219 4"
+    },
+    {
+     "agente": "analista-de-materiales",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "Checklists de muestra"
+    },
+    {
+     "agente": "redactor-de-fichas",
+     "productos": [
+      "P-203",
+      "P-216",
+      "P-212",
+      "P-215",
+      "P-217",
+      "P-219"
+     ],
+     "resultado": "ok",
+     "nota": "P-203 y P-216 a proveedores; 4 descartados"
+    }
+   ],
+   "fallas": [
+    "Sesión de Dropi cerrada en el Mac desde el 2026-12-05"
+   ],
+   "busquedas_aprox": 44,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 3,
+    "proveedores": 2,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 14,
+    "KILL": 28,
+    "descartado": 139
+   },
+   "resumen": "Turno recortado: sin datos nuevos de Dropi. Se analizaron 6 productos filtrados: P-203 (nivel láser) y P-216 (kit macramé) pasan a proveedores sin costo real; 4 descartados."
+  },
+  {
    "inicio": "2026-12-06T23:03:12Z",
    "fin": "2026-12-06T23:42:00Z",
    "acciones": [
