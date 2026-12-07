@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T13:05:00-03:00",
+  "actualizado": "2026-12-07",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -133,6 +133,18 @@
     {
       "busqueda": "productos para mascotas virales",
       "fecha": "2026-12-06"
+    },
+    {
+      "busqueda": "regalos originales",
+      "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "cosas utiles para el auto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "organizacion hogar ideas",
+      "fecha": "2026-12-07"
     }
   ],
   "productos": [
@@ -676,6 +688,81 @@
       "prometedor": false,
       "carril_sugerido": "anuncios",
       "nota": "Dropi sin leer: sesión del dueño cerrada. Ojo: estacional (Año Nuevo/Fiestas Patrias) y con tallas."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Luz LED falsa de alarma solar para auto (simulador antirrobo, parpadea)",
+      "busqueda": "cosas utiles para el auto",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 27600,
+        "links": [
+          "https://www.tiktok.com/@/video/7703094551463939341"
+        ],
+        "resumen": "Video: luz que se pega al tablero, se carga con el sol y parpadea como una alarma para disuadir ladrones, sin cables; engancha por lo barato y simple contra el miedo a robos."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "luz-alarma-falsa-solar-auto",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": null,
+        "top10_llega_manana": 0,
+        "lectura": "Sin demanda probada: 139 resultados y ninguno del top 10 muestra vendidos. 9 de 10 son internacionales a $3.796–46.680 (mediana $9.543); el único local está a $12.990 y no llega mañana."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi no leído: sesión cerrada."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Cubre pestillo / protector de cerradura de puerta de auto (silicona, set x4)",
+      "busqueda": "cosas utiles para el auto",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 28700,
+        "links": [
+          "https://www.tiktok.com/@/video/7656345499326336277"
+        ],
+        "resumen": "Video corto: se pone una cubierta sobre el pestillo de la puerta del auto; engancha por el antes/después (protege del óxido y del ruido, se ve más ordenado)."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "protector-cerradura-puerta-auto",
+        "precio_mediana_con_ventas_clp": 0,
+        "max_vendidos": null,
+        "top10_llega_manana": 0,
+        "lectura": "Sin demanda probada: 1.543 resultados, pero los 10 primeros son todos internacionales y ninguno muestra vendidos; precios $3.900–30.549 (mediana $13.174). Muchos son por modelo de auto (compatibilidad)."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "anuncios",
+      "nota": "Dropi no leído: sesión cerrada. Ojo: varios dependen del modelo de auto."
+    },
+    {
+      "fecha": "2026-12-07",
+      "nombre": "Colgador / gancho organizador múltiple para pantalones (4-5 niveles)",
+      "busqueda": "organizacion hogar ideas",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 25600,
+        "links": [
+          "https://www.tiktok.com/@/video/7666365480826965270"
+        ],
+        "resumen": "Video de Casas con Estilo (colaboración pagada): armario desordenado y un colgador que apila varios pantalones en un solo gancho; engancha por el antes/después del clóset."
+      },
+      "dropi": null,
+      "ml": {
+        "busqueda": "colgador-pantalones-multiple",
+        "precio_mediana_con_ventas_clp": 5224,
+        "max_vendidos": "+100 vendidos",
+        "top10_llega_manana": 8,
+        "lectura": "Demanda probada chica: 2 con +100 vendidos ($5.224 local y $3.163 internacional), otros con +25/+50. Precios muy bajos y parejos ($2.950–5.499, mediana $5.223) y 8 de 10 llegan mañana: muchos vendedores locales compitiendo por precio."
+      },
+      "ratio": 0,
+      "prometedor": false,
+      "carril_sugerido": "mercadolibre",
+      "nota": "Dropi no leído: sesión cerrada. Precio de venta ~$5.000 deja poco margen tras comisión y envío."
     }
   ],
   "descartados_tiktok_2026-12-01": [
