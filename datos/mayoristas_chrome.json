@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T12:45:00-03:00",
+  "actualizado": "2026-12-07",
   "fuente": "Sitios públicos de mayoristas y distribuidores chilenos leídos desde el Chrome del dueño, sin iniciar sesión ni registrarse. No se pidió cotización.",
   "nota": "Los distribuidores de regalos corporativos no publican su precio mayorista: hay que registrarse o cotizar. El precio de un revendedor sirve como techo del costo, no como costo real.",
   "lecturas": [
@@ -1061,6 +1061,45 @@
       "producto": "P-094",
       "techo_costo_clp": 15596,
       "nota": "Búsqueda web 'puzzle 3D madera mecánico importadora juguetes al por mayor Chile catálogo': solo retail (Vyseglobal en Falabella con ROKR $62.990–123.990; Lider caballo mecánico $32.284). Importadora JK Global SpA vende puzzles simples de madera, no mecánicos. Sin catálogo mayorista público."
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-122",
+      "techo_costo_clp": 5934,
+      "nota": "Búsqueda web 'malla gatos balcón por mayor distribuidora mascotas Chile': solo retail. Nuevo dato de referencia: Easy.cl, malla gatos balcón 6x3 m de Vinipets (vendedor marketplace) a $18.990. Sodimac tiene programa 'Precio Mayorista' por cantidad, pero no se vio malla para gatos en él."
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-115",
+      "techo_costo_clp": 13480,
+      "nota": "Búsqueda web 'kit emergencia terremoto mochila por mayor Chile empresas distribuidor': solo notas de prensa (Senapred) y vendedores en MercadoLibre (TODOVENTASCHILE22), sin precio mayorista público."
+    },
+    {
+      "fecha": "2026-12-07",
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)",
+      "nombre": "sin mayorista chileno encontrado",
+      "precio_proveedor_clp": null,
+      "pedido_minimo": null,
+      "contacto": null,
+      "sirve": false,
+      "parecido": "sin dato",
+      "producto": "P-094",
+      "techo_costo_clp": 15596,
+      "nota": "Búsqueda web 'rompecabezas 3D madera mecánico distribuidor mayorista Chile': solo retail (Falabella Robotime/ROKR/Vyseglobal, Lider Magideal, Paris Robotime). Sin importador con catálogo mayorista público."
     }
   ]
 }

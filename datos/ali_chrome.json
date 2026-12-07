@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T12:45:00-03:00",
+  "actualizado": "2026-12-07",
   "fuente": "AliExpress leído desde el Chrome del dueño, sin iniciar sesión. Precios en CLP con destino detectado por la página.",
   "nota": "Sin sesión, AliExpress puede mostrar precios de oferta (Black Friday hasta el 3-dic) o de primer pedido. Por eso se guardan dos costos: mínimo (precio mostrado) y máximo (precio de lista), ambos + envío + IVA 19%. Para decidir usa el máximo hasta que el dueño confirme el precio con su cuenta.",
   "cotizaciones": [
@@ -1827,6 +1827,63 @@
       "nota": "Zoom: $26.600 solo nuevos compradores; normal $54.502 → con IVA $64.857. No sirve.",
       "sirve": false,
       "fuente": "Comprador 2026-12-06 11:00 (modo foco; Dropi con sesión cerrada)"
+    },
+    {
+      "producto": "P-094",
+      "fecha": "2026-12-07",
+      "url": "https://es.aliexpress.com/item/1005007464589850.html",
+      "titulo": "Rompecabezas 3D de Madera, Caja de Música con Modelo de Piano, Kit de Ensamblaje",
+      "precio_mostrado_clp": 14400,
+      "precio_lista_clp": 31156,
+      "envio_clp": 0,
+      "entrega": "16 - 21 dic",
+      "vendidos": "319 vendido(s)",
+      "valoracion": "4.7 (57 valoraciones)",
+      "vendedor": null,
+      "costo_puesto_min_clp": 17136,
+      "costo_puesto_max_clp": 37076,
+      "parecido": "Alto: kit de madera 3D con mecanismo de caja de música (variante caja musical, nueva búsqueda)",
+      "nota": "Zoom: $14.400 'exclusivo para nuevos compradores'; normal $31.156. Ni el mínimo con IVA ($17.136) cabe en el techo $15.596. Llega antes de Navidad. No sirve.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)"
+    },
+    {
+      "producto": "P-122",
+      "fecha": "2026-12-07",
+      "url": "https://es.aliexpress.com/item/1005012078484034.html",
+      "titulo": "1 Juego de Red de Seguridad Transparente para Gatos con Accesorios (5 tamaños)",
+      "precio_mostrado_clp": 10400,
+      "precio_lista_clp": 25830,
+      "envio_clp": 0,
+      "entrega": "16 - 21 dic",
+      "vendidos": "311 vendido(s)",
+      "valoracion": "4.9 (42 valoraciones)",
+      "vendedor": null,
+      "costo_puesto_min_clp": 12376,
+      "costo_puesto_max_clp": 30738,
+      "parecido": "Medio: red transparente para gatos con accesorios, pero no hay 8x3 m; la variante más grande es 5x5 m (25 m²)",
+      "nota": "Zoom variante 5x5 m: $10.400 solo nuevos compradores, normal $25.830 (3x4 m: $5.500 / $16.030). Techo $5.934: no sirve.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)"
+    },
+    {
+      "producto": "P-115",
+      "fecha": "2026-12-07",
+      "url": "https://es.aliexpress.com/w/wholesale-kit-emergencia-terremoto-mochila-2-personas.html",
+      "titulo": "sin resultado parecido",
+      "precio_mostrado_clp": null,
+      "precio_lista_clp": null,
+      "envio_clp": null,
+      "entrega": null,
+      "vendidos": null,
+      "valoracion": null,
+      "vendedor": null,
+      "costo_puesto_min_clp": null,
+      "costo_puesto_max_clp": null,
+      "parecido": "Bajo: la búsqueda solo muestra botiquines IFAK/tácticos ($18.200–53.100), no una mochila de emergencia armada para 2 personas",
+      "nota": "No se abrió ficha: nada parecido en los 8 primeros.",
+      "sirve": false,
+      "fuente": "Comprador 2026-12-07 11:00 (modo foco; Dropi con sesión cerrada)"
     }
   ]
 }

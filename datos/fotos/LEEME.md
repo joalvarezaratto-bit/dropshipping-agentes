@@ -62,3 +62,4 @@ Capturas reales tomadas desde el Chrome del dueño (solo lectura). `dropi_*` = c
 - P-122/ali_5.jpg — AliExpress red transparente para gatos 3x8 m con kit: $9.700 solo nuevos compradores, normal $25.404 (2026-12-06)
 - P-115/ali_4.jpg — AliExpress botiquín táctico 409 piezas (bluesail): $24.800 oferta reserva anticipada (2026-12-06)
 - P-094/ali_4.jpg — AliExpress pista de canicas de madera 3D: $12.400 solo nuevos compradores, normal $26.609 (2026-12-06)
+- P-094/ali_5.jpg — AliExpress caja de música de madera 3D (piano con mariposa, mecanismo): $14.400 solo nuevos compradores, normal $31.156 (2026-12-07)
