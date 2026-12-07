@@ -1,6 +1,54 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-07T23:03:00Z",
+   "fin": "2026-12-07T23:20:00Z",
+   "acciones": [
+    "Carril único: 4 productos de carril mercadolibre pasan a pausado_ml (P-035, P-055, P-058, P-116); 27 'ambos' pasan a anuncios",
+    "P-223 (set collar+pulsera mariposa, tendencias) entra, pasa Legal y espera costo Dropi",
+    "Sin analistas ni finanzas: Dropi con sesión cerrada, no hay costos reales nuevos",
+    "Semanal: lunes, no toca"
+   ],
+   "agentes": [
+    "filtro-regulatorio",
+    "filtro-de-marcas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-223"
+     ],
+     "resultado": "ok",
+     "nota": "pasa con condiciones de materiales y anuncios (estimado, sin búsqueda web)"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-223"
+     ],
+     "resultado": "ok",
+     "nota": "pasa; no pudo abrir sieterna.com ni consultar INAPI, queda condicional"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada desde el 2026-12-07: sin costos reales para P-222 ni los espera_costo"
+   ],
+   "busquedas_aprox": 6,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 2,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 10,
+    "KILL": 28,
+    "descartado": 139
+   },
+   "resumen": "Turno recortado: Dropi sigue sin sesión, así que no hubo costos reales nuevos. Se pausaron los productos de MercadoLibre y entró un set de mariposa luminosa de TikTok, que espera costo."
+  },
+  {
    "inicio": "2026-12-07T15:03:00Z",
    "fin": "2026-12-07T15:35:00Z",
    "acciones": [
