@@ -30,51 +30,47 @@
  },
  "foco": {
   "activo": true,
-  "desde": "2026-11-30",
-  "nombre": "Plan primera venta (4 semanas)",
+  "desde": "2026-12-07",
+  "nombre": "PA-01 anuncios + Dropi contra entrega",
   "productos": [
-   "P-115",
-   "P-122",
-   "P-094"
+   "P-222"
   ],
-  "elegido": null,
+  "elegido": "P-222",
   "semanas": [
    {
     "n": 1,
-    "meta": "Costo real de todos los candidatos que pasan y elegir el mejor (mejor margen con stock en Chile)",
-    "plata_clp": 0,
-    "hasta": "2026-12-07"
-   },
-   {
-    "n": 2,
-    "meta": "Comprar 1 muestra, probarla, fotos propias y publicación lista",
-    "plata_clp": 25000,
+    "meta": "Muestra del set en Dropi (collar 99438 + caja 50072 juntos): 1 paquete, flete real, días, factura",
+    "plata_clp": 10000,
     "hasta": "2026-12-14"
    },
    {
-    "n": 3,
-    "meta": "Comprar 3-5 unidades a Dropi o mayorista chileno y publicar en MercadoLibre con fotos e infografías propias (consejo Cannobbio: probar barato)",
-    "plata_clp": 80000,
+    "n": 2,
+    "meta": "Revisar muestra, grabar 3 videos, WhatsApp Business, página FB/IG y cuenta publicitaria",
+    "plata_clp": 0,
     "hasta": "2026-12-21"
    },
    {
+    "n": 3,
+    "meta": "Campaña de mensajes a WhatsApp, tope $60.000, 7-10 días; regla de corte: $25.000 sin 4 pedidos → se apaga",
+    "plata_clp": 60000,
+    "hasta": "2026-12-31"
+   },
+   {
     "n": 4,
-    "meta": "Primeras ventas. Mercado Ads exige 10 ventas y reputación amarilla, salvo con el Programa de Despegue ($48.000 en garantía, decisión D-010). Sin Despegue: vender sin Ads (precio, fotos, preguntas) y activar ~$20.000 de Ads al llegar a 10 ventas, con ROAS equilibrado, 30 días sin tocar y sin juzgar antes de 14. Medir visitas, ventas, reclamos y ROAS real (÷1,19).",
-    "plata_clp": 20000,
-    "hasta": "2026-12-28"
+    "meta": "Medir costo por pedido, confirmados, entregados y flete real; decidir seguir, cambiar video o producto. Si no alcanzó Navidad: lanzar fines de enero (San Valentín)",
+    "plata_clp": 0,
+    "hasta": "2027-01-10"
    }
   ],
-  "tope_plata_clp": 125000,
+  "tope_plata_clp": 70000,
   "pendientes_dueno": [
-   "Cuenta de vendedor en MercadoLibre",
-   "Inicio de actividades en el SII (boletas)",
-   "Cuenta bancaria aparte para el negocio"
+   "Pedir muestra del set en Dropi",
+   "WhatsApp Business",
+   "Página Facebook/Instagram de la tienda",
+   "Cuenta publicitaria Meta con tarjeta",
+   "Inicio de actividades en el SII (boletas)"
   ],
-  "reglas": "Mientras el foco esté activo: el Comprador busca costo primero de estos productos (a fondo) y el equipo los lleva primero hasta el Juez. La búsqueda de productos nuevos NUNCA para (decisión del dueño 2026-12-01): el Cazador, el equipo TikTok y la exploración de Dropi siguen corriendo. SIN LÍMITE de candidatos (decisión del dueño 2026-12-01): todo producto con costo real que pase la fórmula de ML entra al foco; solo sale el descartado. Se compara a todos para elegir el mejor. Se apaga cuando el dueño lo diga.",
-  "desempate": "Demanda constante primero: P-136, P-122, P-115 antes que P-084, P-094",
-  "sec": {
-   "P-136": "Revisar si el inflador recargable necesita certificación SEC y si el proveedor la tiene. Si la necesita y no la tiene, queda fuera y sube la red para gatos (P-122) o la mochila de emergencia (P-115)."
-  },
+  "reglas": "Carril único anuncios + contra entrega (decisión del dueño 2026-12-07; ver turno.md 'CARRIL ÚNICO'). La búsqueda de productos nuevos nunca para, pero solo para anuncios: cuenta con formula_anuncios.py --cpa 6000 y demanda = anuncios chilenos de 30+ días en la Biblioteca de Meta. Lo que llegue a TEST queda de reserva para PA-02. Se apaga cuando el dueño lo diga.",
   "ajustes_cannobbio": "2026-11-30: 3-5 unidades en vez de 10; Mercado Ads desde la primera venta con poca plata; SEC del inflador; ventas estimadas = reseñas ÷ 0,08.",
   "ajustes_ads": "2026-11-30: requisito oficial de Product Ads (10 ventas + reputación amarilla, o Programa de Despegue); 30 días de aprendizaje y ventana de atribución de 14 días. Ver manuales/mercadolibre.md sección 5.",
   "mac_chrome": "La tarea del Mac (MercadoLibre + Comprador) corre 2 veces al día mientras dure el foco: 11:00 y 19:00 Chile, antes de cada turno de la nube (12:00 y 20:00). Pedido del dueño 2026-11-30.",
@@ -118,7 +114,47 @@
    }
   ],
   "cola": [],
-  "limite": null
+  "limite": null,
+  "pausados_ml": {
+   "productos": [
+    "P-115",
+    "P-122",
+    "P-094"
+   ],
+   "semanas": [
+    {
+     "n": 1,
+     "meta": "Costo real de todos los candidatos que pasan y elegir el mejor (mejor margen con stock en Chile)",
+     "plata_clp": 0,
+     "hasta": "2026-12-07"
+    },
+    {
+     "n": 2,
+     "meta": "Comprar 1 muestra, probarla, fotos propias y publicación lista",
+     "plata_clp": 25000,
+     "hasta": "2026-12-14"
+    },
+    {
+     "n": 3,
+     "meta": "Comprar 3-5 unidades a Dropi o mayorista chileno y publicar en MercadoLibre con fotos e infografías propias (consejo Cannobbio: probar barato)",
+     "plata_clp": 80000,
+     "hasta": "2026-12-21"
+    },
+    {
+     "n": 4,
+     "meta": "Primeras ventas. Mercado Ads exige 10 ventas y reputación amarilla, salvo con el Programa de Despegue ($48.000 en garantía, decisión D-010). Sin Despegue: vender sin Ads (precio, fotos, preguntas) y activar ~$20.000 de Ads al llegar a 10 ventas, con ROAS equilibrado, 30 días sin tocar y sin juzgar antes de 14. Medir visitas, ventas, reclamos y ROAS real (÷1,19).",
+     "plata_clp": 20000,
+     "hasta": "2026-12-28"
+    }
+   ],
+   "pendientes_dueno": [
+    "Cuenta de vendedor en MercadoLibre",
+    "Inicio de actividades en el SII (boletas)",
+    "Cuenta bancaria aparte para el negocio"
+   ],
+   "nota": "Plan MercadoLibre en pausa desde 2026-12-07 (decisión del dueño: anuncios + contra entrega). Se guarda por si vuelve."
+  },
+  "carril": "anuncios"
  },
  "regla_demanda_constante": {
   "desde": "2026-11-30",

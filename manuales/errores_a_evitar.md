@@ -61,7 +61,7 @@
 | A2 | Juzgar con un solo anuncio (St-Germain) | **Al menos 3 versiones** (fotos o creativos) antes de concluir. |
 | A3 | Seguir gastando sin ventas (St-Germain) | **Cortar** con 3–5 veces el costo por venta de equilibrio gastado y 0 ventas. Antes de eso, solo si el costo por venta duplica el tope (Ben). |
 | A4 | Mezclar métodos de varios YouTubers: resultados "pésimos" (Mark) | **Un método:** el de este manual y el de ML. |
-| A5 | Anunciar en Meta sin saber cómo (Koenig/Pecka); campañas de tráfico o interacción con poco presupuesto (Ben, Dara) | **Primero Mercado Ads chico, solo cuando ya hay ventas.** Meta y TikTok después, con 1 campaña de ventas. |
+| A5 | Anunciar en Meta sin saber cómo (Koenig/Pecka); campañas de tráfico o interacción con poco presupuesto (Ben, Dara) | **Primero Mercado Ads chico, solo cuando ya hay ventas.** Meta y TikTok después, con 1 campaña de ventas. **Desde 2026-12-07 el dueño eligió el carril anuncios + contra entrega (PA-01): esta regla aplica solo al carril MercadoLibre, en pausa. En PA-01 se cumple con 1 sola campaña de mensajes a WhatsApp, tope $60.000 y regla de corte.** |
 | A6 | Meter pruebas en lo que ya funciona (Dara, Mark) | **Lo que vende no se toca.** Las pruebas van aparte. |
 
 ## 7. Operación, finanzas y legal
@@ -78,6 +78,8 @@
 | O6 | Agotarse durmiendo 4 horas (Coleman) | **Que los agentes hagan la búsqueda.** El dueño solo decide la plata y hace lo que solo él puede. |
 
 ## 8. Lo que NO copiamos de ellos
+> Nota 2026-12-07: si algo de esta sección dice "MercadoLibre primero", aplica al carril MercadoLibre (en pausa). El camino vigente es `manuales/hoja_de_ruta.md` (anuncios + contra entrega).
+
 - Presupuestos de EE.UU.: US$30–100 al día, US$500 por producto, Advantage+ con US$100 al día o más.
 - Métodos viejos: intereses y lookalikes de 2019–2021, Oberlo, Snapchat, ePacket.
 - Contra entrega con confirmación (Andrey): en Chile domina la tarjeta.

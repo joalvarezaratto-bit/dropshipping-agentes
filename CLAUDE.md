@@ -57,14 +57,17 @@ El procedimiento de cada turno está en `.claude/commands/turno.md`. Para conver
 Busca productos a través de tendencias: el **Explorador** (`/tendencias`, en el Mac con Chrome) lee TikTok, Dropi y MercadoLibre; en la nube el **Radar global** ve lo viral fuera de Chile, el **Analista de ola** mide si llegamos a tiempo, el **Analista de creativos** ve si podemos hacer un video que venda, y el **Jefe de tendencias** elige qué entra a la cola (`turno.md`, paso 1b).
 
 ## Equipos por página (desde el 2026-12-01, pedido del dueño)
-Cada fuente de costos tiene su equipo, igual que TikTok: un **explorador** en el Mac (con Chrome) que deja datos reales, y 3 agentes en la nube (paso 1c de `turno.md`). Todos calculan la ganancia con `herramientas/formula_ml.py` (misma fórmula que `cuenta()` de `index.html`).
+**(En pausa desde 2026-12-07 junto con MercadoLibre.)** Cada fuente de costos tiene su equipo, igual que TikTok: un **explorador** en el Mac (con Chrome) que deja datos reales, y 3 agentes en la nube (paso 1c de `turno.md`). Todos calculan la ganancia con `herramientas/formula_ml.py` (misma fórmula que `cuenta()` de `index.html`).
 - **Dropi:** `/dropi` (Explorador) → `dropi-radar` (qué buscar), `dropi-calculador` (pasa / casi / no; los "casi" van a los otros dos equipos) y `dropi-jefe`.
 - **AliExpress:** `/aliexpress` → `ali-buscador` (qué buscar y precio máximo), `ali-analista-de-importacion` (plazo, vendedor, ofertas, stock a comprar) y `ali-jefe`.
 - **Mayoristas chilenos:** `/mayoristas` → `mayoristas-buscador` (búsqueda web), `mayoristas-redactor` (mensajes para pedir precio, solo borradores) y `mayoristas-jefe`.
 - Lo que piden los equipos y lo que decidieron queda en `datos/equipos_paginas.json`. AliExpress y mayoristas obligan a comprar stock antes de vender: eso siempre llega al dueño como decisión de plata.
 
-## Equipo grande de Dropi (desde el 2026-12-01, pedido del dueño: más velocidad)
-En el Mac, cada 3 horas (tarea programada `dropi-equipo-grande`, procedimiento `.claude/commands/dropi-equipo.md`): el **Jefe** reparte 5 palabras a cada uno de **8 buscadores** (`dropi-buscador`, uno por sección; desde el 2026-12-01 en la noche, solo productos livianos y técnicos: medición y electricidad, electrónica y soldadura, reparación de celulares, auto y moto, bicicleta, pesca y outdoor, audio y video, taller) que buscan a la vez en su propia pestaña; luego **4 verificadores** (`dropi-verificador-ml`) miran MercadoLibre y la fórmula. Las secciones, palabras y rondas están en `datos/dropi_equipo.json`. Lo que pasa entra al tablero en estado `proveedores` y al foco. Necesita la sesión de Dropi abierta en el Chrome del dueño y el Mac despierto.
+## Carril único: anuncios + contra entrega (desde 2026-12-07, decisión del dueño)
+MercadoLibre está en pausa (productos en `pausado_ml`, plan viejo en `config.foco.pausados_ml`). Todo el equipo trabaja para la prueba PA-01 (P-222) y busca reserva para PA-02 con la cuenta `formula_anuncios.py --cpa 6000`. Reglas para el turno: sección "CARRIL ÚNICO" de `.claude/commands/turno.md`.
+En el Mac (necesitan la sesión de Dropi abierta en el Chrome del dueño y el Mac despierto):
+- **`dropi-equipo-grande`** (cada 3 h): `.claude/commands/dropi-anuncios.md` — tiendas chilenas con "paga al recibir" en la Biblioteca de Meta → costo en Dropi → cuenta → reseñas.
+- **`ml-desde-chrome`** (11:00 y 19:00): `.claude/commands/seguimiento-pa01.md` (competencia del set en Meta, stock en Dropi, mayoristas → `datos/pa01_seguimiento.json`) y `.claude/commands/tendencias.md` (virales de TikTok revisados para anuncios). Ya no corre `/ml`, `/comprador`, `/dropi`, `/aliexpress` ni `/mayoristas` (eran del carril MercadoLibre).
 
 ## Manuales (lo aprendido de los 19 mentores)
 - `manuales/errores_a_evitar.md`: los errores que les costaron plata a los mentores, convertidos en reglas con código (P1…O6). El Juez no da TEST si se incumple una regla de producto.

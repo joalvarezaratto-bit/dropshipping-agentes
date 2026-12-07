@@ -428,8 +428,8 @@ function fmt(v){if(v==null)return"—";if(Array.isArray(v))return v.map(x=>typeo
  const s=String(v);return s.startsWith("http")?link(s):esc(s)}
 
 /* ---------- datos ---------- */
-const ORDEN=["cola","filtrado","espera_ml","proveedores","espera_costo","finanzas","juez","TEST","HOLD","KILL","descartado"];
-const NOMBRE={cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Buscando proveedor",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
+const ORDEN=["prueba_PA-01","candidato_anuncios","cola","filtrado","espera_ml","proveedores","espera_costo","finanzas","juez","TEST","HOLD","KILL","pausado_ml","descartado"];
+const NOMBRE={"prueba_PA-01":"En prueba (PA-01)",candidato_anuncios:"Candidato anuncios",pausado_ml:"En pausa (ML)",cola:"En cola",filtrado:"Pasó Legal",espera_ml:"Esperando ML",proveedores:"Buscando proveedor",espera_costo:"Esperando costo",finanzas:"Finanzas",juez:"Con el Juez",TEST:"TEST",HOLD:"HOLD",KILL:"KILL",descartado:"Descartado"};
 let P=[],POR={},ML={},COST={},MEI={items:[]},CFG={},filtro="todos",q="";
 
 function costosDe(pid){const mi=(MEI.items||[]).find(x=>x.id===pid);const re=mi?.medida_regex?new RegExp(mi.medida_regex,"i"):null;return (COST[pid]||[]).filter(x=>!re||x.f==="Meiggs"||re.test(x.d||"")).sort((a,b)=>a.c-b.c)}

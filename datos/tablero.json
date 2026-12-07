@@ -6496,7 +6496,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6548,6 +6548,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: no lo probaría (3/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -6649,7 +6654,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-081",
@@ -6664,7 +6670,7 @@
    "evidencia": "Estimado, sin precio chileno",
    "url": "",
    "dato_precio": "estimado",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-28",
    "historial": [
     {
@@ -6706,6 +6712,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (5/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -6810,7 +6821,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-082",
@@ -10106,7 +10118,7 @@
    "fuente": "problemas_cotidianos_chile",
    "evidencia": "Cazador 2026-11-29 (ver url); precio chileno mayormente estimado",
    "url": "https://www.paris.cl/dispensador-tanque-de-agua-22lts-portatil-con-tapa-y-grifo-MK1XDEH0BO.html",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -10158,6 +10170,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (5/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -10281,7 +10298,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-119",
@@ -13946,7 +13964,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -13978,6 +13996,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (4/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -14057,7 +14080,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-147",
@@ -14414,7 +14438,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Cazador 2026-11-29: estimado por estacionalidad; ML 403, sin lectura real",
    "url": "",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-29",
    "historial": [
     {
@@ -14451,6 +14475,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (4/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -14510,7 +14539,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-153",
@@ -15006,7 +15036,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "Estimado; posible arma blanca, consultar a Legal.",
    "url": "",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -15043,6 +15073,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (4/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -15127,7 +15162,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-160",
@@ -16245,7 +16281,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16282,6 +16318,11 @@
      "fecha": "2026-11-30",
      "etapa": "mentores",
      "nota": "Cannobbio: lo probaría con cambios (3/10)"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -16369,7 +16410,8 @@
      "top": false,
      "fecha": "2026-11-30"
     }
-   ]
+   ],
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-175",
@@ -16383,7 +16425,7 @@
    "fuente": "latinoamerica_dropi",
    "evidencia": "Estimado: categoría recurrente en catálogos contra entrega de Latam; sin precio chileno ni ranking verificado.",
    "url": "",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -16410,6 +16452,11 @@
      "fecha": "2026-12-01",
      "etapa": "proveedores",
      "nota": "Sin costo real: espera_costo. Techo $3996"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -16460,7 +16507,8 @@
     "dato": "estimado",
     "fecha": "2026-12-01",
     "nota": "Sin costo real publicado (solo categorías y precios al público). El Comprador (/comprador) lo busca en Dropi/mayoristas."
-   }
+   },
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-176",
@@ -18801,7 +18849,7 @@
    "fuente": "mercadolibre_chile",
    "evidencia": "Estimado: Ficha en ML sin precio ni ventas visibles; precio estimado, no dato de mercado; necesita /ml.",
    "url": "https://articulo.mercadolibre.cl/MLC-2348092350-nivel-laser-nivel-laser-de-linea-cruzada-con-2-puntos-de-pl-_JM",
-   "estado": "proveedores",
+   "estado": "pausado_ml",
    "creado": "2026-12-01",
    "historial": [
     {
@@ -18823,6 +18871,11 @@
      "fecha": "2026-12-07",
      "etapa": "proveedores",
      "nota": "Redactor: pasa a proveedores; techo de costo $7.196 (40% del modelo idéntico $17.990). Sin costo real aún."
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en proveedores"
     }
    ],
    "legal": {
@@ -18835,7 +18888,8 @@
     "nota": "Analistas del turno 2026-12-07 (demanda, anuncios, marketplaces, reseñas, materiales); datos mayormente estimados, ML real de ml_chrome",
     "redactor": "Redactor: pasa a proveedores; techo de costo $7.196 (40% del modelo idéntico $17.990). Sin costo real aún."
    },
-   "techo_costo_clp": 7196
+   "techo_costo_clp": 7196,
+   "estado_antes_pausa": "proveedores"
   },
   {
    "id": "P-204",
@@ -18890,7 +18944,7 @@
    "evidencia": "Easy $29.990 (2026-12-03); modelos simples $14.990 en Lider: riesgo guerra de precios.",
    "url": "https://www.easy.cl/detector-metal-madera-vigas-cableado-3-en-1-detector-pared-mk4kibu5hq/p",
    "dato_precio": "real",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18907,6 +18961,11 @@
      "fecha": "2026-12-03",
      "etapa": "espera_costo",
      "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi. ML detector 3 en 1 $11.790 (+10mil) https://www.mercadolibre.cl/detector-de-metales-y-vigas-3-en-1-para-cableado-en-paredes/p/MLC51762688 . Techo con factura $3.522: chance muy baja; solo si AliExpress/fábrica lo deja bajo eso."
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -18915,7 +18974,8 @@
      "condicion": "Rotulado, pila 9V, no prometer seguridad eléctrica; sin cargador (si no, SEC).",
      "fecha": "2026-12-03"
     }
-   }
+   },
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-206",
@@ -18970,7 +19030,7 @@
    "evidencia": "Easy MK-H40 $30.990 (2026-12-03). Recargable: revisar SEC.",
    "url": "https://www.easy.cl/medidor-de-distancia-laser-40-mts-mk-h40-distanciometro-mk4lixj7n5/p",
    "dato_precio": "real",
-   "estado": "espera_costo",
+   "estado": "pausado_ml",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -18987,6 +19047,11 @@
      "fecha": "2026-12-03",
      "etapa": "espera_costo",
      "nota": "Revisión Dropi + ML mismo modelo: No está en Dropi (el \"Metro láser 4 en 1\" $4.400 es huincha con nivel, otro producto). ML 40 m $17.499 (+100) https://www.mercadolibre.cl/medidor-de-distancia-laser-digital-40-metros/p/MLC2042199969 , $18.990 (+1000). Techo con factura $6.938."
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en espera_costo"
     }
    ],
    "legal": {
@@ -18995,7 +19060,8 @@
      "condicion": "Pedir clase láser 1-2 y cable USB sin cargador de pared; revisar SEC/batería.",
      "fecha": "2026-12-03"
     }
-   }
+   },
+   "estado_antes_pausa": "espera_costo"
   },
   {
    "id": "P-208",
@@ -19581,7 +19647,7 @@
     "fuente": "datos/tendencias_chrome.json"
    },
    "url": "",
-   "estado": "filtrado",
+   "estado": "pausado_ml",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19593,6 +19659,11 @@
      "fecha": "2026-12-04",
      "etapa": "legal",
      "nota": "Regulatorio en_riesgo (SEC/Subtel por confirmar), marcas pasa → filtrado"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "pausa",
+     "nota": "carril MercadoLibre en pausa (decisión del dueño); estaba en filtrado"
     }
    ],
    "legal": {
@@ -19604,7 +19675,8 @@
      "veredicto": "pasa",
      "nota": "Genérico sin marca; patentes solo estimadas."
     }
-   }
+   },
+   "estado_antes_pausa": "filtrado"
   },
   {
    "id": "P-222",

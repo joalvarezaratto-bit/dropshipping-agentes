@@ -7,6 +7,18 @@ Cada especialista responde con un bloque JSON. Si la respuesta no es JSON válid
 
 **Control de datos (pedido del dueño 2026-11-30):** antes de guardar lo que devuelve un especialista, revisa cada dato marcado real. Si no trae link **y** fecha, o el link es una búsqueda o categoría usada como si fuera la ficha de un producto o proveedor, guárdalo como **estimado** y anota en `detalle_agentes` la nota "N datos real sin respaldo → estimado". Un costo estimado nunca saca a un producto de `espera_costo`.
 
+## CARRIL ÚNICO: ANUNCIOS + CONTRA ENTREGA (decisión del dueño, 2026-12-07) — manda sobre todo lo demás de este archivo
+El dueño eligió probar con anuncios de Meta + Dropi contra entrega (`manuales/hoja_de_ruta.md`, prueba PA-01 en `ensayos/prueba_anuncios_2026-12.md`). **MercadoLibre está en pausa.** Mientras esto siga así:
+- **Producto de la prueba:** `config.foco.elegido` (P-222, set collar "Te amo en 100 idiomas" + caja rosa eterna LED). No gastes agentes en volver a analizarlo. En cada turno lee `datos/pa01_seguimiento.json` (lo escribe el Mac) y pon sus `alertas` en el informe del Director. La única plata posible es la de PA-01 (muestra y $60.000 de anuncios), que ya está en `pendientes_dueno.json`: no crees otras decisiones de plata.
+- **Productos de carril `mercadolibre`:** pásalos a estado `pausado_ml` (sin descartarlos) y no los trabajes. Los de carril `ambos` se tratan como `anuncios`. Lo nuevo entra siempre con carril `anuncios`.
+- **Se saltan:** filtro de precio de MercadoLibre, `techo_costo_clp`, `formula_ml.py`, Equipo MercadoLibre (`equipo-ml.md`), Lista Meiggs para ML y los equipos por página (paso 1c: dropi/ali/mayoristas). No esperes lecturas de `ml_chrome.json`.
+- **Cazador:** solo fuentes que alimentan anuncios (`anuncios_meta_tiktok`, `catalogo_dropi`). Además, convierte en productos del tablero (estado `proveedores`, carril `anuncios`, fuente `tendencias_anuncios` o `ronda_anuncios`) los de `datos/tendencias_chrome.json` y `datos/dropi_equipo.json` → `anuncios.rondas[].pasan` con `prometedor`/pasa en true que no estén en `vistos.json`.
+- **Prueba de demanda** (para analistas y Juez): anuncios de una tienda chilena con pago al recibir activos **30 días o más** en la Biblioteca de anuncios de Meta (link + fecha). Reemplaza a "+100 vendidos en ML".
+- **Finanzas:** la cuenta es `python3 herramientas/formula_anuncios.py <precio que cobra la tienda chilena> <costo Dropi> --cpa 6000`. Pasa con factura ≥ 20% y ≥ $3.000. También debe ser liviano, sin enchufe, sin tallas y no estar más barato en Easy, Paris, Sodimac, Líder, Ripley o Falabella. El Analista de margen y el Fijador usan esta fórmula, no `formula_ml.py`.
+- **Costo real:** desde la nube no hay Dropi. El costo real sale de `dropi_equipo.json` → `anuncios`, `tendencias_chrome.json` y `pa01_seguimiento.json` (con link y fecha). Si falta, el producto espera (`espera_costo`).
+- **Mentores:** uno de producto + uno de anuncios (ben-heath, kamil-sattar o biaheza) + uno latinoamericano; no llames a `mr-click`.
+- Productos que lleguen a TEST quedan como **reserva para la próxima prueba** (PA-02); no reemplazan a P-222 sin que el dueño lo diga.
+
 Al pasarle trabajo a un agente, incluye siempre: el lote (id, nombre, descripción, carril, precio estimado y lo que ya se sabe del producto) y su **tope de búsquedas** para este turno.
 
 ## 0. Abrir el turno
