@@ -19106,7 +19106,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella kit A3+rotatorio $16.000 (snippet búsqueda 2026-12-03, sin ficha) → estimado",
    "url": "https://www.falabella.com/falabella-cl/brand/RD",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19118,6 +19118,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Solo adultos, sin lenguaje de arma, advertencia de uso"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "guerra de precios en ML: se vende a $8160 y estimábamos $16000 (https://listado.mercadolibre.cl/tapete-de-corte-a3)"
     }
    ],
    "legal": {
@@ -19129,7 +19134,8 @@
      "veredicto": "en_riesgo",
      "condicion": "Sin marcas Olfa/Fiskars; revisar patentes"
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $8160 y estimábamos $16000 (https://listado.mercadolibre.cl/tapete-de-corte-a3)"
   },
   {
    "id": "P-211",
@@ -19143,7 +19149,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella kit 66 accesorios $25.990 (snippet 2026-12-03, sin ficha) → estimado",
    "url": "https://www.mercadolibre.cl/shorts/clips/urSmw4/kit-accesorios-guitarra-acustica",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19155,6 +19161,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Rotulado, garantía, aviso de pila"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "guerra de precios en ML: se vende a $7169 y estimábamos $25990 (https://listado.mercadolibre.cl/kit-accesorios-guitarra-acustica)"
     }
    ],
    "legal": {
@@ -19166,7 +19177,8 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $7169 y estimábamos $25990 (https://listado.mercadolibre.cl/kit-accesorios-guitarra-acustica)"
   },
   {
    "id": "P-212",
@@ -19217,7 +19229,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Falabella $14.590, Lider $42.990 (snippets 2026-12-03) → estimado; demanda parcial",
    "url": "https://www.easy.cl/lona-carpa-toldo-impermeable-uv-camping-3x3-tarp-outdoor-mkg9yzk04t/p",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19229,6 +19241,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "guerra de precios en ML: se vende a $9490 y estimábamos $19990 (https://listado.mercadolibre.cl/lona-impermeable-3x3-ojetillos)"
     }
    ],
    "legal": {
@@ -19240,7 +19257,8 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $9490 y estimábamos $19990 (https://listado.mercadolibre.cl/lona-impermeable-3x3-ojetillos)"
   },
   {
    "id": "P-214",
@@ -19402,7 +19420,7 @@
    "fuente": "nichos_pasion",
    "evidencia": "Estimado del Cazador, sin precio chileno",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-03",
    "historial": [
     {
@@ -19414,6 +19432,11 @@
      "fecha": "2026-12-03",
      "etapa": "legal",
      "nota": "Pasa Legal: Genérico, sin marcas"
+    },
+    {
+     "fecha": "2026-12-07",
+     "etapa": "descartado",
+     "nota": "guerra de precios en ML: se vende a $13780 y estimábamos $21990 (https://listado.mercadolibre.cl/bolso-transportador-plegable-gato)"
     }
    ],
    "legal": {
@@ -19425,7 +19448,8 @@
      "veredicto": "pasa",
      "condicion": "Genérico, sin marcas"
     }
-   }
+   },
+   "motivo_descarte": "guerra de precios en ML: se vende a $13780 y estimábamos $21990 (https://listado.mercadolibre.cl/bolso-transportador-plegable-gato)"
   },
   {
    "id": "P-219",
