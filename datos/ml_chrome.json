@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T12:10:00-03:00",
+  "actualizado": "2026-12-07",
   "fuente": "MercadoLibre Chile leído desde el Chrome del dueño con /ml (listado público, 10 primeras publicaciones no promocionadas)",
   "nota": "El listado no muestra la insignia FULL; se usa 'llega mañana' como señal de stock en Chile. 'internacional' = envío desde el extranjero. 'precio_mediana_con_ventas_clp' = mediana de precios del top 10 con +100 vendidos o más.",
   "productos": {
@@ -4709,98 +4709,124 @@
       }
     },
     "P-116": {
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-07",
       "busqueda": "radio-linterna-manivela-solar",
       "url": "https://listado.mercadolibre.cl/radio-linterna-manivela-solar",
-      "resultados": "597 resultados",
-      "precio_min_clp": 12458,
-      "precio_mediana_clp": 26980,
-      "precio_mediana_con_ventas_clp": 29990,
-      "top10_llega_manana": 0,
-      "top10_oficial_o_lider": 1,
-      "top10_internacional": 5,
+      "resultados": "334 resultados",
+      "precio_min_clp": 13445,
+      "precio_mediana_clp": 36990,
+      "precio_mediana_con_ventas_clp": 36990,
+      "top10_llega_manana": 4,
+      "top10_oficial_o_lider": 0,
+      "top10_internacional": 4,
       "max_vendidos": "+1000 vendidos",
-      "lectura": "Demanda probada fuerte: radios con manivela y solar con +100, +500 y +1000 vendidos a $18.990–41.540 (mediana con ventas $29.990); 5 de 10 internacionales más baratos ($12.458–19.560). Nuestro $24.990 queda bajo la mediana con ventas, precio competitivo.",
+      "lectura": "Demanda probada fuerte: 4 radios con +100, +500 y +1000 vendidos a $23.990–41.680 (mediana con ventas $36.990); 4 del top 10 llegan mañana y 4 son internacionales baratos ($13.445–17.633). Nuestro $24.990 queda bien bajo la mediana con ventas. Ventas estimadas por reseñas (estimación, opiniones ÷ 0,08): el líder Mlab ~2.750 ventas.",
       "top10": [
         {
-          "titulo": "Radio Solar Emergencia Manivela Am/fm Linterna Power Ba",
-          "precio_clp": 31288,
-          "vendidos": "+100",
+          "titulo": "Radio Portátil Solar y Dínamo con Linterna para Emergencias Mlab",
+          "precio": 36990,
+          "vendidos": "+1000 vendidos",
           "llega_manana": false,
           "internacional": false,
           "oficial": false
         },
         {
-          "titulo": "Linterna Led Recargable Con Radio De Manivela Solar, Do",
-          "precio_clp": 19560,
+          "titulo": "Radio Solar Emergencia Manivela Am/fm Linterna Power Bank",
+          "precio": 35199,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Linterna Led Con Manivela De Radio Solar De Emergencia Am Fm",
+          "precio": 13445,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Radio Emergencia Solar Am Fm Manivela Linterna",
-          "precio_clp": 12458,
-          "vendidos": "+25",
-          "llega_manana": false,
-          "internacional": true,
-          "oficial": false
-        },
-        {
-          "titulo": "Radio Solar De Emergencia Con Manivela Meteorológica, N",
-          "precio_clp": 26980,
-          "vendidos": "+500",
-          "llega_manana": false,
-          "internacional": false,
-          "oficial": true
-        },
-        {
-          "titulo": "Linterna De Radio Recargable Con Linterna Linterna Eléc",
-          "precio_clp": 35387,
+          "titulo": "Radio Emergencia Solar Linterna Dínamo 10000 Mah",
+          "precio": 46397,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Radio Portátil de Emergencia AM/FM con Linterna LED y P",
-          "precio_clp": 29990,
-          "vendidos": "+500",
-          "llega_manana": false,
+          "titulo": "Radio Portátil de Emergencia AM/FM con Linterna LED y Power Bank",
+          "precio": 23990,
+          "vendidos": "+500 vendidos",
+          "llega_manana": true,
           "internacional": false,
           "oficial": false
         },
         {
-          "titulo": "Linterna Solar De Manivela Portátil De Emergencia Am Fm",
-          "precio_clp": 17615,
+          "titulo": "Radio de Emergencia Leaton AM FM Analógica Carga Solar USB Manivela",
+          "precio": 41680,
+          "vendidos": "+100 vendidos",
+          "llega_manana": true,
+          "internacional": false,
+          "oficial": false
+        },
+        {
+          "titulo": "Linterna De Emergencia, Manivela, Autoalimentada",
+          "precio": 42450,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Radio Am/fm Portátil Con Linterna/manual De Carga Solar",
-          "precio_clp": 18990,
-          "vendidos": "+1000",
+          "titulo": "Linterna Emergencia Radio Solar Greatone 5000mah",
+          "precio": 56052,
+          "vendidos": "",
           "llega_manana": false,
           "internacional": false,
           "oficial": false
         },
         {
-          "titulo": "Linterna Led Práctica Portátil Con Manivela Con Radio A",
-          "precio_clp": 17636,
+          "titulo": "Linterna Solar De Manivela Portátil De Emergencia",
+          "precio": 17633,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Radio de Emergencia Leaton AM FM Analógica Carga Solar",
-          "precio_clp": 41540,
-          "vendidos": "+100",
-          "llega_manana": false,
+          "titulo": "Radio C/ Dínamo Portátil Am/fm Solar Recargable",
+          "precio": 18895,
+          "vendidos": "",
+          "llega_manana": true,
           "internacional": false,
           "oficial": false
+        }
+      ],
+      "competidores": [
+        {
+          "titulo": "Radio Portátil Solar y Dínamo con Linterna para Emergencias Mlab",
+          "precio_clp": 36990,
+          "vendidos": "+1000 vendidos",
+          "opiniones": 220,
+          "ventas_estimadas": 2750,
+          "url": "https://www.mercadolibre.cl/radio-portatil-solar-y-dinamo-con-linterna-para-emergencias-mlab/p/MLC61571076"
+        },
+        {
+          "titulo": "Radio Solar Emergencia Manivela Am/fm Linterna Power Bank",
+          "precio_clp": 35199,
+          "vendidos": "+100 vendidos",
+          "opiniones": 45,
+          "ventas_estimadas": 562,
+          "url": "https://www.mercadolibre.cl/radio-solar-emergencia-manivela-amfm-linterna-power-bank/up/MLCU4307158513"
+        },
+        {
+          "titulo": "Radio Portátil de Emergencia AM/FM con Linterna LED y Power Bank para Celulares",
+          "precio_clp": 23990,
+          "vendidos": "+500 vendidos",
+          "opiniones": 80,
+          "ventas_estimadas": 1000,
+          "url": "https://www.mercadolibre.cl/radio-portatil-de-emergencia-amfm-con-linterna-led-y-power-bank-para-celulares/p/MLC66840867"
         }
       ],
       "dato": "real"
@@ -5199,22 +5225,22 @@
       "dato": "real"
     },
     "P-133": {
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-07",
       "busqueda": "kit-punch-needle",
       "url": "https://listado.mercadolibre.cl/kit-punch-needle",
-      "resultados": "859 resultados",
-      "precio_min_clp": 7207,
-      "precio_mediana_clp": 11359,
+      "resultados": "814 resultados",
+      "precio_min_clp": 5685,
+      "precio_mediana_clp": 9654,
       "precio_mediana_con_ventas_clp": 0,
-      "top10_llega_manana": 0,
+      "top10_llega_manana": 1,
       "top10_oficial_o_lider": 0,
       "top10_internacional": 9,
       "max_vendidos": "+25 vendidos",
-      "lectura": "Sin demanda probada en kits punch needle: el máximo es +25 vendidos (set Knit Pro a $36.990); 9 de 10 son internacionales a $7.207–17.604 (mediana $11.359) y nadie llega mañana. Lo que vende con +100 es un set de agujas sueltas a $6.990. Nuestro $17.990 está en la parte alta.",
+      "lectura": "Sigue sin demanda probada en kits punch needle: el máximo del top 10 es +25 vendidos (set Knit Pro $36.990, 2 opiniones); 9 de 10 son internacionales a $5.685–11.738 (mediana $9.654) y solo 1 llega mañana. La ficha de catálogo del set de 4 agujas con mango de madera dice +500 vendidos a $6.403, pero sin opiniones visibles. Nuestro $17.990 está muy sobre la mediana.",
       "top10": [
         {
-          "titulo": "Kits De Bordado De 4 Hilos Doblados Con Aguja Perforada",
-          "precio_clp": 9644,
+          "titulo": "Set 4 Agujas De Bordado Con Mango De Madera",
+          "precio": 9905,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
@@ -5222,79 +5248,104 @@
         },
         {
           "titulo": "Set Punch Needle The Earthy Aguja Mágica Knit Pro",
-          "precio_clp": 36990,
-          "vendidos": "+25",
-          "llega_manana": false,
+          "precio": 36990,
+          "vendidos": "+25 vendidos",
+          "llega_manana": true,
           "internacional": false,
           "oficial": false
         },
         {
-          "titulo": "Kit De Bordado Punch Needle Diy Con Colibrí",
-          "precio_clp": 35397,
+          "titulo": "Kits De Bordado De 4 Hilos Doblados Con Aguja",
+          "precio": 9654,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Kit De Hilo Para Perforar Tulipanes Y Girasoles",
-          "precio_clp": 7207,
+          "titulo": "Kit Bordado Cotton Punch Needle 4 Hebras",
+          "precio": 9654,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Kits De Bordado Con Aguja Perforada Multiusos, Exquisit",
-          "precio_clp": 9309,
+          "titulo": "Kit De Agujas Para Bordado Punch Needle",
+          "precio": 5685,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Kit De Bordado Para Principiantes Con Aguja Y Fieltro -",
-          "precio_clp": 11359,
+          "titulo": "Kits De Inicio De Bordado Con Aguja Perforada",
+          "precio": 10565,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Kits De Inicio De Bordado Con Aguja Perforadora For &tu",
-          "precio_clp": 10554,
+          "titulo": "Kits De Bordado Con Hilos De Algodón Y Poliéster",
+          "precio": 9654,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Kit De Agujas For Perforar For Principiantes Db Diy",
-          "precio_clp": 7531,
+          "titulo": "Kit Bordado Con Hilos 4 Hebras, Forma De Gato",
+          "precio": 9654,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "Hilo Para Principiantes, Bordado Con Aguja Perforada, P",
-          "precio_clp": 17604,
+          "titulo": "Kit De Agujas Para Perforar Para Principiantes",
+          "precio": 7539,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         },
         {
-          "titulo": "14pcs Kit Bordado Punch Needle Madera Ajustable",
-          "precio_clp": 12552,
+          "titulo": "Kit De Bordado Para Principiantes Con Aguja",
+          "precio": 11738,
           "vendidos": "",
           "llega_manana": false,
           "internacional": true,
           "oficial": false
         }
       ],
-      "dato": "real",
-      "nota": "En anuncios: set de 3 agujas mágicas a $6.990 con +100 vendidos (llega mañana)."
+      "competidores": [
+        {
+          "titulo": "Set 4 Agujas De Bordado Con Mango De Madera (ficha catálogo)",
+          "precio_clp": 6403,
+          "vendidos": "+500 vendidos",
+          "opiniones": null,
+          "ventas_estimadas": null,
+          "url": "https://www.mercadolibre.cl/p/MLC2025029017"
+        },
+        {
+          "titulo": "Set Punch Needle The Earthy Aguja Mágica Knit Pro",
+          "precio_clp": 36990,
+          "vendidos": "+25 vendidos",
+          "opiniones": 2,
+          "ventas_estimadas": 25,
+          "url": "https://www.mercadolibre.cl/set-punch-needle-the-earthy-aguja-magica-knit-pro/p/MLC2110779193"
+        },
+        {
+          "titulo": "Kits De Bordado De 4 Hilos Doblados Con Aguja Perforada",
+          "precio_clp": 9654,
+          "vendidos": "3 vendidos",
+          "opiniones": null,
+          "ventas_estimadas": null,
+          "url": "https://www.mercadolibre.cl/p/MLC2073299307"
+        }
+      ],
+      "dato": "real"
     },
     "P-134": {
       "fecha": "2026-11-29",
