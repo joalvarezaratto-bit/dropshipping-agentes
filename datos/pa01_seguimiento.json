@@ -62,6 +62,67 @@
         "Nadie anuncia en Chile el set collar+caja bajo $29.990. Shopytic vende un collar de rosa (otro producto, sin caja LED) 2x1 a $29.990 con ~204 anuncios desde 23-oct: competencia fuerte en el ángulo 'rosa eterna'."
       ],
       "resumen": "Atrevitty sigue anunciando el set a $39.990 (anuncios nuevos el 6-dic) y Caleni vende un set parecido a $44.990; nadie anuncia el 'te amo en 100 idiomas' en Chile. Dropi no se pudo leer (sesión cerrada); la cuenta con el costo del 4-dic sigue en 30,3% con CPA $6.000."
+    },
+    {
+      "fecha": "2026-12-08",
+      "hora": "11:12",
+      "meta": [
+        {
+          "tienda": "Atrevitty",
+          "url": "https://atrevity.com/products/collar-corazon-a-mi-hija-caja-rosa-eterna",
+          "precio_clp": 39990,
+          "desde": "2025-11-12",
+          "anuncios": 62,
+          "nota": "Sigue activo: ~62 resultados, 43 cargados, 14 mencionan rosa; precios del set $39.990/$49.990/$54.990/$69.990. Los $24.990-$34.990 que aparecen son anillos, no el set. Último anuncio nuevo: 6-dic (ninguno el 7-8 dic).",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=atrevitty&search_type=keyword_unordered&media_type=all · 2026-12-08"
+        },
+        {
+          "tienda": "Caleni (calenishop.com)",
+          "url": "https://calenishop.com/es-cl/products/caja-regalo-eternal-rose-collar-con-doble-corazon-grabado",
+          "precio_clp": 44990,
+          "desde": "2026-10-05",
+          "anuncios": 9,
+          "nota": "Precio de la lectura del 7-dic (hoy no se ve en el texto del anuncio). Anuncios nuevos el 16-nov.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-08"
+        },
+        {
+          "tienda": "Shopytic (red de páginas 'creadoras': Julieta tendencias top 109, Carolina Ramos 19, Gabriela 10, Cristina 7, Gonza 6, Sofía 6, Marina 3, Genesis 2, Josefina 1, Jose Marambio 1)",
+          "url": "https://www.shopytic.org/products/collar-rosa-eterna",
+          "precio_clp": 29990,
+          "desde": "2026-10-23",
+          "anuncios": 164,
+          "nota": "Producto distinto (collar con dije de rosa, 2x1 $29.990 según lectura del 7-dic, sin caja LED). Sigue publicando (Carolina Ramos y Josefina 27-nov, Julieta 24-nov). Conteo de anuncios cargados hoy, menor que ayer por la carga de la página.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-08"
+        }
+      ],
+      "meta_busquedas": {
+        "te amo en 100 idiomas": "0 anuncios activos en Chile",
+        "collar 100 idiomas": "0 anuncios activos en Chile",
+        "collar rosa eterna": "~330 resultados (ayer ~320)"
+      },
+      "dropi": "sesion_cerrada",
+      "mayoristas": [
+        {
+          "sitio": "Sin mayorista chileno con precios públicos",
+          "url": null,
+          "precio_1": null,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Búsquedas 'rosa eterna cúpula LED por mayor Chile' y 'collar 100 idiomas por mayor Chile': solo minoristas y catálogos chinos (accio.com, chilat.com) sin precio verificado. Referencias minoristas del buscador (no verificadas en la página): Falabella 'Collar Ojo Te Amo en 100 Idiomas' $11.990 https://www.falabella.com/falabella-cl/product/125098366/Collar-Ojo-Te-Amo-en-100-Idiomas-Dorado/125098367 ; Líder rosa eterna LED de madera $7.990 https://www.lider.cl/ip/decoracion/rosa-eterna-rosas-eternas-rosa-preservada-led-san-valentin-rojo-rosa-roja-de-madera-led/00079396974218"
+        }
+      ],
+      "cuenta": {
+        "costo_set": 6300,
+        "margen_pct": 30.3,
+        "ganancia_clp": 12111,
+        "nota": "Costo Dropi del 2026-12-04 (99438 $3.500 + 50072 $2.800); hoy tampoco se pudo releer (sesión cerrada). formula_anuncios.py 39990 6300 --cpa 6000, con factura."
+      },
+      "alertas": [
+        "Dropi sigue pidiendo iniciar sesión (2.º día): no se pudo revisar precio ni stock de 99438 / 50072 ni respaldos. El dueño debe abrir la sesión de Dropi en Chrome antes de pedir la muestra (semana 1, hasta 14-dic).",
+        "Nadie anuncia en Chile el set collar+caja bajo $29.990; Atrevitty sigue activo a $39.990."
+      ],
+      "resumen": "Sin cambios en competencia: Atrevitty sigue con el set a $39.990, Caleni a $44.990 y nadie anuncia 'te amo en 100 idiomas' en Chile. Dropi sigue con sesión cerrada; la cuenta con el costo del 4-dic se mantiene en 30,3% con CPA $6.000."
     }
   ]
 }
