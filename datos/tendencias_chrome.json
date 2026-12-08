@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -157,6 +157,18 @@
     {
       "busqueda": "regalo para mamá",
       "fecha": "2026-12-07"
+    },
+    {
+      "busqueda": "decoracion pieza",
+      "fecha": "2026-12-08"
+    },
+    {
+      "busqueda": "regalo aniversario",
+      "fecha": "2026-12-08"
+    },
+    {
+      "busqueda": "regalo para papá",
+      "fecha": "2026-12-08"
     }
   ],
   "productos": [
@@ -873,6 +885,69 @@
       },
       "prometedor": false,
       "por_que": "Ninguna tienda chilena la anuncia; el único anunciante es argentino y lleva 29 días. Tarjeta de papel: precio de venta bajo, difícil llegar a 5x con flete contra entrega."
+    },
+    {
+      "fecha": "2026-12-08",
+      "nombre": "Letrero neón LED decorativo (nube/estrella, USB) para pieza",
+      "busqueda": "decoracion pieza",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 37200,
+        "links": [
+          "https://www.tiktok.com/@glowisherr/video/7633095143918193940"
+        ],
+        "resumen": "'3 ideas que transforman tu cuarto': aparece un letrero neón de nube sobre la cama."
+      },
+      "meta": {
+        "tiendas": [
+          {
+            "tienda": "Ledneon.cl",
+            "url": "https://ledneon.cl",
+            "precio_clp": null,
+            "desde": "2025-06-11"
+          }
+        ],
+        "anuncios": 12,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=letrero%20neon%20led&search_type=keyword_unordered&media_type=all · 2026-12-08 — ~12 resultados: Ledneon.cl vende letreros a medida para negocios (no el producto de catálogo); el resto son cursos/negocios nuevos (Seely Shop 6-dic, Manos que inspiran 7-dic)."
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella 'Letrero estilo neón estrella USB' $6.990 (Casa Royal); 'Love' $22.990 — https://www.falabella.com/falabella-cl/search?Ntt=letrero+neon+nube · 2026-12-08",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false
+      },
+      "prometedor": false,
+      "por_que": "Sin tiendas chilenas con anuncios de 30+ días del producto de catálogo y Falabella lo vende desde $6.990: no se puede cobrar 5x. Dropi no se revisó (sesión cerrada)."
+    },
+    {
+      "fecha": "2026-12-08",
+      "nombre": "Lámpara LED de arco / media luna para pared o cabecera",
+      "busqueda": "decoracion pieza",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 37200,
+        "links": [
+          "https://www.tiktok.com/@glowisherr/video/7633095143918193940"
+        ],
+        "resumen": "Mismo video: arco de luz LED cálida sobre la cabecera de la cama."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=lampara%20media%20luna%20pared&search_type=keyword_unordered&media_type=all · 2026-12-08 — ~2 resultados, ninguno del producto."
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella 'Lámpara LED media luna estética' desde $44.890 (Casa Pagoda), pero es lámpara de pie con enchufe — https://www.falabella.com/falabella-cl/search?Ntt=lampara+media+luna+led+pared · 2026-12-08",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false
+      },
+      "prometedor": false,
+      "por_que": "Sin anuncios chilenos; va con enchufe (SEC) y es grande/frágil para contra entrega."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -884,7 +959,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-05 19:00: Rotación agotada (las 15 búsquedas usadas en los últimos 10 días): se repitieron las 3 más antiguas (03-12). 'accesorios celular utiles' no devolvió videos. Descartados: ducha/cabezal viral (302 mil, ya visto), almohadilla de hielo para mascotas (244,6 mil, ya vista como manta refrescante), botella de agua para perros (123,8 mil, ya vista), escurridor 2 niveles (64,7 mil, voluminoso y visto), mini ventilador BRYZY (20,1 mil, eléctrico), extensor de enchufe (21 mil, eléctrico), encendedor recargable (2,3 M, de 2020 y eléctrico), jeans (14,8 mil, tallas). Dropi con sesión cerrada.",
+  "nota_ultima_corrida": "2026-12-08: 3 búsquedas (decoracion pieza, regalo aniversario, regalo para papá). TikTok sin captcha. Casi todo era DIY/personalizado; 2 productos revisados, 0 prometedores. Dropi con sesión cerrada (no se pudo leer costo).",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -1031,5 +1106,12 @@
     "regalo para mamá: casi todo manualidades (cajas, tarjetas, nubes DIY), sin producto concreto vendible",
     "regalo para mi novia: listas de ideas con marcas (Pandora, Dior, perfumes) y anillo Pandora: marca, no sirve",
     "Dropi: sesión cerrada en la corrida de la tarde del 2026-12-07"
+  ],
+  "descartados_tiktok_2026-12-08": [
+    "Cuadro de Legos personalizado (@_brickstudio.cl, 29,4K me gusta) — personalizado, no dropshipping",
+    "Mapa de las estrellas de una fecha (84,9K) — personalizado/DIY",
+    "Regalo de los 5 sentidos / scrapbook / libro de aniversario (329,8K, 138,2K, 26,8K) — manualidad, incluye dulces",
+    "regalo para papá: tarjetas desplegables y cajas sorpresa DIY (38K-50K) — manualidades, no producto; mucho Día del Padre (temporada)",
+    "decoracion pieza: videos de inspiración general (205,8K, 346,3K, 727K) sin producto concreto identificable"
   ]
 }
