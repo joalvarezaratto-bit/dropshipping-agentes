@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T15:30:00Z",
+ "actualizado": "2026-12-08T23:10:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -19990,15 +19990,27 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-08",
    "historial": [
     {
      "fecha": "2026-12-08",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa. Rotulado en español; no prometer agua potable ni alta presión sin certificado. (filtro de marcas pendiente)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Rotulado en español; no prometer agua potable ni alta presión sin certificado.",
+     "fecha": "2026-12-08"
+    }
+   }
   },
   {
    "id": "P-225",
@@ -20012,15 +20024,27 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-08",
    "historial": [
     {
      "fecha": "2026-12-08",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "legal",
+     "nota": "Regulatorio pasa. Etiquetar composición; sin promesas antialérgicas. (filtro de marcas pendiente)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Etiquetar composición; sin promesas antialérgicas.",
+     "fecha": "2026-12-08"
+    }
+   }
   },
   {
    "id": "P-226",
@@ -20034,15 +20058,27 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-08",
    "historial": [
     {
      "fecha": "2026-12-08",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "legal",
+     "nota": "Regulatorio en_riesgo. SEC: pedir certificado del collar y cable; sin certificado no se compra stock. (filtro de marcas pendiente)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "SEC: pedir certificado del collar y cable; sin certificado no se compra stock.",
+     "fecha": "2026-12-08"
+    }
+   }
   },
   {
    "id": "P-227",
@@ -20056,15 +20092,27 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-08",
    "historial": [
     {
      "fecha": "2026-12-08",
      "etapa": "cola",
      "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "legal",
+     "nota": "Regulatorio en_riesgo. Confirmar pilas vs recargable (si USB, mismo caso SEC); sin promesas de 'indoloro'. (filtro de marcas pendiente)"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Confirmar pilas vs recargable (si USB, mismo caso SEC); sin promesas de 'indoloro'.",
+     "fecha": "2026-12-08"
+    }
+   }
   }
  ]
 }

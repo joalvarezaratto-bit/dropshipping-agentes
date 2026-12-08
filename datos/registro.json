@@ -1,6 +1,45 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-08T23:03:00Z",
+   "fin": "2026-12-08T23:10:00Z",
+   "acciones": [
+    "Legal regulatorio a P-224..P-227: 2 pasan, 2 en riesgo (SEC)",
+    "Sin turno del Juez útil: HOLD sin costo real"
+   ],
+   "agentes": [
+    "filtro-regulatorio"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-224",
+      "P-225",
+      "P-226",
+      "P-227"
+     ],
+     "resultado": "ok",
+     "nota": "P-224/225 pasa; P-226/227 en_riesgo por SEC"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costos reales para P-222 ni espera_costo"
+   ],
+   "busquedas_aprox": 8,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 10,
+    "descartado": 141,
+    "pausado_ml": 16,
+    "espera_costo": 26,
+    "proveedores": 1,
+    "prueba_PA-01": 1,
+    "filtrado": 4
+   },
+   "resumen": "Turno recortado: Dropi sigue sin sesión. 4 ideas nuevas pasaron Legal (2 con riesgo SEC) y esperan análisis; sin costos reales no hay avance a finanzas."
+  },
+  {
    "inicio": "2026-12-08T15:03:00Z",
    "fin": "2026-12-08T15:30:00Z",
    "acciones": [
