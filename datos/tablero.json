@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:20:00Z",
+ "actualizado": "2026-12-08T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -17339,7 +17339,7 @@
    "fuente": "temporada_chile",
    "evidencia": "Estimado: viral afuera, sin verificar en Chile. [ML 2026-12-02: mediana $10990]",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-11-30",
    "historial": [
     {
@@ -17361,6 +17361,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "imán: riesgo de seguridad infantil, exige prueba EN71; ML $10.990 bajo estimado $15.990. Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "espia-de-anuncios",
+     "nota": "Descartado: sin tienda chilena con pago al recibir (Biblioteca de Meta no abrió, estimado), riesgo imán/EN71, precio sobre ML"
     }
    ],
    "legal": {
@@ -18070,7 +18075,7 @@
    "fuente": "marketplaces_globales",
    "evidencia": "Estimado: 6+ publicaciones en mercadolibre.cl (2026-12-01), sin precio leído; muchos vendedores | 2026-12-02 filtro precio ML: estimado $24.990 vs ML con ventas $11.990 (https://listado.mercadolibre.cl/tabla-push-up-plegable); queda solo en anuncios.",
    "url": "https://www.mercadolibre.cl/shorts/clips/ulgoWU/tabla-plegable-flexiones-push-up-board-multifuncional",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-01",
    "legal": {
     "regulatorio": {
@@ -18142,6 +18147,11 @@
      "fecha": "2026-12-02",
      "etapa": "analistas",
      "nota": "ML vende a $11.990, estimado $24.990 no se sostiene; reseñas estimadas. Pendiente: Redactor de fichas (turno recortado)."
+    },
+    {
+     "fecha": "2026-12-08",
+     "etapa": "espia-de-anuncios",
+     "nota": "Descartado: saturado en Ripley, Falabella, Easy y ML ($11.990 vs estimado $24.990); sin tienda de pago al recibir"
     }
    ]
   },
@@ -19965,6 +19975,94 @@
      "fecha": "2026-12-07",
      "etapa": "espera_costo",
      "nota": "Sin costo real: Dropi con sesión cerrada. Necesita costo del set <= ~$6.000 a $29.990"
+    }
+   ]
+  },
+  {
+   "id": "P-224",
+   "nombre": "Cinta de reparación impermeable autofusionable (pack 3 rollos)",
+   "descripcion": "Cinta de silicona que se pega a sí misma y sella fugas en cañerías y mangueras.",
+   "problema": "Fugas que obligan a llamar a un gasfíter",
+   "nicho": "hogar / reparaciones",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "anuncios_meta_tiktok",
+   "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "etapa": "cola",
+     "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    }
+   ]
+  },
+  {
+   "id": "P-225",
+   "nombre": "Plumero de microfibra retráctil lavable con cabezal flexible (pack 2 + extensión)",
+   "descripcion": "Plumero extensible para techos, ventiladores y bajo los muebles.",
+   "problema": "Polvo en lugares altos",
+   "nicho": "limpieza del hogar",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "anuncios_meta_tiktok",
+   "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "etapa": "cola",
+     "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    }
+   ]
+  },
+  {
+   "id": "P-226",
+   "nombre": "Collar LED recargable USB para perros (3 modos, ajustable)",
+   "descripcion": "Collar luminoso de silicona, recargable por USB.",
+   "problema": "Paseos de noche con poca visibilidad",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "anuncios_meta_tiktok",
+   "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "etapa": "cola",
+     "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
+    }
+   ]
+  },
+  {
+   "id": "P-227",
+   "nombre": "Cortaúñas para mascotas con luz LED y protector de seguridad",
+   "descripcion": "Cortaúñas con luz que muestra la zona segura de la uña.",
+   "problema": "Miedo a cortar de más la uña",
+   "nicho": "mascotas",
+   "publico": "",
+   "precio_estimado_clp": 19990,
+   "carril": "anuncios",
+   "fuente": "anuncios_meta_tiktok",
+   "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
+   "url": "",
+   "estado": "cola",
+   "creado": "2026-12-08",
+   "historial": [
+    {
+     "fecha": "2026-12-08",
+     "etapa": "cola",
+     "nota": "Cazador (anuncios_meta_tiktok), todo estimado; pasa a Legal próximo turno"
     }
    ]
   }

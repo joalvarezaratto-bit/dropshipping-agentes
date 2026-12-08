@@ -1,6 +1,53 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-08T15:03:00Z",
+   "fin": "2026-12-08T15:30:00Z",
+   "acciones": [
+    "Cazador (anuncios_meta_tiktok): 12 ideas, 4 nuevas entran a cola (todas estimadas)",
+    "Espía de anuncios: P-184 y P-190 descartados",
+    "Alerta PA-01: Dropi sesión cerrada; Shopytic compite con ~204 anuncios 'rosa eterna'",
+    "Sin tendencias prometedoras hoy"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "espia-de-anuncios"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "12 candidatos, todos estimados sin link; 4 elegidos"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-184",
+      "P-190"
+     ],
+     "resultado": "ok",
+     "nota": "Biblioteca de Meta no abrió; ambos descartados"
+    }
+   ],
+   "fallas": [
+    "Dropi con sesión cerrada: sin costos reales para P-222 ni espera_costo",
+    "Biblioteca de Meta no accesible desde la nube"
+   ],
+   "busquedas_aprox": 20,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 10,
+    "descartado": 141,
+    "pausado_ml": 16,
+    "espera_costo": 26,
+    "proveedores": 1,
+    "prueba_PA-01": 1,
+    "cola": 4
+   },
+   "resumen": "Turno recortado: Dropi sigue sin sesión. Entraron 4 ideas estimadas a cola y cayeron 2 productos sin prueba de demanda."
+  },
+  {
    "inicio": "2026-12-07T23:03:00Z",
    "fin": "2026-12-07T23:20:00Z",
    "acciones": [
