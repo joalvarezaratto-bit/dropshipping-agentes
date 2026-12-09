@@ -123,6 +123,77 @@
         "Nadie anuncia en Chile el set collar+caja bajo $29.990; Atrevitty sigue activo a $39.990 y publicó anuncios nuevos el 7-dic."
       ],
       "resumen": "Sin cambios en competencia: Atrevitty sigue con el set a $39.990 (anuncios nuevos el 7-dic), Caleni a $44.990 y nadie anuncia 'te amo en 100 idiomas' en Chile. Dropi sigue con sesión cerrada; la cuenta con el costo del 4-dic se mantiene en 30,3% con CPA $6.000."
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "11:00",
+      "meta": [
+        {
+          "tienda": "Detalle Eterno (NUEVO)",
+          "url": "https://detalleeterno.cl/",
+          "precio_clp": 29990,
+          "desde": "2026-12-08",
+          "anuncios": 1,
+          "nota": "Mismo producto y mismo modelo que PA-01: 'Collar Corazón Te Amo en 100 Idiomas' (SKU DE-CTA100). Pack regalo collar + rosa eterna LED $29.990; solo collar $24.990. Envío gratis, pago contra entrega en efectivo, despacho desde Santiago, atención por WhatsApp. 1 anuncio con varias versiones, 10 h de actividad (ID biblioteca 3066100977089095). Web dice 5,0 con 4 opiniones (no verificado).",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=te%20amo%20en%20100%20idiomas&search_type=keyword_unordered&media_type=all · 2026-12-09"
+        },
+        {
+          "tienda": "Atrevitty",
+          "url": "https://atrevity.com/products/collar-corazon-a-mi-hija-caja-rosa-eterna",
+          "precio_clp": 39990,
+          "desde": "2025-11-15",
+          "anuncios": 56,
+          "nota": "Sigue activo: ~56 resultados (54 cargados), 8 anuncios nuevos hoy 9-dic. Precios vistos en anuncios $24.990/$29.990/$34.990/$39.990/$49.990 (los bajos son anillos u otros productos; el set sigue en $39.990/$49.990 en 'collar rosa eterna').",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=atrevitty&search_type=keyword_unordered&media_type=all · 2026-12-09"
+        },
+        {
+          "tienda": "Caleni (calenishop.com)",
+          "url": "https://calenishop.com/es-cl/products/caja-regalo-eternal-rose-collar-con-doble-corazon-grabado",
+          "precio_clp": 44990,
+          "desde": "2026-10-05",
+          "anuncios": 9,
+          "nota": "9 anuncios cargados, todos del 16-nov; precio de la lectura del 7-dic (no visible hoy en el anuncio).",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-09"
+        },
+        {
+          "tienda": "Shopytic (red de páginas 'creadoras')",
+          "url": "https://www.shopytic.org/products/collar-rosa-eterna",
+          "precio_clp": 29990,
+          "desde": "2026-10-23",
+          "anuncios": null,
+          "nota": "Producto distinto (collar con dije de rosa, sin caja LED). Siguen activos Julieta tendencias top (14 cargados), Cristina recomienda (8, último 5-dic), Carolina Ramos (4, último 5-dic), Sofía (5), Marina, Genesis, Josefina, Jose Marambio. Precio de lectura del 7-dic.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-09"
+        }
+      ],
+      "meta_busquedas": {
+        "te amo en 100 idiomas": "~1 resultado: Detalle Eterno (nuevo, desde 8-dic)",
+        "collar 100 idiomas": "~1 resultado: el mismo anuncio de Detalle Eterno",
+        "collar rosa eterna": "~330 resultados (83 cargados); Atrevitty con anuncio nuevo el 9-dic; Detalle Eterno también aparece"
+      },
+      "dropi": "sesion_cerrada",
+      "mayoristas": [
+        {
+          "sitio": "Sin mayorista chileno con precios públicos por 1/10/50",
+          "url": null,
+          "precio_1": null,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Búsqueda web 'collar te amo 100 idiomas por mayor Chile precio mayorista' (2026-12-09): solo minoristas. Falabella (marketplace) vende el collar solo desde $9.990 (https://www.falabella.com/falabella-cl/product/125073482/Collar-Colgante-Te-Amo-en-100-Idiomas-Plateado/125073483); Chilat (importador, https://www.chilat.com/h5/al-por-mayor/100-productos-mas-vendidos-en-amazon) lista collares similares en USD sin MOQ claro. Nada del set con caja LED."
+        }
+      ],
+      "cuenta": {
+        "costo_set": 6300,
+        "margen_pct": 30.3,
+        "ganancia_clp": 12111,
+        "nota": "Costo Dropi del 2026-12-04 (99438 $3.500 + 50072 $2.800), no se pudo releer. formula_anuncios.py 39990 6300 --cpa 6000, con factura. Si hubiera que igualar a Detalle Eterno a $29.990: margen 13,4%, ganancia $4.008 → NO pasa (necesita ≥20%)."
+      },
+      "alertas": [
+        "NUEVO COMPETIDOR con el mismo set: Detalle Eterno (detalleeterno.cl) anuncia desde el 8-dic el pack collar 'Te amo en 100 idiomas' + rosa eterna LED a $29.990 con envío gratis y pago contra entrega, y el collar solo a $24.990. Es justo el umbral de alerta ($29.990) y $10.000 bajo nuestro precio plan ($39.990). A $29.990 nuestra cuenta no pasa (13,4%).",
+        "Dropi sigue pidiendo iniciar sesión (3.er día): no se pudo revisar precio ni stock de 99438 / 50072 ni respaldos. La muestra de la semana 1 vence el 14-dic.",
+        "Falabella (marketplace) vende el collar solo desde $9.990: el collar sin caja no se puede vender caro; el valor está en el pack regalo."
+      ],
+      "resumen": "Apareció Detalle Eterno con el mismo set (collar 100 idiomas + rosa LED) a $29.990 contra entrega, anunciando desde el 8-dic; Atrevitty sigue activo a $39.990 con 8 anuncios nuevos hoy. Dropi sigue con sesión cerrada (3.er día) y no hay mayorista chileno con precios públicos."
     }
   ]
 }
