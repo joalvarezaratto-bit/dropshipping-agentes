@@ -193,6 +193,18 @@
     {
       "busqueda": "accesorios para el pelo",
       "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "me lo compre por tiktok",
+      "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "productos virales tiktok",
+      "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "regalo de navidad para mujer",
+      "fecha": "2026-12-09"
     }
   ],
   "productos": [
@@ -1075,6 +1087,35 @@
       },
       "prometedor": false,
       "por_que": "Sin anuncios chilenos de 30 días o más (el único, El Bazar de las Flores, desde 2-dic y producto distinto). Genérico barato (Temu/Shein) y difícil de cobrar 5x; Dropi sin sesión."
+    },
+    {
+      "fecha": "2026-12-09",
+      "nombre": "Soporte de celular de escritorio con forma de robot/astronauta (rosado, sin electrónica)",
+      "busqueda": "productos virales tiktok",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 56900,
+        "links": [
+          "https://www.tiktok.com/@snappypick/video/7693267378322427167"
+        ],
+        "resumen": "Video de snappypick (10-9) con 56,9 mil me gusta: soporte rosado tipo robot que sostiene el celular en el escritorio. TikTok lo marca como 'Generado por IA'."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=soporte%20celular%20robot&search_type=keyword_unordered&media_type=all (~1 resultado, no es el producto) y q=soporte%20celular%20astronauta (0 resultados) · 2026-12-09 19:30"
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella (marketplace) $6.990 soporte astronauta: https://www.falabella.com/falabella-cl/product/133757421/Soporte-De-Agarre-Universal-Para-Telefono-Movil-astronauta-BLANCO/133757423 (2026-12-09)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false,
+        "nota": "Sin costo Dropi (sesión cerrada) ni precio de tienda chilena con anuncios: no se calculó."
+      },
+      "prometedor": false,
+      "por_que": "Sin anuncios chilenos (0 de 30+ días), Falabella lo vende a $6.990 y el video está marcado como generado por IA."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -1086,7 +1127,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-09 mañana (Mac 11:00): 3 búsquedas nuevas, 2 productos, 0 prometedores. Dropi con sesión cerrada (3.er día).",
+  "nota_ultima_corrida": "2026-12-09 tarde (Mac 19:00): rotación agotada (todas las búsquedas usadas en los últimos 10 días); se repitieron las 2 más antiguas ('me lo compre por tiktok', 'productos virales tiktok', del 05-12) + una nueva ('regalo de navidad para mujer'). 1 producto, 0 prometedores. Dropi con sesión cerrada (3.er día).",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -1250,6 +1291,11 @@
     "Tarjeta desplegable de flores (95,9K) — ya está en productos.",
     "Cajita de regalo para mi hermana (207,3K) — manualidad DIY, no producto.",
     "Peluche de cerdito/ideas de color (16,5K) — tejido a mano.",
-    "Video de 1,1M me gusta ('kit para peinados', @estrellaherrera07) — ya no está disponible en TikTok."
+    "Video de 1,1M me gusta ('kit para peinados', @estrellaherrera07) — ya no está disponible en TikTok.",
+    "19:00 · Ducha/cabezal viral (302 mil, @ninadantas): ya visto",
+    "19:00 · Copa de vino térmica (149,8 mil, @snappypick): ya vista el 06-12",
+    "19:00 · Soporte celular auto con carga inalámbrica y luz RGB (30,7 mil, @norrisgung2302): electrónico/cargador (SEC) y 'soporte celular auto' ya buscado",
+    "19:00 · Escurridor 2 niveles (64,8 mil): voluminoso y visto; mini ventilador BRYZY (20,5 mil): eléctrico; almohadilla de hielo para mascotas (244,7 mil): vista; Labubu (240,6 mil): marca; excavadora RC (357,5 mil): vista; dispensador de bebidas (31,2 mil): vista/bebidas",
+    "19:00 · 'regalo de navidad para mujer': videos de listas (446 mil @sara.xts cepillo rosa + tazas navideñas; 44,2 mil, 32,1 mil, 19,2 mil) sin un producto concreto identificable en la portada; temporada pura (Navidad)"
   ]
 }
