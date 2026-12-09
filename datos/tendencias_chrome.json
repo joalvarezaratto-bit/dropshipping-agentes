@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -181,6 +181,18 @@
     {
       "busqueda": "accesorios celular utiles",
       "fecha": "2026-12-08"
+    },
+    {
+      "busqueda": "regalo amigo secreto",
+      "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "regalo para mi hermana",
+      "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "accesorios para el pelo",
+      "fecha": "2026-12-09"
     }
   ],
   "productos": [
@@ -996,6 +1008,73 @@
       },
       "prometedor": false,
       "por_que": "Sin anuncios chilenos de 30+ días; Falabella lo vende a $7.990, demasiado barato para anuncios con CPA $6.000. Dropi con sesión cerrada."
+    },
+    {
+      "fecha": "2026-12-09",
+      "nombre": "Peluche vaquita que corre (se sacude y sale corriendo, a pilas)",
+      "busqueda": "regalo para mi hermana",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 261400,
+        "links": [
+          "https://www.tiktok.com/@kiki.koko132/video/7647117877404896534"
+        ],
+        "resumen": "Peluche de vaca que al sacudirlo se pone a correr; video de la cuenta 'Kiki & Koko' (parece tienda/marca propia), 261,4K me gusta, 16,7K guardados."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=vaca%20que%20corre&search_type=keyword_unordered&media_type=all (~31 resultados: novelas, ganadería, sin tiendas de peluches) y https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=peluche%20vaca&search_type=keyword_unordered&media_type=all (~3 resultados, ninguno de tienda chilena) · 2026-12-09"
+      },
+      "dropi": null,
+      "tiendas_grandes": "No revisado (descartado antes por falta de anuncios chilenos)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false
+      },
+      "prometedor": false,
+      "por_que": "Ninguna tienda chilena lo anuncia en Meta (ni 30 días ni menos); Dropi con sesión cerrada, sin costo. Además es juguete a pilas y la cuenta viral parece marca propia."
+    },
+    {
+      "fecha": "2026-12-09",
+      "nombre": "Kit / set de accesorios para el pelo (pinzas, trabas, ligas en caja)",
+      "busqueda": "accesorios para el pelo",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 8,
+        "max_me_gusta": 783700,
+        "links": [
+          "https://www.tiktok.com/@itz_aya_j/video/7559559727231896839",
+          "https://www.tiktok.com/@ita_cros/video/7630600116365184264",
+          "https://www.tiktok.com/@monica.solarte07/video/7681338693776428296",
+          "https://www.tiktok.com/@carmenn.cs/video/7624146661803052291"
+        ],
+        "resumen": "Muchos videos de colecciones y kits de pinzas/trabas (464,8K y 783,7K me gusta; uno de 1,1M ya no está disponible). Producto genérico y barato, varios dicen que es de Temu."
+      },
+      "meta": {
+        "tiendas": [
+          {
+            "tienda": "El Bazar de las Flores (elbazardelasflores.cl)",
+            "url": "https://elbazardelasflores.cl",
+            "precio_clp": null,
+            "desde": "2026-12-02",
+            "nota": "Tienda chilena de trabas/pinzas de flores con tiendas físicas; 3 anuncios del 2-dic, sin precio en el texto. No es un kit."
+          }
+        ],
+        "anuncios": 3,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=kit%20accesorios%20cabello&search_type=keyword_unordered&media_type=all (~8 resultados, ninguna tienda de kits de pinzas) y https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=pinzas%20para%20el%20pelo&search_type=keyword_unordered&media_type=all (~30 resultados) · 2026-12-09"
+      },
+      "dropi": null,
+      "tiendas_grandes": "No revisado (descartado antes: sin anuncios chilenos de 30+ días)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false
+      },
+      "prometedor": false,
+      "por_que": "Sin anuncios chilenos de 30 días o más (el único, El Bazar de las Flores, desde 2-dic y producto distinto). Genérico barato (Temu/Shein) y difícil de cobrar 5x; Dropi sin sesión."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -1007,7 +1086,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-08 tarde (Mac 19:00): 3 búsquedas, 1 producto nuevo (cable con soporte flexible), 0 prometedores. Dropi con sesión cerrada (pide iniciar sesión).",
+  "nota_ultima_corrida": "2026-12-09 mañana (Mac 11:00): 3 búsquedas nuevas, 2 productos, 0 prometedores. Dropi con sesión cerrada (3.er día).",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -1164,5 +1243,13 @@
     "(tarde) 'cosas para camping': el video top (164,6K, @jackey1597 7574648148002475294) es el bolso organizador de camping ya registrado; mesita de camping 13,4K es de Decathlon (tienda grande); el resto bajo 10.000 me gusta. La primera carga dio error de servidor de TikTok; el reintento funcionó.",
     "(tarde) 'limpieza hogar trucos': videos de 13K-508K son trucos caseros (vinagre, bicarbonato, trapeado), sin un producto concreto que vender.",
     "(tarde) 'accesorios celular utiles': nano soporte (9K, bajo el umbral), correas de celular y fundas con batería (bajo 3K); solo el cable con soporte pasa los 10.000 me gusta."
+  ],
+  "descartados_tiktok_2026-12-09": [
+    "Las 14 búsquedas de la lista se usaron en los últimos 10 días: se usaron 3 nuevas (regalo amigo secreto, regalo para mi hermana, accesorios para el pelo).",
+    "regalo amigo secreto: videos de humor/juegos ('regalo robado', 101,3K, 125K, 68,2K) sin producto concreto; la primera carga dio error y al reintentar cargó.",
+    "Tarjeta desplegable de flores (95,9K) — ya está en productos.",
+    "Cajita de regalo para mi hermana (207,3K) — manualidad DIY, no producto.",
+    "Peluche de cerdito/ideas de color (16,5K) — tejido a mano.",
+    "Video de 1,1M me gusta ('kit para peinados', @estrellaherrera07) — ya no está disponible en TikTok."
   ]
 }
