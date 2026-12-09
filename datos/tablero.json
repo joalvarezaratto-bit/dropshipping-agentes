@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T15:30:00Z",
+ "actualizado": "2026-12-09T23:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -20170,7 +20170,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20182,6 +20182,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "descartado: Easy vende alfombra olfativa a $7.990 y Falabella desde $8.990 (listado 2026-12-09, ficha sin abrir); nuestro $19.990 no se sostiene"
     }
    ],
    "legal": {
@@ -20194,6 +20199,10 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Easy vende alfombra olfativa a $7.990 y Falabella desde $8.990 (listado 2026-12-09, ficha sin abrir); nuestro $19.990 no se sostiene (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
    }
   },
   {
@@ -20208,7 +20217,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20220,6 +20229,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "espera_costo: Buen wow, sin retail directo; reserva PA-02 pero parecido a P-222. Sin costo Dropi real"
     }
    ],
    "legal": {
@@ -20232,7 +20246,12 @@
      "veredicto": "en_riesgo",
      "fecha": "2026-12-09"
     }
-   }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Buen wow, sin retail directo; reserva PA-02 pero parecido a P-222. Sin costo Dropi real (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
+   },
+   "techo_costo_clp": 4998
   },
   {
    "id": "P-230",
@@ -20246,7 +20265,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20258,6 +20277,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "espera_costo: Kit similar $12.990 en Falabella; pedir ficha de arcilla EN71. Sin costo Dropi real"
     }
    ],
    "legal": {
@@ -20270,7 +20294,12 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
-   }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Kit similar $12.990 en Falabella; pedir ficha de arcilla EN71. Sin costo Dropi real (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
+   },
+   "techo_costo_clp": 3998
   },
   {
    "id": "P-231",
@@ -20284,7 +20313,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20296,6 +20325,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: pasa"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "espera_costo: Sin retail igual; regalo emocional (compite con PA-01). Sin costo Dropi real"
     }
    ],
    "legal": {
@@ -20308,7 +20342,12 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
-   }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Sin retail igual; regalo emocional (compite con PA-01). Sin costo Dropi real (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
+   },
+   "techo_costo_clp": 3998
   },
   {
    "id": "P-232",
@@ -20322,7 +20361,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20334,6 +20373,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: pasa"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "descartado: Falabella atril plegable de madera $6.990-$10.990 (listado 2026-12-09, ficha sin abrir): más barato que nuestro $19.990"
     }
    ],
    "legal": {
@@ -20346,6 +20390,10 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Falabella atril plegable de madera $6.990-$10.990 (listado 2026-12-09, ficha sin abrir): más barato que nuestro $19.990 (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
    }
   },
   {
@@ -20360,7 +20408,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20372,6 +20420,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: pasa"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "descartado: Easy cepillos de limpieza $3.990-$10.298 (listado 2026-12-09, ficha sin abrir): más barato que nuestro $19.990"
     }
    ],
    "legal": {
@@ -20384,6 +20437,10 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Easy cepillos de limpieza $3.990-$10.298 (listado 2026-12-09, ficha sin abrir): más barato que nuestro $19.990 (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
    }
   },
   {
@@ -20394,11 +20451,11 @@
    "nicho": "organización",
    "publico": "",
    "precio_estimado_clp": 19990,
-   "carril": "anuncios",
+   "carril": "mercadolibre",
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "pausado_ml",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20410,6 +20467,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "pausado_ml: Espía: sin wow en video ni prueba de anuncios, solo sirve en ML (en pausa)"
     }
    ],
    "legal": {
@@ -20422,6 +20484,10 @@
      "veredicto": "pasa",
      "fecha": "2026-12-09"
     }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Espía: sin wow en video ni prueba de anuncios, solo sirve en ML (en pausa) (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
    }
   },
   {
@@ -20436,7 +20502,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "espera_costo",
    "creado": "2026-12-09",
    "historial": [
     {
@@ -20448,6 +20514,11 @@
      "fecha": "2026-12-09",
      "etapa": "filtrado",
      "nota": "Legal: en_riesgo"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "analistas",
+     "nota": "espera_costo: Rango retail $9.990-$34.990; sin costo Dropi real"
     }
    ],
    "legal": {
@@ -20460,7 +20531,12 @@
      "veredicto": "en_riesgo",
      "fecha": "2026-12-09"
     }
-   }
+   },
+   "analisis": {
+    "espia_2026-12-09": "Rango retail $9.990-$34.990; sin costo Dropi real (anuncios Meta no accesibles: estimado)",
+    "demanda_estimada": "sin datos de Trends, estimado"
+   },
+   "techo_costo_clp": 3998
   }
  ]
 }

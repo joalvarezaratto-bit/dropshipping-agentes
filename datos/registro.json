@@ -1,6 +1,66 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-09T23:03:00Z",
+   "fin": "2026-12-09T23:30:00Z",
+   "acciones": [
+    "Analizados 8 productos filtrados (P-228 a P-235)",
+    "Descartados P-228, P-232, P-233 por precio de retail menor; P-234 a pausado_ml; P-229, P-230, P-231, P-235 a espera_costo",
+    "Sin Juez: no hay productos en juez ni HOLD con datos nuevos"
+   ],
+   "agentes": [
+    "espia-de-anuncios",
+    "validador-de-demanda"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-228",
+      "P-229",
+      "P-230",
+      "P-231",
+      "P-232",
+      "P-233",
+      "P-234",
+      "P-235"
+     ],
+     "resultado": "ok",
+     "nota": "Retail comparado; Meta no accesible, anuncios estimados"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-228",
+      "P-229",
+      "P-230",
+      "P-231",
+      "P-232",
+      "P-233",
+      "P-234",
+      "P-235"
+     ],
+     "resultado": "ok",
+     "nota": "Sin datos de Trends, todo estimado"
+    }
+   ],
+   "fallas": [
+    "Dropi sin sesión (4.º día)",
+    "Biblioteca de Meta no accesible desde la nube"
+   ],
+   "busquedas_aprox": 20,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 10,
+    "descartado": 148,
+    "pausado_ml": 17,
+    "espera_costo": 30,
+    "proveedores": 1,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno recortado: sin Dropi no hay costos reales. De 8 ideas nuevas cayeron 3 por retail más barato, 1 quedó en pausa y 4 esperan costo. PA-01 sigue con competencia (Detalle Eterno a $29.990)."
+  },
+  {
    "inicio": "2026-12-09T15:03:00Z",
    "fin": "2026-12-09T15:30:00Z",
    "acciones": [
