@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:10:00Z",
+ "actualizado": "2026-12-09T15:30:00Z",
  "nota": "Estados: cola → filtrado → analizado → proveedores → finanzas → juez → TEST / HOLD / KILL / descartado",
  "productos": [
   {
@@ -19990,7 +19990,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-08",
    "historial": [
     {
@@ -20002,6 +20002,11 @@
      "fecha": "2026-12-08",
      "etapa": "legal",
      "nota": "Regulatorio pasa. Rotulado en español; no prometer agua potable ni alta presión sin certificado. (filtro de marcas pendiente)"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "descartado",
+     "nota": "Más barato en retail chileno (Falabella pack 3 a $8.590, Sodimac $17.990) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
     }
    ],
    "legal": {
@@ -20010,7 +20015,13 @@
      "condicion": "Rotulado en español; no prometer agua potable ni alta presión sin certificado.",
      "fecha": "2026-12-08"
     }
-   }
+   },
+   "analisis": {
+    "demanda": "estimado (sin Trends)",
+    "anuncios": "estimado (Biblioteca Meta no accesible); retail real 2026-12-09: Falabella pack 3 a $8.590, Sodimac $17.990",
+    "resenas": "ver agente analista-de-resenas 2026-12-09, mayormente estimado"
+   },
+   "motivo_descarte": "Más barato en retail chileno (Falabella pack 3 a $8.590, Sodimac $17.990) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
   },
   {
    "id": "P-225",
@@ -20024,7 +20035,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-08",
    "historial": [
     {
@@ -20036,6 +20047,11 @@
      "fecha": "2026-12-08",
      "etapa": "legal",
      "nota": "Regulatorio pasa. Etiquetar composición; sin promesas antialérgicas. (filtro de marcas pendiente)"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "descartado",
+     "nota": "Más barato en retail chileno (Easy/Sodimac $8.990-10.990, Leifheit) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
     }
    ],
    "legal": {
@@ -20044,7 +20060,13 @@
      "condicion": "Etiquetar composición; sin promesas antialérgicas.",
      "fecha": "2026-12-08"
     }
-   }
+   },
+   "analisis": {
+    "demanda": "estimado (sin Trends)",
+    "anuncios": "estimado (Biblioteca Meta no accesible); retail real 2026-12-09: Easy/Sodimac $8.990-10.990, Leifheit",
+    "resenas": "ver agente analista-de-resenas 2026-12-09, mayormente estimado"
+   },
+   "motivo_descarte": "Más barato en retail chileno (Easy/Sodimac $8.990-10.990, Leifheit) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
   },
   {
    "id": "P-226",
@@ -20058,7 +20080,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-08",
    "historial": [
     {
@@ -20070,6 +20092,11 @@
      "fecha": "2026-12-08",
      "etapa": "legal",
      "nota": "Regulatorio en_riesgo. SEC: pedir certificado del collar y cable; sin certificado no se compra stock. (filtro de marcas pendiente)"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "descartado",
+     "nota": "Más barato en retail chileno (Lider $6.990, Falabella $18.990, Easy, Ripley) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
     }
    ],
    "legal": {
@@ -20078,7 +20105,13 @@
      "condicion": "SEC: pedir certificado del collar y cable; sin certificado no se compra stock.",
      "fecha": "2026-12-08"
     }
-   }
+   },
+   "analisis": {
+    "demanda": "estimado (sin Trends)",
+    "anuncios": "estimado (Biblioteca Meta no accesible); retail real 2026-12-09: Lider $6.990, Falabella $18.990, Easy, Ripley",
+    "resenas": "ver agente analista-de-resenas 2026-12-09, mayormente estimado"
+   },
+   "motivo_descarte": "Más barato en retail chileno (Lider $6.990, Falabella $18.990, Easy, Ripley) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
   },
   {
    "id": "P-227",
@@ -20092,7 +20125,7 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-08)",
    "url": "",
-   "estado": "filtrado",
+   "estado": "descartado",
    "creado": "2026-12-08",
    "historial": [
     {
@@ -20104,6 +20137,11 @@
      "fecha": "2026-12-08",
      "etapa": "legal",
      "nota": "Regulatorio en_riesgo. Confirmar pilas vs recargable (si USB, mismo caso SEC); sin promesas de 'indoloro'. (filtro de marcas pendiente)"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "descartado",
+     "nota": "Más barato en retail chileno (Sodimac $8.990-14.990, Paris, Ripley, Easy) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
     }
    ],
    "legal": {
@@ -20112,7 +20150,13 @@
      "condicion": "Confirmar pilas vs recargable (si USB, mismo caso SEC); sin promesas de 'indoloro'.",
      "fecha": "2026-12-08"
     }
-   }
+   },
+   "analisis": {
+    "demanda": "estimado (sin Trends)",
+    "anuncios": "estimado (Biblioteca Meta no accesible); retail real 2026-12-09: Sodimac $8.990-14.990, Paris, Ripley, Easy",
+    "resenas": "ver agente analista-de-resenas 2026-12-09, mayormente estimado"
+   },
+   "motivo_descarte": "Más barato en retail chileno (Sodimac $8.990-14.990, Paris, Ripley, Easy) que nuestro $19.990 y sin prueba de demanda de 30+ días en Meta"
   },
   {
    "id": "P-228",
@@ -20126,15 +20170,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotular textil en español; sin promesas de salud/conducta",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-229",
@@ -20148,15 +20208,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Confirmar si lleva pila/batería; revisar patente US 12402698",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-230",
@@ -20170,15 +20246,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Pedir ficha de composición de la arcilla (EN71/ASTM D-4236); sin documento = no_pasa",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-231",
@@ -20192,15 +20284,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Texto propio, no copiar \"What I Love About You\"",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-232",
@@ -20214,15 +20322,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Madera terminada",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-233",
@@ -20236,15 +20360,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: pasa"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "pasa",
+     "condicion": "Solo manual",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-234",
@@ -20258,15 +20398,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Rotular textil",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "pasa",
+     "fecha": "2026-12-09"
+    }
+   }
   },
   {
    "id": "P-235",
@@ -20280,15 +20436,31 @@
    "fuente": "anuncios_meta_tiktok",
    "evidencia": "ESTIMADO: sin link ni precio chileno ni costo Dropi (Cazador 2026-12-09; no pudo ver la Biblioteca de Meta)",
    "url": "",
-   "estado": "cola",
+   "estado": "filtrado",
    "creado": "2026-12-09",
    "historial": [
     {
      "fecha": "2026-12-09",
      "etapa": "cola",
      "nota": "Cazador anuncios_meta_tiktok"
+    },
+    {
+     "fecha": "2026-12-09",
+     "etapa": "filtrado",
+     "nota": "Legal: en_riesgo"
     }
-   ]
+   ],
+   "legal": {
+    "regulatorio": {
+     "veredicto": "en_riesgo",
+     "condicion": "Certificado grado alimenticio; comparar con patente US10434674",
+     "fecha": "2026-12-09"
+    },
+    "marcas": {
+     "veredicto": "en_riesgo",
+     "fecha": "2026-12-09"
+    }
+   }
   }
  ]
 }

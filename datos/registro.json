@@ -1,6 +1,108 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-09T15:03:00Z",
+   "fin": "2026-12-09T15:30:00Z",
+   "acciones": [
+    "Cazador anuncios_meta_tiktok: 8 ideas estimadas (P-228..P-235)",
+    "Legal y marcas: 8 pasan a filtrado (ninguna no_pasa)",
+    "Analistas sobre P-224..P-227: los 4 descartados por precio de retail chileno",
+    "Alerta PA-01: Detalle Eterno $29.990 mismo set"
+   ],
+   "agentes": [
+    "cazador-de-productos",
+    "filtro-regulatorio",
+    "filtro-de-marcas",
+    "espia-de-anuncios",
+    "validador-de-demanda",
+    "analista-de-resenas"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [
+      "P-228",
+      "P-229",
+      "P-230",
+      "P-231",
+      "P-232",
+      "P-233",
+      "P-234",
+      "P-235"
+     ],
+     "resultado": "ok",
+     "nota": "8 ideas, todas estimadas (sin Biblioteca Meta); 8 datos sin respaldo → estimado"
+    },
+    {
+     "agente": "filtro-regulatorio",
+     "productos": [
+      "P-228",
+      "P-235"
+     ],
+     "resultado": "ok",
+     "nota": "4 pasan, 4 en riesgo, sin búsquedas"
+    },
+    {
+     "agente": "filtro-de-marcas",
+     "productos": [
+      "P-229",
+      "P-235"
+     ],
+     "resultado": "ok",
+     "nota": "2 en riesgo por patentes de EE.UU.; INAPI sin revisar"
+    },
+    {
+     "agente": "espia-de-anuncios",
+     "productos": [
+      "P-224",
+      "P-225",
+      "P-226",
+      "P-227"
+     ],
+     "resultado": "ok",
+     "nota": "Biblioteca de Meta inaccesible; retail real más barato en los 4"
+    },
+    {
+     "agente": "validador-de-demanda",
+     "productos": [
+      "P-224",
+      "P-225",
+      "P-226",
+      "P-227"
+     ],
+     "resultado": "ok",
+     "nota": "sin datos de Trends, estimado"
+    },
+    {
+     "agente": "analista-de-resenas",
+     "productos": [
+      "P-224",
+      "P-225",
+      "P-226",
+      "P-227"
+     ],
+     "resultado": "ok",
+     "nota": "mayormente estimado con productos análogos"
+    }
+   ],
+   "fallas": [
+    "Dropi sin sesión (costos reales no disponibles)",
+    "Biblioteca de anuncios de Meta no accesible desde la nube"
+   ],
+   "busquedas_aprox": 35,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 10,
+    "descartado": 145,
+    "pausado_ml": 16,
+    "espera_costo": 26,
+    "proveedores": 1,
+    "prueba_PA-01": 1,
+    "filtrado": 8
+   },
+   "resumen": "Dropi sigue sin sesión. Cayeron 4 ideas por precio de retail y entraron 8 nuevas que pasaron Legal. En PA-01 apareció Detalle Eterno con el mismo set a $29.990."
+  },
+  {
    "inicio": "2026-12-08T23:03:00Z",
    "fin": "2026-12-08T23:10:00Z",
    "acciones": [

@@ -1,16 +1,18 @@
 {
- "actualizado": "2026-12-08T15:30:00Z",
+ "actualizado": "2026-12-09T15:30:00Z",
  "informe": {
-  "titulo": "Dropi sin sesión desde el 7-dic: PA-01 sin costo ni stock actualizados",
-  "resumen": "El turno fue recortado: la sesión de Dropi en el Mac sigue cerrada, así que no hay costos reales nuevos. Entraron 4 ideas estimadas a la cola y cayeron 2 productos sin prueba de demanda. En PA-01, Shopytic vende un collar de rosa 2x1 a $29.990 con ~204 anuncios, competencia fuerte en el ángulo.",
+  "titulo": "PA-01: apareció Detalle Eterno con el mismo set a $29.990 contra entrega; Dropi sigue sin sesión",
+  "resumen": "Dropi sigue sin sesión, así que no hay costos reales nuevos. Cayeron 4 ideas (cinta, plumero, collar LED, cortaúñas) porque el retail chileno las vende más barato que nuestro $19.990. Entraron 8 ideas nuevas estimadas que pasaron Legal y esperan análisis. En PA-01 hay un competidor directo nuevo.",
   "destacados": [
-   "PA-01: nadie anuncia el set collar+caja bajo $29.990; cuenta con costo del 04-dic: ganancia $12.111 (30,3%)",
-   "Descartados P-184 (imán/EN71, sin demanda) y P-190 (saturado en Ripley/Falabella/Easy)",
-   "Cola: 4 ideas estimadas (cinta autofusionable, plumero retráctil, collar LED perro, cortaúñas con luz)"
+   "PA-01: Detalle Eterno (detalleeterno.cl) anuncia desde 8-dic el mismo collar \"Te amo en 100 idiomas\" + rosa eterna LED a $29.990 con envío gratis y pago contra entrega; nuestro plan era $39.990",
+   "Atrevitty sigue en $39.990 con ~56 anuncios; Shopytic 2x1 $29.990 con ~204",
+   "Descartados P-224 a P-227 (retail desde $6.990-$8.990)",
+   "Cola nueva P-228 a P-235 (alfombra de olfato, joyero colgante, huella de mascota, etc.), todo estimado"
   ],
   "riesgos": [
-   "Dropi pide iniciar sesión: no se puede releer precio ni stock de 99438/50072",
-   "Sin costo real no avanza ningún producto"
+   "Dropi pide iniciar sesión: no se puede releer costo ni stock de 99438/50072",
+   "Si PA-01 tiene que bajar a $29.990 para competir con Detalle Eterno, la cuenta (formula_anuncios.py, CPA $6.000, costo $6.300 del 04-dic) da ganancia $4.008 (13,4%): NO pasa el mínimo de 20% y $3.000. A $39.990 daba $12.111 (30,3%). Decidir antes de gastar los $60.000.",
+   "Biblioteca de Meta no es accesible desde la nube: toda demanda de ideas nuevas es estimada"
   ]
  },
  "decisiones_pendientes": [
