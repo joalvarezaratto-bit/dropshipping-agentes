@@ -1,13 +1,12 @@
 {
- "actualizado": "2026-12-09T23:30:00Z",
+ "actualizado": "2026-12-10T15:20:00Z",
  "informe": {
-  "titulo": "PA-01: Detalle Eterno a $29.990 y Dropi sin sesión; la muestra vence el 14-dic",
-  "resumen": "Dropi sigue sin sesión (4.º día), así que no hay costos reales. De 8 ideas nuevas, 3 cayeron porque el retail las vende más barato, 1 quedó en pausa y 4 esperan costo. PA-01 sigue sin cambios: a $29.990 (precio de Detalle Eterno) la cuenta no pasa.",
+  "titulo": "Turno 15 UTC: el catálogo de Dropi quedó agotado y no hay costos reales (Dropi sin sesión, 5.º día)",
+  "resumen": "No entró ningún producto nuevo: el Cazador revisó todo el catálogo de Dropi y lo prometedor ya estaba visto. La cola está vacía y 30 productos siguen esperando costo real porque Dropi sigue pidiendo iniciar sesión. PA-01 no cambia: a $29.990 (precio de Detalle Eterno) la cuenta no pasa; a $39.990 sí.",
   "destacados": [
-   "PA-01: Detalle Eterno (detalleeterno.cl) anuncia desde 8-dic el mismo collar \"Te amo en 100 idiomas\" + rosa eterna LED a $29.990 con envío gratis y pago contra entrega; nuestro plan era $39.990",
-   "Atrevitty sigue en $39.990 con ~56 anuncios; Shopytic 2x1 $29.990 con ~204",
-   "Descartados P-224 a P-227 (retail desde $6.990-$8.990)",
-   "Cola nueva P-228 a P-235 (alfombra de olfato, joyero colgante, huella de mascota, etc.), todo estimado"
+   "Cazador catalogo_dropi: 0 candidatos (5 prometedores ya vistos; el resto choca con reglas de tamaño o ratio)",
+   "PA-01: a $29.990 ganancia $4.008 (13,4%) no pasa; a $39.990 daba $12.111 (30,3%); Atrevitty sigue en $39.990 con ~58 anuncios",
+   "TikTok (Mac 11:00): 2 productos nuevos, 0 prometedores"
   ],
   "riesgos": [
    "Dropi pide iniciar sesión: no se puede releer costo ni stock de 99438/50072",

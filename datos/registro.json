@@ -1,6 +1,46 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-10T15:03:00Z",
+   "fin": "2026-12-10T15:20:00Z",
+   "acciones": [
+    "Cazador fuente catalogo_dropi: 0 candidatos (catálogo agotado)",
+    "Cola vacía: Legal, analistas y proveedores sin lote",
+    "Sin turno Juez (15 UTC)",
+    "Alertas PA-01 leídas: Dropi sin sesión"
+   ],
+   "agentes": [
+    "cazador-de-productos"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "0 candidatos: prometedores del catálogo ya vistos; sugiere rotar fuente o releer Dropi con palabras de regalo"
+    }
+   ],
+   "fallas": [
+    "Dropi sin sesión en el Mac (5.º día): no hay costos reales nuevos"
+   ],
+   "busquedas_aprox": 12,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 0,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 10,
+    "KILL": 28,
+    "descartado": 148,
+    "espera_costo": 30,
+    "pausado_ml": 17,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno tranquilo: el Cazador no encontró nada nuevo en el catálogo de Dropi y no había productos en cola. PA-01 sin cambios; Dropi sigue sin sesión."
+  },
+  {
    "inicio": "2026-12-09T23:03:00Z",
    "fin": "2026-12-09T23:30:00Z",
    "acciones": [
