@@ -1,18 +1,16 @@
 {
- "actualizado": "2026-12-10T15:20:00Z",
+ "actualizado": "2026-12-10T23:10:00Z",
  "informe": {
-  "titulo": "Turno 15 UTC: el catálogo de Dropi quedó agotado y no hay costos reales (Dropi sin sesión, 5.º día)",
-  "resumen": "No entró ningún producto nuevo: el Cazador revisó todo el catálogo de Dropi y lo prometedor ya estaba visto. La cola está vacía y 30 productos siguen esperando costo real porque Dropi sigue pidiendo iniciar sesión. PA-01 no cambia: a $29.990 (precio de Detalle Eterno) la cuenta no pasa; a $39.990 sí.",
+  "titulo": "Turno 23 UTC: sin avances; Dropi sigue sin sesión y la muestra de PA-01 vence el 14-dic",
+  "resumen": "No entró ni avanzó ningún producto: la cola está vacía, los 5 productos de TikTok de hoy no son prometedores y 30 productos esperan costo real porque Dropi sigue pidiendo iniciar sesión (5.º día). PA-01 sigue igual: a $39.990 pasa la cuenta (30,3%); a $29.990, como Detalle Eterno, no (13,4%). No se corrió el Juez porque no hay fichas nuevas en la etapa juez.",
   "destacados": [
-   "Cazador catalogo_dropi: 0 candidatos (5 prometedores ya vistos; el resto choca con reglas de tamaño o ratio)",
-   "PA-01: a $29.990 ganancia $4.008 (13,4%) no pasa; a $39.990 daba $12.111 (30,3%); Atrevitty sigue en $39.990 con ~58 anuncios",
-   "TikTok (Mac 11:00): 2 productos nuevos, 0 prometedores"
+   "Dropi sin sesión desde el 06-dic: no se puede releer costo ni stock de 99438/50072",
+   "Detalle Eterno vende el mismo set a $29.990 (oferta hasta el 15-dic); Atrevitty sigue a $39.990",
+   "TikTok: 5 productos revisados, 0 prometedores"
   ],
   "riesgos": [
-   "Dropi pide iniciar sesión: no se puede releer costo ni stock de 99438/50072",
-   "Si PA-01 tiene que bajar a $29.990 para competir con Detalle Eterno, la cuenta (formula_anuncios.py, CPA $6.000, costo $6.300 del 04-dic) da ganancia $4.008 (13,4%): NO pasa el mínimo de 20% y $3.000. A $39.990 daba $12.111 (30,3%). Decidir antes de gastar los $60.000.",
-   "Biblioteca de Meta no es accesible desde la nube: toda demanda de ideas nuevas es estimada",
-   "Dropi sin sesión: la muestra de la semana 1 de PA-01 vence el 14-dic"
+   "Dropi sin sesión: la muestra de la semana 1 de PA-01 (vence 14-dic) necesita que el dueño inicie sesión en Dropi en su Chrome",
+   "A $29.990 PA-01 no pasa el 20% mínimo: decidir precio antes de gastar los $60.000"
   ]
  },
  "decisiones_pendientes": [

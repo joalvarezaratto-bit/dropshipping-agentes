@@ -1,6 +1,31 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-10T23:03:00Z",
+   "fin": "2026-12-10T23:10:00Z",
+   "acciones": [
+    "Leído pa01_seguimiento: alertas Detalle Eterno $29.990, Dropi sin sesión",
+    "Revisados 5 productos de tendencias_chrome: 0 prometedores, no entran",
+    "Sin Cazador (catálogo Dropi agotado hoy), sin Legal (cola vacía), sin Juez (nadie en etapa juez)"
+   ],
+   "agentes": [],
+   "detalle_agentes": [],
+   "fallas": [
+    "Dropi sin sesión (5.º día): 30 productos en espera_costo sin costo real"
+   ],
+   "busquedas_aprox": 0,
+   "embudo": {
+    "KILL": 28,
+    "HOLD": 10,
+    "descartado": 148,
+    "pausado_ml": 17,
+    "espera_costo": 30,
+    "proveedores": 1,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno sin avances: cola vacía, TikTok sin prometedores y Dropi sin sesión. PA-01 sin cambios."
+  },
+  {
    "inicio": "2026-12-10T15:03:00Z",
    "fin": "2026-12-10T15:20:00Z",
    "acciones": [
