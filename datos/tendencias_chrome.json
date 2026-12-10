@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "fuente": "Búsquedas públicas de TikTok leídas desde el Chrome del dueño, sin iniciar sesión, con costo de Dropi y precio de MercadoLibre. Lo llena /tendencias.",
   "busquedas_usadas": [
     {
@@ -205,6 +205,22 @@
     {
       "busqueda": "regalo de navidad para mujer",
       "fecha": "2026-12-09"
+    },
+    {
+      "busqueda": "productos utiles casa",
+      "fecha": "2026-12-10"
+    },
+    {
+      "busqueda": "gadgets cocina",
+      "fecha": "2026-12-10"
+    },
+    {
+      "busqueda": "cosas utiles para el auto",
+      "fecha": "2026-12-10"
+    },
+    {
+      "busqueda": "organizacion hogar ideas",
+      "fecha": "2026-12-10"
     }
   ],
   "productos": [
@@ -1116,6 +1132,64 @@
       },
       "prometedor": false,
       "por_que": "Sin anuncios chilenos (0 de 30+ días), Falabella lo vende a $6.990 y el video está marcado como generado por IA."
+    },
+    {
+      "fecha": "2026-12-10",
+      "nombre": "Batidor giratorio manual de presión (acero inoxidable, sin pilas)",
+      "busqueda": "gadgets cocina",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 89800,
+        "links": [
+          "https://www.tiktok.com/@beaulaceron82hvuh/video/7682812854075919629"
+        ],
+        "resumen": "Video de beaulaceron82hvuh (colaboración de pago) con 89,8 mil me gusta: batidor que gira al presionar el mango, sin baterías ni electricidad, para huevos, salsas y café; el paquete trae batidores extra."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=batidor%20giratorio&search_type=keyword_unordered&media_type=all (0 resultados), https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=batidor%20manual%20de%20presion&search_type=keyword_unordered&media_type=all (0) y https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=batidor%20de%20huevos&search_type=keyword_unordered&media_type=all (~8, ninguno del producto: recetas y moldes) · 2026-12-10 11:16"
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella (marketplace) no muestra el batidor giratorio exacto; batidores manuales comunes desde $4.990: https://www.falabella.com/falabella-cl/product/152559333/batidor-manual-de-cocina/152559334 (2026-12-10)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false,
+        "nota": "Sin costo Dropi (sesión cerrada) ni precio de tienda chilena con anuncios: no se calculó."
+      },
+      "prometedor": false,
+      "por_que": "Sin anuncios chilenos (0 de 30+ días) y es un utensilio barato (batidores comunes a $4.990 en Falabella): difícil cobrar 5 veces el costo."
+    },
+    {
+      "fecha": "2026-12-10",
+      "nombre": "Organizador de techo con red para auto (malla de almacenamiento en el techo interior)",
+      "busqueda": "cosas utiles para el auto",
+      "carril_sugerido": "anuncios",
+      "tiktok": {
+        "videos": 1,
+        "max_me_gusta": 42000,
+        "links": [
+          "https://www.tiktok.com/@munavea/video/7712984340581338390"
+        ],
+        "resumen": "Video de ORDIVIA (@munavea, 27-nov) con 42 mil me gusta: red que se engancha al techo interior del auto para guardar cosas sin ocupar asientos."
+      },
+      "meta": {
+        "tiendas": [],
+        "anuncios": 0,
+        "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=organizador%20techo%20auto&search_type=keyword_unordered&media_type=all (0 resultados), https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=organizador%20techo&search_type=keyword_unordered&media_type=all (~1, Deco Hogar Yuli, no es el producto) y https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=red%20techo%20auto&search_type=keyword_unordered&media_type=all (~550, ninguno del producto: series y novelas) · 2026-12-10 11:16"
+      },
+      "dropi": null,
+      "tiendas_grandes": "Falabella (marketplace) no muestra la red de techo exacta; malla organizadora de maletero 100x40 cm $12.990: https://www.falabella.com/falabella-cl/product/147511358/Malla-Organizadora-De-Maletero-100x40cm-Red-Maletero-Auto/147511359 (2026-12-10)",
+      "cuenta_cpa6000": {
+        "margen_pct": null,
+        "ganancia_clp": null,
+        "pasa": false,
+        "nota": "Sin costo Dropi (sesión cerrada) ni precio de tienda chilena con anuncios: no se calculó."
+      },
+      "prometedor": false,
+      "por_que": "Sin anuncios chilenos (0 de 30+ días); en Falabella hay mallas de auto parecidas desde $12.990."
     }
   ],
   "descartados_tiktok_2026-12-01": [
@@ -1127,7 +1201,7 @@
     "Búsqueda 'cosas utiles para el auto': ningún producto concreto identificable (videos recopilatorios)"
   ],
   "nota_2026-12-01": "TikTok mostró captcha (deslizador) al volver a 'gadgets cocina' para revisar miniaturas; no se resolvió. Primera carga de la pestaña Populares dio 'Hubo un problema'; se usó /search/video.",
-  "nota_ultima_corrida": "2026-12-09 tarde (Mac 19:00): rotación agotada (todas las búsquedas usadas en los últimos 10 días); se repitieron las 2 más antiguas ('me lo compre por tiktok', 'productos virales tiktok', del 05-12) + una nueva ('regalo de navidad para mujer'). 1 producto, 0 prometedores. Dropi con sesión cerrada (3.er día).",
+  "nota_ultima_corrida": "2026-12-10 mañana (Mac 11:00): rotación agotada; se repitieron las más antiguas de la lista ('productos utiles casa' dio error de servidor en TikTok, se reemplazó por 'organizacion hogar ideas'; 'gadgets cocina', 'cosas utiles para el auto'). 2 productos, 0 prometedores. Dropi con sesión cerrada (4.º día).",
   "descartados_tiktok_2026-12-02": [
     "Manta de playa antiarena (47,7 mil me gusta, video 7532879359443488022): ya está en vistos (P-058 manta picnic antiarena / toalla antiarena)",
     "Cocinilla de camping a gas (18,1 mil) y bolso de cocina de camping con cartuchos (164,5 mil): usan gas",
@@ -1297,5 +1371,16 @@
     "19:00 · Soporte celular auto con carga inalámbrica y luz RGB (30,7 mil, @norrisgung2302): electrónico/cargador (SEC) y 'soporte celular auto' ya buscado",
     "19:00 · Escurridor 2 niveles (64,8 mil): voluminoso y visto; mini ventilador BRYZY (20,5 mil): eléctrico; almohadilla de hielo para mascotas (244,7 mil): vista; Labubu (240,6 mil): marca; excavadora RC (357,5 mil): vista; dispensador de bebidas (31,2 mil): vista/bebidas",
     "19:00 · 'regalo de navidad para mujer': videos de listas (446 mil @sara.xts cepillo rosa + tazas navideñas; 44,2 mil, 32,1 mil, 19,2 mil) sin un producto concreto identificable en la portada; temporada pura (Navidad)"
+  ],
+  "descartados_tiktok_2026-12-10": [
+    "Procesador/rebanador eléctrico (147,4 mil, fendo977): tiene enchufe (SEC)",
+    "Procesador de alimentos eléctrico (51,2 mil): eléctrico",
+    "Máquina para hacer hamburguesas (278 mil): ya en tendencias (prensa manual)",
+    "Dispensador de jabón + cepillo para platos (88,6 mil) y cepillo para ollas con dispensador (49,9 mil): ya en tendencias",
+    "Dispensador de aceite 2 en 1 (73,2 mil): ya en tablero",
+    "'Little kitchen tool' (50,6 mil, yshgf8): el texto no dice qué producto es; no se identificó",
+    "Luz falsa de alarma solar (28,7 mil): ya en tendencias",
+    "Videos de recopilación (58,7 mil, 21,4 mil, 34,7 mil, 134,6 mil) y organización casera sin producto (168,6 mil, 16,2 mil, 19,9 mil, 12,3 mil): no es un producto concreto",
+    "Portavasos que calienta y enfría (11,2 mil): eléctrico (auto 12 V)"
   ]
 }
