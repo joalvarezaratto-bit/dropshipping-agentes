@@ -290,6 +290,56 @@
      "mismo_modelo": "parecido (TR90, fotocromático, antiluz azul)"
     }
    ]
+  },
+  {
+   "ganador": "G-002",
+   "fecha": "2026-12-11",
+   "nota": "Revisado en Dropi con la sesión del dueño (solo lectura). Búsqueda 'fotocromatico' en Dropi: 0 resultados.",
+   "proveedores": [
+    {
+     "origen": "dropi",
+     "nombre": "FomoStore (perfil 'Valentina') — Lente Multifocal Unidad, ID 112148",
+     "url": "https://app.dropi.cl/dashboard/product-details/112148/lente-multifocal-unidad",
+     "precio": 3950,
+     "precio_sugerido": 4000,
+     "moneda": "CLP",
+     "stock": 4962,
+     "bodega": "Macul, Santiago",
+     "tipo": "simple (una sola versión: sin graduaciones para elegir)",
+     "fotocromatico": "no lo dice la descripción; fotos con cristal transparente",
+     "garantia": "10 días (incompleto, mal funcionamiento, roto, diferente)",
+     "descripcion": "multifocal 'básico' de aumento estándar; dice que no reemplaza evaluación profesional",
+     "contacto": {
+      "web": "https://app.dropi.cl/dashboard/product-details/112148/lente-multifocal-unidad",
+      "como": "botón 'Contactar' en la ficha del producto en Dropi"
+     },
+     "mismo_modelo": "no: los anuncios chilenos venden fotocromático"
+    },
+    {
+     "origen": "dropi",
+     "nombre": "MT Import (perfil 'Esteban') — Lente Multifocal, ID 198938",
+     "url": "https://app.dropi.cl/dashboard/product-details/198938/lente-multifocal",
+     "precio": 2000,
+     "moneda": "CLP",
+     "stock": 2168,
+     "bodega": "Maipú",
+     "tipo": "variable por color de marco (rojo, negro, azul), sin graduaciones",
+     "fotocromatico": "no; cristal con tinte morado degradado",
+     "garantia": "10 días",
+     "contacto": {
+      "como": "botón 'Contactar' en Dropi; vende stock mayorista por WhatsApp (número dentro de Dropi)"
+     },
+     "mismo_modelo": "no"
+    },
+    {
+     "origen": "dropi",
+     "nombre": "ABEE CHILE — Lente Multifocal De Lectura",
+     "precio": 1750,
+     "stock": 300,
+     "nota": "caja 'One Power Readers' (marca ajena y promesa 'un aumento sirve para todos'): no usar",
+     "mismo_modelo": "no"
+    }
+   ]
   }
  ]
 }

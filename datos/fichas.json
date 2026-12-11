@@ -4,22 +4,22 @@
    "id": "G-002",
    "nombre": "Gafas de lectura multifocales que se oscurecen al sol",
    "fecha": "2026-12-11",
-   "veredicto": "LISTO",
-   "por_que": "Es el producto con más pruebas de venta que encontramos: 8 tiendas chilenas lo anuncian hace meses y en Dropi Chile vende ~57 al día. Con proveedor en Chile no hay que importar: la prueba cuesta como máximo $68.950. Ojo: a $29.990 deja $5.983 por venta (19,9%), justo en el límite; con la oferta '2 por $39.990' sube a $10.767 (26,9%).",
+   "veredicto": "FALTA",
+   "por_que": "Revisé Dropi con tu cuenta: el lente de FomoStore (ID 112148, $3.950, 4.962 en stock) NO dice ser fotocromático (las fotos muestran cristal transparente) y viene en UNA sola versión, sin elegir graduación. Lo que anuncian las tiendas chilenas es el que se oscurece al sol. Ninguno de los 3 lentes de Dropi es fotocromático. Antes de gastar en anuncios hay que saber qué lente es de verdad.",
    "puntaje": 7.5,
    "precio_venta_clp": 29990,
    "ganador": "66 anuncios activos 30+ días de 8 tiendas chilenas (El Rincón de la Belleza y Detodo.cl desde jun-2026, Topicks desde jul-2026). Se vende a $25.990–29.990 (Topicks https://topicks.cl/products/gafas-multifocales). Dropi Chile: 'Lente Multifocal Unidad' puesto #32, 57 ventas el 11-dic (Dropdata).",
    "opcion_recomendada": "chile",
    "opciones": {
     "chile": {
-     "proveedor": "Dropi — proveedor 'Valentina' (ID 112148)",
-     "url": "https://app.dropi.cl",
+     "proveedor": "Dropi — FomoStore (ID 112148)",
+     "url": "https://app.dropi.cl/dashboard/product-details/112148/lente-multifocal-unidad",
      "costo_unitario": 3950,
      "ganancia_por_venta": 5983,
      "margen_pct": 19.9,
      "plata_total": 68950,
      "perdida_maxima": 68950,
-     "contacto": "dentro de Dropi con tu cuenta"
+     "contacto": "botón 'Contactar' en la ficha del producto en Dropi"
     },
     "importar": {
      "proveedor": "AliExpress — Fancy Glasses Store",
@@ -41,12 +41,9 @@
    },
    "contactos": [
     {
-     "proveedor": "Valentina (Dropi, ID 112148)",
-     "correo": "",
-     "whatsapp": "",
-     "telefono": "",
-     "web": "https://app.dropi.cl",
-     "como": "Entra a Dropi, busca el ID 112148 y usa el chat o los datos del proveedor dentro de la ficha del producto"
+     "proveedor": "FomoStore (Dropi, ID 112148)",
+     "web": "https://app.dropi.cl/dashboard/product-details/112148/lente-multifocal-unidad",
+     "como": "botón 'Contactar' en la ficha del producto en Dropi"
     },
     {
      "proveedor": "Fancy Glasses Store (AliExpress)",
@@ -59,9 +56,9 @@
    ],
    "mensajes": [
     {
-     "para": "Valentina (Dropi)",
+     "para": "FomoStore (Dropi)",
      "idioma": "español",
-     "texto": "Hola, vendo con pago contra entrega en Chile y quiero trabajar su Lente Multifocal (ID 112148). ¿Qué graduaciones tiene en stock y cuántas unidades de cada una? ¿Los cristales se oscurecen al sol (fotocromáticos)? ¿Me puede mandar fotos o video reales del producto? Si me va bien pienso vender 10 o más al día: ¿tiene precio por volumen? Gracias."
+     "texto": "Hola, me interesa vender su Lente Multifocal Unidad (ID 112148) con pago contra entrega. Tengo 3 preguntas: 1) ¿De cuánto es el aumento para leer (+1.0, +1.5, +2.0…)? ¿Es uno solo o tienen varios? 2) ¿Los cristales se oscurecen al sol (fotocromáticos) o son transparentes? 3) ¿Me pueden mandar un video real del lente puesto? Gracias."
     },
     {
      "para": "Fancy Glasses Store (AliExpress)",
@@ -70,23 +67,22 @@
     }
    ],
    "falta": [
-    "Confirmar en Dropi (con tu cuenta) que el ID 112148 sigue con stock y a $3.950, y qué graduaciones tiene",
-    "Ver una muestra: que se oscurezcan al sol y que la calidad no genere devoluciones"
+    "Saber si el lente de FomoStore se oscurece al sol (fotocromático) y de cuánto es su aumento: preguntar con el mensaje 1 y/o pedir la muestra",
+    "Si no es fotocromático: decidir si se vende como 'lente multifocal de lectura' (sin la promesa del sol) o se importa el fotocromático desde AliExpress",
+    "Una sola graduación: si el aumento no le sirve al cliente, habrá rechazos y garantías"
    ],
    "riesgos": [
-    "Margen justo: a $29.990 se pierde si cada pedido cuesta más de $10.786 en anuncios y no llega al 20% si cuesta más de $5.988",
-    "Las graduaciones son como tallas: si el cliente elige mal, hay cambios o rechazos",
+    "El lente de Dropi no es igual al que anuncian las tiendas (el que se oscurece al sol)",
+    "Una sola graduación para todos: riesgo de devoluciones",
+    "Margen justo: a $29.990 no llega al 20% si cada pedido cuesta más de $5.988 en anuncios",
     "Ley 20.029: solo para presbicia (mayores de 40); poner la advertencia 'se recomienda control con oftalmólogo' y no prometer que sirve para cualquier problema de vista ni que 'se ajusta a todas las graduaciones'",
-    "Hay mucha competencia (8 tiendas); alguna vende 2x1 a $25.990",
-    "Falabella vende lentes de lectura simples desde $13.990 (no fotocromáticos multifocales)"
+    "Hay mucha competencia (8 tiendas); alguna vende 2x1 a $25.990"
    ],
    "abogado": "Muchas tiendas ya lo venden y el margen queda al límite: la prueba solo vale la pena si el anuncio sale barato; por eso se prueba con tope de $60.000 y se corta a los 3 días si cada pedido cuesta más de $8.000.",
    "pasos_dueno": [
-    "Entra a Dropi y busca el ID 112148 ('Lente Multifocal Unidad'); revisa precio, stock y graduaciones. Escríbele al proveedor con el mensaje 1.",
-    "Pide 1 muestra para ti (graduación +2.0) para ver si se oscurecen al sol y la calidad (~$8.950 con envío).",
-    "Si la muestra está bien, dinos 'pongo la plata': $60.000 en anuncios por 7 días con la oferta '1 por $29.990 / 2 por $39.990'. Todo lo del anuncio (videos, textos, WhatsApp, cómo armarlo) está en el kit: ensayos/kit_anuncio_lente_G002.md.",
-    "Cada pedido se confirma por WhatsApp antes de despachar (así bajan los rechazos).",
-    "A los 3 días el equipo te dice si seguir: sigue si cada pedido cuesta $6.000 o menos en anuncios; si cuesta más de $8.000, se corta."
+    "En Dropi abre el lente ID 112148 (FomoStore), aprieta 'Contactar' y manda el mensaje 1 (está listo para copiar abajo).",
+    "Con su respuesta (o si no responde en 1 día), pide la muestra con el botón 'Solicitar muestra' (~$4.000 + flete) para ver el lente en la mano.",
+    "Avísame lo que te respondan o cómo es la muestra: el equipo rehace la ficha y decide si va con anuncios."
    ],
    "kit": "ensayos/kit_anuncio_lente_G002.md",
    "plan": "ensayos/plan_completo_G002.md"
