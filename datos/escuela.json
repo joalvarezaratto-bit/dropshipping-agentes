@@ -1,5 +1,5 @@
 {
- "ultima_fecha": null,
+ "ultima_fecha": "2026-12-11",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -8,7 +8,50 @@
   "Anuncios en Meta/TikTok: costo por pedido y creativos",
   "Casos reales de tiendas chilenas"
  ],
- "clases": [],
- "fuentes_de_ganadores": [],
+ "clases": [
+  {
+   "fecha": "2026-12-11",
+   "tema": "Productos ganadores: cómo los encuentran",
+   "lecciones": [
+    "Contar cuántas páginas distintas anuncian el mismo producto es más fiable que mirar un solo anuncio (opinión de un operador que vende cursos)",
+    "Escala de duración de anuncios: 30 días = candidato, 30–60 = fuerte, 90+ = muy probable ganador; la Biblioteca no muestra ventas, así que sigue siendo inferencia (opinión)",
+    "En la Biblioteca de Meta filtrar país Chile, idioma español y estado activo; el formato video muestra las demostraciones (opinión)",
+    "Un producto con anuncios 30+ días en Colombia o México va a 'vigilar en Chile' hasta ver anuncios chilenos: los ganadores cambian por país (opinión)",
+    "La Biblioteca de Meta no muestra ventas ni ganancias; la prueba con plata baja es lo que confirma un ganador (dato)",
+    "Fuentes gratis de demanda en Chile: 'Más vendidos' de MercadoLibre Chile, Google Trends en Chile y la lista de 40 más vendidos 2026 de Tiendanube (dato)"
+   ],
+   "fuentes_de_ganadores": [
+    "Biblioteca Meta",
+    "Tiendanube",
+    "MercadoLibre Más vendidos",
+    "Google Trends",
+    "Minea (de pago, referencia)"
+   ],
+   "cambia_regla": [],
+   "resumen": "Fuentes casi todas opinión; no hay conflicto con reglas. Útil: contar páginas, tramos 30-60/60-90/90+, filtrar Chile+español, lo visto en otros países = vigilar."
+  }
+ ],
+ "fuentes_de_ganadores": [
+  {
+   "nombre": "Biblioteca de anuncios de Meta",
+   "url": "https://www.facebook.com/ads/library/"
+  },
+  {
+   "nombre": "Tiendanube: 40 más vendidos en Chile 2026",
+   "url": "https://www.tiendanube.com/cl/blog/productos-mas-vendidos-chile/"
+  },
+  {
+   "nombre": "MercadoLibre Chile Más vendidos",
+   "url": "https://www.mercadolibre.cl/mas-vendidos"
+  },
+  {
+   "nombre": "Google Trends Chile",
+   "url": "https://trends.google.com/trends/"
+  },
+  {
+   "nombre": "Minea (de pago)",
+   "url": "https://www.minea.com/es/encontrar-productos-ganadores-facebook-ads"
+  }
+ ],
  "propuestas": []
 }

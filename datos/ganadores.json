@@ -131,6 +131,345 @@
    },
    "estado": "falta",
    "fecha": "2026-12-11"
+  },
+  {
+   "id": "G-003",
+   "caza_id": "C-001",
+   "nombre": "Gafas antideslumbrantes de visión nocturna para conducir (lente ámbar, UV400)",
+   "que_es": "Lentes con filtro amarillo/ámbar que reducen el encandilamiento de los focos al manejar de noche.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Chacharitas MX",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=%22pago%20contra%20entrega%22&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-28",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (listado +1000 vendidos)",
+     "url": "https://www.mercadolibre.cl/lentes-gafas-para-conducir-vision-nocturna-proteccion-uv400/up/MLCU108103157",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 10440
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "CLLOIO",
+     "url": "https://es.aliexpress.com/item/1005005346801164.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    }
+   ],
+   "precio_venta_chile_clp": 10440,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005005771270436.html",
+    "precio_usd": null,
+    "precio_clp_listado": 1945,
+    "vendidos": "1K+",
+    "nota": 4.7,
+    "obs": "precio en CLP del listado; puede ser precio de bienvenida. Modelo de marca CLLOIO $8.800 (3K+, 4,6)"
+   },
+   "multiplo": 5.4,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "No decir 'visión nocturna' ni 'mejora la vista'; UV400 solo con documento del proveedor."
+   },
+   "estado": "descartado",
+   "motivo": "Precio de venta $10.440 (real, MercadoLibre) está muy bajo el piso de $35.000 de la cuenta con anuncio de $6.000; legal en riesgo por la promesa de visión; anuncio solo en México.",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. Precio de venta $10.440 (real, MercadoLibre) está muy bajo el piso de $35.000 de la cuenta con anuncio de $6.000; legal en riesgo por la promesa de visión; anuncio solo en México."
+    }
+   ]
+  },
+  {
+   "id": "G-004",
+   "caza_id": "C-002",
+   "nombre": "Corrector de postura de espalda ajustable (talla única)",
+   "que_es": "Banda elástica en forma de 8 que lleva los hombros hacia atrás; se usa bajo la ropa.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Innovarte (INNOVARTESANTIAGO.COM)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=%22paga%20al%20recibir%22&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-09",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (varios listados +1000 / +500 vendidos)",
+     "url": "https://listado.mercadolibre.cl/corrector-de-postura",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 7590
+    }
+   ],
+   "precio_venta_chile_clp": 7590,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006347412919.html",
+    "precio_usd": null,
+    "precio_clp_listado": 7100,
+    "vendidos": "4K+",
+    "nota": 4.5,
+    "obs": "hay listados a $1.168-2.475 (6K+, 4,9) que parecen precio de bienvenida"
+   },
+   "multiplo": 3.1,
+   "legal": {
+    "veredicto": "no_pasa",
+    "nota": "Corrector de postura = promesa de salud (ISP/Meta)."
+   },
+   "estado": "descartado",
+   "motivo": "Legal no pasa (promesa de salud) y múltiplo 3,1 < 4.",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. Legal no pasa (promesa de salud) y múltiplo 3,1 < 4."
+    }
+   ]
+  },
+  {
+   "id": "G-005",
+   "caza_id": "C-003",
+   "nombre": "Pulsera italiana de eslabones (charm bracelet) de acero inoxidable + charms",
+   "que_es": "Pulsera de módulos cuadrados que se arma y personaliza agregando eslabones con dijes (corazón, mariposa, letras).",
+   "evidencia": [
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "pulsera base",
+     "url": "https://es.aliexpress.com/item/1005007793958452.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "charms circón",
+     "url": "https://es.aliexpress.com/item/1005009392358240.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (Fablinks 9mm)",
+     "url": "https://www.mercadolibre.cl/p/MLC2134707238",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 23427
+    }
+   ],
+   "precio_venta_chile_clp": 23427,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007793958452.html",
+    "precio_usd": null,
+    "precio_clp_listado": 2719,
+    "vendidos": "20K+",
+    "nota": 4.9
+   },
+   "multiplo": 8.6,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Sin marca Nomination, sin 'hipoalergénico'/'acero quirúrgico', charms sin licencias."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Pasa múltiplo 8,6, 20K+ vendidos y nota 4,9 en AliExpress, precio real $23.427; legal en riesgo (marcas) manejable. Falta anuncio chileno de 30+ días y proveedor.",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: busca_proveedor. Pasa múltiplo 8,6, 20K+ vendidos y nota 4,9 en AliExpress, precio real $23.427; legal en riesgo (marcas) manejable. Falta anuncio chileno de 30+ días y proveedor."
+    }
+   ]
+  },
+  {
+   "id": "G-006",
+   "caza_id": "C-005",
+   "nombre": "Cinta selladora impermeable antimoho para baño y cocina",
+   "que_es": "cinta autoadhesiva de PVC para sellar uniones de lavaplatos, tina, inodoro",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "red 'Tendencias' (María José, Sophia, Julieta) + Colores Shop + Multimak",
+     "desde": "2026-07-15",
+     "anuncios": 52,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+     "precio_local": 20990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/cinta-selladora-para-bano-y-cocina-autoadhesiva",
+     "precio_local": 22990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 20990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007489084599.html",
+    "precio_clp": 1977,
+    "vendidos": 953,
+    "nota": 4.6
+   },
+   "multiplo": 10,
+   "legal": {
+    "veredicto": "pasa",
+    "nota": "No decir 'mata moho'/'antibacteriana'."
+   },
+   "estado": "descartado",
+   "motivo": "A $20.990 no pasa la cuenta (Sodimac vende lo mismo a $12.990).",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. A $20.990 no pasa la cuenta (Sodimac vende lo mismo a $12.990)."
+    }
+   ]
+  },
+  {
+   "id": "G-007",
+   "caza_id": "C-006",
+   "nombre": "Barra LED recargable con sensor de movimiento (clóset, pasillo, cocina)",
+   "que_es": "luz adhesiva/magnética USB-C que se prende al pasar",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "KORA HOUSE, CreativeLighting, Dreamy Home, Global Goods...",
+     "desde": "2025-10-23",
+     "anuncios": 35,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Global Goods",
+     "url": "https://www.globalgoods.cl/products/barra-led-recargable-de-50-cm-con-sensor-de-movimiento-y-3-tonos-de-luz",
+     "precio_local": 14990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 14990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008283354535.html",
+    "precio_clp": "~3.400",
+    "vendidos": 898
+   },
+   "multiplo": 4,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Solo cable USB, sin cargador de pared (SEC); declarar batería."
+   },
+   "estado": "descartado",
+   "motivo": "A $14.990 no pasa la cuenta; solo en pack de 3 a ~$34.990 (sin proveedor ni evidencia de ese pack).",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. A $14.990 no pasa la cuenta; solo en pack de 3 a ~$34.990 (sin proveedor ni evidencia de ese pack)."
+    }
+   ]
+  },
+  {
+   "id": "G-008",
+   "caza_id": "C-007",
+   "nombre": "Mini motosierra inalámbrica 6\" con 2 baterías",
+   "que_es": "sierra de poda a batería",
+   "evidencia": [
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Alternativas Tools",
+     "url": "https://alternativastools.cl/products/mini-motosierra-6-inalambrica-2-baterias",
+     "precio_local": 34990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "A un Click",
+     "url": "https://tiendaaunclickchile.com/products/oferta-mini-sierra-inalambrica-2-baterias-48v",
+     "precio_local": 29990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "aliexpress": {
+    "precio_clp": "~17.000–48.000"
+   },
+   "multiplo": 1.5,
+   "legal": {
+    "veredicto": "no_pasa",
+    "nota": "Batería de litio + cargador (SEC) y herramienta de corte peligrosa."
+   },
+   "estado": "descartado",
+   "motivo": "Legal no pasa (SEC, herramienta de corte) y múltiplo 1,5 < 4.",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. Legal no pasa (SEC, herramienta de corte) y múltiplo 1,5 < 4."
+    }
+   ]
+  },
+  {
+   "id": "G-009",
+   "caza_id": "C-008",
+   "nombre": "Kit guardabarros universales para auto (pack x4)",
+   "que_es": "aletas antibarro para las 4 ruedas",
+   "evidencia": [
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Shopytic (AntiBarro Pro)",
+     "url": "https://www.shopytic.org/products/guardabarro",
+     "precio_local": 34990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006712910878.html",
+    "precio_clp": "~21.000–30.000 el pack (estimado por cuotas)",
+    "nota": 4.2
+   },
+   "multiplo": 1.4,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Sin logos de marcas de autos; compatibilidad clara."
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 1,4 < 4 y sin evidencia de 30+ días ni +1.000 vendidos.",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-11",
+     "nota": "Turno: descartado. Múltiplo 1,4 < 4 y sin evidencia de 30+ días ni +1.000 vendidos."
+    }
+   ]
   }
  ]
 }
