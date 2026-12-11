@@ -57,7 +57,7 @@ function hace(fecha){if(!fecha)return null;const d=new Date(fecha.length<=10?fec
 function estado(nombre,fecha,maxHoras,detalle){const h=hace(fecha);let cls="bad",txt="sin datos aún";
  if(h!=null){txt=h<1?"hace menos de 1 h":h<48?`hace ${Math.round(h)} h`:`hace ${Math.round(h/24)} días`;cls=h<=maxHoras?"ok":"warn"}
  return `<div class="stat"><span>${nombre}</span><b class="${cls}">${txt}</b><span>${esc(detalle||"")}</span></div>`}
-function contactoTxt(c){if(!c)return"";return ["correo","whatsapp","telefono","instagram","web"].filter(k=>c[k]).map(k=>`${k}: ${k=="web"?link(c[k]):esc(c[k])}`).join(" · ")||esc(c.como||"")}
+function contactoTxt(c){if(!c)return"";if(typeof c=="string")return esc(c);return ["correo","whatsapp","telefono","instagram","web"].filter(k=>c[k]).map(k=>`${k}: ${k=="web"?link(c[k]):esc(c[k])}`).join(" · ")||esc(c.como||"")}
 function ficha(f){
  const op=(f.opciones||{})[f.opcion_recomendada]||Object.values(f.opciones||{})[0]||{};
  const otros=Object.entries(f.opciones||{}).filter(([k])=>k!==f.opcion_recomendada);

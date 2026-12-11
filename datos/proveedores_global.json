@@ -250,6 +250,46 @@
     }
    },
    "resumen": "Dropi (Oferfly $6.300) sigue siendo el proveedor más barato para empezar: importar 30 sets de Alibaba sale ~$11.800 c/u puesto en Chile. Ripley ya vende un set parecido a $34.990 y Detalle Eterno a $29.990: a $34.990 todavía gana 23%, a $29.990 ya no pasa."
+  },
+  {
+   "ganador": "G-002",
+   "fecha": "2026-12-11",
+   "proveedores": [
+    {
+     "origen": "dropi",
+     "nombre": "Proveedor 'Valentina' — Lente Multifocal Unidad (ID Dropi 112148)",
+     "url": "https://app.dropi.cl",
+     "precio": 3950,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "flete contra entrega Dropi ~$5.000 (estimado)",
+     "dias": "1-3",
+     "resenas": "sin reseñas públicas; 57 ventas el 11-dic (puesto #32 de Dropi Chile, Dropdata)",
+     "contacto": {
+      "web": "https://app.dropi.cl",
+      "como": "dentro de Dropi (cuenta del dueño), buscando el ID 112148; no publica correo ni teléfono"
+     },
+     "mismo_modelo": "verificar con muestra",
+     "fuente": "https://www.dropdata.app/dashboard (2026-12-11)"
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Fancy Glasses Store",
+     "url": "https://es.aliexpress.com/item/1005006139697496.html",
+     "precio": 3423,
+     "precio_10_mas": 2974,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "10-20 (estimado)",
+     "resenas": "no se pudo leer la nota del producto",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1102669075",
+      "como": "chat de la tienda en AliExpress (cuenta gratis de AliExpress)"
+     },
+     "mismo_modelo": "parecido (TR90, fotocromático, antiluz azul)"
+    }
+   ]
   }
  ]
 }

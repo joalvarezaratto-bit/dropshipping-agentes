@@ -68,6 +68,69 @@
      "nota": "descartado por el dueño"
     }
    ]
+  },
+  {
+   "id": "G-002",
+   "caza_id": "C-004",
+   "nombre": "Gafas de lectura multifocales fotocromáticas (cerca/lejos, se oscurecen al sol)",
+   "que_es": "lentes de lectura progresivos que se oscurecen con el sol; uso diario para mayores de 40",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "El Rincón de la Belleza / Detodo.cl",
+     "desde": "2026-06-04",
+     "anuncios": 66,
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=gafas%20multifocales&search_type=keyword_unordered&media_type=all",
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/gafas-multifocales",
+     "precio_local": 29990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Yoloquiero",
+     "url": "https://yoloquiero.cl/products/gafas-multifocales-que-se-oscurecen-al-sol-envio-gratis",
+     "precio_local": 26490,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Paga en tu casa Chile (2x1 One Power)",
+     "url": "https://pagaentucasachile.com/products/lentes-one-power-reader-winner",
+     "precio_local": 25990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "dropdata",
+     "pais": "CL",
+     "tienda": "Dropi proveedor Valentina (ID 112148)",
+     "precio_proveedor": 3950,
+     "ventas_dia": 57,
+     "puesto": 32,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006139697496.html",
+    "precio_clp": "3.423 (2.974 desde 10 u.)",
+    "nota": "búsqueda ordenada por ventas; varios modelos $2.200–4.800"
+   },
+   "multiplo": 7.6,
+   "legal": {
+    "pasa": true,
+    "nota": "Ley 20.029 permite vender sin receta lentes para presbicia (mayores de 40, misma graduación esférica en ambos ojos); hay que incluir la advertencia de que conviene un control con el oftalmólogo (Código Sanitario art. 126). No aparece en el registro obligatorio del ISP."
+   },
+   "estado": "lista",
+   "fecha": "2026-12-11"
   }
  ]
 }
