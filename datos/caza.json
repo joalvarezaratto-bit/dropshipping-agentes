@@ -19,6 +19,30 @@
     "C-003"
    ],
    "resumen": "Primera ronda: 78 anuncios CL y 86 MX; la mayoría cosmética/salud/muebles (descartados). Descartados también: podadora inalámbrica (AliExpress ~$41.000 sin batería, no da 4x), cabezal de ducha con filtro y escurridor enrollable (parecidos a vistos), consola retro (marcas ajenas), plantillas de juanetes (tallas)."
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "19:30",
+   "fuentes": [
+    "meta CL 'pago contra entrega'",
+    "meta CL 'paga al recibir'",
+    "meta CL por producto (14 búsquedas)",
+    "investigación de expertos (2 agentes)",
+    "dropdata.app"
+   ],
+   "paises": [
+    "CL",
+    "CO"
+   ],
+   "leidos": 400,
+   "candidatos": [
+    "C-004",
+    "C-005",
+    "C-006",
+    "C-007",
+    "C-008"
+   ],
+   "resumen": "Ronda hecha a mano por Claude a pedido del dueño. El hallazgo principal: con contra entrega en Chile un producto necesita venderse a $35.000 o más (con costo ≤ 20%) para ganar ≥20% con anuncio de $6.000; casi todo lo que anuncian las tiendas chilenas se vende a $15.000–30.000. Mejor candidato: gafas multifocales fotocromáticas."
   }
  ],
  "candidatos": [
@@ -168,6 +192,206 @@
     "sin anuncios Meta verificados todavía en Chile: buscar en próxima ronda",
     "no usar nombres de marca (Nomination/Fablinks)"
    ]
+  },
+  {
+   "nombre": "Gafas de lectura multifocales fotocromáticas (cerca/lejos, se oscurecen al sol)",
+   "que_es": "lentes de lectura progresivos que se oscurecen con el sol; uso diario para mayores de 40",
+   "por_que_ganador": "8 tiendas chilenas con 66 anuncios activos 30+ días en Meta (desde jun-2026); precio $25.990–29.990 contra entrega; costo AliExpress ~$3.000–4.800 (6-9x)",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "El Rincón de la Belleza / Detodo.cl",
+     "desde": "2026-06-04",
+     "anuncios": 66,
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=gafas%20multifocales&search_type=keyword_unordered&media_type=all",
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/gafas-multifocales",
+     "precio_local": 29990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Yoloquiero",
+     "url": "https://yoloquiero.cl/products/gafas-multifocales-que-se-oscurecen-al-sol-envio-gratis",
+     "precio_local": 26490,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Paga en tu casa Chile (2x1 One Power)",
+     "url": "https://pagaentucasachile.com/products/lentes-one-power-reader-winner",
+     "precio_local": 25990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (Topicks, link + fecha)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006139697496.html",
+    "precio_clp": "3.423 (2.974 desde 10 u.)",
+    "nota": "búsqueda ordenada por ventas; varios modelos $2.200–4.800"
+   },
+   "multiplo": 7,
+   "alertas": [
+    "tiene graduaciones (+1,0 a +3,0): son variantes como tallas",
+    "verificar si el ISP regula lentes de lectura en Chile",
+    "no prometer que 'se ajusta a cualquier graduación' (promesa dudosa de 'One Power')",
+    "pasa la cuenta solo si el anuncio por pedido cuesta ≤ $4.000 (a $29.990: 14% con $6.000)"
+   ],
+   "id": "C-004",
+   "fecha": "2026-12-11"
+  },
+  {
+   "nombre": "Cinta selladora impermeable antimoho para baño y cocina",
+   "que_es": "cinta autoadhesiva de PVC para sellar uniones de lavaplatos, tina, inodoro",
+   "por_que_ganador": "9 tiendas chilenas, 52 anuncios activos 30+ días (desde jul-2026); se vende a $20.990–22.990; costo AliExpress ~$1.200–2.700",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "red 'Tendencias' (María José, Sophia, Julieta) + Colores Shop + Multimak",
+     "desde": "2026-07-15",
+     "anuncios": 52,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+     "precio_local": 20990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/cinta-selladora-para-bano-y-cocina-autoadhesiva",
+     "precio_local": 22990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 20990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007489084599.html",
+    "precio_clp": 1977,
+    "vendidos": 953,
+    "nota": 4.6
+   },
+   "multiplo": 10,
+   "alertas": [
+    "Sodimac vende Ceys cinta selladora baño y cocina a $12.990 (https://www.sodimac.cl/sodimac-cl/search?Ntt=cinta%20selladora%20ba%C3%B1o, 2026-12-11)",
+    "a $20.990 no pasa la cuenta (pierde con anuncio de $6.000)"
+   ],
+   "id": "C-005",
+   "fecha": "2026-12-11"
+  },
+  {
+   "nombre": "Barra LED recargable con sensor de movimiento (clóset, pasillo, cocina)",
+   "que_es": "luz adhesiva/magnética USB-C que se prende al pasar",
+   "por_que_ganador": "17 tiendas chilenas con anuncios 30+ días sobre luces con sensor (la más antigua desde oct-2025); Global Goods la vende a $14.990",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "KORA HOUSE, CreativeLighting, Dreamy Home, Global Goods...",
+     "desde": "2025-10-23",
+     "anuncios": 35,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Global Goods",
+     "url": "https://www.globalgoods.cl/products/barra-led-recargable-de-50-cm-con-sensor-de-movimiento-y-3-tonos-de-luz",
+     "precio_local": 14990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 14990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008283354535.html",
+    "precio_clp": "~3.400",
+    "vendidos": 898
+   },
+   "multiplo": 4,
+   "alertas": [
+    "batería recargable: revisar SEC",
+    "a $14.990 no pasa la cuenta; solo como pack de 3 a ~$34.990"
+   ],
+   "id": "C-006",
+   "fecha": "2026-12-11"
+  },
+  {
+   "nombre": "Mini motosierra inalámbrica 6\" con 2 baterías",
+   "que_es": "sierra de poda a batería",
+   "por_que_ganador": "5 tiendas chilenas, 15 anuncios 30+ días (desde jul-2026); $29.990–34.990",
+   "evidencia": [
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Alternativas Tools",
+     "url": "https://alternativastools.cl/products/mini-motosierra-6-inalambrica-2-baterias",
+     "precio_local": 34990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "A un Click",
+     "url": "https://tiendaaunclickchile.com/products/oferta-mini-sierra-inalambrica-2-baterias-48v",
+     "precio_local": 29990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "aliexpress": {
+    "precio_clp": "~17.000–48.000"
+   },
+   "multiplo": 1.5,
+   "alertas": [
+    "costo alto: no llega a 4x",
+    "baterías: SEC",
+    "herramienta de corte: riesgo de reclamos"
+   ],
+   "id": "C-007",
+   "fecha": "2026-12-11"
+  },
+  {
+   "nombre": "Kit guardabarros universales para auto (pack x4)",
+   "que_es": "aletas antibarro para las 4 ruedas",
+   "por_que_ganador": "red Shopytic con 42 anuncios 30+ días (desde ago-2026) a $34.990",
+   "evidencia": [
+    {
+     "fuente": "tienda",
+     "pais": "CL",
+     "tienda": "Shopytic (AntiBarro Pro)",
+     "url": "https://www.shopytic.org/products/guardabarro",
+     "precio_local": 34990,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006712910878.html",
+    "precio_clp": "~21.000–30.000 el pack (estimado por cuotas)",
+    "nota": 4.2
+   },
+   "multiplo": 1.4,
+   "alertas": [
+    "costo alto y nota 4,2",
+    "una sola red de tiendas lo anuncia"
+   ],
+   "id": "C-008",
+   "fecha": "2026-12-11"
   }
  ]
 }

@@ -51,8 +51,8 @@
     "pasa": true,
     "nota": "joyería de fantasía + caja con LED a pila; no decir plata 925"
    },
-   "estado": "busca_proveedor",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "el dueño no lo quiere (2026-12-11): pide productos más eficientes",
    "creado": "2026-12-11",
    "historial": [
     {
@@ -62,6 +62,10 @@
     {
      "fecha": "2026-12-11",
      "nota": "sistema nuevo: buscar proveedores fuera de Dropi (AliExpress, CJ, Alibaba, Chile) con contacto"
+    },
+    {
+     "fecha": "2026-12-11",
+     "nota": "descartado por el dueño"
     }
    ]
   }
