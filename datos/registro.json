@@ -1,6 +1,45 @@
 {
  "turnos": [
   {
+   "inicio": "2026-12-11T15:03:00Z",
+   "fin": "2026-12-11T15:20:00Z",
+   "acciones": [
+    "Cazador anuncios_meta_tiktok: 0 candidatos (sin acceso a Biblioteca de Meta desde la nube)",
+    "Cola vacía: sin Legal, analistas ni Juez"
+   ],
+   "agentes": [
+    "cazador-de-productos"
+   ],
+   "detalle_agentes": [
+    {
+     "agente": "cazador-de-productos",
+     "productos": [],
+     "resultado": "ok",
+     "nota": "0 candidatos: facebook.com no resuelve en la nube; sugiere catalogo_dropi o ronda del Mac"
+    }
+   ],
+   "fallas": [
+    "Dropi sin sesión en el Mac (6.º día)",
+    "Biblioteca de Meta inaccesible desde la nube"
+   ],
+   "busquedas_aprox": 12,
+   "embudo": {
+    "cola": 0,
+    "filtrado": 0,
+    "proveedores": 1,
+    "finanzas": 0,
+    "juez": 0,
+    "TEST": 0,
+    "HOLD": 10,
+    "KILL": 28,
+    "descartado": 148,
+    "espera_costo": 30,
+    "pausado_ml": 17,
+    "prueba_PA-01": 1
+   },
+   "resumen": "Turno sin avances: Cazador sin candidatos y Dropi sin sesión. PA-01 sin cambios."
+  },
+  {
    "inicio": "2026-12-10T23:03:00Z",
    "fin": "2026-12-10T23:10:00Z",
    "acciones": [
