@@ -43,6 +43,32 @@
     "C-008"
    ],
    "resumen": "Ronda hecha a mano por Claude a pedido del dueño. El hallazgo principal: con contra entrega en Chile un producto necesita venderse a $35.000 o más (con costo ≤ 20%) para ganar ≥20% con anuncio de $6.000; casi todo lo que anuncian las tiendas chilenas se vende a $15.000–30.000. Mejor candidato: gafas multifocales fotocromáticas."
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "18:32",
+   "fuentes": [
+    "meta PE 'pago contra entrega'",
+    "meta ES 'contra reembolso'",
+    "meta ES 'pago al recibir envío gratis'",
+    "meta CL '\"44.990\" envío gratis'",
+    "meta por producto (7 búsquedas CL/PE/ES/MX)",
+    "shopify .json (gygcostore, noviperu, libamel, jupplies, tiendafaroexpress)",
+    "aliexpress (tijera injerto, barra ventosa, cepillo ducha)",
+    "amazon movers & shakers: BLOQUEADO por restricción de seguridad de Chrome (no captcha)"
+   ],
+   "paises": [
+    "PE",
+    "ES"
+   ],
+   "leidos": 265,
+   "candidatos": [
+    "C-009",
+    "C-010",
+    "C-011"
+   ],
+   "dropdata": "ya leído hoy (ronda anterior)",
+   "resumen": "Peru y España dejaron 3 candidatos, todos con precio bajo: barra de apoyo con ventosa (tienda chilena con anuncios desde julio), cepillo de ducha para la espalda (España desde may. 2025) y tijera de injerto (4 tiendas en Perú, 0 en Chile). Descartados por repetidos o voluminosos: estantería telescópica de ducha (= esquinero ya visto), pedaleadora, envasadora al vacío, escurridor de acero con tapa para lavadero (5 tiendas PE desde 21 sept., pero grande y pesado)."
   }
  ],
  "candidatos": [
@@ -402,6 +428,158 @@
    ],
    "id": "C-008",
    "fecha": "2026-12-11"
+  },
+  {
+   "id": "C-009",
+   "fecha": "2026-12-11",
+   "nombre": "Barra de apoyo con doble ventosa para ducha/baño (sin perforar)",
+   "que_es": "Manilla de agarre con 2 ventosas de palanca que se pone en azulejo o vidrio en segundos; punto de apoyo para entrar y salir de la ducha (adultos mayores).",
+   "por_que_ganador": "Tienda chilena Faro Express con 9 anuncios activos (7+2) desde el 29 jul. 2026 (135 días) y pago al recibir; en España Libamel la vende (SafeGrip, creada 2026-03-12). AliExpress: 3K+ vendidos, nota 4,9. Regalo para padres/abuelos, todo el año.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Faro Express (tiendafaroexpress.com)",
+     "url": "https://tiendafaroexpress.com/products/manilla-adherente-soporte-seguridad-bano",
+     "desde": "2026-07-29",
+     "anuncios": 9,
+     "precio_local": "$28.990 oferta 2x1 (tachado $57.980); producto creado 2026-07-14"
+    },
+    {
+     "fuente": "otra",
+     "pais": "ES",
+     "tienda": "Libamel (libamel.com)",
+     "url": "https://libamel.com/products/soporte-de-bano-safegrip™",
+     "desde": "2026-03-12 (creación del producto en la tienda; fecha de anuncio no verificada)",
+     "anuncios": null,
+     "precio_local": "€19,99 (2 unidades €35,99)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Py mexico",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=barra%20de%20seguridad%20ba%C3%B1o%20ventosa&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-11",
+     "anuncios": 1,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 28990,
+   "precio_venta_es": "real (Faro Express, 2x1 a $28.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006966204755.html",
+    "precio_usd": null,
+    "precio_clp_normal": 9103,
+    "vendidos": "3K+",
+    "nota": 4.9
+   },
+   "multiplo": 1.6,
+   "alertas": [
+    "precio bajo (<$30.000)",
+    "2x1 deja múltiplo 1,6x; vendiendo 1 unidad a $28.990 sería 3,2x",
+    "no prometer 'evita caídas' como garantía (seguridad)"
+   ]
+  },
+  {
+   "id": "C-010",
+   "fecha": "2026-12-11",
+   "nombre": "Cepillo de ducha de mango largo y curvo con dispensador de gel (para la espalda)",
+   "que_es": "Cepillo de silicona con mango largo curvo y depósito de jabón con botón; llegar a toda la espalda sin torcer el hombro.",
+   "por_que_ganador": "Libamel (España) lo anuncia desde el 1 may. 2025 (19 meses, 9 anuncios activos) a €19,99, producto en su tienda desde 2024-06-04. Otras tiendas con el mismo problema 'espalda en la ducha': Pinkdiyprint (desde 30 sept. 2026), Motole.mall (cepillo eléctrico, 13 oct. 2026). AliExpress: 20K+ vendidos, 4,9.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Libamel (libamel.com)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=cepillo%20ducha%20espalda&search_type=keyword_unordered&media_type=all",
+     "desde": "2025-05-01",
+     "anuncios": 9,
+     "precio_local": "€19,99 (pack 2 €29,99) — libamel.com/products/cepillo-de-ducha-ergonomico"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Pinkdiyprint (pinkdiyprint.com)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=cepillo%20ducha%20espalda&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-30",
+     "anuncios": 1,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 0,
+   "precio_venta_es": "estimado: sin tienda chilena encontrada; referencia España €19,99 → en Chile pack x2 ~$19.990–24.990",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009121780094.html",
+    "precio_usd": null,
+    "precio_clp_normal": 2971,
+    "vendidos": "20K+",
+    "nota": 4.9
+   },
+   "multiplo": 6.7,
+   "alertas": [
+    "precio bajo (<$30.000): solo como pack x2/x3",
+    "verificar que el modelo de AliExpress tenga el dispensador (el listado es 'silicona plegable mango largo')"
+   ]
+  },
+  {
+   "id": "C-011",
+   "fecha": "2026-12-11",
+   "nombre": "Tijera/podadora profesional para injertos (corte en V, U y Ω) + cinta de injerto",
+   "que_es": "Herramienta de palanca que hace el corte exacto de injerto en ramas de frutales; con cuchillas intercambiables.",
+   "por_que_ganador": "4 tiendas en Perú con anuncios activos: Dearel (desde 2 mar. 2026), LINCE Import (desde 6 mar. 2026, 4 anuncios), NoviPeru (desde 23 jun. 2026; producto creado 2024-06-15 a S/79, tachado S/129), RAS AGRO PERÚ (2 dic. 2026). En Chile 0 anuncios: hueco (zona agrícola central/sur).",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "LINCE Import (WhatsApp)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=tijera%20injertar&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-06",
+     "anuncios": 4,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Dearel (dearel.com)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=tijera%20injertar&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-02",
+     "anuncios": 1,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "NoviPeru (noviperu.com)",
+     "url": "https://noviperu.com/products/tijera-de-podar-tm",
+     "desde": "2026-06-23",
+     "anuncios": 1,
+     "precio_local": "S/79 (tachado S/129) + afilador gratis"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "RAS AGRO PERÚ (WhatsApp)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=tijera%20injertar&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-02",
+     "anuncios": 2,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 0,
+   "precio_venta_es": "estimado: S/79 en Perú ≈ $21.000 CLP (tipo de cambio aprox.); sin tienda chilena",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005004330215885.html",
+    "precio_usd": null,
+    "precio_clp_normal": 15800,
+    "vendidos": 112,
+    "nota": 4.1
+   },
+   "multiplo": 1.3,
+   "alertas": [
+    "precio bajo",
+    "múltiplo bajo (no llega a 4x)",
+    "nicho (agricultores/huertos); temporada de injerto primavera"
+   ]
   }
  ],
  "dropdata": {
