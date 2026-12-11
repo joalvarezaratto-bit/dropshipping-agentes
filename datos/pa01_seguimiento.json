@@ -310,6 +310,104 @@
         "Atrevitty no dejó de anunciar (11 anuncios cargados, uno del 10-dic)."
       ],
       "resumen": "Competencia sin cambios de precio: Detalle Eterno sigue con el set a $29.990 y Atrevitty/Caleni siguen activos a $39.990–$49.990; aparece Tienda Coeli con un concurso de rosa eterna + collar. Dropi sigue con sesión cerrada y no hay mayorista chileno con stock del set (solo el collar suelto a $4.990 en Isara, 1 unidad)."
+    },
+    {
+      "fecha": "2026-12-11",
+      "hora": "11:20",
+      "meta": [
+        {
+          "tienda": "Detalle Eterno",
+          "url": "https://detalleeterno.cl/",
+          "precio_clp": 29990,
+          "desde": "2026-12-08",
+          "anuncios": 1,
+          "nota": "Sigue activo (ID 3066100977089095). Único resultado en 'te amo en 100 idiomas' y 'collar 100 idiomas'. Web releída 2026-12-11: pack collar + rosa eterna LED $29.990; solo collar $24.990 → $19.990, oferta hasta el 15-dic, pago contra entrega.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=te%20amo%20en%20100%20idiomas&search_type=keyword_unordered&media_type=all · 2026-12-11 11:10"
+        },
+        {
+          "tienda": "Atrevitty",
+          "url": "https://atrevity.com/products/collar-corazon-a-mi-hija-caja-rosa-eterna",
+          "precio_clp": 39990,
+          "desde": "2025-11-15",
+          "anuncios": 21,
+          "nota": "Sigue anunciando y sube: 21 anuncios cargados en 'collar rosa eterna' (fechas 6, 9, 10 y 11-dic). Precios visibles en anuncios $39.990 / $49.990. 'Desde' de lecturas previas.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-11 11:10"
+        },
+        {
+          "tienda": "Caleni (calenishop.com)",
+          "url": "https://calenishop.com/es-cl/products/caja-regalo-eternal-rose-collar-con-doble-corazon-grabado",
+          "precio_clp": 44990,
+          "desde": "2026-10-05",
+          "anuncios": 10,
+          "nota": "10 anuncios (5 y 7-oct, 4 y 16-nov). Precio de la lectura del 7-dic, no visible hoy.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-11 11:10"
+        },
+        {
+          "tienda": "Julieta tendencias top (red Shopytic)",
+          "url": "https://www.shopytic.org/products/collar-rosa-eterna",
+          "precio_clp": 29990,
+          "desde": "2026-11-03",
+          "anuncios": 31,
+          "nota": "Producto distinto (collar dije rosa, sin caja LED). Hoy 31 anuncios cargados (del 3-nov al 11-dic, uno nuevo hoy). Precio del 7-dic.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-11 11:10"
+        },
+        {
+          "tienda": "Tienda Coeli (@coelijoyas)",
+          "url": null,
+          "precio_clp": null,
+          "desde": "2026-12-08",
+          "anuncios": 1,
+          "nota": "Concurso (9 al 14-dic), no venta.",
+          "lectura": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20rosa%20eterna&search_type=keyword_unordered&media_type=all · 2026-12-11 11:10"
+        }
+      ],
+      "meta_busquedas": {
+        "te amo en 100 idiomas": "~1 resultado: Detalle Eterno",
+        "collar 100 idiomas": "~1 resultado: Detalle Eterno",
+        "collar rosa eterna": "~87 resultados: Julieta 31, Atrevitty 21, Caleni 10, Detalle Eterno 1, Tienda Coeli 1, 2 anuncios ajenos (series cortas)"
+      },
+      "dropi": "sesion_cerrada",
+      "mayoristas": [
+        {
+          "sitio": "Distribuidora de Joyas (DJOYAS)",
+          "url": "https://distribuidoradejoyas.cl/inicio/24921-collar-de-plata-925-secreto-te-amo-en-100-idiomas.html",
+          "precio_1": 11400,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Releído 2026-12-11 11:15: Fuera de Stock, $11.400 IVA incluido, compra mínima $50.000. Plata 925 (otro nivel de producto)."
+        },
+        {
+          "sitio": "Depolix Chile (tienda online, no mayorista)",
+          "url": "https://depolix.com/products/collar-100-idiomas-te-amo",
+          "precio_1": 22990,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Solo collar: $22.990 (antes $29.990); 2 u $12.495 c/u, 3 u $11.664, 4 u $9.998, 6 u $8.332 c/u. Sirve de referencia de precio de venta, no de compra. Leído 2026-12-11 11:17."
+        },
+        {
+          "sitio": "MercadoLibre listado 'rosa eterna por mayoreo'",
+          "url": "https://listado.mercadolibre.cl/rosa-eterna-por-mayoreo",
+          "precio_1": 13948,
+          "precio_10": null,
+          "precio_50": null,
+          "factura": null,
+          "nota": "Pese al nombre, son ventas unitarias (rosa eterna con caja $13.948, con LED $14.990, 2 rosas LED $17.090). No hay precio por volumen. Leído 2026-12-11 11:14."
+        }
+      ],
+      "cuenta": {
+        "costo_set": 6300,
+        "margen_pct": 30.3,
+        "ganancia_clp": 12111,
+        "nota": "Costo Dropi del 2026-12-04 (99438 $3.500 + 50072 $2.800), no releído (sesión cerrada). formula_anuncios.py 39990 6300 --cpa 6000, con factura (sin factura 27,8% / $11.105)."
+      },
+      "alertas": [
+        "Detalle Eterno sigue con el mismo set a $29.990 (umbral de alerta), oferta hasta el 15-dic.",
+        "Dropi sigue pidiendo iniciar sesión (5.º día): sin precio ni stock de 99438 / 50072 ni respaldos. La muestra de la semana 1 vence el 14-dic y requiere que el dueño entre a Dropi.",
+        "Atrevitty no dejó de anunciar: sube a 21 anuncios cargados, uno nuevo hoy."
+      ],
+      "resumen": "Competencia sin cambios de precio: Detalle Eterno sigue con el set a $29.990 y Atrevitty acelera (21 anuncios, uno de hoy) a $39.990–$49.990. Dropi sigue con sesión cerrada y no aparece mayorista chileno con stock del set (DJOYAS sigue agotado)."
     }
   ]
 }
