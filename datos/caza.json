@@ -230,6 +230,15 @@
      "url": "https://pagaentucasachile.com/products/lentes-one-power-reader-winner",
      "precio_local": 25990,
      "leido": "2026-12-11"
+    },
+    {
+     "fuente": "dropdata",
+     "pais": "CL",
+     "tienda": "Dropi proveedor Valentina (ID 112148)",
+     "precio_proveedor": 3950,
+     "ventas_dia": 57,
+     "puesto": 32,
+     "leido": "2026-12-11"
     }
    ],
    "precio_venta_chile_clp": 29990,
@@ -244,7 +253,8 @@
     "tiene graduaciones (+1,0 a +3,0): son variantes como tallas",
     "verificar si el ISP regula lentes de lectura en Chile",
     "no prometer que 'se ajusta a cualquier graduación' (promesa dudosa de 'One Power')",
-    "pasa la cuenta solo si el anuncio por pedido cuesta ≤ $4.000 (a $29.990: 14% con $6.000)"
+    "pasa la cuenta solo si el anuncio por pedido cuesta ≤ $4.000 (a $29.990: 14% con $6.000)",
+    "Proveedor en Dropi Chile: $3.950 (ID 112148); a $29.990 gana $5.983 (19,9%), casi pasa"
    ],
    "id": "C-004",
    "fecha": "2026-12-11"
@@ -393,5 +403,42 @@
    "id": "C-008",
    "fecha": "2026-12-11"
   }
- ]
+ ],
+ "dropdata": {
+  "fecha": "2026-12-11",
+  "fuente": "https://www.dropdata.app/dashboard (cuenta gratis del dueño, solo lectura)",
+  "nota": "cuenta gratis: 2 productos abiertos del Top 25 (ventas 14 días) y 5 de ventas por día; el resto oculto. Día 11-dic: 20.713 unidades vendidas en Dropi Chile, 916 productos con ventas.",
+  "top": [
+   {
+    "puesto": 10,
+    "nombre": "Foco solar tipo cámara (sensor de movimiento)",
+    "id_dropi": 84431,
+    "proveedor": "Vida Y Hogar Spa",
+    "ventas_dia": 106,
+    "ventas_14d": 1990,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 18,
+    "nombre": "Verano 2 en 1 aire caliente y frío",
+    "id_dropi": 104131,
+    "proveedor": "Xiuju",
+    "ventas_dia": 84,
+    "ventas_14d": 1291,
+    "precio_proveedor": 11500
+   },
+   {
+    "puesto": 32,
+    "nombre": "Lente multifocal unidad",
+    "id_dropi": 112148,
+    "proveedor": "Valentina",
+    "ventas_dia": 57,
+    "precio_proveedor": 3950
+   }
+  ],
+  "cuentas": {
+   "lente_multifocal_29990_dropi_3950": "gana $5.983 (19,9%): casi pasa; pasa si el anuncio cuesta ≤ $5.988 por pedido",
+   "foco_solar_3x1_26990_dropi_10500": "ver commit; Looma Chile lo vende 3x1 a $26.990 (https://loomachile.com/products/foco-solar-tipo-camara, 2026-12-11)"
+  }
+ }
 }
