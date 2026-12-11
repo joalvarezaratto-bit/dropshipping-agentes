@@ -1,4 +1,173 @@
 {
- "rondas": [],
- "candidatos": []
+ "rondas": [
+  {
+   "fecha": "2026-12-11",
+   "hora": "15:37",
+   "fuentes": [
+    "meta",
+    "aliexpress (regalo)",
+    "mercadolibre (precio referencia)"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 164,
+   "candidatos": [
+    "C-001",
+    "C-002",
+    "C-003"
+   ],
+   "resumen": "Primera ronda: 78 anuncios CL y 86 MX; la mayoría cosmética/salud/muebles (descartados). Descartados también: podadora inalámbrica (AliExpress ~$41.000 sin batería, no da 4x), cabezal de ducha con filtro y escurridor enrollable (parecidos a vistos), consola retro (marcas ajenas), plantillas de juanetes (tallas)."
+  }
+ ],
+ "candidatos": [
+  {
+   "id": "C-001",
+   "fecha": "2026-12-11",
+   "nombre": "Gafas antideslumbrantes de visión nocturna para conducir (lente ámbar, UV400)",
+   "que_es": "Lentes con filtro amarillo/ámbar que reducen el encandilamiento de los focos al manejar de noche.",
+   "por_que_ganador": "Anuncio activo en México desde el 28-sep-2026 (Chacharitas MX, 74 días); en MercadoLibre Chile un listado lleva +1.000 vendidos y otros +25/+50; en AliExpress varios con 1K-3K+ vendidos y nota 4,6-4,7. Se explica en 10 segundos de video y se usa todo el año.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Chacharitas MX",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=%22pago%20contra%20entrega%22&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-28",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (listado +1000 vendidos)",
+     "url": "https://www.mercadolibre.cl/lentes-gafas-para-conducir-vision-nocturna-proteccion-uv400/up/MLCU108103157",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 10440
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "CLLOIO",
+     "url": "https://es.aliexpress.com/item/1005005346801164.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    }
+   ],
+   "precio_venta_chile_clp": 10440,
+   "precio_venta_es": "real (MercadoLibre Chile, listado +1000 vendidos, $10.440; otros listados $18.000-19.500)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005005771270436.html",
+    "precio_usd": null,
+    "precio_clp_listado": 1945,
+    "vendidos": "1K+",
+    "nota": 4.7,
+    "obs": "precio en CLP del listado; puede ser precio de bienvenida. Modelo de marca CLLOIO $8.800 (3K+, 4,6)"
+   },
+   "multiplo": 5.4,
+   "alertas": [
+    "precio AliExpress $1.945 sin confirmar si es precio normal",
+    "competencia alta en MercadoLibre ($10-19 mil)",
+    "no prometer 'ver mejor' ni beneficios médicos"
+   ]
+  },
+  {
+   "id": "C-002",
+   "fecha": "2026-12-11",
+   "nombre": "Corrector de postura de espalda ajustable (talla única)",
+   "que_es": "Banda elástica en forma de 8 que lleva los hombros hacia atrás; se usa bajo la ropa.",
+   "por_que_ganador": "Anuncio 'paga al recibir' activo en Chile desde el 9-jun-2026 (Innovarte, Posturex, 185 días); en MercadoLibre Chile listados con +1.000 y +500 vendidos; en AliExpress varios con 4K-6K+ vendidos y nota 4,5-4,9.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Innovarte (INNOVARTESANTIAGO.COM)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=%22paga%20al%20recibir%22&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-09",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (varios listados +1000 / +500 vendidos)",
+     "url": "https://listado.mercadolibre.cl/corrector-de-postura",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 7590
+    }
+   ],
+   "precio_venta_chile_clp": 7590,
+   "precio_venta_es": "real (MercadoLibre Chile: $6.979-7.590 los más vendidos; hasta $19.200 los acolchados)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006347412919.html",
+    "precio_usd": null,
+    "precio_clp_listado": 7100,
+    "vendidos": "4K+",
+    "nota": 4.5,
+    "obs": "hay listados a $1.168-2.475 (6K+, 4,9) que parecen precio de bienvenida"
+   },
+   "multiplo": 3.1,
+   "alertas": [
+    "mercado saturado y barato en MercadoLibre",
+    "con el precio normal confirmado no llega a 4x salvo versión acolchada a ~$19.000",
+    "sin promesas médicas ('reduce dolor')",
+    "revisar que sea talla única"
+   ]
+  },
+  {
+   "id": "C-003",
+   "fecha": "2026-12-11",
+   "nombre": "Pulsera italiana de eslabones (charm bracelet) de acero inoxidable + charms",
+   "que_es": "Pulsera de módulos cuadrados que se arma y personaliza agregando eslabones con dijes (corazón, mariposa, letras).",
+   "por_que_ganador": "Entre lo más vendido de AliExpress en 'regalo': base con 20K+ vendidos y nota 4,9, charms sueltos con 10K+ vendidos. En Chile se vende como 'pulsera italiana' (Fablinks 9 mm a $23.427 en MercadoLibre, charms a $1.900-5.300). Regalo de todo el año, se ajusta quitando eslabones (sin tallas).",
+   "evidencia": [
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "pulsera base",
+     "url": "https://es.aliexpress.com/item/1005007793958452.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "global",
+     "tienda": "charms circón",
+     "url": "https://es.aliexpress.com/item/1005009392358240.html",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre (Fablinks 9mm)",
+     "url": "https://www.mercadolibre.cl/p/MLC2134707238",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 23427
+    }
+   ],
+   "precio_venta_chile_clp": 23427,
+   "precio_venta_es": "real (MercadoLibre Chile, Pulsera Italiana Fablinks 9mm $23.427)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007793958452.html",
+    "precio_usd": null,
+    "precio_clp_listado": 2719,
+    "vendidos": "20K+",
+    "nota": 4.9
+   },
+   "multiplo": 8.6,
+   "alertas": [
+    "no decir plata 925 (es acero)",
+    "sin anuncios Meta verificados todavía en Chile: buscar en próxima ronda",
+    "no usar nombres de marca (Nomination/Fablinks)"
+   ]
+  }
+ ]
 }
