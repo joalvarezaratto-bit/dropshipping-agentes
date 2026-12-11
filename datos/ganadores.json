@@ -1,0 +1,69 @@
+{
+ "productos": [
+  {
+   "id": "G-001",
+   "caza_id": null,
+   "tablero_id": "P-222",
+   "nombre": "Set regalo: collar 'Te amo en 100 idiomas' + caja rosa eterna con luz LED",
+   "que_es": "Collar con dije corazón que proyecta 'te amo' en 100 idiomas, dentro de un set con caja de rosa eterna iluminada (LED a pila).",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Atrevitty",
+     "url": "https://atrevity.com",
+     "desde": "2025-07-31",
+     "anuncios": 21,
+     "precio_local": 39990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Detalle Eterno",
+     "desde": "2026-12-08",
+     "precio_local": 29990,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Caleni",
+     "precio_local": 44990,
+     "leido": "2026-12-07"
+    },
+    {
+     "fuente": "aliexpress",
+     "url": "https://es.aliexpress.com/item/1005005522783254.html",
+     "vendidos": "+1.000",
+     "nota": 4.7,
+     "calificaciones": 143,
+     "leido": "2026-12-04"
+    }
+   ],
+   "precio_venta_chile_clp": 39990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005005522783254.html",
+    "nota": 4.7
+   },
+   "multiplo": 6.3,
+   "legal": {
+    "pasa": true,
+    "nota": "joyería de fantasía + caja con LED a pila; no decir plata 925"
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-04",
+     "nota": "P-222: Juez viejo HOLD 58; costo Dropi Oferfly $6.300 (99438+50072)"
+    },
+    {
+     "fecha": "2026-12-11",
+     "nota": "sistema nuevo: buscar proveedores fuera de Dropi (AliExpress, CJ, Alibaba, Chile) con contacto"
+    }
+   ]
+  }
+ ]
+}
