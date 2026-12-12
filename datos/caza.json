@@ -192,6 +192,31 @@
     "C-018"
    ],
    "resumen": "Dropdata mostró la rasuradora femenina recargable subiendo 116 puestos en Dropi Chile y Meta confirma 9 tiendas chilenas (Pulpería Urbana desde septiembre) y una en Colombia desde julio: C-018, pero a $19.990-27.990 (precio bajo, 1,8x AliExpress). Descartados: cosmetiquero con espejo LED (Trupea CO desde agosto a COP 96.900; 3 tiendas CL a $27.990-34.990 pero AliExpress lo vende a $41.100) y lo abierto en Dropdata que es vetado (Nerve Support y shilajit = suplementos; spray antihongos = medicamento; luces de cortina = temporada navideña)."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "12:45",
+   "fuentes": [
+    "meta CL '\"44.990\" envío gratis' (64 anuncios, casi todo marcas)",
+    "meta PE 'pago contra entrega' (61 anuncios)",
+    "meta ES 'contra reembolso envío gratis' (70 anuncios)",
+    "shopify .json (moonlightlove.es, jupplies.com, globalgoods.cl, bienbuenochile.com, rescoldo.store, thenewtrendchile.com, flashstorecl.com, chiletrend.org/shopytic.org)",
+    "meta CL por producto: lámpara de techo recargable (0), luz techo sensor recargable (0), foco recargable sensor (2), organizador de carteras (4), cepillo parrilla (≈7 páginas), reloj dorado mujer (54)",
+    "meta CL '\"49.990\" pagas al recibir' (5)",
+    "aliexpress (cepillo eléctrico parrilla, reloj mujer dorado diamantes)",
+    "dropdata: no (ya leído hoy 09:40)",
+    "Chrome: una llamada se colgó 15 min; comprahoychile.net .json no cargó"
+   ],
+   "paises": [
+    "CL",
+    "PE",
+    "ES"
+   ],
+   "leidos": 256,
+   "candidatos": [
+    "C-019"
+   ],
+   "resumen": "PE y ES dieron casi solo marcas propias, ropa y suplementos. En Chile salió el cepillo eléctrico de rodillo para parrilla (6 tiendas: Faro Express desde 13-ago, Rescoldo/thenewtrendchile $39.990, bienbueno $37.990) pero AliExpress lo vende a $32.000-47.000 (~1x): descartado; queda C-019, reloj dorado de mujer con brillantes ($39.990-49.990, varias páginas desde 23-oct) con modelo de AliExpress por confirmar."
   }
  ],
  "candidatos": [
@@ -1248,6 +1273,77 @@
     "precio bajo (<$30.000)",
     "no llega a 4x AliExpress (1,8x); con costo Dropi $4.200 sería ~6x y costo 17% del precio",
     "cuidado personal: sin promesas médicas"
+   ]
+  },
+  {
+   "id": "C-019",
+   "fecha": "2026-12-12",
+   "nombre": "Reloj dorado de mujer con brillantes (cuarzo, estilo joya, sin marca)",
+   "que_es": "Reloj de pulsera dorado para mujer con piedras tipo diamante en caja y correa, se vende como regalo con presentación.",
+   "por_que_ganador": "Varias páginas chilenas tipo 'creadora/recomendaciones' lo anuncian con el mismo texto desde el 23-oct-2026 (≈50 días) y una tienda lo vende a $39.990 con producto creado el 16-jun-2026; otra tienda empuja un modelo parecido (Montrée Gold) a $49.990 desde el 27-nov. Regalo de todo el año, liviano, sin tallas. Ojo: no se confirmó que todas las páginas vendan el mismo modelo exacto.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Carolina Ramos - Creadora",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-23",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Julieta tendencias top",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-28",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lo Necesitas / Recomendaciones de Sofia / Josefina - Creadora",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-14",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Shopytic / Chiletrend (Reloj Belbi™, Shopify .json)",
+     "url": "https://www.shopytic.org/products/reloj-mujer",
+     "desde": "2026-06-16",
+     "anuncios": null,
+     "precio_local": 39990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Karina tendencias Chile / Tania Recomendaciones Top / Compras pro → comprahoychile.net (Montrée Gold™)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=%2249.990%22%20pagas%20al%20recibir&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-27",
+     "anuncios": 3,
+     "precio_local": 49990
+    }
+   ],
+   "precio_venta_chile_clp": 39990,
+   "precio_venta_es": "real (shopytic.org/products/reloj-mujer, $39.990, tachado $69.980, leído 2026-12-12)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009851196099.html",
+    "precio_usd": null,
+    "precio_clp": 7800,
+    "vendidos": "316",
+    "nota": 4.8,
+    "comentario": "parecido (UTHAI con brillantes), no el mismo modelo confirmado; rango de relojes dorados con brillantes en AliExpress $2.300-21.000 CLP, los más vendidos <700 vendidos"
+   },
+   "multiplo": 5.1,
+   "alertas": [
+    "modelo exacto no confirmado en AliExpress",
+    "menos de 1.000 vendidos en AliExpress",
+    "revisar que no imite diseño de marca",
+    "a pila (no SEC)"
    ]
   }
  ],
