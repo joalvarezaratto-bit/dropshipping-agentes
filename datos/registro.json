@@ -5384,6 +5384,18 @@
    ],
    "fallas": [],
    "resumen": "C-010 pasa a busca_proveedor (G-011); C-009 y C-011 descartados. G-005 descartado: gana solo 9% por venta. Abogado del diablo llegó después y confirmó el descarte."
+  },
+  {
+   "inicio": "2026-12-12T04:28:41Z",
+   "fin": "2026-12-12T04:45:00Z",
+   "escuela": "Contra entrega y dropshipping en Latinoamérica",
+   "candidatos_revisados": 3,
+   "nuevos_ganadores": 1,
+   "fichas": [],
+   "fallas": [
+    "Escuela no pudo abrir andreybusiness.com ni tiendanube.com (red)"
+   ],
+   "resumen": "Clase de Escuela sobre contra entrega; C-012 (G-013) pasa a buscar proveedor, C-013 y C-014 descartados. Sin fichas: no hay proveedores nuevos."
   }
  ]
 }

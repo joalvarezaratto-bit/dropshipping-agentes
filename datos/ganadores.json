@@ -645,6 +645,212 @@
      "nota": "Legal no pasa (SAG/Meta) y múltiplo 1,3 (< 4)."
     }
    ]
+  },
+  {
+   "id": "G-013",
+   "caza_id": "C-012",
+   "nombre": "Líquido/resina reparador de grietas de parabrisas (kit)",
+   "que_es": "Resina líquida para sellar piquetes y grietas pequeñas del parabrisas en ~20 minutos, sin taller.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bien Bueno (bienbuenochile.com)",
+     "url": "https://bienbuenochile.com/products/liquido-reparacion-de-vidrios-rotos-para-autos",
+     "desde": "2026-09-26",
+     "anuncios": 6,
+     "precio_local": 25990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: precio 25.990, tachado 40.000, producto creado 2025-06-02; misma ficha en buenasofertas.shop"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Detodo",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reparador%20de%20vidrio%20parabrisas&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-09",
+     "anuncios": 10,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Te lo recomiendo",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reparador%20de%20vidrio%20parabrisas&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-20",
+     "anuncios": 11,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "EC",
+     "tienda": "ZENVO EC",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EC&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-25",
+     "anuncios": 2,
+     "leido": "2026-12-11",
+     "nota": "ids 4536359236688096 y 1603445521111315; envío gratis + paga al recibir"
+    }
+   ],
+   "precio_venta_chile_clp": 25990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008558853408.html",
+    "precio_usd": null,
+    "precio_clp": 2013,
+    "vendidos": "2K+",
+    "nota": 4.9,
+    "obs": "precio en CLP del listado (sin marca 'nuevo comprador'); otros listados 10K+ vendidos a $1.168 eran precio nuevo comprador, no se usan"
+   },
+   "multiplo": 12.9,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Resina química: SDS, rotulado español, confirmar courier; no prometer seguridad vehicular ni marcas."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Legal en riesgo (químico: pedir SDS, etiqueta en español, courier; sin promesas de seguridad vehicular). Múltiplo 12,9; 76 días de anuncios en CL, 7+ páginas.",
+   "creado": "2026-12-12",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "Legal en riesgo (químico: pedir SDS, etiqueta en español, courier; sin promesas de seguridad vehicular). Múltiplo 12,9; 76 días de anuncios en CL, 7+ páginas."
+    }
+   ]
+  },
+  {
+   "id": "G-014",
+   "caza_id": "C-013",
+   "nombre": "Cepillo eléctrico giratorio de limpieza 9 en 1 (inalámbrico, mango extensible)",
+   "que_es": "Cepillo recargable con cabezales intercambiables y mango largo para fregar baño, ducha, azulejos y cocina sin agacharse.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "FreshWave",
+     "url": "https://freshwaveservice.com/collections/all",
+     "desde": "2026-07-04",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Room Essentials.cl",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cepillo%20el%C3%A9ctrico%20de%20limpieza&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-13",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Tienda Balki (balkichile.com)",
+     "url": "https://balkichile.com/products/cepillo-electrico-recargable-para-limpie",
+     "desde": "2026-10-11",
+     "anuncios": 1,
+     "precio_local": 24990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 24.990 (tachado 34.990), creado 2026-09-24, 'CleanPro 7 en 1'"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lumena (lumenachile.com)",
+     "url": "https://lumenachile.com/products/9en1-multiclean",
+     "desde": "2026-11-17",
+     "anuncios": 1,
+     "precio_local": 29990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 29.990 (tachado 49.990), creado 2026-05-29"
+    },
+    {
+     "fuente": "aliexpress",
+     "url": "https://es.aliexpress.com/item/1005007039765295.html",
+     "vendidos": "4K+",
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007039765295.html",
+    "precio_usd": null,
+    "precio_clp": 42400,
+    "vendidos": "4K+",
+    "nota": 4.9,
+    "obs": "precios AliExpress en Chile 27.600-42.400 CLP: MÁS caro que el precio de venta en tiendas chilenas"
+   },
+   "multiplo": 0.7,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Batería recargable: avisar SEC, rotulado español."
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 0,7 (<4): tiendas chilenas lo venden bajo el precio de AliExpress. Además batería recargable (SEC).",
+   "creado": "2026-12-12",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "Múltiplo 0,7 (<4): tiendas chilenas lo venden bajo el precio de AliExpress. Además batería recargable (SEC)."
+    }
+   ]
+  },
+  {
+   "id": "G-015",
+   "caza_id": "C-014",
+   "nombre": "Lonchera eléctrica portátil (calienta o cocina al vapor, acero inoxidable)",
+   "que_es": "Lonchera que se enchufa y calienta o cocina el almuerzo al vapor (versión de 2-3 niveles).",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "EC",
+     "tienda": "Marketplace BM (ventasbm.shop)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EC&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-07",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://pulperiaurbana.cl/products/lonchera-electrica-portatil-calentadora",
+     "desde": "2026-11-29",
+     "anuncios": 10,
+     "precio_local": 24990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 24.990 (tachado 49.990), creado 2026-11-24"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Nyko",
+     "url": "https://nyko.cl/producto/lonchera-electrica-portatil-calentadora/",
+     "desde": "2026-12-03",
+     "anuncios": 12,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "aliexpress": {
+    "url": null,
+    "precio_usd": null,
+    "vendidos": null,
+    "nota": null,
+    "obs": "no revisado en esta ronda"
+   },
+   "multiplo": 0,
+   "legal": {
+    "veredicto": "no_pasa",
+    "nota": "Se enchufa a la red: descarte por SEC; requeriría certificado SEC y grado alimenticio."
+   },
+   "estado": "descartado",
+   "motivo": "No pasa legal: se enchufa a la red y calienta, toca alimentos (SEC + grado alimenticio). Además en Chile aún sin 30 días y sin precio AliExpress.",
+   "creado": "2026-12-12",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "No pasa legal: se enchufa a la red y calienta, toca alimentos (SEC + grado alimenticio). Además en Chile aún sin 30 días y sin precio AliExpress."
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-11",
+ "ultima_fecha": "2026-12-12",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -29,6 +29,25 @@
    ],
    "cambia_regla": [],
    "resumen": "Fuentes casi todas opinión; no hay conflicto con reglas. Útil: contar páginas, tramos 30-60/60-90/90+, filtrar Chile+español, lo visto en otros países = vigilar."
+  },
+  {
+   "fecha": "2026-12-12",
+   "tema": "Contra entrega y dropshipping en Latinoamérica",
+   "lecciones": [
+    "Casi todas las cifras públicas de rechazo en Chile vienen de un solo autor (Andrey Business) que promueve Dropi y Releasit con afiliados; no hay datos independientes de couriers: tratarlas como indicios (opinión, https://www.andreybusiness.com/chile/blog/dropshipping-chile-2026-guia-completa, 2026-12-12)",
+    "Rechazo/devolución en contra entrega reportado en 20-45% (5-15% con pago anticipado); meta sana bajo 25%. Nuestro supuesto de 20% es optimista: simular también 30% y 40% (opinión, https://www.andreybusiness.com/colombia/blog/que-de-devoluciones-es-sano-en-una-tienda-de-dropshipping-contra-entrega, 2026-12-12)",
+    "Confirmar rápido importa: entrega 68-78% si se confirma en menos de 2 h, 50-62% si tarda más de 6 h, 40-50% sin confirmar (opinión, https://www.andreybusiness.com/blog/chat-center-whatsapp-confirmacion-pedidos-2026, 2026-12-12)",
+    "Casos autorreportados (no verificables): devolución de 32% a 22% y de 35% a 12% confirmando por WhatsApp en 4-8 h (opinión, https://www.andreybusiness.com/blog/reducir-devoluciones-dropshipping-contra-entrega-2026, 2026-12-12)",
+    "Tope práctico: un dropshipper solo confirma bien unos 30-50 pedidos al día; relevante para PA-01 si sube el volumen (opinión, https://www.andreybusiness.com/blog/chat-center-whatsapp-confirmacion-pedidos-2026, 2026-12-12)",
+    "Comisión de recaudo contra entrega: Chilexpress y Dropi cobran ~2-5% del pedido además del flete; sin tarifa oficial publicada, pedir cotización escrita a cada courier (opinión, https://www.andreybusiness.com/blog/chilexpress-dropshipping-contra-entrega-2026, 2026-12-12)",
+    "Chilexpress: mayor cobertura pero débil en novedades (dirección errónea, rechazo); Starken y Blue Express suelen ser más baratos sin apuro (opinión, https://www.tiendanube.com/blog/empresa-de-encomiendas-mas-barata-en-chile/, 2026-12-12)",
+    "Límite: no se pudieron abrir andreybusiness.com ni tiendanube.com (red de la sesión); lecciones salen de resúmenes de búsqueda (dato, 2026-12-12)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": [
+    "Mostrar en la ficha un escenario de 30% de rechazo (hoy 20%, recaudo 3%) y marcar LISTO solo si sigue ganando ≥20% y ≥$3.000, o aclarar que depende de confirmar en <2 h (fuente: andreybusiness.com, opinión)"
+   ],
+   "resumen": "No hay datos independientes de rechazo contra entrega en Chile; un blog con afiliados da 20-45% y mejor entrega si se confirma por WhatsApp en <2 h. Conviene simular 30% de rechazo y pedir tarifas de recaudo por escrito."
   }
  ],
  "fuentes_de_ganadores": [
@@ -53,5 +72,10 @@
    "url": "https://www.minea.com/es/encontrar-productos-ganadores-facebook-ads"
   }
  ],
- "propuestas": []
+ "propuestas": [
+  {
+   "fecha": "2026-12-12",
+   "propuesta": "Mostrar en la ficha un escenario de 30% de rechazo (hoy 20%, recaudo 3%) y marcar LISTO solo si sigue ganando ≥20% y ≥$3.000, o aclarar que depende de confirmar en <2 h (fuente: andreybusiness.com, opinión)"
+  }
+ ]
 }

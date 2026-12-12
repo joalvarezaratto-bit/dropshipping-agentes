@@ -30,3 +30,13 @@ Cada lección lleva si es dato u opinión, la fuente y la fecha. El Juez y el Ca
 
 ## Casos reales de tiendas chilenas
 - Con anuncios de 30+ días en Chile (Biblioteca de Meta, 2026-12-11): gafas multifocales fotocromáticas (8 tiendas, desde jun-2026, $25.990–29.990), cinta selladora de baño (9 tiendas, desde jul-2026, $20.990–22.990; Sodimac la tiene a $12.990), luces con sensor de movimiento (17 tiendas, desde oct-2025, ~$14.990), mini motosierra a batería (5 tiendas, $29.990–34.990), kit guardabarros x4 (Shopytic, $34.990), tapetes absorbentes (Hokage, desde abr-2026), aspiradora portátil 3 en 1 (Rayzer $19.990, 8 tiendas) (dato propio).
+
+## Contra entrega y dropshipping en Latinoamérica
+- Casi todas las cifras públicas de rechazo en Chile vienen de un solo autor (Andrey Business) que promueve Dropi y Releasit con afiliados; no hay datos independientes de couriers: tratarlas como indicios (opinión, https://www.andreybusiness.com/chile/blog/dropshipping-chile-2026-guia-completa, 2026-12-12)
+- Rechazo/devolución en contra entrega reportado en 20-45% (5-15% con pago anticipado); meta sana bajo 25%. Nuestro supuesto de 20% es optimista: simular también 30% y 40% (opinión, https://www.andreybusiness.com/colombia/blog/que-de-devoluciones-es-sano-en-una-tienda-de-dropshipping-contra-entrega, 2026-12-12)
+- Confirmar rápido importa: entrega 68-78% si se confirma en menos de 2 h, 50-62% si tarda más de 6 h, 40-50% sin confirmar (opinión, https://www.andreybusiness.com/blog/chat-center-whatsapp-confirmacion-pedidos-2026, 2026-12-12)
+- Casos autorreportados (no verificables): devolución de 32% a 22% y de 35% a 12% confirmando por WhatsApp en 4-8 h (opinión, https://www.andreybusiness.com/blog/reducir-devoluciones-dropshipping-contra-entrega-2026, 2026-12-12)
+- Tope práctico: un dropshipper solo confirma bien unos 30-50 pedidos al día; relevante para PA-01 si sube el volumen (opinión, https://www.andreybusiness.com/blog/chat-center-whatsapp-confirmacion-pedidos-2026, 2026-12-12)
+- Comisión de recaudo contra entrega: Chilexpress y Dropi cobran ~2-5% del pedido además del flete; sin tarifa oficial publicada, pedir cotización escrita a cada courier (opinión, https://www.andreybusiness.com/blog/chilexpress-dropshipping-contra-entrega-2026, 2026-12-12)
+- Chilexpress: mayor cobertura pero débil en novedades (dirección errónea, rechazo); Starken y Blue Express suelen ser más baratos sin apuro (opinión, https://www.tiendanube.com/blog/empresa-de-encomiendas-mas-barata-en-chile/, 2026-12-12)
+- Límite: no se pudieron abrir andreybusiness.com ni tiendanube.com (red de la sesión); lecciones salen de resúmenes de búsqueda (dato, 2026-12-12)
