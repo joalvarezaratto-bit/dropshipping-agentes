@@ -118,6 +118,33 @@
     "C-016"
    ],
    "resumen": "MX y CO dieron poco nuevo (mucho ya visto: callos, juanetes/neuropatía con promesas médicas, filtro de ducha, gafas). En Chile salen dos productos con muchas tiendas (antena TV digital: 8 tiendas; foco solar tipo cámara: 4) pero ambos se venden bajo $30.000 y no llegan a 4x."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "03:32",
+   "fuentes": [
+    "meta PE 'pago contra entrega' (89 anuncios)",
+    "meta ES 'contra reembolso' (108 anuncios)",
+    "meta CL 'carillas dentales'",
+    "meta CL/ALL 'guía de corte amoladora' (sin tiendas en CL)",
+    "meta CL '\"59.990\" envío gratis' (56 anuncios, nada útil)",
+    "meta CL 'tendedero paga al recibir' (0)",
+    "meta ES 'tendedero vertical'",
+    "shopify .json (topicks, multiplazaes)",
+    "aliexpress (carillas removibles; más vendidos 'auto' y 'organizador')",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome lento: una búsqueda tardó 15 min en responder"
+   ],
+   "paises": [
+    "PE",
+    "ES",
+    "CL"
+   ],
+   "leidos": 360,
+   "candidatos": [
+    "C-017"
+   ],
+   "resumen": "PE y ES dieron casi solo productos ya vistos, de marca propia o vetados (suplementos, cosmética, ropa con tallas). Único nuevo: carillas removibles (3 páginas ES desde agosto + Topicks Chile), pero a $29.990 el 2x1 y 3,5x: precio bajo."
   }
  ],
  "candidatos": [
@@ -998,6 +1025,72 @@
     "no pasa 4x: se vende en packs 2x1/3x1, ~1x por unidad contra AliExpress",
     "solar con batería (revisar SEC)",
     "no prometer seguridad/disuasión garantizada"
+   ]
+  },
+  {
+   "id": "C-017",
+   "fecha": "2026-12-12",
+   "nombre": "Carillas dentales removibles a presión (funda cosmética de sonrisa, sin pegamento, talla única)",
+   "que_es": "Funda de silicona/resina que se pone sobre los dientes para verse más blancos y parejos; removible y reutilizable. Se entiende en un video de 10 segundos.",
+   "por_que_ganador": "El mismo texto de anuncio lo usan 3 páginas en España (desde 25-08-2026, ~3,5 meses activas, una de ellas apunta a Colombia) y en Chile Topicks lo vende con 'paga al recibir' desde el 13-11-2026 (2 anuncios). AliExpress 2.000+ vendidos.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Wells-Farma",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=contra%20reembolso&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-25",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Instituto Salud y Bien Estar Colombia",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=contra%20reembolso&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-25",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "NatureVibes",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=contra%20reembolso&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-14",
+     "anuncios": 1,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/carillas-snap-on-smile",
+     "desde": "2026-11-13",
+     "anuncios": 2,
+     "precio_local": 29990,
+     "nota": "2x1 a $29.990 (tachado $49.990); producto creado en Shopify 2026-11-13"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (Topicks, 2x1, https://topicks.cl/products/carillas-snap-on-smile.json leído 2026-12-12)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007975225775.html",
+    "precio_usd": null,
+    "precio_clp": 4254,
+    "vendidos": "2.000+",
+    "nota": 4.4,
+    "valoraciones": 539,
+    "precio_nota": "precio normal $4.254 CLP (solo superior); $3.182 es oferta nuevo comprador, no se usa"
+   },
+   "multiplo": 3.5,
+   "alertas": [
+    "precio bajo (<$30.000; 2x1 a $29.990)",
+    "múltiplo 3,5x con 2 unidades (no llega a 4x)",
+    "nota AliExpress 4,4 (<4,5)",
+    "no usar el nombre 'Snap On Smile' (marca ajena): vender genérico",
+    "contacto con la boca: sin promesas dentales ni de salud; solo 'efecto visual'",
+    "señal en Chile aún <30 días (desde 13-11-2026)"
    ]
   }
  ],
