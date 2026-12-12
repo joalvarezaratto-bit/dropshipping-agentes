@@ -570,13 +570,17 @@
     "veredicto": "pasa",
     "nota": "Accesorio manual de silicona; dispensador solo para gel del cliente, sin claims de piel."
    },
-   "estado": "busca_proveedor",
-   "motivo": "Pasa legal y múltiplo 6,7 (estimado); anuncios en España desde 2025-05 (19 meses), AliExpress 20K+ vendidos, 4,9. Sin tienda chilena: precio de venta estimado, vigilar en Chile.",
+   "estado": "descartado",
+   "motivo": "Pierde $8.729 por venta; en Chile se ve similar en Easy a $3.990 (12-dic); sin anuncios chilenos. Reabrir solo con precio real en Chile ≥ $25.000 y costo mayorista con envío.",
    "creado": "2026-12-12",
    "historial": [
     {
      "fecha": "2026-12-12",
      "nota": "Pasa legal y múltiplo 6,7 (estimado); anuncios en España desde 2025-05 (19 meses), AliExpress 20K+ vendidos, 4,9. Sin tienda chilena: precio de venta estimado, vigilar en Chile."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Juez DESCARTAR; Abogado lo tumba"
     }
    ]
   },
@@ -706,13 +710,17 @@
     "veredicto": "en_riesgo",
     "nota": "Resina química: SDS, rotulado español, confirmar courier; no prometer seguridad vehicular ni marcas."
    },
-   "estado": "busca_proveedor",
+   "estado": "falta",
    "motivo": "Legal en riesgo (químico: pedir SDS, etiqueta en español, courier; sin promesas de seguridad vehicular). Múltiplo 12,9; 76 días de anuncios en CL, 7+ páginas.",
    "creado": "2026-12-12",
    "historial": [
     {
      "fecha": "2026-12-12",
      "nota": "Legal en riesgo (químico: pedir SDS, etiqueta en español, courier; sin promesas de seguridad vehicular). Múltiplo 12,9; 76 días de anuncios en CL, 7+ páginas."
+    },
+    {
+     "fecha": "2026-12-12",
+     "nota": "Juez FALTA; Abogado: en Sodimac $7.990 y MercadoLibre $5.351-7.990 (12-dic) vs nuestro $25.990"
     }
    ]
   },
@@ -1109,6 +1117,197 @@
     {
      "fecha": "2026-12-12",
      "nota": "descartado en turno: legal no pasa (uso en la boca, ISP/salud, políticas de Meta); además múltiplo 3,5 (<4)"
+    }
+   ]
+  },
+  {
+   "id": "G-019",
+   "caza_id": "C-018",
+   "nombre": "Rasuradora/depiladora femenina recargable 2 en 1 (doble cabezal, uso seco y ducha)",
+   "que_es": "Afeitadora eléctrica para mujer con dos cabezales (recortar y rasurar), recargable, para piernas, axilas y bikini. Liviana, sin tallas.",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, proveedor Meibo Cl, ID 188576)",
+     "url": "https://www.dropdata.app/dashboard",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 4200,
+     "nota": "precio proveedor; 120 ventas el 12-dic, puesto #8 del día",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://pulperiaurbana.cl/products/j-rasuradora-femenina-adios-pelitos",
+     "desde": "2026-09-08",
+     "anuncios": 15,
+     "precio_local": 27990,
+     "nota": "producto creado 2026-08-26, tachado $55.980",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "AlunaBeauty",
+     "url": "https://alunabeauty.cl/products/rasuradora-2-en-1",
+     "desde": "2026-10-30",
+     "anuncios": 5,
+     "precio_local": 24990,
+     "nota": "producto creado 2026-09-19, tachado $49.990",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hojalá",
+     "url": "https://hojala.cl/products/t-rasuradora-femenina-femme-recargable",
+     "desde": "2026-12-09",
+     "anuncios": 2,
+     "precio_local": 19990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Baul Del Hogar",
+     "url": "https://bauldelhogar.com/products/rasuradora-femenina-adios-pelitos",
+     "desde": "2026-12-11",
+     "anuncios": 10,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Emma'Store",
+     "url": "https://emmastore.cl/products/depiladora-electrica-2-en-1-mujer",
+     "desde": "2026-11-27",
+     "anuncios": 2,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lumen Tienda",
+     "url": "https://lumentienda.cl/producto/rasuradora-femenina",
+     "desde": "2026-12-10",
+     "anuncios": 5,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Euforiashop.co (BellaLuxe)",
+     "url": "https://www.euforiashop.co/products/bellaluxe®-maquina-de-afeitar-doble-cabeza",
+     "desde": "2026-07-04",
+     "anuncios": 1,
+     "precio_local": null,
+     "nota": "anuncio con pago contra entrega",
+     "leido": "2026-12-12"
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010007827817.html",
+    "precio_usd": null,
+    "precio_clp": 15490,
+    "vendidos": "3K+",
+    "nota": 4.5,
+    "comentario": "precio normal $15.490 CLP ($13.100 con descuento de nuevo comprador, no usado); otro modelo 1005012655674274: $21.004 normal, 3K+ vendidos, nota 4,9"
+   },
+   "multiplo": 1.8,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Recargable USB: no se descarta por SEC. Pedir cargador/batería certificados y manual en español; si trae cargador de pared, revisión SEC estricta. No prometer 'depilación permanente' ni 'sin dolor'. Solo el aparato."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Más de 30 días de anuncios en Chile y legal en_riesgo. Múltiplo 1,8x vs AliExpress, pero con proveedor Dropi $4.200 sería ~6x: buscar proveedor barato.",
+   "creado": "2026-12-12",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "Creado desde C-018"
+    }
+   ]
+  },
+  {
+   "id": "G-020",
+   "caza_id": "C-019",
+   "nombre": "Reloj dorado de mujer con brillantes (cuarzo, estilo joya, sin marca)",
+   "que_es": "Reloj de pulsera dorado para mujer con piedras tipo diamante en caja y correa, se vende como regalo con presentación.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Carolina Ramos - Creadora",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-23",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Julieta tendencias top",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-28",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lo Necesitas / Recomendaciones de Sofia / Josefina - Creadora",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reloj%20dorado%20mujer&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-14",
+     "anuncios": null,
+     "precio_local": null
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Shopytic / Chiletrend (Reloj Belbi™, Shopify .json)",
+     "url": "https://www.shopytic.org/products/reloj-mujer",
+     "desde": "2026-06-16",
+     "anuncios": null,
+     "precio_local": 39990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Karina tendencias Chile / Tania Recomendaciones Top / Compras pro → comprahoychile.net (Montrée Gold™)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=%2249.990%22%20pagas%20al%20recibir&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-27",
+     "anuncios": 3,
+     "precio_local": 49990
+    }
+   ],
+   "precio_venta_chile_clp": 39990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009851196099.html",
+    "precio_usd": null,
+    "precio_clp": 7800,
+    "vendidos": "316",
+    "nota": 4.8,
+    "comentario": "parecido (UTHAI con brillantes), no el mismo modelo confirmado; rango de relojes dorados con brillantes en AliExpress $2.300-21.000 CLP, los más vendidos <700 vendidos"
+   },
+   "multiplo": 5.1,
+   "legal": {
+    "veredicto": "pasa",
+    "nota": "Reloj a pila sin marca. No imitar marcas de lujo; decir 'dorado' y 'cristales', no 'oro' ni 'diamantes'; garantía 6 meses; avisar pila de botón."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Más de 30 días de anuncios en Chile y legal pasa. Falta confirmar el modelo exacto en AliExpress.",
+   "creado": "2026-12-12",
+   "historial": [
+    {
+     "fecha": "2026-12-12",
+     "nota": "Creado desde C-019"
     }
    ]
   }

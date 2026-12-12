@@ -5416,6 +5416,27 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Sin candidatos nuevos del Cazador ni lecturas nuevas de proveedores; no hubo fichas. G-011 y G-013 siguen esperando al Buscador de proveedores."
+  },
+  {
+   "inicio": "2026-12-12T16:28:39Z",
+   "fin": "2026-12-12T16:28:39Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 2,
+   "nuevos_ganadores": 2,
+   "fichas": [
+    {
+     "id": "G-011",
+     "veredicto": "DESCARTAR"
+    },
+    {
+     "id": "G-013",
+     "veredicto": "FALTA"
+    }
+   ],
+   "fallas": [
+    "Abogado: Easy/MercadoLibre bloqueados, precios de resúmenes de buscador"
+   ],
+   "resumen": "Entran G-019 (rasuradora) y G-020 (reloj) a búsqueda de proveedor. G-011 descartado; G-013 queda FALTA por competencia barata en Sodimac."
   }
  ]
 }
