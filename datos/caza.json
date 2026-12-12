@@ -167,6 +167,31 @@
    "leidos": 194,
    "candidatos": [],
    "resumen": "Ronda sin candidatos nuevos: EC dio casi solo ya vistos (cepillo de vapor mascotas, cortina mosquitera magnética, mini plancha) o vetados (suplementos, calzado con tallas, réplicas Makita/DeWalt). En CL hay productos con varias tiendas pero ninguno llega a 4x: papel adhesivo antigrasa de cocina (3 tiendas, Hogar y Chiches con anuncios desde 20-mar-2026, $19.990-24.990 el 2x1 vs ~$5.100 CLP el rollo en AliExpress, ~2x), lima eléctrica de uñas para perros (menzaro.com $24.990 desde 28-oct vs $9.500-10.600 en AliExpress, ~2,5x), torno de uñas eléctrico (5 tiendas CL a $13.990-32.990 vs $5.700-32.400 en AliExpress) y organizador vertical de baño junto al WC (5 tiendas CL a $17.990-29.990 desde 28-ago, voluminoso, no se encontró el mismo modelo en AliExpress)."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "09:40",
+   "fuentes": [
+    "dropdata.app/dashboard (vista gratis: 2 del Top 25 + abiertos del día)",
+    "meta CL 'rasuradora femenina' (49 anuncios, 9 páginas)",
+    "meta MX 'pago contra entrega' (55 anuncios)",
+    "meta CO 'pago contra entrega' (87 anuncios)",
+    "meta CL 'cosmetiquero espejo led' (12 anuncios)",
+    "shopify .json (pulperiaurbana, alunabeauty, hojala, trupea, maxitiendago, decystore; bauldelhogar no cargó; curl da 429, se leyó en Chrome)",
+    "aliexpress (afeitadora femenina 2 en 1, cosmetiquero espejo led; más vendidos 'belleza herramienta': solo máquinas láser profesionales, inútil)",
+    "amazon movers & shakers: BLOQUEADO por Chrome ('not allowed due to safety restrictions')",
+    "Chrome lento: dos llamadas tardaron 15-16 min"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO"
+   ],
+   "leidos": 203,
+   "candidatos": [
+    "C-018"
+   ],
+   "resumen": "Dropdata mostró la rasuradora femenina recargable subiendo 116 puestos en Dropi Chile y Meta confirma 9 tiendas chilenas (Pulpería Urbana desde septiembre) y una en Colombia desde julio: C-018, pero a $19.990-27.990 (precio bajo, 1,8x AliExpress). Descartados: cosmetiquero con espejo LED (Trupea CO desde agosto a COP 96.900; 3 tiendas CL a $27.990-34.990 pero AliExpress lo vende a $41.100) y lo abierto en Dropdata que es vetado (Nerve Support y shilajit = suplementos; spray antihongos = medicamento; luces de cortina = temporada navideña)."
   }
  ],
  "candidatos": [
@@ -1114,43 +1139,334 @@
     "contacto con la boca: sin promesas dentales ni de salud; solo 'efecto visual'",
     "señal en Chile aún <30 días (desde 13-11-2026)"
    ]
+  },
+  {
+   "id": "C-018",
+   "fecha": "2026-12-12",
+   "nombre": "Rasuradora/depiladora femenina recargable 2 en 1 (doble cabezal, uso seco y ducha)",
+   "que_es": "Afeitadora eléctrica para mujer con dos cabezales (recortar y rasurar), recargable, para piernas, axilas y bikini. Liviana, sin tallas.",
+   "por_que_ganador": "Dropi Chile: 'RASURADORA FEMENINA FEMME RECARGABLE' (ID 188576, Meibo Cl, $4.200) #8 en ventas del 12-dic con 120 unidades, subió 116 puestos (Dropdata). Meta CL: 9 páginas con 49 anuncios activos; Pulpería Urbana con 15 anuncios desde el 8-sep-2026 y AlunaBeauty desde el 30-oct-2026 (más de 30 días). También en Colombia (Euforiashop.co desde 4-jul-2026).",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, proveedor Meibo Cl, ID 188576)",
+     "url": "https://www.dropdata.app/dashboard",
+     "desde": null,
+     "anuncios": null,
+     "precio_local": 4200,
+     "nota": "precio proveedor; 120 ventas el 12-dic, puesto #8 del día",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://pulperiaurbana.cl/products/j-rasuradora-femenina-adios-pelitos",
+     "desde": "2026-09-08",
+     "anuncios": 15,
+     "precio_local": 27990,
+     "nota": "producto creado 2026-08-26, tachado $55.980",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "AlunaBeauty",
+     "url": "https://alunabeauty.cl/products/rasuradora-2-en-1",
+     "desde": "2026-10-30",
+     "anuncios": 5,
+     "precio_local": 24990,
+     "nota": "producto creado 2026-09-19, tachado $49.990",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hojalá",
+     "url": "https://hojala.cl/products/t-rasuradora-femenina-femme-recargable",
+     "desde": "2026-12-09",
+     "anuncios": 2,
+     "precio_local": 19990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Baul Del Hogar",
+     "url": "https://bauldelhogar.com/products/rasuradora-femenina-adios-pelitos",
+     "desde": "2026-12-11",
+     "anuncios": 10,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Emma'Store",
+     "url": "https://emmastore.cl/products/depiladora-electrica-2-en-1-mujer",
+     "desde": "2026-11-27",
+     "anuncios": 2,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lumen Tienda",
+     "url": "https://lumentienda.cl/producto/rasuradora-femenina",
+     "desde": "2026-12-10",
+     "anuncios": 5,
+     "precio_local": null,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Euforiashop.co (BellaLuxe)",
+     "url": "https://www.euforiashop.co/products/bellaluxe®-maquina-de-afeitar-doble-cabeza",
+     "desde": "2026-07-04",
+     "anuncios": 1,
+     "precio_local": null,
+     "nota": "anuncio con pago contra entrega",
+     "leido": "2026-12-12"
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "precio_venta_es": "real (AlunaBeauty $24.990 https://alunabeauty.cl/products/rasuradora-2-en-1; Pulpería Urbana $27.990) — precio bajo: vender en pack/2x1 para llegar a $35.000",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010007827817.html",
+    "precio_usd": null,
+    "precio_clp": 15490,
+    "vendidos": "3K+",
+    "nota": 4.5,
+    "comentario": "precio normal $15.490 CLP ($13.100 con descuento de nuevo comprador, no usado); otro modelo 1005012655674274: $21.004 normal, 3K+ vendidos, nota 4,9"
+   },
+   "multiplo": 1.8,
+   "alertas": [
+    "SEC (batería recargable)",
+    "precio bajo (<$30.000)",
+    "no llega a 4x AliExpress (1,8x); con costo Dropi $4.200 sería ~6x y costo 17% del precio",
+    "cuidado personal: sin promesas médicas"
+   ]
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "fuente": "https://www.dropdata.app/dashboard (cuenta gratis del dueño, solo lectura)",
-  "nota": "cuenta gratis: 2 productos abiertos del Top 25 (ventas 14 días) y 5 de ventas por día; el resto oculto. Día 11-dic: 20.713 unidades vendidas en Dropi Chile, 916 productos con ventas.",
+  "nota": "vista gratis: nombres ocultos salvo los abiertos. Día 12-dic (parcial): 21.513 unidades, 1.069 productos con ventas.",
   "top": [
    {
-    "puesto": 10,
-    "nombre": "Foco solar tipo cámara (sensor de movimiento)",
-    "id_dropi": 84431,
-    "proveedor": "Vida Y Hogar Spa",
-    "ventas_dia": 106,
-    "ventas_14d": 1990,
+    "puesto": 5,
+    "nombre": "Pack | SPRAY ANTI HONGO UÑA | X2",
+    "id_dropi": 195308,
+    "proveedor": "Meibo Cl",
+    "ventas_14d": 2067,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 8,
+    "nombre": "Luces De Cortina Luz De 3x2 M Multicolor",
+    "id_dropi": 187982,
+    "proveedor": "Xiuju",
+    "ventas_14d": 1701,
     "precio_proveedor": 3500
    },
    {
-    "puesto": 18,
-    "nombre": "Verano 2 en 1 aire caliente y frío",
-    "id_dropi": 104131,
-    "proveedor": "Xiuju",
-    "ventas_dia": 84,
-    "ventas_14d": 1291,
+    "puesto": 14,
+    "nombre": "Nerve Support",
+    "id_dropi": 147557,
+    "proveedor": "Neil",
+    "ventas_14d": 1167,
+    "precio_proveedor": 5500
+   }
+  ],
+  "top_14d_ocultos": [
+   {
+    "puesto": 1,
+    "ventas_14d": 4106,
+    "precio_proveedor": 2500
+   },
+   {
+    "puesto": 2,
+    "ventas_14d": 2211,
+    "precio_proveedor": 6500
+   },
+   {
+    "puesto": 3,
+    "ventas_14d": 2098,
+    "precio_proveedor": 3800
+   },
+   {
+    "puesto": 4,
+    "ventas_14d": 2086,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 6,
+    "ventas_14d": 2055,
+    "precio_proveedor": 5800
+   },
+   {
+    "puesto": 7,
+    "ventas_14d": 2004,
+    "precio_proveedor": 2500
+   },
+   {
+    "puesto": 9,
+    "ventas_14d": 1487,
+    "precio_proveedor": 1600
+   },
+   {
+    "puesto": 10,
+    "ventas_14d": 1482,
+    "precio_proveedor": 4500
+   },
+   {
+    "puesto": 11,
+    "ventas_14d": 1221,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 12,
+    "ventas_14d": 1189,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 13,
+    "ventas_14d": 1167,
     "precio_proveedor": 11500
    },
    {
-    "puesto": 32,
-    "nombre": "Lente multifocal unidad",
-    "id_dropi": 112148,
-    "proveedor": "Valentina",
-    "ventas_dia": 57,
-    "precio_proveedor": 3950
+    "puesto": 15,
+    "ventas_14d": 1164,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 16,
+    "ventas_14d": 1152,
+    "precio_proveedor": 11500
+   },
+   {
+    "puesto": 17,
+    "ventas_14d": 1111,
+    "precio_proveedor": 4909
+   },
+   {
+    "puesto": 18,
+    "ventas_14d": 1058,
+    "precio_proveedor": 1350
+   },
+   {
+    "puesto": 19,
+    "ventas_14d": 1051,
+    "precio_proveedor": 5000
+   },
+   {
+    "puesto": 20,
+    "ventas_14d": 1048,
+    "precio_proveedor": 6200
+   },
+   {
+    "puesto": 21,
+    "ventas_14d": 1044,
+    "precio_proveedor": 6000
+   },
+   {
+    "puesto": 22,
+    "ventas_14d": 1030,
+    "precio_proveedor": 6000
+   },
+   {
+    "puesto": 23,
+    "ventas_14d": 1007,
+    "precio_proveedor": 4600
+   },
+   {
+    "puesto": 24,
+    "ventas_14d": 954,
+    "precio_proveedor": 20000
+   },
+   {
+    "puesto": 25,
+    "ventas_14d": 899,
+    "precio_proveedor": 800
    }
   ],
-  "cuentas": {
-   "lente_multifocal_29990_dropi_3950": "gana $5.983 (19,9%): casi pasa; pasa si el anuncio cuesta ≤ $5.988 por pedido",
-   "foco_solar_3x1_26990_dropi_10500": "ver commit; Looma Chile lo vende 3x1 a $26.990 (https://loomachile.com/products/foco-solar-tipo-camara, 2026-12-11)"
-  }
+  "abiertos_del_dia": [
+   {
+    "puesto_dia": 3,
+    "nombre": "LUZ CORTINA LED 300X200CM",
+    "id_dropi": 190358,
+    "proveedor": "Meibo Cl",
+    "ventas_dia": 194,
+    "precio_proveedor": 3300
+   },
+   {
+    "puesto_dia": 7,
+    "nombre": "Shilajit Gomitas",
+    "id_dropi": 83439,
+    "ventas_dia": 130,
+    "precio_proveedor": 5500,
+    "vetado": "suplemento"
+   },
+   {
+    "puesto_dia": 8,
+    "nombre": "RASURADORA FEMENINA FEMME RECARGABLE",
+    "id_dropi": 188576,
+    "proveedor": "Meibo Cl",
+    "ventas_dia": 120,
+    "precio_proveedor": 4200
+   },
+   {
+    "puesto_dia": 15,
+    "nombre": "Pizarra Mágica Led Transparente",
+    "id_dropi": 187553,
+    "proveedor": "Meibo Cl",
+    "ventas_dia": 105,
+    "precio_proveedor": 3900,
+    "nota": "ya visto"
+   },
+   {
+    "puesto_dia": 27,
+    "nombre": "BOLSAS REUTILIZABLES CIERRE X30PCS",
+    "id_dropi": 207518,
+    "proveedor": "Meibo Cl",
+    "ventas_dia": 84,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto_dia": 29,
+    "nombre": "Avión de juguete teledirigido",
+    "id_dropi": 125184,
+    "proveedor": "Xiuju",
+    "ventas_dia": 80,
+    "precio_proveedor": 8000
+   },
+   {
+    "puesto_dia": 39,
+    "nombre": "Lente Multifocal Unidad",
+    "id_dropi": 112148,
+    "proveedor": "Valentina",
+    "ventas_dia": 64,
+    "precio_proveedor": 3950
+   },
+   {
+    "puesto_dia": 47,
+    "nombre": "Bloques Armables Magnéticos 75 Piezas",
+    "id_dropi": 72651,
+    "proveedor": "Vida Y Hogar Spa",
+    "ventas_dia": 56,
+    "precio_proveedor": 7500
+   },
+   {
+    "puesto_dia": 48,
+    "nombre": "Colgante Mata Mosquitos Recargable",
+    "id_dropi": 94839,
+    "proveedor": "Vida Y Hogar Spa",
+    "ventas_dia": 56,
+    "precio_proveedor": 2500
+   }
+  ]
  }
 }
