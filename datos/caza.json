@@ -93,6 +93,31 @@
     "C-014"
    ],
    "resumen": "El reparador de parabrisas es la señal más fuerte (7+ páginas en CL desde septiembre, EC desde junio, múltiplo ~13x pero precio bajo: vender en pack). El cepillo eléctrico 9 en 1 se vende mucho pero en Chile está bajo el precio de AliExpress, y la lonchera eléctrica es emergente; restaurador de focos y 'Happy Cleaner' (suplemento, excluido) descartados."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "01:50",
+   "fuentes": [
+    "meta MX 'pago contra entrega' (76 anuncios)",
+    "meta CO 'pago contra entrega' (87 anuncios)",
+    "meta CL '\"39.990\" envío gratis' (64 anuncios)",
+    "meta CL por producto: lámpara solar sensor, pistola de impacto, antena tv digital",
+    "shopify .json (topicks, evorachile, pagaentucasachile, cuponnchile, kavolumdelivery, brosmarketchile, saleclick, 1clickstore, loomachile, tiendachilebox, drebstore)",
+    "aliexpress (antena tv digital interior, luz solar cámara falsa)",
+    "aliexpress 'hogar' más vendidos: NO leído (Chrome no respondió)",
+    "dropdata: no (antes de las 9:00)"
+   ],
+   "paises": [
+    "MX",
+    "CO",
+    "CL"
+   ],
+   "leidos": 335,
+   "candidatos": [
+    "C-015",
+    "C-016"
+   ],
+   "resumen": "MX y CO dieron poco nuevo (mucho ya visto: callos, juanetes/neuropatía con promesas médicas, filtro de ducha, gafas). En Chile salen dos productos con muchas tiendas (antena TV digital: 8 tiendas; foco solar tipo cámara: 4) pero ambos se venden bajo $30.000 y no llegan a 4x."
   }
  ],
  "candidatos": [
@@ -792,6 +817,187 @@
     "precio bajo (<30.000)",
     "señal emergente: en Chile < 30 días; revisar de nuevo en 2-3 semanas",
     "no es alimento (es un electrodoméstico)"
+   ]
+  },
+  {
+   "id": "C-015",
+   "fecha": "2026-12-12",
+   "nombre": "Antena TV digital HD interior (plana, base magnética, cable ~5 m)",
+   "que_es": "Antena plana para ver TV abierta digital sin cable ni mensualidad; se pega cerca de la ventana.",
+   "por_que_ganador": "8 tiendas chilenas la venden con anuncios activos en Meta (búsqueda 'antena tv digital' CL, ~100 resultados); la ficha Shopify más antigua es de nov-2025 (Evora) y Topicks tiene muchos anuncios desde oct-2026. AliExpress 3K+ vendidos. Pero precio bajo: se vende a $19.990–29.990.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/antena-tv-digital-hd-1",
+     "desde": "2026-10-23 (anuncios); ficha creada 2026-03-14",
+     "anuncios": "6+ en la búsqueda",
+     "precio_local": 29990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Evora Chile",
+     "url": "https://evorachile.com/products/antena-tv-digital-hd",
+     "desde": "2026-10-21 (anuncio); ficha creada 2025-11-21",
+     "precio_local": 22990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Saleclick",
+     "url": "https://saleclick.cl/products/antena-tv-digital-hd-1",
+     "desde": "2026-09-04 (anuncio); ficha 2026-08-30",
+     "precio_local": 19990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Kavolum Delivery",
+     "url": "https://kavolumdelivery.com/products/antena-hd-de-television-digital-smart-tv",
+     "desde": "2026-11-30",
+     "precio_local": 19990,
+     "nota": "vende pack 2 (living + pieza)",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bros Market",
+     "url": "https://brosmarketchile.com/products/antena-hd-pack-2",
+     "desde": "2026-12-05",
+     "precio_local": 27990,
+     "nota": "pack 2, paga al recibir",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Paga en tu casa Chile",
+     "url": "https://pagaentucasachile.com/products/antena-tv-digital-hd",
+     "desde": "ficha 2026-09-21",
+     "precio_local": 25990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Cuponn Chile (TvPro)",
+     "url": "https://cuponnchile.myshopify.com/products/tvpro%C2%AE-disfruta-de-tus-canales-favoritos-en-hd-hoy",
+     "desde": "ficha 2026-02-02",
+     "precio_local": 19990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "1clickstore",
+     "url": "https://1clickstore.cl/products/antena-amplificadora-de-senal",
+     "desde": "ficha 2026-01-12",
+     "precio_local": 22990,
+     "nota": "2x1",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=antena%20tv%20digital&search_type=keyword_unordered&media_type=all",
+     "nota": "búsqueda: ~100 resultados",
+     "leido": "2026-12-12"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (Topicks $29.990: https://topicks.cl/products/antena-tv-digital-hd-1); rango en 8 tiendas $19.990–29.990",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010792059920.html",
+    "precio_clp": 10700,
+    "vendidos": "3K+",
+    "nota": 4.0,
+    "alternativa": {
+     "url": "https://es.aliexpress.com/item/1005007054930300.html",
+     "precio_clp": 3089,
+     "vendidos": 479,
+     "nota": 4.3
+    }
+   },
+   "multiplo": 2.8,
+   "alertas": [
+    "precio bajo (bajo $30.000)",
+    "no pasa 4x con el más vendido de AliExpress (2,8x); con la alternativa de $3.089 daría ~9,7x pero hay que confirmar que es el mismo modelo",
+    "no prometer '1.000 canales' (Saleclick lo dice): solo TV abierta de la zona",
+    "depende de la señal local"
+   ]
+  },
+  {
+   "id": "C-016",
+   "fecha": "2026-12-12",
+   "nombre": "Foco solar LED con sensor de movimiento con forma de cámara de seguridad (77 LED)",
+   "que_es": "Foco solar de exterior con sensor de movimiento y carcasa que simula una cámara de seguridad; sin cables.",
+   "por_que_ganador": "4 tiendas chilenas con anuncios activos en Meta (Looma desde 2026-08-14, Latam Prime Store, Tienda Chile Box, DrebStore); AliExpress 3K+ vendidos nota 4,9. Precio bajo: se vende en packs 2x1/3x1 a ~$26.000.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Looma Chile",
+     "url": "https://loomachile.com/products/foco-solar-tipo-camara",
+     "desde": "2026-08-14 (anuncio); ficha 2026-07-27",
+     "precio_local": 26990,
+     "nota": "3x1, tachado $53.980",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "DrebStore (CamGuard Solar)",
+     "url": "https://drebstore.cl/products/focosolarcam",
+     "desde": "2026-12-11 (anuncio); ficha 2026-10-03",
+     "precio_local": 25990,
+     "nota": "2x1, tachado $39.990",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Tienda Chile Box",
+     "url": "https://tiendachilebox.myshopify.com/products/foco-solar-tipo-camara",
+     "desde": "2026-12-09 (anuncio); ficha 2026-10-25",
+     "precio_local": 14990,
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Latam Prime Store",
+     "url": "https://api.whatsapp.com (venta por WhatsApp)",
+     "desde": "2026-12-08",
+     "leido": "2026-12-12"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=l%C3%A1mpara%20solar%20sensor&search_type=keyword_unordered&media_type=all",
+     "nota": "búsqueda: ~38 resultados",
+     "leido": "2026-12-12"
+    }
+   ],
+   "precio_venta_chile_clp": 26990,
+   "precio_venta_es": "real (Looma 3x1 $26.990: https://loomachile.com/products/foco-solar-tipo-camara)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008144975172.html",
+    "precio_clp": 8800,
+    "vendidos": "3K+",
+    "nota": 4.9
+   },
+   "multiplo": 1.0,
+   "alertas": [
+    "precio bajo",
+    "no pasa 4x: se vende en packs 2x1/3x1, ~1x por unidad contra AliExpress",
+    "solar con batería (revisar SEC)",
+    "no prometer seguridad/disuasión garantizada"
    ]
   }
  ],
