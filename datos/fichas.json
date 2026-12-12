@@ -86,6 +86,49 @@
    ],
    "kit": "ensayos/kit_anuncio_lente_G002.md",
    "plan": "ensayos/plan_completo_G002.md"
+  },
+  {
+   "id": "G-005",
+   "nombre": "Pulsera italiana de eslabones (charm bracelet) de acero inoxidable + charms",
+   "fecha": "2026-12-12",
+   "veredicto": "DESCARTAR",
+   "por_que": "Se vende mucho (20K+ en AliExpress, 4,9), pero la plata no da: a $23.427 y con el proveedor más barato quedan $2.115 por venta (9%); la regla pide 20% y $3.000. En Chile otras tiendas la venden a $12.990-15.990 y ahí se pierde.",
+   "puntaje": 22,
+   "precio_venta_clp": 23427,
+   "ganador": "AliExpress 10.000+ vendidos, nota 4,9 (https://es.aliexpress.com/item/1005007793958452.html, 2026-12-11). Sin anuncios chilenos 30+ días verificados.",
+   "opcion_recomendada": "importar",
+   "opciones": {
+    "importar": {
+     "proveedor": "Shaoguan Wujiang Zuoyikaili (LAMOON), Alibaba",
+     "url": "https://www.alibaba.com/product-detail/Wholesale-Simple-Colorful-Width-9mm-Elastic_1601431229881.html",
+     "costo_unitario": 2223,
+     "ganancia_por_venta": 2115,
+     "margen_pct": 9.0,
+     "plata_total": 134387,
+     "perdida_maxima": 134387,
+     "unidades": 30,
+     "dias": "estimado 10-25",
+     "contacto": "solo chat de Alibaba"
+    }
+   },
+   "respaldo": {
+    "proveedor": "GEMOSA DIY Factory Store (AliExpress)",
+    "url": "https://es.aliexpress.com/store/1102765384",
+    "contacto": "mensaje en la tienda"
+   },
+   "contactos": [],
+   "mensajes": [],
+   "falta": [],
+   "riesgos": [
+    "Precio bajo para contra entrega",
+    "Competencia chilena más barata",
+    "Marca ajena (Nomination): no usar el nombre ni 'hipoalergénico'",
+    "Dólar estimado $950, envío de Alibaba no visto"
+   ],
+   "abogado": "No alcanzó a responder en este turno; el Juez decidió solo.",
+   "pasos_dueno": [
+    "No poner plata en este producto."
+   ]
   }
  ]
 }
