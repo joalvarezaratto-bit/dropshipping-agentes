@@ -892,6 +892,414 @@
     }
    },
    "resumen": "Con el precio normal de AliExpress ($3.430) y venta a $25.990 deja $2.631 por venta (10%), no pasa el filtro; pérdida máxima $186.514. Mejoraría solo con precio mayorista confirmado (Alibaba/CJ ~$1.300-1.500) y envío barato, pero es químico: exige SDS y courier que lo acepte."
+  },
+  {
+   "ganador": "G-019",
+   "fecha": "2026-12-12",
+   "nota": "CJ pidió verificación humana (captcha): no revisado. Dropi no revisado (requiere sesión); la evidencia del cazador dice Dropi Meibo Cl .200, sin verificar hoy. Precios AliExpress del buscador son de 'nuevo comprador': se usó el normal de la ficha. Dólar estimado  (Alibaba muestra CLP con ~.064/USD). Chrome se desconectó ~15 min a mitad de la corrida.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "Kaza Factory Store",
+     "url": "https://es.aliexpress.com/item/1005008368149425.html",
+     "precio": 14236,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "21-30 dic",
+     "resenas": "4,5 (518 valoraciones), 5.000+ vendidos; etiquetas: funciona bien 45, satisfactorio 28, no funciona 20, entrega rápida 16, suave con la piel 11",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1103580484",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "si",
+     "nota": "Mismo cuerpo rosado con cabezal redondo + recortador que Pulpería Urbana. Normal .236; .500 solo nuevo comprador. 20 reseñas 'no funciona'."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Kobedu Best Nail Tool Store",
+     "url": "https://es.aliexpress.com/item/1005012655674274.html",
+     "precio": 21004,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "22-29 dic",
+     "resenas": "4,9 (515 valoraciones), 3.000+ vendidos; etiquetas: funciona bien 22, entrega rápida 10, fácil de usar 10, gran rendimiento 10",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005012655674274.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Diseño distinto (cuerpo lila/blanco). Normal .004; .500 solo nuevo comprador."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Shenzhen Kimriber Technology Co., Ltd.",
+     "url": "https://www.alibaba.com/product-detail/2-in-1-Dual-Head-Rotary_1602007350203.html",
+     "precio": "6,57 (10-99 u.) / 6,27 (100-2.999) / 5,97 (≥3.000)",
+     "moneda": "USD",
+     "minimo": 10,
+     "envio_chile": "no visto (tarifa a cotizar con proveedor)",
+     "dias": null,
+     "resenas": "producto sin reseñas (1 vendido); tienda 5/5 (1.256), 7 años, Verified, respuesta ≤2h, 100% a tiempo, proveedor #19 en ventas de depiladoras",
+     "contacto": {
+      "web": "https://kimriber.en.alibaba.com/contactinfo.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "botón Contact Supplier / Chatear ahora en Alibaba (sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Cuerpo rosado con cabezal rotativo y recortador; IPX6, USB; 'Cumplimiento Electromagnético'. En CLP la página muestra .990-6.352."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu Zhantian Hairdressing Appliance Co., Ltd. (Lanumi KS-8900)",
+     "url": "https://www.alibaba.com/product-detail/Lanumi-KS-8900-Dual-Head-Cordless_1601730145888.html",
+     "precio": "6.022 (2-199 u.) / 5.692 (200-1.999)",
+     "moneda": "CLP",
+     "minimo": 2,
+     "envio_chile": "no visto",
+     "dias": null,
+     "resenas": "5,0 (2 reseñas), 253 vendidos; tienda 5/5 (109), 2 años, Manufacturer, respuesta ≤4h",
+     "contacto": {
+      "web": "https://www.alibaba.com/product-detail/Lanumi-KS-8900-Dual-Head-Cordless_1601730145888.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "botón Contact Supplier / Chatear ahora en Alibaba"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Marca Lanumi, cuerpo lila o rosado, batería 400 mAh, USB."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Barrio Meiggs por Mayor (chilepormayor)",
+     "url": "https://www.barriomeiggspormayor.cl/single?id=266995&k=depiladora-doble-cabezal",
+     "precio": "5.850 (mín. 4) / 5.460 desde 8 / 5.070 embalaje 120",
+     "moneda": "CLP",
+     "minimo": 4,
+     "envio_chile": "despacho gratis (pie de página: gratis desde .990)",
+     "dias": null,
+     "resenas": "sin reseñas publicadas",
+     "contacto": {
+      "web": "https://www.barriomeiggspormayor.cl",
+      "correo": "ventas@chilepormayor.cl",
+      "whatsapp": null,
+      "telefono": "+56 2 2583 2033 / +56 9 3195 0261",
+      "instagram": null,
+      "como": "correo o teléfono; Av. Providencia 1017 of. 41 piso 6, Providencia; Lun-Sáb 9-19 h"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "'Depiladora doble cabezal' estilo lápiz labial, rosado/celeste, 2 cabezales intercambiables (SKU BM266995); más chica que la de los anuncios. Precios con IVA."
+    }
+   ],
+   "mejor_chile": "Barrio Meiggs por Mayor: .460 c/u desde 8 (parecido), ventas@chilepormayor.cl / +56 9 3195 0261",
+   "mejor_afuera": "Shenzhen Kimriber (Alibaba) USD 6,57 desde 10 u. + envío a cotizar (parecido); mismo modelo exacto: Kaza Factory Store AliExpress .236",
+   "mensajes": [
+    {
+     "para": "Shenzhen Kimriber Technology (Alibaba, botón Contact Supplier)",
+     "idioma": "en",
+     "texto": "Hello, I am interested in your 2-in-1 dual head rotary women's shaver (https://www.alibaba.com/product-detail/2-in-1-Dual-Head-Rotary_1602007350203.html), pink color. I want to start with 30-50 units for resale in Chile. Could you please tell me: 1) unit price for 30 and 50 pcs, 2) courier shipping cost and delivery time to Santiago, Chile (DHL/FedEx or air line), 3) if it charges only by USB cable (no wall plug) and if you have CE/battery test documents, 4) if you can include a Spanish manual, 5) the cost of 1 sample with shipping to Chile. Thank you."
+    },
+    {
+     "para": "Barrio Meiggs por Mayor (ventas@chilepormayor.cl o +56 9 3195 0261)",
+     "idioma": "es",
+     "texto": "Hola, me interesa la depiladora doble cabezal SKU BM266995 (https://www.barriomeiggspormayor.cl/single?id=266995&k=depiladora-doble-cabezal). ¿Me pueden confirmar precio por 10, 30 y 50 unidades, si emiten factura, stock disponible hoy y costo/plazo de despacho a Santiago? ¿Tienen también la rasuradora femenina 2 en 1 tipo barra (cuerpo rosado con cabezal redondo y recortador)? Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 24990,
+     "costo_unitario_puesto_clp": 5460,
+     "ganancia_por_venta_clp": 662,
+     "margen_pct": 2.6,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 5460,
+      "flete": 5000,
+      "recaudo": 750,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 3118
+     },
+     "cpa_maximo_sin_perder_clp": 6530,
+     "cpa_maximo_para_20pct_clp": 2531,
+     "plata": {
+      "muestra_clp": 10460,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 70460,
+      "perdida_maxima_clp": 70460
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 5297
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 24990,
+     "costo_unitario_puesto_clp": 16946,
+     "ganancia_por_venta_clp": -8990,
+     "margen_pct": -36.0,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 16946,
+      "flete": 5000,
+      "recaudo": 750,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 1284
+     },
+     "cpa_maximo_sin_perder_clp": 0,
+     "cpa_maximo_para_20pct_clp": 0,
+     "plata": {
+      "muestra_clp": 16946,
+      "stock_clp": 508386,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 585332,
+      "perdida_maxima_clp": 585332
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": -71922
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$450 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    },
+    "importar_alibaba_sin_envio": {
+     "modo": "importar",
+     "precio_venta_clp": 24990,
+     "costo_unitario_puesto_clp": 7427,
+     "ganancia_por_venta_clp": -991,
+     "margen_pct": -4.0,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 7427,
+      "flete": 5000,
+      "recaudo": 750,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 2804
+     },
+     "cpa_maximo_sin_perder_clp": 5207,
+     "cpa_maximo_para_20pct_clp": 1209,
+     "plata": {
+      "muestra_clp": 7427,
+      "stock_clp": 222822,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 290249,
+      "perdida_maxima_clp": 290249
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": -7930
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$197 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "resumen": "Ningún proveedor verificado deja margen: Barrio Meiggs a .460 (parecido) deja  por venta a .990 y el mismo modelo en AliExpress (.236) pierde .990; Alibaba Kimriber (USD 6,57, aún sin flete) pierde . Solo el Dropi .200 de la evidencia (no verificado hoy) o un precio de venta mayor lo harían viable."
+  },
+  {
+   "ganador": "G-020",
+   "fecha": "2026-12-12",
+   "nota": "No se encontró el modelo exacto (Belbi: esfera en rombo, números romanos, pulsera de pavé dorado) en AliExpress ni Alibaba; todo es 'parecido'. CJ no revisado (captcha en la búsqueda anterior); Dropi no revisado (requiere sesión). Chile: no hay mayorista con este modelo; Todo Off vende lotes surtidos. Precio de venta .990 de Shopytic. Dólar estimado . Legal: no usar modelos que imiten marcas de lujo.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "UTHAI Fashion Accessories Store",
+     "url": "https://es.aliexpress.com/item/1005009851196099.html",
+     "precio": "7.800 (7.400 desde 10 u.)",
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "22-29 dic",
+     "resenas": "4,8 (44 valoraciones), 316 vendidos; etiquetas: excelente calidad 12, envío rápido 8, color vibrante 7, bien empaquetado 3",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005009851196099.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Rectangular con piedras, pulsera dorada; es el link del cazador. Sin rombo ni romanos."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "BAIYUN Boutique Store",
+     "url": "https://es.aliexpress.com/item/1005007002337039.html",
+     "precio": 13890,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "20-28 dic",
+     "resenas": "4,6 (172 valoraciones), 1.000+ vendidos; etiquetas: satisfecho 7, buena relación calidad-precio 6, muy brillante 5, baja calidad 5",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005007002337039.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Cuadrado 'iced' con romanos, unisex, colores plata/rosa/dorado. Normal .890; .700 solo nuevo comprador. Diseño recuerda a un reloj de marca de lujo: riesgo legal."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Guangzhou Niheng Science And Technology Co., Ltd. (Mark Fairwhale FW-3005)",
+     "url": "https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html",
+     "precio": "13.831 (1-19) / 12.767 (20-49) / 11.703 (50-99) / 10.640 (≥100)",
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis (descuento de envío hasta CLP 21.279)",
+     "dias": "entrega antes del 23 feb",
+     "resenas": "5,0 (1 comentario), 8 vendidos; tienda 4,6/5, 3 años, Verified, respuesta ≤3h, 99,5% a tiempo",
+     "contacto": {
+      "web": "https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "botón Contact Supplier / Chatear ahora en Alibaba"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Esfera geométrica cuadrada con romanos y pulsera de pavé dorado: el más parecido visto, pero más caro y lento."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Todo Off (importadora por mayor)",
+     "url": "https://www.todooff.cl/products/relojes-mujer-por-mayor",
+     "precio": "16.990 por lote de 6 surtidos",
+     "moneda": "CLP",
+     "minimo": "compra mínima .000",
+     "envio_chile": "se calcula al pagar",
+     "dias": null,
+     "resenas": "sin reseñas publicadas",
+     "contacto": {
+      "web": "https://www.todooff.cl",
+      "correo": null,
+      "whatsapp": "+56 9 7640 9758",
+      "telefono": null,
+      "instagram": null,
+      "como": "WhatsApp del sitio; pago solo por transferencia"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Modelos y colores surtidos (relojes de correa, no el dorado con brillantes); sirve solo como referencia de mayorista de relojes."
+    }
+   ],
+   "mejor_chile": null,
+   "mejor_afuera": "UTHAI Fashion Accessories Store (AliExpress) .400 desde 10 u., envío gratis (parecido)",
+   "mensajes": [
+    {
+     "para": "Guangzhou Niheng (Alibaba, botón Contact Supplier)",
+     "idioma": "en",
+     "texto": "Hello, I am interested in your women's quartz watch FW-3005 (https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html). I am looking for a gold watch with a rhombus (diamond-shaped) dial, Roman numerals and a full crystal bracelet; can you make or supply that design without any brand logo? Please send: 1) unit price for 30 and 50 pcs, 2) courier shipping cost and time to Santiago, Chile, 3) if a gift box is included, 4) cost of 1 sample. Thank you."
+    },
+    {
+     "para": "UTHAI Fashion Accessories Store (AliExpress, botón de mensaje)",
+     "idioma": "en",
+     "texto": "Hello, I like your gold square crystal women's watch (https://es.aliexpress.com/item/1005009851196099.html). I want to buy 30-50 pcs for resale in Chile. Could you tell me your best unit price for 30 and 50 pcs, shipping time to Santiago, and if you can add a gift box? Do you also have a gold watch with a rhombus dial and Roman numerals? Thank you."
+    }
+   ],
+   "cuentas": {
+    "chile": null,
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 39990,
+     "costo_unitario_puesto_clp": 8807,
+     "ganancia_por_venta_clp": 10005,
+     "margen_pct": 25.0,
+     "pasa": true,
+     "detalle_por_venta": {
+      "costo_unitario": 8807,
+      "flete": 5000,
+      "recaudo": 1200,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4979
+     },
+     "cpa_maximo_sin_perder_clp": 14004,
+     "cpa_maximo_para_20pct_clp": 7605,
+     "plata": {
+      "muestra_clp": 8807,
+      "stock_clp": 264198,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 333004,
+      "perdida_maxima_clp": 333004
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 80039
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$234 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "resumen": "Con el parecido de AliExpress (UTHAI .400, envío gratis) y venta a .990 deja .005 por venta (25%) y pasa; pérdida máxima .004 comprando 30. Falta el modelo exacto (rombo con romanos): pedir a Alibaba sin logo; no hay mayorista chileno con este reloj."
   }
  ]
 }
