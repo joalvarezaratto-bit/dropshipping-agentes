@@ -145,6 +145,28 @@
     "C-017"
    ],
    "resumen": "PE y ES dieron casi solo productos ya vistos, de marca propia o vetados (suplementos, cosmética, ropa con tallas). Único nuevo: carillas removibles (3 páginas ES desde agosto + Topicks Chile), pero a $29.990 el 2x1 y 3,5x: precio bajo."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "07:21",
+   "fuentes": [
+    "meta EC 'pago contra entrega' (78 anuncios)",
+    "meta CL 'pagas al recibir' (77 anuncios)",
+    "meta CL por producto: pulidor de uñas (29), organizador baño papel higiénico (4), papel aluminio adhesivo (6)",
+    "meta CL '\"34.990\" envío gratis': BLOQUEADA (Chrome: 'Cannot access this page'), saltada",
+    "shopify .json (menzaro, gygcostore, hogarychicheschile, robelstore, comercial360)",
+    "aliexpress (papel adhesivo cocina, pulidor uñas eléctrico, lima uñas perro, organizador baño)",
+    "aliexpress 'limpieza' más vendidos (23 productos, todo de bajo valor)",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome lento: una navegación tardó 16 min"
+   ],
+   "paises": [
+    "EC",
+    "CL"
+   ],
+   "leidos": 194,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos nuevos: EC dio casi solo ya vistos (cepillo de vapor mascotas, cortina mosquitera magnética, mini plancha) o vetados (suplementos, calzado con tallas, réplicas Makita/DeWalt). En CL hay productos con varias tiendas pero ninguno llega a 4x: papel adhesivo antigrasa de cocina (3 tiendas, Hogar y Chiches con anuncios desde 20-mar-2026, $19.990-24.990 el 2x1 vs ~$5.100 CLP el rollo en AliExpress, ~2x), lima eléctrica de uñas para perros (menzaro.com $24.990 desde 28-oct vs $9.500-10.600 en AliExpress, ~2,5x), torno de uñas eléctrico (5 tiendas CL a $13.990-32.990 vs $5.700-32.400 en AliExpress) y organizador vertical de baño junto al WC (5 tiendas CL a $17.990-29.990 desde 28-ago, voluminoso, no se encontró el mismo modelo en AliExpress)."
   }
  ],
  "candidatos": [
