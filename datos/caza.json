@@ -229,6 +229,34 @@
    "leidos": 0,
    "candidatos": [],
    "resumen": "Ronda sin lectura: la extensión Claude in Chrome no está conectada a la cuenta de Claude Desktop, así que no se pudo abrir la Biblioteca de anuncios ni AliExpress. Tocaba Meta CO/EC; queda para la próxima ronda."
+  },
+  {
+   "fecha": "2026-12-12",
+   "hora": "19:30",
+   "fuentes": [
+    "meta EC 'pago contra entrega' (76 anuncios)",
+    "meta MX 'pago contra entrega' (65 anuncios)",
+    "meta CL 'plancha a vapor portátil' (4 tiendas: ya vista)",
+    "meta CL '\"39.990\" pagas al recibir' (30)",
+    "meta CL '\"44.990\" pagas al recibir' (6, solo zapatillas)",
+    "meta CL 'nudo de bruja'",
+    "meta CL 'computador educativo' (0 tiendas)",
+    "meta MX 'anillo nudo de bruja' (6 tiendas)",
+    "shopify .json (chiletrend.org)",
+    "aliexpress (anillo nudo de bruja plata 925, más vendidos)",
+    "fuente B rotación 'cocina': no leída (Chrome se colgó 3 veces 15 min)",
+    "dropdata: no (ya leído hoy 09:40)"
+   ],
+   "paises": [
+    "EC",
+    "MX",
+    "CL"
+   ],
+   "leidos": 177,
+   "candidatos": [
+    "C-020"
+   ],
+   "resumen": "EC y MX dieron casi todo ya visto (mini plancha a vapor, filtro de ducha, juanetes, gafas nocturnas) o vetado (suplementos, calzado, réplicas). Sale un candidato: anillo ajustable 'nudo de bruja' con ~33 anuncios en Chile desde julio y la variante collar empezando en 5 tiendas de México; precio bajo ($29.990) pero múltiplo ~8x."
   }
  ],
  "candidatos": [
@@ -1356,6 +1384,75 @@
     "menos de 1.000 vendidos en AliExpress",
     "revisar que no imite diseño de marca",
     "a pila (no SEC)"
+   ]
+  },
+  {
+   "id": "C-020",
+   "fecha": "2026-12-12",
+   "nombre": "Anillo 'nudo de bruja' ajustable de plata 925 (sin talla)",
+   "que_es": "Anillo abierto/ajustable con el símbolo del nudo de bruja (protección), se vende como joya-amuleto y regalo para mujer.",
+   "por_que_ganador": "En Chile un mismo operador (chiletrend.org / shopytic.org) lo empuja con ~33 anuncios activos desde 5 páginas de 'creadoras' (Genesis Rivera desde 10-jul-2026, Marina Tendencia, Julieta tendencias, Tania Recomendaciones, Sophia Tendencias), más joyerías de Instagram (joyasplatarm desde 6-jul-2026, lacriss_joyas, Lunnaticas). En México la variante collar aparece en 5 tiendas nuevas (Brivori, Kandelya, Helvia, Besarka, Regalos que Enamoran) desde fines de nov-2026: tendencia que se expande. Liviano, ajustable (sin tallas), todo el año, se explica en un video.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "chiletrend.org (páginas Genesis Rivera, Marina Tendencia, Julieta tendencias top, Tania Recomendaciones Top, Sophia Tendencias)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=nudo%20de%20bruja&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-10",
+     "anuncios": 33,
+     "precio_local": "$29.990 (tachado $49.983), producto creado 2026-06-06 — https://www.chiletrend.org/products/anillo-nudo-de-bruja.json; anuncios también con '39.990 pagas al recibir'"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "shopytic.org (mismo operador)",
+     "url": "https://www.shopytic.org/products/anillo-nudo-de-bruja",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "joyasplatarm (Instagram)",
+     "url": "http://instagram.com/joyasplatarm",
+     "desde": "2026-07-06",
+     "anuncios": 1,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "lacriss_joyas / Lunnaticas",
+     "url": "http://instagram.com/lacriss_joyas",
+     "desde": "2026-12-07",
+     "anuncios": 2,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Brivori, Kandelya, Helvia, Besarka, Regalos que Enamoran (collar nudo de bruja)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=anillo%20nudo%20de%20bruja&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-28",
+     "anuncios": 6,
+     "precio_local": "no leído (ej. https://besarka.com/products/collar-nudo-de-bruja-con-piedra-de-nacimiento)"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (chiletrend.org $29.990 + link .json); pack 2 posiblemente $39.990 según anuncios",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011610691296.html",
+    "precio_usd": "~CLP 2.300-3.900 en el listado (modelos plata 925 con nudo; no se confirmó si es precio normal o de nuevo comprador)",
+    "vendidos": "813 (el más vendido de la búsqueda; otros 426-529)",
+    "nota": "no leída"
+   },
+   "multiplo": 8,
+   "alertas": [
+    "precio bajo ($29.990 < $30.000: venderlo como pack 2 o anillo+collar a $39.990)",
+    "verificar que sea plata 925 real (si no, no anunciar '925')",
+    "menos de 1.000 vendidos en AliExpress por modelo",
+    "sin promesas de 'protección' como hecho"
    ]
   }
  ],
