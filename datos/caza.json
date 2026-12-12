@@ -69,6 +69,30 @@
    ],
    "dropdata": "ya leído hoy (ronda anterior)",
    "resumen": "Peru y España dejaron 3 candidatos, todos con precio bajo: barra de apoyo con ventosa (tienda chilena con anuncios desde julio), cepillo de ducha para la espalda (España desde may. 2025) y tijera de injerto (4 tiendas en Perú, 0 en Chile). Descartados por repetidos o voluminosos: estantería telescópica de ducha (= esquinero ya visto), pedaleadora, envasadora al vacío, escurridor de acero con tapa para lavadero (5 tiendas PE desde 21 sept., pero grande y pesado)."
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "21:30",
+   "fuentes": [
+    "meta EC 'pago contra entrega' (~76 anuncios)",
+    "meta CL por producto: lonchera eléctrica, reparador de vidrio parabrisas, restaurador de focos, cepillo eléctrico de limpieza",
+    "meta CL '\"49.990\" envío gratis'",
+    "meta CL 'Detodo' y 'recomienda.shop' (red de páginas 'X Recomienda')",
+    "shopify .json (bienbuenochile, buenasofertas, balkichile, lumenachile, pulperiaurbana)",
+    "aliexpress (cepillo 9 en 1, reparador parabrisas)",
+    "mercadolibre más vendidos: solo marcas, no sirve para genéricos"
+   ],
+   "paises": [
+    "EC",
+    "CL"
+   ],
+   "leidos": 330,
+   "candidatos": [
+    "C-012",
+    "C-013",
+    "C-014"
+   ],
+   "resumen": "El reparador de parabrisas es la señal más fuerte (7+ páginas en CL desde septiembre, EC desde junio, múltiplo ~13x pero precio bajo: vender en pack). El cepillo eléctrico 9 en 1 se vende mucho pero en Chile está bajo el precio de AliExpress, y la lonchera eléctrica es emergente; restaurador de focos y 'Happy Cleaner' (suplemento, excluido) descartados."
   }
  ],
  "candidatos": [
@@ -579,6 +603,195 @@
     "precio bajo",
     "múltiplo bajo (no llega a 4x)",
     "nicho (agricultores/huertos); temporada de injerto primavera"
+   ]
+  },
+  {
+   "id": "C-012",
+   "fecha": "2026-12-11",
+   "nombre": "Líquido/resina reparador de grietas de parabrisas (kit)",
+   "que_es": "Resina líquida para sellar piquetes y grietas pequeñas del parabrisas en ~20 minutos, sin taller.",
+   "por_que_ganador": "~59 anuncios activos en Chile de 7+ páginas distintas (Bien Bueno, Detodo, Te lo recomiendo, Tiko, Cristina Recomienda, Caco, Las recomendaciones de Carlita); el más antiguo desde 26-sept-2026 (76 días). En Ecuador ZENVO EC lo anuncia con pago contra entrega desde 25-jun-2026 (2 anuncios). 2 países, 30+ días.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bien Bueno (bienbuenochile.com)",
+     "url": "https://bienbuenochile.com/products/liquido-reparacion-de-vidrios-rotos-para-autos",
+     "desde": "2026-09-26",
+     "anuncios": 6,
+     "precio_local": 25990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: precio 25.990, tachado 40.000, producto creado 2025-06-02; misma ficha en buenasofertas.shop"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Detodo",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reparador%20de%20vidrio%20parabrisas&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-09",
+     "anuncios": 10,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Te lo recomiendo",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=reparador%20de%20vidrio%20parabrisas&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-20",
+     "anuncios": 11,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "EC",
+     "tienda": "ZENVO EC",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EC&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-25",
+     "anuncios": 2,
+     "leido": "2026-12-11",
+     "nota": "ids 4536359236688096 y 1603445521111315; envío gratis + paga al recibir"
+    }
+   ],
+   "precio_venta_chile_clp": 25990,
+   "precio_venta_es": "real (bienbuenochile.com 25.990, tachado 40.000)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008558853408.html",
+    "precio_usd": null,
+    "precio_clp": 2013,
+    "vendidos": "2K+",
+    "nota": 4.9,
+    "obs": "precio en CLP del listado (sin marca 'nuevo comprador'); otros listados 10K+ vendidos a $1.168 eran precio nuevo comprador, no se usan"
+   },
+   "multiplo": 12.9,
+   "alertas": [
+    "precio bajo (<30.000): vender como pack x2/x3 para llegar a 35.000+",
+    "líquido/resina: revisar si el proveedor envía químicos y aduana",
+    "resultado depende del daño: no prometer que repara cualquier grieta"
+   ]
+  },
+  {
+   "id": "C-013",
+   "fecha": "2026-12-11",
+   "nombre": "Cepillo eléctrico giratorio de limpieza 9 en 1 (inalámbrico, mango extensible)",
+   "que_es": "Cepillo recargable con cabezales intercambiables y mango largo para fregar baño, ducha, azulejos y cocina sin agacharse.",
+   "por_que_ganador": "Búsqueda Meta CL 'cepillo eléctrico de limpieza' (~65 resultados): al menos 7 tiendas chilenas distintas lo anuncian (FreshWave desde 04-jul-2026, Room Essentials.cl desde 13-ago-2026, Tienda Balki desde 11-oct-2026, Lumena, El Decoro, Distrito 28, Easy shopping). AliExpress 4K+ vendidos, nota 4,9.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "FreshWave",
+     "url": "https://freshwaveservice.com/collections/all",
+     "desde": "2026-07-04",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Room Essentials.cl",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cepillo%20el%C3%A9ctrico%20de%20limpieza&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-13",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Tienda Balki (balkichile.com)",
+     "url": "https://balkichile.com/products/cepillo-electrico-recargable-para-limpie",
+     "desde": "2026-10-11",
+     "anuncios": 1,
+     "precio_local": 24990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 24.990 (tachado 34.990), creado 2026-09-24, 'CleanPro 7 en 1'"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lumena (lumenachile.com)",
+     "url": "https://lumenachile.com/products/9en1-multiclean",
+     "desde": "2026-11-17",
+     "anuncios": 1,
+     "precio_local": 29990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 29.990 (tachado 49.990), creado 2026-05-29"
+    },
+    {
+     "fuente": "aliexpress",
+     "url": "https://es.aliexpress.com/item/1005007039765295.html",
+     "vendidos": "4K+",
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (lumenachile.com 29.990; balkichile.com 24.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007039765295.html",
+    "precio_usd": null,
+    "precio_clp": 42400,
+    "vendidos": "4K+",
+    "nota": 4.9,
+    "obs": "precios AliExpress en Chile 27.600-42.400 CLP: MÁS caro que el precio de venta en tiendas chilenas"
+   },
+   "multiplo": 0.7,
+   "alertas": [
+    "SEC (batería recargable)",
+    "NO pasa 4x vs AliExpress: las tiendas chilenas lo venden bajo el precio de AliExpress → solo sirve con proveedor local/importación por volumen",
+    "precio bajo (<30.000)"
+   ]
+  },
+  {
+   "id": "C-014",
+   "fecha": "2026-12-11",
+   "nombre": "Lonchera eléctrica portátil (calienta o cocina al vapor, acero inoxidable)",
+   "que_es": "Lonchera que se enchufa y calienta o cocina el almuerzo al vapor (versión de 2-3 niveles).",
+   "por_que_ganador": "SEÑAL DÉBIL/EMERGENTE. Ecuador: Marketplace BM (ventasbm.shop) la anuncia con pago contra entrega desde 07-oct-2026 (65 días). Chile: ~70 anuncios en 2 semanas (Nyko desde 03-dic, Pulpería Urbana desde 29-nov, PYME STORE desde 11-dic): muchos tests recientes, aún sin 30 días en Chile.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "EC",
+     "tienda": "Marketplace BM (ventasbm.shop)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=EC&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-07",
+     "anuncios": 1,
+     "leido": "2026-12-11"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://pulperiaurbana.cl/products/lonchera-electrica-portatil-calentadora",
+     "desde": "2026-11-29",
+     "anuncios": 10,
+     "precio_local": 24990,
+     "leido": "2026-12-11",
+     "nota": "Shopify .json: 24.990 (tachado 49.990), creado 2026-11-24"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Nyko",
+     "url": "https://nyko.cl/producto/lonchera-electrica-portatil-calentadora/",
+     "desde": "2026-12-03",
+     "anuncios": 12,
+     "leido": "2026-12-11"
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "precio_venta_es": "real (pulperiaurbana.cl 24.990)",
+   "aliexpress": {
+    "url": null,
+    "precio_usd": null,
+    "vendidos": null,
+    "nota": null,
+    "obs": "no revisado en esta ronda"
+   },
+   "multiplo": 0,
+   "alertas": [
+    "SEC (se enchufa)",
+    "precio bajo (<30.000)",
+    "señal emergente: en Chile < 30 días; revisar de nuevo en 2-3 semanas",
+    "no es alimento (es un electrodoméstico)"
    ]
   }
  ],
