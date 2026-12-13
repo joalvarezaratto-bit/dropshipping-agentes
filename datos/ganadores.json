@@ -1513,6 +1513,361 @@
      "nota": "Legal pasa; descartado: Múltiplo 2,5x con el precio normal de AliExpress ($11.800 vs venta $29.990), menor que 4x. Reabrir solo si aparece proveedor más barato (AliExpress en oferta $5.900 da 5x pero es precio con término)."
     }
    ]
+  },
+  {
+   "id": "G-026",
+   "caza_id": "C-025",
+   "nombre": "Pizarra mágica LED acrílica para niños (20x30 cm + 7 plumones)",
+   "que_es": "Tablero acrílico transparente con luz LED en la base; se dibuja con plumones fluorescentes y se borra. Juguete/regalo 'menos pantallas'.",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, proveedor Carlos, ID 184922)",
+     "url": "https://www.dropdata.app/dashboard",
+     "desde": "2026-12-13",
+     "anuncios": 0,
+     "precio_local": 4990,
+     "nota": "puesto #5 ventas del día, 160 u."
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Todo y Más",
+     "url": "https://todoymastienda.com",
+     "desde": "2026-11-02",
+     "anuncios": 3,
+     "precio_local": 22990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Kikora",
+     "url": "https://kikora.store",
+     "desde": "2026-11-04",
+     "anuncios": 3,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "blue.kids.cl",
+     "url": "https://blue.kids.cl",
+     "desde": "2026-11-06",
+     "anuncios": 4,
+     "precio_local": 17990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Innovarte",
+     "url": "https://innovartesantiago.com",
+     "desde": "2026-11-06",
+     "anuncios": 3,
+     "precio_local": 18990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://coloresshop.com",
+     "desde": "2026-11-10",
+     "anuncios": 6,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lavanda Home",
+     "url": "https://lavandahome.cl",
+     "desde": "2026-11-13",
+     "anuncios": 4,
+     "precio_local": 19990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lo Quiero",
+     "url": "https://tiendaloquiero.cl",
+     "desde": "2026-11-21",
+     "anuncios": 2,
+     "precio_local": 29990
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009903144881.html",
+    "precio_usd": null,
+    "precio_clp": 5300,
+    "precio_tachado_clp": 8326,
+    "vendidos": "1K+",
+    "nota": 4.5
+   },
+   "multiplo": 3.0,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Juguete infantil: pedir etiquetado en español, edad y ficha de seguridad de plumones; USB/batería sin cargador no certificado."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-025. Múltiplo 3,0 con precio tachado AliExpress, pero Dropi Chile $4.990 (Dropdata, 13-dic) da 5,0. Ventas del día 160 u. y 18 tiendas con anuncios desde nov (41 días). Juguete: legal en riesgo."
+    }
+   ]
+  },
+  {
+   "id": "G-027",
+   "caza_id": "C-026",
+   "nombre": "Mini rastreador GPS GF07 magnético para auto/moto (con chip SIM)",
+   "que_es": "Localizador pequeño con imán: se le pone un chip y se consulta la ubicación desde el celular. Antirrobo de auto.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Dr.Sere",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-02-23",
+     "anuncios": 4,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Ventas Online (ventas-online.com)",
+     "url": "https://www.ventas-online.com/products/gps-prorastreo-localizador-magnetico-e-instantaneo-para-tu-auto",
+     "desde": "2026-11-06",
+     "anuncios": 3,
+     "precio_local": 28990,
+     "nota": "Shopify .json: creado 2026-07-10, $28.990 (tachado $44.490)"
+    }
+   ],
+   "precio_venta_chile_clp": 28990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010491245637.html",
+    "precio_usd": null,
+    "precio_clp": 3761,
+    "vendidos": "4K+",
+    "nota": 3.9
+   },
+   "multiplo": 7.7,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Emite radio + batería: pedir certificación SUBTEL/SEC; no anunciar como espía; aclarar que necesita SIM y plan aparte."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-026. Anuncios PE desde feb-2026 y CL desde 6-nov; múltiplo 7,7. AliExpress nota 3,9 (riesgo reclamos). Legal en riesgo (SUBTEL/SEC)."
+    }
+   ]
+  },
+  {
+   "id": "G-028",
+   "caza_id": "C-027",
+   "nombre": "Reloj digital táctico/militar deportivo (sumergible, luz, cronómetro, sin marca)",
+   "que_es": "Reloj de hombre ana-digi o digital estilo militar, negro, correa de resina; alarma, calendario, luz, resistente al agua.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "MF Watches",
+     "url": "https://mf-watches.com",
+     "desde": "2026-04-10",
+     "anuncios": 2,
+     "precio_local": "59,99 EUR"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Yo lo Quiero",
+     "url": "https://yoloquiero.cl/products/reloj-digital-deportivo-tactico-resistente-y-con-luz-envio-gratis",
+     "desde": "2026-12-02",
+     "anuncios": 2,
+     "precio_local": 35990,
+     "nota": "Shopify .json: creado 2026-11-07, $35.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Ventas Online",
+     "url": "https://www.ventas-online.com/products/reloj-digital-deportivo-tactico-militar",
+     "desde": "2026-11-19",
+     "anuncios": 3,
+     "precio_local": 28990,
+     "nota": "Shopify .json: creado 2026-11-18"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bendita Tienda",
+     "url": "https://bendita-tienda.com/products/reloj-militar-deportivo-multifuncional",
+     "desde": "2026-12-03",
+     "anuncios": 11,
+     "precio_local": 29990,
+     "nota": "2x1; Shopify .json: creado 2026-12-02, $29.990 (tachado $39.990)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Menzaro",
+     "url": "",
+     "desde": "2026-11-16",
+     "anuncios": 12,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Gabriela Descubre",
+     "url": "",
+     "desde": "2026-11-16",
+     "anuncios": 20,
+     "precio_local": 0
+    }
+   ],
+   "precio_venta_chile_clp": 35990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006297508053.html",
+    "precio_usd": null,
+    "precio_clp": 7600,
+    "precio_tachado_clp": 10851,
+    "vendidos": "3K+",
+    "nota": 4.7
+   },
+   "multiplo": 3.3,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Sin logos ni réplica de G-Shock; no usar imágenes militares; no prometer resistencia al agua sin clasificación real."
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 3,3 (<4) y en Chile todas las tiendas empezaron en nov; ya hay 2x1 (competencia fuerte).",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-027. Múltiplo 3,3 (<4) y en Chile todas las tiendas empezaron en nov; ya hay 2x1 (competencia fuerte)."
+    }
+   ]
+  },
+  {
+   "id": "G-029",
+   "caza_id": "C-028",
+   "nombre": "Tapones de oído reutilizables de silicona con filtro reductor de ruido (pack doble/set con estuche)",
+   "que_es": "Tapones de silicona con filtro acústico (~25 dB) para dormir, conciertos, viajes, moto y estudio; vienen con almohadillas de varios tamaños (sin talla) y estuche.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Osean (noiz.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2025-12-11",
+     "anuncios": 20,
+     "precio_local": 30980
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "noiz.cl (Shopify .json)",
+     "url": "https://noiz.cl/products/pack-noiz-aura-y-noiz-vibe",
+     "desde": "2026-01-20",
+     "precio_local": 30980
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Mute Earplugs (mutes.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-09",
+     "anuncios": 7,
+     "precio_local": 34990
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "mutes.cl (Shopify .json: double-set creado 2025-09-30 $34.990/$44.990; full-set $59.990/$99.990; producto 'sense' desde 2024-03-11 $22.990)",
+     "url": "https://mutes.cl/products/double-set-sense-calm",
+     "desde": "2025-09-30",
+     "precio_local": 34990
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Superentregas (contra entrega, Shopify .json creado 2026-10-30, $39.990 tachado $59.990)",
+     "url": "https://superentregas.cl/products/tapones-reductores-de-ruido-calmia",
+     "desde": "2026-10-30",
+     "precio_local": 39990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Earprotect Chile (earprotect.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-14",
+     "anuncios": 3,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Snooze Chile",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-03",
+     "anuncios": 2,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hypnos (hypnoschile.com) y Woo Earplugs (wooearplugs.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-08",
+     "anuncios": 3,
+     "precio_local": null
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "",
+     "tienda": "HTMCK",
+     "url": "https://es.aliexpress.com/item/1005010439469031.html",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": null
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010439469031.html",
+    "precio_usd": 7.6,
+    "precio_clp_normal": 7222,
+    "vendidos": "20K+",
+    "nota": 4.9,
+    "alternativa_barata": {
+     "url": "https://es.aliexpress.com/item/1005007046352837.html",
+     "precio_clp_normal": 4150,
+     "vendidos": "2K+",
+     "nota": 4.5
+    }
+   },
+   "multiplo": 2.4,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Vender solo como accesorio de comodidad; sin promesas de salud (tinnitus, sueño); pedir certificado de silicona."
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 2,4 (<4) con modelo de AliExpress de buena nota; solo con el modelo barato (nota 4,5) llegaría a 4,2. Legal en riesgo (ISP).",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-028. Múltiplo 2,4 (<4) con modelo de AliExpress de buena nota; solo con el modelo barato (nota 4,5) llegaría a 4,2. Legal en riesgo (ISP)."
+    }
+   ]
   }
  ]
 }
