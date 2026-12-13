@@ -1476,6 +1476,43 @@
      "nota": "Creado desde C-023; legal pasa; Múltiplo ~3,6 (< 4)"
     }
    ]
+  },
+  {
+   "id": "G-025",
+   "caza_id": "C-024",
+   "nombre": "Roscador de tubos PVC/PPR para taladro (brocas 1/2\" y 3/4\", rosca interna y externa)",
+   "que_es": "Broca/accesorio que se pone en cualquier taladro y hace roscas nuevas (internas y externas) en tubos de agua PVC/PPR de 1/2\" y 3/4\" sin terraja ni gasfíter.",
+   "evidencia": "Mismo producto con anuncios activos en Chile (Faro Express desde 31-jul-2026, MimoShop, Housky Chile), Colombia (Wonder Col, Manbru, Comprasahora), México (Tusti), Guatemala (La Estación) y Europa (Trendoza en HR/HU/PL/CZ). Faro Express lo anuncia hace 4,5 meses; Housky Chile tiene el producto creado desde ago-2025. Se entiende en un video corto, se usa todo el año, liviano, sin tallas, sin batería propia.",
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011942648902.html",
+    "precio_usd": null,
+    "precio_clp_normal": 11800,
+    "precio_clp_oferta": 5900,
+    "vendidos": "496",
+    "nota": 4.9,
+    "otros": "set 3 herramientas 1005010763099873 $14.000 785 vendidos 4,6; abridor PPR 1005009224265895 $1.718 783 vendidos 4,4"
+   },
+   "multiplo": 2.5,
+   "legal": {
+    "veredicto": "pasa",
+    "requisitos": [
+     "Ficha en español con medidas y compatibilidad",
+     "Sin logos de marcas ajenas",
+     "Mostrar garantía legal 6 meses y retracto 10 días",
+     "Avisar que el taladro no viene incluido",
+     "Advertencias de uso; no prometer apto agua potable/gas"
+    ]
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 2,5x con el precio normal de AliExpress ($11.800 vs venta $29.990), menor que 4x",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Legal pasa; descartado: Múltiplo 2,5x con el precio normal de AliExpress ($11.800 vs venta $29.990), menor que 4x. Reabrir solo si aparece proveedor más barato (AliExpress en oferta $5.900 da 5x pero es precio con término)."
+    }
+   ]
   }
  ]
 }
