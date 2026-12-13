@@ -385,6 +385,36 @@
     "C-027"
    ],
    "resumen": "Dropdata solo abrió suplementos/ya vistos salvo la pizarra LED (#5 del día), que en Meta CL tiene ~18 tiendas pero todo desde nov y precio bajo. Salen además el mini GPS GF07 (PE desde feb, CL desde nov, $28.990, nota 3,9) y el reloj táctico (ES desde abril, 10+ páginas CL desde nov, hasta $35.990)."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "12:32",
+   "fuentes": [
+    "meta EC '\"pago contra entrega\"' (78 anuncios: zapatos Guffo, herramientas réplica Makita/DeWalt, funda sofá Qualicasa, mini lavadora HiperShop, radios, lonchera, mata-mosquitos JD Import: todo visto o réplica)",
+    "meta CL '\"59.990\" pagas al recibir' (28, casi todo suplementos/drenaje)",
+    "meta CL '\"pago contra entrega\"' (~6.500 res.; leídos ~80: piso vinílico Fefe's Home, BLOKI Superentregas, tapetes Hokage, organizador ropa Wenapoh, radio solar, lentes multifocales Topicks ya vistos)",
+    "meta CL 'piso vinílico autoadhesivo' (6 tiendas, $20.000–30.000 caja 5 m², pesado: descartado)",
+    "meta CL 'tapones ruido' (~90 anuncios, 7+ tiendas)",
+    "meta CL 'limpiador a vapor pagas al recibir' (~250 res., ~12 tiendas desde jul-2026, $34.990–44.990)",
+    "meta CL 'desmalezadora inalámbrica' (13, 3 tiendas, nada)",
+    "meta CL 'cámara solar pagas al recibir' (28, todo dic-2026, es el foco-cámara C-016)",
+    "meta MX 'tapones para oídos ruido' (33, casi todo antirronquidos)",
+    "shopify .json (superentregas.cl, noiz.cl, mutes.cl)",
+    "aliexpress (tapones silicona reductores de ruido; limpiador vapor de mano: desde $42.600 CLP con descuento, más caro que el precio Chile → descartado)",
+    "fuente B: MercadoLibre Más vendidos (solo marcas: Xiaomi, Oster, Mademsa; ventilador ampolleta ya visto)",
+    "dropdata: no (ya leído hoy 09:40)",
+    "Chrome: 1 llamada colgada ~15 min y 2 desconexiones"
+   ],
+   "paises": [
+    "EC",
+    "CL",
+    "MX"
+   ],
+   "leidos": 330,
+   "candidatos": [
+    "C-028"
+   ],
+   "resumen": "Ecuador y el feed chileno de contra entrega traen casi solo productos ya vistos; aparece como nuevo el nicho de tapones reductores de ruido con 7+ tiendas chilenas (Mute desde 2024, contra entrega a $39.990) pero con múltiplo justo. El limpiador a vapor de mano se vende mucho en Chile pero AliExpress cuesta más que el precio local, así que se descarta."
   }
  ],
  "candidatos": [
@@ -2055,6 +2085,117 @@
     "modelos AliExpress traen marca del fabricante (SANDA/SKMEI): pedir sin logo",
     "SEC (pila de botón, bajo riesgo)",
     "competencia ya en 2x1"
+   ]
+  },
+  {
+   "id": "C-028",
+   "fecha": "2026-12-13",
+   "nombre": "Tapones de oído reutilizables de silicona con filtro reductor de ruido (pack doble/set con estuche)",
+   "que_es": "Tapones de silicona con filtro acústico (~25 dB) para dormir, conciertos, viajes, moto y estudio; vienen con almohadillas de varios tamaños (sin talla) y estuche.",
+   "por_que_ganador": "En Chile hay 6+ tiendas pagando anuncios a la vez (~90 anuncios activos en 'tapones ruido'): Osean/noiz.cl desde 11-dic-2025, Mute desde 9-mar-2026, Earprotect y Snooze desde ago-sep 2026, Superentregas (contra entrega) lo vende a $39.990. AliExpress: HTMCK 20K+ vendidos, nota 4,9. Liviano, todo el año, se entiende en un video.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Osean (noiz.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2025-12-11",
+     "anuncios": 20,
+     "precio_local": 30980
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "noiz.cl (Shopify .json)",
+     "url": "https://noiz.cl/products/pack-noiz-aura-y-noiz-vibe",
+     "desde": "2026-01-20",
+     "precio_local": 30980
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Mute Earplugs (mutes.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-09",
+     "anuncios": 7,
+     "precio_local": 34990
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "mutes.cl (Shopify .json: double-set creado 2025-09-30 $34.990/$44.990; full-set $59.990/$99.990; producto 'sense' desde 2024-03-11 $22.990)",
+     "url": "https://mutes.cl/products/double-set-sense-calm",
+     "desde": "2025-09-30",
+     "precio_local": 34990
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Superentregas (contra entrega, Shopify .json creado 2026-10-30, $39.990 tachado $59.990)",
+     "url": "https://superentregas.cl/products/tapones-reductores-de-ruido-calmia",
+     "desde": "2026-10-30",
+     "precio_local": 39990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Earprotect Chile (earprotect.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-14",
+     "anuncios": 3,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Snooze Chile",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-03",
+     "anuncios": 2,
+     "precio_local": null
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hypnos (hypnoschile.com) y Woo Earplugs (wooearplugs.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tapones%20ruido&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-08",
+     "anuncios": 3,
+     "precio_local": null
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "",
+     "tienda": "HTMCK",
+     "url": "https://es.aliexpress.com/item/1005010439469031.html",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": null
+    }
+   ],
+   "precio_venta_chile_clp": 34990,
+   "precio_venta_es": "real: pack doble mutes.cl $34.990 (https://mutes.cl/products/double-set-sense-calm); Superentregas $39.990 contra entrega",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010439469031.html",
+    "precio_usd": 7.6,
+    "precio_clp_normal": 7222,
+    "vendidos": "20K+",
+    "nota": 4.9,
+    "alternativa_barata": {
+     "url": "https://es.aliexpress.com/item/1005007046352837.html",
+     "precio_clp_normal": 4150,
+     "vendidos": "2K+",
+     "nota": 4.5
+    }
+   },
+   "multiplo": 2.4,
+   "alertas": [
+    "múltiplo justo: pack doble $34.990 / 2 x $7.222 (HTMCK) = 2,4x; con el modelo barato (2 x $4.150) = 4,2x",
+    "precio por par bajo $30.000: vender como pack doble o set con estuche",
+    "competencia con marcas DTC chilenas (Mute, Noiz): no usar sus nombres",
+    "sin promesas médicas (no decir que cura tinnitus ni insomnio)",
+    "precio AliExpress normal = precio mostrado + 'ahorrado' (no el de nuevo comprador)",
+    "solo Chile: en MX la búsqueda trae casi solo antirronquidos"
    ]
   }
  ],
