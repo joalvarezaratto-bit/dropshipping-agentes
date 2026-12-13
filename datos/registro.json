@@ -5482,6 +5482,16 @@
     "Sin lecturas de proveedores nuevas: G-021 espera al Buscador"
    ],
    "resumen": "Clase de Escuela del día guardada. Sin candidatos nuevos ni lecturas de proveedores nuevas, no se hicieron fichas."
+  },
+  {
+   "inicio": "2026-12-13T08:28:56Z",
+   "fin": "2026-12-13T08:40:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 3,
+   "nuevos_ganadores": 1,
+   "fichas": [],
+   "fallas": [],
+   "resumen": "Filtro legal a 3 candidatos: G-022 (collar con tarjeta) pasa a buscar proveedor; G-023 y G-024 descartados por múltiplo <4. Sin proveedores nuevos, no hubo fichas."
   }
  ]
 }

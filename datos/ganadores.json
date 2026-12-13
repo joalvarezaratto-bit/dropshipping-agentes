@@ -1392,6 +1392,90 @@
      "nota": "Creado desde C-020; legal en riesgo (cuidar textos)"
     }
    ]
+  },
+  {
+   "id": "G-022",
+   "caza_id": "C-021",
+   "nombre": "Collar de acero con tarjeta de dedicatoria y cajita de regalo (para hija, pareja, mamá, hijo)",
+   "que_es": "Collar con colgante (corazón, estrella, nudo, libro) que se vende dentro de una caja con una tarjeta con frase emotiva impresa ('Para mi hija', 'Mujer de mi vida', 'Graduada').",
+   "evidencia": "Mismo formato con anuncios activos en 2 países y 5 tiendas: España (Luxury Love desde 16-jun-2026, La Joyería de Marta desde 1-jul-2026, Bervi desde 5-ago-2026) y Chile (La Joyería de Marta desde 6-oct-2026, Sofia Ferrer Chile desde 29-oct-2026). Luxury Love tiene sus productos creados desde 2023. Regalo todo el año (cumpleaños, día de la madre, graduación, aniversario), liviano, sin talla.",
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-collar-con-tarjeta-mensaje-caja-regalo.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "collar luna madre e hija 'Love You Forever' 3K+ (4,7) a $1.330 CLP; collar sentimental 'para mi mamá' 3K+ (4,8); collar corazón océano + caja 6K+ (4,5) a $2.330 CLP",
+    "nota": "precios en CLP del listado (no 'nuevo comprador'); no se abrió la ficha (links del listado llevan a páginas de combo). Falta sumar tarjeta impresa y cajita."
+   },
+   "multiplo": 9,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Cuidar textos: sin 'hipoalergénico', sin marcas, vender para adultos"
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-021; legal en_riesgo"
+    }
+   ]
+  },
+  {
+   "id": "G-023",
+   "caza_id": "C-022",
+   "nombre": "Caja organizadora de tela para jeans/pantalones con divisiones (pack de 4)",
+   "que_es": "Caja plegable de tela con asas y compartimentos para guardar jeans y pantalones doblados en el clóset o cajón.",
+   "evidencia": "Organizadora Sabia (ES) tiene el mismo anuncio activo desde el 5-ago-2025 (16 meses) con pago contra reembolso, vendiendo packs. En Perú Home Tech anuncia 'caja organizadora plegable multiusos' con contra entrega desde 13-jul-2026. AliExpress: 8K+ vendidos, nota 4,9.",
+   "precio_venta_chile_clp": 0,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-organizador-de-jeans-armario.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "caja de almacenamiento para pantalones 8K+ (4,9) a $3.330 CLP; cesta organizadora plegable 50K+ (4,9)",
+    "nota": "precio CLP del listado, sin 'nuevo comprador'"
+   },
+   "multiplo": 2.3,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "Etiquetado textil en español; sin promesas antiácaros"
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo ~2,3 (< 4)",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-022; legal en_riesgo; Múltiplo ~2,3 (< 4)"
+    }
+   ]
+  },
+  {
+   "id": "G-024",
+   "caza_id": "C-023",
+   "nombre": "Percha multicapa plegable para pantalones (5 en 1, acero, clips antideslizantes) pack x3",
+   "que_es": "Colgador vertical de 5 niveles que cuelga 5 pantalones en el espacio de uno y se pliega.",
+   "evidencia": "En Chile Tienda Valkyria y Valkyria CL (2 páginas) anuncian 'OFERTA 3X1' desde 16 y 22-jun-2026 (6 meses); producto creado en su tienda el 2025-05-26. AliExpress: 40K+ vendidos con nota 4,9. Se entiende en 5 segundos de video, liviano, sin talla.",
+   "precio_venta_chile_clp": 24990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-organizador-de-jeans-armario.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "Perchero multicapa para pantalones 40K+ (4,9) a $2.330 CLP; versión 5 niveles acero 10K+ (4,9)",
+    "nota": "precio CLP del listado"
+   },
+   "multiplo": 3.6,
+   "legal": {
+    "veredicto": "pasa",
+    "avisos": "Genérico, sin riesgo"
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo ~3,6 (< 4)",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-023; legal pasa; Múltiplo ~3,6 (< 4)"
+    }
+   ]
   }
  ]
 }
