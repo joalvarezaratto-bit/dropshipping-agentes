@@ -1876,6 +1876,78 @@
      "nota": "Creado desde C-028. Múltiplo 2,4 (<4) con modelo de AliExpress de buena nota; solo con el modelo barato (nota 4,5) llegaría a 4,2. Legal en riesgo (ISP)."
     }
    ]
+  },
+  {
+   "id": "G-030",
+   "caza_id": "C-029",
+   "nombre": "Audífonos deportivos de conducción ósea Bluetooth (oreja abierta, IPX5, sin marca)",
+   "que_es": "Audífonos inalámbricos que se apoyan delante de la oreja y transmiten el sonido por el hueso: dejan oír el entorno al correr, andar en bici o trabajar.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Menzaro Chile (y páginas Baby Giggles, Olivia Brown, Antonia te Sugiere, Fernanda Elige)",
+     "url": "https://menzaro.com/products/VIBRASOUND",
+     "desde": "26 nov. 2026 (producto creado en la tienda 2025-06-25)",
+     "anuncios": 37,
+     "precio_local": "$23.990 (tachado $49.990)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Kingstar Electronics",
+     "url": "https://kingstar.cl/audifonos-conduccion-osea-alova-open-ear-air-g6-negro-copiar",
+     "desde": "7 dic. 2026",
+     "anuncios": 1,
+     "precio_local": "$29.990 (aparece en el anuncio)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Kivo Mx (Kivo Alba, con creadores Andy.bblog y CANEI Project)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=audifonos%20conduccion%20osea&search_type=keyword_unordered&media_type=all",
+     "desde": "20 ago. 2026",
+     "anuncios": 3,
+     "precio_local": "no visible"
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "",
+     "tienda": "Auriculares B8 de Conducción Ósea BT 5.3 IPX5",
+     "url": "https://es.aliexpress.com/item/1005007582608533.html",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$8.900 CLP con descuento de nuevo comprador ($1.996); normal ~$10.900"
+    }
+   ],
+   "precio_venta_chile_clp": 23990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007582608533.html",
+    "precio_usd": 0,
+    "vendidos": "10K+",
+    "nota": 4.5,
+    "precio_clp_normal_aprox": 10900
+   },
+   "multiplo": 2.2,
+   "legal": {
+    "resultado": "no revisado (descartado antes por múltiplo)",
+    "alertas": [
+     "SEC (batería recargable)",
+     "precio bajo (bajo $30.000)",
+     "múltiplo 2,2x < 4x",
+     "anuncios en Chile con menos de 30 días",
+     "no prometer beneficios para la audición"
+    ]
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 2,2x (< 4x): AliExpress ~$10.900 vs venta $23.990; no deja margen para anuncio de $6.000 por pedido. Además anuncios en Chile con menos de 30 días.",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Múltiplo 2,2x (< 4x): AliExpress ~$10.900 vs venta $23.990; no deja margen para anuncio de $6.000 por pedido. Además anuncios en Chile con menos de 30 días."
+    }
+   ]
   }
  ]
 }
