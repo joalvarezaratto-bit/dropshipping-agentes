@@ -358,6 +358,33 @@
     "C-024"
    ],
    "resumen": "MX y CO dieron casi todo ya visto o vetado; el picador eléctrico de Smartket (CL desde mayo, CO desde mayo) se descarta porque AliExpress cuesta más que el precio chileno. El roscador de tubos para taladro aparece en 12 tiendas de CL, CO, MX, GT y Europa (Faro Express CL desde 31-jul), pero a $29.990 y 2,5x: candidato con precio bajo, mejor como pack x2."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "09:40",
+   "fuentes": [
+    "dropdata dashboard (cuenta gratis, solo lectura): top 14d CL + ventas del día; abiertos: Deep Collagen, Antena HD, Nerve Support, Bolsas reutilizables, Milk Thistle, Pizarra LED (#5 del día)",
+    "meta CL 'pizarra led' (65 anuncios, ~18 tiendas)",
+    "meta PE 'pago contra entrega' (~8.700 res.; leídos ~15)",
+    "meta CL 'mini gps' (57, ruido) y '\"gps\" pagas al recibir' (29)",
+    "meta ES 'contra reembolso envío gratis' (70)",
+    "meta CL 'reloj táctico' (66, 11 páginas)",
+    "shopify .json (ventas-online.com x2, yoloquiero.cl, bendita-tienda.com)",
+    "aliexpress (gf07 gps, pizarra led, reloj táctico)",
+    "fuente B rotación 'deporte': no leída (Chrome se colgó ~15 min dos veces y 2 desconexiones)"
+   ],
+   "paises": [
+    "CL",
+    "PE",
+    "ES"
+   ],
+   "leidos": 330,
+   "candidatos": [
+    "C-025",
+    "C-026",
+    "C-027"
+   ],
+   "resumen": "Dropdata solo abrió suplementos/ya vistos salvo la pizarra LED (#5 del día), que en Meta CL tiene ~18 tiendas pero todo desde nov y precio bajo. Salen además el mini GPS GF07 (PE desde feb, CL desde nov, $28.990, nota 3,9) y el reloj táctico (ES desde abril, 10+ páginas CL desde nov, hasta $35.990)."
   }
  ],
  "candidatos": [
@@ -1800,224 +1827,377 @@
     "verificar que sea el modelo idéntico (1/2+3/4, interna y externa)",
     "herramienta: se usa con taladro, sin batería propia (no SEC)"
    ]
+  },
+  {
+   "id": "C-025",
+   "fecha": "2026-12-13",
+   "nombre": "Pizarra mágica LED acrílica para niños (20x30 cm + 7 plumones)",
+   "que_es": "Tablero acrílico transparente con luz LED en la base; se dibuja con plumones fluorescentes y se borra. Juguete/regalo 'menos pantallas'.",
+   "por_que_ganador": "Puesto #5 del día en Dropdata Chile (160 ventas el 13-dic, proveedor 'Carlos' ID 184922, $4.990) y ~18 tiendas chilenas con anuncios activos en Meta (Colores Shop 6, Menzaro… Lavanda Home 4, blue.kids.cl 4, Kikora 3, Innovarte 3). Todas desde nov-2026: boom de Navidad.",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, proveedor Carlos, ID 184922)",
+     "url": "https://www.dropdata.app/dashboard",
+     "desde": "2026-12-13",
+     "anuncios": 0,
+     "precio_local": 4990,
+     "nota": "puesto #5 ventas del día, 160 u."
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Todo y Más",
+     "url": "https://todoymastienda.com",
+     "desde": "2026-11-02",
+     "anuncios": 3,
+     "precio_local": 22990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Kikora",
+     "url": "https://kikora.store",
+     "desde": "2026-11-04",
+     "anuncios": 3,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "blue.kids.cl",
+     "url": "https://blue.kids.cl",
+     "desde": "2026-11-06",
+     "anuncios": 4,
+     "precio_local": 17990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Innovarte",
+     "url": "https://innovartesantiago.com",
+     "desde": "2026-11-06",
+     "anuncios": 3,
+     "precio_local": 18990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://coloresshop.com",
+     "desde": "2026-11-10",
+     "anuncios": 6,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lavanda Home",
+     "url": "https://lavandahome.cl",
+     "desde": "2026-11-13",
+     "anuncios": 4,
+     "precio_local": 19990
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lo Quiero",
+     "url": "https://tiendaloquiero.cl",
+     "desde": "2026-11-21",
+     "anuncios": 2,
+     "precio_local": 29990
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "precio_venta_es": "real: rango $17.990–$29.990 en anuncios (Lo Quiero $29.990, Todo y Más $22.990, Lavanda Home $19.990); se usa medio $24.990",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009903144881.html",
+    "precio_usd": null,
+    "precio_clp": 5300,
+    "precio_tachado_clp": 8326,
+    "vendidos": "1K+",
+    "nota": 4.5
+   },
+   "multiplo": 3.0,
+   "alertas": [
+    "precio bajo (<$30.000)",
+    "temporada Navidad: todas las tiendas empezaron en nov-2026",
+    "múltiplo 3,0 con precio tachado AliExpress ($8.326); 4,7 con precio rebajado ($5.300); Dropi $4.990 → 5,0",
+    "SEC (LED con USB/batería)",
+    "juguete infantil: revisar certificación"
+   ]
+  },
+  {
+   "id": "C-026",
+   "fecha": "2026-12-13",
+   "nombre": "Mini rastreador GPS GF07 magnético para auto/moto (con chip SIM)",
+   "que_es": "Localizador pequeño con imán: se le pone un chip y se consulta la ubicación desde el celular. Antirrobo de auto.",
+   "por_que_ganador": "Perú: Dr.Sere con anuncio activo desde 23-feb-2026 (4 anuncios con mismo texto, pago contra entrega). Chile: Ventas Online (AKMI VENTAS) desde 6-nov-2026 con varias versiones; producto creado en su Shopify el 10-jul-2026. AliExpress 4K+ vendidos.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Dr.Sere",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=pago%20contra%20entrega&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-02-23",
+     "anuncios": 4,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Ventas Online (ventas-online.com)",
+     "url": "https://www.ventas-online.com/products/gps-prorastreo-localizador-magnetico-e-instantaneo-para-tu-auto",
+     "desde": "2026-11-06",
+     "anuncios": 3,
+     "precio_local": 28990,
+     "nota": "Shopify .json: creado 2026-07-10, $28.990 (tachado $44.490)"
+    }
+   ],
+   "precio_venta_chile_clp": 28990,
+   "precio_venta_es": "real: ventas-online.com $28.990 (tachado $44.490)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010491245637.html",
+    "precio_usd": null,
+    "precio_clp": 3761,
+    "vendidos": "4K+",
+    "nota": 3.9
+   },
+   "multiplo": 7.7,
+   "alertas": [
+    "precio bajo (<$30.000)",
+    "nota AliExpress 3,9: riesgo de reclamos/devoluciones",
+    "SEC (batería)",
+    "necesita chip SIM: el cliente debe entenderlo",
+    "solo 1 tienda en CL"
+   ]
+  },
+  {
+   "id": "C-027",
+   "fecha": "2026-12-13",
+   "nombre": "Reloj digital táctico/militar deportivo (sumergible, luz, cronómetro, sin marca)",
+   "que_es": "Reloj de hombre ana-digi o digital estilo militar, negro, correa de resina; alarma, calendario, luz, resistente al agua.",
+   "por_que_ganador": "España: MF Watches con anuncios activos desde 10-abr-2026 (59,99 €, contra reembolso). Chile: 10+ páginas activas (Gabriela Descubre 20 anuncios, Menzaro 12, Bendita Tienda 11 con 2x1, HBW Zurich 6, Baby Giggles 5) desde 16-nov-2026. AliExpress: modelos SANDA/SKMEI 2K–3K+ vendidos nota 4,7–4,8.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "MF Watches",
+     "url": "https://mf-watches.com",
+     "desde": "2026-04-10",
+     "anuncios": 2,
+     "precio_local": "59,99 EUR"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Yo lo Quiero",
+     "url": "https://yoloquiero.cl/products/reloj-digital-deportivo-tactico-resistente-y-con-luz-envio-gratis",
+     "desde": "2026-12-02",
+     "anuncios": 2,
+     "precio_local": 35990,
+     "nota": "Shopify .json: creado 2026-11-07, $35.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Ventas Online",
+     "url": "https://www.ventas-online.com/products/reloj-digital-deportivo-tactico-militar",
+     "desde": "2026-11-19",
+     "anuncios": 3,
+     "precio_local": 28990,
+     "nota": "Shopify .json: creado 2026-11-18"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bendita Tienda",
+     "url": "https://bendita-tienda.com/products/reloj-militar-deportivo-multifuncional",
+     "desde": "2026-12-03",
+     "anuncios": 11,
+     "precio_local": 29990,
+     "nota": "2x1; Shopify .json: creado 2026-12-02, $29.990 (tachado $39.990)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Menzaro",
+     "url": "",
+     "desde": "2026-11-16",
+     "anuncios": 12,
+     "precio_local": 0
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Gabriela Descubre",
+     "url": "",
+     "desde": "2026-11-16",
+     "anuncios": 20,
+     "precio_local": 0
+    }
+   ],
+   "precio_venta_chile_clp": 35990,
+   "precio_venta_es": "real: yoloquiero.cl $35.990 (Bendita Tienda 2x1 $29.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006297508053.html",
+    "precio_usd": null,
+    "precio_clp": 7600,
+    "precio_tachado_clp": 10851,
+    "vendidos": "3K+",
+    "nota": 4.7
+   },
+   "multiplo": 3.3,
+   "alertas": [
+    "en Chile todas las tiendas empezaron en nov-2026 (posible boom Navidad); solo España pasa 30+ días",
+    "múltiplo 3,3 con precio tachado AliExpress; 4,7 con precio rebajado $7.600",
+    "modelos AliExpress traen marca del fabricante (SANDA/SKMEI): pedir sin logo",
+    "SEC (pila de botón, bajo riesgo)",
+    "competencia ya en 2x1"
+   ]
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "fuente": "https://www.dropdata.app/dashboard (cuenta gratis del dueño, solo lectura)",
-  "nota": "vista gratis: nombres ocultos salvo los abiertos. Día 12-dic (parcial): 21.513 unidades, 1.069 productos con ventas.",
+  "nota": "cierre 12-dic: 21.513 u.; 13-dic parcial 13.555 u., 1.036 productos. Nombres ocultos salvo abiertos.",
   "top": [
    {
-    "puesto": 5,
-    "nombre": "Pack | SPRAY ANTI HONGO UÑA | X2",
-    "id_dropi": 195308,
-    "proveedor": "Meibo Cl",
-    "ventas_14d": 2067,
-    "precio_proveedor": 2000
-   },
-   {
-    "puesto": 8,
-    "nombre": "Luces De Cortina Luz De 3x2 M Multicolor",
-    "id_dropi": 187982,
-    "proveedor": "Xiuju",
-    "ventas_14d": 1701,
-    "precio_proveedor": 3500
-   },
-   {
-    "puesto": 14,
-    "nombre": "Nerve Support",
-    "id_dropi": 147557,
-    "proveedor": "Neil",
-    "ventas_14d": 1167,
-    "precio_proveedor": 5500
-   }
-  ],
-  "top_14d_ocultos": [
-   {
     "puesto": 1,
-    "ventas_14d": 4106,
+    "nombre": "oculto",
+    "ventas_14d": 3799,
     "precio_proveedor": 2500
    },
    {
     "puesto": 2,
-    "ventas_14d": 2211,
+    "nombre": "DEEP COLLAGEN (suplemento, vetado)",
+    "proveedor": "Neil",
+    "ventas_14d": 2194,
     "precio_proveedor": 6500
    },
    {
     "puesto": 3,
+    "nombre": "oculto",
+    "ventas_14d": 2142,
+    "precio_proveedor": 5800
+   },
+   {
+    "puesto": 4,
+    "nombre": "oculto",
     "ventas_14d": 2098,
     "precio_proveedor": 3800
    },
    {
-    "puesto": 4,
-    "ventas_14d": 2086,
+    "puesto": 5,
+    "nombre": "oculto",
+    "ventas_14d": 2053,
     "precio_proveedor": 3500
    },
    {
     "puesto": 6,
-    "ventas_14d": 2055,
-    "precio_proveedor": 5800
+    "nombre": "oculto",
+    "ventas_14d": 2029,
+    "precio_proveedor": 2500
    },
    {
     "puesto": 7,
-    "ventas_14d": 2004,
-    "precio_proveedor": 2500
-   },
-   {
-    "puesto": 9,
-    "ventas_14d": 1487,
-    "precio_proveedor": 1600
-   },
-   {
-    "puesto": 10,
-    "ventas_14d": 1482,
-    "precio_proveedor": 4500
-   },
-   {
-    "puesto": 11,
-    "ventas_14d": 1221,
+    "nombre": "oculto",
+    "ventas_14d": 2023,
     "precio_proveedor": 2000
    },
    {
-    "puesto": 12,
-    "ventas_14d": 1189,
+    "puesto": 8,
+    "nombre": "oculto",
+    "ventas_14d": 1637,
     "precio_proveedor": 3500
+   },
+   {
+    "puesto": 9,
+    "nombre": "oculto",
+    "ventas_14d": 1436,
+    "precio_proveedor": 4500
+   },
+   {
+    "puesto": 10,
+    "nombre": "oculto",
+    "ventas_14d": 1293,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 11,
+    "nombre": "oculto",
+    "ventas_14d": 1287,
+    "precio_proveedor": 1600
+   },
+   {
+    "puesto": 12,
+    "nombre": "oculto",
+    "ventas_14d": 1258,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 13,
-    "ventas_14d": 1167,
-    "precio_proveedor": 11500
+    "nombre": "Antena Hd De Televisión Digital Smart Tv (ya C-015)",
+    "proveedor": "Importadora Oferfly",
+    "ventas_14d": 1188,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 14,
+    "nombre": "Nerve Support (suplemento, vetado)",
+    "proveedor": "Neil",
+    "ventas_14d": 1154,
+    "precio_proveedor": 5500
    },
    {
     "puesto": 15,
-    "ventas_14d": 1164,
+    "nombre": "oculto",
+    "ventas_14d": 1099,
+    "precio_proveedor": 6000
+   }
+  ],
+  "ventas_dia_abiertos": [
+   {
+    "puesto_dia": 5,
+    "nombre": "Pizarra LED Acrilica 20x30 + 7 Plumones",
+    "proveedor": "Carlos",
+    "id_dropi": 184922,
+    "ventas_dia": 160,
+    "precio_proveedor": 4990
+   },
+   {
+    "puesto_dia": 12,
+    "nombre": "M | BOLSAS REUTILIZABLES CIERRE X30PCS",
+    "proveedor": "Meibo Cl",
+    "id_dropi": 207518,
+    "ventas_dia": 135,
     "precio_proveedor": 3500
    },
    {
-    "puesto": 16,
-    "ventas_14d": 1152,
-    "precio_proveedor": 11500
-   },
-   {
-    "puesto": 17,
-    "ventas_14d": 1111,
-    "precio_proveedor": 4909
-   },
-   {
-    "puesto": 18,
-    "ventas_14d": 1058,
-    "precio_proveedor": 1350
-   },
-   {
-    "puesto": 19,
-    "ventas_14d": 1051,
-    "precio_proveedor": 5000
-   },
-   {
-    "puesto": 20,
-    "ventas_14d": 1048,
-    "precio_proveedor": 6200
-   },
-   {
-    "puesto": 21,
-    "ventas_14d": 1044,
-    "precio_proveedor": 6000
-   },
-   {
-    "puesto": 22,
-    "ventas_14d": 1030,
-    "precio_proveedor": 6000
-   },
-   {
-    "puesto": 23,
-    "ventas_14d": 1007,
-    "precio_proveedor": 4600
-   },
-   {
-    "puesto": 24,
-    "ventas_14d": 954,
-    "precio_proveedor": 20000
-   },
-   {
-    "puesto": 25,
-    "ventas_14d": 899,
-    "precio_proveedor": 800
-   }
-  ],
-  "abiertos_del_dia": [
-   {
-    "puesto_dia": 3,
+    "puesto_dia": 16,
     "nombre": "LUZ CORTINA LED 300X200CM",
-    "id_dropi": 190358,
     "proveedor": "Meibo Cl",
-    "ventas_dia": 194,
+    "id_dropi": 190358,
+    "ventas_dia": 108,
     "precio_proveedor": 3300
    },
    {
-    "puesto_dia": 7,
-    "nombre": "Shilajit Gomitas",
-    "id_dropi": 83439,
-    "ventas_dia": 130,
-    "precio_proveedor": 5500,
-    "vetado": "suplemento"
+    "puesto_dia": 20,
+    "nombre": "MILK THISTLE X 90 CAPS (suplemento, vetado)",
+    "proveedor": "Julian",
+    "ventas_dia": 99,
+    "precio_proveedor": 6200
    },
    {
-    "puesto_dia": 8,
-    "nombre": "RASURADORA FEMENINA FEMME RECARGABLE",
-    "id_dropi": 188576,
+    "puesto_dia": 36,
+    "nombre": "Carillas snap on smile dientes (ya C-017)",
     "proveedor": "Meibo Cl",
-    "ventas_dia": 120,
-    "precio_proveedor": 4200
-   },
-   {
-    "puesto_dia": 15,
-    "nombre": "Pizarra Mágica Led Transparente",
-    "id_dropi": 187553,
-    "proveedor": "Meibo Cl",
-    "ventas_dia": 105,
-    "precio_proveedor": 3900,
-    "nota": "ya visto"
-   },
-   {
-    "puesto_dia": 27,
-    "nombre": "BOLSAS REUTILIZABLES CIERRE X30PCS",
-    "id_dropi": 207518,
-    "proveedor": "Meibo Cl",
-    "ventas_dia": 84,
-    "precio_proveedor": 3500
-   },
-   {
-    "puesto_dia": 29,
-    "nombre": "Avión de juguete teledirigido",
-    "id_dropi": 125184,
-    "proveedor": "Xiuju",
-    "ventas_dia": 80,
-    "precio_proveedor": 8000
-   },
-   {
-    "puesto_dia": 39,
-    "nombre": "Lente Multifocal Unidad",
-    "id_dropi": 112148,
-    "proveedor": "Valentina",
-    "ventas_dia": 64,
-    "precio_proveedor": 3950
-   },
-   {
-    "puesto_dia": 47,
-    "nombre": "Bloques Armables Magnéticos 75 Piezas",
-    "id_dropi": 72651,
-    "proveedor": "Vida Y Hogar Spa",
-    "ventas_dia": 56,
-    "precio_proveedor": 7500
-   },
-   {
-    "puesto_dia": 48,
-    "nombre": "Colgante Mata Mosquitos Recargable",
-    "id_dropi": 94839,
-    "proveedor": "Vida Y Hogar Spa",
-    "ventas_dia": 56,
-    "precio_proveedor": 2500
+    "id_dropi": 47347,
+    "ventas_dia": 75,
+    "precio_proveedor": 1500
    }
-  ]
+  ],
+  "puestos_16_25": "no leídos (página truncada)"
  }
 }
