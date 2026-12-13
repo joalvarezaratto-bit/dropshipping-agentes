@@ -330,6 +330,34 @@
    "leidos": 305,
    "candidatos": [],
    "resumen": "Sin candidatos nuevos que pasen la regla. Señal fuerte de funda elástica de sillón/sofá (5 tiendas CL + Qualicasa EC desde 24-jun-2025; tiendahyt.cl $29.990–31.990, pack $49.990, producto creado 2024-05-31) pero AliExpress la vende a $18.500–27.900 la de 3 plazas (múltiplo ~1,5x) y tiene tallas por cuerpos: queda para vigilar si aparece proveedor mayorista barato; pulidor de uñas eléctrico y libro sensorial de fieltro con anuncios 30+ días pero a $14.990–19.990 (precio bajo)."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "07:40",
+   "fuentes": [
+    "meta MX 'pago contra entrega' (72 anuncios: callos/filtro ducha/gafas ya vistos; ventilador foco ya visto; SHEFA funda auto (tallas); linterna Tienda Buld)",
+    "meta CO 'pago contra entrega envío gratis' (76: zapatero 6 niveles ~visto, picador eléctrico 2L, caja fuerte 8L, inflador/pistola de impacto ya vistos)",
+    "meta CL 'caja fuerte' (0 tiendas de dropshipping)",
+    "meta CL 'paga al recibir' (87: Smartket picador eléctrico/consola retro/ducha/limpiador lavadora; vapor 2800W allinclusive; aspiradora 3 en 1; mucho cosmética/salud)",
+    "meta CL 'picador eléctrico' (solo Smartket desde 12-may)",
+    "meta CL '\"34.990\" pagas al recibir' (21, casi todo de nov-dic o perfume/suplemento)",
+    "meta ALL 'roscas taladro tubo' (23 anuncios, 12 tiendas)",
+    "meta CL 'linterna recargable pagas al recibir' (8, nada)",
+    "shopify .json (smartket.cl, mimopets.cl, houskychile.com, tiendafaroexpress.com, wondercol.co, tusti.shop, manbru.co, comprasahora.store)",
+    "aliexpress (picadora eléctrica 2L: desde $33.100, más cara que el precio Chile → descartada; roscador tubo PVC taladro)",
+    "fuente B: Amazon Movers & Shakers bloqueado por Claude in Chrome ('not allowed due to safety restrictions'); rotación AliExpress no leída",
+    "dropdata: no (antes de las 9:00)"
+   ],
+   "paises": [
+    "MX",
+    "CO",
+    "CL"
+   ],
+   "leidos": 325,
+   "candidatos": [
+    "C-024"
+   ],
+   "resumen": "MX y CO dieron casi todo ya visto o vetado; el picador eléctrico de Smartket (CL desde mayo, CO desde mayo) se descarta porque AliExpress cuesta más que el precio chileno. El roscador de tubos para taladro aparece en 12 tiendas de CL, CO, MX, GT y Europa (Faro Express CL desde 31-jul), pero a $29.990 y 2,5x: candidato con precio bajo, mejor como pack x2."
   }
  ],
  "candidatos": [
@@ -1666,6 +1694,111 @@
     "precio bajo ($24.990 por 3)",
     "múltiplo ~3,6x con pack 3 (bajo 4x); pack 5 a $34.990 daría ~3x",
     "solo 1 tienda/1 país con anuncio confirmado; ojo con 'Perchero colgante doble barra' y 'Colgadores de terciopelo' ya vistos (distintos)"
+   ]
+  },
+  {
+   "id": "C-024",
+   "fecha": "2026-12-13",
+   "nombre": "Roscador de tubos PVC/PPR para taladro (brocas 1/2\" y 3/4\", rosca interna y externa)",
+   "que_es": "Broca/accesorio que se pone en cualquier taladro y hace roscas nuevas (internas y externas) en tubos de agua PVC/PPR de 1/2\" y 3/4\" sin terraja ni gasfíter.",
+   "por_que_ganador": "Mismo producto con anuncios activos en Chile (Faro Express desde 31-jul-2026, MimoShop, Housky Chile), Colombia (Wonder Col, Manbru, Comprasahora), México (Tusti), Guatemala (La Estación) y Europa (Trendoza en HR/HU/PL/CZ). Faro Express lo anuncia hace 4,5 meses; Housky Chile tiene el producto creado desde ago-2025. Se entiende en un video corto, se usa todo el año, liviano, sin tallas, sin batería propia.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Faro Express",
+     "url": "https://tiendafaroexpress.com/products/roscador-tubo-pvc-ppr-1-2-y-3-4-taladro",
+     "desde": "2026-07-31",
+     "anuncios": 2,
+     "precio_local": 29990,
+     "nota": "Shopify .json: creado 2026-07-24, $29.990 (tachado $59.980), CLP"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "MimoShop (mimopets.cl)",
+     "url": "https://mimopets.cl/products/roscador-taladro-tubo-pvc-ppr",
+     "desde": "2026-12-09",
+     "anuncios": 1,
+     "precio_local": 29990,
+     "nota": "anuncio: 2 kits RoscaFácil por $37.990; .json creado 2026-12-07, $29.990/$39.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Housky Chile",
+     "url": "https://houskychile.com/products/roscador-pro-la-solucion-todo-en-uno-para-roscado-interno-y-externo",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": 25900,
+     "nota": "link visto en la búsqueda de Meta (fecha de su anuncio no leída); .json creado 2025-08-11, pack 1/2+3/4 $25.900/$39.900"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Wonder Col",
+     "url": "https://www.wondercol.co/products/kit-de-roscado-para-tuberia",
+     "desde": "2026-12-03",
+     "anuncios": 3,
+     "precio_local": "COP 69.900 (anuncio COP 98.900)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Manbru",
+     "url": "https://manbru.co/products/roscador-de-tuberia-interno-y-externo",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": "COP 74.900",
+     "nota": ".json creado 2026-10-29"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Tusti",
+     "url": "https://tusti.shop/products/roscador-para-pvc-ppr-set-x2-piezas-y",
+     "desde": "2026-11-30",
+     "anuncios": 2,
+     "precio_local": "MXN 899 (set x2)",
+     "nota": ".json creado 2026-09-21"
+    },
+    {
+     "fuente": "meta",
+     "pais": "EU (HR/HU/PL/CZ)",
+     "tienda": "Trendoza Shop",
+     "url": "https://hr.trendozashop.com/proizvod/izvlakac-slomljenih-cijevi-i-navoja-za-busilicu-pipegrip/",
+     "desde": "2026-12-05",
+     "anuncios": 4,
+     "precio_local": null
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "CN",
+     "tienda": "AliExpress",
+     "url": "https://es.aliexpress.com/item/1005011942648902.html",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": "$11.800 normal ($5.900 en oferta con término)",
+     "nota": "496 vendidos, 4,9 (64 valoraciones)"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (Faro Express $29.990 https://tiendafaroexpress.com/products/roscador-tubo-pvc-ppr-1-2-y-3-4-taladro; MimoShop 2 kits $37.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011942648902.html",
+    "precio_usd": null,
+    "precio_clp_normal": 11800,
+    "precio_clp_oferta": 5900,
+    "vendidos": "496",
+    "nota": 4.9,
+    "otros": "set 3 herramientas 1005010763099873 $14.000 785 vendidos 4,6; abridor PPR 1005009224265895 $1.718 783 vendidos 4,4"
+   },
+   "multiplo": 2.5,
+   "alertas": [
+    "precio bajo ($29.990 < $30.000): vender como pack x2 a $37.990 como MimoShop",
+    "múltiplo 2,5x con precio normal AliExpress (5,1x con la oferta): no llega a 4x salvo pack o proveedor más barato",
+    "verificar que sea el modelo idéntico (1/2+3/4, interna y externa)",
+    "herramienta: se usa con taladro, sin batería propia (no SEC)"
    ]
   }
  ],
