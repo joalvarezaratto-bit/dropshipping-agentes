@@ -320,6 +320,148 @@
     "Todavía no poner plata.",
     "Cuando pueda, entrar a Dropi con su cuenta, buscar 'resina reparadora parabrisas' y anotar costo y link en entradas_dueno.json."
    ]
+  },
+  {
+   "id": "G-019",
+   "nombre": "Rasuradora/depiladora femenina recargable 2 en 1 (doble cabezal, uso seco y ducha)",
+   "fecha": "2026-12-13",
+   "veredicto": "DESCARTAR",
+   "por_que": "Sí se vende (anuncios en Chile desde 2026-09-08, 3K+ vendidos en AliExpress), pero no deja plata: con el mejor proveedor chileno ($5.460, modelo parecido) y venta a $24.990 gana solo $662 por venta (2,6%); traerla de afuera pierde. La competencia ya la vende más barata (Paris $12.990 y MercadoLibre $7.520, vistos 2026-12-13).",
+   "puntaje": 22,
+   "precio_venta_clp": 24990,
+   "ganador": "Pulpería Urbana la anuncia desde 2026-09-08 (15 anuncios): https://pulperiaurbana.cl/products/j-rasuradora-femenina-adios-pelitos. AliExpress 3K+ vendidos: https://es.aliexpress.com/item/1005010007827817.html",
+   "opcion_recomendada": "chile",
+   "opciones": {
+    "chile": {
+     "proveedor": "Barrio Meiggs por Mayor",
+     "url": "https://www.barriomeiggspormayor.cl/single?id=266995&k=depiladora-doble-cabezal",
+     "costo_unitario": 5460,
+     "ganancia_por_venta": 662,
+     "margen_pct": 2.6,
+     "plata_total": 70460,
+     "perdida_maxima": 70460,
+     "contacto": "ventas@chilepormayor.cl / +56 9 3195 0261"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Kaza Factory Store (AliExpress, mismo modelo)",
+    "url": "https://es.aliexpress.com/item/1005008368149425.html",
+    "contacto": "mensaje en la tienda de AliExpress"
+   },
+   "contactos": [
+    {
+     "proveedor": "Barrio Meiggs por Mayor",
+     "correo": "ventas@chilepormayor.cl",
+     "whatsapp": null,
+     "telefono": "+56 9 3195 0261",
+     "web": "https://www.barriomeiggs.cl",
+     "como": "correo o teléfono"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Barrio Meiggs por Mayor (ventas@chilepormayor.cl o +56 9 3195 0261)",
+     "idioma": "es",
+     "texto": "Hola, me interesa la depiladora doble cabezal SKU BM266995 (https://www.barriomeiggspormayor.cl/single?id=266995&k=depiladora-doble-cabezal). ¿Me pueden confirmar precio por 10, 30 y 50 unidades, si emiten factura, stock disponible hoy y costo/plazo de despacho a Santiago? ¿Tienen también la rasuradora femenina 2 en 1 tipo barra (cuerpo rosado con cabezal redondo y recortador)? Gracias."
+    }
+   ],
+   "falta": [
+    "Solo se reabre si el dueño confirma en Dropi un costo de $3.000 o menos del mismo modelo, con sello SEC en la caja."
+   ],
+   "riesgos": [
+    "Competencia más barata en tiendas grandes",
+    "Recargable USB sin SEC comprobado",
+    "Modelo exacto con 20 reseñas 'no funciona'"
+   ],
+   "abogado": "Aun con el Dropi de $4.200 ganaría ~$2.000 por venta, bajo el mínimo de $3.000, y ya está en tiendas grandes a la mitad del precio.",
+   "pasos_dueno": []
+  },
+  {
+   "id": "G-020",
+   "nombre": "Reloj dorado de mujer con brillantes (cuarzo, estilo joya, sin marca)",
+   "fecha": "2026-12-13",
+   "veredicto": "FALTA",
+   "por_que": "La cuenta da (con un reloj 'parecido' de AliExpress a $7.400) $10.005 por venta (25%) comprando 20 unidades: pérdida máxima $244.938. Aún no está listo: no sabemos si el reloj que compraríamos es el mismo de los anuncios y Falabella vende uno dorado sin piedras a $37.990 (visto en buscador 2026-12-13, página no abierta).",
+   "puntaje": 45,
+   "precio_venta_clp": 39990,
+   "ganador": "Anuncios en Chile de relojes dorados desde 2026-10-23 y la tienda Shopytic/Chiletrend lo vende a $39.990 desde 2026-06-16: https://www.shopytic.org/products/reloj-mujer. Otro operador a $49.990 con pago al recibir desde 2026-11-27.",
+   "opcion_recomendada": "importar",
+   "opciones": {
+    "importar": {
+     "proveedor": "UTHAI Fashion Accessories Store (AliExpress)",
+     "url": "https://es.aliexpress.com/item/1005009851196099.html",
+     "costo_unitario": 8807,
+     "ganancia_por_venta": 10005,
+     "margen_pct": 25.0,
+     "plata_total": 244938,
+     "perdida_maxima": 244938,
+     "unidades": 20,
+     "dias": "22-29 dic",
+     "contacto": "mensaje en la tienda de AliExpress"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Guangzhou Niheng (Alibaba)",
+    "url": "https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html",
+    "contacto": "botón Contact Supplier en Alibaba"
+   },
+   "contactos": [
+    {
+     "proveedor": "UTHAI Fashion Accessories Store",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://es.aliexpress.com/item/1005009851196099.html",
+     "como": "mensaje en la tienda de AliExpress (botón en la ficha)"
+    },
+    {
+     "proveedor": "BAIYUN Boutique Store",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://es.aliexpress.com/item/1005007002337039.html",
+     "como": "mensaje en la tienda de AliExpress (botón en la ficha)"
+    },
+    {
+     "proveedor": "Guangzhou Niheng Science And Technology Co., Ltd. (Mark Fairwhale FW-3005)",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html",
+     "como": "botón Contact Supplier / Chatear ahora en Alibaba"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Guangzhou Niheng (Alibaba, botón Contact Supplier)",
+     "idioma": "en",
+     "texto": "Hello, I am interested in your women's quartz watch FW-3005 (https://www.alibaba.com/product-detail/Mark-Fairwhale-Women-s-Luxury-Quartz_1601940860828.html). I am looking for a gold watch with a rhombus (diamond-shaped) dial, Roman numerals and a full crystal bracelet; can you make or supply that design without any brand logo? Please send: 1) unit price for 30 and 50 pcs, 2) courier shipping cost and time to Santiago, Chile, 3) if a gift box is included, 4) cost of 1 sample. Thank you."
+    },
+    {
+     "para": "UTHAI Fashion Accessories Store (AliExpress, botón de mensaje)",
+     "idioma": "en",
+     "texto": "Hello, I like your gold square crystal women's watch (https://es.aliexpress.com/item/1005009851196099.html). I want to buy 30-50 pcs for resale in Chile. Could you tell me your best unit price for 30 and 50 pcs, shipping time to Santiago, and if you can add a gift box? Do you also have a gold watch with a rhombus dial and Roman numerals? Thank you."
+    }
+   ],
+   "falta": [
+    "Cazador (Mac): guardar el link y la fecha de un anuncio concreto del mismo modelo (hoy hay solo búsquedas generales).",
+    "Mac: revisar Falabella, Paris, Ripley y Líder (reloj dorado con cristales) y anotar link, precio y fecha.",
+    "Dueño: preguntar a Alibaba y UTHAI si tienen el modelo con rombo y números romanos sin logo, y pedir 1 muestra.",
+    "Llega entre 22 y 29 dic: no alcanza para Navidad; pensar en San Valentín."
+   ],
+   "riesgos": [
+    "Diseño que imite marca de lujo: Meta rechaza el anuncio. Decir 'dorado' y 'cristales', nunca 'oro' ni 'diamantes'",
+    "Garantía 6 meses y avisar pila de botón",
+    "Margen justo: sobre ~$7.600 de anuncio por pedido baja del 20%",
+    "UTHAI tiene solo 316 vendidos (menos de 1.000)"
+   ],
+   "abogado": "No se pudo tumbar, pero Falabella a $37.990 sin piedras y un proveedor que no tiene el modelo exacto lo dejan colgando.",
+   "pasos_dueno": [
+    "Entra a Alibaba y abre el botón 'Contact Supplier' del proveedor Guangzhou Niheng (link en 'respaldo').",
+    "Pega el primer mensaje en inglés de la lista 'mensajes' y envíalo.",
+    "Entra a AliExpress, abre el mensaje a la tienda UTHAI (link en la opción) y pega el segundo mensaje.",
+    "Avísale al equipo qué precio por 20 y 30 unidades y qué plazo te dieron."
+   ]
   }
  ]
 }

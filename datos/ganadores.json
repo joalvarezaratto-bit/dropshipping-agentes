@@ -1225,13 +1225,17 @@
     "veredicto": "en_riesgo",
     "nota": "Recargable USB: no se descarta por SEC. Pedir cargador/batería certificados y manual en español; si trae cargador de pared, revisión SEC estricta. No prometer 'depilación permanente' ni 'sin dolor'. Solo el aparato."
    },
-   "estado": "busca_proveedor",
+   "estado": "descartado",
    "motivo": "Más de 30 días de anuncios en Chile y legal en_riesgo. Múltiplo 1,8x vs AliExpress, pero con proveedor Dropi $4.200 sería ~6x: buscar proveedor barato.",
    "creado": "2026-12-12",
    "historial": [
     {
      "fecha": "2026-12-12",
      "nota": "Creado desde C-018"
+    },
+    {
+     "fecha": "2026-12-13",
+     "nota": "Juez DESCARTAR; Abogado lo tumba: con Barrio Meiggs $5.460 gana $662 (2,6%); Paris vende una afeitadora USB a $12.990 y MercadoLibre una a $7.520; modelo exacto con 20 reseñas 'no funciona'."
     }
    ]
   },
@@ -1301,13 +1305,91 @@
     "veredicto": "pasa",
     "nota": "Reloj a pila sin marca. No imitar marcas de lujo; decir 'dorado' y 'cristales', no 'oro' ni 'diamantes'; garantía 6 meses; avisar pila de botón."
    },
-   "estado": "busca_proveedor",
+   "estado": "falta",
    "motivo": "Más de 30 días de anuncios en Chile y legal pasa. Falta confirmar el modelo exacto en AliExpress.",
    "creado": "2026-12-12",
    "historial": [
     {
      "fecha": "2026-12-12",
      "nota": "Creado desde C-019"
+    },
+    {
+     "fecha": "2026-12-13",
+     "nota": "Juez FALTA (45); Abogado no lo tumba pero Falabella vende un reloj dorado sin piedras a $37.990. Con 20 unidades la pérdida máxima baja a $244.938."
+    }
+   ]
+  },
+  {
+   "id": "G-021",
+   "caza_id": "C-020",
+   "nombre": "Anillo 'nudo de bruja' ajustable de plata 925 (sin talla)",
+   "que_es": "Anillo abierto/ajustable con el símbolo del nudo de bruja (protección), se vende como joya-amuleto y regalo para mujer.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "chiletrend.org (páginas Genesis Rivera, Marina Tendencia, Julieta tendencias top, Tania Recomendaciones Top, Sophia Tendencias)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=nudo%20de%20bruja&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-10",
+     "anuncios": 33,
+     "precio_local": "$29.990 (tachado $49.983), producto creado 2026-06-06 — https://www.chiletrend.org/products/anillo-nudo-de-bruja.json; anuncios también con '39.990 pagas al recibir'"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "shopytic.org (mismo operador)",
+     "url": "https://www.shopytic.org/products/anillo-nudo-de-bruja",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "joyasplatarm (Instagram)",
+     "url": "http://instagram.com/joyasplatarm",
+     "desde": "2026-07-06",
+     "anuncios": 1,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "lacriss_joyas / Lunnaticas",
+     "url": "http://instagram.com/lacriss_joyas",
+     "desde": "2026-12-07",
+     "anuncios": 2,
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Brivori, Kandelya, Helvia, Besarka, Regalos que Enamoran (collar nudo de bruja)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=anillo%20nudo%20de%20bruja&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-28",
+     "anuncios": 6,
+     "precio_local": "no leído (ej. https://besarka.com/products/collar-nudo-de-bruja-con-piedra-de-nacimiento)"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011610691296.html",
+    "precio_usd": "~CLP 2.300-3.900 en el listado (modelos plata 925 con nudo; no se confirmó si es precio normal o de nuevo comprador)",
+    "vendidos": "813 (el más vendido de la búsqueda; otros 426-529)",
+    "nota": "no leída"
+   },
+   "multiplo": 8,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "nota": "Es una joya sin enchufe: no toca SEC, ISP ni SAG. Decir 'plata 925' solo con certificado del proveedor; si no, 'aleación estilo plata'. No prometer 'protección', 'amuleto' ni 'suerte'. No usar el tachado $49.983 si no se puede probar. Quitar 'pagas al recibir' si no está disponible. Garantía legal y retracto en la página."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Anuncios en Chile desde 2026-07-10 (30+ días, ~33 anuncios de un mismo operador) y múltiplo 8 estimado; falta proveedor con precio normal y confirmar que sea plata 925.",
+   "creado": "2026-12-13",
+   "historial": [
+    {
+     "fecha": "2026-12-13",
+     "nota": "Creado desde C-020; legal en riesgo (cuidar textos)"
     }
    ]
   }

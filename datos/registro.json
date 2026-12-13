@@ -5447,6 +5447,28 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Sin candidatos nuevos del Cazador (C-001..C-019 ya procesados) ni lecturas nuevas de proveedores para G-019/G-020. Turno sin cambios de fondo."
+  },
+  {
+   "inicio": "2026-12-13T00:28:53Z",
+   "fin": "2026-12-13T00:50:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 1,
+   "nuevos_ganadores": 1,
+   "fichas": [
+    {
+     "id": "G-019",
+     "veredicto": "DESCARTAR"
+    },
+    {
+     "id": "G-020",
+     "veredicto": "FALTA"
+    }
+   ],
+   "fallas": [
+    "Escuela ya dada hoy (fecha Chile 2026-12-12)",
+    "Agentes sin acceso a falabella.com, paris.cl, MercadoLibre"
+   ],
+   "resumen": "G-021 (anillo nudo de bruja) entra a buscar proveedor con legal en riesgo. G-019 se descarta por margen 2,6% y competencia barata; G-020 queda en FALTA (modelo exacto y tiendas grandes)."
   }
  ]
 }
