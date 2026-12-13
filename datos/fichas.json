@@ -462,6 +462,164 @@
     "Entra a AliExpress, abre el mensaje a la tienda UTHAI (link en la opción) y pega el segundo mensaje.",
     "Avísale al equipo qué precio por 20 y 30 unidades y qué plazo te dieron."
    ]
+  },
+  {
+   "id": "G-021",
+   "nombre": "Anillo 'nudo de bruja' ajustable (acero)",
+   "fecha": "2026-12-13",
+   "veredicto": "FALTA",
+   "por_que": "Se vende en Chile (33 anuncios desde julio a $29.990), pero el abogado encontró el mismo anillo de acero a $4.290 (MercadoLibre) y $4.990 (Falabella) según buscador (estimado, no se pudo abrir las páginas). Si es cierto, no conviene venderlo a $29.990.",
+   "puntaje": 55,
+   "precio_venta_clp": 29990,
+   "ganador": "33 anuncios activos desde 2026-07-10 en chiletrend.org y páginas aliadas, $29.990 (https://www.chiletrend.org/products/anillo-nudo-de-bruja.json). Es de un solo operador.",
+   "opcion_recomendada": "chile",
+   "opciones": {
+    "chile": {
+     "proveedor": "Matinée Accesorios",
+     "url": "https://www.matineeaccs.cl/product/anillo-ajustable-nudo-de-bruja-acero-unidad",
+     "costo_unitario": 3000,
+     "ganancia_por_venta": 6781,
+     "margen_pct": 22.6,
+     "plata_total": 68000,
+     "perdida_maxima": 68000,
+     "contacto": "WhatsApp +56936836696 / matineeaccs.cl@gmail.com"
+    },
+    "importar": {
+     "proveedor": "AliExpress tienda 1080765",
+     "url": "https://es.aliexpress.com/item/1005013410000278.html",
+     "costo_unitario": 1277,
+     "ganancia_por_venta": 8228,
+     "margen_pct": 27.4,
+     "plata_total": 99601,
+     "perdida_maxima": 99601,
+     "unidades": 30,
+     "dias": "hasta 18 (28 dic-1 ene)",
+     "contacto": "mensaje en la tienda de AliExpress"
+    }
+   },
+   "respaldo": {
+    "proveedor": "AliExpress lemegeton Official Store ($1.918)",
+    "url": "https://es.aliexpress.com/item/1005005575676085.html",
+    "contacto": "mensaje en la tienda de AliExpress"
+   },
+   "contactos": [
+    {
+     "proveedor": "Matinée Accesorios",
+     "correo": "matineeaccs.cl@gmail.com",
+     "whatsapp": "+56936836696",
+     "telefono": "+56936836696",
+     "web": "https://www.matineeaccs.cl",
+     "como": "WhatsApp o correo"
+    },
+    {
+     "proveedor": "AliExpress tienda 1080765",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://es.aliexpress.com/store/1080765",
+     "como": "botón Mensajes en la ficha"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Matinée Accesorios (WhatsApp)",
+     "idioma": "es",
+     "texto": "Hola, ¿cómo están? Vi en su página el anillo ajustable nudo de bruja de acero ($3.000 la unidad). Tengo una tienda online y me interesa comprarles seguido. ¿Qué precio me pueden hacer por 10, 30 y 50 unidades? ¿Tienen stock en plateado y dorado? ¿Emiten factura? ¿Cuánto cuesta y cuánto demora el despacho a Santiago? Gracias."
+    }
+   ],
+   "falta": [
+    "Confirmar con link y fecha el precio del mismo anillo en Falabella y MercadoLibre (lo hace el Cazador en el Chrome del Mac)",
+    "Revisión legal completa: vender como 'acero', nunca 'plata 925' ni 'protege'",
+    "Que Matinée confirme si despacha pedido por pedido y su precio por mayor",
+    "Muestra para comparar con el anillo de los anuncios"
+   ],
+   "riesgos": [
+    "Misma joya a $4.290-4.990 en tiendas grandes (estimado): rechazos altos en contra entrega",
+    "Ganancia justa (22,6% con Chile); rechazo real puede ser 30-40%",
+    "Decir 'plata 925' sería publicidad engañosa (SERNAC); el precio tachado $49.983 también",
+    "Moda de 'bruja': dudoso todo el año"
+   ],
+   "abogado": "Lo tumbó: el mismo anillo de acero está a $4.290-4.990 en ML y Falabella (dato de buscador, por confirmar en el Mac).",
+   "pasos_dueno": [
+    "No pongas plata todavía en este producto.",
+    "Si quieres seguir, escribe a Matinée por WhatsApp (+56936836696) con el mensaje 1 y pregunta si despachan pedido por pedido."
+   ]
+  },
+  {
+   "id": "G-022",
+   "nombre": "Collar de acero con tarjeta de dedicatoria y cajita de regalo",
+   "fecha": "2026-12-13",
+   "veredicto": "FALTA",
+   "por_que": "El set se vende (anuncios +30 días en España y desde oct-2026 en Chile), pero la cuenta pasa solo raspando (20,1%, sobran $26 por venta) suponiendo envío gratis, y el proveedor más barato vende cobre, no acero. Falta cotización real.",
+   "puntaje": 50,
+   "precio_venta_clp": 29990,
+   "ganador": "Anuncios activos del mismo formato: España (Luxury Love desde 2026-06-16, La Joyería de Marta desde 2026-07-01, Bervi desde 2026-08-05) y Chile (La Joyería de Marta desde 2026-10-06, Sofia Ferrer Chile desde 2026-10-29). Sin links directos a la Biblioteca de anuncios.",
+   "opcion_recomendada": "importar",
+   "opciones": {
+    "chile": null,
+    "importar": {
+     "proveedor": "Yiwu Qianlong (Alibaba, set completo con caja y tarjeta, mín 30) — o DG Jewelry (cobre, no confirma caja)",
+     "url": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
+     "costo_unitario": 3900,
+     "ganancia_por_venta": 6024,
+     "margen_pct": 20.1,
+     "plata_total": 141905,
+     "perdida_maxima": 141905,
+     "unidades": 20,
+     "dias": "no leído",
+     "contacto": "botón Contact Supplier en Alibaba (cuenta DG Jewelry, 3.277 c/u). Con Qianlong al precio alto ($4.607) no pasa (15,7%)."
+    }
+   },
+   "respaldo": {
+    "proveedor": "Uionen International (Alibaba, mín 1, $5.458-6.129; solo para muestra)",
+    "url": "https://spanish.alibaba.com/product-detail/Wholesale-Custom-Message-Card-Heart-Pendant_1601691509928.html",
+    "contacto": "botón Contact Supplier en Alibaba"
+   },
+   "contactos": [
+    {
+     "proveedor": "Yiwu Qianlong",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
+     "como": "botón Contact Supplier / Chatear ahora en Alibaba"
+    },
+    {
+     "proveedor": "JoyasPorMayor.cl (solo tarjetas, mín $500.000)",
+     "correo": "ventas@joyaspormayor.cl",
+     "whatsapp": "+56977494185",
+     "telefono": "+56977494185",
+     "web": "https://joyaspormayor.cl",
+     "como": "WhatsApp o correo"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Yiwu Qianlong (Alibaba)",
+     "idioma": "en",
+     "texto": "Hello! I am interested in your necklace with message card and gift box: https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html\nI want to order 20-50 sets shipped to Santiago, Chile.\n1) Price per set (necklace + printed card + gift box) for 1, 3, 20, 30 and 50 sets?\n2) Can you print the card in SPANISH with my text (e.g. 'Para mi hija', with accents and ñ)? Minimum for custom cards?\n3) Material: stainless steel 316L? Does it fade?\n4) Shipping cost and delivery time to Chile by courier for 30 sets?\n5) Can I get 1 sample first? Price?\nThank you!"
+    }
+   ],
+   "falta": [
+    "Cotización escrita de Yiwu Qianlong por 30 sets con envío a Chile y muestra; el costo puesto debe quedar ≤ ~$3.900",
+    "Confirmar material (DG dice cobre) y que traiga caja",
+    "Precio de venta en Chile con link y fecha (La Joyería de Marta, Sofia Ferrer) y links de la Biblioteca de anuncios (Mac)",
+    "Revisar Falabella/Paris/Ripley/Líder por collares con tarjeta más baratos (Mac)",
+    "Tarjeta en español: mínimo de impresión"
+   ],
+   "riesgos": [
+    "Margen de $26 de holgura: cualquier flete o rechazo lo hace perder",
+    "Cobre que se oscurece vendido como acero = reclamos",
+    "Competencia barata (Líder $9.900-23.990, ML relicarios $9.980; sin verificar)",
+    "Proveedor de 1 año con 13 reseñas",
+    "Temporada: anuncios chilenos empezaron antes de Navidad"
+   ],
+   "abogado": "No sobrevive por ahora: sin holgura de margen, sin envío ni tarjeta en español en la cuenta, y el proveedor barato es de cobre.",
+   "pasos_dueno": [
+    "No pongas plata todavía.",
+    "En Alibaba abre el link de Yiwu Qianlong, toca 'Contact Supplier' y envía el mensaje 1 (en inglés).",
+    "Cuando responda con precio de 30 sets y envío, guárdalo en entradas_dueno.json o avísalo para rehacer la cuenta."
+   ]
   }
  ]
 }

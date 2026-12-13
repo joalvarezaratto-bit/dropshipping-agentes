@@ -1383,13 +1383,17 @@
     "veredicto": "en_riesgo",
     "nota": "Es una joya sin enchufe: no toca SEC, ISP ni SAG. Decir 'plata 925' solo con certificado del proveedor; si no, 'aleación estilo plata'. No prometer 'protección', 'amuleto' ni 'suerte'. No usar el tachado $49.983 si no se puede probar. Quitar 'pagas al recibir' si no está disponible. Garantía legal y retracto en la página."
    },
-   "estado": "busca_proveedor",
+   "estado": "falta",
    "motivo": "Anuncios en Chile desde 2026-07-10 (30+ días, ~33 anuncios de un mismo operador) y múltiplo 8 estimado; falta proveedor con precio normal y confirmar que sea plata 925.",
    "creado": "2026-12-13",
    "historial": [
     {
      "fecha": "2026-12-13",
      "nota": "Creado desde C-020; legal en riesgo (cuidar textos)"
+    },
+    {
+     "fecha": "2026-12-13",
+     "nota": "Ficha FALTA (juez+abogado)"
     }
    ]
   },
@@ -1418,6 +1422,10 @@
     {
      "fecha": "2026-12-13",
      "nota": "Creado desde C-021; legal en_riesgo"
+    },
+    {
+     "fecha": "2026-12-13",
+     "nota": "Ficha FALTA (juez+abogado)"
     }
    ]
   },

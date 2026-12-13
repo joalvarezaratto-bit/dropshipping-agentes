@@ -5502,6 +5502,27 @@
    "fichas": [],
    "fallas": [],
    "resumen": "C-024 (roscador PVC/PPR) pasa lo legal pero se descarta por múltiplo 2,5x (<4). Sin lecturas nuevas de proveedores, no hubo fichas."
+  },
+  {
+   "inicio": "2026-12-13T16:28:30Z",
+   "fin": "2026-12-13T17:00:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 4,
+   "nuevos_ganadores": 2,
+   "fichas": [
+    {
+     "id": "G-021",
+     "veredicto": "FALTA"
+    },
+    {
+     "id": "G-022",
+     "veredicto": "FALTA"
+    }
+   ],
+   "fallas": [
+    "falabella.com, lider.cl, chiletrend.org y MercadoLibre no abren desde la nube"
+   ],
+   "resumen": "4 candidatos: 2 pasan a buscar proveedor (G-026 pizarra LED, G-027 GPS), 2 descartados por múltiplo. Fichas G-021 y G-022 en FALTA; el anillo parece estar a $4.290-4.990 en tiendas grandes."
   }
  ]
 }
