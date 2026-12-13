@@ -443,6 +443,36 @@
     "C-029"
    ],
    "resumen": "Colombia y España repitieron productos ya vistos o vetados; Chile por precio (39.990/44.990) y afeitadoras solo trajo anuncios de diciembre. De AliExpress 'deporte' salió un candidato débil: audífonos de conducción ósea (C-029), con muchas páginas en Chile desde fines de noviembre y México desde agosto, pero precio bajo ($23.990) y múltiplo 2,2x."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "18:40",
+   "fuentes": [
+    "meta PE '\"pago contra entrega\"' (~8.500 res.; leídos ~45: cocinas empotradas, fitness, depiladora, mini GPS GF07 visto, mini máquina de coser TPS Store desde oct-2025 ya vista, tetera vidrio Nórdica Home, escurridor)",
+    "meta CL '\"49.990\" envío gratis' (73: casi todo nov-dic navideño)",
+    "meta CL 'cerradura huella' (~260: Domótiz/Digidoor/Kaadas, requiere instalación → descartado)",
+    "meta CL '\"pagas al recibir\" hogar' (~830: papel aluminio adhesivo, quitamoho, muebles: nada)",
+    "meta CL 'patillera' (28, nada)",
+    "meta MX '\"pago contra entrega\" hogar' (~2.100: base con ruedas para lavadora Mexora desde 18-may → en Chile a $14.990, descartada; secadora portátil MarketYami 31-ago; organizador sobre inodoro)",
+    "meta CL/ALL 'secadora de ropa portátil' (CL 0; ALL ~160: Klikup desde jul-2025, Hogar Agil abr-2026, EC, VE, ES 79€ gadgetpulseshop.com)",
+    "aliexpress 'secadora de ropa portátil' (33.800–47.100 CLP → no llega a 4x, voluminosa: descartada)",
+    "meta CL/ALL 'soplador turbo' → C-030",
+    "shopify .json (nebulaencasavzla.com, marketshop.us, adventuschile.cl)",
+    "meta ES '\"contra reembolso\" hogar' (~1.400: pegamento Hardy, quitamanchas FabriClean, aspiradora ya vista)",
+    "fuente B: aliexpress más vendidos 'regalo' (llaveros, peluches de marca, joyas baratas: nada)",
+    "dropdata: no (ya leído hoy 09:40)"
+   ],
+   "paises": [
+    "PE",
+    "CL",
+    "MX",
+    "ES"
+   ],
+   "leidos": 520,
+   "candidatos": [
+    "C-030"
+   ],
+   "resumen": "Perú, México y España trajeron sobre todo productos ya vistos, voluminosos o con instalación; la secadora de ropa portátil se vende en varios países pero AliExpress cuesta demasiado. Sale un solo candidato débil: el mini soplador turbo (C-030), en varios países desde enero pero en Chile solo desde diciembre a $29.900 y 3,3x."
   }
  ],
  "candidatos": [
@@ -2286,6 +2316,64 @@
     "múltiplo 2,2x < 4x",
     "anuncios en Chile con menos de 30 días",
     "no prometer beneficios para la audición"
+   ]
+  },
+  {
+   "id": "C-030",
+   "fecha": "2026-12-13",
+   "nombre": "Mini soplador turbo jet inalámbrico (recargable, limpia polvo, auto, teclado, aviva carbón)",
+   "que_es": "Soplador/ventilador turbo de mano a batería, de alta velocidad, para sacar polvo de rincones, auto, PC y hojas, y avivar el carbón del asado.",
+   "por_que_ganador": "Mismo producto con anuncios en varios países: Tienda Yosep desde 24-ene-2026, marketshop.us (Guatemala) desde sept-2026 con 5+ anuncios, DDD STORE (Honduras, L.750) desde 8-sept-2026, Home and Elegance 12-sept; en Chile Adventus 'paga al recibir' desde 3-dic-2026 (aún <30 días en Chile). Precio bajo y múltiplo justo.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "?",
+     "tienda": "Tienda Yosep",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=mini%20soplador%20turbo%20inal%C3%A1mbrico&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-01-24",
+     "anuncios": 2,
+     "precio_local": "$97.900 (moneda no indicada)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "GT",
+     "tienda": "Martín Responde / marketshop.us",
+     "url": "https://marketshop.us/products/turbojet-pro-mini-ventilador-turbo-jet-super-poderoso",
+     "desde": "2026-09-18",
+     "anuncios": 5,
+     "precio_local": "Q199 (tachado Q279); producto creado 2026-08-28"
+    },
+    {
+     "fuente": "meta",
+     "pais": "HN",
+     "tienda": "DDD STORE",
+     "desde": "2026-09-08",
+     "precio_local": "L.750"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Adventus",
+     "url": "https://adventuschile.cl/products/x-soplador-potente-version-pro",
+     "desde": "2026-12-03",
+     "anuncios": 3,
+     "precio_local": 29900
+    }
+   ],
+   "precio_venta_chile_clp": 29900,
+   "precio_venta_es": "real (Adventus Chile $29.900, tachado $38.500: https://adventuschile.cl/products/x-soplador-potente-version-pro)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011782834397.html",
+    "precio_usd": "~9.000 CLP (listado; otros modelos 10.400–26.000 CLP)",
+    "vendidos": "no visible",
+    "nota": 4.9
+   },
+   "multiplo": 3.3,
+   "alertas": [
+    "SEC (batería)",
+    "precio bajo (<$30.000)",
+    "Chile solo desde dic-2026",
+    "vendidos AliExpress no verificados"
    ]
   }
  ],
