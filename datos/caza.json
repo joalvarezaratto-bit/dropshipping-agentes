@@ -279,6 +279,33 @@
    "leidos": 125,
    "candidatos": [],
    "resumen": "Colombia dio casi todo ropa, calzado, perfumes, suplementos o ya visto (gafas de aumento, secaplatos, picador, radios Baofeng de marca); se revisaron en Chile el inflador portátil recargable (solo anuncios de esta semana), la carpeta de ahorro (no se vende en Chile) y la llave de impacto inalámbrica 2 baterías (varias tiendas desde junio a $49.990, pero en AliExpress la genérica cuesta más que eso: múltiplo <1, descartada). Ronda sin candidatos nuevos."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "01:05",
+   "fuentes": [
+    "meta PE 'pago contra entrega envío gratis' (85 anuncios)",
+    "meta ES 'pago contra reembolso' (77 anuncios)",
+    "meta CL 'collar dedicatoria' (5)",
+    "meta CL 'organizador de jeans' (2)",
+    "shopify .json (luxurylove.store, lajoyeriademarta.com, sofiaferrer.cl, tiendavalkyria.com); organizadorasabia.com (no Shopify, precio en página)",
+    "aliexpress (collar con tarjeta, organizador jeans/percha pantalones)",
+    "aliexpress más vendidos 'celular accesorio' (todo bajo $1.500 CLP: limpiadores de puerto, organizadores de cable, soportes)",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome: 2 desconexiones y 1 llamada colgada ~16 min y otra ~8 min"
+   ],
+   "paises": [
+    "PE",
+    "ES",
+    "CL"
+   ],
+   "leidos": 169,
+   "candidatos": [
+    "C-021",
+    "C-022",
+    "C-023"
+   ],
+   "resumen": "Perú casi todo suplementos/cosmética y productos ya vistos (gafas TR90, tijera injerto, antena, depiladora). España dio el collar con tarjeta de dedicatoria (3 tiendas ES + 2 en Chile) y la caja organizadora de jeans con anuncio de 16 meses; en Chile apareció la percha multicapa 3x1 de Valkyria, todos de precio bajo."
   }
  ],
  "candidatos": [
@@ -1475,6 +1502,146 @@
     "verificar que sea plata 925 real (si no, no anunciar '925')",
     "menos de 1.000 vendidos en AliExpress por modelo",
     "sin promesas de 'protección' como hecho"
+   ]
+  },
+  {
+   "id": "C-021",
+   "fecha": "2026-12-13",
+   "nombre": "Collar de acero con tarjeta de dedicatoria y cajita de regalo (para hija, pareja, mamá, hijo)",
+   "que_es": "Collar con colgante (corazón, estrella, nudo, libro) que se vende dentro de una caja con una tarjeta con frase emotiva impresa ('Para mi hija', 'Mujer de mi vida', 'Graduada').",
+   "por_que_ganador": "Mismo formato con anuncios activos en 2 países y 5 tiendas: España (Luxury Love desde 16-jun-2026, La Joyería de Marta desde 1-jul-2026, Bervi desde 5-ago-2026) y Chile (La Joyería de Marta desde 6-oct-2026, Sofia Ferrer Chile desde 29-oct-2026). Luxury Love tiene sus productos creados desde 2023. Regalo todo el año (cumpleaños, día de la madre, graduación, aniversario), liviano, sin talla.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Luxury Love",
+     "url": "https://luxurylove.store/products/collar-mi-pequena-estrella-para-hija",
+     "desde": "2026-06-16",
+     "anuncios": "4+ (16-jun, 7-jul, 14-jul, 4-ago-2026)",
+     "precio_local": "39,90 € (tachado 59,80 €); Abrazo-Infinito 34,99 €; Para mi Hijo 39,99 € (.json)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "La Joyería de Marta",
+     "url": "https://lajoyeriademarta.com/products/collar-amor-eterno",
+     "desde": "2026-07-01",
+     "anuncios": "2 (hija y pareja)",
+     "precio_local": "39,95 € (tachado 80 €); producto creado 2025-09-28 (.json)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Bervi España",
+     "url": "https://bervi.es/products/collar-familia-personalizado",
+     "desde": "2026-08-05",
+     "anuncios": "1",
+     "precio_local": "no leído"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "La Joyería de Marta",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=collar%20dedicatoria&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-06",
+     "anuncios": "1",
+     "precio_local": "no leído en CLP"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Sofia Ferrer Chile",
+     "url": "https://sofiaferrer.cl/products/collar-de-corazon-con-tarjeta-dedicatoria-mujer-de-mi-vida",
+     "desde": "2026-10-29",
+     "anuncios": "3",
+     "precio_local": "$24.990 (tachado $45.000); 'Graduada' $29.990 (producto creado 2024-11-08)"
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (sofiaferrer.cl $24.990–29.990); España ~40 € por unidad",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-collar-con-tarjeta-mensaje-caja-regalo.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "collar luna madre e hija 'Love You Forever' 3K+ (4,7) a $1.330 CLP; collar sentimental 'para mi mamá' 3K+ (4,8); collar corazón océano + caja 6K+ (4,5) a $2.330 CLP",
+    "nota": "precios en CLP del listado (no 'nuevo comprador'); no se abrió la ficha (links del listado llevan a páginas de combo). Falta sumar tarjeta impresa y cajita."
+   },
+   "multiplo": 9,
+   "alertas": [
+    "precio bajo (Chile $24.990–29.990: vender como pack 2 collares o con caja premium para llegar a $35.000)",
+    "no usar marcas registradas tipo 'Abrazo-Infinito®'"
+   ]
+  },
+  {
+   "id": "C-022",
+   "fecha": "2026-12-13",
+   "nombre": "Caja organizadora de tela para jeans/pantalones con divisiones (pack de 4)",
+   "que_es": "Caja plegable de tela con asas y compartimentos para guardar jeans y pantalones doblados en el clóset o cajón.",
+   "por_que_ganador": "Organizadora Sabia (ES) tiene el mismo anuncio activo desde el 5-ago-2025 (16 meses) con pago contra reembolso, vendiendo packs. En Perú Home Tech anuncia 'caja organizadora plegable multiusos' con contra entrega desde 13-jul-2026. AliExpress: 8K+ vendidos, nota 4,9.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Organizadora Sabia",
+     "url": "https://organizadorasabia.com/es/scatola-jeans/v4/",
+     "desde": "2025-08-05",
+     "anuncios": "1",
+     "precio_local": "4 por 29 €, 8 por 48 €, 12 por 69 € (envío incluido)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Home Tech",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=pago%20contra%20entrega%20env%C3%ADo%20gratis&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-13",
+     "anuncios": "1",
+     "precio_local": "no leído"
+    }
+   ],
+   "precio_venta_chile_clp": 0,
+   "precio_venta_es": "estimado: no se encontró tienda chilena con anuncio ('organizador de jeans' en Meta CL solo trajo perchas); referencia España 4 por 29 €",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-organizador-de-jeans-armario.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "caja de almacenamiento para pantalones 8K+ (4,9) a $3.330 CLP; cesta organizadora plegable 50K+ (4,9)",
+    "nota": "precio CLP del listado, sin 'nuevo comprador'"
+   },
+   "multiplo": 2.3,
+   "alertas": [
+    "parecido a 'Set de 3 cajas de tela plegables' ya visto",
+    "múltiplo bajo (~2,3x con pack 4 a precio de España): solo sirve si en Chile se vende pack 4–6 a $35.000+",
+    "volumen de envío alto si no viene plegada"
+   ]
+  },
+  {
+   "id": "C-023",
+   "fecha": "2026-12-13",
+   "nombre": "Percha multicapa plegable para pantalones (5 en 1, acero, clips antideslizantes) pack x3",
+   "que_es": "Colgador vertical de 5 niveles que cuelga 5 pantalones en el espacio de uno y se pliega.",
+   "por_que_ganador": "En Chile Tienda Valkyria y Valkyria CL (2 páginas) anuncian 'OFERTA 3X1' desde 16 y 22-jun-2026 (6 meses); producto creado en su tienda el 2025-05-26. AliExpress: 40K+ vendidos con nota 4,9. Se entiende en 5 segundos de video, liviano, sin talla.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Tienda Valkyria / Valkyria CL",
+     "url": "https://tiendavalkyria.com/products/oferta-3-x-1-perchero-colgador-tu-closet-deja-de-ser-un-caos",
+     "desde": "2026-06-16",
+     "anuncios": "2",
+     "precio_local": "3 por $24.990 (tachado $32.990)"
+    }
+   ],
+   "precio_venta_chile_clp": 24990,
+   "precio_venta_es": "real (tiendavalkyria.com, 3 unidades $24.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/w/wholesale-organizador-de-jeans-armario.html?sortType=total_tranpro_desc",
+    "precio_usd": null,
+    "vendidos": "Perchero multicapa para pantalones 40K+ (4,9) a $2.330 CLP; versión 5 niveles acero 10K+ (4,9)",
+    "nota": "precio CLP del listado"
+   },
+   "multiplo": 3.6,
+   "alertas": [
+    "precio bajo ($24.990 por 3)",
+    "múltiplo ~3,6x con pack 3 (bajo 4x); pack 5 a $34.990 daría ~3x",
+    "solo 1 tienda/1 país con anuncio confirmado; ojo con 'Perchero colgante doble barra' y 'Colgadores de terciopelo' ya vistos (distintos)"
    ]
   }
  ],
