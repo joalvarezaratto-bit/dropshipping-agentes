@@ -415,6 +415,34 @@
     "C-028"
    ],
    "resumen": "Ecuador y el feed chileno de contra entrega traen casi solo productos ya vistos; aparece como nuevo el nicho de tapones reductores de ruido con 7+ tiendas chilenas (Mute desde 2024, contra entrega a $39.990) pero con múltiplo justo. El limpiador a vapor de mano se vende mucho en Chile pero AliExpress cuesta más que el precio local, así que se descarta."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "16:08",
+   "fuentes": [
+    "meta CO '\"pago contra entrega\"' (67 anuncios: gafas de aumento, zapatero, radios Baofeng, inflador, cosmetiquero espejo LED: todo visto o descartado; contadora de billetes 'Pago cuando recibo' desde 21-may, pesada)",
+    "meta ES '\"pago contra reembolso\"' (77: Rcocio cosmética, gafas multifocales, carillas, collares de hija, organizador armario, picador Molinox, micro audífonos CIC (promesa médica), silla con masajeador Jupplies (voluminosa): visto o descartado)",
+    "meta CL '\"39.990\" pagas al recibir' (30, casi todo nov-dic: zapatillas, anillo nudo, relojes, antena, panel WPC)",
+    "meta CL '\"44.990\" pagas al recibir' (1)",
+    "meta CL 'afeitadora pagas al recibir' (18, todo dic-2026 navidad)",
+    "aliexpress más vendidos 'deporte' (calcetines, cinta zapatos, gafas visión nocturna ya vista, audífonos conducción ósea B8 10K+, anillo inteligente con tallas)",
+    "meta CL 'audifonos conduccion osea' (37: Menzaro desde 26-nov, Kingstar 7-dic)",
+    "meta MX 'audifonos conduccion osea' (12: Kivo Mx desde 20-ago, Redlemon es marca)",
+    "shopify .json (menzaro.com: creado 2025-06-25, $23.990/$49.990)",
+    "dropdata: no (ya leído hoy 09:40)",
+    "Chrome: 2 llamadas colgadas ~15 min y 1 desconexión"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL",
+    "MX"
+   ],
+   "leidos": 242,
+   "candidatos": [
+    "C-029"
+   ],
+   "resumen": "Colombia y España repitieron productos ya vistos o vetados; Chile por precio (39.990/44.990) y afeitadoras solo trajo anuncios de diciembre. De AliExpress 'deporte' salió un candidato débil: audífonos de conducción ósea (C-029), con muchas páginas en Chile desde fines de noviembre y México desde agosto, pero precio bajo ($23.990) y múltiplo 2,2x."
   }
  ],
  "candidatos": [
@@ -2196,6 +2224,68 @@
     "sin promesas médicas (no decir que cura tinnitus ni insomnio)",
     "precio AliExpress normal = precio mostrado + 'ahorrado' (no el de nuevo comprador)",
     "solo Chile: en MX la búsqueda trae casi solo antirronquidos"
+   ]
+  },
+  {
+   "id": "C-029",
+   "fecha": "2026-12-13",
+   "nombre": "Audífonos deportivos de conducción ósea Bluetooth (oreja abierta, IPX5, sin marca)",
+   "que_es": "Audífonos inalámbricos que se apoyan delante de la oreja y transmiten el sonido por el hueso: dejan oír el entorno al correr, andar en bici o trabajar.",
+   "por_que_ganador": "Menzaro Chile tiene ~37 anuncios activos en 'audifonos conduccion osea' a través de muchas páginas de recomendadoras (desde 26-nov-2026) y el producto existe en su tienda desde jun-2025; Kingstar.cl también lo anuncia; en México Kivo Mx lo anuncia desde 20-ago-2026. AliExpress modelo B8: 10K+ vendidos, nota 4,5. Liviano, todo el año, se entiende en un video. Débil: en Chile los anuncios tienen menos de 30 días y el precio es bajo.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Menzaro Chile (y páginas Baby Giggles, Olivia Brown, Antonia te Sugiere, Fernanda Elige)",
+     "url": "https://menzaro.com/products/VIBRASOUND",
+     "desde": "26 nov. 2026 (producto creado en la tienda 2025-06-25)",
+     "anuncios": 37,
+     "precio_local": "$23.990 (tachado $49.990)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Kingstar Electronics",
+     "url": "https://kingstar.cl/audifonos-conduccion-osea-alova-open-ear-air-g6-negro-copiar",
+     "desde": "7 dic. 2026",
+     "anuncios": 1,
+     "precio_local": "$29.990 (aparece en el anuncio)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Kivo Mx (Kivo Alba, con creadores Andy.bblog y CANEI Project)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=audifonos%20conduccion%20osea&search_type=keyword_unordered&media_type=all",
+     "desde": "20 ago. 2026",
+     "anuncios": 3,
+     "precio_local": "no visible"
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "",
+     "tienda": "Auriculares B8 de Conducción Ósea BT 5.3 IPX5",
+     "url": "https://es.aliexpress.com/item/1005007582608533.html",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$8.900 CLP con descuento de nuevo comprador ($1.996); normal ~$10.900"
+    }
+   ],
+   "precio_venta_chile_clp": 23990,
+   "precio_venta_es": "real (Menzaro $23.990: https://menzaro.com/products/VIBRASOUND.json; Kingstar $29.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007582608533.html",
+    "precio_usd": 0,
+    "vendidos": "10K+",
+    "nota": 4.5,
+    "precio_clp_normal_aprox": 10900
+   },
+   "multiplo": 2.2,
+   "alertas": [
+    "SEC (batería recargable)",
+    "precio bajo (bajo $30.000)",
+    "múltiplo 2,2x < 4x",
+    "anuncios en Chile con menos de 30 días",
+    "no prometer beneficios para la audición"
    ]
   }
  ],
