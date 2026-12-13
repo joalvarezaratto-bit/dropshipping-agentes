@@ -1300,6 +1300,623 @@
     }
    },
    "resumen": "Con el parecido de AliExpress (UTHAI .400, envío gratis) y venta a .990 deja .005 por venta (25%) y pasa; pérdida máxima .004 comprando 30. Falta el modelo exacto (rombo con romanos): pedir a Alibaba sin logo; no hay mayorista chileno con este reloj."
+  },
+  {
+   "ganador": "G-021",
+   "fecha": "2026-12-13",
+   "nota": "El link del cazador (1005011610691296) NO es plata 925 ni ajustable: es cobre bañado en plata con tallas 6-10 (precio normal $5.122; $3.858 era de nuevo comprador). En AliExpress no hay anillo nudo de bruja de plata 925 maciza con ventas altas; los ajustables más vendidos son de acero inoxidable. Plata 925 real solo apareció en Daglam (Chile, $10.450 mayorista, con tallas) y Alibaba Merryshine/Yafeini (~CLP 16.500-17.800). chiletrend no publica fotos ni descripción en su .json, así que no se pudo comparar foto a foto: todo queda como 'parecido'. Dropi pidió iniciar sesión (no revisado). Dólar estimado $950.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "Tienda 1080765 (96,7% positivas, 32,7K seguidores)",
+     "url": "https://es.aliexpress.com/item/1005013410000278.html",
+     "precio": "1.093 (1.072 desde 10 u.; 1.029 desde 50)",
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "28 dic - 1 ene (≤18 días)",
+     "resenas": "4,9 (168 valoraciones), 361 vendidos; etiquetas: descripción precisa 9, entrega rápida 9, buena calidad 5, tamaño ajustable 2",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1080765",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón Mensajes en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable, ajustable. Precio con -26% de descuento de tienda (no es de nuevo comprador)."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "lemegeton Official Store (95,4% positivas, 21,4K seguidores)",
+     "url": "https://es.aliexpress.com/item/1005005575676085.html",
+     "precio": 1918,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "23-29 dic",
+     "resenas": "4,6 (107 valoraciones), 1.000+ vendidos; etiquetas: satisfecho 10, preciso como imagen 6, entrega rápida 4, pequeño y delicado 4",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/317166",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón Mensajes en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable ajustable. $1.168 es solo nuevo comprador; normal $1.918."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Tienda oficial YILUOCD (link del cazador)",
+     "url": "https://es.aliexpress.com/item/1005011610691296.html",
+     "precio": 5122,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "28-29 dic",
+     "resenas": "4,6 (142 valoraciones), 800+ vendidos; etiquetas: hermoso diseño 19, tamaño perfecto 4, demasiado pequeño 4, buena calidad 3",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1102824680",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón Mensajes en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Cobre bañado en plata con circones, tallas 6-10 (no ajustable, no 925). $3.858 era nuevo comprador."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu Qiju Jewelry Co., Ltd. (13 años, 4,8/5 con 194 comentarios)",
+     "url": "https://spanish.alibaba.com/product-detail/Hot-Sales-Witchcraft-Witch-Knot-Ring_1601192288409.html",
+     "precio": "437-596",
+     "moneda": "CLP",
+     "minimo": 10,
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "532 vendidos; tienda 4,8/5 (194)",
+     "contacto": {
+      "web": "https://kikijewelry.en.alibaba.com/es_ES/company_profile.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu New North E-Commerce Co., Ltd. (3 años, tienda 4,6/5 con 409)",
+     "url": "https://spanish.alibaba.com/product-detail/New-North-Witch-Knot-Charm-Ring_1601607102645.html",
+     "precio": "1.437 (12-499 u.) / 1.150 (500-4.999) / 862 (≥5.000), con 10% off hasta 31-dic",
+     "moneda": "CLP",
+     "minimo": 12,
+     "envio_chile": "descuento de envío hasta CLP 21.279 (dice 'Envío GRATIS con un límite')",
+     "dias": "no leído",
+     "resenas": "1.512 vendidos; producto sin reseñas",
+     "contacto": {
+      "web": "https://spanish.alibaba.com/product-detail/New-North-Witch-Knot-Charm-Ring_1601607102645.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable, redimensionable, plata u oro. Muestra CLP 10.640."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu City Daihe Jewelry Factory (20 años, 4,2/5 con 53)",
+     "url": "https://spanish.alibaba.com/product-detail/DAIHE-Wholesale-Stainless-Steel-Witch-Knot_1601569189758.html",
+     "precio": "724-1.022",
+     "moneda": "CLP",
+     "minimo": 10,
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "tienda 4,2/5 (53), bajo el promedio",
+     "contacto": {
+      "web": "https://ywdaihe.en.alibaba.com/es_ES/company_profile.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Shenzhen Merryshine Jewelry Co., Ltd. (19 años)",
+     "url": "https://spanish.alibaba.com/product-detail/Merryshine-925-Sterling-Silver-Adjustable-Vintage_1601713406929.html",
+     "precio": 17768,
+     "moneda": "CLP",
+     "minimo": 2,
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "no leídas",
+     "contacto": {
+      "web": null,
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Plata 925 real, ajustable, con obsidiana (nudo celta). Demasiado caro para vender a $29.990."
+    },
+    {
+     "origen": "cj",
+     "nombre": "CJ Dropshipping",
+     "url": "https://cjdropshipping.com/product/ring-hollow-witch-knot-moon-pendant-p-1796375310850600960.html",
+     "precio": "US$0,93-1,52",
+     "moneda": "USD",
+     "minimo": 1,
+     "envio_chile": "no visible sin sesión",
+     "dias": "no visible sin sesión",
+     "resenas": "13 listas",
+     "contacto": {
+      "web": "https://cjdropshipping.com",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "página de CJ (cuenta gratis; ofrece agente)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Nudo de bruja hueco con luna; parece colgante, confirmar si es anillo."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Matinée Accesorios",
+     "url": "https://www.matineeaccs.cl/product/anillo-ajustable-nudo-de-bruja-acero-unidad",
+     "precio": 3000,
+     "moneda": "CLP",
+     "minimo": "1 (por unidad); no publica mínimo ni precio por mayor",
+     "envio_chile": "no leído",
+     "dias": "Disponible (en stock)",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://www.matineeaccs.cl",
+      "correo": "matineeaccs.cl@gmail.com",
+      "whatsapp": "+56936836696",
+      "telefono": "+56936836696",
+      "instagram": "https://www.instagram.com/matineeaccs/",
+      "como": "WhatsApp o correo"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable 304, ajustable, dorado/plateado."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Daglam (joyas de plata por mayor)",
+     "url": "https://www.daglam.cl/catalogo/joyas-de-plata-925-37/anillos-de-plata-66/pulsera-nudo-de-bruja-peque%C3%B1o-plata-925-45881.php",
+     "precio": 10450,
+     "moneda": "CLP",
+     "minimo": "no leído",
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://www.daglam.cl",
+      "correo": "contacto@daglam.cl",
+      "whatsapp": "+56991624053",
+      "telefono": "+56991624053 / +56992299769 / +56992236106",
+      "instagram": "https://www.instagram.com/joyasdaglamchile/",
+      "como": "WhatsApp o correo; locales en Santiago, Providencia, Viña del Mar y Temuco"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Plata 925 real, 'precio mayorista', código PA2088, tallas 5-8 (no ajustable)."
+    }
+   ],
+   "mejor_chile": "Matinée Accesorios — $3.000 acero ajustable (WhatsApp +56936836696, matineeaccs.cl@gmail.com). Si se quiere decir 'plata 925': Daglam $10.450, pero no da la cuenta.",
+   "mejor_afuera": "AliExpress tienda 1080765 — CLP 1.072 desde 10 u., envío gratis, 4,9★ (mensaje en la tienda).",
+   "mensajes": [
+    {
+     "para": "AliExpress tienda 1080765 / Yiwu New North (Alibaba)",
+     "idioma": "en",
+     "texto": "Hello! I am interested in your adjustable witch knot ring (stainless steel): https://es.aliexpress.com/item/1005013410000278.html\nI want to order 30-50 pieces, silver color, shipped to Santiago, Chile.\n1) What is your price for 30 and for 50 pieces?\n2) Shipping cost and delivery time to Chile by courier?\n3) Is it real stainless steel 304/316L (no fading)? Do you have a material test report?\n4) Can you send 1 sample first? How much?\nThank you!"
+    },
+    {
+     "para": "Matinée Accesorios (WhatsApp +56936836696)",
+     "idioma": "es",
+     "texto": "Hola, ¿cómo están? Vi en su página el anillo ajustable nudo de bruja de acero ($3.000 la unidad). Tengo una tienda online y me interesa comprarles seguido. ¿Qué precio me pueden hacer por 10, 30 y 50 unidades? ¿Tienen stock en plateado y dorado? ¿Emiten factura? ¿Cuánto cuesta y cuánto demora el despacho a Santiago? Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 3000,
+     "ganancia_por_venta_clp": 6781,
+     "margen_pct": 22.6,
+     "pasa": true,
+     "detalle_por_venta": {
+      "costo_unitario": 3000,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4309
+     },
+     "cpa_maximo_sin_perder_clp": 11425,
+     "cpa_maximo_para_20pct_clp": 6626,
+     "plata": {
+      "muestra_clp": 8000,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 68000,
+      "perdida_maxima_clp": 68000
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 54248
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 1277,
+     "ganancia_por_venta_clp": 8228,
+     "margen_pct": 27.4,
+     "pasa": true,
+     "detalle_por_venta": {
+      "costo_unitario": 1277,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4584
+     },
+     "cpa_maximo_sin_perder_clp": 12583,
+     "cpa_maximo_para_20pct_clp": 7784,
+     "plata": {
+      "muestra_clp": 1277,
+      "stock_clp": 38324,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 99601,
+      "perdida_maxima_clp": 99601
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 65828
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$34 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    },
+    "chile_plata925_daglam": {
+     "modo": "dropi",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 10450,
+     "ganancia_por_venta_clp": 520,
+     "margen_pct": 1.7,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 10450,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 3120
+     },
+     "cpa_maximo_sin_perder_clp": 6416,
+     "cpa_maximo_para_20pct_clp": 1618,
+     "plata": {
+      "muestra_clp": 15450,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 75450,
+      "perdida_maxima_clp": 75450
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 4164
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    }
+   },
+   "resumen": "No existe a buen precio la versión 'plata 925 ajustable' que anuncian en Chile: lo que se vende en volumen es acero inoxidable (afuera ~$1.100, Matinée Chile $3.000) y con eso la cuenta pasa (ganancia $6.781-8.228 por venta). Con plata 925 real (Daglam $10.450) no pasa, así que hay que vender como 'acero inoxidable' y no decir 925."
+  },
+  {
+   "ganador": "G-022",
+   "fecha": "2026-12-13",
+   "nota": "En AliExpress no apareció el formato exacto collar + tarjeta impresa + cajita (las búsquedas traen collares personalizados o cajas sueltas); el formato completo está en Alibaba. CJ no tiene el set (solo collar sobre con mensaje). En Chile no se encontró mayorista del set: JoyasPorMayor.cl vende tarjetas para collar (5 por $1.484) pero exige compra mínima $500.000. Dropi pidió iniciar sesión (no revisado). Captcha en el perfil de DG Jewelry: no se resolvió. Envío desde Alibaba no leído: la ficha dice 'GRATIS envío, hasta un máximo de CLP 21.279', por eso las cuentas usan envío 0 (puede ser más). Dólar estimado $950.",
+   "proveedores": [
+    {
+     "origen": "alibaba",
+     "nombre": "Dongguan DG Jewelry Co., Ltd. (9 años, fabricante, tienda 4,5/5 con 4.109)",
+     "url": "https://spanish.alibaba.com/product-detail/Pink-Love-Diamond-Copper-Necklace-Sporty_1601625898061.html",
+     "precio": 3277,
+     "moneda": "CLP",
+     "minimo": 12,
+     "envio_chile": "'GRATIS envío, hasta un máximo de CLP 21.279'",
+     "dias": "no leído",
+     "resenas": "producto sin reseñas; tienda 4,5/5 (4.109)",
+     "contacto": {
+      "web": "https://dgartop.en.alibaba.com/company_profile.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos) (el perfil pidió captcha; no se leyó)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Collar de cobre con corazón rosado + tarjeta de mensaje de madre a hija. No dice si trae cajita. Muestra CLP 15.959."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu Qianlong Import & Export Co., Ltd. (1 año, trading, tienda 4,8/5 con 13)",
+     "url": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
+     "precio": "1.926-4.607",
+     "moneda": "CLP",
+     "minimo": 30,
+     "envio_chile": "'GRATIS envío, hasta un máximo de CLP 21.279'",
+     "dias": "no leído",
+     "resenas": "producto sin reseñas; tienda 4,8/5 (13)",
+     "contacto": {
+      "web": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "si",
+     "nota": "Acero 316L con circón + caja de regalo (con luz o con tapa) + tarjeta de mensaje: es el formato completo. Proveedor nuevo (1 año)."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Uionen International Trade Co., Limited (HK, 2 años)",
+     "url": "https://spanish.alibaba.com/product-detail/Wholesale-Custom-Message-Card-Heart-Pendant_1601691509928.html",
+     "precio": "5.458-6.129",
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "3 vendidos",
+     "contacto": {
+      "web": null,
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "si",
+     "nota": "Corazón + tarjeta de mensaje personalizada + caja de regalo; mínimo 1 unidad."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yiwu Srui Jewelry Co., Ltd.",
+     "url": "https://spanish.alibaba.com/product-detail/New-Stainless-Steel-Engraved-Necklace-Message_1600831659321.html",
+     "precio": "1.916-2.299",
+     "moneda": "CLP",
+     "minimo": 20,
+     "envio_chile": "no leído",
+     "dias": "no leído",
+     "resenas": "268 vendidos",
+     "contacto": {
+      "web": null,
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatear ahora en Alibaba (perfil sin correo ni teléfono públicos)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Acero inoxidable, colgante carta/sobre 'Love You'; sin tarjeta impresa ni caja."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "L9cylhe Official Store (82,3% positivas)",
+     "url": "https://es.aliexpress.com/item/1005010103028338.html",
+     "precio": 6000,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído (entrega 28 dic - 1 ene)",
+     "dias": "≤18 días (66%)",
+     "resenas": "4,8 (48 valoraciones), 382 vendidos; etiquetas: diseño atractivo 11",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/910439210",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (botón Mensajes en la ficha)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Colgante libro que se abre 'Mi Pequeña Estrella hija' en español, acero; sin tarjeta ni caja. Precio con -35% de tienda. Tienda con valoración baja."
+    },
+    {
+     "origen": "cj",
+     "nombre": "CJ Dropshipping",
+     "url": "https://cjdropshipping.com/product/peach-heart-envelope-necklace-couple-female-secret-hidden-message-pendant-necklace-gift-jewelry-gift-p-1750817309507194880.html",
+     "precio": "no leído",
+     "moneda": "USD",
+     "minimo": 1,
+     "envio_chile": "no visible sin sesión",
+     "dias": "no visible sin sesión",
+     "resenas": "no leídas",
+     "contacto": {
+      "web": "https://cjdropshipping.com",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "página de CJ (cuenta gratis; ofrece agente)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Corazón sobre con mensaje oculto; no es el set con tarjeta y caja."
+    },
+    {
+     "origen": "chile",
+     "nombre": "JoyasPorMayor.cl (insumo: tarjetas para collar)",
+     "url": "https://joyaspormayor.cl/inicio/6433-tarjetas-para-collar.html",
+     "precio": "1.484 (paquete '5 Tarjetas para collar')",
+     "moneda": "CLP",
+     "minimo": "compra mínima $500.000",
+     "envio_chile": "Chilexpress/Starken, llega 23-31 dic",
+     "dias": "23 dic - 4 ene",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://joyaspormayor.cl",
+      "correo": "ventas@joyaspormayor.cl",
+      "whatsapp": "+56977494185",
+      "telefono": "+56977494185",
+      "instagram": "https://www.instagram.com/joyaspormayor.cl/",
+      "como": "WhatsApp o correo"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Solo tarjetas de cartón 40x50 mm sin frase; el mínimo de $500.000 no sirve para una prueba."
+    }
+   ],
+   "mejor_chile": "Ninguno con el set completo. Solo insumo: JoyasPorMayor.cl (tarjetas; mínimo $500.000; WhatsApp +56977494185).",
+   "mejor_afuera": "Alibaba Dongguan DG Jewelry — CLP 3.277, mínimo 12, fabricante 9 años (Contact Supplier). Alternativa con caja incluida: Yiwu Qianlong CLP 1.926-4.607, mínimo 30.",
+   "mensajes": [
+    {
+     "para": "Dongguan DG Jewelry / Yiwu Qianlong (Alibaba, botón Contact Supplier)",
+     "idioma": "en",
+     "texto": "Hello! I am interested in your necklace with message card and gift box: https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html\nI want to order 20-50 sets shipped to Santiago, Chile.\n1) Price per set (necklace + printed card + gift box) for 20, 30 and 50 sets?\n2) Can you print the card in SPANISH with my text (e.g. 'Para mi hija')? Minimum for custom cards?\n3) Material: stainless steel 316L? Does it fade?\n4) Shipping cost and delivery time to Chile by courier (DHL/FedEx)?\n5) Can I get 1 sample first? Price?\nThank you!"
+    },
+    {
+     "para": "JoyasPorMayor.cl (WhatsApp +56977494185)",
+     "idioma": "es",
+     "texto": "Hola, ¿cómo están? Estoy armando sets de regalo (collar + tarjeta con frase + cajita) para mi tienda online. ¿Venden collares de acero con tarjeta de dedicatoria y caja ya armados? ¿Qué precio tienen por 10, 30 y 50 unidades? Vi que la compra mínima es $500.000: ¿hay alguna opción para un primer pedido más chico? ¿Emiten factura y cuánto cuesta el despacho a Santiago? Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": null,
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 3900,
+     "ganancia_por_venta_clp": 6024,
+     "margen_pct": 20.1,
+     "pasa": true,
+     "detalle_por_venta": {
+      "costo_unitario": 3900,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4166
+     },
+     "cpa_maximo_sin_perder_clp": 10820,
+     "cpa_maximo_para_20pct_clp": 6021,
+     "plata": {
+      "muestra_clp": 3900,
+      "stock_clp": 46803,
+      "unidades_stock": 12,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 110703,
+      "perdida_maxima_clp": 110703
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 48196
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$41 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 12 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    },
+    "importar_qianlong_precio_alto": {
+     "modo": "importar",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 5483,
+     "ganancia_por_venta_clp": 4694,
+     "margen_pct": 15.7,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 5483,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 3913
+     },
+     "cpa_maximo_sin_perder_clp": 9756,
+     "cpa_maximo_para_20pct_clp": 4957,
+     "plata": {
+      "muestra_clp": 5483,
+      "stock_clp": 164488,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 229971,
+      "perdida_maxima_clp": 229971
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 37556
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$146 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "resumen": "El set completo (collar + tarjeta + caja) solo está en fábricas de Alibaba, sin contacto fuera de la plataforma, y en Chile no hay mayorista. Con DG Jewelry ($3.277, 12 u.) gana ~$6.024 por venta y arriesga $110.703; con Qianlong al precio alto ($4.607) no pasa, hay que pedir cotización."
   }
  ]
 }
