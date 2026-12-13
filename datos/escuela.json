@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-12",
+ "ultima_fecha": "2026-12-13",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -48,6 +48,25 @@
     "Mostrar en la ficha un escenario de 30% de rechazo (hoy 20%, recaudo 3%) y marcar LISTO solo si sigue ganando ≥20% y ≥$3.000, o aclarar que depende de confirmar en <2 h (fuente: andreybusiness.com, opinión)"
    ],
    "resumen": "No hay datos independientes de rechazo contra entrega en Chile; un blog con afiliados da 20-45% y mejor entrega si se confirma por WhatsApp en <2 h. Conviene simular 30% de rechazo y pedir tarifas de recaudo por escrito."
+  },
+  {
+   "fecha": "2026-12-13",
+   "tema": "Proveedores fuera de Dropi y cómo contactarlos",
+   "lecciones": [
+    "Alibaba: filtrar por 'Trade Assurance' y 'Verified Supplier', mirar años en la plataforma, reseñas, certificados e historial de transacciones, y pagar siempre dentro de la plataforma, nunca por transferencia directa al proveedor (opinión, https://reads.alibaba.com/what-to-know-about-scams-on-alibaba-com-and-how-to-avoid-them, 2026-12-13; solo resumen de búsqueda)",
+    "Ninguna insignia basta: 'Verified' puede estar desactualizada y Trade Assurance no cubre todo (hay casos de cajas vacías). Las fuentes se contradicen sobre 'Gold Supplier' (opinión, https://winninghunter.com/es/blog/is-alibaba-legit-and-safe y https://www.trendtrack.io/es/blog-post/resena-de-alibaba-2026-es-confiable, 2026-12-13; solo resúmenes)",
+    "Señales de descarte: fotos borrosas o bajadas de internet, negarse a enviar muestras, cambiar el precio después del pedido. Si no manda muestra, se descarta (opinión, https://reads.alibaba.com/what-to-know-about-scams-on-alibaba-com-and-how-to-avoid-them, 2026-12-13)",
+    "CJ Dropshipping: si el producto no está en su catálogo, se envía una 'sourcing request' con fotos, links y especificaciones; CJ dice responder en 48 h; un usuario nuevo puede enviar hasta 5 por día; con mínimo alto, la opción 'Sample' permite pedir menos. No hallé tarifa ni correo directo (dato declarado por CJ, https://cjdropshipping.com/sourcing-agents y https://cjdropshipping.com/bulkPurchase, 2026-12-13; resumen de búsqueda)",
+    "Primer mensaje a proveedor asiático: en un solo mensaje pedir MOQ (por modelo/color/pedido), precios por tramos, costo y plazo de muestra, plazo de producción, material, unidades por caja, peso/CBM, Incoterm, pago y certificados. Si piden más del MOQ útil, preguntar cuánto sube el precio unitario (opinión, https://www.chilat.com/blog/2088163077284376578, 2026-12-13; Chilat vende servicios de compra)",
+    "Costo real: no comparar solo FOB; calcular costo puesto en Chile con transporte, seguro e IVA 19%. Pedir muestra antes del lote (opinión, https://www.shopify.com/es/blog/16702592-como-obtener-productos-de-manera-segura-de-alibaba-el-proveedor-mas-grande-del-mundo y https://leelinesourcing.com/es/alibaba-moq/, 2026-12-13; la segunda tiene interés comercial)",
+    "Chile: el barrio Meiggs concentra mayoristas. Chilepormayor.cl dice listar importadoras con teléfono/WhatsApp pero no está verificado. Antes de comprar en volumen pedir RUT y factura y comprobar en sii.cl (opinión, https://www.tiendanube.com/blog/que-comprar-en-meiggs-para-vender/, 2026-12-13; sin contacto actual confirmado)"
+   ],
+   "fuentes_de_ganadores": [
+    "https://www.chilepormayor.cl",
+    "https://cjdropshipping.com/sourcing-agents"
+   ],
+   "cambia_regla": [],
+   "resumen": "Cómo evaluar proveedores de Asia (insignias no bastan, señales de descarte, primer mensaje, sourcing de CJ). Todo desde resúmenes de búsqueda; ningún contacto chileno confirmado."
   }
  ],
  "fuentes_de_ganadores": [
@@ -70,7 +89,9 @@
   {
    "nombre": "Minea (de pago)",
    "url": "https://www.minea.com/es/encontrar-productos-ganadores-facebook-ads"
-  }
+  },
+  "https://www.chilepormayor.cl",
+  "https://cjdropshipping.com/sourcing-agents"
  ],
  "propuestas": [
   {
