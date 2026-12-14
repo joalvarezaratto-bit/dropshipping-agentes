@@ -1,5 +1,7 @@
 # Kit del anuncio · Gafas de lectura multifocales que se oscurecen al sol (G-002) · 2026-12-11
 
+> **Aviso 2026-12-14:** el lente de Dropi (FomoStore) no dice ser fotocromático. Si la muestra **no** se oscurece al sol: no uses el Video 2 ni ninguna frase del sol, y usa el título "Lentes multifocales: lees de cerca y ves de lejos sin cambiarte los lentes". Todo lo demás (oferta 1 por $29.990 / 2 por $39.990, guiones 1 y 3, respuestas de WhatsApp sin la parte del sol) sirve igual.
+
 **Producto:** "Lente Multifocal Unidad", Dropi ID **112148**, proveedor "Valentina", costo **$3.950** (leído en Dropdata el 2026-12-11; confirmar en Dropi).
 **Oferta:** **1 por $29.990 · 2 por $39.990 · pagas al recibir · envío a todo Chile.**
 **Cómo se vende:** anuncio en Facebook/Instagram con botón **"Enviar mensaje de WhatsApp"**. No hace falta tienda web para la prueba: el cliente escribe, tú confirmas y cargas el pedido en Dropi.

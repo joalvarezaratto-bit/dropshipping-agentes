@@ -1,27 +1,27 @@
 {
  "actualizado": "2026-12-14",
- "problema_principal": "Casi todo se descarta porque no deja plata. Con pago contra entrega cada venta paga el anuncio (~$6.000), el envío (~$5.000) y los pedidos rechazados. Un producto que se vende a $25.000 no aguanta eso: tiene que venderse a $35.000 o más. El Cazador sigue trayendo productos de $20.000 a $30.000.",
+ "problema_principal": "Casi todo se descarta porque no deja plata. Con pago contra entrega cada venta paga el anuncio (~$6.000), el envío (~$5.000) y los pedidos rechazados. Un producto que se vende a $25.000 no aguanta eso: tiene que venderse a $35.000 o más. Hasta el 14-dic el Cazador traía productos de $20.000 a $30.000; desde ahora busca de $35.000 a $60.000.",
  "mejoras": [
   {
    "n": 1,
    "titulo": "Cambiar lo que busca el Cazador",
-   "explicacion": "Que busque solo productos que se venden a $35.000–$60.000 (herramientas, hogar, tecnología, auto, kits) en vez de cosas baratas. Es el cambio que más ayuda.",
+   "explicacion": "Que busque solo productos que se venden a $35.000–$60.000 (herramientas, hogar, tecnología, auto, kits) en vez de cosas baratas. Es el cambio que más ayuda. Hecho el 14-dic: el Cazador ya no anota productos bajo $35.000 (salvo packs) y la mitad de sus búsquedas son por precio.",
    "quien": "equipo",
-   "estado": "pendiente"
+   "estado": "hecha"
   },
   {
    "n": 2,
    "titulo": "Que la calculadora pruebe la oferta \"llevas 2\"",
-   "explicacion": "Hoy la cuenta es con 1 unidad por pedido. Con \"2 por $39.990\" el lente pasa de 14% a 27% de ganancia. Varios descartados podrían pasar así.",
+   "explicacion": "Hoy la cuenta es con 1 unidad por pedido. Con \"2 por $39.990\" el lente pasa de 14% a 27% de ganancia. Varios descartados podrían pasar así. Hecho el 14-dic: cada ficha muestra la cuenta con la oferta de 2; el lente pasó a LISTO así.",
    "quien": "equipo",
-   "estado": "pendiente"
+   "estado": "hecha"
   },
   {
    "n": 3,
    "titulo": "Cerrar los productos que llevan días en \"falta\"",
-   "explicacion": "Reloj, anillo, collar, resina de parabrisas y lente no avanzan. El Juez debe decidir: aprobar, descartar o decir exactamente qué falta.",
+   "explicacion": "Reloj, anillo, collar, resina de parabrisas y lente no avanzan. El Juez debe decidir: aprobar, descartar o decir exactamente qué falta. Hecho el 14-dic: FALTA dura máximo 2 días; de los 5, el lente quedó LISTO y los otros 4 se descartaron (cada uno dice qué lo revive).",
    "quien": "equipo",
-   "estado": "pendiente"
+   "estado": "hecha"
   },
   {
    "n": 4,

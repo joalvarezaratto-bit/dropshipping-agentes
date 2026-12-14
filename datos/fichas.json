@@ -2,10 +2,10 @@
  "fichas": [
   {
    "id": "G-002",
-   "nombre": "Gafas de lectura multifocales que se oscurecen al sol",
-   "fecha": "2026-12-11",
-   "veredicto": "FALTA",
-   "por_que": "Revisé Dropi con tu cuenta: el lente de FomoStore (ID 112148, $3.950, 4.962 en stock) NO dice ser fotocromático (las fotos muestran cristal transparente) y viene en UNA sola versión, sin elegir graduación. Lo que anuncian las tiendas chilenas es el que se oscurece al sol. Ninguno de los 3 lentes de Dropi es fotocromático. Antes de gastar en anuncios hay que saber qué lente es de verdad.",
+   "nombre": "Lentes multifocales para leer y ver de lejos (Dropi, sin promesa de sol)",
+   "fecha": "2026-12-14",
+   "veredicto": "LISTO",
+   "por_que": "Pasa con la oferta \"1 por $29.990 / 2 por $39.990\": con Dropi (FomoStore, $3.950, sin comprar stock) el pack de 2 deja $10.767 (26,9%) y el pedido promedio $7.418 (22,5%), suponiendo que 3 de cada 10 eligen 2 (estimado). Solo 1 lente deja $5.983 (19,9%), justo bajo la regla. Ojo: el lente de Dropi no dice ser fotocromático y viene en una sola graduación, así que se vende como 'lente multifocal para leer y ver de lejos', sin prometer que se oscurece al sol.",
    "puntaje": 7.5,
    "precio_venta_clp": 29990,
    "ganador": "66 anuncios activos 30+ días de 8 tiendas chilenas (El Rincón de la Belleza y Detodo.cl desde jun-2026, Topicks desde jul-2026). Se vende a $25.990–29.990 (Topicks https://topicks.cl/products/gafas-multifocales). Dropi Chile: 'Lente Multifocal Unidad' puesto #32, 57 ventas el 11-dic (Dropdata).",
@@ -66,26 +66,31 @@
      "texto": "Hola, me interesan sus gafas de lectura multifocales fotocromáticas TR90 (artículo 1005006139697496) para vender en Chile. ¿Qué precio me da por 40 unidades surtidas (+1.0, +1.5, +2.0, +2.5, +3.0)? ¿Pueden enviarlas juntas a Chile y en cuántos días llegan? ¿Tienen fotos y videos para anuncios? Gracias."
     }
    ],
-   "falta": [
-    "Saber si el lente de FomoStore se oscurece al sol (fotocromático) y de cuánto es su aumento: preguntar con el mensaje 1 y/o pedir la muestra",
-    "Si no es fotocromático: decidir si se vende como 'lente multifocal de lectura' (sin la promesa del sol) o se importa el fotocromático desde AliExpress",
-    "Una sola graduación: si el aumento no le sirve al cliente, habrá rechazos y garantías"
-   ],
+   "falta": [],
    "riesgos": [
     "El lente de Dropi no es igual al que anuncian las tiendas (el que se oscurece al sol)",
     "Una sola graduación para todos: riesgo de devoluciones",
     "Margen justo: a $29.990 no llega al 20% si cada pedido cuesta más de $5.988 en anuncios",
     "Ley 20.029: solo para presbicia (mayores de 40); poner la advertencia 'se recomienda control con oftalmólogo' y no prometer que sirve para cualquier problema de vista ni que 'se ajusta a todas las graduaciones'",
-    "Hay mucha competencia (8 tiendas); alguna vende 2x1 a $25.990"
+    "Hay mucha competencia (8 tiendas); alguna vende 2x1 a $25.990",
+    "El % que elige 2 lentes (30%) es estimado: si casi nadie elige 2, la ganancia baja a $5.983 por venta (19,9%).",
+    "Una sola graduación: puede haber más rechazos si no le sirve al cliente."
    ],
    "abogado": "Muchas tiendas ya lo venden y el margen queda al límite: la prueba solo vale la pena si el anuncio sale barato; por eso se prueba con tope de $60.000 y se corta a los 3 días si cada pedido cuesta más de $8.000.",
    "pasos_dueno": [
-    "En Dropi abre el lente ID 112148 (FomoStore), aprieta 'Contactar' y manda el mensaje 1 (está listo para copiar abajo).",
-    "Con su respuesta (o si no responde en 1 día), pide la muestra con el botón 'Solicitar muestra' (~$4.000 + flete) para ver el lente en la mano.",
-    "Avísame lo que te respondan o cómo es la muestra: el equipo rehace la ficha y decide si va con anuncios."
+    "Si quieres partir: pide 1 muestra en Dropi (botón 'Solicitar muestra' del lente de FomoStore, ~$4.000 + envío) para grabar los videos.",
+    "Cuando llegue, revisa si se oscurece al sol. Si NO: usa el kit sin el Video 2 ni las frases del sol (está avisado arriba del kit).",
+    "Arma el anuncio con la oferta 1 por $29.990 / 2 por $39.990 siguiendo ensayos/kit_anuncio_lente_G002.md, con tope de $60.000.",
+    "Al día 3: si cada pedido confirmado cuesta más de $8.000 en anuncios, se apaga."
    ],
    "kit": "ensayos/kit_anuncio_lente_G002.md",
-   "plan": "ensayos/plan_completo_G002.md"
+   "plan": "ensayos/plan_completo_G002.md",
+   "oferta2": {
+    "precio_2": 39990,
+    "ganancia_pack_2": 10767,
+    "ganancia_pedido_promedio": 7418,
+    "margen_pedido_promedio_pct": 22.5
+   }
   },
   {
    "id": "G-005",
@@ -220,9 +225,9 @@
   {
    "id": "G-013",
    "nombre": "Resina reparadora de grietas de parabrisas",
-   "fecha": "2026-12-12",
-   "veredicto": "FALTA",
-   "por_que": "Se vende en Chile con anuncios desde sep-2026, pero con el proveedor actual gana $2.631 (10%) y no pasa. Además Sodimac y MercadoLibre lo venden a $5.351-7.990 (12-dic), muy bajo nuestros $25.990.",
+   "fecha": "2026-12-14",
+   "veredicto": "DESCARTAR",
+   "por_que": "Sodimac y MercadoLibre venden la misma resina a $5.351–7.990 y nosotros tendríamos que cobrar $25.990: el cliente lo encuentra más barato y rechaza el pedido. Ganancia con el proveedor actual: $2.631 (10%). Se revive solo si aparece un kit grande (varias reparaciones) que se pueda vender a $35.000+ y que no esté en Sodimac.",
    "puntaje": 30,
    "precio_venta_clp": 25990,
    "ganador": "Bien Bueno (desde 2026-09-26, $25.990), Detodo (desde 2026-10-09) y Te lo recomiendo (desde 2026-10-20) anuncian el producto.",
@@ -303,23 +308,14 @@
      "texto": "Hello, I am interested in your YABIKORA windshield repair resin kit (https://www.alibaba.com/product-detail/_1601674978867.html). I would like 30-50 kits to start. Please send: 1) unit price for 30 and 50 pcs, 2) courier shipping cost and time to Santiago, Chile, 3) the SDS/MSDS of the resin and whether it can ship by air, 4) cost of 1 sample. Thank you."
     }
    ],
-   "falta": [
-    "Cotizar Alibaba/CJ con envío a Chile (con link y fecha) y repetir la cuenta",
-    "Confirmar si el cliente pagaría $25.990 con Sodimac a $7.990",
-    "Pedir hoja de seguridad (SDS) y etiqueta en español; ver si viaja por avión",
-    "Dropi: revisar con la sesión del dueño",
-    "Política de Meta sin verificar"
-   ],
+   "falta": [],
    "riesgos": [
     "Químico: DS 57 etiquetado, retención en aduana",
     "Competencia barata en Sodimac/MercadoLibre",
     "Reclamos si la grieta no se arregla"
    ],
    "abogado": "Sodimac $7.990 llega mañana con garantía: cobrar $25.990 invita a rechazar el pedido.",
-   "pasos_dueno": [
-    "Todavía no poner plata.",
-    "Cuando pueda, entrar a Dropi con su cuenta, buscar 'resina reparadora parabrisas' y anotar costo y link en entradas_dueno.json."
-   ]
+   "pasos_dueno": []
   },
   {
    "id": "G-019",
@@ -379,9 +375,9 @@
   {
    "id": "G-020",
    "nombre": "Reloj dorado de mujer con brillantes (cuarzo, estilo joya, sin marca)",
-   "fecha": "2026-12-13",
-   "veredicto": "FALTA",
-   "por_que": "La cuenta da (con un reloj 'parecido' de AliExpress a $7.400) $10.005 por venta (25%) comprando 20 unidades: pérdida máxima $244.938. Aún no está listo: no sabemos si el reloj que compraríamos es el mismo de los anuncios y Falabella vende uno dorado sin piedras a $37.990 (visto en buscador 2026-12-13, página no abierta).",
+   "fecha": "2026-12-14",
+   "veredicto": "DESCARTAR",
+   "por_que": "La cuenta daba (25%, $10.005 por venta), pero después de 2 días seguimos sin el anuncio del modelo exacto ni un proveedor que tenga ese modelo, y Falabella vende uno dorado a $37.990 (sin verificar). No se pone plata en un reloj distinto al de los anuncios. Se revive si el Cazador guarda un anuncio de 30+ días del mismo modelo y un proveedor lo tiene igual.",
    "puntaje": 45,
    "precio_venta_clp": 39990,
    "ganador": "Anuncios en Chile de relojes dorados desde 2026-10-23 y la tienda Shopytic/Chiletrend lo vende a $39.990 desde 2026-06-16: https://www.shopytic.org/products/reloj-mujer. Otro operador a $49.990 con pago al recibir desde 2026-11-27.",
@@ -443,12 +439,7 @@
      "texto": "Hello, I like your gold square crystal women's watch (https://es.aliexpress.com/item/1005009851196099.html). I want to buy 30-50 pcs for resale in Chile. Could you tell me your best unit price for 30 and 50 pcs, shipping time to Santiago, and if you can add a gift box? Do you also have a gold watch with a rhombus dial and Roman numerals? Thank you."
     }
    ],
-   "falta": [
-    "Cazador (Mac): guardar el link y la fecha de un anuncio concreto del mismo modelo (hoy hay solo búsquedas generales).",
-    "Mac: revisar Falabella, Paris, Ripley y Líder (reloj dorado con cristales) y anotar link, precio y fecha.",
-    "Dueño: preguntar a Alibaba y UTHAI si tienen el modelo con rombo y números romanos sin logo, y pedir 1 muestra.",
-    "Llega entre 22 y 29 dic: no alcanza para Navidad; pensar en San Valentín."
-   ],
+   "falta": [],
    "riesgos": [
     "Diseño que imite marca de lujo: Meta rechaza el anuncio. Decir 'dorado' y 'cristales', nunca 'oro' ni 'diamantes'",
     "Garantía 6 meses y avisar pila de botón",
@@ -456,19 +447,14 @@
     "UTHAI tiene solo 316 vendidos (menos de 1.000)"
    ],
    "abogado": "No se pudo tumbar, pero Falabella a $37.990 sin piedras y un proveedor que no tiene el modelo exacto lo dejan colgando.",
-   "pasos_dueno": [
-    "Entra a Alibaba y abre el botón 'Contact Supplier' del proveedor Guangzhou Niheng (link en 'respaldo').",
-    "Pega el primer mensaje en inglés de la lista 'mensajes' y envíalo.",
-    "Entra a AliExpress, abre el mensaje a la tienda UTHAI (link en la opción) y pega el segundo mensaje.",
-    "Avísale al equipo qué precio por 20 y 30 unidades y qué plazo te dieron."
-   ]
+   "pasos_dueno": []
   },
   {
    "id": "G-021",
    "nombre": "Anillo 'nudo de bruja' ajustable (acero)",
-   "fecha": "2026-12-13",
-   "veredicto": "FALTA",
-   "por_que": "Se vende en Chile (33 anuncios desde julio a $29.990), pero el abogado encontró el mismo anillo de acero a $4.290 (MercadoLibre) y $4.990 (Falabella) según buscador (estimado, no se pudo abrir las páginas). Si es cierto, no conviene venderlo a $29.990.",
+   "fecha": "2026-12-14",
+   "veredicto": "DESCARTAR",
+   "por_que": "Según el abogado, el mismo anillo de acero está a $4.290 en MercadoLibre y $4.990 en Falabella (dato de buscador, sin abrir las páginas), y nosotros lo venderíamos a $29.990. Con esa diferencia, mucha gente lo busca y no compra. Se revive si el Mac confirma con link y fecha que no está más barato en tiendas grandes.",
    "puntaje": 55,
    "precio_venta_clp": 29990,
    "ganador": "33 anuncios activos desde 2026-07-10 en chiletrend.org y páginas aliadas, $29.990 (https://www.chiletrend.org/products/anillo-nudo-de-bruja.json). Es de un solo operador.",
@@ -527,12 +513,7 @@
      "texto": "Hola, ¿cómo están? Vi en su página el anillo ajustable nudo de bruja de acero ($3.000 la unidad). Tengo una tienda online y me interesa comprarles seguido. ¿Qué precio me pueden hacer por 10, 30 y 50 unidades? ¿Tienen stock en plateado y dorado? ¿Emiten factura? ¿Cuánto cuesta y cuánto demora el despacho a Santiago? Gracias."
     }
    ],
-   "falta": [
-    "Confirmar con link y fecha el precio del mismo anillo en Falabella y MercadoLibre (lo hace el Cazador en el Chrome del Mac)",
-    "Revisión legal completa: vender como 'acero', nunca 'plata 925' ni 'protege'",
-    "Que Matinée confirme si despacha pedido por pedido y su precio por mayor",
-    "Muestra para comparar con el anillo de los anuncios"
-   ],
+   "falta": [],
    "riesgos": [
     "Misma joya a $4.290-4.990 en tiendas grandes (estimado): rechazos altos en contra entrega",
     "Ganancia justa (22,6% con Chile); rechazo real puede ser 30-40%",
@@ -540,17 +521,14 @@
     "Moda de 'bruja': dudoso todo el año"
    ],
    "abogado": "Lo tumbó: el mismo anillo de acero está a $4.290-4.990 en ML y Falabella (dato de buscador, por confirmar en el Mac).",
-   "pasos_dueno": [
-    "No pongas plata todavía en este producto.",
-    "Si quieres seguir, escribe a Matinée por WhatsApp (+56936836696) con el mensaje 1 y pregunta si despachan pedido por pedido."
-   ]
+   "pasos_dueno": []
   },
   {
    "id": "G-022",
    "nombre": "Collar de acero con tarjeta de dedicatoria y cajita de regalo",
    "fecha": "2026-12-14",
-   "veredicto": "FALTA",
-   "por_que": "El set se vende (anuncios en España desde junio y en Chile desde octubre), pero la cuenta que muestra $7.452 de ganancia está mal armada: supone Dropi sin stock y en realidad hay que comprar collares en Kaspi (mínimo $40.000) y cajitas en AliExpress, y falta sumar tarjeta, envío de cajas y courier con cobro al recibir. Con tiendas grandes mostrando collares con caja a precio parecido (sin verificar), no se puede poner plata aún.",
+   "veredicto": "DESCARTAR",
+   "por_que": "Para venderlo hay que armar el set nosotros (collar de Kaspi + cajita de AliExpress + tarjeta + courier con cobro al recibir) y nadie tiene la cuenta real; con importación da 16,7% y no pasa. Son demasiadas piezas sin confirmar para un primer producto. Se revive si un proveedor vende el set ya armado (collar + caja + tarjeta) en Dropi o con costo total ≤ $6.000.",
    "puntaje": 48,
    "precio_venta_clp": 29990,
    "ganador": "Anuncios activos del mismo formato: España (Luxury Love desde 2026-06-16, La Joyería de Marta desde 2026-07-01, Bervi desde 2026-08-05) y Chile (La Joyería de Marta desde 2026-10-06, Sofia Ferrer Chile desde 2026-10-29). Sin links directos a la Biblioteca de anuncios.",
@@ -622,15 +600,7 @@
      "texto": "Hello! I am interested in your necklace with message card and gift box. I want to order 20-50 sets shipped to Santiago, Chile. 1) Price per set (necklace + printed card + gift box) for 20, 30 and 50 sets? 2) Can you print the card in SPANISH ('Para mi hija')? 3) Is it stainless steel 316L? 4) Shipping cost and time to Chile by courier? 5) Sample price? Thank you!"
     }
    ],
-   "falta": [
-    "Cuenta rehecha en modo stock propio (collar + cajita + envío de cajas + tarjeta + courier con cobro al recibir)",
-    "Kaspi confirma por escrito precio por 10/30/50, material (acero 304/316L), colgantes y factura",
-    "Precio de la tarjeta impresa en español en Chile",
-    "Tarifa de un courier con pago contra entrega (flete y comisión reales)",
-    "Verificar con link y fecha Falabella, Líder y Ripley (collares con caja $18.990-29.990, algunos plata 925); si hay uno igual a $29.990 o menos, bajar precio y rehacer cuenta; si no pasa 20%, DESCARTAR",
-    "Links de la Biblioteca de anuncios de Meta (Luxury Love, La Joyería de Marta, Sofia Ferrer Chile) (Mac)",
-    "Muestra armada con fotos propias y prueba de color a 7 días"
-   ],
+   "falta": [],
    "riesgos": [
     "Tiendas grandes con collares con caja a precio parecido y plata 925 (visto solo en resúmenes de búsqueda, sin verificar)",
     "Producto común: el collar sale $990 al por mayor, cualquiera lo copia",
@@ -640,12 +610,7 @@
     "Legal en riesgo: no escribir 'hipoalergénico' ni 'no se oxida', sin marcas, vender a adultos; material aleación/cobre vendido como acero = reclamos"
    ],
    "abogado": "Sobrevive por un pelo: la cuenta pasa, pero si Falabella vende plata 925 con caja al mismo precio, el cliente solo nos compra por la tarjeta; hay que probarlo con máximo $60.000 de anuncios, no con fe.",
-   "pasos_dueno": [
-    "No pongas plata todavía.",
-    "Escribe por WhatsApp a Kaspi (+56963163485) con el mensaje 1 y anota precios, material y despacho en entradas_dueno.json.",
-    "Pregunta a un courier con pago contra entrega su tarifa por envío y su comisión; anótala igual.",
-    "Cuando el equipo rehaga la cuenta con esos precios reales y salga LISTO, decide si pones como máximo ~$115.000 en la primera prueba."
-   ]
+   "pasos_dueno": []
   },
   {
    "id": "G-026",

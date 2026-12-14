@@ -129,8 +129,14 @@
     "pasa": true,
     "nota": "Ley 20.029 permite vender sin receta lentes para presbicia (mayores de 40, misma graduación esférica en ambos ojos); hay que incluir la advertencia de que conviene un control con el oftalmólogo (Código Sanitario art. 126). No aparece en el registro obligatorio del ISP."
    },
-   "estado": "falta",
-   "fecha": "2026-12-11"
+   "estado": "lista",
+   "fecha": "2026-12-11",
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "nota": "Cierre de FALTA (regla 48 h): LISTO"
+    }
+   ]
   },
   {
    "id": "G-003",
@@ -710,8 +716,8 @@
     "veredicto": "en_riesgo",
     "nota": "Resina química: SDS, rotulado español, confirmar courier; no prometer seguridad vehicular ni marcas."
    },
-   "estado": "falta",
-   "motivo": "Legal en riesgo (químico: pedir SDS, etiqueta en español, courier; sin promesas de seguridad vehicular). Múltiplo 12,9; 76 días de anuncios en CL, 7+ páginas.",
+   "estado": "descartado",
+   "motivo": "Sodimac y MercadoLibre venden la misma resina a $5.351–7.990 y nosotros tendríamos que cobrar $25.990: el cliente lo encuentra más barato y rechaza el pedido. Ganancia con el proveedor actual: $2.631 (10%). Se revive solo si aparece un kit grande (varias reparaciones) que se pueda vender a $35.000+ y que no esté en Sodimac.",
    "creado": "2026-12-12",
    "historial": [
     {
@@ -721,6 +727,10 @@
     {
      "fecha": "2026-12-12",
      "nota": "Juez FALTA; Abogado: en Sodimac $7.990 y MercadoLibre $5.351-7.990 (12-dic) vs nuestro $25.990"
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Cierre de FALTA (regla 48 h): DESCARTAR"
     }
    ]
   },
@@ -1305,8 +1315,8 @@
     "veredicto": "pasa",
     "nota": "Reloj a pila sin marca. No imitar marcas de lujo; decir 'dorado' y 'cristales', no 'oro' ni 'diamantes'; garantía 6 meses; avisar pila de botón."
    },
-   "estado": "falta",
-   "motivo": "Más de 30 días de anuncios en Chile y legal pasa. Falta confirmar el modelo exacto en AliExpress.",
+   "estado": "descartado",
+   "motivo": "La cuenta daba (25%, $10.005 por venta), pero después de 2 días seguimos sin el anuncio del modelo exacto ni un proveedor que tenga ese modelo, y Falabella vende uno dorado a $37.990 (sin verificar). No se pone plata en un reloj distinto al de los anuncios. Se revive si el Cazador guarda un anuncio de 30+ días del mismo modelo y un proveedor lo tiene igual.",
    "creado": "2026-12-12",
    "historial": [
     {
@@ -1316,6 +1326,10 @@
     {
      "fecha": "2026-12-13",
      "nota": "Juez FALTA (45); Abogado no lo tumba pero Falabella vende un reloj dorado sin piedras a $37.990. Con 20 unidades la pérdida máxima baja a $244.938."
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Cierre de FALTA (regla 48 h): DESCARTAR"
     }
    ]
   },
@@ -1383,8 +1397,8 @@
     "veredicto": "en_riesgo",
     "nota": "Es una joya sin enchufe: no toca SEC, ISP ni SAG. Decir 'plata 925' solo con certificado del proveedor; si no, 'aleación estilo plata'. No prometer 'protección', 'amuleto' ni 'suerte'. No usar el tachado $49.983 si no se puede probar. Quitar 'pagas al recibir' si no está disponible. Garantía legal y retracto en la página."
    },
-   "estado": "falta",
-   "motivo": "Anuncios en Chile desde 2026-07-10 (30+ días, ~33 anuncios de un mismo operador) y múltiplo 8 estimado; falta proveedor con precio normal y confirmar que sea plata 925.",
+   "estado": "descartado",
+   "motivo": "Según el abogado, el mismo anillo de acero está a $4.290 en MercadoLibre y $4.990 en Falabella (dato de buscador, sin abrir las páginas), y nosotros lo venderíamos a $29.990. Con esa diferencia, mucha gente lo busca y no compra. Se revive si el Mac confirma con link y fecha que no está más barato en tiendas grandes.",
    "creado": "2026-12-13",
    "historial": [
     {
@@ -1394,6 +1408,10 @@
     {
      "fecha": "2026-12-13",
      "nota": "Ficha FALTA (juez+abogado)"
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Cierre de FALTA (regla 48 h): DESCARTAR"
     }
    ]
   },
@@ -1415,8 +1433,8 @@
     "veredicto": "en_riesgo",
     "avisos": "Cuidar textos: sin 'hipoalergénico', sin marcas, vender para adultos"
    },
-   "estado": "falta",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "Para venderlo hay que armar el set nosotros (collar de Kaspi + cajita de AliExpress + tarjeta + courier con cobro al recibir) y nadie tiene la cuenta real; con importación da 16,7% y no pasa. Son demasiadas piezas sin confirmar para un primer producto. Se revive si un proveedor vende el set ya armado (collar + caja + tarjeta) en Dropi o con costo total ≤ $6.000.",
    "creado": "2026-12-13",
    "historial": [
     {
@@ -1430,6 +1448,10 @@
     {
      "fecha": "2026-12-14",
      "nota": "Ficha FALTA (juez 48 + abogado sobrevive): cuenta incompleta, armado propio con stock; faltan cotizaciones reales"
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Cierre de FALTA (regla 48 h): DESCARTAR"
     }
    ]
   },

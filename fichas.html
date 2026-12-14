@@ -69,6 +69,7 @@ function ficha(f){
  <div class="sub">${esc(f.id)} · revisada ${esc(f.fecha)} · se vende a ${clp(f.precio_venta_clp)}</div>
  <p>${esc(f.por_que)}</p>
  <div class="big"><div><span>Plata a poner</span><b>${clp(op.plata_total)}</b></div><div><span>Ganas por venta</span><b>${clp(op.ganancia_por_venta)}</b><span>${op.margen_pct??""}%</span></div><div><span>Lo máximo que puedes perder</span><b>${clp(op.perdida_maxima)}</b></div></div>
+ ${f.oferta2?`<div class="card" style="margin:6px 0;padding:10px 12px"><b>Oferta "llevas 2":</b> 1 por ${clp(f.precio_venta_clp)} · 2 por ${clp(f.oferta2.precio_2)}. Con 2 ganas ${clp(f.oferta2.ganancia_pack_2)}; en promedio por pedido ${clp(f.oferta2.ganancia_pedido_promedio)} (${f.oferta2.margen_pedido_promedio_pct}%). <span class="sub">Supone que 3 de cada 10 eligen 2 (estimado).</span></div>`:""}
  <div class="sub">Proveedor recomendado (${esc(f.opcion_recomendada||"")}): <b>${esc(op.proveedor)}</b> ${link(op.url)} · costo ${clp(op.costo_unitario)} c/u ${op.unidades?`· ${op.unidades} unidades`:""} ${op.dias?`· ${esc(op.dias)} días`:""}<br>Contacto: ${contactoTxt(op.contacto)}</div>
  ${f.pasos_dueno&&f.pasos_dueno.length?`<p><b>Qué tienes que hacer</b></p><ol>${f.pasos_dueno.map(p=>`<li>${esc(p)}</li>`).join("")}</ol>`:""}
  ${f.falta&&f.falta.length?`<p><b>Qué falta</b></p><ul>${f.falta.map(p=>`<li>${esc(p)}</li>`).join("")}</ul>`:""}

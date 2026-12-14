@@ -18,6 +18,9 @@ Reglas de impuestos (verificadas 2026-12-11, Aduana/SII):
   La exención bajo US$41 ya no existe desde el 25-oct-2025.
 - Sobre US$500: importación formal: arancel 6% (0% desde China con certificado de origen, TLC) + IVA 19% + agente de aduana (ESTIMADO).
 Todo lo demás (flete $5.000, rechazo 20%, recaudo 3%, CPA $6.000) es ESTIMADO hasta tener datos propios.
+Oferta "llevas 2": el mismo anuncio y el mismo envío llevan 2 unidades, así que deja más por pedido.
+  La ficha la calcula siempre (--precio2, --toman2). "pasa_con_oferta2" = el pack de 2 solo pasa la regla
+  Y el pedido promedio (mezcla 1 y 2) deja >= $3.000 y >= 20% del ticket promedio.
 Pasa si la ganancia por pedido entregado es >= 20% del precio y >= $3.000 con CPA $6.000.
 """
 import argparse, json
@@ -37,6 +40,8 @@ p.add_argument("--flete", type=float, default=5000)
 p.add_argument("--rechazo", type=float, default=0.20)
 p.add_argument("--recaudo", type=float, default=0.03)
 p.add_argument("--muestra_clp", type=float)
+p.add_argument("--precio2", type=float, help="precio de la oferta 'llevas 2' (si no se da: ~1,35x el precio, terminado en 990)")
+p.add_argument("--toman2", type=float, default=0.30, help="parte de los pedidos que eligen 2 unidades (ESTIMADO 30%%)")
 a = p.parse_args()
 if (a.dropi is None) == (a.usd is None):
     p.error("usa --dropi o --usd (uno de los dos)")
@@ -73,13 +78,13 @@ else:
     notas.append("Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real).")
 
 
-def ganancia(cpa):
-    P = a.precio
+def ganancia(cpa, P=None, n=1):
+    P = a.precio if P is None else P
     ent = 1 - a.rechazo
     anuncio = cpa / ent
     rechazos = a.rechazo / ent * 2 * a.flete
-    iva = P * 0.19 / 1.19 - iva_credito
-    g = P - unit - a.flete - a.recaudo * P - rechazos - anuncio - iva
+    iva = P * 0.19 / 1.19 - n * iva_credito
+    g = P - n * unit - a.flete - a.recaudo * P - rechazos - anuncio - iva
     return g, {"costo_unitario": round(unit), "flete": round(a.flete), "recaudo": round(a.recaudo * P),
                "rechazos": round(rechazos), "anuncio": round(anuncio), "iva_neto": round(iva)}
 
@@ -92,6 +97,22 @@ def cpa_para(objetivo):
         if ganancia(mid)[0] >= objetivo: lo = mid
         else: hi = mid
     return round(lo)
+
+P2 = a.precio2 if a.precio2 else max(round(a.precio * 1.35 / 1000) * 1000 - 10, a.precio + 4990)
+g2, _ = ganancia(a.cpa, P2, 2)
+ticket = (1 - a.toman2) * a.precio + a.toman2 * P2
+g_mix = (1 - a.toman2) * g6 + a.toman2 * g2
+pasa2 = g2 >= 0.20 * P2 and g2 >= 3000 and g_mix >= 3000 and g_mix >= 0.20 * ticket
+oferta2 = {
+    "precio_2_unidades_clp": round(P2),
+    "ganancia_pack_2_clp": round(g2),
+    "margen_pack_2_pct": round(100 * g2 / P2, 1),
+    "parte_que_toma_2": a.toman2,
+    "ganancia_pedido_promedio_clp": round(g_mix),
+    "margen_pedido_promedio_pct": round(100 * g_mix / ticket, 1),
+    "pasa_con_oferta2": pasa2,
+    "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS",
+}
 
 pedidos_bajo = int(a.presupuesto / 8000)
 pedidos_alto = int(a.presupuesto / 4000)
@@ -108,6 +129,7 @@ print(json.dumps({
     "margen_pct": round(100 * g6 / a.precio, 1),
     "pasa": pasa,
     "detalle_por_venta": det,
+    "oferta_llevas_2": oferta2,
     "cpa_maximo_sin_perder_clp": cpa_para(0),
     "cpa_maximo_para_20pct_clp": cpa_para(0.20 * a.precio),
     "plata": {
