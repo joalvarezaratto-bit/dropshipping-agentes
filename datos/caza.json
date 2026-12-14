@@ -602,6 +602,37 @@
    "leidos": 330,
    "candidatos": [],
    "resumen": "Dropdata leído: lo único nuevo con volumen y precio alto fue la máquina de boxeo musical (~12 tiendas en Chile a $35.990–44.990), pero AliExpress la vende a $30.000–51.000 y Dropi a $16.990 (2,6x), es de temporada navideña y voluminosa: descartada. Ronda sin candidatos nuevos."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "13:10",
+   "fuentes": [
+    "meta CO '\"pago contra entrega\" hogar' (78 leídos: lámparas solares, organizadores, zapateros, ahorrador de energía Maletas Colombia desde 19-feb (promesa falsa), alfombra absorbente Importadora Neiva desde 5-mar (diatomeas ya vista), hub de enchufes Doral desde 22-mar, kits de taladro 'Pago cuando recibo' desde 5-jul: nada nuevo que sirva)",
+    "meta ES '\"contra reembolso\" envío gratis' (~5.500; leídos 80: cosmética Rcocio, joyas, relojes MF Watches, cartera ultrafina Taller Lorca 13-oct (precio bajo), amplificador auditivo Tienda Contrareembolso ESP desde 9-may)",
+    "shopify jupplies.com (ES, products.json): tienda general, sin señal de un producto",
+    "meta CL '\"pagas al recibir\" niños' (~500; 74 leídos: casi todo regalos de Navidad de nov–dic)",
+    "meta CL '\"pagas al recibir\" tecnología' (~160; 80 leídos: regulador de agua 'alemán' El Rincón de la Belleza desde 9-jul (promesa dudosa), audífonos amplificadores Atom One ZuryShop desde 22-oct, parlante grande Compra Segura 6-sept)",
+    "meta CL 'amplificador de sonido oído' (~11: ZuryShop $29.999 creado 2026-10-13, Colores Shop HearMax $20.990/70.990 creado 2024-08-08 anuncios desde 6-oct, La Casona Norte AudioClear Pro $23.990/79.990 creado 2026-11-10 y #1 de sus más vendidos) → aliexpress más vendidos $7.300–34.000 CLP (2K–6K vendidos, 4,1–4,9): precio bajo, ~2–4x y vendido como 'audífono para sordera' (promesa médica): descartado",
+    "meta CL 'taladro inalámbrico maletín' (~13, casi todo de nov–dic) y 'amoladora inalámbrica' (3) / 'esmeril inalámbrico' (27, ferreterías con marca): débil",
+    "meta EC '\"pago contra entrega\" envío gratis' (~4.200; 78 leídos: amoladora angular EconoShop desde 15-mar (en CL sin tiendas), radios 50 km Elite Radios 25-jun, lonchera eléctrica ya C-014, cepillo de vapor mascotas ya visto, lavadora mini ya vista)",
+    "meta CL '\"pagas al recibir\" deporte' (14: nada)",
+    "meta CL '\"paga al recibir\" envío gratis' (~9.300; 88 leídos: consola retro de TV Smartket.cl desde 14-ago, aspiradora inalámbrica 3 en 1 Chile exclusivo 31-jul, masajeador NeuroFit Comprería 9-ago, cosmética, zapatero, hidrolavadora ya vista)",
+    "meta CL 'consola retro juegos tv' (~23: Smartket.cl desde 14-ago, Tecnovalp GameStick X2 $36.990 desde 22-nov, Tienda MegaStore, By Becalzs, Innovadora Tech): trae miles de juegos de terceros (Nintendo/Sega, sin licencia) → riesgo de propiedad intelectual y réplica: descartada",
+    "meta CL 'visitas indeseadas' (Looma Chile y tukimarket.com, foco solar tipo cámara = C-016 ya en candidatos)",
+    "fuente B: aliexpress más vendidos 'limpieza' (todo $591–5.600 salvo limpiador a vapor $40.700 ya descartado)",
+    "shopify lacasonanorte.com más vendidos: amplificador auditivo, parches adelgazantes, hidrolavadora, cosmética, suplementos (prohibidos o vistos)",
+    "dropdata: ya leído hoy (ronda 09:46)",
+    "Chrome: sin cuelgues ni captchas esta ronda"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL",
+    "EC"
+   ],
+   "leidos": 640,
+   "candidatos": [],
+   "resumen": "Ningún producto nuevo pasa: los que tienen 30+ días en varias tiendas chilenas son de precio bajo con promesa médica (amplificador auditivo, 3 tiendas) o juegos sin licencia (consola retro, 5 tiendas). Colombia, España y Ecuador solo repiten productos ya vistos."
   }
  ],
  "candidatos": [
