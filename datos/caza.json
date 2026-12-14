@@ -473,6 +473,34 @@
     "C-030"
    ],
    "resumen": "Perú, México y España trajeron sobre todo productos ya vistos, voluminosos o con instalación; la secadora de ropa portátil se vende en varios países pero AliExpress cuesta demasiado. Sale un solo candidato débil: el mini soplador turbo (C-030), en varios países desde enero pero en Chile solo desde diciembre a $29.900 y 3,3x."
+  },
+  {
+   "fecha": "2026-12-13",
+   "hora": "21:32",
+   "fuentes": [
+    "meta CO '\"pago contra entrega\" hogar' (78 anuncios: estufas, ollas, organizadores, alfombras, sellador Aguacero DISUFIX desde 1-abr, cera de pisos Kompra Full, estantería baño Inmensa, alfombra de diatomita Importadora Neiva: marcas, voluminoso o ya visto)",
+    "meta CO 'desatascador' (27: SiSu Shop desde 3-jun es polvo químico; PresiFlux Veltra desde 23-nov, barato)",
+    "meta EC '\"pago contra entrega\" carro' (~250 res.; leídos 67: amoladora Compra Segura EC/EconoShop, arrancador MOPA STORE ya visto, calefactor 12V Unión Ecuador (temporada de invierno), masajeador VIBA)",
+    "meta CL/ALL 'mini amoladora angular' (CL: solo MOPA desde 25-nov, sin precio; ALL ~54: Compra Segura EC desde 27-abr y EconoShop Ecuador desde 15-mar a US$38, garpelli.co COP 129.900, azeert.com 59,99, JMS Importaciones $69.990)",
+    "shopify .json (azeert.com creado 2025-10-05 59,99/99,99; garpelli.co creado 2026-03-20 129.900/300.000)",
+    "aliexpress 'mini amoladora angular inalambrica 12v' (HILDA desde $20.900–31.300 CLP, nota 4,4–4,9 → a ~$50.000 en Chile da ~2,3x: no llega a 4x, descartada)",
+    "fuente B: aliexpress más vendidos 'cocina' (papel freidora, pajitas, tablas de acero ya vistas: nada)",
+    "meta CO 'contraentrega envío gratis' (77: anuncios desde 2024–2025 de jeans, escurridor, armario infantil, sellador, cargador desulfatador Sofy Tips ya visto, pañales de tela)",
+    "meta ALL 'collar antiladridos' (6 anuncios, casi todos de dic: débil)",
+    "meta CL 'secador de pelo alta velocidad' (4: Osoji Robotics y Hogar Manía, todo dic: débil)",
+    "meta CO '\"pago contra entrega\" herramienta' (~1.000; leídos 76: pistola de impacto, taladro 35 piezas, llave de plomería FerreCol, adaptador de corte para taladro: visto o barato)",
+    "smartket.cl más vendidos (shopify .json): cámara PTZ solar 4G $149.990/199.990 → meta CL 'cámara solar 4g' (17 anuncios, ~13 tiendas, Hogar Seguro desde 15-sept, Fersontec $139.990; aliexpress 4G 4MP desde $44.900 = 3,3x + riesgo de bloqueo de equipos 4G sin certificar en Chile: descartada)",
+    "superentregas.cl más vendidos (shopify .json): todo a $13.990–29.990; rollo reparador de cuero (desde 2025-04-11) y film polarizado Reflix (desde 2025-09-05) → meta CL: 'reparador de cuero' 8 anuncios (casi todo cosmética), 'film ventana privacidad' 1: débil",
+    "dropdata: no (ya leído hoy 09:40)"
+   ],
+   "paises": [
+    "CO",
+    "EC",
+    "CL"
+   ],
+   "leidos": 420,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos nuevos: la mini amoladora inalámbrica tiene señal clara en EC (desde mar/abr), CO y ES, pero en Chile solo una tienda la anuncia y en AliExpress cuesta $21–31 mil, así que no llega a 4x. La cámara solar 4G (≈13 tiendas en CL) se descartó por múltiplo 3,3x y riesgo de bloqueo; lo demás era débil, ya visto o de precio bajo."
   }
  ],
  "candidatos": [
