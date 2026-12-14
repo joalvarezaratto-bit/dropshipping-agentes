@@ -501,6 +501,29 @@
    "leidos": 420,
    "candidatos": [],
    "resumen": "Ronda sin candidatos nuevos: la mini amoladora inalámbrica tiene señal clara en EC (desde mar/abr), CO y ES, pero en Chile solo una tienda la anuncia y en AliExpress cuesta $21–31 mil, así que no llega a 4x. La cámara solar 4G (≈13 tiendas en CL) se descartó por múltiplo 3,3x y riesgo de bloqueo; lo demás era débil, ya visto o de precio bajo."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "00:46",
+   "fuentes": [
+    "meta MX '\"pago contra entrega\" cocina' (47 anuncios: cocinas integrales Denver/Shalom/KALI, baterías de cocina AURA HOME desde 7-sept, cuchillos Mexora Shop desde 10-sept, cubregarrafón eléctrico 3D Ahuactzin desde 9-nov, cebos de cucarachas IShopeasy: nada que sirva)",
+    "meta CL/ES: la Biblioteca de anuncios respondió 'Lo siento, algo salió mal' en 4 búsquedas seguidas (CL 'pagas al recibir' baño, CL 'pagas al recibir', ES 'contra reembolso' cocina, CL 'sierra circular inalámbrica'): sin datos de Meta Chile esta ronda",
+    "fuente B: aliexpress más vendidos 'auto' (casi todo luces LED de $1.100–6.300: nada a $35.000)",
+    "shopify más vendidos (collections/all?sort_by=best-selling) de 18 tiendas chilenas: topicks.cl, yoloquiero.cl, pagaentucasachile.com, coloresshop.com, pulperiaurbana.cl, trendochile.cl, globalgoods.cl, balkichile.com, evorachile.com, saleclick.cl, 1clickstore.cl, loomachile.com, brosmarketchile.com, hojala.cl, bauldelhogar.com (+3 sin datos)",
+    "shopify .json: calefactor/ventilador de pared 2 en 1 (topicks.cl $37.990/57.990 creado 2025-12-12; brosmarketchile.com DuoClima $35.990/49.990 creado 2026-11-03) → aliexpress 'calentador eléctrico de pared' $49.700–80.100 CLP: más caro que el precio Chile, descartado",
+    "shopify .json: masajeador tipo manos con calor (loomachile.com $33.990/75.980 creado 2026-06-04) → aliexpress masajeador multifuncional cuello y hombros $36.600–39.300 (248 vendidos, 4,7): más caro que el precio Chile, descartado",
+    "shopify .json: sierra circular 2 baterías (pulperiaurbana.cl $79.990/169.980 creado 2026-02-26): aliexpress no leído (Chrome se desconectó), sin confirmar en Meta → no entra",
+    "otros más vendidos ya vistos o prohibidos: antena TV, gafas multifocales, carillas, foco solar cámara, cargador reparador de baterías, suplementos/cosmética (colágeno, batana, berberina)",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome: 1 llamada colgada 16 min, 2 sin veredicto del clasificador (11 y 16 min) y 2 desconexiones"
+   ],
+   "paises": [
+    "MX",
+    "CL"
+   ],
+   "leidos": 248,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Meta falló en Chile y España, y lo nuevo que venden las tiendas chilenas (calefactor de pared 2 en 1, masajeador tipo manos) cuesta en AliExpress más que el precio en Chile. Queda pendiente revisar la sierra circular de 2 baterías (pulperiaurbana.cl $79.990) contra AliExpress y Meta."
   }
  ],
  "candidatos": [
