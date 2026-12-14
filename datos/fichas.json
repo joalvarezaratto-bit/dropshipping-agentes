@@ -620,6 +620,156 @@
     "En Alibaba abre el link de Yiwu Qianlong, toca 'Contact Supplier' y envía el mensaje 1 (en inglés).",
     "Cuando responda con precio de 30 sets y envío, guárdalo en entradas_dueno.json o avísalo para rehacer la cuenta."
    ]
+  },
+  {
+   "id": "G-026",
+   "nombre": "Pizarra mágica LED acrílica para niños (20x30 cm + 7 plumones)",
+   "fecha": "2026-12-14",
+   "veredicto": "DESCARTAR",
+   "por_que": "Se vende (18 tiendas con anuncios desde nov, Dropi #5 del día), pero a $24.990 deja $2.309 por venta (9,2%) y solo pasa a $29.990, precio que el mercado no paga ($17.990-22.990); además Lider.cl la mostraba a $8.990 (visto en buscador, por confirmar).",
+   "puntaje": 3,
+   "precio_venta_clp": 24990,
+   "ganador": "18 tiendas chilenas con anuncios activos desde 2-nov-2026 (~41 días) a $17.990-29.990; Dropdata 13-dic: puesto #5 ventas del día, 160 u. (https://www.dropdata.app/dashboard).",
+   "opcion_recomendada": "chile",
+   "opciones": {
+    "chile": {
+     "costo_unitario": 3500,
+     "ganancia_por_venta": 2309,
+     "margen_pct": 9.2,
+     "plata_total": 68500,
+     "perdida_maxima": 68500,
+     "proveedor": "Ventas MP Mayorista (Quinta Normal)",
+     "url": "https://www.ventasmp.cl/producto/pizarra-magica-led-usb/",
+     "contacto": "WhatsApp +56949685461"
+    },
+    "importar": {
+     "costo_unitario": 3550,
+     "ganancia_por_venta": 2267,
+     "margen_pct": 9.1,
+     "plata_total": 170043,
+     "perdida_maxima": 170043,
+     "proveedor": "CJ Dropshipping (US$3,14, envío a Chile no visible)",
+     "url": "https://cjdropshipping.com/product/led-acrylic-drawing-board-diy-erasable-luminous-writing-boards-with-stand-usb-plug-message-board-with-nightlight-p-2503201410581618300.html",
+     "contacto": "mensaje en la plataforma",
+     "unidades": 30,
+     "dias": "no leído"
+    }
+   },
+   "respaldo": {
+    "proveedor": "CJ Dropshipping (US$3,14, envío a Chile no visible)",
+    "url": "https://cjdropshipping.com/product/led-acrylic-drawing-board-diy-erasable-luminous-writing-boards-with-stand-usb-plug-message-board-with-nightlight-p-2503201410581618300.html",
+    "contacto": "mensaje en la plataforma"
+   },
+   "contactos": [
+    {
+     "proveedor": "Ventas MP Mayorista (Quinta Normal)",
+     "correo": null,
+     "whatsapp": "+56949685461",
+     "telefono": "+56949685461",
+     "web": "https://www.ventasmp.cl/producto/pizarra-magica-led-usb/",
+     "como": "WhatsApp +56949685461"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Ventas MP Mayorista (WhatsApp +56949685461)",
+     "idioma": "es",
+     "texto": "Hola, vi en su web la Pizarra Mágica LED USB 20x30 cm + 7 bolígrafos ($3.500 desde 10). Tengo una tienda online y quiero comprarles. ¿Me confirman precio por 10, 30 y 50 unidades? ¿Emiten factura? ¿Cuánto stock tienen y pueden despachar a Santiago (o se retira en Quinta Normal)? ¿Trae caja individual con instrucciones en español y edad recomendada? Gracias."
+    },
+    {
+     "para": "CJ Dropshipping (agente, desde la ficha del producto)",
+     "idioma": "en",
+     "texto": "Hi, I'm interested in this product: LED Acrylic Drawing Board, SKU CJYD233307101AZ, size 30x20 cm (https://cjdropshipping.com/product/led-acrylic-drawing-board-diy-erasable-luminous-writing-boards-with-stand-usb-plug-message-board-with-nightlight-p-2503201410581618300.html). I would start with 20-50 units shipped to Chile. Could you tell me the price per unit for 20 and 50, the cheapest shipping method to Chile (Santiago) with tracking, cost and delivery time? Does it include 7 markers and a retail box? Can I get one sample first? Thank you."
+    }
+   ],
+   "falta": [
+    "Reabrir solo si: Lider/Paris/Ripley no la venden bajo $15.000 (revisar desde el Mac), costo puesto ≤ $2.000 o anuncio ≤ $3.800 por pedido, rotulado de juguete confirmado"
+   ],
+   "riesgos": [
+    "A $29.990 gana 21,2% pero solo 1 de 18 tiendas cobra eso",
+    "Lider.cl $8.990 (buscador 2026-12-14, no verificado: sitio bloqueado en la nube)",
+    "Juguete: falta rotulado chileno y confirmar si USB/pilas",
+    "Producto genérico y de temporada navideña"
+   ],
+   "abogado": "No se puede cobrar $29.990 por la pizarra que Lider vende a $8.990: el cliente compara y rechaza.",
+   "pasos_dueno": [
+    "No poner plata en este producto por ahora.",
+    "No hace falta escribir a Ventas MP ni a CJ."
+   ]
+  },
+  {
+   "id": "G-027",
+   "nombre": "Mini rastreador GPS GF07 magnético para auto/moto (con chip SIM)",
+   "fecha": "2026-12-14",
+   "veredicto": "DESCARTAR",
+   "por_que": "Ganancia casi nula: $845 por venta (2,9%) comprando en Chile y $2.041 (7%) importando; reseñas con muchos 'no funciona' y 'requiere SIM'; faltan permisos SUBTEL/SEC.",
+   "puntaje": 2,
+   "precio_venta_clp": 28990,
+   "ganador": "Anuncios en Chile desde 6-nov-2026 (1 tienda, $28.990) y Perú desde feb-2026 (Biblioteca de Meta); AliExpress 4K+ vendidos pero nota 3,9.",
+   "opcion_recomendada": "chile",
+   "opciones": {
+    "chile": {
+     "costo_unitario": 9100,
+     "ganancia_por_venta": 845,
+     "margen_pct": 2.9,
+     "plata_total": 74100,
+     "perdida_maxima": 74100,
+     "proveedor": "Barrio Meiggs por Mayor",
+     "url": "https://www.barriomeiggspormayor.cl/single?id=283964&k=dispositivo-gps",
+     "contacto": "correo ventas@chilepormayor.cl, WhatsApp +56931950261, tel (+56) 2 2583 2033"
+    },
+    "importar": {
+     "costo_unitario": 7676,
+     "ganancia_por_venta": 2041,
+     "margen_pct": 7.0,
+     "plata_total": 297959,
+     "perdida_maxima": 297959,
+     "proveedor": "Shenzhen Qianfeng (Made-in-China, US$6,79 desde 2)",
+     "url": "https://qianfengtek.en.made-in-china.com/product/NmtpxTnVRCWR/China-GF07-Mini-Magnetic-GPS-Tracker.html",
+     "contacto": "mensaje en la plataforma",
+     "unidades": 30,
+     "dias": "no leído"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Shenzhen Qianfeng (Made-in-China, US$6,79 desde 2)",
+    "url": "https://qianfengtek.en.made-in-china.com/product/NmtpxTnVRCWR/China-GF07-Mini-Magnetic-GPS-Tracker.html",
+    "contacto": "mensaje en la plataforma"
+   },
+   "contactos": [
+    {
+     "proveedor": "Barrio Meiggs por Mayor",
+     "correo": "ventas@chilepormayor.cl",
+     "whatsapp": "+56931950261",
+     "telefono": "+56931950261",
+     "web": "https://www.barriomeiggspormayor.cl/single?id=283964&k=dispositivo-gps",
+     "como": "correo ventas@chilepormayor.cl, WhatsApp +56931950261, tel (+56) 2 2583 2033"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Barrio Meiggs por Mayor / Chile por Mayor (ventas@chilepormayor.cl o WhatsApp +56931950261)",
+     "idioma": "es",
+     "texto": "Hola, vi en su web el Dispositivo GPS GF07 (SKU BM283964, $9.100 desde 8). Tengo una tienda online y quiero comprar. ¿Me pueden dar precio por 10, 30 y 50 unidades? ¿Emiten factura? ¿Cuánto stock tienen y en cuántos días despachan a Santiago? ¿Viene con manual en español y tiene alguna certificación SUBTEL o SEC? ¿Funciona con chips de Entel/Movistar (2G)? Gracias."
+    },
+    {
+     "para": "Shenzhen Qianfeng Communication Equipment (Made-in-China, Contactar con el proveedor)",
+     "idioma": "en",
+     "texto": "Hi, I'm interested in your GF07 Mini Magnetic GPS Tracker (https://qianfengtek.en.made-in-china.com/product/NmtpxTnVRCWR/China-GF07-Mini-Magnetic-GPS-Tracker.html). I would start with 20-50 units shipped to Chile by courier. Could you tell me the price per unit for 20 and 50, shipping cost and delivery time to Santiago, Chile? Does it work on 2G GSM networks in Chile, and is it real GPS or LBS only? Do you have CE/FCC certificates and an English or Spanish manual? Can I get one sample first? Thank you."
+    }
+   ],
+   "falta": [],
+   "riesgos": [
+    "Cuenta no pasa en ninguna opción",
+    "Nota 3,9, 112 reseñas 'no funciona', 159 'requiere SIM'",
+    "Radio + batería: SUBTEL/SEC sin verificar",
+    "El cliente debe comprar SIM y plan aparte"
+   ],
+   "abogado": "Pendiente: el abogado del diablo no alcanzó a responder en este turno; el Juez descarta por la cuenta.",
+   "pasos_dueno": [
+    "No poner plata en este producto.",
+    "Guardar el contacto de Barrio Meiggs por si sirve para otro producto."
+   ]
   }
  ]
 }

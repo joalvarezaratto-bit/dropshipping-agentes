@@ -1616,13 +1616,17 @@
     "veredicto": "en_riesgo",
     "avisos": "Juguete infantil: pedir etiquetado en español, edad y ficha de seguridad de plumones; USB/batería sin cargador no certificado."
    },
-   "estado": "busca_proveedor",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "Descartado: precio de mercado $18-23k; contra entrega solo pasa a $29.990; Lider $8.990 por confirmar. Reabrir si anuncio real <$3.800 o costo puesto ≤$2.000.",
    "creado": "2026-12-13",
    "historial": [
     {
      "fecha": "2026-12-13",
      "nota": "Creado desde C-025. Múltiplo 3,0 con precio tachado AliExpress, pero Dropi Chile $4.990 (Dropdata, 13-dic) da 5,0. Ventas del día 160 u. y 18 tiendas con anuncios desde nov (41 días). Juguete: legal en riesgo."
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Descartado: precio de mercado $18-23k; contra entrega solo pasa a $29.990; Lider $8.990 por confirmar. Reabrir si anuncio real <$3.800 o costo puesto ≤$2.000."
     }
    ]
   },
@@ -1665,13 +1669,17 @@
     "veredicto": "en_riesgo",
     "avisos": "Emite radio + batería: pedir certificación SUBTEL/SEC; no anunciar como espía; aclarar que necesita SIM y plan aparte."
    },
-   "estado": "busca_proveedor",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "Descartado: cuenta no pasa (2,9% Chile, 7% importado), nota 3,9 con muchos 'no funciona', SUBTEL/SEC sin verificar.",
    "creado": "2026-12-13",
    "historial": [
     {
      "fecha": "2026-12-13",
      "nota": "Creado desde C-026. Anuncios PE desde feb-2026 y CL desde 6-nov; múltiplo 7,7. AliExpress nota 3,9 (riesgo reclamos). Legal en riesgo (SUBTEL/SEC)."
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Descartado: cuenta no pasa (2,9% Chile, 7% importado), nota 3,9 con muchos 'no funciona', SUBTEL/SEC sin verificar."
     }
    ]
   },
@@ -1946,6 +1954,38 @@
     {
      "fecha": "2026-12-13",
      "nota": "Múltiplo 2,2x (< 4x): AliExpress ~$10.900 vs venta $23.990; no deja margen para anuncio de $6.000 por pedido. Además anuncios en Chile con menos de 30 días."
+    }
+   ]
+  },
+  {
+   "id": "G-031",
+   "caza_id": "C-030",
+   "nombre": "Mini soplador turbo jet inalámbrico (recargable, limpia polvo, auto, teclado, aviva carbón)",
+   "que_es": "Soplador turbo de mano a batería.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "GT/HN/CL",
+     "url": "https://marketshop.us/products/turbojet-pro-mini-ventilador-turbo-jet-super-poderoso",
+     "desde": "2026-09-08"
+    }
+   ],
+   "precio_venta_chile_clp": 29900,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005011782834397.html"
+   },
+   "multiplo": 3.3,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "avisos": "batería: SEC"
+   },
+   "estado": "descartado",
+   "motivo": "Descartado: múltiplo 3,3 (<4); en Chile solo desde 3-dic-2026 (<30 días); batería SEC.",
+   "creado": "2026-12-14",
+   "historial": [
+    {
+     "fecha": "2026-12-14",
+     "nota": "Descartado: múltiplo 3,3 (<4); en Chile solo desde 3-dic-2026 (<30 días); batería SEC."
     }
    ]
   }

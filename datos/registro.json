@@ -5533,6 +5533,30 @@
    "fichas": [],
    "fallas": [],
    "resumen": "1 candidato nuevo (C-029 audífonos conducción ósea) descartado por múltiplo 2,2x. Sin lecturas nuevas de proveedores, no se hicieron fichas."
+  },
+  {
+   "inicio": "2026-12-14T00:28:49Z",
+   "fin": "2026-12-14T00:45:00Z",
+   "escuela": "- (ya dada el 2026-12-13)",
+   "candidatos_revisados": 1,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-026",
+     "veredicto": "DESCARTAR"
+    },
+    {
+     "id": "G-027",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [
+    "Abogado del diablo de G-027 no devolvió resultado a tiempo",
+    "filtro-regulatorio no llamado para C-030 (descartado por múltiplo 3,3)",
+    "git pull --rebase falló (HEAD suelto)",
+    "Lider/Paris/Ripley bloqueados en la nube"
+   ],
+   "resumen": "C-030 descartado por múltiplo bajo. Fichas G-026 (pizarra) y G-027 (GPS) en DESCARTAR: la cuenta no pasa."
   }
  ]
 }
