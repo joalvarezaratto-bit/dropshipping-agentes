@@ -32,6 +32,8 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 <h1>Fichas para decidir</h1>
 <div class="sub">El equipo busca productos que ya se venden, encuentra proveedores con su contacto y hace las cuentas. Tú solo decides si pones la plata. <a href="index.html">Panel viejo</a></div>
 
+<div id="bases"></div>
+
 <h2>¿Cómo vamos y qué hay que mejorar?</h2>
 <div class="row" id="resultado"></div>
 <div id="mejoras"></div>
@@ -39,7 +41,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 <h2>¿Está trabajando el equipo?</h2>
 <div class="row" id="equipo"></div>
 
-<h2>Listas para decidir</h2>
+<h2>Listas para decidir <span id="pausa" class="sub"></span></h2>
 <div id="listas"></div>
 
 <h2>Les falta algo</h2>
@@ -86,7 +88,12 @@ function ficha(f){
  const turnos=(re.turnos||[]).slice().sort((a,b)=>String(a.fin||a.inicio).localeCompare(String(b.fin||b.inicio)));const ut=turnos[turnos.length-1]||{};
  const ur=(ca.rondas||[]).slice(-1)[0]||{};const ul=(pr.lecturas||[]).slice(-1)[0]||{};const uc=(es.clases||[]).slice(-1)[0]||{};
  $("equipo").innerHTML=estado("Escuela (1 vez al día)",es.ultima_fecha,36,uc.tema)+estado("Cazador (cada 3 h)",ur.fecha&&ur.hora?ur.fecha+"T"+ur.hora:ur.fecha,8,ur.resumen?`${(ur.candidatos||[]).length} candidatos en la última ronda`:"")+estado("Proveedores (11:00 y 19:00)",ul.fecha,30,ul.resumen||"")+estado("Turno Juez (cada 4 h)",ut.fin||ut.inicio||ut.fecha,8,ut.resumen||"");
- const me=await j("mejoras.json",{mejoras:[]});
+ const me=await j("mejoras.json",{mejoras:[]}),ba=await j("bases.json",{bloques:[]});
+ if((ba.bloques||[]).length){const ic={"hecho":"✅","pendiente":"⬜","en curso":"⏳","bloqueado":"⛔"};
+  const tot=ba.bloques.flatMap(b=>b.pasos),hech=tot.filter(p=>p.estado=="hecho").length;
+  $("bases").innerHTML=`<h2>Etapa actual: armar las bases</h2><div class="card" style="border-color:var(--accent)"><p style="margin:0 0 8px">${esc(ba.mensaje||"")}</p><div style="background:var(--line);border-radius:99px;height:10px"><div style="width:${Math.round(100*hech/tot.length)}%;background:var(--ok);height:10px;border-radius:99px"></div></div><div class="sub">${hech} de ${tot.length} pasos listos</div></div>`+
+  ba.bloques.map(b=>{const h=b.pasos.filter(p=>p.estado=="hecho").length;return `<details class="card" ${b.abierto?"open":""}><summary><b>${esc(b.titulo)}</b> <span class="sub">${h}/${b.pasos.length} · <a href="bases.html?f=${esc(b.guia)}">abrir la guía</a></span></summary><p class="sub" style="margin:6px 0">${esc(b.para_que||"")}</p><ol>${b.pasos.map(p=>`<li>${ic[p.estado]||"⬜"} ${esc(p.paso)} <span class="sub">· ${p.quien=="dueño"?"lo haces tú":"lo hace el equipo"}${p.tiempo?" · "+esc(p.tiempo):""}${p.costo?" · "+esc(p.costo):""}</span>${p.nota?`<br><span class="sub">${esc(p.nota)}</span>`:""}</li>`).join("")}</ol></details>`}).join("");
+  if(ba.etapa=="bases")$("pausa").textContent="(guardadas para después de las bases: no hay que hacer nada con ellas ahora)"}
  const todas=fi.fichas||[],nL=todas.filter(f=>f.veredicto=="LISTO").length,nD=todas.filter(f=>f.veredicto=="DESCARTAR").length;
  const ult=(ca.rondas||[]).slice(-10),vac=ult.filter(r=>!(r.candidatos||[]).length).length;
  const dropi=turnos.slice(-12).some(t=>(t.fallas||[]).some(x=>/dropi/i.test(String(x))&&/sesi/i.test(String(x))));

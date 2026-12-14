@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bases — Agencia</title>
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--muted:#6b6a65;--line:#e3e1da;--accent:#2b59c3}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201e;--ink:#ecebe6;--muted:#a3a29b;--line:#34332f;--accent:#8fb0ff}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,system-ui,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:20px 16px 80px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}nav a{padding:4px 10px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:14px;background:var(--card)}nav a.on{border-color:var(--accent);font-weight:600}
+h1{font-size:24px;line-height:1.3}h2{font-size:20px;margin-top:34px;padding-top:12px;border-top:1px solid var(--line)}h3{font-size:17px}
+blockquote{margin:10px 0;padding:8px 14px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 8px 8px 0;color:var(--muted);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;background:var(--card)}td,th{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+code{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:14px}
+a{color:var(--accent)}hr{display:none}li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<a href="fichas.html">← Volver a la página principal</a>
+<nav id="nav"></nav>
+<article id="doc">Cargando…</article>
+</main>
+<script>
+const GUIAS=[["1_curso","1 · Aprender"],["2_en_regla","2 · En regla"],["3_cuentas","3 · Cuentas"],["4_numeros","4 · Números reales"]];
+const f=(new URLSearchParams(location.search).get("f"))||"1_curso";
+document.getElementById("nav").innerHTML=GUIAS.map(([k,t])=>`<a href="?f=${k}" class="${k==f?"on":""}">${t}</a>`).join("");
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function inl(s){return esc(s).replace(/`([^`]+)`/g,"<code>$1</code>").replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/(^|[\s(])(https?:\/\/[^\s)<]+)/g,'$1<a href="$2" target="_blank" rel="noopener">$2</a>')}
+function md(t){const L=t.split("\n");let h="",i=0;
+ while(i<L.length){let l=L[i];
+  if(/^#{1,3} /.test(l)){const n=l.match(/^#+/)[0].length;h+=`<h${n}>${inl(l.slice(n+1))}</h${n}>`;i++;continue}
+  if(/^\|/.test(l)){const rows=[];while(i<L.length&&/^\|/.test(L[i]))rows.push(L[i++]);const cells=r=>r.replace(/^\||\|$/g,"").split("|").map(c=>c.trim());
+   h+="<table>"+rows.filter(r=>!/^\|[\s:|-]+\|$/.test(r)).map((r,k)=>"<tr>"+cells(r).map(c=>k?`<td>${inl(c)}</td>`:`<th>${inl(c)}</th>`).join("")+"</tr>").join("")+"</table>";continue}
+  if(/^> /.test(l)){let b=[];while(i<L.length&&/^> /.test(L[i]))b.push(inl(L[i++].slice(2)));h+=`<blockquote>${b.join("<br>")}</blockquote>`;continue}
+  if(/^\s*(\d+\.|-) /.test(l)){const ord=/^\s*\d+\./.test(l);let it=[];while(i<L.length&&/^\s*(\d+\.|-|\[)/.test(L[i])){const ind=/^\s{2,}/.test(L[i]);it.push((ind?"&nbsp;&nbsp;&nbsp;◦ ":"")+inl(L[i].replace(/^\s*(\d+\.|-) /,"")));i++}
+   h+=(ord?"<ol>":"<ul>")+it.map(x=>`<li${x.startsWith("&nbsp;")?' style="list-style:none"':""}>${x}</li>`).join("")+(ord?"</ol>":"</ul>");continue}
+  if(/^---/.test(l)||!l.trim()){i++;continue}
+  h+=`<p>${inl(l)}</p>`;i++}
+ return h}
+fetch(`manuales/bases/${f}.md?t=${Date.now()}`).then(r=>r.ok?r.text():Promise.reject()).then(t=>{document.getElementById("doc").innerHTML=md(t);document.title=(t.match(/^# (.*)/)||[])[1]||"Bases"}).catch(()=>document.getElementById("doc").textContent="Esta guía todavía no está lista.");
+</script>
+</body>
+</html>

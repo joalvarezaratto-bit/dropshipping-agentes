@@ -1,0 +1,193 @@
+{
+ "etapa": "bases",
+ "actualizado": "2026-12-14",
+ "mensaje": "Todavía no partimos con ningún producto. Primero armamos las bases para hacerlo bien: aprender cómo funciona, dejar el negocio en regla, armar las cuentas y conseguir números reales. Vamos de a un paso; cuando termines uno, me cuentas y lo marco.",
+ "bloques": [
+  {
+   "n": 1,
+   "titulo": "1 · Aprender cómo funciona",
+   "guia": "1_curso",
+   "abierto": true,
+   "para_que": "Entender de dónde sale la plata y por qué se pierde, antes de gastar un peso.",
+   "pasos": [
+    {
+     "paso": "Leer las lecciones 1 a 4 (el camino de una venta, dónde se va la plata, rechazos, cómo elegir producto)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min"
+    },
+    {
+     "paso": "Leer las lecciones 5 a 8 (anuncios, WhatsApp, riesgo, errores comunes)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min"
+    },
+    {
+     "paso": "Ver el curso gratis 'Dropshipper desde cero' de Dropi Academy",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "~4 h, en varios días",
+     "costo": "gratis"
+    },
+    {
+     "paso": "Responder las preguntas de repaso conmigo (me las dices en el chat)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "titulo": "2 · Dejar el negocio en regla",
+   "guia": "2_en_regla",
+   "para_que": "Vender sin problemas con el SII ni con los clientes. Tú eres el vendedor ante el cliente, no Dropi.",
+   "pasos": [
+    {
+     "paso": "Revisar que tu contrato de trabajo no prohíba tener un negocio",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    },
+    {
+     "paso": "Tener activa la Clave Tributaria o ClaveÚnica",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    },
+    {
+     "paso": "Conseguir el documento del domicilio (si la casa no es tuya: autorización ante notario o Registro Civil)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "1 día"
+    },
+    {
+     "paso": "Preguntar en la municipalidad si necesitas patente",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "1 llamada"
+    },
+    {
+     "paso": "Inicio de actividades en sii.cl, código 479100",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min",
+     "costo": "gratis"
+    },
+    {
+     "paso": "Inscribirte en la boleta electrónica gratis del SII y bajar la app",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min",
+     "costo": "gratis"
+    },
+    {
+     "paso": "Una consulta con un contador (preguntas listas en la guía)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "1 h",
+     "costo": "a cotizar"
+    },
+    {
+     "paso": "Abrir una cuenta del banco solo para el negocio",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "30 min"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "3 · Armar las cuentas para vender",
+   "guia": "3_cuentas",
+   "para_que": "Tener todo listo y 'tibio' antes de tener producto: las cuentas nuevas que gastan de golpe son las que Meta bloquea.",
+   "pasos": [
+    {
+     "paso": "Conseguir un chip de celular aparte para el negocio",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "1 día",
+     "costo": "~$3.000"
+    },
+    {
+     "paso": "Elegir el nombre de la tienda (el equipo te propone opciones)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
+    },
+    {
+     "paso": "Perfil personal: confirmar identidad y activar verificación en dos pasos",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    },
+    {
+     "paso": "Crear la Página de Facebook y publicar 3–5 cosas",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "30 min"
+    },
+    {
+     "paso": "Crear el Instagram profesional y vincularlo",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
+    },
+    {
+     "paso": "Instalar WhatsApp Business en el chip nuevo y completar el perfil",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min"
+    },
+    {
+     "paso": "Crear el Portfolio comercial y agregar un segundo administrador",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min"
+    },
+    {
+     "paso": "Crear la cuenta publicitaria en CLP y hora de Santiago, con tarjeta (sin anuncios aún)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "titulo": "4 · Números reales",
+   "guia": "4_numeros",
+   "para_que": "Cambiar los supuestos de la calculadora (envío, comisión, rechazos) por datos de verdad. Si están mal, todas las fichas están mal.",
+   "pasos": [
+    {
+     "paso": "Investigar en internet lo que se sabe de envíos, comisiones, rechazos y costo de anuncios",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: está en la guía 4. Casi todo viene de un blog que gana comisión con Dropi; sirve para orientarse, no como dato."
+    },
+    {
+     "paso": "Entrar a Dropi en Chrome y dejarlo abierto (hoy está con la sesión cerrada)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "2 min"
+    },
+    {
+     "paso": "Leer en Dropi la calculadora de fletes, comisiones y costo de retiro (solo mirar)",
+     "quien": "equipo",
+     "estado": "pendiente"
+    },
+    {
+     "paso": "Preguntar al soporte de Dropi cuánto cobran por un pedido rechazado (mensaje listo en la guía)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min"
+    },
+    {
+     "paso": "Poner los datos reales en la calculadora y rehacer las fichas guardadas",
+     "quien": "equipo",
+     "estado": "pendiente"
+    }
+   ]
+  }
+ ]
+}

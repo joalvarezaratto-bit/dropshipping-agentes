@@ -4,6 +4,10 @@
 
 El dueño no sabe de dropshipping ni tiene contactos de proveedores: todo se le explica en español simple, con pasos cortos.
 
+## Etapa actual: BASES (desde 2026-12-14)
+El dueño decidió **no partir con ningún producto todavía**. Primero se arman las bases: (1) aprender cómo funciona, (2) dejar el negocio en regla, (3) armar las cuentas para vender, (4) conseguir números reales. Todo está en `manuales/bases/` y el avance en `datos/bases.json` (se muestra arriba en `fichas.html`).
+- El equipo **sigue buscando** productos y armando fichas (la búsqueda nunca para), pero **no se le pide al dueño** que contacte proveedores, pida muestras ni ponga plata hasta que él diga que terminaron las bases. Las fichas LISTO quedan guardadas "para después".
+
 ## Cómo trabaja el equipo (5 puestos)
 | Puesto | Dónde | Cuándo | Qué deja |
 |---|---|---|---|
