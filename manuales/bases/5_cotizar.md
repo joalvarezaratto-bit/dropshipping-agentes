@@ -50,6 +50,8 @@ Desde el 14-dic la calculadora muestra tres escenarios (los rangos salen de la g
 | $49.990 (costo $9.000) | +$21.652 | +$14.946 (29,9%) | +$1.295 |
 | $59.990 (costo $12.000) | +$27.234 | +$20.428 (34,1%) | +$6.198 |
 
+**Ojo con el pesimista:** usa 30% de rechazo, pero operadores reales reportan hasta 36–50% de pedidos no entregados cuando no revisan bien cada pedido (guía 7). La lista de chequeo de la guía 6 es lo que nos mantiene en el escenario medio.
+
 **Conclusión:** los productos de **$45.000 a $60.000** son los únicos que no pierden plata aunque todo salga mal. Uno de $29.990 solo sirve si todo sale bien.
 
 ## 5. El mensaje (plantilla)

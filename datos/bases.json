@@ -11,7 +11,7 @@
    "para_que": "Cuatro decisiones que solo tú puedes tomar. Sin ellas, cualquier producto que cotice el equipo puede no servir.",
    "pasos": [
     {
-     "paso": "Cuánta plata en total pones para probar (ej. $200.000 = 3 pruebas de ~$65.000) y cuánto es lo máximo que aceptas perder",
+     "paso": "Cuánta plata en total pones para probar: alcance para unas 3 pruebas (~$65.000 c/u) más un colchón porque Dropi paga días después de la venta (ej. $250.000 en total), y cuánto es lo máximo que aceptas perder",
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "5 min"
@@ -292,6 +292,32 @@
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "30 min"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "titulo": "7 · Lo que enseñan los expertos",
+   "guia": "7_expertos",
+   "para_que": "Lo que repiten operadores de contra entrega en Chile y Latinoamérica y expertos de anuncios Meta 2025–2026, y qué cambiamos por eso.",
+   "pasos": [
+    {
+     "paso": "Investigar expertos de contra entrega en Latinoamérica y de Meta 2025–2026",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: 8 operadores nuevos (Julian SC e Iván Caicedo los más útiles) y 7 expertos de Meta."
+    },
+    {
+     "paso": "Aplicar lo aprendido: lista de chequeo de cada pedido, plan de prueba, regla de corte, MercadoLibre en el Juez",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: guías 5 y 6, Juez regla 4, bloque 0."
+    },
+    {
+     "paso": "Leer la guía 7 (15 min) y decirme si algo no te convence",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
     }
    ]
   }

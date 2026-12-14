@@ -24,7 +24,7 @@ a{color:var(--accent)}hr{display:none}li{margin:4px 0}
 <article id="doc">Cargando…</article>
 </main>
 <script>
-const GUIAS=[["1_curso","1 · Aprender"],["2_en_regla","2 · En regla"],["3_cuentas","3 · Cuentas"],["4_numeros","4 · Números reales"],["5_cotizar","5 · Cotizar"],["6_dia_a_dia","6 · Día a día"]];
+const GUIAS=[["1_curso","1 · Aprender"],["2_en_regla","2 · En regla"],["3_cuentas","3 · Cuentas"],["4_numeros","4 · Números reales"],["5_cotizar","5 · Cotizar"],["6_dia_a_dia","6 · Día a día"],["7_expertos","7 · Expertos"]];
 const f=(new URLSearchParams(location.search).get("f"))||"1_curso";
 document.getElementById("nav").innerHTML=GUIAS.map(([k,t])=>`<a href="?f=${k}" class="${k==f?"on":""}">${t}</a>`).join("");
 const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));

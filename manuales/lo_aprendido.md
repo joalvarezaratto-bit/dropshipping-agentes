@@ -57,3 +57,9 @@ Cada lección lleva si es dato u opinión, la fuente y la fecha. El Juez y el Ca
 - Resolución del Diario Oficial del 26-nov-2026 lista protocolos SEC 2026: PE 6/10:2026 (motosierras) y PE 8/12:2026 (estación de energía portátil, importadores 2027). Revisar SEC antes de importar mini motosierra a batería; plazos exactos sin verificar (dato, https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/26/44609/01/2904832.pdf, 2026-11-26; no se pudo abrir)
 - El sello SEC lleva un número verificable en el sitio de la SEC; sirve para comprobar proveedores chilenos de eléctricos (dato, https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles, 2026-12-14)
 - Límite: no se pudo abrir aduana.cl ni diariooficial; rotulado queda pendiente para otro día (dato, 2026-12-14)
+
+## Lo que enseñan los expertos de contra entrega y Meta (2026-12-14, detalle en manuales/bases/7_expertos.md)
+- Un pedido no es una venta: operadores reportan 50–64% de entrega sin buen proceso y 75–95% con revisión de cada pedido (dato, Frank Hodson / Pablo Vega / Julian SC / Iván Caicedo / Joao Hinojosa, YouTube, 2026).
+- En Chile Dropi no despacha a parcelas ni tomas; revisar cada dirección en Maps (dato, Julian SC, https://www.youtube.com/watch?v=Ekv_gY1mIlo, 2026).
+- Sobre ~US$25 la compra deja de ser por impulso y el cliente compara en MercadoLibre (opinión, Iván Caicedo, https://www.youtube.com/watch?v=XLtF3fUrdX8).
+- Meta 2025–2026: 1 campaña, 1 conjunto, público amplio y creativos realmente distintos; "el creativo es la nueva segmentación" (opinión, Loomer/Boddington/Foxwell, 2025–2026).
