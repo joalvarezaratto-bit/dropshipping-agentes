@@ -1415,7 +1415,7 @@
     "veredicto": "en_riesgo",
     "avisos": "Cuidar textos: sin 'hipoalergénico', sin marcas, vender para adultos"
    },
-   "estado": "busca_proveedor",
+   "estado": "falta",
    "motivo": "",
    "creado": "2026-12-13",
    "historial": [
@@ -1426,6 +1426,10 @@
     {
      "fecha": "2026-12-13",
      "nota": "Ficha FALTA (juez+abogado)"
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Ficha FALTA (juez 48 + abogado sobrevive): cuenta incompleta, armado propio con stock; faltan cotizaciones reales"
     }
    ]
   },

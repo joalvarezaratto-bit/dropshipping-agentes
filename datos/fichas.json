@@ -548,77 +548,103 @@
   {
    "id": "G-022",
    "nombre": "Collar de acero con tarjeta de dedicatoria y cajita de regalo",
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "veredicto": "FALTA",
-   "por_que": "El set se vende (anuncios +30 días en España y desde oct-2026 en Chile), pero la cuenta pasa solo raspando (20,1%, sobran $26 por venta) suponiendo envío gratis, y el proveedor más barato vende cobre, no acero. Falta cotización real.",
-   "puntaje": 50,
+   "por_que": "El set se vende (anuncios en España desde junio y en Chile desde octubre), pero la cuenta que muestra $7.452 de ganancia está mal armada: supone Dropi sin stock y en realidad hay que comprar collares en Kaspi (mínimo $40.000) y cajitas en AliExpress, y falta sumar tarjeta, envío de cajas y courier con cobro al recibir. Con tiendas grandes mostrando collares con caja a precio parecido (sin verificar), no se puede poner plata aún.",
+   "puntaje": 48,
    "precio_venta_clp": 29990,
    "ganador": "Anuncios activos del mismo formato: España (Luxury Love desde 2026-06-16, La Joyería de Marta desde 2026-07-01, Bervi desde 2026-08-05) y Chile (La Joyería de Marta desde 2026-10-06, Sofia Ferrer Chile desde 2026-10-29). Sin links directos a la Biblioteca de anuncios.",
-   "opcion_recomendada": "importar",
+   "opcion_recomendada": "chile",
    "opciones": {
-    "chile": null,
+    "chile": {
+     "proveedor": "Kaspi.cl (collar de acero $990, mín $40.000) + cajita AliExpress tienda 1103063406 ($1.212 + envío $5.758) + tarjeta por cotizar",
+     "url": "https://kaspi.cl/etiqueta-producto/collares-por-mayor/",
+     "costo_unitario": 2202,
+     "ganancia_por_venta": 7452,
+     "margen_pct": 24.8,
+     "plata_total": 67202,
+     "perdida_maxima": 115000,
+     "contacto": "WhatsApp +56963163485 / ventas@kaspi.cl. OJO: cuenta incompleta (sin tarjeta, sin envío de cajas, flete y recaudo supuestos); pérdida máxima real estimada ~$110.000-115.000 por el stock mínimo."
+    },
     "importar": {
-     "proveedor": "Yiwu Qianlong (Alibaba, set completo con caja y tarjeta, mín 30) — o DG Jewelry (cobre, no confirma caja)",
-     "url": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
-     "costo_unitario": 3900,
-     "ganancia_por_venta": 6024,
-     "margen_pct": 20.1,
-     "plata_total": 141905,
-     "perdida_maxima": 141905,
+     "proveedor": "Made-in-China Yiwu Jinye (aleación, no acero) / Alibaba DG Jewelry (cobre)",
+     "url": "https://chenglan2014.en.made-in-china.com/product/VFGtHQTYuWkE/China-Friendship-Anchor-Compass-Necklace-Good-Luck-Elephant-Pendant-Chain-Necklace-with-Message-Card-Gift-Card.html",
+     "costo_unitario": 5110,
+     "ganancia_por_venta": 5008,
+     "margen_pct": 16.7,
+     "plata_total": 167307,
+     "perdida_maxima": 167307,
      "unidades": 20,
-     "dias": "no leído",
-     "contacto": "botón Contact Supplier en Alibaba (cuenta DG Jewelry, 3.277 c/u). Con Qianlong al precio alto ($4.607) no pasa (15,7%)."
+     "dias": "no publicado",
+     "contacto": "solo por la plataforma; no pasa el 20%"
     }
    },
    "respaldo": {
-    "proveedor": "Uionen International (Alibaba, mín 1, $5.458-6.129; solo para muestra)",
+    "proveedor": "Uionen International (Alibaba, mín 1, solo muestra)",
     "url": "https://spanish.alibaba.com/product-detail/Wholesale-Custom-Message-Card-Heart-Pendant_1601691509928.html",
     "contacto": "botón Contact Supplier en Alibaba"
    },
    "contactos": [
     {
-     "proveedor": "Yiwu Qianlong",
+     "proveedor": "Kaspi.cl",
+     "correo": "ventas@kaspi.cl",
+     "whatsapp": "+56963163485 / +56942034671",
+     "telefono": "+56963163485",
+     "web": "https://kaspi.cl/contacto/",
+     "como": "WhatsApp o correo; local Eusebio Lillo 429, Recoleta"
+    },
+    {
+     "proveedor": "Yiwu Jinye (Made-in-China)",
+     "correo": null,
+     "whatsapp": null,
+     "telefono": null,
+     "web": "https://chenglan2014.en.made-in-china.com/contact-info.html",
+     "como": "Contactar con el proveedor (plataforma)"
+    },
+    {
+     "proveedor": "Yiwu Qianlong (Alibaba)",
      "correo": null,
      "whatsapp": null,
      "telefono": null,
      "web": "https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html",
-     "como": "botón Contact Supplier / Chatear ahora en Alibaba"
-    },
-    {
-     "proveedor": "JoyasPorMayor.cl (solo tarjetas, mín $500.000)",
-     "correo": "ventas@joyaspormayor.cl",
-     "whatsapp": "+56977494185",
-     "telefono": "+56977494185",
-     "web": "https://joyaspormayor.cl",
-     "como": "WhatsApp o correo"
+     "como": "Contact Supplier en Alibaba"
     }
    ],
    "mensajes": [
     {
+     "para": "Kaspi.cl (WhatsApp +56963163485)",
+     "idioma": "es",
+     "texto": "Hola, ¿cómo están? Tengo una tienda online y quiero armar sets de regalo (collar de acero + tarjeta con frase + cajita). Vi sus collares de acero a $990. ¿Tienen colgantes de corazón, estrella o nudo? ¿Qué precio me hacen por 10, 30 y 50 unidades? ¿Es acero inoxidable 304 o 316L? ¿Tienen stock, emiten factura y cuánto cuesta el despacho dentro de Santiago? ¿Venden también cajitas para collar o tarjetas? Gracias."
+    },
+    {
      "para": "Yiwu Qianlong (Alibaba)",
      "idioma": "en",
-     "texto": "Hello! I am interested in your necklace with message card and gift box: https://spanish.alibaba.com/product-detail/Innovative-Limited-Edition-ziroconia-design-waterproof_1601784375821.html\nI want to order 20-50 sets shipped to Santiago, Chile.\n1) Price per set (necklace + printed card + gift box) for 1, 3, 20, 30 and 50 sets?\n2) Can you print the card in SPANISH with my text (e.g. 'Para mi hija', with accents and ñ)? Minimum for custom cards?\n3) Material: stainless steel 316L? Does it fade?\n4) Shipping cost and delivery time to Chile by courier for 30 sets?\n5) Can I get 1 sample first? Price?\nThank you!"
+     "texto": "Hello! I am interested in your necklace with message card and gift box. I want to order 20-50 sets shipped to Santiago, Chile. 1) Price per set (necklace + printed card + gift box) for 20, 30 and 50 sets? 2) Can you print the card in SPANISH ('Para mi hija')? 3) Is it stainless steel 316L? 4) Shipping cost and time to Chile by courier? 5) Sample price? Thank you!"
     }
    ],
    "falta": [
-    "Cotización escrita de Yiwu Qianlong por 30 sets con envío a Chile y muestra; el costo puesto debe quedar ≤ ~$3.900",
-    "Confirmar material (DG dice cobre) y que traiga caja",
-    "Precio de venta en Chile con link y fecha (La Joyería de Marta, Sofia Ferrer) y links de la Biblioteca de anuncios (Mac)",
-    "Revisar Falabella/Paris/Ripley/Líder por collares con tarjeta más baratos (Mac)",
-    "Tarjeta en español: mínimo de impresión"
+    "Cuenta rehecha en modo stock propio (collar + cajita + envío de cajas + tarjeta + courier con cobro al recibir)",
+    "Kaspi confirma por escrito precio por 10/30/50, material (acero 304/316L), colgantes y factura",
+    "Precio de la tarjeta impresa en español en Chile",
+    "Tarifa de un courier con pago contra entrega (flete y comisión reales)",
+    "Verificar con link y fecha Falabella, Líder y Ripley (collares con caja $18.990-29.990, algunos plata 925); si hay uno igual a $29.990 o menos, bajar precio y rehacer cuenta; si no pasa 20%, DESCARTAR",
+    "Links de la Biblioteca de anuncios de Meta (Luxury Love, La Joyería de Marta, Sofia Ferrer Chile) (Mac)",
+    "Muestra armada con fotos propias y prueba de color a 7 días"
    ],
    "riesgos": [
-    "Margen de $26 de holgura: cualquier flete o rechazo lo hace perder",
-    "Cobre que se oscurece vendido como acero = reclamos",
-    "Competencia barata (Líder $9.900-23.990, ML relicarios $9.980; sin verificar)",
-    "Proveedor de 1 año con 13 reseñas",
-    "Temporada: anuncios chilenos empezaron antes de Navidad"
+    "Tiendas grandes con collares con caja a precio parecido y plata 925 (visto solo en resúmenes de búsqueda, sin verificar)",
+    "Producto común: el collar sale $990 al por mayor, cualquiera lo copia",
+    "Hay que comprar stock antes de vender (mín $40.000 en Kaspi): pérdida máxima real ~$110.000-115.000",
+    "Cajitas llegan el 5-10 de enero: no alcanza Navidad; apuntar a San Valentín sin depender de él",
+    "Si el rechazo contra entrega llega a 30-40% o el anuncio pasa de $6.000, baja del 20%",
+    "Legal en riesgo: no escribir 'hipoalergénico' ni 'no se oxida', sin marcas, vender a adultos; material aleación/cobre vendido como acero = reclamos"
    ],
-   "abogado": "No sobrevive por ahora: sin holgura de margen, sin envío ni tarjeta en español en la cuenta, y el proveedor barato es de cobre.",
+   "abogado": "Sobrevive por un pelo: la cuenta pasa, pero si Falabella vende plata 925 con caja al mismo precio, el cliente solo nos compra por la tarjeta; hay que probarlo con máximo $60.000 de anuncios, no con fe.",
    "pasos_dueno": [
     "No pongas plata todavía.",
-    "En Alibaba abre el link de Yiwu Qianlong, toca 'Contact Supplier' y envía el mensaje 1 (en inglés).",
-    "Cuando responda con precio de 30 sets y envío, guárdalo en entradas_dueno.json o avísalo para rehacer la cuenta."
+    "Escribe por WhatsApp a Kaspi (+56963163485) con el mensaje 1 y anota precios, material y despacho en entradas_dueno.json.",
+    "Pregunta a un courier con pago contra entrega su tarifa por envío y su comisión; anótala igual.",
+    "Cuando el equipo rehaga la cuenta con esos precios reales y salga LISTO, decide si pones como máximo ~$115.000 en la primera prueba."
    ]
   },
   {

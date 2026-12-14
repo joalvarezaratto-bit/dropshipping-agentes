@@ -5588,6 +5588,23 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Sin candidatos nuevos del Cazador (C-001 a C-030 ya revisados) y sin lecturas de proveedores más nuevas que las fichas. Sin cambios en fichas."
+  },
+  {
+   "inicio": "2026-12-14T16:28:38Z",
+   "fin": "2026-12-14T16:45:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-022",
+     "veredicto": "FALTA"
+    }
+   ],
+   "fallas": [
+    "Abogado no pudo abrir falabella/lider/kaspi/mercadolibre desde la nube"
+   ],
+   "resumen": "Sin candidatos nuevos. G-022 re-evaluado con la lectura del 14-dic: sigue FALTA porque la cuenta es de armado propio con stock y faltan tarjeta, courier y verificación en tiendas grandes."
   }
  ]
 }
