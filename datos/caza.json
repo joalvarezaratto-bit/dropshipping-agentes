@@ -524,6 +524,35 @@
    "leidos": 248,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Meta falló en Chile y España, y lo nuevo que venden las tiendas chilenas (calefactor de pared 2 en 1, masajeador tipo manos) cuesta en AliExpress más que el precio en Chile. Queda pendiente revisar la sierra circular de 2 baterías (pulperiaurbana.cl $79.990) contra AliExpress y Meta."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "04:42",
+   "fuentes": [
+    "meta PE '\"pago contra entrega\" auto', ES 'contra reembolso', CL 'pagas al recibir': la Biblioteca de anuncios respondió 'Lo siento, algo salió mal' (03:55–04:00); EC '\"pago contra entrega\" hogar' dio 0 resultados (falla probable)",
+    "fuente B: aliexpress más vendidos 'organizador' (todo $1.330–8.500 CLP: nada a $35.000)",
+    "amazon movers & shakers: bloqueado por la extensión ('sitio no permitido')",
+    "mercadolibre.cl/mas-vendidos (escuela): casi todo marcas (Xiaomi, MasterG, Starlink); lectura cortada por fallas del clasificador",
+    "meta CL 'pagas al recibir herramienta' (~170; leídos 54: llave de impacto TASBEL Alternativas Tools desde 14-jun ya vista, Pulpería Urbana desde 12-sep con adaptador de corte, clips de auto, cargador de baterías y roscador ya vistos)",
+    "shopify .json pulperiaurbana.cl (347 productos): kit de clips no encontrado",
+    "meta CL 'desbrozadora' (~160; leídos 54): desbrozadora/cortacésped inalámbrica 2 baterías en ~10 tiendas: tiendavalkyria.com $39.990/57.495 (creado 2025-12-07, anuncio desde 13-ene-2026), correcaminodelivery.com $49.990 (2026-09-25, anuncio 30-sep), tiendafaroexpress.com PowerGarden $44.990 (2026-09-28, anuncio 7-oct), mercadofuturo.cl $39.990 (2026-10-30), trendochile.cl $37.990 (2026-11-20), CompraGo 29-sep, Compra Ideal, BiggieShop, Tienda Nova",
+    "aliexpress 'desbrozadora inalámbrica 2 baterías': $45.400–150.200 CLP (Makita/Dewalt compatibles, 860–2K vendidos) → más caro que el precio Chile; además voluminosa y de temporada (primavera-verano): descartada",
+    "meta CL 'pagas al recibir baño' (~530: limpiadora a vapor Innovarte $34.990 desde 26-oct, destapa cañerías, renovador de juntas, ducha turbo ya vista)",
+    "meta CL 'limpiadora a vapor' (~1.800; leídos 35): SteamForce 2500W en tiendavalkyria.com $42.990/53.990 (creado 2026-03-11, anuncios desde 14-may), dtodohogar.cl $42.990/69.990 (2026-02-19, 'Recomendaciones para...' desde 12-jul), jfsmarket.cl $39.990 (2026-11-12), DTH Chile desde 29-jul, Alma home 12-ago",
+    "aliexpress 'limpiador vapor 2500W': más vendidos $62.900–66.300 (609–1K+ vendidos, 4,4); el más barato $16.700 (257 vendidos, 4,6) → 2,6x: no llega a 4x, descartada",
+    "meta CL 'pagas al recibir auto' (~960: lona impermeable 3x6 Trendo $29.990, quita rayones Mi Casa Favorita desde 2-ago, SteamForce DTH Chile)",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome: 1 llamada colgada 15 min, 3 desconexiones, 2 sin veredicto del clasificador (16 y 9 min)"
+   ],
+   "paises": [
+    "PE",
+    "ES",
+    "EC",
+    "CL"
+   ],
+   "leidos": 250,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Meta falló en Perú, España y Ecuador y solo respondió Chile. Hay dos productos con señal fuerte en Chile (desbrozadora inalámbrica en ~10 tiendas desde enero, limpiadora a vapor 2500W en 5 tiendas desde mayo), pero en AliExpress cuestan casi lo mismo o más que el precio chileno (vapor 2,6x), así que no llegan a 4x; sirven si el Buscador encuentra proveedor local o mayorista más barato."
   }
  ],
  "candidatos": [
