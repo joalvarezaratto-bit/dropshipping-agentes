@@ -151,7 +151,7 @@
      "costo": "~$3.000"
     },
     {
-     "paso": "Elegir el nombre de la tienda (el equipo te propone opciones)",
+     "paso": "Elegir el nombre de la tienda (6 opciones en la guía 9; la preferida: Casa Resuelve) y revisar que esté libre en Instagram y Facebook",
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "15 min"
@@ -163,7 +163,7 @@
      "tiempo": "10 min"
     },
     {
-     "paso": "Crear la Página de Facebook y publicar 3–5 cosas",
+     "paso": "Crear la Página de Facebook y publicar las 5 publicaciones listas de la guía 9",
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "30 min"
@@ -276,7 +276,7 @@
      "tiempo": "10 min"
     },
     {
-     "paso": "Configurar en WhatsApp Business: bienvenida, ausencia y respuestas rápidas (el equipo te deja los textos)",
+     "paso": "Configurar en WhatsApp Business la bienvenida, la ausencia y las 9 respuestas rápidas (textos listos en la guía 9)",
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "20 min"
@@ -341,6 +341,32 @@
     },
     {
      "paso": "Leer la guía 8 (10 min)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "9 · Kit de partida",
+   "guia": "9_kit_partida",
+   "para_que": "Todos los textos listos para copiar: nombre de la tienda, perfil, primeras publicaciones, WhatsApp Business y la política de cambios y garantía. Más la planilla y la herramienta que dice si seguir o apagar una prueba.",
+   "pasos": [
+    {
+     "paso": "Textos de perfil, 5 publicaciones, WhatsApp (bienvenida, ausencia, 9 respuestas rápidas) y política de cambios",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: guía 9."
+    },
+    {
+     "paso": "Planilla diaria y herramienta que aplica la regla de corte (seguir / apagar)",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: ensayos/planilla_prueba.csv y herramientas/prueba.py. Tú me dictas los números del día y el equipo te dice qué hacer."
+    },
+    {
+     "paso": "Elegir el nombre de la tienda",
      "quien": "dueño",
      "estado": "pendiente",
      "tiempo": "10 min"

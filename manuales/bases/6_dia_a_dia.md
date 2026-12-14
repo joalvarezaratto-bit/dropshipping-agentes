@@ -49,8 +49,8 @@ Un cliente que escribe y espera horas se enfría. Opciones, de más fácil a má
 - Recordar: una prueba de ~$60.000 es una **señal**, no una prueba definitiva; solo 5–10% de los productos probados funciona (estimado de la industria).
 
 ## 5. Qué tiene que estar listo antes del primer anuncio
-- [ ] WhatsApp Business con mensaje de bienvenida, de ausencia y respuestas rápidas (el equipo te las escribe para cada producto).
+- [ ] WhatsApp Business con mensaje de bienvenida, de ausencia y respuestas rápidas (textos listos en la guía 9).
 - [ ] Saber tu horario real para responder.
-- [ ] Planilla diaria (una fila por día; me la puedes dictar).
+- [ ] Planilla diaria `ensayos/planilla_prueba.csv` (una fila por día; me la puedes dictar: "hoy gasté 8.500, 9 conversaciones, 1 confirmado"). El equipo corre `herramientas/prueba.py` y te dice **SEGUIR / APAGAR / FUNCIONA** con la regla de corte.
 - [ ] Saber cómo crear un pedido en Dropi (curso Dropi Academy, guía 1).
 - [ ] La plata de la prueba separada en la cuenta del negocio.
