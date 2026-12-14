@@ -553,6 +553,30 @@
    "leidos": 250,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Meta falló en Perú, España y Ecuador y solo respondió Chile. Hay dos productos con señal fuerte en Chile (desbrozadora inalámbrica en ~10 tiendas desde enero, limpiadora a vapor 2500W en 5 tiendas desde mayo), pero en AliExpress cuestan casi lo mismo o más que el precio chileno (vapor 2,6x), así que no llegan a 4x; sirven si el Buscador encuentra proveedor local o mayorista más barato."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "07:50",
+   "fuentes": [
+    "meta CL '\"pagas al recibir\"' (~12.000 res.; leídos 75, 56 con 30+ días: muebles, cosmética, joyas; libro sensorial de fieltro Ibabyashley.cl desde 24-oct ya visto (precio bajo); dispositivo EMS para dormir CentralDrop Chile desde 27-may → promesa de salud, descartado)",
+    "meta CL '\"39.990\" \"envío gratis\"' (~270; leídos 73: mini motosierra Alternativas Tools y guardabarros AntiBarro Pro ya vistos; mochila de viaje artículo personal Xclusive Chile desde 10-sept; llamador de ángeles Maria Jose Tendencias 29-oct)",
+    "meta CL 'mochila de viaje artículo personal' (16: Xclusive Chile desde 10-sept con influencers, MENNT desde 20-ago) → shopify .json: xclusive.cl Grand Travel Backpack $79.990/99.990 (creado 2023-05-05), mennt.cl Carry On Top 28L $65.990/119.990 (2026-05-03, marca propia MENNT®)",
+    "aliexpress 'mochila viaje 40x20x25' más vendidos: $23.400–40.200 CLP (265–650 vendidos) → ~2x del precio Chile: no llega a 4x, descartada",
+    "meta CO '\"pago contra entrega\" envío gratis' (76; 71 con 30+ días: gafas de lectura, inflador portátil, pistola de impacto 2 en 1, caja fuerte, cosmetiquero LED Trupea, lámpara solar con sensor: todo visto)",
+    "meta CL '\"pagas al recibir\" mascota' (~270; leídos 71: polvo dental para mascotas 2x1 en 4 páginas desde 27-ago → ingerible, prohibido; pastillas limpia lavadora Topicks; AuroClara $32.990)",
+    "shopify .json mygstore58.com: cortapelo mascota PETSTYLE $26.900 (precio bajo), cepillo eléctrico parrilla y hidrolavadora 2 baterías ya vistos, robot aspiradora $32.990",
+    "fuente B: aliexpress más vendidos 'mascota accesorio' (todo $1.100–19.700: nada a $35.000)",
+    "meta CL '\"44.990\"' (~710: marcas, ropa, inmobiliarias: nada)",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome: 1 llamada colgada 15 min en AliExpress; 1 sin veredicto del clasificador (15 min); fetch .json desde Facebook bloqueado (se abrió la tienda directo)"
+   ],
+   "paises": [
+    "CL",
+    "CO"
+   ],
+   "leidos": 391,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Meta respondió en Chile y Colombia, pero lo de 30+ días era ya visto, cosmética o prohibido. La mochila de viaje tipo artículo personal se vende cara en Chile ($65.990–79.990, 2 tiendas desde ago/sept) pero AliExpress la tiene a $23.000–40.000 (~2x): descartada."
   }
  ],
  "candidatos": [
