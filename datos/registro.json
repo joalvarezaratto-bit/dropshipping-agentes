@@ -5556,6 +5556,18 @@
     "Lider/Paris/Ripley bloqueados en la nube"
    ],
    "resumen": "C-030 descartado por múltiplo bajo. Fichas G-026 (pizarra) y G-027 (GPS) en DESCARTAR: la cuenta no pasa."
+  },
+  {
+   "inicio": "2026-12-14T04:28:33Z",
+   "fin": "2026-12-14T04:40:00Z",
+   "escuela": "Importar a Chile: IVA, aduana, SEC",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Escuela no pudo abrir aduana.cl ni diariooficial"
+   ],
+   "resumen": "Clase de Escuela sobre importación. Sin candidatos nuevos ni proveedores nuevos."
   }
  ]
 }

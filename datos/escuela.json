@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-13",
+ "ultima_fecha": "2026-12-14",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -67,6 +67,23 @@
    ],
    "cambia_regla": [],
    "resumen": "Cómo evaluar proveedores de Asia (insignias no bastan, señales de descarte, primer mensaje, sourcing de CJ). Todo desde resúmenes de búsqueda; ningún contacto chileno confirmado."
+  },
+  {
+   "fecha": "2026-12-14",
+   "tema": "Importar a Chile: IVA, aduana, SEC",
+   "lecciones": [
+    "El límite de US$41 ya no rige: desde 25-oct-2025 se eliminó la franquicia de IVA y el límite sin aranceles subió a US$500; no hallé norma 2026 que lo cambie (dato, https://www.aduana.cl/compras-online-internacionales-iva-se-pagara-en-las-plataformas-y/aduana/2025-10-06/100335.html, 2026-12-14)",
+    "El IVA de compras hasta US$500 lo cobra la plataforma vendedora si está inscrita en el SII; si no, Aduana demora la liberación y exige pagar el IVA de importación. Conviene preguntar al proveedor si está inscrito en el SII (dato, https://www.sii.cl/noticias/2025/220925noti01pcr.htm, 2026-12-14; resumen de búsqueda)",
+    "Aduana revisó 3.733.446 envíos el primer mes del IVA digital y fiscaliza el 100% de los envíos: no hay vía para pasar mercadería sin declarar (dato, https://www.aduana.cl/balance-iva-digital-aduanas-tramito-3-733-446-envios-el-primer-mes-de/aduana/2025-12-09/074834.html, 2025-12-09; solo resumen)",
+    "Aduana emitió un oficio circular sobre envíos courier/postales de ventas remotas de bajo valor; no se pudo leer, fecha exacta sin confirmar: leerlo antes de importar por courier (dato, https://www.aduana.cl/aduana/site/docs/20260108/20260108104353/oficio_circular__flujo__98_2026_00097_1.pdf, 2026-12-14)",
+    "Certificación SEC de eléctricos por protocolos (serie PE); con certificación extranjera existe trámite de reconocimiento para importadores; consultas a contacto@sec.cl (dato, https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles, 2026-12-14)",
+    "Resolución del Diario Oficial del 26-nov-2026 lista protocolos SEC 2026: PE 6/10:2026 (motosierras) y PE 8/12:2026 (estación de energía portátil, importadores 2027). Revisar SEC antes de importar mini motosierra a batería; plazos exactos sin verificar (dato, https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/26/44609/01/2904832.pdf, 2026-11-26; no se pudo abrir)",
+    "El sello SEC lleva un número verificable en el sitio de la SEC; sirve para comprobar proveedores chilenos de eléctricos (dato, https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles, 2026-12-14)",
+    "Límite: no se pudo abrir aduana.cl ni diariooficial; rotulado queda pendiente para otro día (dato, 2026-12-14)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": [],
+   "resumen": "Límite vigente US$500 (no US$41), IVA 19% cobrado por la plataforma si está inscrita en el SII; hay protocolos SEC nuevos 2026 por verificar."
   }
  ],
  "fuentes_de_ganadores": [
