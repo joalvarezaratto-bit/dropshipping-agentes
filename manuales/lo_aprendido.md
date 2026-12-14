@@ -63,3 +63,4 @@ Cada lección lleva si es dato u opinión, la fuente y la fecha. El Juez y el Ca
 - En Chile Dropi no despacha a parcelas ni tomas; revisar cada dirección en Maps (dato, Julian SC, https://www.youtube.com/watch?v=Ekv_gY1mIlo, 2026).
 - Sobre ~US$25 la compra deja de ser por impulso y el cliente compara en MercadoLibre (opinión, Iván Caicedo, https://www.youtube.com/watch?v=XLtF3fUrdX8).
 - Meta 2025–2026: 1 campaña, 1 conjunto, público amplio y creativos realmente distintos; "el creativo es la nueva segmentación" (opinión, Loomer/Boddington/Foxwell, 2025–2026).
+- Precios COD en Chile (Biblioteca de Meta, "pagas al recibir", 14-dic-2026): 2 de cada 3 anuncios con precio entre $15.000 y $35.000; con 30+ días: "$39.990" 18/43, "$29.990" 5/25, "$49.990" 1/13 (dato propio, muestra chica). Detalle en manuales/bases/8_precio.md.

@@ -320,6 +320,32 @@
      "tiempo": "15 min"
     }
    ]
+  },
+  {
+   "n": 8,
+   "titulo": "8 · ¿Conviene vender a $45.000–60.000?",
+   "guia": "8_precio",
+   "para_que": "Revisamos si la regla nueva es mejor: por venta sí (en todas las cuentas), pero hay pocos ganadores probados a ese precio en Chile. Salida: que el PEDIDO valga $45.000+, con packs de productos baratos muy vendidos.",
+   "pasos": [
+    {
+     "paso": "Contar precios reales en la Biblioteca de anuncios de Chile y hacer las cuentas con 4 supuestos",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: 2 de cada 3 anuncios están entre $15.000 y $35.000; $39.990 es el precio caro con más anuncios que duran."
+    },
+    {
+     "paso": "El Cazador busca también ganadores baratos para vender en pack de 2 o 3",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic."
+    },
+    {
+     "paso": "Leer la guía 8 (10 min)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    }
+   ]
   }
  ],
  "antes_de_cotizar": [
