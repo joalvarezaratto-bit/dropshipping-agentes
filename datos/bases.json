@@ -1,14 +1,14 @@
 {
  "etapa": "bases",
  "actualizado": "2026-12-14",
- "mensaje": "Todavía no cotizamos productos. Primero armamos las bases: tus decisiones de partida, aprender cómo funciona, dejar el negocio en regla, las cuentas, los números reales, cómo vamos a cotizar y el día a día. Cuando termines un paso, me cuentas y lo marco.",
+ "mensaje": "Empieza por la guía 0 (la ruta semana a semana): unas 3–4 horas por semana y sin gastar en anuncios hasta la semana 6.",
  "bloques": [
   {
    "n": 0,
    "titulo": "0 · Tus decisiones de partida",
-   "guia": "6_dia_a_dia",
+   "guia": "0_ruta",
    "abierto": true,
-   "para_que": "Cuatro decisiones que solo tú puedes tomar. Sin ellas, cualquier producto que cotice el equipo puede no servir.",
+   "para_que": "Cuatro decisiones que solo tú puedes tomar. Sin ellas, cualquier producto que cotice el equipo puede no servir. La ruta semana a semana está en la guía 0.",
    "pasos": [
     {
      "paso": "Cuánta plata en total pones para probar: alcance para unas 3 pruebas (~$65.000 c/u) más un colchón porque Dropi paga días después de la venta (ej. $250.000 en total), y cuánto es lo máximo que aceptas perder",
@@ -410,6 +410,26 @@
      "quien": "equipo",
      "estado": "bloqueado",
      "nota": "Espera el bloque 4."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "titulo": "11 · Qué hacer si algo sale mal",
+   "guia": "11_problemas",
+   "para_que": "14 problemas comunes del primer mes (anuncio rechazado, cuenta restringida, cliente que no contesta, producto dañado, SERNAC, sin stock, tope de pérdida…) con qué hacer y qué no hacer.",
+   "pasos": [
+    {
+     "paso": "Lista de problemas y respuestas",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic."
+    },
+    {
+     "paso": "Leer la guía 11 (10 min)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
     }
    ]
   }
