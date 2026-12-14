@@ -6,7 +6,7 @@
 ## 1. Primero el producto, después el proveedor
 No se cotiza nada que no haya pasado antes:
 - **ganador probado** (anuncios del mismo producto 30+ días, o +1.000 vendidos con nota ≥ 4,5);
-- **precio de venta $45.000–$60.000** (ver sección 4: bajo eso, si las cosas salen mal, se pierde plata);
+- **precio de venta $45.000–$60.000** (regla aprobada por el dueño el 2026-12-14; ver sección 4);
 - **no está más barato** en Falabella, Paris, Ripley, Líder, Sodimac, Easy o MercadoLibre (link y fecha);
 - **legal OK** (SEC si es eléctrico, sin promesas médicas, sin marcas).
 

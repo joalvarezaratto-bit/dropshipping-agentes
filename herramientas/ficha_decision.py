@@ -23,7 +23,8 @@ Oferta "llevas 2": el mismo anuncio y el mismo envío llevan 2 unidades, así qu
   Y el pedido promedio (mezcla 1 y 2) deja >= $3.000 y >= 20% del ticket promedio.
 Escenarios: además calcula optimista / medio / pesimista (ver ESC abajo). "no_pierde_en_pesimista" = no pierde plata
   aunque todo salga mal (anuncio $12.000, 30% rechazo, flete $6.500, comisión 5%, sin factura).
-Pasa si la ganancia por pedido entregado es >= 20% del precio y >= $3.000 con CPA $6.000.
+REGLA (desde 2026-12-14, decidida por el dueño): "pasa" = precio entre $45.000 y $60.000, gana >= 20% y >= $3.000
+  en el escenario MEDIO, y no pierde plata en el PESIMISTA. (La regla antigua, CPA $6.000, queda en "pasa_regla_antigua".)
 """
 import argparse, json
 
@@ -143,7 +144,10 @@ pedidos_alto = int(a.presupuesto / 4000)
 entregas_esp = int(a.presupuesto / a.cpa * (1 - a.rechazo))
 plata_necesaria = muestra + stock_clp + a.presupuesto
 perdida_maxima = muestra + stock_clp + a.presupuesto   # peor caso: no se vende nada y el stock no se recupera
-pasa = g6 >= 0.20 * a.precio and g6 >= 3000
+pasa_regla_antigua = g6 >= 0.20 * a.precio and g6 >= 3000
+# Regla nueva (dueño, 2026-12-14): precio $45.000–60.000, gana >= 20% y >= $3.000 en el escenario MEDIO y no pierde en el PESIMISTA.
+en_rango = 45000 <= a.precio <= 60000
+pasa = pasa_medio and aguanta and en_rango
 
 print(json.dumps({
     "modo": modo,
@@ -152,6 +156,8 @@ print(json.dumps({
     "ganancia_por_venta_clp": round(g6),
     "margen_pct": round(100 * g6 / a.precio, 1),
     "pasa": pasa,
+    "precio_en_rango_45_60k": en_rango,
+    "pasa_regla_antigua": pasa_regla_antigua,
     "detalle_por_venta": det,
     "oferta_llevas_2": oferta2,
     "escenarios": escenarios,

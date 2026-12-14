@@ -31,8 +31,9 @@
     {
      "paso": "Aceptar o no la nueva regla para aprobar productos: precio $45.000–60.000 y que no pierda plata en el escenario malo (ver guía 5)",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Decidido el 14-dic: SÍ a la regla nueva. Ya la usan la calculadora, el Cazador y el Juez. El lente (G-002) quedó descartado con ella."
     },
     {
      "paso": "Actualizar cuánta plata tienes para el negocio (la caja está al 27-nov con $1.000.000)",
@@ -296,7 +297,7 @@
   }
  ],
  "antes_de_cotizar": [
-  "Tus 4 decisiones del bloque 0 (plata total, tu tiempo, quién confirma, la regla nueva).",
+  "Tus decisiones del bloque 0 que faltan: plata total, tu tiempo y quién confirma (la regla nueva ya está decidida).",
   "Los números reales de Dropi (bloque 4): hoy la calculadora usa estimados y el anuncio por pedido puede ser el doble de lo supuesto.",
   "Las cuentas armadas y tibias (bloque 3): una cuenta nueva necesita semanas antes de gastar.",
   "El inicio de actividades (bloque 2): tú eres el vendedor ante el cliente y el SII."

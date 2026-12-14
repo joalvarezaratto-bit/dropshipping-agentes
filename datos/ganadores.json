@@ -129,14 +129,19 @@
     "pasa": true,
     "nota": "Ley 20.029 permite vender sin receta lentes para presbicia (mayores de 40, misma graduación esférica en ambos ojos); hay que incluir la advertencia de que conviene un control con el oftalmólogo (Código Sanitario art. 126). No aparece en el registro obligatorio del ISP."
    },
-   "estado": "lista",
+   "estado": "descartado",
    "fecha": "2026-12-11",
    "historial": [
     {
      "fecha": "2026-12-14",
      "nota": "Cierre de FALTA (regla 48 h): LISTO"
+    },
+    {
+     "fecha": "2026-12-14",
+     "nota": "Descartado con la regla nueva del dueño."
     }
-   ]
+   ],
+   "motivo": "Regla nueva 14-dic: precio bajo $45.000 y pierde en escenario pesimista."
   },
   {
    "id": "G-003",

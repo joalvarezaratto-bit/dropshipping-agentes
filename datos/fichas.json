@@ -4,8 +4,8 @@
    "id": "G-002",
    "nombre": "Lentes multifocales para leer y ver de lejos (Dropi, sin promesa de sol)",
    "fecha": "2026-12-14",
-   "veredicto": "LISTO",
-   "por_que": "Pasa con la oferta \"1 por $29.990 / 2 por $39.990\": con Dropi (FomoStore, $3.950, sin comprar stock) el pack de 2 deja $10.767 (26,9%) y el pedido promedio $7.418 (22,5%), suponiendo que 3 de cada 10 eligen 2 (estimado). Solo 1 lente deja $5.983 (19,9%), justo bajo la regla. Ojo: el lente de Dropi no dice ser fotocromático y viene en una sola graduación, así que se vende como 'lente multifocal para leer y ver de lejos', sin prometer que se oscurece al sol.",
+   "veredicto": "DESCARTAR",
+   "por_que": "Con la regla nueva (precio $45.000–60.000 y que no pierda si todo sale mal) no pasa: a $29.990 gana $3.183 en el escenario normal (10,6%) y pierde $9.462 por venta si todo sale mal; con la oferta de 2 igual pierde ~$8.300. Se revive si se arma un pack que se venda a $45.000+ (ej. 2 lentes + estuche) y pase la cuenta.",
    "puntaje": 7.5,
    "precio_venta_clp": 29990,
    "ganador": "66 anuncios activos 30+ días de 8 tiendas chilenas (El Rincón de la Belleza y Detodo.cl desde jun-2026, Topicks desde jul-2026). Se vende a $25.990–29.990 (Topicks https://topicks.cl/products/gafas-multifocales). Dropi Chile: 'Lente Multifocal Unidad' puesto #32, 57 ventas el 11-dic (Dropdata).",
@@ -77,12 +77,7 @@
     "Una sola graduación: puede haber más rechazos si no le sirve al cliente."
    ],
    "abogado": "Muchas tiendas ya lo venden y el margen queda al límite: la prueba solo vale la pena si el anuncio sale barato; por eso se prueba con tope de $60.000 y se corta a los 3 días si cada pedido cuesta más de $8.000.",
-   "pasos_dueno": [
-    "Si quieres partir: pide 1 muestra en Dropi (botón 'Solicitar muestra' del lente de FomoStore, ~$4.000 + envío) para grabar los videos.",
-    "Cuando llegue, revisa si se oscurece al sol. Si NO: usa el kit sin el Video 2 ni las frases del sol (está avisado arriba del kit).",
-    "Arma el anuncio con la oferta 1 por $29.990 / 2 por $39.990 siguiendo ensayos/kit_anuncio_lente_G002.md, con tope de $60.000.",
-    "Al día 3: si cada pedido confirmado cuesta más de $8.000 en anuncios, se apaga."
-   ],
+   "pasos_dueno": [],
    "kit": "ensayos/kit_anuncio_lente_G002.md",
    "plan": "ensayos/plan_completo_G002.md",
    "oferta2": {
