@@ -37,6 +37,7 @@ Ejemplo: un producto que vendes a **$39.990** y que en Dropi cuesta **$7.000** (
 
 **Lo importante:** de cada $40.000 que paga el cliente, a ti te quedan unos $11.500. Casi 3 de cada 4 pesos se van en costos.
 **Por eso el precio importa:** con un producto de $25.000 los costos fijos (envío, anuncio, rechazos) son casi los mismos, y no queda nada. Por eso buscamos productos de **$35.000 o más**.
+**Ojo:** estos números son el caso "normal". Si todo sale mal (anuncio $12.000, 30% de rechazo, envío más caro, sin factura), este mismo producto **pierde** ~$4.600 por venta. Por eso preferimos productos de $45.000–60.000: aguantan aunque salga mal (detalle en la guía 5).
 **Repaso:** si el anuncio sube a $10.000 por pedido, ¿cuánto queda? (respuesta: ~$6.500; la calculadora lo hace).
 
 ---

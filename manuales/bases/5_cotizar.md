@@ -1,0 +1,64 @@
+# Bases 5 · Cómo vamos a cotizar (antes de pedir un solo precio)
+
+> **Para qué:** que cada cotización se haga igual, con las mismas preguntas, y que se compare bien. Hasta ahora el equipo miraba casi solo el precio; un proveedor barato que despacha tarde, no da factura o no responde la garantía sale caro.
+> Armado el 2026-12-14 con lo aprendido en las fichas G-001 a G-027 y `manuales/errores_a_evitar.md` (sección 3).
+
+## 1. Primero el producto, después el proveedor
+No se cotiza nada que no haya pasado antes:
+- **ganador probado** (anuncios del mismo producto 30+ días, o +1.000 vendidos con nota ≥ 4,5);
+- **precio de venta $45.000–$60.000** (ver sección 4: bajo eso, si las cosas salen mal, se pierde plata);
+- **no está más barato** en Falabella, Paris, Ripley, Líder, Sodimac, Easy o MercadoLibre (link y fecha);
+- **legal OK** (SEC si es eléctrico, sin promesas médicas, sin marcas).
+
+## 2. Lo que se le pregunta SIEMPRE a un proveedor
+| # | Pregunta | Por qué importa |
+|---|---|---|
+| 1 | Precio por 1, por 10 y por 30 unidades | para saber cuánto baja al crecer |
+| 2 | ¿Es exactamente el modelo de esta foto/link? Fotos o video **real** del producto | el error más caro: recibir uno distinto al del anuncio |
+| 3 | ¿Me das **factura** por cada compra? | sin factura no se descuenta el IVA (~$1.100–1.900 menos por venta) |
+| 4 | Stock disponible y cada cuánto reponen | quedarse sin stock en plena venta mata la campaña |
+| 5 | ¿En cuántos días despachan después del pedido? | un día de atraso sube los rechazos |
+| 6 | **Garantía:** ¿cuántos días y cómo se hace el cambio? | la ley te obliga a 6 meses con el cliente; lo que el proveedor no cubra lo pagas tú |
+| 7 | ¿Qué pasa si llega roto o el cliente lo devuelve? | quién paga el producto y el envío |
+| 8 | (Dropi) ¿Cuántos pedidos despachan al mes y qué % se entrega? (si Dropi lo muestra, anotarlo) | un proveedor con muchas devoluciones contagia sus rechazos |
+| 9 | (Importar) Mínimo, envío a Chile, plazo, muestra y su costo | para la cuenta con stock propio |
+
+## 3. Cómo se compara (puntaje de 0 a 10)
+| Criterio | Peso | Cómo se mide |
+|---|---|---|
+| Ganancia en escenario **medio** | 4 | de la calculadora |
+| Mismo modelo que el anuncio | 2 | fotos/video real = 2; "parecido" = 0 |
+| Factura | 1 | sí = 1 |
+| Garantía ≥ 30 días | 1 | sí = 1 |
+| Stock ≥ 200 y despacho ≤ 48 h | 1 | sí = 1 |
+| Responde en ≤ 24 h | 1 | sí = 1 |
+Se elige el de **más puntaje**, no el más barato. Siempre se deja **uno de respaldo**.
+
+## 4. Las cuentas: tres escenarios, no uno
+Desde el 14-dic la calculadora muestra tres escenarios (los rangos salen de la guía 4):
+| Escenario | Anuncio por pedido | Rechazos | Envío | Comisión | Factura |
+|---|---|---|---|---|---|
+| Optimista | $5.000 | 15% | $4.000 | 3% | sí |
+| **Medio** | **$8.000** | **20%** | **$5.000** | **4%** | sí |
+| Pesimista | $12.000 | 30% | $6.500 | 5% | no |
+
+**Lo que muestran (Dropi, costo ≈ 15–20% del precio, 1 unidad por pedido):**
+| Precio de venta | Optimista | Medio | Pesimista |
+|---|---|---|---|
+| $29.990 (costo $3.950) | +$9.689 | +$3.183 (10,6%) | **−$9.462** |
+| $39.990 (costo $7.000) | +$15.229 | +$8.623 (21,6%) | **−$4.609** |
+| $49.990 (costo $9.000) | +$21.652 | +$14.946 (29,9%) | +$1.295 |
+| $59.990 (costo $12.000) | +$27.234 | +$20.428 (34,1%) | +$6.198 |
+
+**Conclusión:** los productos de **$45.000 a $60.000** son los únicos que no pierden plata aunque todo salga mal. Uno de $29.990 solo sirve si todo sale bien.
+
+## 5. El mensaje (plantilla)
+**A un proveedor de Dropi o de Chile (español):**
+> Hola, soy [nombre de la tienda]. Vendo por anuncios con pago contra entrega en todo Chile y me interesa su [producto] (ID/link). Antes de partir quiero confirmar: 1) precio por 1, 10 y 30 unidades; 2) que es exactamente el modelo de la foto (¿me pueden mandar un video real?); 3) si dan factura; 4) stock y cada cuánto reponen; 5) en cuántos días despachan; 6) garantía (días y cómo se hace el cambio) y qué pasa si llega roto. Gracias.
+
+**A una fábrica en China (inglés simple):**
+> Hello, I sell in Chile (cash on delivery, online ads). I am interested in [product + link/photo]. Please tell me: 1) price for 10 / 30 / 50 units; 2) shipping cost and time to Santiago, Chile by courier; 3) is it exactly this model? Please send a real video; 4) sample price; 5) warranty if items arrive broken. Thank you.
+
+## 6. Quién hace qué
+- **El equipo:** encuentra el proveedor, su contacto, llena la tabla de la sección 2 con lo que está publicado, hace las cuentas en tres escenarios y deja el mensaje listo.
+- **Tú:** envías el mensaje (los agentes no envían mensajes) y me pegas la respuesta; el equipo la anota y rehace la ficha.

@@ -21,6 +21,8 @@ Todo lo demás (flete $5.000, rechazo 20%, recaudo 3%, CPA $6.000) es ESTIMADO h
 Oferta "llevas 2": el mismo anuncio y el mismo envío llevan 2 unidades, así que deja más por pedido.
   La ficha la calcula siempre (--precio2, --toman2). "pasa_con_oferta2" = el pack de 2 solo pasa la regla
   Y el pedido promedio (mezcla 1 y 2) deja >= $3.000 y >= 20% del ticket promedio.
+Escenarios: además calcula optimista / medio / pesimista (ver ESC abajo). "no_pierde_en_pesimista" = no pierde plata
+  aunque todo salga mal (anuncio $12.000, 30% rechazo, flete $6.500, comisión 5%, sin factura).
 Pasa si la ganancia por pedido entregado es >= 20% del precio y >= $3.000 con CPA $6.000.
 """
 import argparse, json
@@ -41,16 +43,19 @@ p.add_argument("--rechazo", type=float, default=0.20)
 p.add_argument("--recaudo", type=float, default=0.03)
 p.add_argument("--muestra_clp", type=float)
 p.add_argument("--precio2", type=float, help="precio de la oferta 'llevas 2' (si no se da: ~1,35x el precio, terminado en 990)")
+p.add_argument("--sin_factura", action="store_true", help="el proveedor NO da factura: no se descuenta el IVA de la compra")
 p.add_argument("--toman2", type=float, default=0.30, help="parte de los pedidos que eligen 2 unidades (ESTIMADO 30%%)")
 a = p.parse_args()
 if (a.dropi is None) == (a.usd is None):
     p.error("usa --dropi o --usd (uno de los dos)")
 
 notas = []
+if a.sin_factura:
+    notas.append("Sin factura del proveedor: el IVA de la compra no se descuenta.")
 if a.dropi is not None:
     modo = "dropi"
     unit = a.dropi
-    iva_credito = unit * 0.19 / 1.19          # Dropi con factura: el IVA de la compra se descuenta
+    iva_credito = 0 if a.sin_factura else unit * 0.19 / 1.19   # Dropi con factura: el IVA de la compra se descuenta
     stock_clp = 0
     unidades = 0
     muestra = a.muestra_clp if a.muestra_clp is not None else unit + a.flete
@@ -114,6 +119,25 @@ oferta2 = {
     "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS",
 }
 
+# Tres escenarios (2026-12-14): los supuestos de arriba son UN escenario; la realidad puede ser peor.
+# Rangos de la investigación de bases (manuales/bases/4_numeros.md): flete 3.500-12.000, rechazo 10-40%, comisión 3-5%, CPA 5.000-20.000.
+ESC = {"optimista": dict(cpa=5000, rechazo=0.15, flete=4000, recaudo=0.03, factura=True),
+       "medio":     dict(cpa=8000, rechazo=0.20, flete=5000, recaudo=0.04, factura=True),
+       "pesimista": dict(cpa=12000, rechazo=0.30, flete=6500, recaudo=0.05, factura=False)}
+def ganancia_esc(e, P=None, n=1):
+    P = a.precio if P is None else P
+    ent = 1 - e["rechazo"]
+    cred = iva_credito if e["factura"] and not a.sin_factura else 0
+    g = P - n * unit - e["flete"] - e["recaudo"] * P - e["rechazo"] / ent * 2 * e["flete"] - e["cpa"] / ent - (P * 0.19 / 1.19 - n * cred)
+    return g
+escenarios = {}
+for k, e in ESC.items():
+    g1 = ganancia_esc(e); gp = ganancia_esc(e, P2, 2); gm = (1 - a.toman2) * g1 + a.toman2 * gp
+    escenarios[k] = {"supuestos": e, "ganancia_1_clp": round(g1), "margen_1_pct": round(100 * g1 / a.precio, 1),
+                     "ganancia_pedido_promedio_con_oferta2_clp": round(gm)}
+aguanta = escenarios["pesimista"]["ganancia_1_clp"] >= 0
+pasa_medio = escenarios["medio"]["ganancia_1_clp"] >= max(3000, 0.20 * a.precio)
+
 pedidos_bajo = int(a.presupuesto / 8000)
 pedidos_alto = int(a.presupuesto / 4000)
 entregas_esp = int(a.presupuesto / a.cpa * (1 - a.rechazo))
@@ -130,6 +154,9 @@ print(json.dumps({
     "pasa": pasa,
     "detalle_por_venta": det,
     "oferta_llevas_2": oferta2,
+    "escenarios": escenarios,
+    "pasa_escenario_medio": pasa_medio,
+    "no_pierde_en_pesimista": aguanta,
     "cpa_maximo_sin_perder_clp": cpa_para(0),
     "cpa_maximo_para_20pct_clp": cpa_para(0.20 * a.precio),
     "plata": {

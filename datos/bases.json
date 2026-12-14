@@ -1,13 +1,52 @@
 {
  "etapa": "bases",
  "actualizado": "2026-12-14",
- "mensaje": "Todavía no partimos con ningún producto. Primero armamos las bases para hacerlo bien: aprender cómo funciona, dejar el negocio en regla, armar las cuentas y conseguir números reales. Vamos de a un paso; cuando termines uno, me cuentas y lo marco.",
+ "mensaje": "Todavía no cotizamos productos. Primero armamos las bases: tus decisiones de partida, aprender cómo funciona, dejar el negocio en regla, las cuentas, los números reales, cómo vamos a cotizar y el día a día. Cuando termines un paso, me cuentas y lo marco.",
  "bloques": [
+  {
+   "n": 0,
+   "titulo": "0 · Tus decisiones de partida",
+   "guia": "6_dia_a_dia",
+   "abierto": true,
+   "para_que": "Cuatro decisiones que solo tú puedes tomar. Sin ellas, cualquier producto que cotice el equipo puede no servir.",
+   "pasos": [
+    {
+     "paso": "Cuánta plata en total pones para probar (ej. $200.000 = 3 pruebas de ~$65.000) y cuánto es lo máximo que aceptas perder",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min"
+    },
+    {
+     "paso": "Cuánto tiempo al día puedes atender WhatsApp y en qué horario (ver guía 6)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min"
+    },
+    {
+     "paso": "Quién confirma los pedidos: tú o alguien de confianza",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min"
+    },
+    {
+     "paso": "Aceptar o no la nueva regla para aprobar productos: precio $45.000–60.000 y que no pierda plata en el escenario malo (ver guía 5)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min"
+    },
+    {
+     "paso": "Actualizar cuánta plata tienes para el negocio (la caja está al 27-nov con $1.000.000)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "2 min"
+    }
+   ]
+  },
   {
    "n": 1,
    "titulo": "1 · Aprender cómo funciona",
    "guia": "1_curso",
-   "abierto": true,
+   "abierto": false,
    "para_que": "Entender de dónde sale la plata y por qué se pierde, antes de gastar un peso.",
    "pasos": [
     {
@@ -94,7 +133,8 @@
      "estado": "pendiente",
      "tiempo": "30 min"
     }
-   ]
+   ],
+   "abierto": false
   },
   {
    "n": 3,
@@ -151,7 +191,8 @@
      "estado": "pendiente",
      "tiempo": "15 min"
     }
-   ]
+   ],
+   "abierto": false
   },
   {
    "n": 4,
@@ -187,7 +228,77 @@
      "quien": "equipo",
      "estado": "pendiente"
     }
+   ],
+   "abierto": false
+  },
+  {
+   "n": 5,
+   "titulo": "5 · Cómo vamos a cotizar",
+   "guia": "5_cotizar",
+   "para_que": "Que cada proveedor se evalúe igual: no solo el precio, también factura, garantía, stock, despacho y que sea el mismo modelo.",
+   "pasos": [
+    {
+     "paso": "Preguntas fijas para todo proveedor y mensajes plantilla",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: guía 5."
+    },
+    {
+     "paso": "Puntaje de 0 a 10 para comparar proveedores (no gana el más barato)",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: guía 5 y el Buscador de proveedores lo usa."
+    },
+    {
+     "paso": "Calculadora con 3 escenarios (optimista, medio, pesimista) y caso sin factura",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 14-dic: un producto de $29.990 pierde $9.462 si todo sale mal; uno de $49.990 igual gana."
+    },
+    {
+     "paso": "Cuando tengamos datos reales de Dropi (bloque 4), ajustar los 3 escenarios",
+     "quien": "equipo",
+     "estado": "pendiente"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "6 · El día a día",
+   "guia": "6_dia_a_dia",
+   "para_que": "Saber quién atiende y cuánto tiempo toma antes de prender un anuncio: 45 a 90 minutos al día con una prueba andando (estimado).",
+   "pasos": [
+    {
+     "paso": "Leer la guía 6 (10 min)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    },
+    {
+     "paso": "Configurar en WhatsApp Business: bienvenida, ausencia y respuestas rápidas (el equipo te deja los textos)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "20 min"
+    },
+    {
+     "paso": "Hacer un pedido de práctica en Dropi con el curso de Dropi Academy (sin pagar nada)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "15 min"
+    },
+    {
+     "paso": "Abrir la cuenta del negocio y separar la plata de la primera prueba",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "30 min"
+    }
    ]
   }
+ ],
+ "antes_de_cotizar": [
+  "Tus 4 decisiones del bloque 0 (plata total, tu tiempo, quién confirma, la regla nueva).",
+  "Los números reales de Dropi (bloque 4): hoy la calculadora usa estimados y el anuncio por pedido puede ser el doble de lo supuesto.",
+  "Las cuentas armadas y tibias (bloque 3): una cuenta nueva necesita semanas antes de gastar.",
+  "El inicio de actividades (bloque 2): tú eres el vendedor ante el cliente y el SII."
  ]
 }
