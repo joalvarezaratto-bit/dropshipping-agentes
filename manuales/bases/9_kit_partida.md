@@ -13,7 +13,7 @@
 | **La Bodega del Hogar** | suena a tienda establecida |
 | **Ideas Prácticas** | sirve para gadgets y regalos |
 | **Solución en Casa** | directo, sirve para limpieza, orden y arreglos |
-Mi preferido: **Casa Resuelve** (corto, distinto y no limita a un solo tipo de producto).
+**Elegido por el dueño el 2026-12-14: Casa Resuelve.** Falta revisar que esté libre en Instagram y Facebook (si está tomado: "Casa Resuelve Chile" o "casaresuelve.cl" como usuario).
 
 ## 2. Perfil de Facebook e Instagram
 **Descripción (bio):**
@@ -25,7 +25,7 @@ Mi preferido: **Casa Resuelve** (corto, distinto y no limita a un solo tipo de p
 **Logo:** el nombre en letras simples sobre un color (se puede hacer gratis en Canva con una plantilla de logo).
 
 ## 3. Las 5 primeras publicaciones (para que la página no se vea vacía)
-1. **Bienvenida:** "¡Hola! Somos [NOMBRE] 👋 Buscamos productos útiles que te hagan la vida más fácil y te los llevamos a la puerta. Pagas cuando te llegan. 🚚💵"
+1. **Bienvenida:** "¡Hola! Somos Casa Resuelve 👋 Buscamos productos útiles que te hagan la vida más fácil y te los llevamos a la puerta. Pagas cuando te llegan. 🚚💵"
 2. **Cómo comprar:** "¿Cómo comprar? 1️⃣ Nos escribes por WhatsApp. 2️⃣ Te confirmamos el pedido y el total. 3️⃣ Te llega en [PLAZO]. 4️⃣ Pagas al recibir. ¡Así de simple!"
 3. **Pago contra entrega:** "💵 No pagas nada por adelantado: pagas al repartidor cuando tienes el producto en tus manos."
 4. **Cambios y garantía:** "🔄 Si el producto llega con falla, te lo cambiamos o te devolvemos la plata (garantía legal de 6 meses). Y tienes 10 días para arrepentirte de tu compra. Detalles por WhatsApp."
@@ -34,7 +34,7 @@ Mi preferido: **Casa Resuelve** (corto, distinto y no limita a un solo tipo de p
 
 ## 4. WhatsApp Business
 **Mensaje de bienvenida** (Herramientas para la empresa → Mensaje de bienvenida):
-> ¡Hola! 👋 Gracias por escribir a [NOMBRE]. Te respondemos en un ratito 😊 Mientras, cuéntame: ¿qué producto te interesa y a qué comuna lo enviamos?
+> ¡Hola! 👋 Gracias por escribir a Casa Resuelve. Te respondemos en un ratito 😊 Mientras, cuéntame: ¿qué producto te interesa y a qué comuna lo enviamos?
 
 **Mensaje de ausencia** (fuera de tu horario):
 > ¡Hola! Ahora no estamos conectados, pero te respondemos [HORA, ej. "hoy desde las 19:00" / "mañana a primera hora"]. Recuerda: pagas al recibir 🚚💵
@@ -48,14 +48,14 @@ Mi preferido: **Casa Resuelve** (corto, distinto y no limita a un solo tipo de p
 | /garantia | Si llega con falla, te lo cambiamos o te devolvemos la plata (garantía legal de 6 meses). También tienes 10 días para arrepentirte. |
 | /datos | ¡Perfecto! Para enviarlo necesito: nombre completo, calle y número (y depto o casa), comuna, una referencia y un teléfono 📦 |
 | /direccion | Te confirmo los datos: [PRODUCTO] x[N] — total $[TOTAL] a pagar al recibir · [DIRECCIÓN], [COMUNA] · tel [TEL]. ¿La dirección está bien? |
-| /mañana | ¡Hola [NOMBRE]! Mañana te llega tu pedido 📦 Ten listos $[TOTAL]. Si no vas a estar, avísame y lo coordinamos. |
-| /novedad | Hola [NOMBRE], el repartidor no pudo entregar tu pedido ([MOTIVO]). ¿Lo reintentamos hoy o mañana? ¿Algún dato de la dirección que agregar? |
+| /mañana | ¡Hola [NOMBRE DEL CLIENTE]! Mañana te llega tu pedido 📦 Ten listos $[TOTAL]. Si no vas a estar, avísame y lo coordinamos. |
+| /novedad | Hola [NOMBRE DEL CLIENTE], el repartidor no pudo entregar tu pedido ([MOTIVO]). ¿Lo reintentamos hoy o mañana? ¿Algún dato de la dirección que agregar? |
 | /gracias | ¡Gracias por tu compra! 🙌 Cualquier duda con el producto, escríbenos aquí. |
 
 **Antes de mandar /direccion, revisar** (guía 6): dirección en Google Maps, que no sea parcela ni toma, historial del cliente en Dropi, flete de la comuna.
 
 ## 5. Cambios, devoluciones y garantía (texto para fijar en la página y mandar si preguntan)
-> **Cambios, devoluciones y garantía — [NOMBRE]**
+> **Cambios, devoluciones y garantía — Casa Resuelve**
 > - **Derecho a retracto:** tienes **10 días** desde que recibes el producto para arrepentirte de la compra (Ley 19.496). El producto debe estar sin uso y con su empaque. Escríbenos por WhatsApp y te decimos cómo devolverlo.
 > - **Garantía legal:** si el producto tiene una falla, dentro de **6 meses** puedes elegir cambio, reparación o devolución de la plata.
 > - **Si llega dañado:** mándanos una foto por WhatsApp el mismo día y lo solucionamos.

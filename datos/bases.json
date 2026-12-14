@@ -153,8 +153,15 @@
     {
      "paso": "Elegir el nombre de la tienda (6 opciones en la guía 9; la preferida: Casa Resuelve) y revisar que esté libre en Instagram y Facebook",
      "quien": "dueño",
+     "estado": "hecho",
+     "tiempo": "15 min",
+     "nota": "Elegido el 14-dic: Casa Resuelve."
+    },
+    {
+     "paso": "Revisar que 'Casa Resuelve' esté libre como usuario en Instagram y como nombre de Página en Facebook (si no: 'Casa Resuelve Chile')",
+     "quien": "dueño",
      "estado": "pendiente",
-     "tiempo": "15 min"
+     "tiempo": "5 min"
     },
     {
      "paso": "Perfil personal: confirmar identidad y activar verificación en dos pasos",
@@ -368,8 +375,9 @@
     {
      "paso": "Elegir el nombre de la tienda",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "10 min"
+     "estado": "hecho",
+     "tiempo": "10 min",
+     "nota": "Elegido el 14-dic: Casa Resuelve."
     }
    ]
   }
