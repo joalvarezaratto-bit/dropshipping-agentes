@@ -577,6 +577,31 @@
    "leidos": 391,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Meta respondió en Chile y Colombia, pero lo de 30+ días era ya visto, cosmética o prohibido. La mochila de viaje tipo artículo personal se vende cara en Chile ($65.990–79.990, 2 tiendas desde ago/sept) pero AliExpress la tiene a $23.000–40.000 (~2x): descartada."
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "09:46",
+   "fuentes": [
+    "dropdata dashboard (cuenta gratis, solo lectura): top 25 de 14 días (todo oculto salvo Deep Collagen #4, Catakor #20 y Verano 2 en 1 #25) + 50 del día con 16 abiertos",
+    "meta CL 'máquina de boxeo' (73 anuncios, ~12 tiendas): Norimu Toys desde 24-oct (BoxBeat), Spezial Chile BoxiPlay $34.990/69.990 (shopify creado 2025-12-04, anuncios desde 10-dic), Aura Festiva $35.990 (2026-10-29), Nexo Click BeatBox Pro $39.990/59.990 (2026-11-15), Vellyka $37.990 (2026-11-20), Bros Market BoxFit $40.990/81.990 (2026-11-27, 32 anuncios), NaturAll $44.990 desde 18-nov, Compra Ideal 13 anuncios desde 19-nov, ZonaCompra $39.990",
+    "aliexpress 'máquina de boxeo musical' más vendidos: $30.300–51.000 CLP (540 vendidos nota 4,3; 290 vendidos 4,9); Dropi Xiuju $16.990 → 2,6x; además casi todo es de nov–dic (regalo de Navidad), voluminoso y SEC: descartada",
+    "meta CL 'ventilador de techo con luz' (65: Varin Latam 17 anuncios desde 24-sept, Vaults Chile $34.990): producto de verano → descartado (demanda no constante)",
+    "meta MX '\"pago contra entrega\" envío gratis' (46: filtro de ducha Numa desde 2-abr ya visto, SafeRazor desde 27-abr parecido a C-018, gafas multifocales ya vistas, botines con tallas)",
+    "meta CL '\"49.990\" \"pagas al recibir\"' (9: zapatillas, relojes de mujer, ventilador, almohada: nada)",
+    "meta PE '\"pago contra entrega\"' (25 con 30+ días: cocinas empotradas, depiladora IPL Luxutechpe desde 17-oct-2025, GPS GF07 ya C-026, molinillo 300W, Biblia letra grande, ropa)",
+    "meta CL 'depiladora luz pulsada' (8 anuncios, todos de 11–13 dic, TotalGama $34.990): débil",
+    "meta CL '\"pagas al recibir\" cocina' (54: Hogar y Chiches desde 20-mar 2x1 protector de cocina (precio bajo), destapa cañerías Paga En Casa desde 11-sept, limpiadora a vapor ya descartada, renovador de juntas ya visto)",
+    "fuente B: aliexpress más vendidos 'celular accesorio' (todo $740–1.150: nada a $35.000)",
+    "Chrome: 3 llamadas colgadas ~15 min cada una (1 sin veredicto del clasificador)"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "PE"
+   ],
+   "leidos": 330,
+   "candidatos": [],
+   "resumen": "Dropdata leído: lo único nuevo con volumen y precio alto fue la máquina de boxeo musical (~12 tiendas en Chile a $35.990–44.990), pero AliExpress la vende a $30.000–51.000 y Dropi a $16.990 (2,6x), es de temporada navideña y voluminosa: descartada. Ronda sin candidatos nuevos."
   }
  ],
  "candidatos": [
@@ -2482,145 +2507,290 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "fuente": "https://www.dropdata.app/dashboard (cuenta gratis del dueño, solo lectura)",
-  "nota": "cierre 12-dic: 21.513 u.; 13-dic parcial 13.555 u., 1.036 productos. Nombres ocultos salvo abiertos.",
+  "nota": "cierre 13-dic: 13.555 u.; 14-dic: 16.699 u., 1.076 productos, 81 proveedores. Nombres ocultos salvo abiertos (2 llaves gratis: Deep Collagen y Catakor, ambos suplementos).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 3799,
+    "ventas_14d": 3417,
     "precio_proveedor": 2500
    },
    {
     "puesto": 2,
-    "nombre": "DEEP COLLAGEN (suplemento, vetado)",
-    "proveedor": "Neil",
-    "ventas_14d": 2194,
-    "precio_proveedor": 6500
+    "nombre": "oculto",
+    "ventas_14d": 2374,
+    "precio_proveedor": 5800
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2142,
-    "precio_proveedor": 5800
+    "ventas_14d": 2242,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 4,
+    "nombre": "oculto",
+    "ventas_14d": 2136,
+    "precio_proveedor": 6500
+   },
+   {
+    "puesto": 5,
     "nombre": "oculto",
     "ventas_14d": 2098,
     "precio_proveedor": 3800
    },
    {
-    "puesto": 5,
-    "nombre": "oculto",
-    "ventas_14d": 2053,
-    "precio_proveedor": 3500
-   },
-   {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 2029,
+    "ventas_14d": 2027,
     "precio_proveedor": 2500
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 2023,
+    "ventas_14d": 1955,
     "precio_proveedor": 2000
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1637,
+    "ventas_14d": 1717,
     "precio_proveedor": 3500
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1436,
-    "precio_proveedor": 4500
+    "ventas_14d": 1453,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1293,
-    "precio_proveedor": 3500
+    "ventas_14d": 1379,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 11,
     "nombre": "oculto",
-    "ventas_14d": 1287,
-    "precio_proveedor": 1600
+    "ventas_14d": 1379,
+    "precio_proveedor": 4500
    },
    {
     "puesto": 12,
     "nombre": "oculto",
-    "ventas_14d": 1258,
-    "precio_proveedor": 11500
+    "ventas_14d": 1310,
+    "precio_proveedor": 6000
    },
    {
     "puesto": 13,
-    "nombre": "Antena Hd De Televisión Digital Smart Tv (ya C-015)",
-    "proveedor": "Importadora Oferfly",
-    "ventas_14d": 1188,
-    "precio_proveedor": 2000
+    "nombre": "oculto",
+    "ventas_14d": 1239,
+    "precio_proveedor": 4833
    },
    {
     "puesto": 14,
-    "nombre": "Nerve Support (suplemento, vetado)",
-    "proveedor": "Neil",
-    "ventas_14d": 1154,
+    "nombre": "oculto",
+    "ventas_14d": 1177,
     "precio_proveedor": 5500
    },
    {
     "puesto": 15,
     "nombre": "oculto",
-    "ventas_14d": 1099,
+    "ventas_14d": 1146,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 16,
+    "nombre": "oculto",
+    "ventas_14d": 1137,
     "precio_proveedor": 6000
+   },
+   {
+    "puesto": 17,
+    "nombre": "oculto",
+    "ventas_14d": 1097,
+    "precio_proveedor": 1600
+   },
+   {
+    "puesto": 18,
+    "nombre": "oculto",
+    "ventas_14d": 1068,
+    "precio_proveedor": 1700
+   },
+   {
+    "puesto": 19,
+    "nombre": "oculto",
+    "ventas_14d": 1051,
+    "precio_proveedor": 4600
+   },
+   {
+    "puesto": 20,
+    "nombre": "oculto",
+    "ventas_14d": 1048,
+    "precio_proveedor": 5990
+   },
+   {
+    "puesto": 21,
+    "nombre": "oculto",
+    "ventas_14d": 1045,
+    "precio_proveedor": 5000
+   },
+   {
+    "puesto": 22,
+    "nombre": "oculto",
+    "ventas_14d": 1039,
+    "precio_proveedor": 1350
+   },
+   {
+    "puesto": 23,
+    "nombre": "oculto",
+    "ventas_14d": 1024,
+    "precio_proveedor": 4990
+   },
+   {
+    "puesto": 24,
+    "nombre": "oculto",
+    "ventas_14d": 964,
+    "precio_proveedor": 6200
+   },
+   {
+    "puesto": 25,
+    "nombre": "oculto",
+    "ventas_14d": 961,
+    "precio_proveedor": 11500
    }
   ],
   "ventas_dia_abiertos": [
    {
-    "puesto_dia": 5,
-    "nombre": "Pizarra LED Acrilica 20x30 + 7 Plumones",
-    "proveedor": "Carlos",
-    "id_dropi": 184922,
-    "ventas_dia": 160,
-    "precio_proveedor": 4990
+    "puesto_dia": 7,
+    "nombre": "DEEP COLLAGEN (suplemento, vetado)",
+    "proveedor": "Neil",
+    "id_dropi": 138416,
+    "ventas_dia": 198,
+    "precio_proveedor": 6500
    },
    {
-    "puesto_dia": 12,
-    "nombre": "M | BOLSAS REUTILIZABLES CIERRE X30PCS",
-    "proveedor": "Meibo Cl",
-    "id_dropi": 207518,
-    "ventas_dia": 135,
-    "precio_proveedor": 3500
+    "puesto_dia": 13,
+    "nombre": "CATAKOR LIPOSOMAL GLUTATHIONE (suplemento, vetado)",
+    "proveedor": "Julian",
+    "id_dropi": 184551,
+    "ventas_dia": 139,
+    "precio_proveedor": 5990
+   },
+   {
+    "puesto_dia": 15,
+    "nombre": "Verano 2 En 1 Aire Caliente Y Frio (ya descartado 14-dic 00:46)",
+    "proveedor": "Xiuju",
+    "id_dropi": 104131,
+    "ventas_dia": 137,
+    "precio_proveedor": 11500
    },
    {
     "puesto_dia": 16,
-    "nombre": "LUZ CORTINA LED 300X200CM",
+    "nombre": "Pizarra Mágica Led Transparente (ya C-025)",
     "proveedor": "Meibo Cl",
-    "id_dropi": 190358,
-    "ventas_dia": 108,
-    "precio_proveedor": 3300
+    "id_dropi": 187553,
+    "ventas_dia": 131,
+    "precio_proveedor": 3900
    },
    {
-    "puesto_dia": 20,
-    "nombre": "MILK THISTLE X 90 CAPS (suplemento, vetado)",
-    "proveedor": "Julian",
-    "ventas_dia": 99,
-    "precio_proveedor": 6200
+    "puesto_dia": 23,
+    "nombre": "Lente One Power (gafas multifocales, ya C-004)",
+    "proveedor": "Vida Y Hogar Spa",
+    "id_dropi": 206069,
+    "ventas_dia": 111,
+    "precio_proveedor": 950
    },
    {
-    "puesto_dia": 36,
-    "nombre": "Carillas snap on smile dientes (ya C-017)",
+    "puesto_dia": 26,
+    "nombre": "Ventilador de Techo con Luz Y Control",
+    "proveedor": "Tao",
+    "id_dropi": 101559,
+    "ventas_dia": 104,
+    "precio_proveedor": 6990
+   },
+   {
+    "puesto_dia": 29,
+    "nombre": "CUCHILLO DE CHEF FINO",
+    "proveedor": "Valentina",
+    "id_dropi": 111820,
+    "ventas_dia": 98,
+    "precio_proveedor": 2228
+   },
+   {
+    "puesto_dia": 32,
+    "nombre": "Máscara de Pestañas (cosmética, vetado)",
+    "proveedor": "Zaga",
+    "id_dropi": 179304,
+    "ventas_dia": 94,
+    "precio_proveedor": 2600
+   },
+   {
+    "puesto_dia": 34,
+    "nombre": "Shampoo Batana (cosmética, vetado)",
+    "proveedor": "Importadora Oferfly",
+    "id_dropi": 126537,
+    "ventas_dia": 87,
+    "precio_proveedor": 3000
+   },
+   {
+    "puesto_dia": 39,
+    "nombre": "pack de 12 Pastillas Limpia Lavadora",
+    "proveedor": "Eliphete",
+    "id_dropi": 75619,
+    "ventas_dia": 79,
+    "precio_proveedor": 800
+   },
+   {
+    "puesto_dia": 40,
+    "nombre": "Serum ácido hialurónico (cosmética, vetado)",
+    "proveedor": "Daniella",
+    "id_dropi": 56923,
+    "ventas_dia": 77,
+    "precio_proveedor": 2960
+   },
+   {
+    "puesto_dia": 43,
+    "nombre": "ANTENA DIGITAL FULL HD 4K (ya C-015)",
+    "proveedor": "Meibo Cl",
+    "id_dropi": 123281,
+    "ventas_dia": 73,
+    "precio_proveedor": 1990
+   },
+   {
+    "puesto_dia": 44,
+    "nombre": "MAQUINA DE BOXEO MUSICAL INTELIGENTE",
+    "proveedor": "Xiuju",
+    "id_dropi": 37011,
+    "ventas_dia": 71,
+    "precio_proveedor": 16990
+   },
+   {
+    "puesto_dia": 48,
+    "nombre": "Carillas snap on smile (ya C-017)",
     "proveedor": "Meibo Cl",
     "id_dropi": 47347,
-    "ventas_dia": 75,
+    "ventas_dia": 69,
     "precio_proveedor": 1500
+   },
+   {
+    "puesto_dia": 49,
+    "nombre": "x2 Roll-On DORADO",
+    "proveedor": "Oscar",
+    "id_dropi": 184154,
+    "ventas_dia": 69,
+    "precio_proveedor": 4000
+   },
+   {
+    "puesto_dia": 50,
+    "nombre": "Marcador reparación de juntas (ya visto)",
+    "proveedor": "Wowi",
+    "id_dropi": 55924,
+    "ventas_dia": 67,
+    "precio_proveedor": 1800
    }
-  ],
-  "puestos_16_25": "no leídos (página truncada)"
+  ]
  }
 }
