@@ -28,6 +28,8 @@ Para cada ganador en `busca_proveedor` o `falta` que tenga una lectura en `prove
 4. Estado del ganador: LISTO → `lista`; FALTA → `falta` (si lo que falta es de proveedores, vuelve a `busca_proveedor`); DESCARTAR → `descartado`.
 
 ## 4. Cerrar
+Al final del turno revisa `datos/mejoras.json` (indent=1): si una mejora ya se hizo, ponle `"estado":"hecha"`; si el registro muestra un problema nuevo que se repite (3+ turnos), agrégalo con `n`, `titulo`, `explicacion` en español simple, `quien` ("equipo" o "dueño") y `"estado":"pendiente"`; actualiza `actualizado`. Se muestra arriba en `fichas.html`.
+
 Agrega a `datos/registro.json` → `turnos` `{"inicio","fin","escuela":"tema o -","candidatos_revisados":n,"nuevos_ganadores":n,"fichas":[{"id","veredicto"}],"fallas":[...],"resumen":"2 frases"}`. Valida todos los JSON con `python3 -m json.tool`, `git add datos manuales/lo_aprendido.md && git commit -m "Turno <fecha hora>: <resumen corto>" && git push` (si falla, `git pull --rebase` y reintenta).
 
 ## Nunca

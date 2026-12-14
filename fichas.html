@@ -32,6 +32,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 <h1>Fichas para decidir</h1>
 <div class="sub">El equipo busca productos que ya se venden, encuentra proveedores con su contacto y hace las cuentas. Tú solo decides si pones la plata. <a href="index.html">Panel viejo</a></div>
 
+<h2>¿Cómo vamos y qué hay que mejorar?</h2>
+<div class="row" id="resultado"></div>
+<div id="mejoras"></div>
+
 <h2>¿Está trabajando el equipo?</h2>
 <div class="row" id="equipo"></div>
 
@@ -81,6 +85,15 @@ function ficha(f){
  const turnos=(re.turnos||[]).slice().sort((a,b)=>String(a.fin||a.inicio).localeCompare(String(b.fin||b.inicio)));const ut=turnos[turnos.length-1]||{};
  const ur=(ca.rondas||[]).slice(-1)[0]||{};const ul=(pr.lecturas||[]).slice(-1)[0]||{};const uc=(es.clases||[]).slice(-1)[0]||{};
  $("equipo").innerHTML=estado("Escuela (1 vez al día)",es.ultima_fecha,36,uc.tema)+estado("Cazador (cada 3 h)",ur.fecha&&ur.hora?ur.fecha+"T"+ur.hora:ur.fecha,8,ur.resumen?`${(ur.candidatos||[]).length} candidatos en la última ronda`:"")+estado("Proveedores (11:00 y 19:00)",ul.fecha,30,ul.resumen||"")+estado("Turno Juez (cada 4 h)",ut.fin||ut.inicio||ut.fecha,8,ut.resumen||"");
+ const me=await j("mejoras.json",{mejoras:[]});
+ const todas=fi.fichas||[],nL=todas.filter(f=>f.veredicto=="LISTO").length,nD=todas.filter(f=>f.veredicto=="DESCARTAR").length;
+ const ult=(ca.rondas||[]).slice(-10),vac=ult.filter(r=>!(r.candidatos||[]).length).length;
+ const dropi=turnos.slice(-12).some(t=>(t.fallas||[]).some(x=>/dropi/i.test(String(x))&&/sesi/i.test(String(x))));
+ $("resultado").innerHTML=[["Fichas armadas",todas.length,""],["Listas para poner plata",nL,nL?"ok":"bad"],["Descartadas",nD,""],["Cazas vacías (últimas "+ult.length+")",vac,vac>ult.length/2?"bad":"ok"]].map(([a,b,k])=>`<div class="stat"><span>${a}</span><b class="${k}">${b}</b></div>`).join("");
+ const icon={"hecha":"✅","pendiente":"⏳","más adelante":"🕓"};
+ $("mejoras").innerHTML=(dropi?`<div class="card" style="border-color:var(--bad)"><b class="bad">⚠ Dropi está con la sesión cerrada en el Mac.</b> Abre Chrome, entra a app.dropi.cl con tu cuenta y déjalo abierto. Sin eso el equipo no ve costos reales.</div>`:"")+
+  (me.problema_principal?`<div class="card"><b>El problema principal</b><p style="margin:6px 0 0">${esc(me.problema_principal)}</p></div>`:"")+
+  ((me.mejoras||[]).length?`<div class="card"><b>Lo que vamos a mejorar</b> <span class="sub">(actualizado ${esc(me.actualizado)})</span><ol>${me.mejoras.map(m=>`<li><b>${esc(m.titulo)}</b> <span class="sub">${icon[m.estado]||""} ${esc(m.estado)} · ${m.quien=="dueño"?"lo haces tú":"lo hace el equipo"}</span><br>${esc(m.explicacion)}</li>`).join("")}</ol></div>`:"");
  const fs=(fi.fichas||[]).slice().sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
  const L=fs.filter(f=>f.veredicto=="LISTO"),F=fs.filter(f=>f.veredicto=="FALTA");
  $("listas").innerHTML=L.length?L.map(ficha).join(""):`<div class="card sub">Todavía ninguna. Cuando una esté lista aparece aquí con la plata, la ganancia y lo máximo que puedes perder.</div>`;
