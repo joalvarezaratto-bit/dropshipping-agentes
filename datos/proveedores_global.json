@@ -2427,6 +2427,178 @@
     }
    },
    "resumen": "En Chile el GF07 sale $9.100 (Barrio Meiggs, desde 8, con contacto) y en China US$6,79; a $28.990 deja $845-2.041 por venta: no pasa. Además las reseñas de AliExpress muestran muchos 'no funciona' y 'requiere SIM'."
+  },
+  {
+   "ganador": "G-022",
+   "fecha": "2026-12-14",
+   "nota": "Segunda lectura: cubre lo que faltó el 13-dic (Made-in-China y mayoristas chilenos). AliExpress sigue sin el set exacto (3 búsquedas: ES, EN, 'para mi hija'). Dropi pidió iniciar sesión (no revisado). Dólar estimado $950. Envío desde Made-in-China no publicado (cuenta con envío 0, puede ser más).",
+   "proveedores": [
+    {
+     "origen": "made_in_china",
+     "nombre": "YIWU JINYE IMPORT AND EXPORT CO., LTD (10 años, trading, Diamond Member, Audited Supplier, ISO 9001/BSCI)",
+     "url": "https://chenglan2014.en.made-in-china.com/product/VFGtHQTYuWkE/China-Friendship-Anchor-Compass-Necklace-Good-Luck-Elephant-Pendant-Chain-Necklace-with-Message-Card-Gift-Card.html",
+     "precio": "1,89-4,52",
+     "moneda": "USD",
+     "minimo": 20,
+     "envio_chile": "no publicado",
+     "dias": "muestra 5-7 días de producción",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://chenglan2014.en.made-in-china.com/contact-info.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: 'Contactar con el proveedor' / Chatea ahora (vendedor Sr. Samuel Chai, gerente de ventas)"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Collar de aleación (no acero) con colgante ancla/brújula/elefante + tarjeta de mensaje; no dice caja. Muestra US$10. Dirección Yiwu, Zhejiang."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Kaspi.cl (mayorista, Recoleta)",
+     "url": "https://kaspi.cl/etiqueta-producto/collares-por-mayor/",
+     "precio": 990,
+     "moneda": "CLP",
+     "minimo": "compra mínima $40.000",
+     "envio_chile": "retiro o envío con formulario",
+     "dias": "no leído",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://kaspi.cl/contacto/",
+      "correo": "ventas@kaspi.cl",
+      "whatsapp": "+56963163485 / +56942034671",
+      "telefono": "+56963163485",
+      "instagram": null,
+      "como": "WhatsApp o correo; local Eusebio Lillo 429, Recoleta, Santiago"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Solo el collar de acero (letras, búho, fénix, argollas) a $990; no vende cajitas de joya ni tarjetas (solo cajas de cartón grandes)."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Tienda 1103063406 (cajita kraft/rosa 8x8x1,7 cm)",
+     "url": "https://es.aliexpress.com/item/1005006614869203.html",
+     "precio": 1212,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "estándar $5.758",
+     "dias": "5-10 ene (62,5% ≤ 27 días)",
+     "resenas": "5.000+ vendidos (nota no leída completa)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1103063406",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Insumo: caja de cartón con espacio para tarjeta. Precio normal $1.212 (la ficha mostraba $678 con -44%, no se usa)."
+    }
+   ],
+   "mejor_chile": "Kaspi.cl — collar de acero $990, mínimo $40.000, WhatsApp +56963163485 / ventas@kaspi.cl (solo el collar; caja y tarjeta aparte).",
+   "mejor_afuera": "Sigue siendo Alibaba Dongguan DG Jewelry (CLP 3.277, mín. 12, lectura 13-dic). Nuevo: Made-in-China Yiwu Jinye US$1,89-4,52, mín. 20, aleación (solo por la plataforma).",
+   "mensajes": [
+    {
+     "para": "Yiwu Jinye (Made-in-China, botón Contactar con el proveedor)",
+     "idioma": "en",
+     "texto": "Hello Mr. Samuel Chai! I saw your necklace with message card: https://chenglan2014.en.made-in-china.com/product/VFGtHQTYuWkE/\nI want 20-50 sets shipped to Santiago, Chile.\n1) Price per set for 20, 30 and 50 pcs?\n2) Do you have it in stainless steel (316L) with a heart pendant, a printed card in SPANISH ('Para mi hija') and a small gift box?\n3) Shipping cost and delivery time to Chile by courier (DHL/FedEx)?\n4) Sample price and time?\nThank you!"
+    },
+    {
+     "para": "Kaspi.cl (WhatsApp +56963163485)",
+     "idioma": "es",
+     "texto": "Hola, ¿cómo están? Tengo una tienda online y quiero armar sets de regalo (collar de acero + tarjeta con frase + cajita). Vi sus collares de acero a $990. ¿Tienen colgantes de corazón, estrella o nudo? ¿Qué precio me hacen por 10, 30 y 50 unidades? ¿Tienen stock, emiten factura y cuánto cuesta el despacho dentro de Santiago? ¿Venden también cajitas para collar o tarjetas? Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 2202,
+     "ganancia_por_venta_clp": 7452,
+     "margen_pct": 24.8,
+     "pasa": true,
+     "detalle_por_venta": {
+      "costo_unitario": 2202,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4437
+     },
+     "cpa_maximo_sin_perder_clp": 11961,
+     "cpa_maximo_para_20pct_clp": 7163,
+     "plata": {
+      "muestra_clp": 7202,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 67202,
+      "perdida_maxima_clp": 67202
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 59612
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende.",
+      "OJO: no es Dropi. Es armado propio: collar Kaspi $990 + cajita AliExpress $1.212 (sin tarjeta, precio no encontrado). Hay que comprar stock: mínimo Kaspi $40.000 (~40 collares) + cajas con envío estándar $5.758; la pérdida máxima real sube a ~$110.000-115.000."
+     ]
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 29990,
+     "costo_unitario_puesto_clp": 5110,
+     "ganancia_por_venta_clp": 5008,
+     "margen_pct": 16.7,
+     "pasa": false,
+     "detalle_por_venta": {
+      "costo_unitario": 5110,
+      "flete": 5000,
+      "recaudo": 900,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 3972
+     },
+     "cpa_maximo_sin_perder_clp": 10006,
+     "cpa_maximo_para_20pct_clp": 5208,
+     "plata": {
+      "muestra_clp": 5110,
+      "stock_clp": 102197,
+      "unidades_stock": 20,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 167307,
+      "perdida_maxima_clp": 167307
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 40064
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$90 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 20 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "resumen": "Hoy se sumó un mayorista chileno con contacto directo (Kaspi.cl, collar de acero $990, mínimo $40.000) y una fábrica en Made-in-China (US$4,52, mín. 20, aleación, solo plataforma) que no pasa el margen. El set completo sigue sin proveedor único: armarlo en Chile (Kaspi + cajita AliExpress + tarjeta por cotizar) da ~$7.452 por venta, pero exige comprar stock."
   }
  ]
 }
