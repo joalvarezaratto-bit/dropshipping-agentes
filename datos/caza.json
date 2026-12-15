@@ -747,6 +747,36 @@
    "fuera_por_precio": 5,
    "candidatos": [],
    "resumen": "Ronda sin candidatos (cambio de método: compresores, cámaras solares, auto y herramientas en CL/CO/MX + AliExpress hogar). Todo lo que tiene 30+ días en varias tiendas ya estaba visto o descartado (limpiador a vapor SteamForce 2,6x, foco solar tipo cámara C-016, quita rayones) y lo nuevo es de precio bajo o de una sola tienda (cámara solar WiFi de Hogar Seguro)."
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "04:40",
+   "fuentes": [
+    "meta EC '\"pago contra entrega\" hogar' (~540; 79 leídos: muebles locales, mini plancha (vista), hidrolavadora (vista), escurridor acero 3 niveles ZuHogar (voluminoso), clavadora para concreto Clickazo 27-nov, máquina abdominal Clickazo 28-oct)",
+    "meta ALL 'clavos concreto' (~490; 95 leídos: clavadora manual / pistola de clavos fulminantes en EC Compra Segura desde 23-abr, NexalShop 10-jun, Mini One Pin PE S/60, Pizdo 24-sept, Honduras, Guatemala) + meta CL 'pistola de clavos' (12): Casa Venzzaro desde 4-jul → venzzaro.com FixMaster $49.990 (creado 17-jun) → aliexpress $15.000–19.200 (552/379/341 vendidos, 4,3–4,9): 2,6x, fuera por precio",
+    "venzzaro.com products.json (101 productos): multiplicador de torque TorqueMax $59.990 (16-ago) → meta ALL 'multiplicador de torque' (~56: Surti Todo LM 29-abr, Tecnoagro Nijae 21-sept, Guatemala nov) → aliexpress $18.400–23.700 y pesado: 3,3x, fuera",
+    "meta ES '\"contra reembolso\" hogar' (~1.400; 98 leídos: limpiador a vapor VaporSeguro 11-ago (ya visto SteamForce), FabriClean spray sin agua Oryon 28-jul a 29,99 € (líquido barato), mini aspiradora (vista), chimenea eléctrica (voluminosa), cosmética/verrugas (prohibido))",
+    "meta CL '\"52.990\"' (~230; 61: autos, propiedades, ropa, alimento mascotas: nada)",
+    "cambio de método: dominios de meta CL '\"pagas al recibir\"' (86 anuncios) y '\"paga al recibir\" envío gratis' (79) → products.json de 39 tiendas chilenas filtrando $44.990–60.000 y creados antes del 15-nov (Pulpería Urbana 18 en rango, Mypelix 19, Tienda a un click 15, Alternativas Tools 8, Tendencias Chile 7, Panmark 6, otras 0–4; 3 no respondieron)",
+    "trípode con IA seguimiento automático (Pulpería Urbana $49.990, Room Essentials $31.990 desde 9-jul; meta ALL ~88: papisencasa PE desde 29-dic-2025, Tech Genius 31-jul, Magic Grip 19-ago, RKC Import PE S/169,90, Smith Life MX, Securtienda) → aliexpress mínimo $22.900 de nuevo comprador: 2,2x, fuera",
+    "máquina de boxeo musical (Pulpería Urbana $47.990, Topicks $44.990, Vellyka $37.990; meta ALL ~460: goodmarket VE 4-may, Fajas Miranda 19-may, Punto Shop 24-sept, ALIVA PE, PowerPunch UY, Zaffary CO, EMDO PE) → aliexpress más vendidas $52.100–53.000 (3K+/2K+): fuera",
+    "cortadora de pasto inalámbrica (Pulpería Urbana $45.990–47.990, Correcamino $49.990, Alternativas Tools $44.990) → aliexpress $54.800+: fuera",
+    "pantalla CarPlay/Android Auto 7\" + cámara (Panmark Chile $47.900 desde nov-2025, AutoPanel.cl $89.990 con anuncios desde 13-may, DriveOne AR 17-sept, iSTORE SV 12-jun) → aliexpress $38.000–47.000 (5K+ vendidos): fuera",
+    "guía de bisagras 35 mm (Pulpería Urbana 19 anuncios desde 25-sept, $45.990) → aliexpress $10.685 normal, 800+ vendidos, 4,9: 4,3x → C-031",
+    "dropdata: no (antes de las 9:00)",
+    "Chrome: 3 desconexiones y 1 llamada colgada ~9 min (se reintentó); sin captchas ni inicios de sesión"
+   ],
+   "paises": [
+    "EC",
+    "ES",
+    "CL"
+   ],
+   "leidos": 751,
+   "fuera_por_precio": 7,
+   "candidatos": [
+    "C-031"
+   ],
+   "resumen": "Cambio de método tras 4 rondas en cero: en vez de frases, se leyeron los catálogos Shopify de 39 tiendas chilenas con pago al recibir en el rango $45.000–60.000 y se verificó cada producto en Meta y AliExpress. Salió 1 candidato (guía de bisagras 35 mm, 4,3x); clavadora manual, trípode con IA, máquina de boxeo, multiplicador de torque, cortadora de pasto y pantalla CarPlay se venden mucho pero cuestan demasiado en AliExpress (1–3,3x)."
   }
  ],
  "candidatos": [
@@ -2648,6 +2678,56 @@
     "precio bajo (<$30.000)",
     "Chile solo desde dic-2026",
     "vendidos AliExpress no verificados"
+   ]
+  },
+  {
+   "id": "C-031",
+   "fecha": "2026-12-15",
+   "nombre": "Guía/plantilla de perforación para bisagras de 35 mm con prensa metálica (kit de aluminio para puertas de mueble)",
+   "que_es": "Plantilla de aluminio con prensa que se fija a la puerta del mueble y guía la broca de 35 mm para hacer el agujero de la bisagra cazoleta derecho y a la distancia correcta, sin carpintero.",
+   "por_que_ganador": "Pulpería Urbana (Chile) tiene 19 anuncios activos del producto, el más antiguo desde el 25-sept-2026 (81 días) y varios creativos distintos (señal de que lo está escalando); lo vende a $45.990 (tachado $91.980), producto creado en su tienda el 14-sept-2026. Temu también lo promociona con varios afiliados (nov–dic). En AliExpress el kit de aluminio tiene 800+ vendidos con nota 4,9 y las plantillas plásticas 1K+. Herramienta, liviana, sin batería, se entiende en un video de 10 segundos.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=plantilla%20bisagras&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-25",
+     "anuncios": 19,
+     "precio_local": "$45.990 CLP"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana (Shopify products.json)",
+     "url": "https://pulperiaurbana.cl/products/guia-perforadora-para-bisagras-35mm",
+     "desde": "2026-09-14 (creado en tienda)",
+     "anuncios": 0,
+     "precio_local": "$45.990 (tachado $91.980)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "varios",
+     "tienda": "Afiliados de Temu (tomlovetech1, Bright Buys, electricianalice)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=plantilla%20bisagras&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-11",
+     "anuncios": 8,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 45990,
+   "precio_venta_es": "real (Pulpería Urbana https://pulperiaurbana.cl/products/guia-perforadora-para-bisagras-35mm, $45.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006861863225.html",
+    "precio_usd": "~11 (CLP $10.685 precio normal; $4.766 es de nuevo comprador)",
+    "vendidos": "800+",
+    "nota": 4.9
+   },
+   "multiplo": 4.3,
+   "alertas": [
+    "solo 1 tienda con anuncios 30+ días (Pulpería Urbana); Onetool (21-sept) vende otra guía distinta (de montaje de puertas)",
+    "costo ~23% del precio (apenas sobre el 20%): buscar en Dropi/proveedor más barato",
+    "precio en el piso del rango ($45.990): conviene pack con broca Forstner 35 mm o set de bisagras"
    ]
   }
  ],
