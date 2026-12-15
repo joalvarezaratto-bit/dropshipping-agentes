@@ -2019,6 +2019,62 @@
      "nota": "Descartado: múltiplo 3,3 (<4); en Chile solo desde 3-dic-2026 (<30 días); batería SEC."
     }
    ]
+  },
+  {
+   "id": "G-032",
+   "caza_id": "C-031",
+   "nombre": "Guía/plantilla de perforación para bisagras de 35 mm con prensa metálica (kit de aluminio para puertas de mueble)",
+   "que_es": "Plantilla de aluminio con prensa que se fija a la puerta del mueble y guía la broca de 35 mm para hacer el agujero de la bisagra cazoleta derecho y a la distancia correcta, sin carpintero.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=plantilla%20bisagras&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-25",
+     "anuncios": 19,
+     "precio_local": "$45.990 CLP"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana (Shopify products.json)",
+     "url": "https://pulperiaurbana.cl/products/guia-perforadora-para-bisagras-35mm",
+     "desde": "2026-09-14 (creado en tienda)",
+     "anuncios": 0,
+     "precio_local": "$45.990 (tachado $91.980)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "varios",
+     "tienda": "Afiliados de Temu (tomlovetech1, Bright Buys, electricianalice)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=plantilla%20bisagras&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-11",
+     "anuncios": 8,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 45990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006861863225.html",
+    "precio_usd": "~11 (CLP $10.685 precio normal; $4.766 es de nuevo comprador)",
+    "vendidos": "800+",
+    "nota": 4.9
+   },
+   "multiplo": 4.3,
+   "legal": {
+    "veredicto": "pasa",
+    "notas": "Herramienta manual sin batería; vender solo la guía con prensa; sin marcas (Kreg/Blum/Hettich); fotos propias; informar precio, retracto y garantía."
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-15",
+   "historial": [
+    {
+     "fecha": "2026-12-15",
+     "nota": "Legal pasa; anuncios 81 días en Chile (Pulpería Urbana). Falta proveedor."
+    }
+   ]
   }
  ]
 }
