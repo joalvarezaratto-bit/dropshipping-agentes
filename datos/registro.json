@@ -5657,6 +5657,23 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya dio clase hoy. Sin candidatos nuevos del Cazador; G-032 sigue esperando proveedores y no hay fichas FALTA pendientes."
+  },
+  {
+   "inicio": "2026-12-15T16:28:51Z",
+   "fin": "2026-12-15T16:40:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-032",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [
+    "abogado-del-diablo no devolvió resultado a tiempo para G-032; el Juez descartó solo"
+   ],
+   "resumen": "Escuela ya dio clase hoy; sin candidatos nuevos. G-032 descartado por el Juez: ganancia $2.073 en el medio y el mismo modelo está en Sodimac a $25.990."
   }
  ]
 }

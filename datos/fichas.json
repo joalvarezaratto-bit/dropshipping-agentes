@@ -757,6 +757,58 @@
     "No poner plata en este producto.",
     "Guardar el contacto de Barrio Meiggs por si sirve para otro producto."
    ]
+  },
+  {
+   "id": "G-032",
+   "nombre": "Guía/plantilla de perforación para bisagras 35 mm con prensa",
+   "fecha": "2026-12-15",
+   "veredicto": "DESCARTAR",
+   "puntaje": 2,
+   "por_que": "Sí se vende (Pulpería Urbana, anuncios activos desde 2026-09-25), pero la cuenta no da: con AliExpress JIGHOLE se gana $2.073 por venta (4,5%) en el escenario medio y se pierde $5.585 en el pesimista. Además el mismo modelo está en Sodimac a $25.990 (Falabella $19.990, Líder $21.880, Easy $14.490 en guías similares), casi la mitad de nuestro precio.",
+   "precio_venta_clp": 45990,
+   "ganador": "Pulpería Urbana: 19 anuncios Meta activos desde 2026-09-25 a $45.990 (https://pulperiaurbana.cl/products/guia-perforadora-para-bisagras-35mm). AliExpress 800+ vendidos, nota 4,9 (https://es.aliexpress.com/item/1005006861863225.html).",
+   "opcion_recomendada": "importar",
+   "opciones": {
+    "chile": {
+     "proveedor": "Provelcar",
+     "url": "https://provelcar.cl/products/guia-perforacion-con-prensa-bisagra-35-mm",
+     "costo_unitario": 23900,
+     "ganancia_por_venta": -4593,
+     "margen_pct": -10.0,
+     "plata_total": null,
+     "perdida_maxima": null,
+     "contacto": "ventas@provelcar.cl / +56971387021"
+    },
+    "importar": {
+     "proveedor": "JIGHOLE Official Store (AliExpress)",
+     "url": "https://es.aliexpress.com/item/1005006861863225.html",
+     "costo_unitario": 12718,
+     "ganancia_por_venta": 2073,
+     "margen_pct": 4.5,
+     "plata_total": 136309,
+     "perdida_maxima": 136309,
+     "unidades": 5,
+     "dias": "24-31 dic",
+     "contacto": "mensaje en la tienda de AliExpress"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Provelcar",
+    "url": "https://provelcar.cl/products/guia-perforacion-con-prensa-bisagra-35-mm",
+    "contacto": "ventas@provelcar.cl / +56971387021"
+   },
+   "contactos": [],
+   "mensajes": [],
+   "falta": [],
+   "riesgos": [
+    "Mismo modelo en Sodimac $25.990: el cliente rechazaría contra entrega a $45.990",
+    "Ganancia medio $2.073 (<$3.000 y <20%); pesimista −$5.585",
+    "Oferta 'llevas 2' $61.990 es estimada y sale del rango $45-60 mil",
+    "Pérdida máxima $136.309 pasa el tope de $130.000",
+    "Sin factura ni garantía publicadas"
+   ],
+   "abogado": "(pendiente al guardar; el Abogado no alcanzó a responder, el Juez ya descartó por cuenta y precio en grandes tiendas)",
+   "pasos_dueno": []
   }
  ]
 }
