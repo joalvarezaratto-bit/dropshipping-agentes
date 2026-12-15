@@ -806,6 +806,38 @@
    "fuera_por_precio": 2,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: se repitió el método de catálogos Shopify con 58 tiendas chilenas y se cruzó qué producto venden 2+ tiendas a $45.000–60.000, pero casi todo ya estaba visto (vapor, herramientas TASBEL, cepillo de parrilla, cortador de placas). Lo único nuevo (extractor de rodamientos, masajeador de manos, teclado plegable) no tiene anuncios que lo respalden."
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "09:30",
+   "fuentes": [
+    "dropdata (vista gratis, sesión abierta, solo lectura): top 25 de 14 días (22 ocultos; abiertos: drenaje linfático = suplemento, carillas = C-017, mascarilla facial = cosmético) + Ventas por día (50) + Nuevos ganadores + Oportunidades: lo único nuevo fue el dron avión de combate RC ($8.500 proveedor, 57 ventas/día)",
+    "meta CL 'avión control remoto' (~190; 63: Tendencia Vulk 19-nov, Drop Factory $24.990/39.990 29-nov y otras de fines de nov: todo regalo de Navidad bajo $30.000 → fuera por precio y temporada)",
+    "meta CO '\"pago contra entrega\" masajeador' (~300; 72, 65 antes de dic: masajeador de manos KlikNova COP 79.900 desde 23-oct y Thijustore 9-nov, masajeador de tobillo KlikNova 23-oct, ventosas (visto), cuello Sowi/TENDENCIA.shop (visto), sillas con masajeador lumbar, anticólicos)",
+    "meta CL 'masajeador de piernas' (~430; 47: Kikora anticelulitis desde 8-mar (promesa estética, prohibido), ventosas Antonia te Sugiere (visto))",
+    "meta PE '\"pago contra entrega\" herramienta' (~120; 66, 41 antes de dic: tijera de injertos LINCE (= C-011), guía de cortes para amoladora, pistola de impacto, molino PowerBlade One Tech S/79 desde 1-sept, cuchillo pelador 5 en 1, soldador tipo pistola (visto), Vibra128 (promesa médica), motoguadaña): precio bajo o ya visto",
+    "fuente B: aliexpress más vendidos 'mascota accesorio' (40: guantes de aseo 50K+, alfombra refrescante, pelota rodante recargable 30K+, rascador, zapatos de perro): todo $600–5.800 y ya en vistos",
+    "meta CL '\"45.990\"' (~970; 69: Mercado Libre, ferreterías, Rappi, ópticas: ruido) y 'CL 45.990 pagas al recibir' (~39; 31: drenaje linfático (suplemento), collar girasol $22.990, reloj (= C-019)): nada",
+    "meta MX '\"$899\" \"pago contra entrega\"' (~60; 56: collares de abundancia, cubregarrafón eléctrico, brasieres, alimento de mascota, cosmética): nada",
+    "meta CL 'cámara retroceso' (~1.100; 65: automotoras y radios CarPlay con instalación): nada",
+    "meta CO '\"169.900\" \"pago contra entrega\"' (~27; ropa, escritorio gamer (voluminoso)): nada",
+    "meta CL 'máquina cortar pelo envío gratis' (2) y 'afeitadora' (~170; 60: afeitadora 3 en 1 CompraoK 25-nov, Velisse Go $24.990, MiniShave 2x1, Ripley/marcas): precio bajo",
+    "cambio de método: dominios de meta CL '\"paga al recibir\" regalo' (33 tiendas) → products.json: Shopify devolvió 'local_rate_limited' a casi todas; se leyeron Alternativas Tools (43; en rango: kit termofusora 2000W $49.990, esmeril, sierra de sable, soplador 2 baterías, cortadora de pasto) y El Decoro (250; masajeador portátil 4D $44.990, rack lavaplatos, caja San Valentín)",
+    "meta ALL 'termofusora' (~68: ferreterías y marcas de AR/MX/EC, sin tiendas de dropshipping) → descartada",
+    "meta ALL 'masajeador 4D mano' (~7.900; 46: Zentora Store 12-nov guante masajeador) + aliexpress más vendidos 'masajeador de manos eléctrico' ($18.800–45.700, 7K+/5K+ vendidos, 4,9): 1–2,4x a $44.990 → fuera por precio",
+    "Chrome: sin captchas ni cuelgues; links de anuncios se leyeron solo como dominio para no chocar con el filtro de datos"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "PE",
+    "MX",
+    "ALL"
+   ],
+   "leidos": 1003,
+   "fuera_por_precio": 7,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Dropdata solo abrió productos vetados o ya vistos (el dron avión RC nuevo se vende en Chile solo para Navidad a $24.990–29.990), y Colombia/Perú/México trajeron masajeadores y herramientas baratos o ya vistos. Lo nuevo con señal en 2 tiendas (masajeador de manos con compresión, CO desde 23-oct) cuesta $18.800+ en AliExpress y no llega a 4x; Shopify limitó la lectura de catálogos desde la terminal, conviene hacerla desde Chrome en la próxima ronda."
   }
  ],
  "candidatos": [
@@ -2761,92 +2793,94 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-14",
-  "fuente": "https://www.dropdata.app/dashboard (cuenta gratis del dueño, solo lectura)",
-  "nota": "cierre 13-dic: 13.555 u.; 14-dic: 16.699 u., 1.076 productos, 81 proveedores. Nombres ocultos salvo abiertos (2 llaves gratis: Deep Collagen y Catakor, ambos suplementos).",
+  "fecha": "2026-12-15",
+  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura)",
+  "nota": "15-dic: 20.861 u. del día (+27,1% vs 7 días), 1.047 productos con ventas, 85 proveedores. Top 25 oculto salvo 3 abiertos (gratis del día). Abiertos en Ventas por día: Ventilador de cuello recargable (Xiuju, id 206264, 149/día, $3.800, ya visto y de temporada), Pack 24 parches para várices (promesa médica), Antena TV digital HD (ya C-015), Mariposas luces LED (decoración), Dron avión de combate RC (Vida y Hogar Spa, id 143960, 57/día, $8.500 → Meta CL solo Navidad a $24.990–29.990), lentes de aumento, pastillas limpia lavadora, polvo limpiador de drenaje, guante quitapelos (vistos/baratos). Nuevos ganadores y Oportunidades: solo nombres ya conocidos.",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 3417,
+    "ventas_14d": 3107,
     "precio_proveedor": 2500
    },
    {
     "puesto": 2,
     "nombre": "oculto",
-    "ventas_14d": 2374,
+    "ventas_14d": 2505,
     "precio_proveedor": 5800
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2242,
-    "precio_proveedor": 3500
+    "ventas_14d": 2248,
+    "precio_proveedor": 3800
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 2136,
-    "precio_proveedor": 6500
+    "ventas_14d": 2103,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 5,
     "nombre": "oculto",
-    "ventas_14d": 2098,
-    "precio_proveedor": 3800
+    "ventas_14d": 2095,
+    "precio_proveedor": 6500
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 2027,
+    "ventas_14d": 2050,
     "precio_proveedor": 2500
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1955,
+    "ventas_14d": 1858,
     "precio_proveedor": 2000
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1717,
+    "ventas_14d": 1744,
     "precio_proveedor": 3500
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1453,
-    "precio_proveedor": 3500
+    "ventas_14d": 1623,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1379,
-    "precio_proveedor": 11500
+    "ventas_14d": 1551,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 11,
-    "nombre": "oculto",
-    "ventas_14d": 1379,
-    "precio_proveedor": 4500
+    "nombre": "Aurelys Drenaje Linfático (suplemento, vetado)",
+    "ventas_14d": 1368,
+    "precio_proveedor": 4808,
+    "proveedor": "Neil"
    },
    {
     "puesto": 12,
     "nombre": "oculto",
-    "ventas_14d": 1310,
-    "precio_proveedor": 6000
+    "ventas_14d": 1330,
+    "precio_proveedor": 4500
    },
    {
     "puesto": 13,
-    "nombre": "oculto",
-    "ventas_14d": 1239,
-    "precio_proveedor": 4833
+    "nombre": "GR - Placa dental carillas Snap On Smile (ya C-017)",
+    "ventas_14d": 1210,
+    "precio_proveedor": 1700,
+    "proveedor": "Meibo Cl"
    },
    {
     "puesto": 14,
     "nombre": "oculto",
-    "ventas_14d": 1177,
+    "ventas_14d": 1179,
     "precio_proveedor": 5500
    },
    {
@@ -2858,32 +2892,33 @@
    {
     "puesto": 16,
     "nombre": "oculto",
-    "ventas_14d": 1137,
-    "precio_proveedor": 6000
+    "ventas_14d": 1088,
+    "precio_proveedor": 1600
    },
    {
     "puesto": 17,
     "nombre": "oculto",
-    "ventas_14d": 1097,
-    "precio_proveedor": 1600
+    "ventas_14d": 1088,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 18,
     "nombre": "oculto",
-    "ventas_14d": 1068,
-    "precio_proveedor": 1700
+    "ventas_14d": 1082,
+    "precio_proveedor": 6000
    },
    {
     "puesto": 19,
     "nombre": "oculto",
-    "ventas_14d": 1051,
-    "precio_proveedor": 4600
+    "ventas_14d": 1070,
+    "precio_proveedor": 6200
    },
    {
     "puesto": 20,
-    "nombre": "oculto",
-    "ventas_14d": 1048,
-    "precio_proveedor": 5990
+    "nombre": "Mascarilla facial Max Belle x5 (cosmético, vetado)",
+    "ventas_14d": 1057,
+    "precio_proveedor": 2000,
+    "proveedor": "Jimy"
    },
    {
     "puesto": 21,
@@ -2894,156 +2929,26 @@
    {
     "puesto": 22,
     "nombre": "oculto",
-    "ventas_14d": 1039,
-    "precio_proveedor": 1350
+    "ventas_14d": 1019,
+    "precio_proveedor": 4990
    },
    {
     "puesto": 23,
     "nombre": "oculto",
-    "ventas_14d": 1024,
-    "precio_proveedor": 4990
+    "ventas_14d": 1000,
+    "precio_proveedor": 5990
    },
    {
     "puesto": 24,
     "nombre": "oculto",
-    "ventas_14d": 964,
-    "precio_proveedor": 6200
+    "ventas_14d": 999,
+    "precio_proveedor": 4600
    },
    {
     "puesto": 25,
     "nombre": "oculto",
-    "ventas_14d": 961,
-    "precio_proveedor": 11500
-   }
-  ],
-  "ventas_dia_abiertos": [
-   {
-    "puesto_dia": 7,
-    "nombre": "DEEP COLLAGEN (suplemento, vetado)",
-    "proveedor": "Neil",
-    "id_dropi": 138416,
-    "ventas_dia": 198,
-    "precio_proveedor": 6500
-   },
-   {
-    "puesto_dia": 13,
-    "nombre": "CATAKOR LIPOSOMAL GLUTATHIONE (suplemento, vetado)",
-    "proveedor": "Julian",
-    "id_dropi": 184551,
-    "ventas_dia": 139,
-    "precio_proveedor": 5990
-   },
-   {
-    "puesto_dia": 15,
-    "nombre": "Verano 2 En 1 Aire Caliente Y Frio (ya descartado 14-dic 00:46)",
-    "proveedor": "Xiuju",
-    "id_dropi": 104131,
-    "ventas_dia": 137,
-    "precio_proveedor": 11500
-   },
-   {
-    "puesto_dia": 16,
-    "nombre": "Pizarra Mágica Led Transparente (ya C-025)",
-    "proveedor": "Meibo Cl",
-    "id_dropi": 187553,
-    "ventas_dia": 131,
-    "precio_proveedor": 3900
-   },
-   {
-    "puesto_dia": 23,
-    "nombre": "Lente One Power (gafas multifocales, ya C-004)",
-    "proveedor": "Vida Y Hogar Spa",
-    "id_dropi": 206069,
-    "ventas_dia": 111,
-    "precio_proveedor": 950
-   },
-   {
-    "puesto_dia": 26,
-    "nombre": "Ventilador de Techo con Luz Y Control",
-    "proveedor": "Tao",
-    "id_dropi": 101559,
-    "ventas_dia": 104,
-    "precio_proveedor": 6990
-   },
-   {
-    "puesto_dia": 29,
-    "nombre": "CUCHILLO DE CHEF FINO",
-    "proveedor": "Valentina",
-    "id_dropi": 111820,
-    "ventas_dia": 98,
-    "precio_proveedor": 2228
-   },
-   {
-    "puesto_dia": 32,
-    "nombre": "Máscara de Pestañas (cosmética, vetado)",
-    "proveedor": "Zaga",
-    "id_dropi": 179304,
-    "ventas_dia": 94,
-    "precio_proveedor": 2600
-   },
-   {
-    "puesto_dia": 34,
-    "nombre": "Shampoo Batana (cosmética, vetado)",
-    "proveedor": "Importadora Oferfly",
-    "id_dropi": 126537,
-    "ventas_dia": 87,
-    "precio_proveedor": 3000
-   },
-   {
-    "puesto_dia": 39,
-    "nombre": "pack de 12 Pastillas Limpia Lavadora",
-    "proveedor": "Eliphete",
-    "id_dropi": 75619,
-    "ventas_dia": 79,
-    "precio_proveedor": 800
-   },
-   {
-    "puesto_dia": 40,
-    "nombre": "Serum ácido hialurónico (cosmética, vetado)",
-    "proveedor": "Daniella",
-    "id_dropi": 56923,
-    "ventas_dia": 77,
-    "precio_proveedor": 2960
-   },
-   {
-    "puesto_dia": 43,
-    "nombre": "ANTENA DIGITAL FULL HD 4K (ya C-015)",
-    "proveedor": "Meibo Cl",
-    "id_dropi": 123281,
-    "ventas_dia": 73,
-    "precio_proveedor": 1990
-   },
-   {
-    "puesto_dia": 44,
-    "nombre": "MAQUINA DE BOXEO MUSICAL INTELIGENTE",
-    "proveedor": "Xiuju",
-    "id_dropi": 37011,
-    "ventas_dia": 71,
-    "precio_proveedor": 16990
-   },
-   {
-    "puesto_dia": 48,
-    "nombre": "Carillas snap on smile (ya C-017)",
-    "proveedor": "Meibo Cl",
-    "id_dropi": 47347,
-    "ventas_dia": 69,
-    "precio_proveedor": 1500
-   },
-   {
-    "puesto_dia": 49,
-    "nombre": "x2 Roll-On DORADO",
-    "proveedor": "Oscar",
-    "id_dropi": 184154,
-    "ventas_dia": 69,
-    "precio_proveedor": 4000
-   },
-   {
-    "puesto_dia": 50,
-    "nombre": "Marcador reparación de juntas (ya visto)",
-    "proveedor": "Wowi",
-    "id_dropi": 55924,
-    "ventas_dia": 67,
-    "precio_proveedor": 1800
+    "ventas_14d": 963,
+    "precio_proveedor": 1350
    }
   ]
  }
