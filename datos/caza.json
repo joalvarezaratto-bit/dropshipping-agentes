@@ -838,6 +838,33 @@
    "fuera_por_precio": 7,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Dropdata solo abrió productos vetados o ya vistos (el dron avión RC nuevo se vende en Chile solo para Navidad a $24.990–29.990), y Colombia/Perú/México trajeron masajeadores y herramientas baratos o ya vistos. Lo nuevo con señal en 2 tiendas (masajeador de manos con compresión, CO desde 23-oct) cuesta $18.800+ en AliExpress y no llega a 4x; Shopify limitó la lectura de catálogos desde la terminal, conviene hacerla desde Chrome en la próxima ronda."
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:30",
+   "fuentes": [
+    "meta PE '\"pago contra entrega\" hogar' (~540; 75 leídos: muebles locales (HOME LINE, Mobisco), escurridores ZuHogar (voluminoso, visto), hidrolavadora (vista), cepillo 9 en 1 R-PC (= C-013), pistola de pintura Rhey 8-nov, linterna táctica (vista)): nada nuevo",
+    "meta CL 'pistola de pintura' (~61: Alternativas Tools 4-nov, BiggieShop 8-dic, Todo LevelShop 11-dic, Pulpería Urbana pistola de calor 21-oct) → ya descartada en ronda anterior (aliexpress ~1x); alternativastools.cl la vende a $39.990",
+    "shopify tiendalevelshop.com products.json desde Chrome (250 productos, 31 en $44.000–62.000): adaptador CarPlay inalámbrico $49.990 (27-oct), pistola de pintura $49.990, power bank solar $44.990, mini calentador de agua $52.990 (11-nov), amplificador auditivo (salud), walkie-talkie Baofeng (marca)",
+    "adaptador CarPlay/Android Auto inalámbrico: meta CL 'adaptador carplay' (~69: AutoPanel desde 9-abr a $43.990, Technosun $35.000, Ottocast (marca)) + meta ALL (~3.400: AutoLinkr 4-feb, Carplayrd 8-ago-2025, Portatil Shop RD) → autopanel.cl products.json: $43.990 (creado 2025-04-14), dúo $74.990, 4 en 1 $59.990 → aliexpress más vendidos $17.000–20.800 (CarlinKit 591 vendidos 4,6; genérico 4 en 1 551 vendidos 4,5): 2,4–2,9x, fuera por precio",
+    "meta ALL 'dashcam contra entrega' (~71: dash cam 3 en 1 HomeTech Store PE S/149 desde 15-oct, Var Cars y Bikes CO 24-oct, Euroshop ES 28-ago, Soko Tienda 11-nov, Rcoxew living nov) + meta CL 'dash cam' (~320: marcas y tiendas de EE.UU., Cargraphic Chile) → aliexpress 3 cámaras genérica $20.200–25.500 (nota 4,1–4,4): 2–2,5x, fuera por precio",
+    "meta CL '\"54.990\" \"envío gratis\"' frase exacta (6: lentes, ropa, Swiss Nature Labs (salud)): nada",
+    "meta ALL 'power bank solar' (global, ruido) y meta CL 'cargador solar' (~52: autos, Copec, Hogar Seguro cámara (vista)): sin señal",
+    "meta ES '\"contra reembolso\" 49,99' (~160: pedaleadora hidráulica Jupplies desde 25-ago (= mini pedalera, ya vista), pulsera Bervi, suplementos, limpieza Cuidalia): nada nuevo",
+    "fuente B: amazon movers & shakers bloqueado para la extensión; se usó aliexpress más vendidos 'auto' (17: luces ambientales LED, ampolletas LED de faros (vistas)) → meta CL 'luces ambientales auto' (~34: solo anuncios de novelas): sin señal",
+    "dropdata: no (ya leído hoy en la ronda 09:30)",
+    "Chrome: sin captchas, sin cuelgues; lectura de textos con recorte por filtro, se leyó por partes"
+   ],
+   "paises": [
+    "PE",
+    "CL",
+    "ES",
+    "ALL"
+   ],
+   "leidos": 576,
+   "fuera_por_precio": 2,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: se leyó el catálogo de LevelShop desde Chrome (Shopify sí responde ahí) y se probaron dos productos nuevos con anuncios de meses en varias tiendas (adaptador CarPlay inalámbrico, AutoPanel desde abril; dash cam 3 en 1 en PE/CO/ES), pero en AliExpress cuestan $17.000–25.500 y no llegan a 4x a $45.000–60.000. Perú hogar, España 49,99 € y cargadores solares solo trajeron cosas ya vistas o sin señal."
   }
  ],
  "candidatos": [
