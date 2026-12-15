@@ -13,20 +13,23 @@
     {
      "paso": "Cuánta plata en total pones para probar: alcance para unas 3 pruebas (~$65.000 c/u) más un colchón porque Dropi paga días después de la venta (ej. $250.000 en total), y cuánto es lo máximo que aceptas perder",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Decidido el 14-dic: $250.000 (3 pruebas de ~$65.000 + $20.000 de reserva en Dropi + colchón)."
     },
     {
      "paso": "Cuánto tiempo al día puedes atender WhatsApp y en qué horario (ver guía 6)",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Decidido el 14-dic: mañana y noche (≈7:30–8:30 y 19:00–21:00 en días de semana)."
     },
     {
      "paso": "Quién confirma los pedidos: tú o alguien de confianza",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Decidido el 14-dic: el dueño confirma cada pedido (caben ~10–15 al día)."
     },
     {
      "paso": "Aceptar o no la nueva regla para aprobar productos: precio $45.000–60.000 y que no pierda plata en el escenario malo (ver guía 5)",
@@ -402,8 +405,9 @@
     {
      "paso": "Decidir cuánto aceptas perder antes de parar (sugerencia: $130.000) y dejar $20.000 de reserva para la billetera de Dropi",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Decidido el 14-dic: tope de pérdida $130.000: si se llega, se para todo y se decide con calma una semana después."
     },
     {
      "paso": "Con el panel de Dropi abierto: decidir si el escenario pesimista sube a 40% de rechazo",
@@ -435,9 +439,16 @@
   }
  ],
  "antes_de_cotizar": [
-  "Tus decisiones del bloque 0 que faltan: plata total, tu tiempo y quién confirma (la regla nueva ya está decidida).",
   "Los números reales de Dropi (bloque 4): hoy la calculadora usa estimados y el anuncio por pedido puede ser el doble de lo supuesto.",
   "Las cuentas armadas y tibias (bloque 3): una cuenta nueva necesita semanas antes de gastar.",
   "El inicio de actividades (bloque 2): tú eres el vendedor ante el cliente y el SII."
- ]
+ ],
+ "decisiones_dueno": {
+  "fecha": "2026-12-14",
+  "plata_total_clp": 250000,
+  "tope_perdida_clp": 130000,
+  "reserva_dropi_clp": 20000,
+  "horario_whatsapp": "mañana 7:30–8:30 y noche 19:00–21:00 (días de semana)",
+  "confirma_pedidos": "dueño"
+ }
 }

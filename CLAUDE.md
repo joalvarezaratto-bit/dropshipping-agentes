@@ -6,6 +6,7 @@ El dueño no sabe de dropshipping ni tiene contactos de proveedores: todo se le 
 
 ## Etapa actual: BASES (desde 2026-12-14)
 El dueño decidió **no partir con ningún producto todavía**. Primero se arman las bases: (0) decisiones del dueño (plata total, tiempo, quién confirma, regla de aprobación), (1) aprender cómo funciona, (2) dejar el negocio en regla, (3) armar las cuentas para vender, (4) conseguir números reales, (5) estándar para cotizar (preguntas fijas, puntaje 0–10, 3 escenarios en la calculadora), (6) el día a día. Todo está en `manuales/bases/` y el avance en `datos/bases.json` (se muestra arriba en `fichas.html`).
+- **Decisiones del dueño (2026-12-14):** plata total $250.000 (3 pruebas + $20.000 de reserva en Dropi); **tope de pérdida $130.000** (si se llega, se para todo); el dueño confirma los pedidos por WhatsApp, mañana (7:30–8:30) y noche (19:00–21:00). No proponer gastos que superen esto sin preguntar.
 - El equipo **sigue buscando** productos y armando fichas (la búsqueda nunca para), pero **no se le pide al dueño** que contacte proveedores, pida muestras ni ponga plata hasta que él diga que terminaron las bases. Las fichas LISTO quedan guardadas "para después".
 
 ## Cómo trabaja el equipo (5 puestos)

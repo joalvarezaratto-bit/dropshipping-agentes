@@ -4,5 +4,47 @@
  "cotizaciones": [],
  "muestras": [],
  "aprobaciones": [],
- "ejemplo": {"precios_dropi": [{"id": "P-001", "producto": "...", "precio_proveedor_clp": 0, "fecha": "2026-12-01"}], "cotizaciones": [{"id": "P-001", "proveedor": "...", "precio_unit": "...", "moneda": "USD", "envio": "...", "pedido_minimo": "...", "fecha": "..."}], "muestras": [{"id": "P-001", "resultado": "aprobada|rechazada", "nota": "..."}], "aprobaciones": [{"tipo": "cambio_sugerido|proveedor", "ref": "...", "decision": "si|no"}]}
+ "ejemplo": {
+  "precios_dropi": [
+   {
+    "id": "P-001",
+    "producto": "...",
+    "precio_proveedor_clp": 0,
+    "fecha": "2026-12-01"
+   }
+  ],
+  "cotizaciones": [
+   {
+    "id": "P-001",
+    "proveedor": "...",
+    "precio_unit": "...",
+    "moneda": "USD",
+    "envio": "...",
+    "pedido_minimo": "...",
+    "fecha": "..."
+   }
+  ],
+  "muestras": [
+   {
+    "id": "P-001",
+    "resultado": "aprobada|rechazada",
+    "nota": "..."
+   }
+  ],
+  "aprobaciones": [
+   {
+    "tipo": "cambio_sugerido|proveedor",
+    "ref": "...",
+    "decision": "si|no"
+   }
+  ]
+ },
+ "decisiones": {
+  "fecha": "2026-12-14",
+  "plata_total_clp": 250000,
+  "tope_perdida_clp": 130000,
+  "reserva_dropi_clp": 20000,
+  "horario_whatsapp": "mañana 7:30–8:30 y noche 19:00–21:00 (días de semana)",
+  "confirma_pedidos": "dueño"
+ }
 }

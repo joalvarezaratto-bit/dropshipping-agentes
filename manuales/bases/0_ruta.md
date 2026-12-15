@@ -4,7 +4,7 @@
 > Regla de oro: **no se gasta en anuncios hasta terminar la semana 5.** Hasta entonces el gasto es solo lo de partida (chip, trámites, contador).
 
 ## Semana 1 · Decidir y entender (≈ 2 h, $0)
-- ⬜ Me dices en el chat: **plata total**, **cuánto aceptas perder antes de parar** (sugerencia $130.000), **tu horario para WhatsApp** y **quién confirma pedidos**. (guía 0 del bloque 0, guía 10)
+- ✅ Tus 4 decisiones (14-dic): **$250.000** en total, **tope de pérdida $130.000**, WhatsApp **mañana y noche**, **tú confirmas** los pedidos.
 - ⬜ Leer las lecciones 1 a 4. (guía 1)
 - ⬜ Leer la guía 10 (riesgo real) y la 8 (precio).
 - ⬜ Revisar que tu contrato de trabajo no prohíba tener un negocio. (guía 2)

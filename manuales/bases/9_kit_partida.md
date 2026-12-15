@@ -37,7 +37,7 @@
 > ¡Hola! 👋 Gracias por escribir a Casa Resuelve. Te respondemos en un ratito 😊 Mientras, cuéntame: ¿qué producto te interesa y a qué comuna lo enviamos?
 
 **Mensaje de ausencia** (fuera de tu horario):
-> ¡Hola! Ahora no estamos conectados, pero te respondemos [HORA, ej. "hoy desde las 19:00" / "mañana a primera hora"]. Recuerda: pagas al recibir 🚚💵
+> ¡Hola! Ahora no estamos conectados, pero te respondemos hoy desde las 19:00 (o mañana desde las 7:30 si escribes de noche). Recuerda: pagas al recibir 🚚💵
 
 **Respuestas rápidas** (se usan escribiendo "/" + el atajo):
 | Atajo | Texto |
@@ -60,6 +60,6 @@
 > - **Garantía legal:** si el producto tiene una falla, dentro de **6 meses** puedes elegir cambio, reparación o devolución de la plata.
 > - **Si llega dañado:** mándanos una foto por WhatsApp el mismo día y lo solucionamos.
 > - **Pago:** pagas al recibir. Te enviamos la boleta electrónica por WhatsApp o correo.
-> - **Contacto:** WhatsApp [NÚMERO], de [HORARIO].
+> - **Contacto:** WhatsApp [NÚMERO], lunes a viernes 7:30–8:30 y 19:00–21:00.
 
 **Para ti (no se publica):** lo que el proveedor no cubra (ej. FomoStore da solo 10 días de garantía) lo pagas tú. Por eso la pregunta 6 de la guía 5 (garantía del proveedor) es obligatoria antes de elegir producto. [contador/abogado: cómo se devuelve la plata de un retracto en contra entrega]
