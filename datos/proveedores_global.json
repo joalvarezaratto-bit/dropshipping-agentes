@@ -2599,6 +2599,556 @@
     }
    },
    "resumen": "Hoy se sumó un mayorista chileno con contacto directo (Kaspi.cl, collar de acero $990, mínimo $40.000) y una fábrica en Made-in-China (US$4,52, mín. 20, aleación, solo plataforma) que no pasa el margen. El set completo sigue sin proveedor único: armarlo en Chile (Kaspi + cajita AliExpress + tarjeta por cotizar) da ~$7.452 por venta, pero exige comprar stock."
+  },
+  {
+   "ganador": "G-032",
+   "fecha": "2026-12-15",
+   "nota": "CJ Dropshipping pidió verificación humana (captcha, no resuelto: no revisado). Dropi pidió iniciar sesión (no revisado). Made-in-China no revisado (Alibaba sí tiene el modelo). Dólar estimado $950 por la calculadora. OJO: el mismo modelo (gris con prensa roja + broca) se vende en Sodimac a $25.990 (vendedor J&F, 4,7 con 6 opiniones) https://www.sodimac.cl/sodimac-cl/articulo/144964307/ ; Google muestra además Falabella $19.990, Líder $21.880 y Easy $14.490 en guías similares. Eso choca con la regla 'no está más barato en grandes tiendas' (bases 5, sección 1) a $45.990.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "JIGHOLE Official Store (marca JIGHOLE)",
+     "url": "https://es.aliexpress.com/item/1005006861863225.html",
+     "precio": 10685,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "24-31 dic (pedido 15-dic)",
+     "resenas": "4,9 · 91 valoraciones · 800+ vendidos; etiquetas: alta calidad (6), bien hecho (3), entrega rápida (3)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005006861863225.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (JIGHOLE Official Store, desde el link del producto)"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 6,
+     "nota": "Es el link del ganador: aluminio negro con prensa roja (Type C). .685 es precio normal; .766 es solo nuevo comprador (no se usa). Variantes: Type A Gray y Type D con broca 35 mm (precio de la D no leído). Certificación CE. Factura, stock, garantía: no publicados (AliExpress: reembolso si llega dañado o no llega en 45 días). Puntaje: ganancia medio 2/4 (importando 30), mismo modelo 2, despacho/stock 1, respuesta no medida 0, factura 0, garantía 1 (protección AliExpress)."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "GDART Official Store",
+     "url": "https://es.aliexpress.com/item/1005006919377068.html",
+     "precio": 24200,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "23-30 dic",
+     "resenas": "4,8 · 41 valoraciones · 475 vendidos; etiquetas: buena relación calidad-precio, entrega rápida, funciona bien, diseño atractivo, broca suelta (1)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005006919377068.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (GDART Official Store)"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 3,
+     "nota": "Mismo diseño en gris con prensa roja, set con broca. .200 es precio de promo 'Termina' (.000 c/u desde 2); precio 'normal' tachado .058 no creíble. Más caro que JIGHOLE: solo respaldo."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Tienda sin nombre leído (versión roja)",
+     "url": "https://es.aliexpress.com/item/1005007973988835.html",
+     "precio": 9400,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído",
+     "dias": "24 dic-4 ene",
+     "resenas": "4,6 · 28 valoraciones · 188 vendidos; alta calidad (2), bien diseñado (2), mala calidad (1)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005007973988835.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "parecido",
+     "puntaje": 2,
+     "nota": "Guía roja de aluminio con prensa, diseño distinto al anuncio. Precio de promo 'Termina' (tachado .207)."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Shenzhen Taihe Technology Co., Ltd. (5 años, fabricante y trading, responde ≤1 h, 99,5% a tiempo, tienda 4,8/5 con 1.242 opiniones)",
+     "url": "https://www.alibaba.com/product-detail/x_1601986875458.html",
+     "precio": "15.294 (50-99) / 14.766 (100-499) / 14.239 (≥500)",
+     "moneda": "CLP",
+     "minimo": 50,
+     "envio_chile": "no publicado (por definir con el proveedor)",
+     "dias": "no publicado",
+     "resenas": "producto sin reseñas; tienda 4,8/5 (1.242)",
+     "contacto": {
+      "web": "https://taihetech.en.alibaba.com/contactinfo.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Contact Supplier / Chatea ahora en Alibaba"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 4,
+     "nota": "Mismo modelo (negro + rojo, prensa rápida, broca, llaves). Garantía: 'Sin garantía'. OEM/ODM. Más caro por unidad que AliExpress JIGHOLE y mínimo 50: no conviene para partir. Cuenta con USD 16,1 + envío estimado USD 60 da −$514 en escenario medio."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Matthew Industry Ltd. (10 años, trading, tienda 4,7/5 con 499 opiniones, responde ≤4 h)",
+     "url": "https://www.alibaba.com/product-detail/x_1600623318475.html",
+     "precio": 21727,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis hasta CLP 21.095",
+     "dias": "entrega antes del 27 ene",
+     "resenas": "producto sin reseñas",
+     "contacto": {
+      "web": "https://www.alibaba.com/product-detail/x_1600623318475.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: Chatea ahora en Alibaba"
+     },
+     "mismo_modelo": "parecido",
+     "puntaje": 2,
+     "nota": "Guía azul de aluminio 6061 con prensa, broca y llave; garantía 3 meses; estuche duro. Diseño distinto."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Yantai Maxtool Imp.& Exp. Co., Ltd. (9 años, trading)",
+     "url": "https://www.alibaba.com/product-detail/x_1601617037990.html",
+     "precio": "2.595-4.810",
+     "moneda": "CLP",
+     "minimo": 30,
+     "envio_chile": "no publicado",
+     "dias": "no publicado",
+     "resenas": "70 vendidos; tienda 4,8/5 (662)",
+     "contacto": {
+      "web": "https://www.alibaba.com/product-detail/x_1601617037990.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma"
+     },
+     "mismo_modelo": "parecido",
+     "puntaje": 1,
+     "nota": "NO sirve: es placa localizadora sin prensa (otro producto)."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Provelcar (herrajes y accesorios de mobiliario)",
+     "url": "https://provelcar.cl/products/guia-perforacion-con-prensa-bisagra-35-mm",
+     "precio": 23900,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "despacho gratis Santiago sobre $150.000",
+     "dias": "se envía en 1-3 días hábiles",
+     "resenas": "no publica",
+     "contacto": {
+      "web": "https://provelcar.cl/pages/contacto",
+      "correo": "ventas@provelcar.cl",
+      "whatsapp": "+56971387021",
+      "telefono": "+562 2222 3752",
+      "instagram": "@provelcar",
+      "como": "correo o WhatsApp"
+     },
+     "mismo_modelo": "parecido",
+     "puntaje": 3,
+     "nota": "Precio al público (no publica precio por mayor). Guía con prensa y perilla naranja, broca con tope: diseño distinto al anuncio. En stock. También tiene versión doble prensa $28.990 (agotada). Factura y garantía no publicadas ('Cambios y devoluciones')."
+    }
+   ],
+   "mejor_afuera": "JIGHOLE Official Store (AliExpress) — $10.685, mismo modelo, envío gratis, 24-31 dic",
+   "mejor_chile": "Provelcar — $23.900 al público (modelo parecido), ventas@provelcar.cl / WhatsApp +56971387021",
+   "mensajes": [
+    {
+     "para": "JIGHOLE Official Store (AliExpress, mensaje en la tienda) y de respaldo Shenzhen Taihe (Alibaba, Chatea ahora)",
+     "idioma": "en",
+     "texto": "Hello, I sell in Chile (cash on delivery, online ads). I am interested in your 35mm hinge drilling jig kit, aluminum with toggle clamp (Type C): https://es.aliexpress.com/item/1005006861863225.html . Please tell me: 1) price for 10 / 30 / 50 units, and price of the version with the 35mm drill bit; 2) shipping cost and time to Santiago, Chile by courier; 3) is it exactly this model? Please send a real video; 4) sample price; 5) warranty if items arrive broken; 6) do you have stock for 200+ units? Thank you."
+    },
+    {
+     "para": "Provelcar (ventas@provelcar.cl o WhatsApp +56971387021)",
+     "idioma": "es",
+     "texto": "Hola, soy [nombre de la tienda]. Vendo por anuncios con pago contra entrega en todo Chile y me interesa su Guía perforación bisagra 35 mm (código 17060000, https://provelcar.cl/products/guia-perforacion-con-prensa-bisagra-35-mm). Antes de partir quiero confirmar: 1) precio por 10, 30 y 50 unidades; 2) si tienen también la versión de aluminio con prensa roja de palanca (me pueden mandar un video real?); 3) si dan factura; 4) stock y cada cuánto reponen; 5) en cuántos días despachan a Santiago; 6) garantía (días y cómo se hace el cambio) y qué pasa si llega roto. Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 45990,
+     "costo_unitario_puesto_clp": 23900,
+     "ganancia_por_venta_clp": 2183,
+     "margen_pct": 4.7,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": false,
+     "detalle_por_venta": {
+      "costo_unitario": 23900,
+      "flete": 5000,
+      "recaudo": 1380,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 3527
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 61990,
+      "ganancia_pack_2_clp": -4935,
+      "margen_pack_2_pct": -8.0,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 48,
+      "margen_pedido_promedio_pct": 0.1,
+      "pasa_con_oferta2": false,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 4000,
+        "recaudo": 0.03,
+        "factura": true
+       },
+       "ganancia_1_clp": 5889,
+       "margen_1_pct": 12.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": 3754
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 5000,
+        "recaudo": 0.04,
+        "factura": true
+       },
+       "ganancia_1_clp": -777,
+       "margen_1_pct": -1.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": -2960
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 6500,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -16767,
+       "margen_1_pct": -36.5,
+       "ganancia_pedido_promedio_con_oferta2_clp": -20143
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "cpa_maximo_sin_perder_clp": 7747,
+     "cpa_maximo_para_20pct_clp": 388,
+     "plata": {
+      "muestra_clp": 28900,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 88900,
+      "perdida_maxima_clp": 88900
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 17467
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ],
+     "_entrada": "--precio 45990 --dropi 23900 (Provelcar precio público)"
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 45990,
+     "costo_unitario_puesto_clp": 12718,
+     "ganancia_por_venta_clp": 11580,
+     "margen_pct": 25.2,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 12718,
+      "flete": 5000,
+      "recaudo": 1380,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 5312
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 61990,
+      "ganancia_pack_2_clp": 13858,
+      "margen_pack_2_pct": 22.4,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 12263,
+      "margen_pedido_promedio_pct": 24.1,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 4000,
+        "recaudo": 0.03,
+        "factura": true
+       },
+       "ganancia_1_clp": 15286,
+       "margen_1_pct": 33.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 15969
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 5000,
+        "recaudo": 0.04,
+        "factura": true
+       },
+       "ganancia_1_clp": 8620,
+       "margen_1_pct": 18.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 9255
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 6500,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -5585,
+       "margen_1_pct": -12.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": -5607
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "cpa_maximo_sin_perder_clp": 15264,
+     "cpa_maximo_para_20pct_clp": 7905,
+     "plata": {
+      "muestra_clp": 12718,
+      "stock_clp": 381544,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 454262,
+      "perdida_maxima_clp": 454262
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 92639
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$338 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ],
+     "_entrada": "--precio 45990 --usd 11.25 --envio_usd 0 --unidades 30 (JIGHOLE AliExpress $10.685 ≈ USD 11,25 al $950)"
+    },
+    "importar_alibaba_taihe": {
+     "modo": "importar",
+     "precio_venta_clp": 45990,
+     "costo_unitario_puesto_clp": 23131,
+     "ganancia_por_venta_clp": 2446,
+     "margen_pct": 5.3,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": false,
+     "detalle_por_venta": {
+      "costo_unitario": 23131,
+      "flete": 5000,
+      "recaudo": 1380,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 4033
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 61990,
+      "ganancia_pack_2_clp": -4409,
+      "margen_pack_2_pct": -7.1,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 390,
+      "margen_pedido_promedio_pct": 0.8,
+      "pasa_con_oferta2": false,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 4000,
+        "recaudo": 0.03,
+        "factura": true
+       },
+       "ganancia_1_clp": 6152,
+       "margen_1_pct": 13.4,
+       "ganancia_pedido_promedio_con_oferta2_clp": 4095
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 5000,
+        "recaudo": 0.04,
+        "factura": true
+       },
+       "ganancia_1_clp": -514,
+       "margen_1_pct": -1.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": -2618
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 6500,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -15998,
+       "margen_1_pct": -34.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -19144
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "cpa_maximo_sin_perder_clp": 7957,
+     "cpa_maximo_para_20pct_clp": 599,
+     "plata": {
+      "muestra_clp": 35159,
+      "stock_clp": 1156555,
+      "unidades_stock": 50,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 1251714,
+      "perdida_maxima_clp": 1251714
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 19570
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$865 (> US$500): importación formal; arancel 6% + agente de aduana ~$120,000 (ESTIMADO).",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 50 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ],
+     "_entrada": "--precio 45990 --usd 16.1 --envio_usd 60 --unidades 50 (envío ESTIMADO, no publicado)"
+    }
+   },
+   "escenarios": {
+    "chile": {
+     "optimista": {
+      "supuestos": {
+       "cpa": 5000,
+       "rechazo": 0.15,
+       "flete": 4000,
+       "recaudo": 0.03,
+       "factura": true
+      },
+      "ganancia_1_clp": 5889,
+      "margen_1_pct": 12.8,
+      "ganancia_pedido_promedio_con_oferta2_clp": 3754
+     },
+     "medio": {
+      "supuestos": {
+       "cpa": 8000,
+       "rechazo": 0.2,
+       "flete": 5000,
+       "recaudo": 0.04,
+       "factura": true
+      },
+      "ganancia_1_clp": -777,
+      "margen_1_pct": -1.7,
+      "ganancia_pedido_promedio_con_oferta2_clp": -2960
+     },
+     "pesimista": {
+      "supuestos": {
+       "cpa": 12000,
+       "rechazo": 0.3,
+       "flete": 6500,
+       "recaudo": 0.05,
+       "factura": false
+      },
+      "ganancia_1_clp": -16767,
+      "margen_1_pct": -36.5,
+      "ganancia_pedido_promedio_con_oferta2_clp": -20143
+     }
+    },
+    "importar": {
+     "optimista": {
+      "supuestos": {
+       "cpa": 5000,
+       "rechazo": 0.15,
+       "flete": 4000,
+       "recaudo": 0.03,
+       "factura": true
+      },
+      "ganancia_1_clp": 15286,
+      "margen_1_pct": 33.2,
+      "ganancia_pedido_promedio_con_oferta2_clp": 15969
+     },
+     "medio": {
+      "supuestos": {
+       "cpa": 8000,
+       "rechazo": 0.2,
+       "flete": 5000,
+       "recaudo": 0.04,
+       "factura": true
+      },
+      "ganancia_1_clp": 8620,
+      "margen_1_pct": 18.7,
+      "ganancia_pedido_promedio_con_oferta2_clp": 9255
+     },
+     "pesimista": {
+      "supuestos": {
+       "cpa": 12000,
+       "rechazo": 0.3,
+       "flete": 6500,
+       "recaudo": 0.05,
+       "factura": false
+      },
+      "ganancia_1_clp": -5585,
+      "margen_1_pct": -12.1,
+      "ganancia_pedido_promedio_con_oferta2_clp": -5607
+     }
+    }
+   },
+   "pasa_escenario_medio": {
+    "chile": false,
+    "importar": false
+   },
+   "no_pierde_en_pesimista": {
+    "chile": false,
+    "importar": false
+   },
+   "resumen": "El mejor proveedor es JIGHOLE en AliExpress (mismo modelo, $10.685, envío gratis): importando 30 unidades gana ~$8.620 por venta en el escenario medio, pero pierde $5.585 en el pesimista y exige poner ~$454.000. En Chile solo hay precio al público (Provelcar $23.900) que deja pérdida en el medio, y el mismo modelo está a $25.990 en Sodimac, lo que pone en duda vender a $45.990."
   }
  ]
 }
