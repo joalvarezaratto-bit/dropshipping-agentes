@@ -896,6 +896,37 @@
    "fuera_por_precio": 3,
    "candidatos": [],
    "resumen": "Ronda sin candidatos (cambio de método: proyectores, solar, mascotas no comida y auto en CO/MX/EC/ES/CL + MercadoLibre y AliExpress organizador). Lo único nuevo con varias tiendas y meses de anuncios fue el proyector HY300 (CO desde abril), pero en AliExpress cuesta lo mismo que se vendería en Chile, y el ventilador solar con lámpara es de verano."
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "18:30",
+   "fuentes": [
+    "meta CL 'bebedero gatos' (~26; 24: PodGats (marca propia, $30.000) 16-sept, Felinus.cl 8-sept, AuroClara $24.990, BioPetsco, Petnova): ya en vistos (fuente para gato) y bajo $45.000",
+    "meta CL 'maletín herramientas pagas al recibir' (~5): nada",
+    "meta CL 'cerradura huella' (~200; 66, 61 antes del 15-nov: Domótiz, Owpen, Kustodia, EZVIZ, cerrajerías con instalación): sin señal de dropshipping",
+    "meta CL 'pagas al recibir envío gratis' solo videos (~8.200; 103 leídos, 61 con 30+ días: papel adhesivo de cocina 2x1 Hogar y Chiches desde 20-mar, destapa desagües, lona Trendo $29.990 (vista), cajas JAYE $29.500, mini lavadora Hema (vista), cortadora de bordes Correcaminos $49.990 (evaluada), cosmética/salud (prohibido))",
+    "meta MX '\"pago contra entrega\" \"1,199\"' (~52; 49: cosmética, drenaje linfático, zapatos): nada",
+    "fuente B: aliexpress más vendidos 'deporte' (bandas elásticas, fortalecedor de agarre, leggings): todo barato",
+    "meta ALL 'lijadora inalámbrica' (~81; 47: ferreterías Truper/Pretul, kits 20V de marca, K3 Q399): sin señal de dropshipping",
+    "meta CL 'papel adhesivo cocina' (~27; 25: Hogar y Chiches 20-mar, 1Click Store 24-oct, G&G Co. Marmoroll 2x1 10-dic, Pulpería Urbana 13-dic) + meta ALL 'papel aluminio adhesivo cocina' (~220; 85, 35 con 30+ días en 12 tiendas de CL/PE/CO/PY/ES) → hogarychicheschile.cl .json $19.990 2x1 → aliexpress $2.330–4.807 (1K+, 4,6) → C-032 como pack x3",
+    "dropdata: no (ya leído hoy en la ronda 09:30)",
+    "Chrome: sin captchas ni cuelgues; el filtro de datos bloqueó lecturas con nombres de dominio, se leyó sin ellos"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "ALL",
+    "PE",
+    "CO",
+    "PY",
+    "ES"
+   ],
+   "leidos": 413,
+   "fuera_por_precio": 8,
+   "candidatos": [
+    "C-032"
+   ],
+   "resumen": "Cambio de método tras 5 rondas en cero: mascotas no comida, cerraduras, búsqueda solo de videos y precio en México. Salió 1 candidato por la vía 'ganador barato para pack': papel adhesivo antigrasa de cocina, con 12 tiendas en 5 países anunciando 30+ días y ya vendido en 2x1 (CL) y 3x (PE), aunque a $44.990 por 3 queda en ~3,1x si el rollo cuesta $4.807."
   }
  ],
  "candidatos": [
@@ -2847,6 +2878,135 @@
     "solo 1 tienda con anuncios 30+ días (Pulpería Urbana); Onetool (21-sept) vende otra guía distinta (de montaje de puertas)",
     "costo ~23% del precio (apenas sobre el 20%): buscar en Dropi/proveedor más barato",
     "precio en el piso del rango ($45.990): conviene pack con broca Forstner 35 mm o set de bisagras"
+   ]
+  },
+  {
+   "id": "C-032",
+   "fecha": "2026-12-15",
+   "nombre": "Papel adhesivo de aluminio antigrasa para cocina (rollo 40 cm, cortable) — pack x3",
+   "que_es": "Rollo de papel de aluminio autoadhesivo e impermeable que se pega en muros, cubiertas y muebles junto a la cocina para que la grasa y las salpicaduras se limpien con un paño.",
+   "por_que_ganador": "12 tiendas con anuncios activos de 30+ días en Chile, Perú, Colombia, Paraguay y España (la más antigua desde 20-mar-2026); en Chile Hogar y Chiches lo vende en 2x1 y en Perú Igor Shop en 3x S/79,90, o sea el mercado ya lo vende en pack. Es barato (AliExpress ~$2.300–4.800), así que entra como 'ganador barato para pack'.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hogar y Chiches",
+     "url": "https://hogarychicheschile.cl/products/papel-de-cocina-adhesivo",
+     "desde": "2026-03-20",
+     "anuncios": 1,
+     "precio_local": 19990,
+     "nota": "PROMO 2X1, envío gratis, pagas al recibir; producto creado en Shopify 2023-08-18, precio tachado $26.990",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Smart Ventas",
+     "desde": "2026-06-21",
+     "precio_local": "$25 (moneda no indicada)",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Tienda El Bazar",
+     "desde": "2026-09-26",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Importadora Meland",
+     "desde": "2026-10-07",
+     "precio_local": "$25",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Igor Shop",
+     "desde": "2026-10-13",
+     "precio_local": "3x S/79,90",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Mega Ofertas",
+     "desde": "2026-10-13",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Original España",
+     "desde": "2026-10-20",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "ImpermeabilizaYa",
+     "desde": "2026-10-22",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Serene Store",
+     "desde": "2026-11-03",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PY",
+     "tienda": "TLlegapy",
+     "desde": "2026-11-08",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Equipa tu hogar",
+     "desde": "2026-11-10",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Dipper Shop",
+     "desde": "2026-11-11",
+     "precio_local": "$69.900 (COP)",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "G&G Co. (Marmoroll 2x1) y Pulpería Urbana",
+     "desde": "2026-12-10 / 2026-12-13",
+     "nota": "recién empezaron: más tiendas chilenas entrando",
+     "leido": "2026-12-15"
+    }
+   ],
+   "precio_venta_chile_clp": 19990,
+   "precio_venta_es": "real (Hogar y Chiches 2x1 a $19.990: https://hogarychicheschile.cl/products/papel-de-cocina-adhesivo); para el filtro de precio va como pack x3 a $44.990 (estimado, no visto en Chile)",
+   "pack": {
+    "unidades": 3,
+    "precio_pack_sugerido": 44990
+   },
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007659251392.html",
+    "precio_usd": null,
+    "precio_clp": 4807,
+    "vendidos": "1.000+",
+    "nota": 4.6,
+    "detalle": "precio normal en la lista de más vendidos (nuevo comprador $4.566); en la ficha 40cm x 1m sale $2.594 solo para nuevo comprador. Otras: 1005010339042597 $3.480 (262 vendidos, 4,4) y una de 40 cm a $2.330 (1K+, 4,6). Medida exacta del precio $4.807 no confirmada."
+   },
+   "multiplo": 3.1,
+   "alertas": [
+    "pack: 3 rollos a $44.990 → costo ~$14.400 (3x $4.807) = 3,1x; con la de $2.330 sería 6,4x: el proveedor debe confirmar medida y precio",
+    "verificar medida del rollo que vende Hogar y Chiches (no la indica)",
+    "solo 1 tienda chilena con 30+ días (las otras 2 son de dic)"
    ]
   }
  ],
