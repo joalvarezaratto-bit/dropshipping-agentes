@@ -985,6 +985,43 @@
    "fuera_por_precio": 2,
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Ecuador hogar, Perú y México herramientas, y Chile por precio, 2x1 y masajeadores solo trajeron cosas ya vistas o bajo $45.000. Lo único nuevo con meses de anuncios fue la llave de impacto inalámbrica a $49.990 (Alternativas Tools desde junio), pero en AliExpress cuesta $39.400+ (~1,3x)."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "03:30",
+   "fuentes": [
+    "meta CL '\"54.990\" \"envío gratis\"' (~58; 55 leídos, 23 con 30+ días: drenaje linfático Mega Mercado/Detodo/Carlita (suplemento, prohibido), audífonos Sleve, gafas): nada",
+    "meta CL '\"pagas al recibir\" cámara' (~160; 50 leídos, 5 con 30+ días: quita rayones Tienda de Cositas (= C-033), limpiador de oídos con cámara Pulpería Urbana 20-oct)",
+    "meta ALL 'limpiador de oídos cámara' (~50; 46 leídos, 15 con 30+ días: DeepClean CR 22-feb, Hartec 22-jun, El remate 15-jul, Chile TendFlux 9-oct, QUÉ NOTA 29-oct, Gruponatic PE, Guaraní Shop) → tendflux.store products.json $29.990/tachado $59.990 (creado 2026-10-05) → aliexpress más vendidos 'limpiador de oídos con cámara' (14 leídos: 7K+/6K+/5K+ vendidos, normal $5.675–13.650) → C-034 como pack x2",
+    "meta CL 'limpiador de oídos' (~35; 32 leídos: TendFlux 8 anuncios, Klum (gotas para mascota), Oído Sano (dic)): 2 tiendas chilenas con 30+ días",
+    "meta CO '\"pago contra entrega\" masajeador' (~300; 63 leídos, 47 con 30+ días: pistola de percusión Sowi, térmico de rodilla, ventosas, cuello, lumbar con posapiés COP 399.000): ya vistos",
+    "meta CL 'solar \"pagas al recibir\"' (~320; 58 leídos, 21 con 30+ días: kit solar de emergencia (panel + 3 ampolletas + linterna + USB) Trendo Chile $34.990 desde 7-nov, ahuyentador solar de gatos Faro Express, malla sombra Atacama Entregas)",
+    "meta ALL 'kit solar ampolletas' (~24: solo Trendo en Chile) y 'kit panel solar bombillos contra entrega' (~33; 29: Click Buy 13-sept, Variedades 28-sept (200W), Compraya express 4-nov, Nova colombia 3-nov, Premistore/GlobalShoppy COP 169.900, Mundo Ofertas Ecuador) → en Chile $34.990 y costo sobre $5.000: fuera por precio",
+    "meta MX '\"pago contra entrega\" cámara' (~610; 64 leídos, 12 con 30+ días: cámara ampolleta 360, dashcam 3 canales, BlackBox (vistas)): nada",
+    "fuente B: aliexpress más vendidos 'regalo' (20: llaveros, peluches de marcas, bisutería): no sirve",
+    "meta PE '\"pago contra entrega\" hogar' (~550; 66 leídos, 51 con 30+ días: escurridor 3 pisos ZuHogar / Futuro Line S/270 (grande, no cabe en caja de zapatos), reflector solar Oferta Online S/119, cepillo 9 en 1 R-PC (= C-013), repelente ultrasónico (visto), muebles): nada",
+    "meta CL 'reflector solar' (~16: Magnus Pro Chile $33.990 desde 20-nov, fábricas chinas): fuera por precio",
+    "meta CL '\"49.990\" \"contra entrega\"' (~4: Atrevitty regalos dic): nada",
+    "meta ES '\"contra reembolso\" \"49,99\"' (~390; 78 leídos, 19 con 30+ días: pedaleadora hidráulica Jupplies (vista), pulsera Bervi, suplementos, Cuidalia vapor (visto)): nada",
+    "meta CO '\"pago contra entrega\" aspiradora' (~140; 73 leídos, 48 con 30+ días: combos aspiradora+hidrolavadora Sowi/Zunto 48V (vistos), aspiradora 3 en 1 Tool market (vista), guante quita pelos Domi Stile (visto), combo trapero Baratico COP 150.000): nada nuevo",
+    "dropdata: no (ronda antes de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión en rondas anteriores)",
+    "Chrome: sin captchas ni cuelgues"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "MX",
+    "PE",
+    "ES",
+    "ALL"
+   ],
+   "leidos": 684,
+   "fuera_por_precio": 2,
+   "candidatos": [
+    "C-034"
+   ],
+   "resumen": "Cambio de método tras ronda en cero: cámaras, solar, masajeadores, aspiradoras y precio en CL/CO/MX/PE/ES. Salió 1 candidato por la vía de pack: limpiador de oídos con cámara (2 tiendas chilenas con 30+ días a $29.990, otras desde febrero; AliExpress 6K+ vendidos a ~$5.675); el kit solar de emergencia y el reflector solar quedaron fuera por precio."
   }
  ],
  "candidatos": [
@@ -3140,6 +3177,97 @@
     "Solo rayones superficiales: no prometer que borra rayones profundos",
     "Múltiplo 3,8x con precio normal (8,2x con la oferta de hoy): justo bajo 4x, conviene cotizar en Dropi/CJ",
     "Ya muy anunciado en Chile (competencia)"
+   ]
+  },
+  {
+   "id": "C-034",
+   "fecha": "2026-12-16",
+   "nombre": "Limpiador de oídos inalámbrico con cámara HD y luz (otoscopio WiFi al celular, recargable) — pack x2",
+   "que_es": "Palillo recargable con mini cámara y luz LED en la punta que transmite al celular por WiFi; trae cucharillas de silicona intercambiables para sacar cera viendo lo que se hace.",
+   "por_que_ganador": "Anunciado activamente por varias tiendas desde febrero–octubre (Costa Rica feb, otras jun–jul, Chile oct) y por 2 tiendas chilenas con 30+ días; en AliExpress 6K+ vendidos nota 4,6. En Chile se vende solo a $29.990 (tachado $59.990), así que entra por la vía 'ganador barato para pack' (x2 por $49.990, 'uno para cada uno en la casa').",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Chile TendFlux (tendflux.store)",
+     "url": "https://tendflux.store/products/otoscopio-limpiador-oidos-luz-camara-hd",
+     "desde": "2026-10-09",
+     "anuncios": 8,
+     "precio_local": "$29.990 (tachado $59.990; producto creado 2026-10-05 según products.json, modelo 'Otovia NE3')"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=%22pagas%20al%20recibir%22%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-20",
+     "anuncios": 1,
+     "precio_local": "no aparece en el anuncio"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL (Costa Rica por el nombre)",
+     "tienda": "DeepClean CR",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=limpiador%20de%20o%C3%ADdos%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-02-22",
+     "anuncios": 1,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Hartec",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=limpiador%20de%20o%C3%ADdos%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-22 (al menos)",
+     "anuncios": 3,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "El remate",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=limpiador%20de%20o%C3%ADdos%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-15 (al menos)",
+     "anuncios": 3,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "QUÉ NOTA (mipedido.lat)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=limpiador%20de%20o%C3%ADdos%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-29 (al menos)",
+     "anuncios": 3,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE / PY",
+     "tienda": "Gruponatic Perú (gruponaticperu.store), Guaraní Shop (guaranishop.com), Tienda Stone, montyla y otras con anuncios recientes",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=limpiador%20de%20o%C3%ADdos%20c%C3%A1mara&search_type=keyword_unordered&media_type=all",
+     "desde": "nov–dic 2026",
+     "anuncios": 20,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 29990,
+   "precio_venta_es": "real (tienda chilena TendFlux $29.990, https://tendflux.store/products/otoscopio-limpiador-oidos-luz-camara-hd); pack x2 sugerido $49.990 es estimado",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008980748242.html",
+    "precio_usd": "CLP 5.675 normal (CLP 4.626 es precio 'nuevo comprador', no usar)",
+    "vendidos": "6K+",
+    "nota": 4.6
+   },
+   "multiplo": 4.4,
+   "pack": {
+    "unidades": 2,
+    "precio_pack_sugerido": 49990
+   },
+   "alertas": [
+    "SEC (batería recargable)",
+    "Costo normal ~$5.675 por unidad: un poco sobre el tope de $5.000 del pack; confirmar precio en Dropi/proveedor",
+    "Sin promesas médicas: no decir que cura, trata o 'saca tapones'; vender como higiene/cuidado personal",
+    "Se mete en el oído: revisar si el proveedor trae puntas de repuesto"
    ]
   }
  ],
