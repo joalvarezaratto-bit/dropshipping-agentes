@@ -5742,6 +5742,18 @@
     "Repo en HEAD suelto; se pasó a main con checkout -B origin/main"
    ],
    "resumen": "Escuela ya dada hoy y sin candidatos nuevos del Cazador. No hay ganadores en busca_proveedor/falta: turno sin cambios de fondo."
+  },
+  {
+   "inicio": "2026-12-16T20:28:40Z",
+   "fin": "2026-12-16T20:30:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "git pull --rebase sin rama de seguimiento falló; se usó origin main"
+   ],
+   "resumen": "Escuela ya dada hoy y los 34 candidatos del Cazador ya estaban revisados. Sin ganadores en busca_proveedor/falta: turno sin cambios de fondo."
   }
  ]
 }
