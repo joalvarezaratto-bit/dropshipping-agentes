@@ -1056,6 +1056,35 @@
    "fuera_por_precio": 2,
    "candidatos": [],
    "resumen": "Ronda sin candidatos (cambio de método tras C-034: catálogos Shopify de tiendas chilenas filtrados a $42.000–62.000, más compresores, tecnología, bluetooth y precio en CL/CO/EC/MX). Lo único nuevo con varias tiendas y meses de anuncios fue el colchón inflable para auto y el masajeador de manos, ambos fuera por precio (AliExpress a 1,1–2,4x)."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "09:30",
+   "fuentes": [
+    "dropdata: leído (vista gratis; top 25 de 14 días con 3 abiertos: Amua Vitaldrops y Nerve Support (suplementos, vetados), pack cuchillos x2 Meibo $2.500 (visto); Ventas por día: todo visto, barato, cosmético o suplemento)",
+    "meta CL 'closet portátil' (~58; 54 leídos: ClosetFlex closet desarmable 8 estantes Menzaro / Gabriela Descubre 41 anuncios desde 22-oct → menzaro.com products.json $29.990 tachado $40.990 (creado 2026-09-24); percha de bolsos Detodo.cl/bienbuenochile.com desde 25-jun; Global Goods $19.990) → 1 tienda, bajo $45.000 y voluminoso: fuera por precio",
+    "meta CL '\"47.990\" \"envío gratis\"' (~61; 51 leídos, todo desde nov: tabla de mesón Cocina Inoxidable $74.990 (= tabla de cortar vista), cojín ortopédico cobrevida.cl (= cojín viscoelástico visto), suplementos): nada",
+    "meta CL 'cámara solar 4g' (~44; 15 leídos: Safenet, Fersontec $139.990, Hogar Seguro preventa) y meta PE '\"pago contra entrega\" cámara solar' (~11, todo de dic): sin señal",
+    "meta CL '\"52.990\" \"pagas al recibir\"' (~10: solo Trendo audífonos $22.990): nada",
+    "meta ES '\"contra reembolso\" \"59,99\"' (~130; 70 leídos: relojes MF Watches desde 10-abr, ahorrador de energía Velofy (promesa dudosa), pulseras, batería de cocina, cremas): nada",
+    "meta CL 'purificador de aire' (~160; 47 leídos: Wasp, CLEEN (marcas), plantas): sin señal de dropshipping",
+    "meta CL 'cafetera portátil' (~16: TryNomad $17.990, Hydrix $50.000, BlackDrop, todo de nov–dic): sin señal",
+    "fuente B: aliexpress más vendidos 'hogar' (19: organizadores de gorras/cables, alfombras, plantas artificiales): todo barato",
+    "meta PE '\"pago contra entrega\" \"S/149\"' (~4.300; 48 leídos: perfumes, suplementos, Vibra 128 (promesa médica), dash cam HomeTech (vista), pesas convertibles Spart Fit (pesado)): nada",
+    "meta CO '\"pago contra entrega\" \"169.900\"' (~28; 24 leídos: ropa, zapatos, escritorio gamer, kit solar GlobalShoppy (visto), proteína (prohibido)): nada",
+    "Chrome: sin captchas ni cuelgues"
+   ],
+   "paises": [
+    "CL",
+    "PE",
+    "ES",
+    "CO"
+   ],
+   "leidos": 364,
+   "fuera_por_precio": 1,
+   "dropdata": "leido",
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Dropdata del día solo abrió suplementos y productos ya vistos, y en Meta (CL/PE/ES/CO) las búsquedas de precio y de categorías nuevas (closet, purificador, cámara solar, cafetera) no trajeron productos con 2+ tiendas y 30+ días. Lo único con meses de anuncios fue el closet desarmable de Menzaro, a $29.990 y en una sola tienda."
   }
  ],
  "candidatos": [
@@ -3306,21 +3335,22 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura)",
-  "nota": "15-dic: 20.861 u. del día (+27,1% vs 7 días), 1.047 productos con ventas, 85 proveedores. Top 25 oculto salvo 3 abiertos (gratis del día). Abiertos en Ventas por día: Ventilador de cuello recargable (Xiuju, id 206264, 149/día, $3.800, ya visto y de temporada), Pack 24 parches para várices (promesa médica), Antena TV digital HD (ya C-015), Mariposas luces LED (decoración), Dron avión de combate RC (Vida y Hogar Spa, id 143960, 57/día, $8.500 → Meta CL solo Navidad a $24.990–29.990), lentes de aumento, pastillas limpia lavadora, polvo limpiador de drenaje, guante quitapelos (vistos/baratos). Nuevos ganadores y Oportunidades: solo nombres ya conocidos.",
+  "nota": "16-dic: 18.326 u. del día (+4% vs 7 días), 1.103 productos con ventas. Top 25 de 14 días oculto salvo 3 abiertos (gratis del día). Abiertos en Ventas por día: Cepillo alisador rizador (Importadora Oferfly, $2.800, visto), Nerve Support (suplemento), bolsas plásticas para comida 50 u. (barato), lentes de aumento, máscara de pestañas (cosmético), dron avión (visto), Glucora (suplemento), perfume Lattafa (marca ajena), 'Aire acondicionado anti frío' (temporada), máquina de boxeo (vista), organizador portátil closet armario (#38: = ClosetFlex Menzaro $29.990, fuera por precio), bolsas herméticas x30 (barato).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 3107,
+    "ventas_14d": 2814,
     "precio_proveedor": 2500
    },
    {
     "puesto": 2,
-    "nombre": "oculto",
-    "ventas_14d": 2505,
-    "precio_proveedor": 5800
+    "nombre": "Amua Vitaldrops (suplemento, vetado)",
+    "ventas_14d": 2465,
+    "precio_proveedor": 5800,
+    "proveedor": "Dayanne"
    },
    {
     "puesto": 3,
@@ -3331,137 +3361,136 @@
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 2103,
+    "ventas_14d": 2092,
     "precio_proveedor": 3500
    },
    {
     "puesto": 5,
-    "nombre": "oculto",
-    "ventas_14d": 2095,
-    "precio_proveedor": 6500
+    "nombre": "M | PACK DE CUCHILLO MADERA X2 PROMO (id 200489; set de cuchillos ya en vistos)",
+    "ventas_14d": 2067,
+    "precio_proveedor": 2500,
+    "proveedor": "Meibo Cl"
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 2050,
-    "precio_proveedor": 2500
+    "ventas_14d": 2004,
+    "precio_proveedor": 6500
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1858,
-    "precio_proveedor": 2000
+    "ventas_14d": 1840,
+    "precio_proveedor": 4990
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1744,
-    "precio_proveedor": 3500
+    "ventas_14d": 1679,
+    "precio_proveedor": 1600
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1623,
-    "precio_proveedor": 11500
+    "ventas_14d": 1676,
+    "precio_proveedor": 2000
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1551,
+    "ventas_14d": 1675,
     "precio_proveedor": 3500
    },
    {
     "puesto": 11,
-    "nombre": "Aurelys Drenaje Linfático (suplemento, vetado)",
-    "ventas_14d": 1368,
-    "precio_proveedor": 4808,
-    "proveedor": "Neil"
+    "nombre": "oculto",
+    "ventas_14d": 1575,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 12,
     "nombre": "oculto",
-    "ventas_14d": 1330,
-    "precio_proveedor": 4500
+    "ventas_14d": 1548,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 13,
-    "nombre": "GR - Placa dental carillas Snap On Smile (ya C-017)",
-    "ventas_14d": 1210,
-    "precio_proveedor": 1700,
-    "proveedor": "Meibo Cl"
+    "nombre": "oculto",
+    "ventas_14d": 1476,
+    "precio_proveedor": 4769
    },
    {
     "puesto": 14,
     "nombre": "oculto",
-    "ventas_14d": 1179,
-    "precio_proveedor": 5500
+    "ventas_14d": 1436,
+    "precio_proveedor": 1700
    },
    {
     "puesto": 15,
     "nombre": "oculto",
-    "ventas_14d": 1146,
-    "precio_proveedor": 2000
+    "ventas_14d": 1294,
+    "precio_proveedor": 11500
    },
    {
     "puesto": 16,
     "nombre": "oculto",
-    "ventas_14d": 1088,
-    "precio_proveedor": 1600
+    "ventas_14d": 1260,
+    "precio_proveedor": 2000
    },
    {
     "puesto": 17,
     "nombre": "oculto",
-    "ventas_14d": 1088,
-    "precio_proveedor": 11500
+    "ventas_14d": 1220,
+    "precio_proveedor": 4500
    },
    {
     "puesto": 18,
-    "nombre": "oculto",
-    "ventas_14d": 1082,
-    "precio_proveedor": 6000
+    "nombre": "Nerve Support (suplemento, vetado)",
+    "ventas_14d": 1177,
+    "precio_proveedor": 5500,
+    "proveedor": "Neil"
    },
    {
     "puesto": 19,
     "nombre": "oculto",
-    "ventas_14d": 1070,
+    "ventas_14d": 1135,
     "precio_proveedor": 6200
    },
    {
     "puesto": 20,
-    "nombre": "Mascarilla facial Max Belle x5 (cosmético, vetado)",
-    "ventas_14d": 1057,
-    "precio_proveedor": 2000,
-    "proveedor": "Jimy"
+    "nombre": "oculto",
+    "ventas_14d": 1080,
+    "precio_proveedor": 2000
    },
    {
     "puesto": 21,
     "nombre": "oculto",
-    "ventas_14d": 1045,
+    "ventas_14d": 1041,
     "precio_proveedor": 5000
    },
    {
     "puesto": 22,
     "nombre": "oculto",
-    "ventas_14d": 1019,
-    "precio_proveedor": 4990
+    "ventas_14d": 988,
+    "precio_proveedor": 5990
    },
    {
     "puesto": 23,
     "nombre": "oculto",
-    "ventas_14d": 1000,
-    "precio_proveedor": 5990
+    "ventas_14d": 969,
+    "precio_proveedor": 6000
    },
    {
     "puesto": 24,
     "nombre": "oculto",
-    "ventas_14d": 999,
-    "precio_proveedor": 4600
+    "ventas_14d": 954,
+    "precio_proveedor": 20000
    },
    {
     "puesto": 25,
     "nombre": "oculto",
-    "ventas_14d": 963,
-    "precio_proveedor": 1350
+    "ventas_14d": 949,
+    "precio_proveedor": 4600
    }
   ]
  }
