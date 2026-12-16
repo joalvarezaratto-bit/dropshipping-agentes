@@ -5694,6 +5694,18 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya dio clase hoy. C-032 (papel adhesivo de aluminio) pasó lo legal pero se descartó como G-033 por múltiplo 3,1 (<4); sin fichas FALTA pendientes."
+  },
+  {
+   "inicio": "2026-12-16T04:28:27Z",
+   "fin": "2026-12-16T04:45:00Z",
+   "escuela": "Casos reales de tiendas chilenas",
+   "candidatos_revisados": 1,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Al inicio el repo quedó en HEAD suelto y main local atrasado; se actualizó con ff a origin/main"
+   ],
+   "resumen": "Escuela dio la clase del día (sin casos verificables; retracto 10 días y ticket online). C-033 (pasta quita rayones) → G-034 descartado por múltiplo 3,8 y legal en riesgo; sin fichas FALTA pendientes."
   }
  ]
 }

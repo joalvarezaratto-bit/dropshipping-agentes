@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-15",
+ "ultima_fecha": "2026-12-16",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -113,6 +113,25 @@
    ],
    "cambia_regla": [],
    "resumen": "No hay cifra independiente de costo por pedido para Chile; los supuestos de $8.000 y $12.000 son prudentes. Con $250.000 la prueba mide señales, no escala."
+  },
+  {
+   "fecha": "2026-12-16",
+   "tema": "Casos reales de tiendas chilenas",
+   "lecciones": [
+    "No existe ningún caso verificable de un dropshipper chileno con ventas, margen y tiempo publicados; las cifras que circulan (0-1.500 USD/mes los primeros 3 meses, 40.000-150.000 USD/mes al mes 18+) son estimaciones sin metodología de autores que venden cursos. No usarlas para proyectar ganancias: la única cifra válida es la de la prueba propia.",
+    "Caso real de incumplimiento: el Sernac denunció a la Fiscalía a Ecomhill SpA (Lorentina Chile, Easywalk, Giuliani Moda) por posible estafa; 540 reclamos 2025-2026 por falta de stock, despachos atrasados y sin canales de contacto. Es denuncia, no condena. Lección: el problema es no entregar ni responder.",
+    "Retracto en compras online: 10 días desde que se recibe el producto (90 si la tienda no envió confirmación escrita); garantía legal de 6 meses. Puede sumar devoluciones a las del rechazo en puerta. No está aclarado si la tienda responde por un proveedor extranjero: confirmar en Ley 19.496 o con abogado antes de vender.",
+    "Ticket online Chile: ~$80.000 en 1T-2026 (CCS); Black Friday 2026 promedió $75.000 (-9,1%). Nuestro precio de $45.000-$60.000 está bajo el ticket típico: es compra de un solo producto, no carrito.",
+    "El e-commerce chileno cerraría 2026 en ~US$10.600 millones (récord, CCS) pero con menos gasto por compra: favorece productos baratos de impulso y castiga los de $50.000+.",
+    "Dropi no tendría integración con Shopify para Chile (la app 'Dropi fy Pro' sería solo Colombia/España): los pedidos se cargarían a mano; verificar con Dropi.",
+    "Límite: casi todo viene de blogs de un mismo autor con afiliados; eldesconcierto.cl y gempages.net no se pudieron abrir. Para casos reales de tiendas sigue valiendo la Biblioteca de Meta y /products.json de Shopify."
+   ],
+   "fuentes_de_ganadores": [
+    "Estudio CCS Ventas Online",
+    "Sernac denuncias de tiendas"
+   ],
+   "cambia_regla": 1,
+   "resumen": "No hay casos verificables de tiendas chilenas con cifras; sí el caso Lorentina, el retracto de 10 días/garantía 6 meses y un ticket online (~$75.000-83.000) mayor que nuestro precio."
   }
  ],
  "fuentes_de_ganadores": [
@@ -147,12 +166,26 @@
    "nombre": "Hookd: herramientas gratis para espiar anuncios (2026)",
    "url": "https://www.gethookd.ai/learn/3-best-free-ads-spy-tools-in-2026/",
    "para_que": "Opciones gratis para guardar anuncios; fuente con interés comercial."
+  },
+  {
+   "nombre": "Estudio CCS Ventas Online (trimestral)",
+   "url": "https://stablobccsprod.blob.core.windows.net/ccs/2026/05/Estudio-CCS-Ventas-Online-1er-Trimestre.pdf",
+   "para_que": "Ventas y ticket online en Chile; no lista productos."
+  },
+  {
+   "nombre": "Portal Sernac: denuncias de tiendas",
+   "url": "https://www.sernac.cl/portal/604/w3-article-89094.html",
+   "para_que": "Revisar tiendas con denuncias antes de copiar su modelo; no lista productos."
   }
  ],
  "propuestas": [
   {
    "fecha": "2026-12-12",
    "propuesta": "Mostrar en la ficha un escenario de 30% de rechazo (hoy 20%, recaudo 3%) y marcar LISTO solo si sigue ganando ≥20% y ≥$3.000, o aclarar que depende de confirmar en <2 h (fuente: andreybusiness.com, opinión)"
+  },
+  {
+   "fecha": "2026-12-16",
+   "propuesta": "Agregar a la ficha una nota de riesgo: el cliente puede devolver dentro de 10 días (retracto) y 6 meses (garantía) aunque pagó contra entrega; decidir si se reserva ~5% de devoluciones post-entrega en el escenario pesimista (hoy solo cuenta rechazo en puerta). Falta confirmar si el retracto aplica igual en contra entrega y quién paga el flete de vuelta (fuente: Sernac, https://www.sernac.cl/portal/618/w3-propertyvalue-20982.html)"
   }
  ]
 }
