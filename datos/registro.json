@@ -5718,6 +5718,18 @@
     "Repo otra vez en HEAD suelto; se pasó a main con checkout -B origin/main"
    ],
    "resumen": "Escuela ya dada hoy. C-034 (otoscopio WiFi) → G-035 descartado: dispositivo médico (ISP). Sin fichas FALTA pendientes."
+  },
+  {
+   "inicio": "2026-12-16T12:28:49Z",
+   "fin": "2026-12-16T12:32:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Repo en HEAD suelto; se pasó a main con checkout -B origin/main"
+   ],
+   "resumen": "Escuela ya dada hoy y sin candidatos nuevos del Cazador. No hay fichas FALTA pendientes: turno sin cambios de fondo."
   }
  ]
 }
