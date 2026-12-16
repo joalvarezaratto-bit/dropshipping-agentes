@@ -1022,6 +1022,40 @@
     "C-034"
    ],
    "resumen": "Cambio de método tras ronda en cero: cámaras, solar, masajeadores, aspiradoras y precio en CL/CO/MX/PE/ES. Salió 1 candidato por la vía de pack: limpiador de oídos con cámara (2 tiendas chilenas con 30+ días a $29.990, otras desde febrero; AliExpress 6K+ vendidos a ~$5.675); el kit solar de emergencia y el reflector solar quedaron fuera por precio."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "06:30",
+   "fuentes": [
+    "meta CL 'compresor de aire portátil' (~20; 14 leídos: Tehtools compresor inalámbrico de dic, ferreterías y fábricas chinas): sin señal",
+    "meta CL '\"pago contra entrega\" herramienta' (~130; 51 leídos, 26 con 30+ días: Shade Grip clips para malla sombra Agustín Recomendaciones 29-oct / Julieta tendencias 31-oct (verano y barato), CutMax 360 mini amoladora Faro Express 28-ago (vista), SteamForce (vista), Correcaminos cortadora (evaluada), plancha a vapor Lapro (vista)): nada",
+    "meta CO '\"pago contra entrega\" \"179.900\"' (~25; 21 leídos: rotomartillo y pistola de impacto 'Bosch'/'americana' Pizdo (réplica de marca), zapatos, articulaciones): nada",
+    "shopify chilecasaboutique.com products.json (500 productos, 4 en $40.000–65.000): irrigador bucal $45.990 (visto), pistola de pintura (descartada), almohadilla térmica (promesa de dolor), calentador instantáneo de agua TermoFlash $49.990 (creado 2025-03-10) → meta CL 'calentador instantáneo de agua' (0 anuncios): sin señal",
+    "shopify pulperiaurbana.cl products.json (347 productos, 24 en $42.000–62.000): Confortrip colchón inflable para auto $45.990 (creado 2026-10-20), Torquex $59.990, trípode IA (visto), BoxFit (visto), carrito plegable (voluminoso), freidora (cocina eléctrica vista)",
+    "colchón inflable para auto: meta ALL (~82; 53 leídos, 14 con 30+ días: Adry Online Store 8-sept, Conecta 502 GT Q150 12-oct, Alejandra Marin 27-sept, Pulpería Urbana CL 13-nov) → aliexpress más vendidos 'colchón inflable auto' (32: colchón trasero completo $28.600–39.400, 911 vendidos 4,9): ~1,2–1,6x a $45.990 → fuera por precio",
+    "shopify tendflux.store products.json (250; 2 en rango): masajeador de manos con calor y compresión PALMIA $44.990 (creado 2026-09-02) → meta ALL 'masajeador de manos compresión' (~110; 8 del producto con 30+ días: SJ Store 8-oct, Thijustore 15-oct, Brisasroy.col 29-oct, textos de dolor/rigidez) → aliexpress $18.500–40.000 (744 vendidos): ~1,1–2,4x y promesa médica → fuera por precio",
+    "shopify spezialchile.store products.json (79; 0 en rango)",
+    "meta EC '\"pago contra entrega\" \"49,99\"' (~10: perfumes Patrizzo, máquina de boxeo KZM (vista), crema neuropatía (prohibido)): nada",
+    "meta CL 'tablet para niños' (~320; 54 leídos: juguetes educativos, cursos): nada",
+    "meta ALL 'robot limpia vidrios' (~25; 22: Cecotec, Haussen GX1 (marcas), Hester Robots, ImportKeizo): sin señal de dropshipping en Chile",
+    "meta CL '\"45.990\" \"envío gratis\"' (~160; 77 leídos, 30 con 30+ días: drenaje linfático Mega Mercado/Detodo/Vitaly (suplemento, prohibido), papel air fryer Global Goods (visto), bolso duffel Xclusive Chile (moda, 1 tienda), alimento mascota (prohibido)): nada",
+    "meta CL '\"pagas al recibir\" bluetooth' (~84; 55 leídos) + meta CL 'parlante bluetooth portátil envío gratis' (~15; 13 leídos): parlante grande Compra Segura $59.999 desde 6-sept es la única tienda con 30+ días (Decasa, Vitrina, Pulpería Urbana de dic, bajo $30.000) → 1 tienda, no califica",
+    "meta MX '\"pago contra entrega\" tecnología' (~2.200; 64 leídos, 49 con 30+ días: ventilador LED, lentes, terminal Point (servicio), cepillo alisador (visto), rasuradora SafeRazor, ropa/zapatos): nada",
+    "fuente B: catálogos Shopify de tiendas chilenas conocidas en vez de AliExpress/Amazon (Amazon bloqueado para la extensión)",
+    "dropdata: no (ronda antes de las 9:00)",
+    "Chrome: sin captchas ni cuelgues; el filtro de datos bloqueó una lectura con nombres de dominio, se leyó sin ellos"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "EC",
+    "MX",
+    "ALL"
+   ],
+   "leidos": 1642,
+   "fuera_por_precio": 2,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos (cambio de método tras C-034: catálogos Shopify de tiendas chilenas filtrados a $42.000–62.000, más compresores, tecnología, bluetooth y precio en CL/CO/EC/MX). Lo único nuevo con varias tiendas y meses de anuncios fue el colchón inflable para auto y el masajeador de manos, ambos fuera por precio (AliExpress a 1,1–2,4x)."
   }
  ],
  "candidatos": [
