@@ -956,6 +956,35 @@
     "C-033"
    ],
    "resumen": "Ronda con foco en auto (CL, PE, ES) y precio en Colombia. Salió 1 candidato por la vía de pack: quita rayones para auto, anunciado desde agosto por 3 tiendas chilenas (una ya en 2x1 a $28.990) y en MX/CO/HN, con 10K+ vendidos en AliExpress a $3.954 (3,8x en pack x3 a $44.990)."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "00:30",
+   "fuentes": [
+    "meta CL '\"49.990\" \"pagas al recibir\"' (~8; 7 leídos, todos de nov–dic: espuma antigrasa SmartShip 2x$24.990, relojes, almohada cervical Nappy Pillow 2x1): nada",
+    "meta CL 'masajeador pagas al recibir' (~78; 64 leídos: masajeador anticelulitis Kikora desde 8-mar (promesa estética), masajeador de cuello y hombros Agencydigitalchile 5-oct $29.900–39.990 / Casa practica chile 14-sept / Peniel $31.990 / Anugus $32.990 (= masajeadores de cuello vistos, bajo $45.000))",
+    "meta CL '44.990 envío gratis pagas al recibir' (~2) y '49.990 envío gratis' solo videos (~11: vanbeek.cl cortadora 5,5 HP $496.990): sin señal",
+    "meta EC '\"pago contra entrega\" hogar' (~610; 126 leídos, 71 con 30+ días: burlete Guambra desde 21-nov-2025 (visto), aspiradora antiácaros Tecnology Ec 12-oct (vista), prefiltro de sedimentos Aureva TNU 5-sept, sellador de ventanas Everhome 6-nov, hoodie cobija (temporada), pistola de pintura Emp Ads $59,75 / Clickazo (descartada antes), escritorio plegable (visto), taladro 48V Nexora (visto)) → meta CL 'filtro de agua pagas al recibir' (~30: grifo extensor Lapro (visto), filtros de ducha de dic): sin señal en Chile",
+    "fuente B: aliexpress más vendidos 'limpieza' (12: cepillos, tabletas de parabrisas, limpiador a vapor (visto)): todo barato o visto",
+    "meta CL 'tijera podadora eléctrica' (~4: solo Faro Express 12-dic): sin señal",
+    "meta PE '\"pago contra entrega\" herramienta' (~99; 85 leídos, 26 con 30+ días: pistola de impacto Tienda De Novedades desde 4-mar, guía de corte para amoladora 26-ene, soplete flameador Aria S/79,90 6-jun (barato, gas), soplador+aspirador inalámbrico HomeTech S/169 (≈ soplador visto), cepillo 9 en 1 R-PC (= C-013), injertos LINCE (= C-011))",
+    "llave de impacto inalámbrica: meta CL (~18: Alternativas Tools 14-jun/26-sept/26-oct a $49.990, Kilman, Laherramienta.cl, Proexi $214.990) → alternativastools.cl .json 'llave de impacto 350 Nm brushless 2 baterías + maleta' $49.990 (tachado $79.990, creado 2025-04-05) → aliexpress genéricas sin marca $39.400–64.900 (≤74 vendidos): ~1,3x, fuera por precio",
+    "meta CL '\"2x1\" \"pagas al recibir\"' (~2.100; 125 leídos, 52 con 30+ días: papel adhesivo Hogar y Chiches (= C-032), LAVIX bolsa lavar zapatillas El Decoro desde 16-sept (vista), ropa, salud/cosmética (prohibido), Topicks antena (= C-015)) → eldecoro.com products.json (250): máquina anticuchos ASARO $39.990, kit karaoke 2 micrófonos $29.990, power bank magnético 2x1 $39.990, sartén eléctrico $34.990: todo bajo $45.000; meta CL 'anticuchos máquina' (1) y 'micrófonos inalámbricos karaoke' (~7, retail Casa Royal): sin señal",
+    "meta MX '\"pago contra entrega\" herramienta' (~230; 117 leídos, 23 con 30+ días: kit birlos y base amoladora→sierra Tusti 14/17-ago, cepillo 9 en 1 PasOtto (= C-013), kit 115 piezas Wow Products (visto), martillos demoledores) → meta ALL 'amoladora sierra soporte' (~5: Peru Herramientas 17-oct, Davotools 28-abr, Importaciones XT 8-may): accesorio barato sin señal en Chile → descartado",
+    "dropdata: no (ronda antes de las 9:00)",
+    "Chrome: sin captchas ni cuelgues; textos leídos por partes de 900 caracteres"
+   ],
+   "paises": [
+    "CL",
+    "EC",
+    "PE",
+    "MX",
+    "ALL"
+   ],
+   "leidos": 599,
+   "fuera_por_precio": 2,
+   "candidatos": [],
+   "resumen": "Ronda sin candidatos: Ecuador hogar, Perú y México herramientas, y Chile por precio, 2x1 y masajeadores solo trajeron cosas ya vistas o bajo $45.000. Lo único nuevo con meses de anuncios fue la llave de impacto inalámbrica a $49.990 (Alternativas Tools desde junio), pero en AliExpress cuesta $39.400+ (~1,3x)."
   }
  ],
  "candidatos": [
