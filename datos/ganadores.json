@@ -2296,6 +2296,31 @@
      "nota": "Legal en_riesgo; descartado por múltiplo <4"
     }
    ]
+  },
+  {
+   "id": "G-035",
+   "caza_id": "C-034",
+   "nombre": "Limpiador de oídos con cámara WiFi (otoscopio) — pack x2",
+   "que_es": "Palillo recargable con cámara y luz que se mete al oído.",
+   "evidencia": "Anuncios 30+ días en Chile (TendFlux desde 2026-10-09) y 6K+ vendidos en AliExpress (ver caza C-034).",
+   "precio_venta_chile_clp": 29990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008980748242.html"
+   },
+   "multiplo": 4.4,
+   "legal": {
+    "veredicto": "no_pasa",
+    "motivo": "Dispositivo médico (otoscopio), regla ISP de la agencia; riesgo de daño al tímpano y de anuncios de salud en Meta"
+   },
+   "estado": "descartado",
+   "motivo": "Legal no pasa (dispositivo médico / ISP)",
+   "creado": "2026-12-16",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "nota": "Filtro regulatorio: no pasa. Descartado."
+    }
+   ]
   }
  ]
 }
