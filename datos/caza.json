@@ -1120,6 +1120,40 @@
    "fuera_por_precio": 3,
    "candidatos": [],
    "resumen": "Cambio de método tras la ronda en cero (cerraduras, mascotas, herramientas con 2 baterías, auto en Perú, catálogos Shopify): todo lo que lleva 30+ días ya estaba visto o queda bajo $45.000 (kit peluquería mascota $22.990, bomba de succión). 0 candidatos nuevos."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "15:30",
+   "fuentes": [
+    "meta CL 'proyector' (~970; 65 leídos: apps de linterna, Ripley, Hisense, Byintek Xpertshop (marca), mesa proyector infantil El Rincón de Santino 3-jun / Viniles didáctico 7-nov, Room Essentials/UrbanHome $18.990): nada en rango",
+    "meta CL '\"pagas al recibir\" pulidora' (~48; 46 leídos: pasta quita rayones Confialia/Trendo (= C-033)): nada nuevo",
+    "meta EC '\"pago contra entrega\" herramienta' (~210; 69 leídos: réplicas DeWalt/Makita/Milwaukee, soldadora multifuncional Solutions Store 31-oct / MOPA STORE 28-nov, alicate multifunción Briaza 30-oct, clavadora Clickazo 27-nov)",
+    "meta ALL 'soldadora portátil contra entrega' (~22; 18: inversoras de ferretería, marcas, pesadas): sin señal",
+    "meta CL '\"49.990\" \"pagas al recibir\"' (~10: almohada Nappy Pillow 2x$40.000, reloj de mujer (= C-019)): nada",
+    "meta CL 'taladro \"envío gratis\"' (~620; 81 leídos: cortador de láminas para taladro Maestro Ferretero/Pulpería Urbana 12-sept/Home Ready (= cortador de placas visto), brocas Home Ready 7-ago, roscador MimoShop (= C-024), llave de impacto Alternativas Tools (vista)): nada nuevo",
+    "meta MX '\"pago contra entrega\" \"$1,299\"' (~66; 54 leídos: colchones, cosmética, sillas gamer, juego de baño): nada",
+    "fuente B: aliexpress más vendidos 'auto' (13: luces ambientales 18 en 1 a $33.000–35.200 (1K+), ampolletas LED H4/H7, Philips (marca)): nada a 4x",
+    "meta CL 'masajeador \"pagas al recibir\"' (~80; 66 leídos: masajeador de cuello/hombros Casa practica chile 12-sept + Peniel/Noventa/Popbox/Hogar Smart $24.990–32.990 (= chal visto), celulitis Kikora, cinturón térmico): nada nuevo",
+    "meta CL 'masajeador de pies' (~74; 72 leídos: TheraPie Marta Guardado $49.990 26 anuncios desde 11-dic (link dice 'fascitis y neuropatía': promesa médica), RelaxFoot Tienda Punto 11-dic, FootRelief EMS Hathor Dolce 26-nov (= alfombra EMS vista), Noveltra $23.990–29.990, Aurea dic): todo de menos de 30 días en Chile y productos distintos",
+    "meta ALL 'masajeador de pies contra entrega' (~92; 78: Klik Nova CO COP 89.900 23-oct, Grupo As Fitness PE S/180 10-sept, Supergt/De cosas hogar GT Q150–175 ago–oct, Innovutek MX $499 20-nov, combos Sowi COP 69.900): sin el mismo producto con 30+ días en Chile → no califica",
+    "meta CL 'carplay pantalla' (~860; 67 leídos: AutoPanel Prime 7\" desde 10-mar/13-may/23-oct → autopanel.cl products.json $89.990 tachado $144.990 (creado 2025-06-26); AvilaShop/AvilaPro radios instaladas; AutoLinkr/Ottocast adaptadores) → aliexpress 'pantalla carplay portátil 7' (Pionray 4,9 (738) $46.800, 4,7 (761) $43.800, Hippcron $42.100): ~2x y fuera de $45.000–60.000 → fuera por precio",
+    "meta CO '\"pago contra entrega\" \"149.900\"' (~65; 56 leídos: ropa, calzado, perfumes, réplicas CAT/Makita Pizdo, audífonos auditivos (promesa médica)): nada",
+    "método cambiado (2 rondas seguidas con 0): categorías tecnología/auto/masajeadores, países EC y ALL, más búsquedas de precio",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas ni cuelgues"
+   ],
+   "paises": [
+    "CL",
+    "EC",
+    "MX",
+    "CO",
+    "ALL"
+   ],
+   "leidos": 740,
+   "fuera_por_precio": 2,
+   "candidatos": [],
+   "resumen": "Tercera ronda seguida sin candidatos: proyectores, herramientas, masajeadores de pies y pantallas CarPlay no tienen el mismo producto con 30+ días en 2+ tiendas dentro de $45.000–60.000 y 4x. La pantalla AutoPanel Prime ($89.990, anuncios desde marzo) es la única con señal fuerte pero cuesta ~$43.000 en AliExpress."
   }
  ],
  "candidatos": [
