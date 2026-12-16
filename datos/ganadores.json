@@ -2079,6 +2079,147 @@
      "nota": "Ficha DESCARTAR"
     }
    ]
+  },
+  {
+   "id": "G-033",
+   "caza_id": "C-032",
+   "nombre": "Papel adhesivo de aluminio antigrasa para cocina (rollo 40 cm, cortable) — pack x3",
+   "que_es": "Rollo de papel de aluminio autoadhesivo e impermeable que se pega en muros, cubiertas y muebles junto a la cocina para que la grasa y las salpicaduras se limpien con un paño.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Hogar y Chiches",
+     "url": "https://hogarychicheschile.cl/products/papel-de-cocina-adhesivo",
+     "desde": "2026-03-20",
+     "anuncios": 1,
+     "precio_local": 19990,
+     "nota": "PROMO 2X1, envío gratis, pagas al recibir; producto creado en Shopify 2023-08-18, precio tachado $26.990",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Smart Ventas",
+     "desde": "2026-06-21",
+     "precio_local": "$25 (moneda no indicada)",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Tienda El Bazar",
+     "desde": "2026-09-26",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Importadora Meland",
+     "desde": "2026-10-07",
+     "precio_local": "$25",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Igor Shop",
+     "desde": "2026-10-13",
+     "precio_local": "3x S/79,90",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Mega Ofertas",
+     "desde": "2026-10-13",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Original España",
+     "desde": "2026-10-20",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "ImpermeabilizaYa",
+     "desde": "2026-10-22",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Serene Store",
+     "desde": "2026-11-03",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PY",
+     "tienda": "TLlegapy",
+     "desde": "2026-11-08",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ALL",
+     "tienda": "Equipa tu hogar",
+     "desde": "2026-11-10",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Dipper Shop",
+     "desde": "2026-11-11",
+     "precio_local": "$69.900 (COP)",
+     "leido": "2026-12-15"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "G&G Co. (Marmoroll 2x1) y Pulpería Urbana",
+     "desde": "2026-12-10 / 2026-12-13",
+     "nota": "recién empezaron: más tiendas chilenas entrando",
+     "leido": "2026-12-15"
+    }
+   ],
+   "precio_venta_chile_clp": 19990,
+   "pack": {
+    "unidades": 3,
+    "precio_pack_sugerido": 44990
+   },
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007659251392.html",
+    "precio_usd": null,
+    "precio_clp": 4807,
+    "vendidos": "1.000+",
+    "nota": 4.6,
+    "detalle": "precio normal en la lista de más vendidos (nuevo comprador $4.566); en la ficha 40cm x 1m sale $2.594 solo para nuevo comprador. Otras: 1005010339042597 $3.480 (262 vendidos, 4,4) y una de 40 cm a $2.330 (1K+, 4,6). Medida exacta del precio $4.807 no confirmada."
+   },
+   "multiplo": 3.1,
+   "legal": {
+    "veredicto": "pasa",
+    "avisos": [
+     "Vender solo como protector de superficies, no para comida",
+     "No prometer resistente al fuego; no usar sobre fuego ni en horno",
+     "Rotulado en español, garantía 6 meses y retracto 10 días",
+     "Sin marcas ajenas"
+    ],
+    "revisado": "2026-12-16"
+   },
+   "estado": "descartado",
+   "motivo": "Múltiplo 3,1 (<4): pack x3 a $44.990 estimado (no visto en Chile; lo real es 2x1 a $19.990) con costo ~$14.400. Solo 1 tienda chilena con 30+ días. Se puede revivir si un proveedor confirma el rollo de 40 cm a ~$2.330 (6,4x).",
+   "creado": "2026-12-16",
+   "historial": [
+    {
+     "fecha": "2026-12-16",
+     "nota": "Legal pasa; descartado por múltiplo < 4"
+    }
+   ]
   }
  ]
 }
