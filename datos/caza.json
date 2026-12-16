@@ -1085,6 +1085,41 @@
    "dropdata": "leido",
    "candidatos": [],
    "resumen": "Ronda sin candidatos: Dropdata del día solo abrió suplementos y productos ya vistos, y en Meta (CL/PE/ES/CO) las búsquedas de precio y de categorías nuevas (closet, purificador, cámara solar, cafetera) no trajeron productos con 2+ tiendas y 30+ días. Lo único con meses de anuncios fue el closet desarmable de Menzaro, a $29.990 y en una sola tienda."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "12:30",
+   "fuentes": [
+    "meta CL '\"59.990\" \"pagas al recibir\"' (~17; 14 leídos, todos de dic: gotas drenaje linfático y frascos 2x1 (suplementos, prohibido)): nada",
+    "meta CL 'cerradura digital' (~220; 65 leídos: Digidoor, EZVIZ, Yale, Kaadas, cerrajerías e inmobiliarias): marcas e instalación, sin señal de dropshipping",
+    "meta MX '\"pago contra entrega\" \"$999\"' (~94; 72 leídos, 15 con 30+ días: organizador de baño sobre inodoro Mexora Shop 19-may (visto), cuchillo Tazaki Mexora 10-sept, SafeRazor (visto)): nada",
+    "meta CL '\"pagas al recibir\" auto' (~950; 63 leídos, 11 con 30+ días: quita rayones Mi Casa Favorita/Detalles & Co. (= C-033), SteamForce (visto), VaporMax Innovarte, kit de clips Pulpería Urbana): nada nuevo",
+    "meta CO '\"pago contra entrega\" mascota' (~450; 57 leídos, 43 con 30+ días: guante/kit antipelos Domi Stile y Bella Luzzé (vistos), kit peluquería Cris Ja Patitas 5-jul / Tu Pinta en Linea COP 75.900, tapete sanitario Pet's Accesorios 18-jul, higiene oral Happy Pets, suplementos (prohibido))",
+    "meta CL 'kit peluquería mascota' (~12; 11: By Becalzs 17-oct, MyG Store 1-oct, Hogar Manía $21.990, Varó/1Click de dic) → becalzs.com .json 'Kit de Aseos para Mascotas' $22.990 tachado $39.990 (creado 2026-01-19): fuera por precio (cortapelo ya visto)",
+    "shopify becalzs.com products.json (113; 0 en $42.000–62.000) y varochile.com (20; 0 en rango)",
+    "meta CL '\"39.990\" \"pagas al recibir\"' (~42; 31 leídos, 9 con 30+ días: anillo Nudo Celestial (= C-020)): nada",
+    "fuente B: aliexpress más vendidos 'cocina' (filtro de fregadero, papel air fryer, banneton, estera de silicona): todo barato",
+    "meta ES '\"contra reembolso\" herramienta' (~340; 67 leídos, 50 con 30+ días: mini aspiradora Online Offers/Gadget Stock (vista), arrancador 4 en 1 (visto), discos/brocas de tiendas .top, bomba de succión inalámbrica aceite/agua Gffga store 18-ago)",
+    "meta ALL 'bomba de succión aceite agua' (~46; 39: MarMautos CO COP 54.900 21-oct, Gffga 18-ago, Baratisimo 20-nov, ferreterías Truper): producto barato (~COP 54.900) → fuera por precio",
+    "meta CL 'desmalezadora inalámbrica' (~13; 10: Pulpería Urbana 6-oct, Alternativas Tools 6-nov, Valkyria nov) → = cortadora de pasto ya evaluada (AliExpress 1–3,3x)",
+    "meta PE '\"pago contra entrega\" auto' (~340; 55 leídos, 24 con 30+ días: cargador 6 en 1 con proyector CESBA 6-sept (visto), hidrolavadora Rehuluthia S/67,90 (vista), inflador Jhordanstore S/129 (visto), dash cam HomeTech (vista), cojín memory foam (visto)): nada",
+    "meta CL '\"2 baterías\" \"pagas al recibir\"' (~150; 59 leídos, 7 con 30+ días: podadora inalámbrica Valkyria 13-ene / Faro Express 7-oct (vista), llave de impacto Alternativas Tools $49.990 (fuera por precio antes), cortacésped Faro Express): nada nuevo",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; fetch entre dominios bloqueado por CORS, los .json se abrieron directo; el filtro de datos bloqueó una lectura con dominios, se leyó sin ellos"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO",
+    "ES",
+    "PE",
+    "ALL"
+   ],
+   "leidos": 596,
+   "fuera_por_precio": 3,
+   "candidatos": [],
+   "resumen": "Cambio de método tras la ronda en cero (cerraduras, mascotas, herramientas con 2 baterías, auto en Perú, catálogos Shopify): todo lo que lleva 30+ días ya estaba visto o queda bajo $45.000 (kit peluquería mascota $22.990, bomba de succión). 0 candidatos nuevos."
   }
  ],
  "candidatos": [
