@@ -5730,6 +5730,18 @@
     "Repo en HEAD suelto; se pasó a main con checkout -B origin/main"
    ],
    "resumen": "Escuela ya dada hoy y sin candidatos nuevos del Cazador. No hay fichas FALTA pendientes: turno sin cambios de fondo."
+  },
+  {
+   "inicio": "2026-12-16T16:28:39Z",
+   "fin": "2026-12-16T16:31:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Repo en HEAD suelto; se pasó a main con checkout -B origin/main"
+   ],
+   "resumen": "Escuela ya dada hoy y sin candidatos nuevos del Cazador. No hay ganadores en busca_proveedor/falta: turno sin cambios de fondo."
   }
  ]
 }
