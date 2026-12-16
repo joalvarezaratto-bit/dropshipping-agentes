@@ -927,6 +927,35 @@
     "C-032"
    ],
    "resumen": "Cambio de método tras 5 rondas en cero: mascotas no comida, cerraduras, búsqueda solo de videos y precio en México. Salió 1 candidato por la vía 'ganador barato para pack': papel adhesivo antigrasa de cocina, con 12 tiendas en 5 países anunciando 30+ días y ya vendido en 2x1 (CL) y 3x (PE), aunque a $44.990 por 3 queda en ~3,1x si el rollo cuesta $4.807."
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "21:30",
+   "fuentes": [
+    "meta CL '\"pagas al recibir\" auto' (~960; 90 leídos, 17 con 30+ días: lona Trendo (vista), auto RC Pulpería Urbana (Navidad), mini GPS ProRastreo (= C-026), arrancador (visto), limpiadores a vapor SteamForce/VaporMax (vistos), cepillo giratorio (= C-013), clips de auto (visto), quita rayones Mi Casa Favorita 2-ago con 7 anuncios)",
+    "meta ALL 'quita rayones auto' (~180; 70 leídos, 23 con 30+ días: Mi Casa Favorita y Detalles & Co. CL 2/7-ago, Spezial Chile 28-oct, Pronova MX 3x$199 10-sept, Global Storex CO 13-ago, Compra Vi 12-sept, Honduras Recomienda 30-oct) → products.json chilecasaboutique.com $21.990 (creado 10-mar) y spezialchile.store 2x1 $28.990 (creado 30-sept-2025) → aliexpress más vendidos 'quita rayones auto' (12 leídos: removedor de arañazos 10K+ 4,9 a $3.954 normal) → C-033 como pack x3",
+    "meta PE '\"pago contra entrega\" auto' (~330; 67 leídos, 37 con 30+ días: hidrolavadora inalámbrica (vista), dash cam 3 en 1 HomeTech (ya fuera), arrancadores (vistos), cargador 6 en 1 con cables retráctiles CESBA 6-sept (1 tienda, barato), cojín + respaldo memory foam Digital Peru (cojines vistos), pisos 8D a medida (tallas), cobertores): nada nuevo",
+    "meta CO '\"pago contra entrega\" \"199.900\"' (~73; 63 leídos: jeans, calzado, joyas laminadas): ruido",
+    "meta ES '\"contra reembolso\" coche' (~1.100; 70 leídos, 36 con 30+ días: restaurador de plásticos negros y de faros LUMIXAR Bonotienda 2x1 desde 14-may/5-sept, cojín coxis CloudSeat Glowan, NovaClean tapicería, fiambrera y mini aspiradora (vistas), comida de perro (prohibido))",
+    "meta CL 'restaurador plásticos auto' (~14; 3: welshpro.cl y anuncios de dic): sin señal en Chile → descartado",
+    "fuente B: aliexpress más vendidos 'quita rayones auto' (12 leídos)",
+    "dropdata: no (ya leído hoy en la ronda 09:30)",
+    "Chrome: sin captchas ni cuelgues; fetch a products.json bloqueado por CORS desde Meta, se abrió el .json en la pestaña"
+   ],
+   "paises": [
+    "CL",
+    "PE",
+    "CO",
+    "ES",
+    "MX",
+    "HN"
+   ],
+   "leidos": 375,
+   "fuera_por_precio": 0,
+   "candidatos": [
+    "C-033"
+   ],
+   "resumen": "Ronda con foco en auto (CL, PE, ES) y precio en Colombia. Salió 1 candidato por la vía de pack: quita rayones para auto, anunciado desde agosto por 3 tiendas chilenas (una ya en 2x1 a $28.990) y en MX/CO/HN, con 10K+ vendidos en AliExpress a $3.954 (3,8x en pack x3 a $44.990)."
   }
  ],
  "candidatos": [
@@ -3007,6 +3036,81 @@
     "pack: 3 rollos a $44.990 → costo ~$14.400 (3x $4.807) = 3,1x; con la de $2.330 sería 6,4x: el proveedor debe confirmar medida y precio",
     "verificar medida del rollo que vende Hogar y Chiches (no la indica)",
     "solo 1 tienda chilena con 30+ días (las otras 2 son de dic)"
+   ]
+  },
+  {
+   "id": "C-033",
+   "fecha": "2026-12-15",
+   "nombre": "Removedor/pasta quita rayones para auto (20 ml, con paño) — pack x3",
+   "que_es": "Pasta pulidora que disimula rayones superficiales y marcas de roce de la pintura del auto; se aplica y se frota con un paño, sin herramientas.",
+   "por_que_ganador": "Mismo producto anunciado 30+ días por varias tiendas en Chile (Mi Casa Favorita y Detalles & Co. desde 2/7-ago con 7 anuncios del mismo contenido, Spezial Chile desde 28-oct, ya en 2x1 a $28.990) y en México (Pronova 3x$199 desde 10-sept), Colombia (Global Storex desde 13-ago) y Honduras; en AliExpress 10K+ vendidos con nota 4,9. Va por la vía 'ganador barato para pack': cuesta ≤ $5.000 por unidad y se vende de a 3 en un pedido de $44.990. Se había nombrado como 'ya visto' en una ronda anterior, pero nunca se evaluó ni está en vistos/candidatos.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Mi Casa Favorita / Detalles & Co. (chilecasaboutique.com)",
+     "url": "https://chilecasaboutique.com/products/reparador-de-rayones-automovil-scratchrestore%E2%84%A2",
+     "desde": "2026-08-02",
+     "anuncios": "7 anuncios usan este contenido (Mi Casa Favorita 2-ago y 3-ago; Detalles & Co. 2-ago y 7-ago)",
+     "precio_local": "$21.990 (tachado $39.990); producto creado 2026-03-10 (products.json)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Spezial Chile (spezialchile.store)",
+     "url": "https://www.spezialchile.store/products/scratch-pastarayones",
+     "desde": "2026-10-28",
+     "anuncios": "1+",
+     "precio_local": "2x1 $28.990 (tachado $49.990); producto creado 2025-09-30 (products.json)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Pronova (plumón quita rayones)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=quita%20rayones%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-10",
+     "anuncios": "2+ (10-sept y 15-oct)",
+     "precio_local": "3x MXN 199"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CO",
+     "tienda": "Global Storex (globalstorex.com.co/products/quita-rayones) / Compra Vi",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=quita%20rayones%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-13",
+     "anuncios": "2+ (Global Storex 13-ago, Compra Vi 12-sept)",
+     "precio_local": "no visto"
+    },
+    {
+     "fuente": "meta",
+     "pais": "HN",
+     "tienda": "Honduras Recomienda / Salva Wel",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&q=quita%20rayones%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-30",
+     "anuncios": "2",
+     "precio_local": "no visto"
+    }
+   ],
+   "precio_venta_chile_clp": 44990,
+   "precio_venta_es": "real por unidad: $21.990 chilecasaboutique.com y 2x1 $28.990 spezialchile.store; $44.990 es el pack x3 sugerido (estimado con la regla de pack de manuales/bases/8_precio.md)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005012013852896.html",
+    "precio_usd": null,
+    "precio_clp": 3954,
+    "precio_oferta_clp": 1839,
+    "vendidos": "10K+",
+    "nota": "4,9 (2.416 valoraciones); 20 ml; $3.954 es el precio normal (hoy oferta Choice -53% a $1.839, no se usó); en la búsqueda aparece a $2.225 y 3 uds a $742 c/u"
+   },
+   "multiplo": 3.8,
+   "pack": {
+    "unidades": 3,
+    "precio_pack_sugerido": 44990
+   },
+   "alertas": [
+    "Químico (pasta pulidora): revisar si el courier lo acepta",
+    "Solo rayones superficiales: no prometer que borra rayones profundos",
+    "Múltiplo 3,8x con precio normal (8,2x con la oferta de hoy): justo bajo 4x, conviene cotizar en Dropi/CJ",
+    "Ya muy anunciado en Chile (competencia)"
    ]
   }
  ],
