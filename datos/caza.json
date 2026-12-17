@@ -1349,6 +1349,38 @@
    "fuera_por_precio": 1,
    "candidatos": [],
    "resumen": "Décima ronda seguida sin candidatos: lo más sólido fue el masajeador cervical EMS con calor (Goldenfy desde 25-ago y TendFlux desde 16-oct, 4 tiendas chilenas), pero todas lo venden a $29.990 y en AliExpress cuesta $6.346, sobre el tope de $5.000 para pack. Dropdata no abrió nada útil (las llaves gratis cayeron en suplementos)."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "12:30",
+   "fuentes": [
+    "meta CL '\"52.990\" \"envío gratis\"' (~20; 18 leídos: ropa, fitness, audífonos Trendo desde 6-nov, kit de puntas CasaKiubo dic): nada",
+    "meta CL 'luz solar exterior \"pagas al recibir\"' (~19; 8 leídos, 0 con 30+ días): nada",
+    "meta CL 'masajeador de pies' (~68; 66 leídos: sillas gamer ImperiuX $59.990 desde 16-oct (voluminosa), Nivara, Alibaba): nada",
+    "meta MX '\"pago contra entrega\" herramienta' (~330; 68 leídos: taladros 2 baterías Havan/Lujo Mexicano (vistos), cepillo eléctrico 9 en 1 PasOtto x5 desde 12-sept (= C-013), kit ReparaTodo 115+46 Wow Products 26-oct (destornilladores 115 en 1 en vistos), linterna táctica (vista), remachadora Apex MX (vista)): nada nuevo",
+    "meta CO '\"pago contra entrega\" \"189.900\"' (~19; 12 leídos: jeans, relojes, botas, muebles): nada",
+    "fuente B: aliexpress más vendidos 'mascota accesorio' (guantes quitapelo, alfombra fría, pelotas, botas): todo barato",
+    "meta CL '\"49.990\" \"envío gratis\"' (~70; 66 leídos: miel, cortacésped $496.990, joyas, mochila Xclusive (vista)): nada",
+    "meta CL '\"pago contra entrega\"' (~6.200; 97 leídos: muebles, cosmética, radio solar de emergencia (vista), desbrozadora Valkyria (vista), mini plancha a vapor Lapro (vista), clóset portátil armable Wenapoh 30-oct) → meta CL 'clóset portátil' (~13: Detodo.cl desde 25-jun x4, Global Goods $19.990 23-oct, Wenapoh): bajo $45.000 y voluminoso → fuera por precio",
+    "meta EC '\"pago contra entrega\" \"$59.99\"' (~170; 93 leídos: calzado y ropa interior con tallas, consola retro game stick Solutions-Store 26-jun (juegos sin licencia, ya descartada)): nada",
+    "rescate: adaptador CarPlay inalámbrico (caído el 15-dic por 4x) → autopanel.cl products.json (Link $43.990 creado 2025-04-14; Link Pro 4 en 1 $59.990 creado 2026-09-03) + meta CL 'carplay inalámbrico' (~420; 74 leídos: AutoPanel x5 desde 10-mar, AutoLinkr x7 desde 31-jul, Ottocast (marca), resto automotoras) + aliexpress 4 en 1 genérico $20.400 (551 vendidos, 4,5) → calculadora a $59.990: pasa → C-036",
+    "rescate: limpiadora a vapor 2500W (caída el 14-dic por 4x) → meta CL 'limpiador a vapor' (~2.700; 92 leídos: Valkyria 48 anuncios desde 19-mar, Recomendaciones para... x12 desde 26-jun, DTH Chile 11-ago, Mercado Futuro $39.990) → tiendavalkyria.com products.json $42.990/53.990 (creado 2026-03-11): bajo $45.000 y a $49.990 con costo $16.700 no pasa → fuera por precio",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; los .json de Shopify se leyeron desde la pestaña"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO",
+    "EC"
+   ],
+   "leidos": 601,
+   "fuera_por_precio": 2,
+   "candidatos": [
+    "C-036"
+   ],
+   "resumen": "Se cortó la racha de 10 rondas sin candidatos gracias al rescate: el adaptador CarPlay/Android Auto inalámbrico 4 en 1 (AutoPanel con anuncios desde el 10-mar y a $59.990; AutoLinkr desde el 31-jul) pasa la calculadora a $59.990 con un costo de $20.400. La limpiadora a vapor tiene mucha señal (Valkyria, 48 anuncios desde marzo), pero se vende a $42.990 y no pasa la cuenta."
   }
  ],
  "candidatos": [
@@ -3643,6 +3675,77 @@
    ],
    "revisar_evidencia": true,
    "origen": "rescatado por ajuste de regla 2026-12-17"
+  },
+  {
+   "id": "C-036",
+   "fecha": "2026-12-17",
+   "nombre": "Adaptador inalámbrico CarPlay y Android Auto 4 en 1 (con pantalla espejo)",
+   "que_es": "Dispositivo chico que se enchufa al USB del auto y hace que CarPlay/Android Auto con cable funcionen sin cable; el 4 en 1 suma pantalla espejo para iPhone y Android.",
+   "por_que_ganador": "AutoPanel (Chile) lo anuncia desde el 10-mar-2026 (5 anuncios activos hoy) y lo vende a $43.990 (versión simple, creada 2025-04-14) y a $59.990 la versión 4 en 1 'Link Pro' (creada 2026-09-03); AutoLinkr también lo anuncia en Chile desde el 31-jul (7 anuncios) y en otros países desde febrero. Rescate: se había caído el 15-dic por el atajo viejo de 4x (2,4–2,9x). Cuenta con la regla nueva: a $59.990 con costo $20.400 → pasa (medio +$13.369, pesimista −$2.202); a $54.990 no pasa.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "AutoPanel",
+     "url": "https://www.facebook.com/ads/library/?id=1414463599837460",
+     "desde": "2026-03-10",
+     "anuncios": 5,
+     "precio_local": "$47.000 en el anuncio"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "autopanel.cl (Shopify .json)",
+     "url": "https://autopanel.cl/products/autopanel®-link-pro",
+     "desde": "2026-09-03 (creado)",
+     "anuncios": null,
+     "precio_local": "$59.990 (tachado $79.990), 4 en 1"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "autopanel.cl (Shopify .json)",
+     "url": "https://autopanel.cl/products/autopanel-link-adaptador-inalambrico-carplay-android-auto",
+     "desde": "2025-04-14 (creado)",
+     "anuncios": null,
+     "precio_local": "$43.990 (tachado $69.990), versión simple"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "AutoLinkr (theautolinkr.com)",
+     "url": "https://www.facebook.com/ads/library/?id=1068730635715496",
+     "desde": "2026-07-31",
+     "anuncios": 7,
+     "precio_local": ""
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "tiendalevelshop.com (ronda 2026-12-15 12:30)",
+     "url": "https://tiendalevelshop.com/products.json",
+     "desde": "2026-10-27 (creado)",
+     "anuncios": null,
+     "precio_local": "$49.990"
+    }
+   ],
+   "precio_venta_chile_clp": 59990,
+   "precio_venta_es": "real (autopanel.cl Link Pro 4 en 1 $59.990)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010666688155.html",
+    "precio_usd": null,
+    "precio_clp": 20400,
+    "vendidos": "551",
+    "nota": "4,5 (genérico 4 en 1, más vendido de la búsqueda; TrolinkTek $26.000 402 vendidos)"
+   },
+   "multiplo": 2.9,
+   "alertas": [
+    "SEC (electrónico de 5 V por USB; revisar si pide certificación)",
+    "solo sirve en autos que ya traen CarPlay/Android Auto con cable: decirlo claro en el anuncio para evitar devoluciones",
+    "no usar marcas Apple/Ottocast/AutoPanel en el anuncio",
+    "menos de 1.000 vendidos en AliExpress: la prueba es por anuncios"
+   ],
+   "origen": "rescate (atajo 4x quitado 2026-12-17)"
   }
  ],
  "dropdata": {
