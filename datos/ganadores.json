@@ -2321,6 +2321,91 @@
      "nota": "Filtro regulatorio: no pasa. Descartado."
     }
    ]
+  },
+  {
+   "id": "G-036",
+   "caza_id": "C-035",
+   "nombre": "Masajeador cervical EMS con calor (recargable) — pack x2",
+   "que_es": "Masajeador para el cuello que se apoya sobre la nuca, con pulsos eléctricos suaves (EMS) y calor; recargable.",
+   "evidencia": "Según la ronda del Cazador del 2026-12-17 09:30: 4 tiendas chilenas con anuncios, Goldenfy desde 25-ago y TendFlux desde 16-oct, todas a $29.990; en AliExpress ~$6.346. Se cayó solo por el tope antiguo de $5.000 por unidad para packs (quitado el 2026-12-17 por el dueño). Cuenta rápida pack x2 a $49.990 con costo $12.692: medio +$11.843 (24%), pesimista −$2.397 → pasa con la regla nueva (estimado).",
+   "precio_venta_chile_clp": 49990,
+   "aliexpress": {},
+   "multiplo": null,
+   "legal": {
+    "veredicto": "no_pasa",
+    "motivo": "EMS en cuello: riesgo alto de ser dispositivo médico (ISP) y de promesas de salud prohibidas en Meta"
+   },
+   "estado": "descartado",
+   "motivo": "Legal no pasa (EMS / ISP)",
+   "cuenta_rapida": {
+    "precio": 49990,
+    "costo": 12692,
+    "pasa": true,
+    "ganancia_medio": 11843,
+    "ganancia_pesimista": -2397,
+    "nota": "estimado"
+   },
+   "riesgos": [
+    "SEC (eléctrico con batería)",
+    "sin promesas médicas: no decir que alivia dolor ni trata contracturas",
+    "verificar links y fecha de los anuncios (faltan URLs)"
+   ],
+   "creado": "2026-12-17",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "nota": "Filtro regulatorio: no pasa. Descartado. Alternativa: masajeador sin EMS."
+    }
+   ]
+  },
+  {
+   "id": "G-037",
+   "caza_id": "C-036",
+   "nombre": "Adaptador inalámbrico CarPlay y Android Auto 4 en 1 (con pantalla espejo)",
+   "que_es": "Dispositivo chico que se enchufa al USB del auto y hace que CarPlay/Android Auto con cable funcionen sin cable; el 4 en 1 suma pantalla espejo para iPhone y Android.",
+   "evidencia": "AutoPanel (Chile) lo anuncia desde el 10-mar-2026 (5 anuncios activos hoy) y lo vende a $43.990 (versión simple, creada 2025-04-14) y a $59.990 la versión 4 en 1 'Link Pro' (creada 2026-09-03); AutoLinkr también lo anuncia en Chile desde el 31-jul (7 anuncios) y en otros países desde febrero. Rescate: se había caído el 15-dic por el atajo viejo de 4x (2,4–2,9x). Cuenta con la regla nueva: a $59.990 con costo $20.400 → pasa (medio +$13.369, pesimista −$2.202); a $54.990 no pasa.",
+   "precio_venta_chile_clp": 59990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010666688155.html",
+    "precio_usd": null,
+    "precio_clp": 20400,
+    "vendidos": "551",
+    "nota": "4,5 (genérico 4 en 1, más vendido de la búsqueda; TrolinkTek $26.000 402 vendidos)"
+   },
+   "multiplo": 2.9,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "motivo": "Electrónico USB con WiFi/Bluetooth: certificado SEC y homologación SUBTEL del modelo; sin marcas Apple/Ottocast",
+    "condiciones": [
+     "SEC del mismo modelo",
+     "SUBTEL",
+     "sin marcas ajenas",
+     "aclarar compatibilidad"
+    ]
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "cuenta_rapida": {
+    "precio": 59990,
+    "costo": 20400,
+    "pasa": true,
+    "ganancia_medio": 13369,
+    "ganancia_pesimista": -2202,
+    "nota": "estimado, costo AliExpress"
+   },
+   "riesgos": [
+    "SEC (electrónico de 5 V por USB; revisar si pide certificación)",
+    "solo sirve en autos que ya traen CarPlay/Android Auto con cable: decirlo claro en el anuncio para evitar devoluciones",
+    "no usar marcas Apple/Ottocast/AutoPanel en el anuncio",
+    "menos de 1.000 vendidos en AliExpress: la prueba es por anuncios"
+   ],
+   "creado": "2026-12-17",
+   "historial": [
+    {
+     "fecha": "2026-12-17",
+     "nota": "Filtro: en riesgo (SEC/SUBTEL), no descarta. Cuenta rápida pasa. Falta proveedor con contacto y certificado SEC (tarea del Buscador, Mac)."
+    }
+   ]
   }
  ]
 }
