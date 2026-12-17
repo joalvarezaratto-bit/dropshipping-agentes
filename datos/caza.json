@@ -1321,6 +1321,34 @@
    "fuera_por_precio": 3,
    "candidatos": [],
    "resumen": "Novena ronda seguida sin candidatos: lo que tiene meses de anuncios (taladros con 2 baterías en MX/EC, radios con pantalla y cámara en CO, organizador de baño sobre inodoro en MX) ya fue descartado por costo o se vende bajo $45.000 en Chile. Partir de AliExpress filtrado a $7.000–13.000 solo trajo productos ya vistos (ampolletas LED, proyector galaxia)."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "09:30",
+   "fuentes": [
+    "dropdata: leído (top 10 de 14 días público, nombres ocultos; llaves gratis = 2 suplementos; abiertos del día: vistos, vetados o baratos)",
+    "meta CL '\"54.990\" \"envío gratis\"' (~61; 60 leídos, 22 con 30+ días: drenaje linfático en gotas Mega Mercado/Detodo/Las recomendaciones de Carlita (promesa médica), gafas de sol, Braloy Mascotas): nada",
+    "meta CL 'sierra caladora inalámbrica' (1), 'cortapelo mascotas' (0): sin señal",
+    "meta CL 'esmeril angular' (~54; 38 leídos: ferreterías/marcas Milwaukee, Lizamaq): nada de dropshipping",
+    "meta CO '\"pago contra entrega\" \"159.900\"' (~42; 39 leídos: morral táctico 50 L TomyGo desde 5-dic-2025 (1 tienda; en Chile 'mochila táctica' ~4 anuncios, sin dropshipping; mochilas de viaje ya en vistos), silla gamer Zona Gamer (voluminosa), drenaje linfático, cosmética, relojes): nada",
+    "meta CL 'linterna táctica' (~16; 13 leídos: Titan Core V1 Efectowowshop desde 3-jul (web no carga), Colores Shop 7 anuncios desde 14-sept, Kairoo 23-sept): = 'Linterna táctica de emergencia con martillo rompevidrios' ya en vistos",
+    "meta CL 'robot aspiradora envío gratis' (~37; 31 leídos: Villa Descuentos desde 17-nov, resto de dic, Buzzazu $23.990): sin 30+ días en 2 tiendas y barato",
+    "meta ES '\"contra reembolso\" \"69,99\"' (~85; 79 leídos: relojes MF Watches, altavoces Platanako (marcas)): nada",
+    "fuente B: aliexpress más vendidos 'limpieza' (7: cepillos, paños, pastillas de inodoro): todo barato",
+    "meta CL 'masajeador de cuello' (~570; 62 leídos, 9 páginas con 30+ días): masajeador cervical EMS con calor en Goldenfy (goldenfy.cl cervi-massage $29.990/49.990, creado 2026-06-22, anuncios desde 25-ago) y Chile TendFlux (tendflux.store restify-pro $29.990/49.990, creado 2026-05-13, desde 16-oct) + lirachile.com $29.990 (creado 27-nov), penielco.com $31.990 (8-dic), evuhealth.com $67.990 (22-nov, <30 días) → aliexpress 1005010064025407 (mismo tipo colgante EMS+TENS con calor) $6.346 precio normal, 4.000+ vendidos, 4,6 → ~4,7x pero se vende a $29.990 (<$45.000) y costo > $5.000 (no califica pack) → fuera por precio; además TENS/EMS roza promesa médica",
+    "método cambiado (9 rondas seguidas con 0): herramientas eléctricas grandes, mascotas (cortapelo), seguridad/emergencia, robot aspiradora, masajeadores de cuello; precios $54.990 CL, COP 159.900, 69,99 € ES",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; efectowowshop.com no cargó; curl desde la terminal sin respuesta, los .json de Shopify se leyeron desde la pestaña"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "ES"
+   ],
+   "leidos": 327,
+   "fuera_por_precio": 1,
+   "candidatos": [],
+   "resumen": "Décima ronda seguida sin candidatos: lo más sólido fue el masajeador cervical EMS con calor (Goldenfy desde 25-ago y TendFlux desde 16-oct, 4 tiendas chilenas), pero todas lo venden a $29.990 y en AliExpress cuesta $6.346, sobre el tope de $5.000 para pack. Dropdata no abrió nada útil (las llaves gratis cayeron en suplementos)."
   }
  ],
  "candidatos": [
@@ -3571,162 +3599,69 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-16",
-  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura)",
-  "nota": "16-dic: 18.326 u. del día (+4% vs 7 días), 1.103 productos con ventas. Top 25 de 14 días oculto salvo 3 abiertos (gratis del día). Abiertos en Ventas por día: Cepillo alisador rizador (Importadora Oferfly, $2.800, visto), Nerve Support (suplemento), bolsas plásticas para comida 50 u. (barato), lentes de aumento, máscara de pestañas (cosmético), dron avión (visto), Glucora (suplemento), perfume Lattafa (marca ajena), 'Aire acondicionado anti frío' (temporada), máquina de boxeo (vista), organizador portátil closet armario (#38: = ClosetFlex Menzaro $29.990, fuera por precio), bolsas herméticas x30 (barato).",
+  "fecha": "2026-12-17",
+  "fuente": "https://www.dropdata.app/productos-ganadores-dropi/chile + /dashboard-preview (vista gratis, solo lectura)",
+  "nota": "Cierre 16-dic: 18.326 u. del día, 1.103 productos con ventas, 79 proveedores. Top 14 días: nombres ocultos (solo con plan). Las 2 llaves gratis del día se abrieron solas en Amua Vitaldrops (#10) y Nerve Support (#16): ambos suplementos (vetados). Abiertos en Ventas por día: espejo plegable de maquillaje con luz (Zaga, $11.900; cosmetiquero espejo LED ya descartado), perro de peluche interactivo (#12, juguete navideño), ventilador de cuello recargable (verano, visto), antena TV digital (visto), organizador closet (visto), bolsas plásticas, sérum, drenaje linfático, máscara de pestañas (vetados o baratos).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2814,
+    "ventas_14d": 2325,
     "precio_proveedor": 2500
    },
    {
     "puesto": 2,
-    "nombre": "Amua Vitaldrops (suplemento, vetado)",
-    "ventas_14d": 2465,
-    "precio_proveedor": 5800,
-    "proveedor": "Dayanne"
+    "nombre": "probable Amua Vitaldrops (suplemento, vetado; mismo precio $5.800 que ayer #2)",
+    "ventas_14d": 2233,
+    "precio_proveedor": 5800
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2248,
-    "precio_proveedor": 3800
+    "ventas_14d": 2065,
+    "precio_proveedor": 2500
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 2092,
-    "precio_proveedor": 3500
+    "ventas_14d": 2041,
+    "precio_proveedor": 3800
    },
    {
     "puesto": 5,
-    "nombre": "M | PACK DE CUCHILLO MADERA X2 PROMO (id 200489; set de cuchillos ya en vistos)",
-    "ventas_14d": 2067,
-    "precio_proveedor": 2500,
-    "proveedor": "Meibo Cl"
+    "nombre": "oculto",
+    "ventas_14d": 2030,
+    "precio_proveedor": 1600
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 2004,
-    "precio_proveedor": 6500
+    "ventas_14d": 1975,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1840,
-    "precio_proveedor": 4990
+    "ventas_14d": 1931,
+    "precio_proveedor": 6500
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1679,
-    "precio_proveedor": 1600
+    "ventas_14d": 1827,
+    "precio_proveedor": 4990
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1676,
-    "precio_proveedor": 2000
+    "ventas_14d": 1608,
+    "precio_proveedor": 4731
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1675,
+    "ventas_14d": 1557,
     "precio_proveedor": 3500
-   },
-   {
-    "puesto": 11,
-    "nombre": "oculto",
-    "ventas_14d": 1575,
-    "precio_proveedor": 11500
-   },
-   {
-    "puesto": 12,
-    "nombre": "oculto",
-    "ventas_14d": 1548,
-    "precio_proveedor": 3500
-   },
-   {
-    "puesto": 13,
-    "nombre": "oculto",
-    "ventas_14d": 1476,
-    "precio_proveedor": 4769
-   },
-   {
-    "puesto": 14,
-    "nombre": "oculto",
-    "ventas_14d": 1436,
-    "precio_proveedor": 1700
-   },
-   {
-    "puesto": 15,
-    "nombre": "oculto",
-    "ventas_14d": 1294,
-    "precio_proveedor": 11500
-   },
-   {
-    "puesto": 16,
-    "nombre": "oculto",
-    "ventas_14d": 1260,
-    "precio_proveedor": 2000
-   },
-   {
-    "puesto": 17,
-    "nombre": "oculto",
-    "ventas_14d": 1220,
-    "precio_proveedor": 4500
-   },
-   {
-    "puesto": 18,
-    "nombre": "Nerve Support (suplemento, vetado)",
-    "ventas_14d": 1177,
-    "precio_proveedor": 5500,
-    "proveedor": "Neil"
-   },
-   {
-    "puesto": 19,
-    "nombre": "oculto",
-    "ventas_14d": 1135,
-    "precio_proveedor": 6200
-   },
-   {
-    "puesto": 20,
-    "nombre": "oculto",
-    "ventas_14d": 1080,
-    "precio_proveedor": 2000
-   },
-   {
-    "puesto": 21,
-    "nombre": "oculto",
-    "ventas_14d": 1041,
-    "precio_proveedor": 5000
-   },
-   {
-    "puesto": 22,
-    "nombre": "oculto",
-    "ventas_14d": 988,
-    "precio_proveedor": 5990
-   },
-   {
-    "puesto": 23,
-    "nombre": "oculto",
-    "ventas_14d": 969,
-    "precio_proveedor": 6000
-   },
-   {
-    "puesto": 24,
-    "nombre": "oculto",
-    "ventas_14d": 954,
-    "precio_proveedor": 20000
-   },
-   {
-    "puesto": 25,
-    "nombre": "oculto",
-    "ventas_14d": 949,
-    "precio_proveedor": 4600
    }
   ]
  }
