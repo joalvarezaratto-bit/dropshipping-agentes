@@ -95,6 +95,14 @@ for g in gan:
     if e == "lista" and g.get("id") not in ficha_por:
         p("grave", "Director", f"{g['id']} está 'lista' pero no tiene ficha", "escribir la ficha o volver el estado")
 
+# 3b. Ganadores vivos sin análisis del Analista (reseñas + anuncios)
+ana = {a.get("id") for a in (leer("analisis.json") or {}).get("productos", [])}
+for g in gan:
+    if g.get("estado") in ("busca_proveedor", "falta", "lista") and g.get("id") not in ana and g.get("caza_id") not in ana:
+        h = horas_desde(fecha(g.get("creado")))
+        if h and h > 48:
+            p("aviso", "Analista de producto (Mac)", f"{g['id']} sin análisis de reseñas y anuncios hace más de 2 días", "revisar la tarea analista-producto")
+
 # 4. Fichas
 for f in fichas:
     if f.get("veredicto") not in VEREDICTOS:

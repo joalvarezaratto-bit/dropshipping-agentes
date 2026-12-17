@@ -16,6 +16,7 @@ Partes (máximo):
   cuenta   10  calculadora: pasa = 10, medio ≥ 10% = 5
   castigos     muchos vendedores en Chile (8+): −10 · más barato en tienda grande: −25 · sin links: −15
                temporada pura (verano, invierno, Navidad, escolar): −10 (regla del dueño: primero productos de todo el año)
+               reseñas (Analista): riesgo de devolución alto −15, medio −5, bajo +5
                otra tienda chilena lo vende 10%+ más barato que nuestro precio: −5 y aviso (revisar si es el mismo modelo; el cliente compara)
 
 Uso:
@@ -73,6 +74,13 @@ def fuente(c):
     return "meta_frase"
 
 
+def analisis_index():
+    r = os.path.join(RAIZ, "datos", "analisis.json")
+    if not os.path.exists(r):
+        return {}
+    return {a.get("id"): a for a in json.load(open(r, encoding="utf-8")).get("productos", [])}
+
+
 def espia_index():
     idx = {}
     for r in glob.glob(os.path.join(RAIZ, "datos", "espia", "*.json")):
@@ -84,7 +92,7 @@ def espia_index():
     return idx
 
 
-def puntaje(c, ganador=None, espia=None):
+def puntaje(c, ganador=None, espia=None, analisis=None):
     ev = c.get("evidencia") or []
     if isinstance(ev, str):
         ev = [{"fuente": "otra", "url": "", "desde": ev}]
@@ -146,6 +154,12 @@ def puntaje(c, ganador=None, espia=None):
     if barato and precio and unidades == 1 and barato[0] < precio * 0.9:
         d["competencia"] = -5
         castigos.append(f"{barato[1]} lo vende a ${barato[0]:,}".replace(",", ".") + " (más barato: revisar si es el mismo modelo)")
+    an = (analisis or {}).get(c.get("id")) or (analisis or {}).get((ganador or {}).get("id"))
+    rd = ((an or {}).get("resenas") or {}).get("riesgo_devolucion")
+    if rd:
+        d["resenas"] = {"alto": -15, "medio": -5, "bajo": 5}.get(rd, 0)
+        if rd == "alto":
+            castigos.append("reseñas: riesgo de devolución alto")
     total = max(0, min(100, sum(d.values())))
     nivel = "fuerte" if total >= 60 else "medio" if total >= 40 else "débil"
     return {"id": c.get("id"), "nombre": c.get("nombre", "")[:70], "puntaje": total, "nivel": nivel, "desglose": d,
@@ -159,8 +173,9 @@ if __name__ == "__main__":
     caza = json.load(open(os.path.join(RAIZ, "datos", "caza.json"), encoding="utf-8"))
     gan = {g.get("caza_id"): g for g in json.load(open(os.path.join(RAIZ, "datos", "ganadores.json"), encoding="utf-8")).get("productos", [])}
     esp = espia_index()
+    ana = analisis_index()
     cs = [c for c in caza.get("candidatos", []) if not args or c.get("id") in args]
-    res = sorted((puntaje(c, gan.get(c.get("id")), esp) for c in cs), key=lambda r: -r["puntaje"])
+    res = sorted((puntaje(c, gan.get(c.get("id")), esp, ana) for c in cs), key=lambda r: -r["puntaje"])
     if "--json" in sys.argv:
         print(json.dumps(res, ensure_ascii=False, indent=1))
     else:

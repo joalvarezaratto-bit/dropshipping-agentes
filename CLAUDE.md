@@ -16,6 +16,7 @@ El dueño decidió **no partir con ningún producto todavía**. Primero se arman
 | 2. **Cazador de ganadores** (`.claude/commands/cazar.md`) | Mac, Chrome | cada 3 h | productos que ya se venden (anuncios 30+ días en Chile y Latinoamérica, más vendidos de AliExpress/Amazon) en `datos/caza.json` |
 | 3. **Buscador de proveedores** (`.claude/commands/proveedores.md`) | Mac, Chrome | 11:00 y 19:00 | proveedores de AliExpress, CJ, Alibaba, Made-in-China, Chile y Dropi, **con correo/WhatsApp/teléfono/página** y mensaje listo, en `datos/proveedores_global.json` |
 | 4. **Financista** (`herramientas/ficha_decision.py`) | nube y Mac | con cada proveedor | costo puesto en Chile (IVA, aduana), ganancia por venta, plata total y pérdida máxima |
+| 4b. **Analista de producto** (`.claude/commands/analista.md`) | Mac, Chrome | 14:00 y 22:00 | reseñas (qué falla, riesgo de devolución, qué no prometer) y archivo de anuncios ganadores (ganchos, ofertas, 3 ideas de anuncio) en `datos/analisis.json` |
 | 5. **Juez + Abogado del diablo** → **Ficha** (`.claude/commands/turno.md`) | nube | cada 4 h | `datos/fichas.json`: LISTO / FALTA / DESCARTAR, con pasos para el dueño |
 
 Además: `filtro-regulatorio` revisa lo legal (SEC, ISP, marcas, prohibidos) de cada candidato nuevo; si descarta algo pero una versión parecida pasaría, deja una **pista** (`datos/pistas.json`) que el Cazador busca. El Cazador usa tres herramientas (2026-12-17): `herramientas/espia_tienda.js` + `espia.py` (**espía de tiendas**: catálogo y "más vendidos" de las tiendas seguidas con historial → señales ESTABLE/SUBE/NUEVO/SACADO en `datos/espia/`), `herramientas/banco.py` (**banco de búsquedas** por categoría y país → mapa de oportunidades afuera vs Chile en `datos/banco_busquedas.json`) y `herramientas/puntaje_ganador.py` (**puntaje 0–100** de la prueba de venta, con castigo por temporada y por rival más barato). `herramientas/rendimiento.py` mide qué fuente rinde (embudo por fuente → `datos/rendimiento.json`) y el Cazador le da más tiempo a la mejor. `herramientas/revisar_datos.py` es el **revisor de salud** (productos trabados, links que faltan, agentes que no corren): lo corre cada turno y deja `datos/salud.json`, que se ve en `fichas.html`.
@@ -32,7 +33,7 @@ Camino de un producto en `datos/ganadores.json`: `busca_proveedor` → (`falta`)
 - En el Chrome del dueño: abrir pestaña propia y cerrarla; nunca tocar la del panel ni "Mesa Mágica".
 
 ## Quién escribe qué
-- Mac (Chrome): `caza.json` (Cazador), `proveedores_global.json` (Buscador), `pa01_seguimiento.json`.
+- Mac (Chrome): `caza.json` (Cazador), `proveedores_global.json` (Buscador), `analisis.json` (Analista), `pa01_seguimiento.json`.
 - Nube (Director del turno): `ganadores.json`, `fichas.json`, `escuela.json`, `registro.json`, `vistos.json`, `manuales/lo_aprendido.md`.
 - Dueño: `entradas_dueno.json` y `caja.json`.
 

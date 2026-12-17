@@ -13,13 +13,14 @@ import json, os, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
-from puntaje_ganador import puntaje, fuente, espia_index  # noqa: E402
+from puntaje_ganador import puntaje, fuente, espia_index, analisis_index  # noqa: E402
 
 L = lambda f, d: json.load(open(os.path.join(RAIZ, "datos", f), encoding="utf-8")) if os.path.exists(os.path.join(RAIZ, "datos", f)) else d
 caza = L("caza.json", {"candidatos": []})
 gan = {g.get("caza_id"): g for g in L("ganadores.json", {"productos": []}).get("productos", [])}
 fichas = {f.get("id"): f for f in L("fichas.json", {"fichas": []}).get("fichas", [])}
 esp = espia_index()
+ana = analisis_index()
 
 por = {}
 for c in caza.get("candidatos", []):
@@ -27,7 +28,7 @@ for c in caza.get("candidatos", []):
     r = por.setdefault(f, {"candidatos": 0, "sobreviven_turno": 0, "con_ficha": 0, "listas": 0, "puntajes": []})
     r["candidatos"] += 1
     g = gan.get(c.get("id"))
-    r["puntajes"].append(puntaje(c, g, esp)["puntaje"])
+    r["puntajes"].append(puntaje(c, g, esp, ana)["puntaje"])
     if g and g.get("estado") != "descartado":
         r["sobreviven_turno"] += 1
     if g and g.get("id") in fichas:

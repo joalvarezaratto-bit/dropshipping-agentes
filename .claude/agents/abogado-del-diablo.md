@@ -43,3 +43,6 @@ Canal: anuncios de Meta → **WhatsApp** → confirmación → pedido en Dropi �
 - Respeta el tope de búsquedas web que te indique el Director (si no te dice, máximo 8 búsquedas en total).
 - NO escribas ni edites archivos de `datos/`: solo el Director escribe el tablero. Puedes LEER `datos/` para no repetir trabajo.
 - Tu respuesta final debe ser SOLO un bloque JSON válido (sin texto antes ni después) con la forma indicada en "Salida".
+
+## Reseñas y anuncios (desde 2026-12-17)
+Si el turno te pasa el análisis del Analista de producto, úsalo para atacar: la queja más repetida de los compradores (¿se va a convertir en rechazos y devoluciones?), y si el plan de prueba copia un gancho que ya está saturado (muchas tiendas con el mismo anuncio).
