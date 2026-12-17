@@ -5754,6 +5754,18 @@
     "git pull --rebase sin rama de seguimiento falló; se usó origin main"
    ],
    "resumen": "Escuela ya dada hoy y los 34 candidatos del Cazador ya estaban revisados. Sin ganadores en busca_proveedor/falta: turno sin cambios de fondo."
+  },
+  {
+   "inicio": "2026-12-17T00:28:48Z",
+   "fin": "2026-12-17T00:31:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "La sesión parte sin rama; se cambió a main a mano"
+   ],
+   "resumen": "Escuela ya dada hoy (2026-12-16 Chile) y los 34 candidatos del Cazador ya estaban revisados. Ningún ganador en busca_proveedor/falta: turno sin cambios de fondo."
   }
  ]
 }
