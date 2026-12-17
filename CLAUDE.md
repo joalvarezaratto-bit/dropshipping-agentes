@@ -18,7 +18,7 @@ El dueño decidió **no partir con ningún producto todavía**. Primero se arman
 | 4. **Financista** (`herramientas/ficha_decision.py`) | nube y Mac | con cada proveedor | costo puesto en Chile (IVA, aduana), ganancia por venta, plata total y pérdida máxima |
 | 5. **Juez + Abogado del diablo** → **Ficha** (`.claude/commands/turno.md`) | nube | cada 4 h | `datos/fichas.json`: LISTO / FALTA / DESCARTAR, con pasos para el dueño |
 
-Además: `filtro-regulatorio` revisa lo legal (SEC, ISP, marcas, prohibidos) de cada candidato nuevo.
+Además: `filtro-regulatorio` revisa lo legal (SEC, ISP, marcas, prohibidos) de cada candidato nuevo; si descarta algo pero una versión parecida pasaría, deja una **pista** (`datos/pistas.json`) que el Cazador busca. `herramientas/revisar_datos.py` es el **revisor de salud** (productos trabados, links que faltan, agentes que no corren): lo corre cada turno y deja `datos/salud.json`, que se ve en `fichas.html`.
 Camino de un producto en `datos/ganadores.json`: `busca_proveedor` → (`falta`) → `lista` o `descartado`.
 
 ## Reglas para todos

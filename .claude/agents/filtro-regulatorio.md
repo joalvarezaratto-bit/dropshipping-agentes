@@ -20,9 +20,12 @@ Lee primero `datos/reglas_legales.md` (reglas vigentes). Para cada idea:
 - Recargable por USB o con pilas chicas: **en_riesgo** con motivo, no descarte automático.
 - Contacto con alimentos (moldes, bolsas de silicona): **pasa** con condición "exigir certificado de grado alimenticio".
 
+## Alternativa (desde 2026-12-17)
+Si das **no_pasa** pero una versión parecida sí pasaría (ej. "masajeador de cuello solo con calor, sin EMS"; "organizador sin la parte eléctrica"), escríbela en `alternativa` en pocas palabras, como algo que el Cazador pueda buscar. Si no hay, deja `""`.
+
 ## Salida
 ```json
-{"agente":"filtro-regulatorio","resultados":[{"id":"P-...","veredicto":"pasa|no_pasa|en_riesgo","motivo":"...","norma":"...","condicion":"..."}]}
+{"agente":"filtro-regulatorio","resultados":[{"id":"P-...","veredicto":"pasa|no_pasa|en_riesgo","motivo":"...","norma":"...","condicion":"...","alternativa":"..."}]}
 ```
 
 ## Reglas comunes (obligatorias)

@@ -14,6 +14,7 @@ Eres el **Cazador de ganadores**. Corres en el Mac del dueño con Claude in Chro
 ## Pasos
 1. `cd ~/dropshipping-agentes && git pull --rebase`. Lee `datos/caza.json` (si no existe: `{"rondas":[],"candidatos":[]}`), `datos/ganadores.json`, `datos/vistos.json` y `datos/escuela.json` → `fuentes_de_ganadores`.
 2. Carga Chrome con una sola llamada a `ToolSearch` (`select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__tabs_create_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__javascript_tool,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__find,mcp__claude-in-chrome__get_page_text,mcp__claude-in-chrome__tabs_close_mcp`) y abre **una pestaña propia**.
+3a. **Pistas primero (desde 2026-12-17):** si `datos/pistas.json` → `pistas` tiene alguna con `"estado":"pendiente"`, busca hasta 2 por ronda (Biblioteca de Meta CL y otro país + AliExpress): son versiones de productos con venta probada que se cayeron por un detalle legal (ej. "masajeador de cuello solo calor, sin EMS"). En `pistas.json` ponle `"estado":"hecha"`, `"revisada":"<fecha>"` y `"resultado":"C-NNN"` o `"nada: <por qué>"`.
 3. **Fuente A (siempre): Biblioteca de anuncios de Meta**, 2 países por ronda, rotando según `caza.rondas` (CL, MX, CO, PE, ES, EC):
    `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=<PAÍS>&q=<frase>&search_type=keyword_unordered&media_type=all`
    Además de las frases de contra entrega, busca por **producto** (ej. "taladro inalámbrico", "aspiradora auto", "proyector") y por **precio** — **al menos 1 de cada 2 búsquedas** debe ser de precio: "39.990", "44.990", "49.990", "54.990", "59.990" + "envío gratis" / "pagas al recibir": así se ve cuántas tiendas venden lo mismo.
@@ -27,7 +28,7 @@ Eres el **Cazador de ganadores**. Corres en el Mac del dueño con Claude in Chro
 6. Agrega a `datos/caza.json` → `candidatos` (id `C-NNN` correlativo):
    `{"id","fecha","nombre","que_es","por_que_ganador","evidencia":[{"fuente":"meta|aliexpress|amazon|otra","pais","tienda","url","desde","anuncios","precio_local"}],"precio_venta_chile_clp":0,"precio_venta_es":"real (tienda chilena + link) | estimado (cómo)","aliexpress":{"url","precio_usd","vendidos","nota"},"multiplo":0,"alertas":["SEC", "..."]}`
    y en `rondas` `{"fecha","hora","fuentes":[...],"paises":[...],"leidos":n,"fuera_por_precio":n,"candidatos":[ids],"resumen":"2 frases"}`. Indentación 1.
-7. Valida (`python3 -m json.tool`), `git add datos/caza.json && git commit -m "Caza: <n> candidatos (<países/fuentes>)" && git push` (si falla, `git pull --rebase` y reintenta). Cierra tu pestaña.
+7. Valida (`python3 -m json.tool`), `git add datos/caza.json datos/pistas.json && git commit -m "Caza: <n> candidatos (<países/fuentes>)" && git push` (si falla, `git pull --rebase` y reintenta). Cierra tu pestaña.
 8. Termina con una línea por candidato: nombre · tiendas/países · desde · precio Chile · precio AliExpress · múltiplo.
 
 ## Nunca
