@@ -1381,6 +1381,51 @@
     "C-036"
    ],
    "resumen": "Se cortó la racha de 10 rondas sin candidatos gracias al rescate: el adaptador CarPlay/Android Auto inalámbrico 4 en 1 (AutoPanel con anuncios desde el 10-mar y a $59.990; AutoLinkr desde el 31-jul) pasa la calculadora a $59.990 con un costo de $20.400. La limpiadora a vapor tiene mucha señal (Valkyria, 48 anuncios desde marzo), pero se vende a $42.990 y no pasa la cuenta."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "15:30",
+   "fuentes": [
+    "pista: meta CL 'masajeador cuello calor' (~480; 81 tarjetas): masajeador shiatsu de amasado con calor (tipo chal, sin EMS) en 10+ tiendas: Vitalo Chile desde 13-sept (vitalo.cl/products/terapia-masaje-personalizada-de-espalda $36.990/59.990, creado 2025-05-06), Casa practica chile 12-sept, Antonia te Sugiere 17-oct (5–7 anuncios por tarjeta), Vantd 24-oct, Importadora Isafer $35.990, Peniel $31.990, Anugus $32.990, Pulpería Urbana, Roka Shop",
+    "aliexpress 'masajeador cuello shiatsu calor' (más vendidos): chal de amasado $34.400–38.500 (4,9), almohada en U $16.400 (4,6) → el chal cuesta lo mismo que se vende en Chile: no sirve ni en pack",
+    "espía: tiendafaroexpress.com (7 ESTABLE, todas bajo $45.000 salvo cortacésped con rueda $48.990 = desbrozadora ya descartada), topicks.cl (7 ESTABLE a $29.990 en 2x1, ya vistas o prohibidas), coloresshop.com (cosmética $22–26 mil)",
+    "banco meta CL: 'inflador de neumáticos' (~11; 6 tiendas, 2 con 30+ días: Importadora JAK 18-mar, Be Amazing People 15-jul; Vicalestore $46.990 15-dic), 'freidora de aire' (~350; 38 páginas, 15 con 30+ días, casi todo marcas (Ninja, Oster, Hites) y accesorios (moldes Lapro desde sept-2025, Room Essentials)), 'taladro inalámbrico' (~89; 22 páginas, 7 con 30+ días: Alternativas Tools x10 $49.990 y Shop On Line Express $49.990 desde 15-oct, Mays.Chile $129.990, Control Tech $32.990)",
+    "rescate: taladro inalámbrico 2 baterías + maletín (se cayó antes por 'menos de 4x'): aliexpress más vendidos $32.900–46.200 por kit → ficha_decision a $49.990 no pasa ni con costo $18.000 (margen 20,8%, no pasa; con $22.000 14%); descartado de nuevo",
+    "banco meta MX: 'inflador de llantas' (~23; 8 vendedores, 1 con 30+ días; resto concesionarios): sin señal",
+    "precio meta CL: '\"54.990\" \"pagas al recibir\"' (~7: masajeador de piernas 'drenaje linfático' Mega Mercado 24-oct x3 / Detodo 25-oct = promesa médica) y '\"49.990\" \"paga al recibir\"' (~7: pedalera $19.990, almohadas Nappy Pillow 2x$40.000): nada",
+    "fuente B: aliexpress 'auto' más vendidos: ampolletas LED H4/H7 y luces ambientales 18 en 1 (vistas): nada",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "Chrome: sin captchas; javascript_tool corta la salida a ~900 caracteres: el espía se leyó por partes en listas de 800 y se guardó reducido (top 40 + productos de $40–75 mil); un intento de pasar el JSON por un receptor local no funcionó y se dejó"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 230,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "tiendafaroexpress.com",
+    "topicks.cl",
+    "coloresshop.com"
+   ],
+   "senales": {
+    "ESTABLE": 14,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "inflador de neumáticos CL",
+    "freidora de aire CL",
+    "taladro inalámbrico CL",
+    "inflador de neumáticos MX"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "masajeador shiatsu de cuello con calor (chal): 10+ tiendas CL desde 12-sept, pero se vende a $30–37 mil y en AliExpress cuesta $34–38 mil",
+    "taladro inalámbrico 2 baterías: Alternativas Tools/Shop On Line Express $49.990 desde 15-oct, pero el kit cuesta $33–46 mil en AliExpress"
+   ],
+   "resumen": "Ronda sin candidatos: la pista (masajeador de cuello solo calor) existe y tiene meses de anuncios en 10+ tiendas chilenas, pero se vende a $30–37 mil y en AliExpress cuesta casi lo mismo. El espía de Faro Express y Topicks solo confirmó productos ya vistos o bajo $45.000, y el rescate del taladro con 2 baterías tampoco pasa la calculadora."
   }
  ],
  "candidatos": [
@@ -3827,8 +3872,8 @@
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-17",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
   },
   {
    "nombre": "Detodo",
@@ -3890,15 +3935,15 @@
    "nombre": "Topicks",
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-17",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido)"
   },
   {
    "nombre": "Colores Shop",
    "url": "https://coloresshop.com",
    "desde": "2026-11-10",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-17",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango)"
   },
   {
    "nombre": "AutoPanel",

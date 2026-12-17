@@ -4,7 +4,18 @@
   {
    "t": "inflador de neumáticos",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-17",
+     "tiendas": 6,
+     "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-17",
+     "tiendas": 8,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "aspiradora para auto",
@@ -64,7 +75,13 @@
   {
    "t": "taladro inalámbrico",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-17",
+     "tiendas": 22,
+     "con_30_dias": 7
+    }
+   }
   },
   {
    "t": "atornillador eléctrico",
@@ -209,7 +226,13 @@
   {
    "t": "freidora de aire",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-17",
+     "tiendas": 38,
+     "con_30_dias": 15
+    }
+   }
   },
   {
    "t": "olla acero inoxidable",
