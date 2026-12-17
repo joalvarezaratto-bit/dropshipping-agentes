@@ -1252,6 +1252,37 @@
    "fuera_por_precio": 2,
    "candidatos": [],
    "resumen": "Séptima ronda seguida sin candidatos: lo único con 30+ días en 2 tiendas chilenas fue la pistola de masaje (Room Essentials desde 1-jul, CentralDrop desde 17-oct), pero se vende a $14.990 y su costo no permite pack. El resto (herramientas Faro Express, colchón de auto, depiladoras) ya estaba visto o es de precio bajo; el método de búsqueda en Meta parece agotado para el rango $45.000–60.000."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "03:30",
+   "fuentes": [
+    "meta CL 'cámara de seguridad solar' (~120; 55 leídos: Looma Chile foco solar tipo cámara desde 14-ago → loomachile.com $26.990 (= foco solar tipo cámara ya candidato), Hogar Seguro cámaras 4G $79.900–189.900 (tienda especializada, no dropshipping), Topicks/Trendo focos solares): nada nuevo",
+    "meta CL 'tablet para niños' (~440; 35 leídos: pulsera/cursos/apps, Prisma Delivery $64.990 desde 23-nov): nada",
+    "meta CL '\"47.990\"' (~330; 42 leídos: marcas, suplementos, cojín ortopédico cobrevida $49.990 desde 24-nov (1 tienda, <30 días)): nada",
+    "meta CL 'zapatero envío gratis' (~31; 24 leídos: Compraaquisantiago rack 9 niveles desde 25-jul → $21.990; Tienda Nihuel zapatero 6 niveles $29.990 (creado 2026-12-14); Goldenfy zapatera 6 niveles $28.990) → bajo $45.000 y voluminoso: fuera por precio",
+    "meta CL 'pistola de pintura' (~53; 42 leídos) + meta ALL 'pistola de pintura inalámbrica' (~230; 51 leídos): Alternativas Tools CL desde 4-nov (alternativastools.cl pistola-pintura-inalambrica-2-baterias $39.990, creado 2026-02-16), Todo LevelShop CL $49.990–59.990 (anuncios de dic), BassOnline PE S/149 desde 15-jul, Miranda Tienda Virtual PE S/109 desde 8-jun, Pinares Shopping desde 1-ago, Xoxo Store Home COP 179.900 desde ago-2025 → aliexpress 'pistola de pintura inalámbrica' más vendidos: HILDA 800 ml $40.300 (787 vendidos, 4,9), 1000 ml para Makita $40.400 (443, 4,5): ~1–1,5x → fuera por precio",
+    "meta CL 'pistola de pintura' también mostró Pulpería Urbana pistola de calor 2000 W desde 21-oct ($37.990) = 'pistola de calor 2000 w' ya en vistos",
+    "meta CL '\"2x1\" \"pagas al recibir\"' (~1.400; 57 leídos: Hogar y Chiches 2x1 desde 20-mar (papel adhesivo cocina/repelente, vistos), LAVIX El Decoro (visto), cinta impermeable Lapro (vista), ropa/cosmética): nada nuevo para pack",
+    "meta CL 'cámara wifi exterior' (~57; 23) + meta CL 'cámara doble lente' (~35; 17) + meta ALL 'cámara doble lente contra entrega' (~67; 47): VigiDúo Faro Express CL desde 11-dic (tiendafaroexpress.com/products/vigiduo-camara-wifi-doble-lente $56.990, creado 2026-12-10), Ventro zad CO COP 148.900 desde 20-jun, Intelligent live COP 140.000 desde 16-sept, Happy Store GT 14-nov → aliexpress 'cámara wifi exterior doble lente': $26.900–33.900 (KERUI 834 vendidos 4,5; ICsee 710 vendidos 4,3): ~1,7–2,1x → fuera por precio",
+    "meta CL 'parlante karaoke' (~64; 61 leídos: Falabella, Casa Royal, Pulpería Urbana desde 11-dic): nada con 30+ días de dropshipping",
+    "meta CL 'purificador de aire' (~110; 58 leídos: Wasp/CLEEN/Lumi (marcas), aire acondicionado mural 'Camila Morales' 240 anuncios en euros (dudoso, voluminoso)): nada",
+    "fuente B: aliexpress (usado para pistola de pintura y cámara doble lente)",
+    "método cambiado (7 rondas seguidas con 0): seguridad/cámaras, herramientas de pintura, hogar/orden, tecnología (karaoke, purificador), vía pack 2x1 y países ALL/PE/CO",
+    "dropdata: no toca (primera ronda después de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; fetch a Shopify bloqueado por CORS desde la pestaña, se leyó products.json desde la terminal (solo lectura)"
+   ],
+   "paises": [
+    "CL",
+    "ALL",
+    "PE",
+    "CO"
+   ],
+   "leidos": 542,
+   "fuera_por_precio": 3,
+   "candidatos": [],
+   "resumen": "Octava ronda seguida sin candidatos: la pistola de pintura inalámbrica (anuncios desde junio en Perú y desde 4-nov en Chile, $39.990–59.990) y la cámara wifi de doble lente (Colombia desde 20-jun, Faro Express $56.990) tienen venta probada, pero en AliExpress cuestan $26.900–40.400 (1–2x). Zapateros de pie se venden bajo $30.000."
   }
  ],
  "candidatos": [
