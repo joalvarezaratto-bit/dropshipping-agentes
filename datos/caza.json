@@ -1283,6 +1283,44 @@
    "fuera_por_precio": 3,
    "candidatos": [],
    "resumen": "Octava ronda seguida sin candidatos: la pistola de pintura inalámbrica (anuncios desde junio en Perú y desde 4-nov en Chile, $39.990–59.990) y la cámara wifi de doble lente (Colombia desde 20-jun, Faro Express $56.990) tienen venta probada, pero en AliExpress cuestan $26.900–40.400 (1–2x). Zapateros de pie se venden bajo $30.000."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "06:30",
+   "fuentes": [
+    "meta CL 'proyector pagas al recibir' (~18; 9 leídos: proyector $18.990 desde 14-sept (barato), proyector navideño LumiLed Casita Girasol 12-nov (temporada), mesa proyector de dibujo $19.990 dic): nada",
+    "meta CL 'pulidora auto' (~64; 62 leídos, 1 con 30+ días: quita rayones Spezial Chile 28-oct (visto)): nada",
+    "meta CL 'proyector portatil' (~54; 38 leídos, 5 con 30+ días: Byintek P70 (marca), Creative.Lighting (Europa), $18.990 desde 30-sept): nada",
+    "meta CL '\"49.990\" \"pagas al recibir\"' (~10; 9 leídos, 0 con 30+ días): nada",
+    "meta MX 'taladro \"pago contra entrega\"' (~84; 39 leídos, 8 con 30+ días: taladro inalámbrico 2 baterías Tienda Havan 27-sept y Lujo Mexicano Ofertas 10-oct, INGCO (marca), remachadora Apex MX 4-nov (vista)) + meta EC '\"$49.99\"' (Nexora taladro 48V 2 baterías desde 11-nov): taladros con 2 baterías ya revisados en rondas previas (kits 98V/21V cuestan >$20.000 en AliExpress, no llegan a 4x): no se repitió",
+    "meta CO 'cámara de reversa \"pago contra entrega\"' (~84; 63 leídos, 40 con 30+ días: radio pantalla táctil 7\"/9\" + cámara Innoboy desde 16-mar y 28-ago, Flor de Liz 18-oct, Shoppers Audio (marca propia)): mismo segmento que pantalla CarPlay (AliExpress ~$43.000, ya descartada)",
+    "meta MX '\"pago contra entrega\" \"$999\"' (~90; 80 leídos, 18 con 30+ días: organizador de baño 3 niveles sobre inodoro Mexora Shop desde 19-may, cuchillo 'Tazaki' Mexora 10-sept, cojín Clicko 15-nov (cojines vistos), rasuradora SafeRazor) → meta CL 'organizador inodoro' (~18; 17: racks de baño a $19.990 desde 15-sept, OnLine Shop 7-sept): bajo $45.000 y voluminoso → fuera por precio; meta CL 'cuchillo japonés' (~36: solo KOYAM, marca propia): nada",
+    "meta EC '\"pago contra entrega\" \"$49.99\"' (~190; 65 leídos, 29 con 30+ días: aspiradora antiácaros Tecnology Ec 12-oct (vista), limpiador a vapor Nova Supply (visto), cinturón Jaramillo, cajas misteriosas, kits de salud (prohibido)): nada nuevo",
+    "fuente B: aliexpress más vendidos 'auto' filtrado a $7.000–13.000 (ampolletas LED de faros 4K–8K vendidos $8.000–12.100, proyector cielo estrellado USB $9.500 5K+ 4,8): ampolletas LED y proyector galaxia ya vistos",
+    "meta CL 'organizador maletero' (~2), 'soporte tv pared' (~11): sin señal",
+    "meta CL 'selladora al vacío' (~66; 59 leídos, 27 con 30+ días: Pulpería Urbana desde 12-sept (9 anuncios), Freshpack.cl 15-oct, maquinaria industrial): ya estuvo en el tablero (P-195) a $14.990, bajo $45.000 → fuera por precio",
+    "meta CL 'humidificador' (~130; 67 leídos, 17 con 30+ días: Wasp (marca), CPAP/clínicas, ofertec 3x2 nov, aromaterapia): nada",
+    "meta CL '\"más vendido\" \"pagas al recibir\"' (~34; 28 leídos: suplementos, carne, lentes multifocales Casita Girasol (vistos), Zigma Place colchón): nada",
+    "meta PE '\"pago contra entrega\" \"S/149\"' (~4.100; 39 leídos, 23 con 30+ días: perfumes/feromonas, suplementos, dash cam 3 en 1 HomeTech (vista)): nada",
+    "meta ES '\"contra reembolso\" \"59,99\"' (~120; 79 leídos, 28 con 30+ días: relojes MF Watches, batería de cocina Platanako, NAD+ (suplemento), pulsera para hijo (≈ collar dedicatoria visto)): nada",
+    "meta MX '\"pago contra entrega\" \"$1,299\"' (~68; 59 leídos: colchones, calzado KangaROOS (marca), espejos HollyPalace, cojín Clicko): nada",
+    "método cambiado (8 rondas seguidas con 0): categorías nunca buscadas (maletero, selladora, humidificador, soporte TV, cuchillo, organizador de baño) + AliExpress filtrado por costo $7.000–13.000 para partir del costo que permite 4x + precios altos en MX/PE/ES/EC",
+    "dropdata: no toca (primera ronda después de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; el filtro de datos bloqueó una lectura con links, se leyó sin ellos"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO",
+    "EC",
+    "PE",
+    "ES"
+   ],
+   "leidos": 841,
+   "fuera_por_precio": 3,
+   "candidatos": [],
+   "resumen": "Novena ronda seguida sin candidatos: lo que tiene meses de anuncios (taladros con 2 baterías en MX/EC, radios con pantalla y cámara en CO, organizador de baño sobre inodoro en MX) ya fue descartado por costo o se vende bajo $45.000 en Chile. Partir de AliExpress filtrado a $7.000–13.000 solo trajo productos ya vistos (ampolletas LED, proyector galaxia)."
   }
  ],
  "candidatos": [
