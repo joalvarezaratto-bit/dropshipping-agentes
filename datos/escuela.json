@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-16",
+ "ultima_fecha": "2026-12-17",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -132,6 +132,37 @@
    ],
    "cambia_regla": 1,
    "resumen": "No hay casos verificables de tiendas chilenas con cifras; sí el caso Lorentina, el retracto de 10 días/garantía 6 meses y un ticket online (~$75.000-83.000) mayor que nuestro precio."
+  },
+  {
+   "fecha": "2026-12-17",
+   "tema": "Productos ganadores: cómo los encuentran",
+   "lecciones": [
+    "Un anuncio activo 30+ días prueba solo que alguien sigue pagando, no que venda: la Biblioteca de Meta no muestra gasto ni ventas de anuncios comerciales (dato, https://www.shopify.com/es/blog/biblioteca-de-anuncios-facebook, 2026-12-17; resumen de búsqueda)",
+    "Señal más fuerte que la duración: varias páginas distintas con el mismo producto, o una página con varios anuncios activos del producto con creativos distintos. Los umbrales 30/60/90 días son reglas de blogs de herramientas espía, no estándares (opinión, https://www.minea.com/es/encontrar-productos-ganadores-facebook-ads, 2026-12-17; resumen de búsqueda)",
+    "Saturación: importa la tendencia (de 3 a 12 anunciantes en un mes) más que el tamaño; el Cazador puede guardar el conteo de tiendas con anuncio activo por ronda y comparar (opinión, https://winninghunter.com/es/blog/product-saturation-when-a-winner-is-dead, 2026-12-17; solo resumen, no abrió)",
+    "Saturación: mismo gancho y mismo estilo UGC en todos los anuncios = ángulo agotado; sin gasto visible solo se infiere por antigüedad y repetición (opinión, https://winninghunter.com/es/blog/product-saturation-when-a-winner-is-dead, 2026-12-17)",
+    "La saturación es regional: mirar anuncios filtrados por Chile, no listas globales; la ventana antes de saturarse se acorta (6-8 semanas en 2026 según un blog, anécdota sin datos) (opinión, https://dodropshipping.com/saturated-dropshipping-products/, 2026-12-17)",
+    "Pocos anuncios activos (<~15) no significa que no venda; no descartar solo por eso (opinión de vendedor de herramientas, https://brandsearch.co/blog/find-dropshipping-products-spy-tools-wont-show, 2026-12-17)",
+    "Fuente gratis nueva: TikTok Creative Center > Top Products (solo escritorio), filtro región Chile; gratis según un blog LatAm, sin confirmar (dato, https://ads.tiktok.com/help/article/top-products, 2026-12-17; no abrió)",
+    "Guía de validación de 5-10 conjuntos a 10 €/día no cabe con tope de $130.000; para nosotros: pocos creativos y un conjunto (opinión, https://www.minea.com/es/encontrar-productos-ganadores-facebook-ads, 2026-12-17)",
+    "Límite: casi todo viene de blogs de herramientas espía con interés comercial; winninghunter.com y ads.tiktok.com no abrieron (dato, 2026-12-17)"
+   ],
+   "fuentes_de_ganadores": [
+    {
+     "nombre": "TikTok Creative Center - Top Products",
+     "url": "https://ads.tiktok.com/help/article/top-products"
+    },
+    {
+     "nombre": "Winning Hunter - búsqueda gratuita Biblioteca de anuncios",
+     "url": "https://winninghunter.com/es/adlibrary"
+    },
+    {
+     "nombre": "Meta Ad Library (oficial)",
+     "url": "https://www.facebook.com/ads/library/"
+    }
+   ],
+   "cambia_regla": null,
+   "resumen": "Métodos para validar y medir saturación con la Biblioteca de Meta (tendencia de anunciantes, repetición de gancho) y fuente gratis nueva (TikTok Creative Center)."
   }
  ],
  "fuentes_de_ganadores": [
@@ -176,6 +207,14 @@
    "nombre": "Portal Sernac: denuncias de tiendas",
    "url": "https://www.sernac.cl/portal/604/w3-article-89094.html",
    "para_que": "Revisar tiendas con denuncias antes de copiar su modelo; no lista productos."
+  },
+  {
+   "nombre": "TikTok Creative Center - Top Products",
+   "url": "https://ads.tiktok.com/help/article/top-products"
+  },
+  {
+   "nombre": "Winning Hunter - búsqueda gratuita Biblioteca de anuncios",
+   "url": "https://winninghunter.com/es/adlibrary"
   }
  ],
  "propuestas": [
