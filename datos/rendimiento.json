@@ -1,0 +1,47 @@
+{
+ "nota": "Embudo por fuente del Cazador. 'valor' = (listas×10 + con ficha×3 + sobreviven×2) ÷ (candidatos+3) × 10 + puntaje promedio ÷ 10: rinde por candidato, no por volumen. Las fuentes nuevas sin datos se prueban igual.",
+ "fuentes": [
+  {
+   "fuente": "dropdata",
+   "candidatos": 3,
+   "sobreviven_turno": 0,
+   "con_ficha": 3,
+   "listas": 0,
+   "puntaje_promedio": 53,
+   "valor": 20.3
+  },
+  {
+   "fuente": "meta_frase",
+   "candidatos": 28,
+   "sobreviven_turno": 0,
+   "con_ficha": 7,
+   "listas": 0,
+   "puntaje_promedio": 50,
+   "valor": 11.8
+  },
+  {
+   "fuente": "tienda_seguida",
+   "candidatos": 3,
+   "sobreviven_turno": 0,
+   "con_ficha": 1,
+   "listas": 0,
+   "puntaje_promedio": 68,
+   "valor": 11.8
+  },
+  {
+   "fuente": "rescate",
+   "candidatos": 2,
+   "sobreviven_turno": 1,
+   "con_ficha": 0,
+   "listas": 0,
+   "puntaje_promedio": 51,
+   "valor": 9.1
+  }
+ ],
+ "sin_datos_aun": [
+  "espia",
+  "banco_mapa",
+  "pista"
+ ],
+ "consejo": "Más tiempo a: dropdata, meta_frase. Probar sí o sí (nuevas): espia, banco_mapa, pista."
+}

@@ -15,6 +15,8 @@ Partes (máximo):
   ventas   10  AliExpress/Amazon: 1.000+ vendidos = 6, 5.000+ = 10
   cuenta   10  calculadora: pasa = 10, medio ≥ 10% = 5
   castigos     muchos vendedores en Chile (8+): −10 · más barato en tienda grande: −25 · sin links: −15
+               temporada pura (verano, invierno, Navidad, escolar): −10 (regla del dueño: primero productos de todo el año)
+               otra tienda chilena lo vende 10%+ más barato que nuestro precio: −5 y aviso (revisar si es el mismo modelo; el cliente compara)
 
 Uso:
   python3 herramientas/puntaje_ganador.py                 (todos los candidatos de caza.json, ordenados)
@@ -43,6 +45,32 @@ def fecha(s):
         return dt.date.fromisoformat(m.group(1)) if m else None
     except ValueError:
         return None
+
+
+TEMPORADAS = {
+    "verano": r"mosquit|zancud|piscina|inflable|ventilador|climatizador|aire acondicionado|enfriador|parasol|bloqueador|protector solar|riego|playa|toldo|cooler|nevera port|abanico",
+    "invierno": r"calefactor|estufa|guatero|bolsa de agua caliente|manta el[ée]ctrica|calienta ?pi[ée]s|calentador|t[ée]rmic[oa] para|parka|bufanda|deshumidificador",
+    "navidad": r"navidad|navide[ñn]|[áa]rbol de navidad|guirnalda|pesebre|viejo pascuero|adorno",
+    "escolar": r"\bescolar|[úu]tiles escolares|cuaderno",
+}
+
+
+def temporada(texto):
+    for t, rx in TEMPORADAS.items():
+        if re.search(rx, texto, re.I):
+            return t
+    return "todo el año"
+
+
+def fuente(c):
+    if c.get("fuente"):
+        return c["fuente"]
+    t = (json.dumps(c, ensure_ascii=False)).lower()
+    for f, rx in (("pista", r"pista"), ("espia", r"esp[ií]a|m[áa]s vendidos de la tienda"), ("rescate", r"rescat"), ("dropdata", r"dropdata"),
+                  ("tienda_seguida", r"tienda seguida|products\.json"), ("aliexpress", r"aliexpress m[áa]s vendidos|fuente b")):
+        if re.search(rx, t):
+            return f
+    return "meta_frase"
 
 
 def espia_index():
@@ -102,9 +130,26 @@ def puntaje(c, ganador=None, espia=None):
     if ev and not any(e.get("url") for e in ev):
         d["sin_links"] = -15
         castigos.append("evidencia sin links")
+    temp = temporada(c.get("nombre", ""))
+    if temp != "todo el año":
+        d["temporada"] = -10
+        castigos.append(f"temporada: {temp}")
+    precio = c.get("precio_venta_chile_clp") or (c.get("pack") or {}).get("precio_pack_sugerido") or 0
+    unidades = (c.get("pack") or {}).get("unidades") or 1
+    rivales = []
+    for e in ev:
+        if str(e.get("pais", "")).upper().startswith("CL"):
+            m = re.search(r"\$\s?(\d{2,3}[.]\d{3})", str(e.get("precio_local", "")))
+            if m:
+                rivales.append((int(m.group(1).replace(".", "")), e.get("tienda", "")))
+    barato = min(rivales, default=None)
+    if barato and precio and unidades == 1 and barato[0] < precio * 0.9:
+        d["competencia"] = -5
+        castigos.append(f"{barato[1]} lo vende a ${barato[0]:,}".replace(",", ".") + " (más barato: revisar si es el mismo modelo)")
     total = max(0, min(100, sum(d.values())))
     nivel = "fuerte" if total >= 60 else "medio" if total >= 40 else "débil"
     return {"id": c.get("id"), "nombre": c.get("nombre", "")[:70], "puntaje": total, "nivel": nivel, "desglose": d,
+            "temporada": temp, "fuente": fuente(c), "rival_mas_barato": {"precio": barato[0], "tienda": barato[1]} if barato else None,
             "datos": {"dias": dias, "tiendas": len(tiendas), "paises": sorted(paises), "anuncios": int(anuncios), "vendidos": int(vend), "puesto_espia": None if mejor == 99 else mejor},
             "castigos": castigos}
 

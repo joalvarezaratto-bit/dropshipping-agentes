@@ -122,11 +122,12 @@ function ficha(f){
  const cl=(es.clases||[]).slice(-2).reverse();
  $("escuela").innerHTML=cl.length?cl.map(k=>`<div class="card"><b>${esc(k.tema)}</b> <span class="sub">${esc(k.fecha)}</span><ul>${(k.lecciones||[]).slice(0,6).map(l=>`<li>${esc(l.leccion)} <span class="sub">(${esc(l.tipo)}${l.fuente?", ":""}${link(l.fuente)})</span></li>`).join("")}</ul></div>`).join(""):`<div class="card sub">La primera clase llega en el próximo turno.</div>`;
 })();
-(async()=>{const S=await j("salud.json",null);if(!S)return;
+(async()=>{const S=await j("salud.json",null);if(!S)return;const RD=await j("rendimiento.json",null);
  const col={bien:"ok",ojo:"warn",mal:"bad"}[S.estado]||"warn",txt={bien:"Todo en orden",ojo:"Hay avisos",mal:"Hay algo roto"}[S.estado]||S.estado;
  const pr=S.problemas||[],c=S.conteo||{};
  $("salud").innerHTML=`<div class="card"><b>Revisor de salud</b> <b class="${col}">${esc(txt)}</b> <span class="sub">· revisado ${esc(String(S.fecha).slice(0,16).replace("T"," "))} UTC · ${c.en_busca_proveedor||0} esperando proveedor · tiendas seguidas revisadas ${c.tiendas_revisadas||0}/${c.tiendas_seguidas||0} · pistas pendientes ${c.pistas_pendientes||0} · señales del espía ${c.senales_espia||0}</span>
- ${pr.length?`<ul style="margin:6px 0 0">${pr.map(p=>`<li><b class="${p.nivel=="grave"?"bad":"warn"}">${esc(p.quien)}</b>: ${esc(p.que)}${p.arreglo?` <span class="sub">→ ${esc(p.arreglo)}</span>`:""}</li>`).join("")}</ul>`:""}</div>`})();
+ ${pr.length?`<ul style="margin:6px 0 0">${pr.map(p=>`<li><b class="${p.nivel=="grave"?"bad":"warn"}">${esc(p.quien)}</b>: ${esc(p.que)}${p.arreglo?` <span class="sub">→ ${esc(p.arreglo)}</span>`:""}</li>`).join("")}</ul>`:""}
+ ${RD&&RD.fuentes&&RD.fuentes.length?`<p class="sub" style="margin:8px 0 2px">Qué fuente de búsqueda rinde (por candidato):</p><table><tr><th>Fuente</th><th>Candidatos</th><th>Siguen vivos</th><th>Con ficha</th><th>Puntaje prom.</th></tr>${RD.fuentes.map(f=>`<tr><td>${esc(f.fuente)}</td><td>${f.candidatos}</td><td>${f.sobreviven_turno}</td><td>${f.con_ficha}</td><td>${f.puntaje_promedio}</td></tr>`).join("")}</table><p class="sub">${esc(RD.consejo||"")}</p>`:""}</div>`})();
 </script>
 </body>
 </html>
