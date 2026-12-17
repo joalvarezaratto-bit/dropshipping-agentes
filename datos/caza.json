@@ -1184,6 +1184,41 @@
    "fuera_por_precio": 2,
    "candidatos": [],
    "resumen": "Quinta ronda seguida sin candidatos: lo único nuevo con 30+ días fue el rack escurridor de 2 niveles sobre el lavaplatos (Faro Express $46.990 desde 20-oct, Compra Ideal desde 21-nov, El Decoro $53.990), pero en AliExpress cuesta ~$42.000 (1,1x) y es voluminoso. Precio en CL/CO/MX trae suplementos, ropa y marcas."
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "21:32",
+   "fuentes": [
+    "meta PE '\"pago contra entrega\" \"S/119\"' (~4.200; 38 leídos, 4 con 30+ días: reflector solar 1000W Oferta.OnlinePeru 6-nov, Kenku bienestar (suplemento)): nada",
+    "meta CL 'bebedero gato' (~25; 24: PodGats (marca propia) desde 16-sept, Felinus 8-sept, Petnova 30-oct): fuente para gato ya en vistos",
+    "meta EC '\"pago contra entrega\" \"$39.99\"' (~240; 77 leídos, 23 con 30+ días: suplementos/promesas médicas, hidrolavadora+aspiradora Nova Supply 10-mar (vista), cinturón sin agujeros Importadora Jaramillo 14-oct, masajeador Solutions-Store 27-jun (texto de dolor), calentador de agua instantáneo 3000 W Nova - Shop 15-abr $39.99)",
+    "meta ALL 'calentador de agua instantáneo contra entrega' (~710; 64 leídos, 5 con 30+ días: Nova - Shop EC 15-abr y 11-may (3000 W, $39.99), IMASI RD STORE 29-jul (5500 W, otro modelo), MultiHogar Xalapa (ferretería)): modelos distintos, requiere instalación eléctrica (SEC) y 0 anuncios en Chile (ronda anterior) → no califica",
+    "fuente B: mercadolibre.cl/mas-vendidos (celulares/computación: audífonos, power banks, marcas Xiaomi/JBL/Samsung): nada de dropshipping",
+    "meta CL '\"45.990\" \"envío gratis\"' (~180; 79 leídos, 32 con 30+ días: Mercado Libre/Ebest (marketplaces), papel air fryer Global Goods (visto), bolso duffel Xclusive Chile 21-sept (marca propia, 1 tienda), reloj Curren 8402 Maria Jose Tendencias 25-ago $49.990, suplementos)",
+    "meta CL 'bolso deportivo compartimiento zapatillas' (~4: solo Xclusive Chile): sin señal",
+    "meta CL 'reloj hombre cronógrafo envío gratis' (~88; 54 leídos, 47 con 30+ días: Curren 8402 en 4 páginas (Maria Jose Tendencias 25 anuncios desde 25-ago, Tips de jardineria 18 desde 26-ago, Julieta tendencias top 10 desde 19-ago, Jocelyn Top) → chiletrend.org y shopytica.com /products/reloj-curren-8402.json: misma tienda (creado 2026-05-11), $39.990 tachado $99.990 (anuncio dice $49.990) → aliexpress 'curren 8402' más vendido $15.590, 4K+ vendidos, 4,9: ~2,6–3,2x, 1 solo operador, marca Curren y bajo $45.000 en la tienda → fuera por precio",
+    "meta ES '\"contra reembolso\" \"49,99\"' (~150; 88 leídos, 19 con 30+ días: pedaleadora hidráulica Jupplies 25-ago 49,99 € (= mini pedalera vista), NAD+ (suplemento), limpiahornos Cuidalia, ahorrador de energía (visto)): nada nuevo",
+    "meta CL 'regalo para hombre \"pago contra entrega\"' (~59; 52 leídos, 0 con 30+ días): todo de temporada navideña",
+    "meta CO '\"pago contra entrega\" \"129.900\"' (~120; 76 leídos, 30 con 30+ días: gorras 3x Solo Tendencias/Deluxe Shop, tacos de billar Flyngotiendas 30-ago (largo, nicho), sandalias, ropa, suplementos): nada",
+    "meta CL 'aspiradora inalámbrica \"envío gratis\"' (~32; 7 con 30+ días: Rayzer 3 en 1 Chile exclusivo ventas 31-jul (= mini aspiradora vista), Haussen MX100 (marca), hidrolavadora+aspiradora Tienda Balki $32.990 (vista), AuroClara $32.990): nada nuevo",
+    "fuente B: aliexpress más vendidos 'organizador' (17: bolsas, cajas, organizadores de $1.100–12.700): todo barato",
+    "método cambiado (5 rondas seguidas con 0): países PE/EC/ES/ALL, mascotas, regalo hombre, relojes, aspiradoras y MercadoLibre más vendidos",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; una lectura de AliExpress perdió conexión y se repitió; el filtro de datos bloqueó una lectura con links, se leyó sin ellos"
+   ],
+   "paises": [
+    "PE",
+    "CL",
+    "EC",
+    "ALL",
+    "ES",
+    "CO"
+   ],
+   "leidos": 603,
+   "fuera_por_precio": 1,
+   "candidatos": [],
+   "resumen": "Sexta ronda seguida sin candidatos: lo más fuerte fue el reloj Curren 8402 (47 anuncios desde 19-ago en 4 páginas), pero es una sola tienda, marca Curren, $39.990 en la web y solo ~2,6–3,2x sobre AliExpress ($15.590). El calentador de agua instantáneo tiene anuncios desde abril en Ecuador, pero son modelos distintos, requiere instalación eléctrica y no hay anuncios en Chile."
   }
  ],
  "candidatos": [
