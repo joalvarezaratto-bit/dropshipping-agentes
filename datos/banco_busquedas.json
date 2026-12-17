@@ -1,0 +1,446 @@
+{
+ "nota": "Banco del Cazador: cada búsqueda por país con su última fecha y cuántas tiendas distintas la anuncian. Lo maneja herramientas/banco.py.",
+ "terminos": [
+  {
+   "t": "inflador de neumáticos",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "aspiradora para auto",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "cámara de retroceso",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "partidor de batería",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "cargador reparador de baterías",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "pulidora para auto",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "removedor de rayones",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "organizador de maletero",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "soporte celular auto",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "adaptador carplay inalámbrico",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "chupón sacar abolladuras",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "compresor de aire portátil",
+   "cat": "auto",
+   "paises": {}
+  },
+  {
+   "t": "taladro inalámbrico",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "atornillador eléctrico",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "máscara de soldar automática",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "pistola de calor",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "esmeril angular inalámbrico",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "sierra caladora",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "kit de herramientas",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "pistola de silicona eléctrica",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "medidor láser",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "nivel láser",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "soldadora inverter",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "hidrolavadora inalámbrica",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "motosierra inalámbrica",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "sopladora inalámbrica",
+   "cat": "herramientas",
+   "paises": {}
+  },
+  {
+   "t": "malla mosquitera magnética",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "cortina antimosquitos",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "clóset armable",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "organizador de zapatos",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "aspiradora robot",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "trapeador giratorio",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "selladora de bolsas",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "dispensador de jabón automático",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "repisa sin perforar",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "lámpara solar exterior",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "luz solar con sensor",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "cámara de seguridad wifi",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "timbre con cámara",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "purificador de aire",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "deshumidificador",
+   "cat": "hogar",
+   "paises": {}
+  },
+  {
+   "t": "freidora de aire",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "olla acero inoxidable",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "set de cuchillos",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "picadora eléctrica",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "mini procesador",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "sartén antiadherente",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "organizador de especias",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "dispensador de agua eléctrico",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "selladora al vacío",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "molinillo eléctrico",
+   "cat": "cocina",
+   "paises": {}
+  },
+  {
+   "t": "proyector portátil",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "parlante bluetooth",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "audífonos conducción ósea",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "reloj inteligente",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "cámara deportiva",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "estabilizador para celular",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "anillo de luz",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "micrófono inalámbrico",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "power bank",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "lámpara de escritorio led",
+   "cat": "tecnologia",
+   "paises": {}
+  },
+  {
+   "t": "afeitadora eléctrica",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "cortapelo inalámbrico",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "depiladora eléctrica",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "secador de pelo",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "plancha de pelo",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "masajeador de pies",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "pistola masajeadora",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "cepillo eléctrico limpieza",
+   "cat": "personal",
+   "paises": {}
+  },
+  {
+   "t": "bebedero para mascotas",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "cortapelo para mascotas",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "cepillo quitapelo",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "comedero automático",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "cama para perro",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "rastreador gps mascota",
+   "cat": "mascotas",
+   "paises": {}
+  },
+  {
+   "t": "rueda abdominal",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "bandas elásticas",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "máquina de abdominales",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "banco de pesas plegable",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "bicicleta estática plegable",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "colchoneta yoga",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "barra de dominadas",
+   "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "set de regalo hombre",
+   "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "caja de regalo rosa eterna",
+   "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "lámpara luna 3d",
+   "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "reloj táctico",
+   "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "billetera inteligente",
+   "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "set de herramientas regalo",
+   "cat": "regalo",
+   "paises": {}
+  }
+ ],
+ "actualizado": "2026-12-17"
+}

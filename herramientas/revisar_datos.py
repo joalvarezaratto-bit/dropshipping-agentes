@@ -171,6 +171,7 @@ salud = {
         "fichas_listas": sum(1 for f in fichas if f.get("veredicto") == "LISTO"),
         "tiendas_seguidas": len(ts),
         "tiendas_revisadas": len(ts) - len(sin_rev),
+        "senales_espia": sum(1 for r in glob.glob(D("espia", "*.json")) for s in json.load(open(r, encoding="utf-8")).get("ultimas_senales", []) if s.get("senal") == "ESTABLE" and not s.get("prohibido")),
         "pistas_pendientes": sum(1 for pi in pistas if pi.get("estado", "pendiente") == "pendiente"),
     },
 }

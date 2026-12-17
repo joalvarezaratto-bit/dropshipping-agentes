@@ -125,7 +125,7 @@ function ficha(f){
 (async()=>{const S=await j("salud.json",null);if(!S)return;
  const col={bien:"ok",ojo:"warn",mal:"bad"}[S.estado]||"warn",txt={bien:"Todo en orden",ojo:"Hay avisos",mal:"Hay algo roto"}[S.estado]||S.estado;
  const pr=S.problemas||[],c=S.conteo||{};
- $("salud").innerHTML=`<div class="card"><b>Revisor de salud</b> <b class="${col}">${esc(txt)}</b> <span class="sub">· revisado ${esc(String(S.fecha).slice(0,16).replace("T"," "))} UTC · ${c.en_busca_proveedor||0} esperando proveedor · tiendas seguidas revisadas ${c.tiendas_revisadas||0}/${c.tiendas_seguidas||0} · pistas pendientes ${c.pistas_pendientes||0}</span>
+ $("salud").innerHTML=`<div class="card"><b>Revisor de salud</b> <b class="${col}">${esc(txt)}</b> <span class="sub">· revisado ${esc(String(S.fecha).slice(0,16).replace("T"," "))} UTC · ${c.en_busca_proveedor||0} esperando proveedor · tiendas seguidas revisadas ${c.tiendas_revisadas||0}/${c.tiendas_seguidas||0} · pistas pendientes ${c.pistas_pendientes||0} · señales del espía ${c.senales_espia||0}</span>
  ${pr.length?`<ul style="margin:6px 0 0">${pr.map(p=>`<li><b class="${p.nivel=="grave"?"bad":"warn"}">${esc(p.quien)}</b>: ${esc(p.que)}${p.arreglo?` <span class="sub">→ ${esc(p.arreglo)}</span>`:""}</li>`).join("")}</ul>`:""}</div>`})();
 </script>
 </body>
