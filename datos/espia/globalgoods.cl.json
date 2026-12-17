@@ -1,0 +1,315 @@
+{
+ "tienda": "globalgoods.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-17",
+   "productos": 15,
+   "mas_vendidos": [
+    "pintura-anti-oxido-1-kg",
+    "air-phone-holder-soporte-de-celular-para-vehi",
+    "vinilo-adhesivo-blanco-efecto-marmol-10mx60cm",
+    "cinta-adhesiva-doble-contacto-multifuncional",
+    "sellador-transparente-impermeable-1kg-brocha",
+    "ecobright™-lampara-solar-de-pared",
+    "organizador-de-ropa-plegable-pack-5-unidades",
+    "molino-electrico-multifuncional",
+    "adhesivo-transparente-impermeable-tapa-gotera",
+    "set-de-5-organizadores-de-ducha-adhesivos",
+    "panos-metalicos-tipo-malla-pack-20-unidades",
+    "barra-led-recargable-de-50-cm-con-sensor-de-m",
+    "papel-antiadherente-para-air-fryer-100-unidad",
+    "cortina-parasol-retractil-para-vehiculos-y-ve",
+    "sellador-transparente-impermeable-300g-brocha"
+   ],
+   "senales": 8,
+   "error": "reducido: top15 + productos >=$40.000 (handles cortados a 45)"
+  }
+ ],
+ "productos": {
+  "pintura-anti-oxido-1-kg": {
+   "t": "pintura anti oxido 1 kg",
+   "creado": "2025-05-27",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 1
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "air-phone-holder-soporte-de-celular-para-vehi": {
+   "t": "air phone holder soporte de celular para vehi",
+   "creado": "2024-10-17",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 14990
+   },
+   "puestos": {
+    "2026-12-17": 2
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "vinilo-adhesivo-blanco-efecto-marmol-10mx60cm": {
+   "t": "vinilo adhesivo blanco efecto marmol 10mx60cm",
+   "creado": "2024-10-18",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 14990
+   },
+   "puestos": {
+    "2026-12-17": 3
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cinta-adhesiva-doble-contacto-multifuncional": {
+   "t": "cinta adhesiva doble contacto multifuncional",
+   "creado": "2024-10-17",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 4
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "sellador-transparente-impermeable-1kg-brocha": {
+   "t": "sellador transparente impermeable 1kg brocha",
+   "creado": "2025-05-25",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 17990
+   },
+   "puestos": {
+    "2026-12-17": 5
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ecobright™-lampara-solar-de-pared": {
+   "t": "ecobright™ lampara solar de pared",
+   "creado": "2024-11-28",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 6
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "organizador-de-ropa-plegable-pack-5-unidades": {
+   "t": "organizador de ropa plegable pack 5 unidades",
+   "creado": "2026-01-25",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 7
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "molino-electrico-multifuncional": {
+   "t": "molino electrico multifuncional",
+   "creado": "2025-02-26",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 17990
+   },
+   "puestos": {
+    "2026-12-17": 8
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "adhesivo-transparente-impermeable-tapa-gotera": {
+   "t": "adhesivo transparente impermeable tapa gotera",
+   "creado": "2026-03-28",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 9
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "set-de-5-organizadores-de-ducha-adhesivos": {
+   "t": "set de 5 organizadores de ducha adhesivos",
+   "creado": "2026-09-23",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 10
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "panos-metalicos-tipo-malla-pack-20-unidades": {
+   "t": "panos metalicos tipo malla pack 20 unidades",
+   "creado": "2026-07-01",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 14990
+   },
+   "puestos": {
+    "2026-12-17": 11
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "barra-led-recargable-de-50-cm-con-sensor-de-m": {
+   "t": "barra led recargable de 50 cm con sensor de m",
+   "creado": "2026-08-17",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 14990
+   },
+   "puestos": {
+    "2026-12-17": 12
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "papel-antiadherente-para-air-fryer-100-unidad": {
+   "t": "papel antiadherente para air fryer 100 unidad",
+   "creado": "2025-11-16",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 14990
+   },
+   "puestos": {
+    "2026-12-17": 13
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cortina-parasol-retractil-para-vehiculos-y-ve": {
+   "t": "cortina parasol retractil para vehiculos y ve",
+   "creado": "2024-10-18",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 11990
+   },
+   "puestos": {
+    "2026-12-17": 14
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "sellador-transparente-impermeable-300g-brocha": {
+   "t": "sellador transparente impermeable 300g brocha",
+   "creado": "2026-03-10",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 15
+   },
+   "estado": "activo",
+   "tachado": 0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "pintura anti oxido 1 kg",
+   "url": "https://globalgoods.cl/products/pintura-anti-oxido-1-kg",
+   "precio": 19990,
+   "creado": "2025-05-27",
+   "dias": 569,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "cinta adhesiva doble contacto multifuncional",
+   "url": "https://globalgoods.cl/products/cinta-adhesiva-doble-contacto-multifuncional",
+   "precio": 19990,
+   "creado": "2024-10-17",
+   "dias": 791,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "sellador transparente impermeable 1kg brocha",
+   "url": "https://globalgoods.cl/products/sellador-transparente-impermeable-1kg-brocha",
+   "precio": 17990,
+   "creado": "2025-05-25",
+   "dias": 571,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "ecobright™ lampara solar de pared",
+   "url": "https://globalgoods.cl/products/ecobright™-lampara-solar-de-pared",
+   "precio": 19990,
+   "creado": "2024-11-28",
+   "dias": 749,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "organizador de ropa plegable pack 5 unidades",
+   "url": "https://globalgoods.cl/products/organizador-de-ropa-plegable-pack-5-unidades",
+   "precio": 19990,
+   "creado": "2026-01-25",
+   "dias": 326,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "molino electrico multifuncional",
+   "url": "https://globalgoods.cl/products/molino-electrico-multifuncional",
+   "precio": 17990,
+   "creado": "2025-02-26",
+   "dias": 659,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "adhesivo transparente impermeable tapa gotera",
+   "url": "https://globalgoods.cl/products/adhesivo-transparente-impermeable-tapa-gotera",
+   "precio": 19990,
+   "creado": "2026-03-28",
+   "dias": 264,
+   "puesto": 9,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "globalgoods.cl",
+   "producto": "set de 5 organizadores de ducha adhesivos",
+   "url": "https://globalgoods.cl/products/set-de-5-organizadores-de-ducha-adhesivos",
+   "precio": 19990,
+   "creado": "2026-09-23",
+   "dias": 85,
+   "puesto": 10,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  }
+ ]
+}

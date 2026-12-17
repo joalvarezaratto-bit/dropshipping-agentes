@@ -1,0 +1,478 @@
+{
+ "tienda": "yoloquiero.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-17",
+   "productos": 33,
+   "mas_vendidos": [
+    "m-base-para-oxido-de-300gr",
+    "2-mascara-de-pestana-super-volumen",
+    "collagen-peptides-multi",
+    "mini-camara-espia-de-seguridad",
+    "crema-alisadora-sin-plancha-cabello-liso-en-c",
+    "cepillo-3-en-1",
+    "reloj-digital-deportivo-tactico-resistente-y-",
+    "celimax-retinal-shot-serum-reafirmante-antiar",
+    "cuadernos-magicos-de-caligrafia-reutilizables",
+    "mascara-pestanas-mega-volumen-waterproof",
+    "dropi-cup-crema-para-varices",
+    "gafas-multifocales-que-se-oscurecen-al-sol-en",
+    "estuche-de-maquillaje-con-espejo-led-recargab",
+    "pack-set-de-cuchillos-profesional-2x1",
+    "g-gorro-con-bufanda",
+    "reparador-de-esmalte-dental-en-gotas-cuida-tu",
+    "15-day-cleanse-gut-support-apoya-tu-digestion"
+   ],
+   "senales": 4,
+   "error": "reducido: top15 + productos >=$40.000 (handles cortados a 45)"
+  }
+ ],
+ "productos": {
+  "m-base-para-oxido-de-300gr": {
+   "t": "m base para oxido de 300gr",
+   "creado": "2026-09-01",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 25490
+   },
+   "puestos": {
+    "2026-12-17": 1
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "2-mascara-de-pestana-super-volumen": {
+   "t": "2 mascara de pestana super volumen",
+   "creado": "2026-08-03",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 47990
+   },
+   "puestos": {
+    "2026-12-17": 2
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "collagen-peptides-multi": {
+   "t": "collagen peptides multi",
+   "creado": "2026-09-23",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 38990
+   },
+   "puestos": {
+    "2026-12-17": 3
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mini-camara-espia-de-seguridad": {
+   "t": "mini camara espia de seguridad",
+   "creado": "2026-10-29",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 27990
+   },
+   "puestos": {
+    "2026-12-17": 4
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "crema-alisadora-sin-plancha-cabello-liso-en-c": {
+   "t": "crema alisadora sin plancha cabello liso en c",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 36990
+   },
+   "puestos": {
+    "2026-12-17": 5
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cepillo-3-en-1": {
+   "t": "cepillo 3 en 1",
+   "creado": "2026-09-24",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 37990
+   },
+   "puestos": {
+    "2026-12-17": 6
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "reloj-digital-deportivo-tactico-resistente-y-": {
+   "t": "reloj digital deportivo tactico resistente y ",
+   "creado": "2026-11-07",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 35990
+   },
+   "puestos": {
+    "2026-12-17": 7
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "celimax-retinal-shot-serum-reafirmante-antiar": {
+   "t": "celimax retinal shot serum reafirmante antiar",
+   "creado": "2026-06-19",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 33990
+   },
+   "puestos": {
+    "2026-12-17": 8
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cuadernos-magicos-de-caligrafia-reutilizables": {
+   "t": "cuadernos magicos de caligrafia reutilizables",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 95960
+   },
+   "puestos": {
+    "2026-12-17": 9
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mascara-pestanas-mega-volumen-waterproof": {
+   "t": "mascara pestanas mega volumen waterproof",
+   "creado": "2026-08-05",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 49990
+   },
+   "puestos": {
+    "2026-12-17": 10
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "dropi-cup-crema-para-varices": {
+   "t": "dropi cup crema para varices",
+   "creado": "2026-10-29",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 41990
+   },
+   "puestos": {
+    "2026-12-17": 11
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "gafas-multifocales-que-se-oscurecen-al-sol-en": {
+   "t": "gafas multifocales que se oscurecen al sol en",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 26490
+   },
+   "puestos": {
+    "2026-12-17": 12
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "estuche-de-maquillaje-con-espejo-led-recargab": {
+   "t": "estuche de maquillaje con espejo led recargab",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 41990
+   },
+   "puestos": {
+    "2026-12-17": 13
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pack-set-de-cuchillos-profesional-2x1": {
+   "t": "pack set de cuchillos profesional 2x1",
+   "creado": "2026-08-10",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 47980
+   },
+   "puestos": {
+    "2026-12-17": 14
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "g-gorro-con-bufanda": {
+   "t": "g gorro con bufanda",
+   "creado": "2026-07-07",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24590
+   },
+   "puestos": {
+    "2026-12-17": 15
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "reparador-de-esmalte-dental-en-gotas-cuida-tu": {
+   "t": "reparador de esmalte dental en gotas cuida tu",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 40990
+   },
+   "puestos": {
+    "2026-12-17": 16
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "15-day-cleanse-gut-support-apoya-tu-digestion": {
+   "t": "15 day cleanse gut support apoya tu digestion",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 40990
+   },
+   "puestos": {
+    "2026-12-17": 17
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "audifonos-bluetooth-con-pantalla-tactil-en-el": {
+   "t": "audifonos bluetooth con pantalla tactil en el",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "camara-endoscopica-para-celular-ve-donde-no-l": {
+   "t": "camara endoscopica para celular ve donde no l",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 41990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "neurazenx-apoyo-diario-para-tus-nervios-envio": {
+   "t": "neurazenx apoyo diario para tus nervios envio",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "doppler-fetal-portatil-escucha-el-latido-desd": {
+   "t": "doppler fetal portatil escucha el latido desd",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mascara-de-soldar-con-lente-automatico-ligera": {
+   "t": "mascara de soldar con lente automatico ligera",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 41990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ojos-led-malvados-para-parabrisas-tu-auto-con": {
+   "t": "ojos led malvados para parabrisas tu auto con",
+   "creado": "2026-11-30",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 40990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mini-compresor-de-aire-portatil-infla-tu-llan": {
+   "t": "mini compresor de aire portatil infla tu llan",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 40990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "te-de-18-hierbas-para-tu-ritual-de-la-noche-e": {
+   "t": "te de 18 hierbas para tu ritual de la noche e",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "botella-con-soporte-magnetico-tu-celular-siem": {
+   "t": "botella con soporte magnetico tu celular siem",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "crema-nida-niacinamida-piel-hidratada-y-lumin": {
+   "t": "crema nida niacinamida piel hidratada y lumin",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "bloques-magneticos-con-pista-para-canicas-42-": {
+   "t": "bloques magneticos con pista para canicas 42 ",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 41990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "glucometro-digital-con-tiras-y-lancetas-midet": {
+   "t": "glucometro digital con tiras y lancetas midet",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "tapete-de-cocina-absorbente-antideslizante-2x": {
+   "t": "tapete de cocina absorbente antideslizante 2x",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 53980
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "colageno-hidrolizado-en-polvo-200-g-cuidate-d": {
+   "t": "colageno hidrolizado en polvo 200 g cuidate d",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 42990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "placas-para-reparar-bisagras-de-muebles-pack-": {
+   "t": "placas para reparar bisagras de muebles pack ",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 70470
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "picador-procesadora-de-alimentos-2l": {
+   "t": "picador procesadora de alimentos 2l",
+   "creado": "2026-07-10",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 40990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "yoloquiero.cl",
+   "producto": "2 mascara de pestana super volumen",
+   "url": "https://yoloquiero.cl/products/2-mascara-de-pestana-super-volumen",
+   "precio": 47990,
+   "creado": "2026-08-03",
+   "dias": 136,
+   "puesto": 2,
+   "prohibido": "pestan",
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  },
+  {
+   "tienda": "yoloquiero.cl",
+   "producto": "mini camara espia de seguridad",
+   "url": "https://yoloquiero.cl/products/mini-camara-espia-de-seguridad",
+   "precio": 27990,
+   "creado": "2026-10-29",
+   "dias": 49,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "yoloquiero.cl",
+   "producto": "celimax retinal shot serum reafirmante antiar",
+   "url": "https://yoloquiero.cl/products/celimax-retinal-shot-serum-reafirmante-antiar",
+   "precio": 33990,
+   "creado": "2026-06-19",
+   "dias": 181,
+   "puesto": 8,
+   "prohibido": "serum",
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "yoloquiero.cl",
+   "producto": "mascara pestanas mega volumen waterproof",
+   "url": "https://yoloquiero.cl/products/mascara-pestanas-mega-volumen-waterproof",
+   "precio": 49990,
+   "creado": "2026-08-05",
+   "dias": 134,
+   "puesto": 10,
+   "prohibido": "pestan",
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  }
+ ]
+}

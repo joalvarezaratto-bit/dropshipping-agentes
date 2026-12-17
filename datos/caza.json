@@ -1426,6 +1426,55 @@
     "taladro inalámbrico 2 baterías: Alternativas Tools/Shop On Line Express $49.990 desde 15-oct, pero el kit cuesta $33–46 mil en AliExpress"
    ],
    "resumen": "Ronda sin candidatos: la pista (masajeador de cuello solo calor) existe y tiene meses de anuncios en 10+ tiendas chilenas, pero se vende a $30–37 mil y en AliExpress cuesta casi lo mismo. El espía de Faro Express y Topicks solo confirmó productos ya vistos o bajo $45.000, y el rescate del taladro con 2 baterías tampoco pasa la calculadora."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "18:30",
+   "fuentes": [
+    "banco meta PE: 'taladro inalámbrico' (~160; 40 páginas, 26 con 30+ días: Novedades Lima 3-jun, Black Importaciones x7 5-ago, Casa de las Herramientas x8 12-ago, TecnoBox x5): taladros 2 baterías ya descartados por la calculadora",
+    "banco meta PE: 'inflador de neumáticos' (~33; 19 páginas, 7 con 30+ días: Cazatec Store 18-ago, HomeTech 12-oct, Jhordanstore x3 17-oct, gatas eléctricas/arrancadores)",
+    "banco meta PE: 'rueda abdominal' (~15; 7 páginas, 3 con 30+ días: gimnasios): sin señal",
+    "banco meta ES: 'inflador de neumáticos' (~24; 11 páginas, 6 con 30+ días: Qyfitness.A 12-ago, Ctprogram.pl 16-sept, Coastaltop.mall 28-sept)",
+    "precio meta PE '\"pago contra entrega\" \"S/ 129\"' (~4.100; 46 leídos: suplementos, cremas para várices Perez Elise, perfumes, tetera Nórdica Home (1 tienda)): nada",
+    "precio meta ES '\"contra reembolso\" \"49,95\"' (~33; 25 leídos: adornos de Navidad, pulseras personalizadas, gafas graduables (vistas)): nada",
+    "precio meta CL '\"59.990\" \"envío gratis\"' (~91; 75 leídos: drenaje linfático/suplementos (prohibido), relojes MontreClaire, ropa): nada",
+    "espía: trendochile.cl (6 ESTABLE, todos $22–30 mil: PetGlove, gafas multifocales, perchero, lona, foco solar: vistos), globalgoods.cl (8 ESTABLE $15–20 mil: pinturas/selladores, lámpara solar, organizadores), yoloquiero.cl (precios $38–48 mil; cepillo secador 3 en 1 $37.990 (visto), pack cuchillos 2x1 $47.980 puesto 14 (sets de cuchillos vistos), resto cosmética/suplementos (fuera))",
+    "mapa → rescate: mini inflador inalámbrico (visto): afuera 19 tiendas vs Chile 6 → aliexpress 1005010530015631 $12.400, 20K+ vendidos, 4,9; Chile yoloquiero.cl mini-compresor $40.990 (creado 24-nov) → ficha_decision a $40.990 (19%) y $44.990 (24,5%) no pasa → fuera por precio",
+    "fuente B: aliexpress más vendidos 'hogar' (filtros de fregadero, ganchos, exprimidor de pasta: $1–5 mil): nada",
+    "pistas: ninguna pendiente",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "Chrome: sin captchas; una desconexión breve de la extensión (se reintentó); espía guardado reducido (top 15 + productos de $40–75 mil, handles cortados a 45 caracteres)"
+   ],
+   "paises": [
+    "PE",
+    "ES",
+    "CL"
+   ],
+   "leidos": 330,
+   "fuera_por_precio": 1,
+   "tiendas_espiadas": [
+    "trendochile.cl",
+    "globalgoods.cl",
+    "yoloquiero.cl"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "taladro inalámbrico PE",
+    "inflador de neumáticos PE",
+    "rueda abdominal PE",
+    "inflador de neumáticos ES"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "mini inflador inalámbrico: mucha prueba (PE/ES/CL) pero en Chile se vende a $40.990 y no pasa la calculadora",
+    "pack cuchillos 2x1 Yoloquiero $47.980: 1 tienda, puesto 14, sin anuncios revisados"
+   ],
+   "resumen": "Ronda sin candidatos: el mapa marcó el mini inflador inalámbrico (19 tiendas en PE/ES contra 6 en Chile), pero en Chile se vende a unos $41.000 y con costo de $12.400 no pasa la calculadora. Las 3 tiendas espiadas (Trendo, Global Goods, Yoloquiero) solo mostraron productos estables bajo $35.000, ya vistos o prohibidos."
   }
  ],
  "candidatos": [
@@ -3956,21 +4005,21 @@
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {

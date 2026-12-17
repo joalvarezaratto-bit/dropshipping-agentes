@@ -1,0 +1,293 @@
+{
+ "tienda": "trendochile.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-17",
+   "productos": 15,
+   "mas_vendidos": [
+    "petglove-cuida-y-limpia-a-tu-mascota-sin-estr",
+    "gafas-multifocales",
+    "perchero-movil-con-ruedas",
+    "lona-impermeable-multiuso-3x6-m",
+    "cortina-de-luces-led-calidas-3x2-m",
+    "foco-solar-con-sensor-de-movimiento-diseno-ca",
+    "pack-2-x1-perchero-movil-con-ruedas",
+    "serum-roll-on-contorno-de-ojos-con-acido-hial",
+    "espejo-led-plegable-maquillaje",
+    "estirador-lumbar-masajeador-de-espalda-3-nive",
+    "climatizador-2-en-1-frio-y-calor-de-pared",
+    "amplificador-de-pantalla-3d-para-celular",
+    "luces-solares-de-flores-para-jardin",
+    "kit-solar-de-emergencia-5v-con-3-ampolletas-l",
+    "cinta-selladora-para-bano-y-coc"
+   ],
+   "senales": 6,
+   "error": "reducido: top15 + productos >=$40.000 (handles cortados a 45)"
+  }
+ ],
+ "productos": {
+  "petglove-cuida-y-limpia-a-tu-mascota-sin-estr": {
+   "t": "petglove cuida y limpia a tu mascota sin estr",
+   "creado": "2026-02-24",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 1
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "gafas-multifocales": {
+   "t": "gafas multifocales",
+   "creado": "2026-08-03",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 2
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "perchero-movil-con-ruedas": {
+   "t": "perchero movil con ruedas",
+   "creado": "2025-08-28",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 29990
+   },
+   "puestos": {
+    "2026-12-17": 3
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lona-impermeable-multiuso-3x6-m": {
+   "t": "lona impermeable multiuso 3x6 m",
+   "creado": "2026-10-21",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 29990
+   },
+   "puestos": {
+    "2026-12-17": 4
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cortina-de-luces-led-calidas-3x2-m": {
+   "t": "cortina de luces led calidas 3x2 m",
+   "creado": "2026-10-19",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 5
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "foco-solar-con-sensor-de-movimiento-diseno-ca": {
+   "t": "foco solar con sensor de movimiento diseno ca",
+   "creado": "2026-06-29",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 6
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pack-2-x1-perchero-movil-con-ruedas": {
+   "t": "pack 2 x1 perchero movil con ruedas",
+   "creado": "2026-05-14",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 29990
+   },
+   "puestos": {
+    "2026-12-17": 7
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "serum-roll-on-contorno-de-ojos-con-acido-hial": {
+   "t": "serum roll on contorno de ojos con acido hial",
+   "creado": "2026-10-22",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 8
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "espejo-led-plegable-maquillaje": {
+   "t": "espejo led plegable maquillaje",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 26990
+   },
+   "puestos": {
+    "2026-12-17": 9
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "estirador-lumbar-masajeador-de-espalda-3-nive": {
+   "t": "estirador lumbar masajeador de espalda 3 nive",
+   "creado": "2026-10-21",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 10
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "climatizador-2-en-1-frio-y-calor-de-pared": {
+   "t": "climatizador 2 en 1 frio y calor de pared",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 31990
+   },
+   "puestos": {
+    "2026-12-17": 11
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "amplificador-de-pantalla-3d-para-celular": {
+   "t": "amplificador de pantalla 3d para celular",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 12
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "luces-solares-de-flores-para-jardin": {
+   "t": "luces solares de flores para jardin",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 13
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "kit-solar-de-emergencia-5v-con-3-ampolletas-l": {
+   "t": "kit solar de emergencia 5v con 3 ampolletas l",
+   "creado": "2026-11-01",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 34990
+   },
+   "puestos": {
+    "2026-12-17": 14
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cinta-selladora-para-bano-y-coc": {
+   "t": "cinta selladora para bano y coc",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 15
+   },
+   "estado": "activo",
+   "tachado": 0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "trendochile.cl",
+   "producto": "petglove cuida y limpia a tu mascota sin estr",
+   "url": "https://trendochile.cl/products/petglove-cuida-y-limpia-a-tu-mascota-sin-estr",
+   "precio": 22990,
+   "creado": "2026-02-24",
+   "dias": 296,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "trendochile.cl",
+   "producto": "gafas multifocales",
+   "url": "https://trendochile.cl/products/gafas-multifocales",
+   "precio": 22990,
+   "creado": "2026-08-03",
+   "dias": 136,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "trendochile.cl",
+   "producto": "perchero movil con ruedas",
+   "url": "https://trendochile.cl/products/perchero-movil-con-ruedas",
+   "precio": 29990,
+   "creado": "2025-08-28",
+   "dias": 476,
+   "puesto": 3,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "trendochile.cl",
+   "producto": "lona impermeable multiuso 3x6 m",
+   "url": "https://trendochile.cl/products/lona-impermeable-multiuso-3x6-m",
+   "precio": 29990,
+   "creado": "2026-10-21",
+   "dias": 57,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "trendochile.cl",
+   "producto": "foco solar con sensor de movimiento diseno ca",
+   "url": "https://trendochile.cl/products/foco-solar-con-sensor-de-movimiento-diseno-ca",
+   "precio": 22990,
+   "creado": "2026-06-29",
+   "dias": 171,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "trendochile.cl",
+   "producto": "pack 2 x1 perchero movil con ruedas",
+   "url": "https://trendochile.cl/products/pack-2-x1-perchero-movil-con-ruedas",
+   "precio": 29990,
+   "creado": "2026-05-14",
+   "dias": 217,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  }
+ ]
+}

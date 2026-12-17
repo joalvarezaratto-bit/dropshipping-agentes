@@ -14,6 +14,16 @@
      "fecha": "2026-12-17",
      "tiendas": 8,
      "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-17",
+     "tiendas": 19,
+     "con_30_dias": 7
+    },
+    "ES": {
+     "fecha": "2026-12-17",
+     "tiendas": 11,
+     "con_30_dias": 6
     }
    }
   },
@@ -80,6 +90,11 @@
      "fecha": "2026-12-17",
      "tiendas": 22,
      "con_30_dias": 7
+    },
+    "PE": {
+     "fecha": "2026-12-17",
+     "tiendas": 40,
+     "con_30_dias": 26
     }
    }
   },
@@ -402,7 +417,13 @@
   {
    "t": "rueda abdominal",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "PE": {
+     "fecha": "2026-12-17",
+     "tiendas": 7,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "bandas elásticas",
