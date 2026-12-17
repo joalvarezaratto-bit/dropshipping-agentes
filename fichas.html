@@ -40,6 +40,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 
 <h2>¿Está trabajando el equipo?</h2>
 <div class="row" id="equipo"></div>
+<div id="semana"></div>
 
 <h2>Listas para decidir <span id="pausa" class="sub"></span></h2>
 <div id="listas"></div>
@@ -88,6 +89,15 @@ function ficha(f){
  const turnos=(re.turnos||[]).slice().sort((a,b)=>String(a.fin||a.inicio).localeCompare(String(b.fin||b.inicio)));const ut=turnos[turnos.length-1]||{};
  const ur=(ca.rondas||[]).slice(-1)[0]||{};const ul=(pr.lecturas||[]).slice(-1)[0]||{};const uc=(es.clases||[]).slice(-1)[0]||{};
  $("equipo").innerHTML=estado("Escuela (1 vez al día)",es.ultima_fecha,36,uc.tema)+estado("Cazador (cada 3 h)",ur.fecha&&ur.hora?ur.fecha+"T"+ur.hora:ur.fecha,8,ur.resumen?`${(ur.candidatos||[]).length} candidatos en la última ronda`:"")+estado("Proveedores (11:00 y 19:00)",ul.fecha,30,ul.resumen||"")+estado("Turno Juez (cada 4 h)",ut.fin||ut.inicio||ut.fecha,8,ut.resumen||"");
+ {const hace=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+  const R=(ca.rondas||[]).filter(r=>String(r.fecha)>=hace),C=(ca.candidatos||[]).filter(x=>String(x.fecha)>=hace);
+  const leid=R.reduce((s,r)=>s+(+r.leidos||0),0),G=(ga.productos||[]).filter(p=>String(p.creado||"")>=hace);
+  const cat=m=>/legal|SEC|ISP|SAG|médic|salud/i.test(m)?"riesgo legal o de salud":/Sodimac|Falabella|Easy|Líder|Paris|Ripley|MercadoLibre|más barato/i.test(m)?"más barato en tiendas grandes":/m[úu]ltiplo|cuenta|gana|pierde|margen|%/i.test(m)?"no deja suficiente plata":/evidencia|30/i.test(m)?"sin prueba de que se vende":"otro";
+  const mot={};(ga.productos||[]).filter(p=>p.estado=="descartado").forEach(p=>{const k=cat(String(p.motivo||""));mot[k]=(mot[k]||0)+1});
+  const FL=turnos.slice(-12).flatMap(t=>t.fallas||[]);
+  $("semana").innerHTML=`<div class="card"><b>Últimos 7 días</b><div class="row" style="margin-top:6px">${[["Búsquedas del Cazador",R.length],["Anuncios revisados",leid.toLocaleString("es-CL")],["Candidatos",C.length],["Revisados por el turno",G.length],["Fichas listas",(fi.fichas||[]).filter(f=>f.veredicto=="LISTO"&&String(f.fecha)>=hace).length]].map(([x,y])=>`<div class="stat"><span>${x}</span><b>${y}</b></div>`).join("")}</div>
+  <p class="sub" style="margin:8px 0 2px">Por qué se cayeron los productos (todos los revisados):</p><ul style="margin:0">${Object.entries(mot).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<li>${esc(k)}: <b>${v}</b></li>`).join("")}</ul>
+  ${FL.length?`<p class="sub" style="margin:8px 0 2px">Tropiezos en los últimos 12 turnos: ${FL.length} (los turnos siguen igual; se revisan si se repiten).</p>`:""}</div>`}
  const me=await j("mejoras.json",{mejoras:[]}),ba=await j("bases.json",{bloques:[]});
  if((ba.bloques||[]).length){const ic={"hecho":"✅","pendiente":"⬜","en curso":"⏳","bloqueado":"⛔"};
   const tot=ba.bloques.flatMap(b=>b.pasos),hech=tot.filter(p=>p.estado=="hecho").length;

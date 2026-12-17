@@ -3,7 +3,7 @@
 Última revisión: 06-12-2026.
 
 ## No pasa (descarte directo)
-- **SEC:** productos que se enchufan a la red, cargadores, baterías grandes, artefactos a gas.
+- **SEC:** productos que se enchufan a la red, cargadores, baterías grandes, artefactos a gas. Desde 2026-12-17 (decisión del dueño) los eléctricos chicos y masajeadores quedan **en riesgo**, no descartados: se exige certificado SEC del mismo modelo antes de vender. Gas, calefactores potentes y baterías de vehículos siguen fuera.
 - **ISP:** cosméticos, suplementos, dispositivos médicos, productos que prometen efectos en la salud (dolor, fascitis, postura "terapéutica"), mallas o productos con insecticida.
 - **SAG:** antiparasitarios, alimentos, semillas, plantas, productos de origen animal o vegetal sin procesar.
 - **Propiedad intelectual:** réplicas, logos y personajes con licencia, diseños patentados conocidos, dupes.
