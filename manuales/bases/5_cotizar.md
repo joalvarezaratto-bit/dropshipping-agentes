@@ -52,7 +52,7 @@ Desde el 14-dic la calculadora muestra tres escenarios (los rangos salen de la g
 
 **Ojo con el pesimista:** usa 30% de rechazo, pero operadores reales reportan hasta 36–50% de pedidos no entregados cuando no revisan bien cada pedido (guía 7). La lista de chequeo de la guía 6 es lo que nos mantiene en el escenario medio.
 
-**Conclusión:** los productos de **$45.000 a $60.000** son los únicos que no pierden plata aunque todo salga mal. Uno de $29.990 solo sirve si todo sale bien.
+**Conclusión:** los productos de **$45.000 a $60.000** son los únicos que aguantan aunque todo salga mal (desde 2026-12-17 se acepta perder hasta $3.000 por venta en el pesimista: la regla de corte y el tope de $130.000 protegen el resto). Uno de $29.990 solo sirve si todo sale bien.
 
 ## 5. El mensaje (plantilla)
 **A un proveedor de Dropi o de Chile (español):**

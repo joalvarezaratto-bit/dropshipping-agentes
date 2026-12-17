@@ -3596,6 +3596,53 @@
     "Sin promesas médicas: no decir que cura, trata o 'saca tapones'; vender como higiene/cuidado personal",
     "Se mete en el oído: revisar si el proveedor trae puntas de repuesto"
    ]
+  },
+  {
+   "id": "C-035",
+   "fecha": "2026-12-17",
+   "nombre": "Masajeador cervical EMS con calor (recargable) — pack x2",
+   "que_es": "Masajeador para el cuello que se apoya sobre la nuca, con pulsos eléctricos suaves (EMS) y calor; recargable.",
+   "por_que_ganador": "Según la ronda del Cazador del 2026-12-17 09:30: 4 tiendas chilenas con anuncios, Goldenfy desde 25-ago y TendFlux desde 16-oct, todas a $29.990; en AliExpress ~$6.346. Se cayó solo por el tope antiguo de $5.000 por unidad para packs (quitado el 2026-12-17 por el dueño). Cuenta rápida pack x2 a $49.990 con costo $12.692: medio +$11.843 (24%), pesimista −$2.397 → pasa con la regla nueva (estimado).",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Goldenfy",
+     "url": "",
+     "desde": "2026-08-25",
+     "anuncios": null,
+     "precio_local": "$29.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "TendFlux",
+     "url": "",
+     "desde": "2026-10-16",
+     "anuncios": null,
+     "precio_local": "$29.990"
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "",
+     "tienda": "",
+     "url": "",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": "~$6.346"
+    }
+   ],
+   "pack": {
+    "unidades": 2,
+    "precio_pack_sugerido": 49990
+   },
+   "riesgos": [
+    "SEC (eléctrico con batería)",
+    "sin promesas médicas: no decir que alivia dolor ni trata contracturas",
+    "verificar links y fecha de los anuncios (faltan URLs)"
+   ],
+   "revisar_evidencia": true,
+   "origen": "rescatado por ajuste de regla 2026-12-17"
   }
  ],
  "dropdata": {

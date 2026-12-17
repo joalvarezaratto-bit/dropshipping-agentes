@@ -21,10 +21,10 @@ Todo lo demás (flete $5.000, rechazo 20%, recaudo 3%, CPA $6.000) es ESTIMADO h
 Oferta "llevas 2": el mismo anuncio y el mismo envío llevan 2 unidades, así que deja más por pedido.
   La ficha la calcula siempre (--precio2, --toman2). "pasa_con_oferta2" = el pack de 2 solo pasa la regla
   Y el pedido promedio (mezcla 1 y 2) deja >= $3.000 y >= 20% del ticket promedio.
-Escenarios: además calcula optimista / medio / pesimista (ver ESC abajo). "no_pierde_en_pesimista" = no pierde plata
-  aunque todo salga mal (anuncio $12.000, 30% rechazo, flete $6.500, comisión 5%, sin factura).
+Escenarios: además calcula optimista / medio / pesimista (ver ESC abajo). "no_pierde_en_pesimista" = pierde como máximo
+  $3.000 por venta (desde 2026-12-17; antes $0) aunque todo salga mal (anuncio $12.000, 30% rechazo, flete $6.500, comisión 5%, sin factura).
 REGLA (desde 2026-12-14, decidida por el dueño): "pasa" = precio entre $45.000 y $60.000, gana >= 20% y >= $3.000
-  en el escenario MEDIO, y no pierde plata en el PESIMISTA. (La regla antigua, CPA $6.000, queda en "pasa_regla_antigua".)
+  en el escenario MEDIO, y en el PESIMISTA pierde como máximo $3.000 por venta (ajuste del dueño 2026-12-17). (La regla antigua, CPA $6.000, queda en "pasa_regla_antigua".)
 """
 import argparse, json
 
@@ -136,7 +136,8 @@ for k, e in ESC.items():
     g1 = ganancia_esc(e); gp = ganancia_esc(e, P2, 2); gm = (1 - a.toman2) * g1 + a.toman2 * gp
     escenarios[k] = {"supuestos": e, "ganancia_1_clp": round(g1), "margen_1_pct": round(100 * g1 / a.precio, 1),
                      "ganancia_pedido_promedio_con_oferta2_clp": round(gm)}
-aguanta = escenarios["pesimista"]["ganancia_1_clp"] >= 0
+PERDIDA_MAX_PESIMISTA = 3000  # dueño 2026-12-17 (antes 0)
+aguanta = escenarios["pesimista"]["ganancia_1_clp"] >= -PERDIDA_MAX_PESIMISTA
 pasa_medio = escenarios["medio"]["ganancia_1_clp"] >= max(3000, 0.20 * a.precio)
 
 pedidos_bajo = int(a.presupuesto / 8000)
@@ -163,6 +164,7 @@ print(json.dumps({
     "escenarios": escenarios,
     "pasa_escenario_medio": pasa_medio,
     "no_pierde_en_pesimista": aguanta,
+    "perdida_max_pesimista_clp": PERDIDA_MAX_PESIMISTA,
     "cpa_maximo_sin_perder_clp": cpa_para(0),
     "cpa_maximo_para_20pct_clp": cpa_para(0.20 * a.precio),
     "plata": {

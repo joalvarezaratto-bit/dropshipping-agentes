@@ -50,6 +50,6 @@ También: lo más vendido de Dropi Chile en 14 días (Dropdata) tiene costo de p
 
 ## 4. Recomendación
 1. **Mantener el piso de $45.000, pero por pedido.** Vale un producto de $45.000–60.000 **o** un pack de un producto barato muy vendido ("2 por $44.990", "3 por $49.990"), siempre que el pack pase las mismas cuentas (escenario medio ≥ 20% y sin pérdida en el malo).
-2. **El Cazador busca también "ganadores baratos para pack":** productos con mucha venta probada (top de Dropdata, anuncios de 30+ días a $15.000–30.000) y costo de proveedor ≤ $5.000 por unidad, que se puedan ofrecer de a 2 o 3.
+2. **El Cazador busca también "ganadores baratos para pack":** productos con mucha venta probada (top de Dropdata, anuncios de 30+ días a $15.000–30.000) que se puedan ofrecer de a 2 o 3 (desde 2026-12-17 sin tope de costo por unidad: decide la calculadora).
 3. **Preferir $44.990–49.990**: lo más cerca posible de $39.990, que es el precio "caro" con más anuncios que duran.
 4. **La primera prueba real mide esto:** costo por pedido, % que confirma y % que se entrega. Con eso se ajustan los escenarios y se revisa esta regla.
