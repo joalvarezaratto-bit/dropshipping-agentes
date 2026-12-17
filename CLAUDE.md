@@ -37,7 +37,7 @@ Camino de un producto en `datos/ganadores.json`: `busca_proveedor` → (`falta`)
 - Dueño: `entradas_dueno.json` y `caja.json`.
 
 ## Página para el dueño
-`fichas.html` (GitHub Pages): las fichas listas para decidir, lo que falta, qué aprendió la Escuela y si el equipo está funcionando. `index.html` es el panel viejo.
+`fichas.html` (GitHub Pages): las fichas listas para decidir, lo que falta, qué aprendió la Escuela y si el equipo está funcionando. `index.html` solo redirige a `fichas.html`; el panel viejo está en `panel_viejo.html` (sus alarmas son del sistema anterior).
 
 ## Lo que quedó de antes
 - Prueba **PA-01** (set collar "Te amo en 100 idiomas" + caja rosa eterna LED; antes P-222, ahora **G-001**): `ensayos/prueba_anuncios_2026-12.md`, material en `ensayos/prueba_anuncios_set_material.md`.

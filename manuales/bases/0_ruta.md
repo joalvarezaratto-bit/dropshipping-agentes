@@ -1,6 +1,6 @@
 # Bases 0 · La ruta en una página (empieza aquí)
 
-> Hay 11 guías y 34 pasos tuyos. No hay que hacerlos todos juntos ni leerlo todo de una vez. Esta es la ruta, **semana a semana**, pensada para alguien con trabajo: unas **3 a 4 horas por semana**.
+> Hay 13 guías y 34 pasos tuyos. No hay que hacerlos todos juntos ni leerlo todo de una vez. Esta es la ruta, **semana a semana**, pensada para alguien con trabajo: unas **3 a 4 horas por semana**.
 > Regla de oro: **no se gasta en anuncios hasta terminar la semana 5.** Hasta entonces el gasto es solo lo de partida (chip, trámites, contador).
 
 ## Semana 1 · Decidir y entender (≈ 2 h, $0)
@@ -27,13 +27,16 @@
 - ⬜ Portfolio comercial con segundo administrador y cuenta publicitaria en CLP y hora de Santiago, **sin anuncios**. (guía 3) Las cuentas "se calientan" solas mientras tanto.
 - ⬜ Cuenta del banco solo para el negocio; separar la plata de las 3 pruebas + $20.000 de reserva para Dropi. (guías 6 y 10)
 - ⬜ Pedido de práctica en Dropi Academy (sin pagar). (guía 6)
-- ⬜ Leer la guía 6 (día a día) y la 11 (qué hacer si algo sale mal).
+- ⬜ Leer la guía 6 (día a día), la 11 (qué hacer si algo sale mal) y la 12 (tu primer anuncio).
+- ⬜ Bajar CapCut y practicar un video de 20 segundos con algo de la casa. (guía 12)
 
 ## Semana 5 · Elegir el primer producto (≈ 1 h tuya)
 - ⬜ El equipo te muestra las fichas LISTO, ya rehechas con los números reales de Dropi.
 - ⬜ Tú eliges una y apruebas la plata de la primera prueba. Recién aquí se escribe a proveedores y se piden muestras.
+- ⬜ Con la muestra en la mano: revisar calidad y filmar las 3–5 ideas de video. (guía 12)
 
 ## Semana 6 en adelante · Primera prueba (7 días, ~$60.000)
+- ⬜ Cada gasto y cobro se anota en la caja: el equipo corre `herramientas/caja.py` y te avisa si te acercas al tope de $130.000.
 - ⬜ Me dictas los números de cada día; el equipo te dice **SEGUIR / APAGAR / FUNCIONA**. (guía 6, `herramientas/prueba.py`)
 - ⬜ Al terminar: con el costo real por pedido rehacemos todas las cuentas (guía 10, punto 3).
 

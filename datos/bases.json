@@ -436,6 +436,38 @@
      "tiempo": "10 min"
     }
    ]
+  },
+  {
+   "n": 12,
+   "titulo": "12 · Tu primer anuncio",
+   "guia": "12_primer_anuncio",
+   "para_que": "De dónde sacar los videos (la muestra filmada por ti es lo mejor; nunca videos ajenos), cómo es un video que vende, las 3–5 ideas distintas, el texto base, la campaña a WhatsApp paso a paso y los errores típicos. Más la herramienta que lleva la plata total contra tu tope de $130.000.",
+   "pasos": [
+    {
+     "paso": "Guía del primer anuncio: videos, ideas, texto y campaña paso a paso",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 17-dic."
+    },
+    {
+     "paso": "Control de la plata total vs tu tope de $130.000",
+     "quien": "equipo",
+     "estado": "hecho",
+     "nota": "Hecho el 17-dic: ensayos/caja_pruebas.csv y herramientas/caja.py. Dice OK / CUIDADO / NO ALCANZA OTRA PRUEBA / PARAR TODO."
+    },
+    {
+     "paso": "Bajar CapCut (gratis) y practicar un video de 20 segundos con cualquier cosa de la casa",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "30 min"
+    },
+    {
+     "paso": "Leer la guía 12 (10 min)",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "10 min"
+    }
+   ]
   }
  ],
  "antes_de_cotizar": [

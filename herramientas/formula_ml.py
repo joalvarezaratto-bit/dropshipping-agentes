@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fórmula de ganancia por unidad en MercadoLibre (manuales/mercadolibre.md, sección 2).
 
-Es la MISMA cuenta que cuenta() y envioML() de index.html: si cambia una, cambia la otra.
+Es la MISMA cuenta que cuenta() y envioML() de panel_viejo.html: si cambia una, cambia la otra.
 P = precio de venta con IVA, C = costo puesto en Chile con IVA.
 
 Uso:
