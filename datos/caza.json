@@ -1219,6 +1219,39 @@
    "fuera_por_precio": 1,
    "candidatos": [],
    "resumen": "Sexta ronda seguida sin candidatos: lo más fuerte fue el reloj Curren 8402 (47 anuncios desde 19-ago en 4 páginas), pero es una sola tienda, marca Curren, $39.990 en la web y solo ~2,6–3,2x sobre AliExpress ($15.590). El calentador de agua instantáneo tiene anuncios desde abril en Ecuador, pero son modelos distintos, requiere instalación eléctrica y no hay anuncios en Chile."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "00:30",
+   "fuentes": [
+    "meta CL '\"44.990\" \"pagas al recibir\"' (~5: zapatillas/réplicas Nike, Blokar bloqueador de celular de dic): nada",
+    "meta CL 'compresor de aire portátil' (~27; 16 leídos, 2 con 30+ días: martillo demoledor Tehtools (marca), colchón inflable auto Pulpería Urbana 13-nov (ya descartado por precio))",
+    "meta CL 'colchón inflable auto' (~41; 32 leídos: solo Pulpería Urbana 13-nov con 30+ días, el resto de dic (temporada de vacaciones)): ya descartado antes (1,2–1,6x)",
+    "meta CL 'pistola de masaje' (~62; 57 leídos, 8 con 30+ días: Room Essentials.cl desde 1-jul a $14.990, CentralDrop Chile 17-oct, Kinegun (marca), kinesiólogos y gimnasios) → bajo $45.000 y costo de proveedor > $5.000: fuera por precio",
+    "meta CL 'smartwatch pagas al recibir' (~29; 13 leídos, 0 con 30+ días): nada",
+    "meta MX '\"pago contra entrega\" \"$1,199\"' (~40; 38 leídos, 12 con 30+ días: cosmética, suplementos, colchones, calzado, kit lava auto Tusti 14-ago (= hidrolavadora+aspiradora vista)): nada",
+    "fuente B: aliexpress más vendidos 'deporte' (21: bandas elásticas, leggings/ropa con tallas, tabla de flexiones $21.900): nada a 4x",
+    "fuente escuela: Tiendanube 'más vendidos en Chile 2026' (solo categorías generales, sin productos): sin uso",
+    "meta CL 'trapeador eléctrico' (1 resultado): nada",
+    "meta CL 'afeitadora envío gratis' (~98; 94 leídos, 5 con 30+ días: depiladoras UrbanHome $16.990 / Castor Express $24.990 (= C-018), neceser Tratur): nada nuevo",
+    "meta ES '\"contra reembolso\" \"39,99\"' (~230; 99 leídos: cosmética Infinite Love, leggings anticelulíticos): nada",
+    "meta CL '\"set de herramientas\" envío gratis' (~80; 61 leídos, 18 con 30+ días: Faro Express brocas/TornoFix extractor/cortapasto desde sept–oct, brocas escalonadas Nebula, alicate perforador Menzaro 14-nov): herramientas chicas ya vistas o bajo $45.000",
+    "meta CL 'cámara instantánea niños' (~5): nada",
+    "meta CL '\"59.990\" \"envío gratis\"' (~88; 74 leídos, 14 con 30+ días: suplementos (prohibido), relojes MontreClaire 2x1 (marca propia), bolso Xclusive (visto)): nada",
+    "método cambiado (6 rondas seguidas con 0): masajeadores, smartwatch, afeitadoras, auto, deporte, cámara infantil + fuente de la Escuela no usada (Tiendanube)",
+    "dropdata: no toca (primera ronda después de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; localStorage de Facebook se borra entre páginas y eval bloqueado por CSP, el lector se pegó en cada búsqueda"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "ES"
+   ],
+   "leidos": 472,
+   "fuera_por_precio": 2,
+   "candidatos": [],
+   "resumen": "Séptima ronda seguida sin candidatos: lo único con 30+ días en 2 tiendas chilenas fue la pistola de masaje (Room Essentials desde 1-jul, CentralDrop desde 17-oct), pero se vende a $14.990 y su costo no permite pack. El resto (herramientas Faro Express, colchón de auto, depiladoras) ya estaba visto o es de precio bajo; el método de búsqueda en Meta parece agotado para el rango $45.000–60.000."
   }
  ],
  "candidatos": [
