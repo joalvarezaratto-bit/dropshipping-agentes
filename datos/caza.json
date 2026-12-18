@@ -1677,6 +1677,54 @@
     "partidor de batería (Vicalestore $46.990 y 8 páginas más en CL): ninguna con 30 días, todas empezaron en diciembre — revisar en enero si siguen"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas no tienen nada nuevo en $45–60 mil (Faro Express agrega muchos productos a $25–40 mil, en prueba) y el banco en CL/PE solo repitió tablas de acero, mini aspiradoras y combos ya vistos. Lo único con señal es el partidor de batería en Chile (9 páginas, una a $46.990), pero todas empezaron en diciembre: falta que cumplan 30 días."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "09:36",
+   "fuentes": [
+    "dropdata: vista gratis leída (top 25 de 14 días con nombres ocultos salvo vetados/vistos; ver caza.dropdata). Único abierto con interés: Cubre asiento eco cuero diseño (Innova Hogar $17.990, 203 ventas el 18-dic, +205 puestos) → meta CL 'cubre asientos eco cuero' (~3, todo diciembre) y 'cubre asientos' (~58 leídos: solo Tienda Compra Ya 'cuero premium universal 9 piezas' x3 desde 16-ago con 30+ días; Nacho Mejias $22.990 3-dic, Isadora Díaz $23.000, Marketplace) → ficha_decision a $44.990 con costo $17.990: 14,1% (no pasa) y hay rivales chilenos a $22.990: fuera",
+    "espía: Compra Ideal → url encontrada en Meta CL: buenacompraonline.com (53 productos guardados, primera vez: sin señales todavía). Top en $45–60 mil: podadora inalámbrica con ruedas PowerBlade $54.990 (puesto 5, desde 2026-10-01; desbrozadora ya descartada por costo AliExpress ≥ precio Chile y voluminosa: no es rescate) y escurridor sobre lavaplatos 2 niveles $49.990 (puesto 8, desde 2026-09-29; voluminoso, parecido a vistos)",
+    "espía: Casa Pavic (Meta CL: solo Instagram, fundas a medida de taller propio: no espiable)",
+    "meta CL 'podadora inalámbrica' (~98; Tienda Valkyria x20 desde 13-ene, Faro Express 27-oct, Alternativas Tools x4 6-nov ($44.990 con ruedas, creado 2025-07-05), Tienda Nova Chile x34 7-dic): confirma que se vende, pero ya descartada por costo",
+    "banco meta CL: 'pistola de calor' (~200; 31 páginas, casi todo ruido (pistolas de masaje, libros); de verdad solo Pulpería Urbana 22-oct): sin señal",
+    "banco meta CL: 'set de cuchillos' (~140; 28 páginas, 6 con 30+ días: marcas Rauka $36.198 x10 desde 31-oct, Haussen 21-abr, Rena Ware, Mall del Parrillero): retail de marca, sin señal de dropshipping",
+    "banco meta MX: 'freidora de aire' (~730; 30 páginas, 17 con 30+ días: Ninja, Woolworth, recetas/nutriólogas): retail, voluminosa: sin señal",
+    "banco meta MX: 'cámara de retroceso' (buscada junto a 'pago contra entrega': 0 resultados; anotada 0, repetir sola)",
+    "precio meta CL '\"59.990\" \"pagas al recibir\"' (~14; 3 páginas, 0 con 30+ días: regalos/drenaje): nada",
+    "meta CL 'partidor compresor' (~6; 5 páginas, todas de diciembre salvo Copec): el partidor de batería sigue subiendo (Hugo Leiva $69.000, UnionX, Shopping Tayma, RoyalHaus, + Vicalestore de la ronda anterior) pero aún sin 30 días",
+    "fuente B: aliexpress más vendidos 'auto' (ampolletas LED H4/H7 y luces ambientales: baratas y con modelos/tallas): nada",
+    "pistas: ninguna pendiente",
+    "Chrome: sin captchas; la extensión se desconectó una vez y tardó ~15 min en dos llamadas; el espía se leyó con curl desde el Mac (mismos products.json/colección públicos) porque la extensión corta la salida"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 259,
+   "fuera_por_precio": 9,
+   "tiendas_espiadas": [
+    "buenacompraonline.com",
+    "Casa Pavic"
+   ],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "pistola de calor CL",
+    "set de cuchillos CL",
+    "freidora de aire MX",
+    "cámara de retroceso MX"
+   ],
+   "dropdata": "leído",
+   "candidatos": [],
+   "debiles": [
+    "Cubre asiento eco cuero (Dropdata #2 del día): 1 tienda con 30+ días, rivales a $22.990 y la cuenta no pasa",
+    "Partidor de batería: 6+ páginas en Chile, todas desde diciembre (faltan 30 días)"
+   ],
+   "resumen": "Ronda sin candidatos: Dropdata solo dejó ver un cubre asiento de ecocuero que vende mucho en Dropi pero se ofrece a $23 mil en Chile, y la nueva tienda espiada (Buena Compra / Compra Ideal) tiene sus productos en rango ya descartados (podadora, escurridor). El partidor de batería sigue sumando tiendas en diciembre: revisarlo cuando cumpla 30 días (mediados de enero)."
   }
  ],
  "candidatos": [
@@ -4045,69 +4093,159 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-17",
+  "fecha": "2026-12-18",
   "fuente": "https://www.dropdata.app/productos-ganadores-dropi/chile + /dashboard-preview (vista gratis, solo lectura)",
-  "nota": "Cierre 16-dic: 18.326 u. del día, 1.103 productos con ventas, 79 proveedores. Top 14 días: nombres ocultos (solo con plan). Las 2 llaves gratis del día se abrieron solas en Amua Vitaldrops (#10) y Nerve Support (#16): ambos suplementos (vetados). Abiertos en Ventas por día: espejo plegable de maquillaje con luz (Zaga, $11.900; cosmetiquero espejo LED ya descartado), perro de peluche interactivo (#12, juguete navideño), ventilador de cuello recargable (verano, visto), antena TV digital (visto), organizador closet (visto), bolsas plásticas, sérum, drenaje linfático, máscara de pestañas (vetados o baratos).",
+  "nota": "Cierre 17-dic: 15.162 u. del día, 1.042 productos, 85 proveedores; hoy 18-dic 18.312 u. Nombres del top ocultos. Abiertos en Ventas por día: Cubre asiento eco cuero diseño (Innova Hogar, ID 54164, $17.990, #2 con 203 ventas, subió 205 puestos), Espejo plegable maquillaje con luz (Zaga $11.900, ya descartado), Aurelys drenaje linfático y Liver detox (vetados), parches várices (vetado), bolsas reutilizables x30 (barato), Cargador inteligente batería auto (Xiuju $7.000, visto), cepillo alisador, depiladora, guirnalda LED, mini afeitadora (baratos). Top 25 abiertos: #9 Aurelys (vetado), #21 ventilador de cuello (visto), #22 glutatión (vetado).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2325,
-    "precio_proveedor": 2500
+    "ventas_14d": 2158,
+    "precio_proveedor": 5800
    },
    {
     "puesto": 2,
-    "nombre": "probable Amua Vitaldrops (suplemento, vetado; mismo precio $5.800 que ayer #2)",
-    "ventas_14d": 2233,
-    "precio_proveedor": 5800
+    "nombre": "oculto",
+    "ventas_14d": 2071,
+    "precio_proveedor": 2500
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2065,
+    "ventas_14d": 2051,
     "precio_proveedor": 2500
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 2041,
-    "precio_proveedor": 3800
+    "ventas_14d": 1978,
+    "precio_proveedor": 3500
    },
    {
     "puesto": 5,
     "nombre": "oculto",
-    "ventas_14d": 2030,
+    "ventas_14d": 1838,
     "precio_proveedor": 1600
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 1975,
-    "precio_proveedor": 3500
+    "ventas_14d": 1833,
+    "precio_proveedor": 6500
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1931,
-    "precio_proveedor": 6500
+    "ventas_14d": 1780,
+    "precio_proveedor": 4990
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1827,
-    "precio_proveedor": 4990
+    "ventas_14d": 1770,
+    "precio_proveedor": 3800
    },
    {
     "puesto": 9,
-    "nombre": "oculto",
-    "ventas_14d": 1608,
-    "precio_proveedor": 4731
+    "nombre": "Aurelys Drenaje Linfático (Neil) — vetado",
+    "ventas_14d": 1693,
+    "precio_proveedor": 4692
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1557,
+    "ventas_14d": 1642,
+    "precio_proveedor": 11500
+   },
+   {
+    "puesto": 11,
+    "nombre": "oculto",
+    "ventas_14d": 1628,
+    "precio_proveedor": 11500
+   },
+   {
+    "puesto": 12,
+    "nombre": "oculto",
+    "ventas_14d": 1543,
     "precio_proveedor": 3500
+   },
+   {
+    "puesto": 13,
+    "nombre": "oculto",
+    "ventas_14d": 1484,
+    "precio_proveedor": 3500
+   },
+   {
+    "puesto": 14,
+    "nombre": "oculto",
+    "ventas_14d": 1466,
+    "precio_proveedor": 1700
+   },
+   {
+    "puesto": 15,
+    "nombre": "oculto",
+    "ventas_14d": 1321,
+    "precio_proveedor": 6200
+   },
+   {
+    "puesto": 16,
+    "nombre": "oculto",
+    "ventas_14d": 1290,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 17,
+    "nombre": "oculto",
+    "ventas_14d": 1183,
+    "precio_proveedor": 5500
+   },
+   {
+    "puesto": 18,
+    "nombre": "oculto",
+    "ventas_14d": 1117,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 19,
+    "nombre": "oculto",
+    "ventas_14d": 1073,
+    "precio_proveedor": 4500
+   },
+   {
+    "puesto": 20,
+    "nombre": "oculto",
+    "ventas_14d": 1046,
+    "precio_proveedor": 2228
+   },
+   {
+    "puesto": 21,
+    "nombre": "Ventilador de cuello (Anthony) — visto",
+    "ventas_14d": 1009,
+    "precio_proveedor": 5000
+   },
+   {
+    "puesto": 22,
+    "nombre": "Catakor liposomal glutathione (Julian) — vetado",
+    "ventas_14d": 1006,
+    "precio_proveedor": 5990
+   },
+   {
+    "puesto": 23,
+    "nombre": "oculto",
+    "ventas_14d": 983,
+    "precio_proveedor": 2000
+   },
+   {
+    "puesto": 24,
+    "nombre": "oculto",
+    "ventas_14d": 972,
+    "precio_proveedor": 3342
+   },
+   {
+    "puesto": 25,
+    "nombre": "oculto",
+    "ventas_14d": 943,
+    "precio_proveedor": 700
    }
   ]
  },
@@ -4156,10 +4294,10 @@
   },
   {
    "nombre": "Compra Ideal",
-   "url": "",
+   "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic)"
   },
   {
    "nombre": "El Decoro",
@@ -4270,8 +4408,8 @@
    "nombre": "Casa Pavic",
    "url": "",
    "desde": "2026-02-08",
-   "revisada": "",
-   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
+   "revisada": "2026-12-18",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-18: solo Instagram, fundas de sillas/sofá a medida (taller propio, no dropshipping): no espiable"
   }
  ]
 }
