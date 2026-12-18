@@ -1725,6 +1725,62 @@
     "Partidor de batería: 6+ páginas en Chile, todas desde diciembre (faltan 30 días)"
    ],
    "resumen": "Ronda sin candidatos: Dropdata solo dejó ver un cubre asiento de ecocuero que vende mucho en Dropi pero se ofrece a $23 mil en Chile, y la nueva tienda espiada (Buena Compra / Compra Ideal) tiene sus productos en rango ya descartados (podadora, escurridor). El partidor de batería sigue sumando tiendas en diciembre: revisarlo cuando cumpla 30 días (mediados de enero)."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "12:55",
+   "fuentes": [
+    "banco meta EC: 'aspiradora para auto' (~35; 5 tiendas, 3 con 30+ días: VIBA 6-oct $19,99, Nova Supply 27-sept kit vapor $49,99, Tendenciasecu 5-nov): mini aspiradoras ya vistas",
+    "banco meta EC: 'atornillador eléctrico' (~2: ferreterías): sin señal",
+    "banco meta EC: 'rueda abdominal' (~13; Soluciones MG 7-oct, Multiarticulos 15-dic, Casa Serena 18-dic 'rueda inteligente'): sin señal",
+    "banco meta EC: 'freidora de aire' (~390; 36 páginas, casi todo retail: Artefacta, Black+Decker, Promart; Alexum STORE $59,99 29-sept): voluminoso, sin señal",
+    "banco meta ES: 'cámara de retroceso' (~6, autos usados), 'taladro inalámbrico' (~6; Smoothro 27-oct), 'rueda abdominal' (~12, coaches): sin señal",
+    "precio meta CL '\"49.990\" pagas al recibir' (~13: zapatillas, almohadas Nappy Pillow 2x$40.000, relojes): nada",
+    "espía (catálogos públicos Shopify leídos desde la terminal con el mismo método de espia_tienda.js, porque la extensión de Chrome corta cada lectura a ~1.000 caracteres): eldecoro.com (59; ESTABLE: alfombras de cocina, rack microondas, ganchos, bolsa LAVIX, cinta butilo, tabla GYMPRO, todo a $19.990), autopanel.cl (ESTABLE: inflador $49.990 puesto 4, 309 días → C-037; adaptador CarPlay = C-036; SACADO: 4 packs de pantalla), trendochile.cl (63; ESTABLE perchero, lona, foco solar; 30+ NUEVO a $22–38 mil)",
+    "meta CL 'inflador portátil' (~14: Vicalestore $46.990 15-dic, HabitaHogar $12.990 2-dic, MallVirtual $38.990, remates) y '\"AutoPanel\"' frase exacta (52 anuncios, ninguno del inflador)",
+    "packs: antena TV digital Topicks (AliExpress 1.000+ vendidos $12.488 normal → 3% medio, no pasa), cargador reparador de baterías Pulpería Urbana (más barato $13.800, 5K+ vendidos → 6% medio, no pasa)",
+    "aliexpress 'inflador portátil neumáticos inalámbrico' más vendidos (20K+: $22.800–57.300; 1005010089129589 $14.200 10K+ 4,9)"
+   ],
+   "paises": [
+    "EC",
+    "ES",
+    "CL"
+   ],
+   "leidos": 180,
+   "fuera_por_precio": 2,
+   "tiendas_seguidas_nota": "El Decoro = eldecoro.com; Mega Mercado y CentralDrop sin url (venden suplementos/EMS: no vale la pena seguirlas)",
+   "tiendas_espiadas": [
+    "eldecoro.com",
+    "autopanel.cl",
+    "trendochile.cl"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 34,
+    "SACADO": 4
+   },
+   "banco": [
+    "aspiradora para auto EC",
+    "atornillador eléctrico EC",
+    "rueda abdominal EC",
+    "freidora de aire EC",
+    "cámara de retroceso ES",
+    "taladro inalámbrico ES",
+    "rueda abdominal ES"
+   ],
+   "packs": [
+    "Antena TV Digital HD UltraClear",
+    "Cargador Reparador Inteligente de Baterías"
+   ],
+   "espera": [],
+   "candidatos": [
+    "C-037"
+   ],
+   "debiles": [
+    "rueda abdominal inteligente: Casa Serena EC desde hoy, 1 tienda; mapa 7 afuera vs 1 en Chile pero precio bajo"
+   ],
+   "resumen": "Se rescata el inflador de neumáticos portátil: AutoPanel lo vende a $49.990 desde febrero y es su 4º más vendido, y el costo que lo había descartado era un precio de 'Nuevo comprador'; con el modelo de $14.200 gana 21% en el escenario medio, pero hay un rival chileno a $40.990 que hay que comparar. El banco en EC/ES no dio señal y los packs de antena y cargador no pasan por costo."
   }
  ],
  "candidatos": [
@@ -4090,6 +4146,89 @@
     "menos de 1.000 vendidos en AliExpress: la prueba es por anuncios"
    ],
    "origen": "rescate (atajo 4x quitado 2026-12-17)"
+  },
+  {
+   "id": "C-037",
+   "fecha": "2026-12-18",
+   "nombre": "Inflador de neumáticos portátil inalámbrico con pantalla digital (150 PSI, corte automático, linterna LED)",
+   "que_es": "Mini compresor recargable por USB-C que cabe en la guantera: eliges la presión, infla y se apaga solo; sirve para auto, moto, bici y balones.",
+   "por_que_ganador": "AutoPanel (Chile) lo tiene en su tienda desde el 12-feb-2026 a $49.990 (tachado $79.990) y hoy es su 4º más vendido (309 días, señal ESTABLE del espía; no se encontraron anuncios propios del inflador, lo vende junto a sus pantallas). El mapa del banco marca 19 tiendas afuera contra 6 en Chile, con anuncios de 30+ días en CL (Importadora JAK 18-mar, Be Amazing People 15-jul), PE (Cazatec 18-ago, HomeTech 12-oct, Jhordanstore 17-oct), ES (Qyfitness 12-ago, Ctprogram 16-sept, Coastaltop 28-sept) y CO (Zaffary 14-oct). Se había caído a $40.990 con un costo de $12.400 que en realidad era precio 'Nuevo comprador' (normal $26.544); con el modelo de 10.000+ vendidos a $14.200 (precio actual sin cupón) a $49.990 da 27,2% (no pasa la regla general) pero en el escenario medio gana 21,2% (≥10%: un proveedor mejor puede cerrarlo).",
+   "fuente": "espia",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "autopanel.cl (Shopify .json, espía 2026-12-18)",
+     "url": "https://autopanel.cl/products/autopanel®-air-inflador-de-neumaticos-portatil",
+     "desde": "2026-02-12 (creado)",
+     "anuncios": null,
+     "precio_local": "$49.990 (tachado $79.990), puesto 4 en más vendidos"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Vicalestore",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=inflador%20port%C3%A1til&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-15",
+     "anuncios": null,
+     "precio_local": "$46.990 en el anuncio (texto habla de batería descargada: confirmar que sea inflador y no arrancador)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Importadora JAK / Be Amazing People (ronda banco CL anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-18 / 2026-07-15",
+     "anuncios": null,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Cazatec Store / HomeTech / Jhordanstore (ronda banco PE anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-18",
+     "anuncios": null,
+     "precio_local": "S/129 (Jhordanstore)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Qyfitness.A / Ctprogram.pl / Coastaltop.mall (ronda banco ES anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-12",
+     "anuncios": null,
+     "precio_local": ""
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "CN",
+     "tienda": "AliExpress 1005010089129589",
+     "url": "https://es.aliexpress.com/item/1005010089129589.html",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": "$14.200 (-49%, tachado $28.332), 10.000+ vendidos, 4,9 (2.439 valoraciones)"
+    }
+   ],
+   "precio_venta_chile_clp": 49990,
+   "precio_venta_es": "real (autopanel.cl $49.990, link en evidencia)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010089129589.html",
+    "precio_usd": null,
+    "precio_clp": 14200,
+    "vendidos": "10.000+",
+    "nota": "4,9; el 1005010530015631 que se usó antes cuesta $26.544 normal ($12.400 era Nuevo comprador)"
+   },
+   "multiplo": 3.5,
+   "alertas": [
+    "SEC (batería de litio recargable)",
+    "rival yoloquiero.cl mini-compresor a $40.990 (creado 24-nov) y Vicalestore $46.990: confirmar si es el mismo modelo; si lo es, el precio debe bajar y la cuenta no pasa",
+    "AutoPanel usa marca propia: no copiar su nombre ni fotos",
+    "costo AliExpress con descuento de temporada: confirmar precio estable con el Buscador de proveedores"
+   ],
+   "puntaje": 74,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
@@ -4301,24 +4440,24 @@
   },
   {
    "nombre": "El Decoro",
-   "url": "",
+   "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX)"
   },
   {
    "nombre": "Mega Mercado",
    "url": "",
    "desde": "",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: sin url conocida; vende suplementos/EMS (prohibido): no seguir"
   },
   {
    "nombre": "CentralDrop",
    "url": "",
    "desde": "2026-10-17",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: sin url conocida; vende suplementos/EMS (prohibido): no seguir"
   },
   {
    "nombre": "Topicks",
@@ -4338,14 +4477,14 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {

@@ -1,0 +1,170 @@
+{
+ "nota": "Packs probados por el Cazador (packs.py). pasa = el pack cumple la regla del dueño.",
+ "packs": [
+  {
+   "fecha": "2026-12-18",
+   "nombre": "Antena TV Digital HD UltraClear - ¡",
+   "precio_chile_suelto": 29990.0,
+   "url_chile": "https://topicks.cl/products/antena-tv-digital-hd-1",
+   "costo_unidad": {
+    "clp": 12488.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005010118306610.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 49990,
+    "unidades": 2,
+    "por_unidad": 24995,
+    "pasa": false,
+    "margen_medio_pct": 3.0,
+    "gana_medio_clp": 1521,
+    "pesimista_clp": -14681
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -5.5,
+     "gana_medio_clp": -2481,
+     "pesimista_clp": -18633
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": 3.0,
+     "gana_medio_clp": 1521,
+     "pesimista_clp": -14681
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -28.8,
+     "gana_medio_clp": -12975,
+     "pesimista_clp": -31121
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -18.0,
+     "gana_medio_clp": -8974,
+     "pesimista_clp": -27169
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -9.0,
+     "gana_medio_clp": -4972,
+     "pesimista_clp": -23218
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -1.6,
+     "gana_medio_clp": -970,
+     "pesimista_clp": -19266
+    }
+   ],
+   "motivo": "el mejor pack deja 3.0% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-18",
+   "nombre": "Cargador Reparador Inteligente  de Baterías",
+   "precio_chile_suelto": 31990.0,
+   "url_chile": "https://pulperiaurbana.cl/products/cargador-reparador-de-baterias-para-auto",
+   "costo_unidad": {
+    "clp": 13800.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005008487547964.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 2,
+    "por_unidad": 27495,
+    "pasa": false,
+    "margen_medio_pct": 6.0,
+    "gana_medio_clp": 3317,
+    "pesimista_clp": -13354
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -10.4,
+     "gana_medio_clp": -4686,
+     "pesimista_clp": -21257
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": -1.4,
+     "gana_medio_clp": -684,
+     "pesimista_clp": -17305
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 2,
+     "por_unidad": 27495,
+     "pasa": false,
+     "margen_medio_pct": 6.0,
+     "gana_medio_clp": 3317,
+     "pesimista_clp": -13354
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -36.2,
+     "gana_medio_clp": -16283,
+     "pesimista_clp": -35057
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -24.6,
+     "gana_medio_clp": -12281,
+     "pesimista_clp": -31105
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -15.1,
+     "gana_medio_clp": -8279,
+     "pesimista_clp": -27154
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -7.1,
+     "gana_medio_clp": -4278,
+     "pesimista_clp": -23202
+    }
+   ],
+   "motivo": "el mejor pack deja 6.0% en el escenario medio: no pasa la regla"
+  }
+ ]
+}
