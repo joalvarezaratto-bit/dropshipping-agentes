@@ -50,6 +50,16 @@
      "fecha": "2026-12-18",
      "tiendas": 40,
      "con_30_dias": 12
+    },
+    "CO": {
+     "fecha": "2026-12-18",
+     "tiendas": 22,
+     "con_30_dias": 10
+    },
+    "ES": {
+     "fecha": "2026-12-18",
+     "tiendas": 9,
+     "con_30_dias": 8
     }
    }
   },
@@ -306,7 +316,13 @@
   {
    "t": "olla acero inoxidable",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CO": {
+     "fecha": "2026-12-18",
+     "tiendas": 17,
+     "con_30_dias": 14
+    }
+   }
   },
   {
    "t": "set de cuchillos",

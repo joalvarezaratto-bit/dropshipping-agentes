@@ -1584,6 +1584,50 @@
     "Set fundas impermeables de sofá 3+1+1: solo Tienda H y T a $54.990; las demás tiendas venden la funda suelta a ~$30 mil"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Alternativas Tools, Tienda H y T, Balki) solo mostraron productos ya vistos, bajo $45.000 o prohibidos, y el banco en MX, EC y CL no dio señal nueva. Se revisaron de nuevo las fundas de sofá, la limpiadora a vapor y una tabla de picar de acero a $46.990, pero ninguna pasa la calculadora o tiene un rival chileno más barato."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "03:45",
+   "fuentes": [
+    "espía: detodo.cl (en construcción, catálogo sin precios: no es la tienda de los anuncios), Goldenfy (Meta CL ~160 desde 25-ago: pulseras religiosas = bisutería), Room Essentials (Meta CL ~320: ruido, sin tienda chilena) → 0 señales",
+    "banco meta CO: 'aspiradora para auto' (~73; 22 páginas, 10 con 30+ días: Ecom-Market desde 19-abr-2025, Tool market 19-jun, Black Cat 12-ago (hidrolavadora 48V), NekoMax 10-oct, MarMautos 13-oct, Mevo $69.900): mini aspiradoras y combos ya vistos",
+    "banco meta CO: 'olla acero inoxidable' (~200; 17 páginas, 14 con 30+ días: retail (Alkosto, Ktronix, Rena Ware) + olla a presión premium 6 L Importadora Mayorista 27-ago / Babycomfort 9-sept y Star Home Prestige Center / Master Colombia 11-ago): voluminosa y pesada (no cabe en caja de zapatos), no se persigue",
+    "precio meta CO '\"pago contra entrega\" \"169.900\"' (~20; 13 páginas, 4 con 30+ días: ropa, escritorio gamer): nada",
+    "banco meta ES: 'aspiradora coche' (~260; 9 páginas, 8 con 30+ días: mini aspiradora profesional inalámbrica Jupplies 30-ene, Online Offers/Online shop 20-feb, Gadget Stock 26-feb = ya vista)",
+    "precio meta ES '\"contra reembolso\" \"59,95\"' (~23; 9 páginas, 3 con 30+ días: parque de bebé, mantas, promesas de dolor (prohibido)): nada",
+    "fuente B: aliexpress más vendidos 'limpieza' (accesorios de auto: cepillos, tabletas limpiaparabrisas, boquillas $1–5 mil): nada",
+    "pistas: ninguna pendiente",
+    "dropdata: no toca (ronda antes de las 9:00)",
+    "Chrome: sin captchas; la extensión tardó en responder varias veces (~15 min por llamada, Mac posiblemente en reposo): ronda acortada"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL"
+   ],
+   "leidos": 95,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "detodo.cl",
+    "Goldenfy",
+    "Room Essentials"
+   ],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "aspiradora para auto CO",
+    "olla acero inoxidable CO",
+    "aspiradora para auto ES"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "olla a presión 6 L (CO, 4 tiendas desde ago): voluminosa/pesada, sin revisar Chile"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas seguidas que tocaban no sirven (Detodo sin tienda real, Goldenfy es bisutería, Room Essentials no existe como tienda chilena) y el banco en CO/ES solo repitió mini aspiradoras ya vistas. La extensión de Chrome respondió muy lento, así que la ronda fue más corta."
   }
  ],
  "candidatos": [
@@ -4037,8 +4081,8 @@
    "nombre": "Detodo",
    "url": "detodo.cl (confirmar)",
    "desde": "2026-06-04",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta"
   },
   {
    "nombre": "TendFlux",
@@ -4051,15 +4095,15 @@
    "nombre": "Goldenfy",
    "url": "",
    "desde": "2026-08-25",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: Goldenfy Co en Meta CL (~160 anuncios desde 25-ago-2026): pulseras religiosas = bisutería, fuera de categoría"
   },
   {
    "nombre": "Room Essentials",
    "url": "",
    "desde": "2026-07-01",
-   "revisada": "",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: Meta CL \"room essentials\" (~320): solo ruido (SHEIN HOME, anuncios en inglés); no se encontró tienda chilena"
   },
   {
    "nombre": "Compra Ideal",
