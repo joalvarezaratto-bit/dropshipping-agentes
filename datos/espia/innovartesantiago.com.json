@@ -1,0 +1,375 @@
+{
+ "tienda": "innovartesantiago.com",
+ "lecturas": [
+  {
+   "fecha": "2026-12-17",
+   "productos": 20,
+   "mas_vendidos": [
+    "depilamax-depiladora-profesional",
+    "banda-elastica-pedalfit",
+    "calefactor-portatil-para-auto-2-en",
+    "aire-acondicionado-climasmart-2-en",
+    "picador-de-alimentos-pro-2lts",
+    "cepillo-limpiador-electrico-de-alt",
+    "corrector-de-postura-con-soporte-l",
+    "calentador-de-agua-con-ducha-ultra",
+    "pelota-saltarin-con-luz-led💡✨",
+    "masajeador-corporal-con-cinturon",
+    "masajeador-facial-skinmagic✨",
+    "depiladora-de-vello-facial-💕✨",
+    "ejercitador-de-piernas-y-suelo-pel",
+    "linterna-martillo-4-en-1-recargabl",
+    "pizarra-magica-led-🎨✨",
+    "ampolleta-ventilador-led-3-en-1",
+    "gel-sellador-impermeable-transpare",
+    "depiflex-2-en-1",
+    "vapormax-limpiador-potente-a-vapor",
+    "audifono-amplificador-para-sordos"
+   ],
+   "senales": 7,
+   "error": "reducido: top de más vendidos leído por partes"
+  }
+ ],
+ "productos": {
+  "depilamax-depiladora-profesional": {
+   "t": "depilamax depiladora profesional",
+   "creado": "2025-02-04",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 17990
+   },
+   "puestos": {
+    "2026-12-17": 1
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "banda-elastica-pedalfit": {
+   "t": "banda elastica pedalfit",
+   "creado": "2025-08-19",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 18990
+   },
+   "puestos": {
+    "2026-12-17": 2
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "calefactor-portatil-para-auto-2-en": {
+   "t": "calefactor portatil para auto 2 en",
+   "creado": "2025-06-13",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 3
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "aire-acondicionado-climasmart-2-en": {
+   "t": "aire acondicionado climasmart 2 en",
+   "creado": "2025-06-11",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 4
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "picador-de-alimentos-pro-2lts": {
+   "t": "picador de alimentos pro 2lts",
+   "creado": "2025-09-08",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 22990
+   },
+   "puestos": {
+    "2026-12-17": 5
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cepillo-limpiador-electrico-de-alt": {
+   "t": "cepillo limpiador electrico de alt",
+   "creado": "2025-08-19",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 26990
+   },
+   "puestos": {
+    "2026-12-17": 6
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "corrector-de-postura-con-soporte-l": {
+   "t": "corrector de postura con soporte l",
+   "creado": "2026-03-28",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 7
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "calentador-de-agua-con-ducha-ultra": {
+   "t": "calentador de agua con ducha ultra",
+   "creado": "2025-04-19",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 32990
+   },
+   "puestos": {
+    "2026-12-17": 8
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pelota-saltarin-con-luz-led💡✨": {
+   "t": "pelota saltarin con luz led💡✨",
+   "creado": "2026-09-07",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 9
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "masajeador-corporal-con-cinturon": {
+   "t": "masajeador corporal con cinturon",
+   "creado": "2026-10-08",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 24990
+   },
+   "puestos": {
+    "2026-12-17": 10
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "masajeador-facial-skinmagic✨": {
+   "t": "masajeador facial skinmagic✨",
+   "creado": "2025-09-09",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 11
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "depiladora-de-vello-facial-💕✨": {
+   "t": "depiladora de vello facial 💕✨",
+   "creado": "2025-06-30",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 16990
+   },
+   "puestos": {
+    "2026-12-17": 12
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ejercitador-de-piernas-y-suelo-pel": {
+   "t": "ejercitador de piernas y suelo pel",
+   "creado": "2026-07-08",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 13
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "linterna-martillo-4-en-1-recargabl": {
+   "t": "linterna martillo 4 en 1 recargabl",
+   "creado": "2025-02-04",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 14
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pizarra-magica-led-🎨✨": {
+   "t": "pizarra magica led 🎨✨",
+   "creado": "2025-10-17",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 18990
+   },
+   "puestos": {
+    "2026-12-17": 15
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ampolleta-ventilador-led-3-en-1": {
+   "t": "ampolleta ventilador led 3 en 1",
+   "creado": "2025-10-12",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 16
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "gel-sellador-impermeable-transpare": {
+   "t": "gel sellador impermeable transpare",
+   "creado": "2026-07-02",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 17
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "depiflex-2-en-1": {
+   "t": "depiflex 2 en 1",
+   "creado": "2026-10-21",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 18
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "vapormax-limpiador-potente-a-vapor": {
+   "t": "vapormax limpiador potente a vapor",
+   "creado": "2026-09-07",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 34990
+   },
+   "puestos": {
+    "2026-12-17": 19
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "audifono-amplificador-para-sordos": {
+   "t": "audifono amplificador para sordos",
+   "creado": "2025-03-28",
+   "visto_desde": "2026-12-17",
+   "precios": {
+    "2026-12-17": 19990
+   },
+   "puestos": {
+    "2026-12-17": 20
+   },
+   "estado": "activo",
+   "tachado": 0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "depilamax depiladora profesional",
+   "url": "https://innovartesantiago.com/products/depilamax-depiladora-profesional",
+   "precio": 17990,
+   "creado": "2025-02-04",
+   "dias": 681,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "banda elastica pedalfit",
+   "url": "https://innovartesantiago.com/products/banda-elastica-pedalfit",
+   "precio": 18990,
+   "creado": "2025-08-19",
+   "dias": 485,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "calefactor portatil para auto 2 en",
+   "url": "https://innovartesantiago.com/products/calefactor-portatil-para-auto-2-en",
+   "precio": 19990,
+   "creado": "2025-06-13",
+   "dias": 552,
+   "puesto": 3,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "picador de alimentos pro 2lts",
+   "url": "https://innovartesantiago.com/products/picador-de-alimentos-pro-2lts",
+   "precio": 22990,
+   "creado": "2025-09-08",
+   "dias": 465,
+   "puesto": 5,
+   "prohibido": "alimento",
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "cepillo limpiador electrico de alt",
+   "url": "https://innovartesantiago.com/products/cepillo-limpiador-electrico-de-alt",
+   "precio": 26990,
+   "creado": "2025-08-19",
+   "dias": 485,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "corrector de postura con soporte l",
+   "url": "https://innovartesantiago.com/products/corrector-de-postura-con-soporte-l",
+   "precio": 19990,
+   "creado": "2026-03-28",
+   "dias": 264,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "innovartesantiago.com",
+   "producto": "calentador de agua con ducha ultra",
+   "url": "https://innovartesantiago.com/products/calentador-de-agua-con-ducha-ultra",
+   "precio": 32990,
+   "creado": "2025-04-19",
+   "dias": 607,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  }
+ ]
+}

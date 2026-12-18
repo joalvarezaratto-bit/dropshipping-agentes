@@ -1475,6 +1475,54 @@
     "pack cuchillos 2x1 Yoloquiero $47.980: 1 tienda, puesto 14, sin anuncios revisados"
    ],
    "resumen": "Ronda sin candidatos: el mapa marcó el mini inflador inalámbrico (19 tiendas en PE/ES contra 6 en Chile), pero en Chile se vende a unos $41.000 y con costo de $12.400 no pasa la calculadora. Las 3 tiendas espiadas (Trendo, Global Goods, Yoloquiero) solo mostraron productos estables bajo $35.000, ya vistos o prohibidos."
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "21:30",
+   "fuentes": [
+    "espía: pagaentucasachile.com (4 ESTABLE: parches, Glycoshield, calcetines térmicos = suplementos/promesas médicas o con tallas; todo $19–35 mil)",
+    "espía: tiendaaunclickchile.com (6 ESTABLE: herramientas 2 baterías ya vistas o descartadas por la calculadora — taladro de impacto $49.990, set llave de impacto+esmeril $59.990, compresor para pintar $44.990 (AliExpress cuesta ~lo mismo, ya descartado); fundas elásticas sillas comedor x6 $32.990 puesto 4)",
+    "espía: innovartesantiago.com (6 ESTABLE, todo $17–33 mil: depiladoras, calefactor auto, calentador de agua con ducha (SEC alto), picador (alimento, fuera))",
+    "fundas sillas comedor: meta CL 'fundas sillas comedor' (~41; 32 tarjetas: Casa Pavic desde 8-feb, Mayra Alejandra 24-sept, A un Click 6-oct, Ofertas Hogar 1-nov, Tienda H y T 9-nov) → tiendahyt.cl .json (creado 2024-05-08): x4 $23.990, x6 $27.990, x8 $30.990 → ni en pack de 8 llega a $45.000: fuera por precio",
+    "banco meta CO: 'inflador de neumáticos' (~18; 11 páginas, 3 con 30+ días: Zaffary 14-oct, Brisasroy 29-oct, Aveora 9-nov)",
+    "banco meta CO: 'freidora de aire' (~590; 34 páginas, 25 con 30+ días: casi todo retail/marcas (Kalley, Alkosto, Ktronix) y voluminosa)",
+    "banco meta CO: 'taladro inalámbrico' (~550; 36 páginas, 29 con 30+ días: réplicas Makita, kits; taladros 2 baterías ya descartados por la calculadora)",
+    "banco meta CL: 'atornillador eléctrico' (~10; 5 páginas, 2 con 30+ días: Lizamaq, Rims): sin señal",
+    "banco meta CL: 'aspiradora para auto' (~85; 19 páginas, 7 con 30+ días: Rayzer 31-jul, FreshWave 4-jul, Tienda Balki 4-oct, TuHouse 11-jun, Pulpería Urbana) → pack hidrolavadora+aspiradora balkichile.com $32.990 (creado 26-sept) y bacanmarket.com $34.990 (creado 10-dic): bajo $45.000 → fuera por precio",
+    "precio meta CL '\"44.990\" \"envío gratis\"' (~40; 24 páginas, 4 con 30+ días: Mercado Libre, fitness, comida de gato, suplemento): nada",
+    "precio meta CO '\"pago contra entrega\" \"199.900\"' (~72; 29 páginas, 17 con 30+ días: jeans, calzado, joyas — tallas/bisutería): nada",
+    "fuente B: aliexpress más vendidos 'organizador' (soportes y ganchos $1–5 mil): nada",
+    "pistas: ninguna pendiente",
+    "dropdata: ya leído hoy (ronda 09:30)",
+    "Chrome: sin captchas; una desconexión breve de la extensión (se reintentó); espía guardado reducido (top 20–25 de más vendidos con precio y fecha)"
+   ],
+   "paises": [
+    "CL",
+    "CO"
+   ],
+   "leidos": 372,
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "pagaentucasachile.com",
+    "tiendaaunclickchile.com",
+    "innovartesantiago.com"
+   ],
+   "senales": {
+    "ESTABLE": 16,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "inflador de neumáticos CO",
+    "freidora de aire CO",
+    "taladro inalámbrico CO",
+    "atornillador eléctrico CL",
+    "aspiradora para auto CL"
+   ],
+   "candidatos": [],
+   "debiles": [],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Paga en tu casa, A un Click, Innovarte) venden casi todo a $17–35 mil o son suplementos, y sus herramientas a $45–60 mil ya estaban descartadas por la calculadora. Las fundas elásticas para sillas de comedor (5 tiendas chilenas, la más antigua desde febrero) y el pack hidrolavadora + aspiradora (Balki desde octubre) tienen señal, pero se venden a $28–35 mil: fuera por precio."
   }
  ],
  "candidatos": [
@@ -4026,14 +4074,14 @@
    "nombre": "Paga en tu casa Chile",
    "url": "https://pagaentucasachile.com",
    "desde": "",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
@@ -4047,8 +4095,29 @@
    "nombre": "Innovarte",
    "url": "https://innovartesantiago.com",
    "desde": "2026-06-09",
-   "revisada": "",
+   "revisada": "2026-12-17",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+  },
+  {
+   "nombre": "Tienda H y T",
+   "url": "https://tiendahyt.cl",
+   "desde": "2026-11-09",
+   "revisada": "",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
+  },
+  {
+   "nombre": "Tienda Balki",
+   "url": "https://balkichile.com",
+   "desde": "2026-10-04",
+   "revisada": "",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
+  },
+  {
+   "nombre": "Casa Pavic",
+   "url": "",
+   "desde": "2026-02-08",
+   "revisada": "",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
   }
  ]
 }

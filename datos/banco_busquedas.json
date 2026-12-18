@@ -24,13 +24,24 @@
      "fecha": "2026-12-17",
      "tiendas": 11,
      "con_30_dias": 6
+    },
+    "CO": {
+     "fecha": "2026-12-17",
+     "tiendas": 11,
+     "con_30_dias": 3
     }
    }
   },
   {
    "t": "aspiradora para auto",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-17",
+     "tiendas": 19,
+     "con_30_dias": 7
+    }
+   }
   },
   {
    "t": "cámara de retroceso",
@@ -95,13 +106,24 @@
      "fecha": "2026-12-17",
      "tiendas": 40,
      "con_30_dias": 26
+    },
+    "CO": {
+     "fecha": "2026-12-17",
+     "tiendas": 36,
+     "con_30_dias": 29
     }
    }
   },
   {
    "t": "atornillador eléctrico",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-17",
+     "tiendas": 5,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "máscara de soldar automática",
@@ -246,6 +268,11 @@
      "fecha": "2026-12-17",
      "tiendas": 38,
      "con_30_dias": 15
+    },
+    "CO": {
+     "fecha": "2026-12-17",
+     "tiendas": 34,
+     "con_30_dias": 25
     }
    }
   },
