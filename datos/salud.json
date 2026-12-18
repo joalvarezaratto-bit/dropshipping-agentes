@@ -1,9 +1,16 @@
 {
- "fecha": "2026-12-18T08:28:43Z",
- "estado": "bien",
+ "fecha": "2026-12-18T12:28:43Z",
+ "estado": "ojo",
  "graves": 0,
- "avisos": 0,
- "problemas": [],
+ "avisos": 1,
+ "problemas": [
+  {
+   "nivel": "aviso",
+   "quien": "Cazador",
+   "que": "6 búsquedas seguidas sin candidatos",
+   "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
+  }
+ ],
  "conteo": {
   "candidatos": 36,
   "ganadores": 37,
@@ -11,7 +18,7 @@
   "fichas_listas": 0,
   "tiendas_seguidas": 23,
   "tiendas_revisadas": 18,
-  "senales_espia": 72,
+  "senales_espia": 65,
   "pistas_pendientes": 0
  }
 }
