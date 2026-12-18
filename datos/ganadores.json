@@ -2410,6 +2410,112 @@
      "nota": "Juez: DESCARTAR (puntaje 2). Abogado: no sobrevive. Se revive solo si hay un modelo distinto que no esté bajo $40.000 en tiendas grandes, con proveedor mínimo 1 unidad y prueba ≤ $75.000."
     }
    ]
+  },
+  {
+   "id": "G-038",
+   "caza_id": "C-037",
+   "nombre": "Inflador de neumáticos portátil inalámbrico con pantalla digital (150 PSI, corte automático, linterna LED)",
+   "que_es": "Mini compresor recargable por USB-C que cabe en la guantera: eliges la presión, infla y se apaga solo; sirve para auto, moto, bici y balones.",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "autopanel.cl (Shopify .json, espía 2026-12-18)",
+     "url": "https://autopanel.cl/products/autopanel®-air-inflador-de-neumaticos-portatil",
+     "desde": "2026-02-12 (creado)",
+     "anuncios": null,
+     "precio_local": "$49.990 (tachado $79.990), puesto 4 en más vendidos"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Vicalestore",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=inflador%20port%C3%A1til&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-15",
+     "anuncios": null,
+     "precio_local": "$46.990 en el anuncio (texto habla de batería descargada: confirmar que sea inflador y no arrancador)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Importadora JAK / Be Amazing People (ronda banco CL anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-03-18 / 2026-07-15",
+     "anuncios": null,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Cazatec Store / HomeTech / Jhordanstore (ronda banco PE anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-18",
+     "anuncios": null,
+     "precio_local": "S/129 (Jhordanstore)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Qyfitness.A / Ctprogram.pl / Coastaltop.mall (ronda banco ES anterior)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-12",
+     "anuncios": null,
+     "precio_local": ""
+    },
+    {
+     "fuente": "aliexpress",
+     "pais": "CN",
+     "tienda": "AliExpress 1005010089129589",
+     "url": "https://es.aliexpress.com/item/1005010089129589.html",
+     "desde": "",
+     "anuncios": null,
+     "precio_local": "$14.200 (-49%, tachado $28.332), 10.000+ vendidos, 4,9 (2.439 valoraciones)"
+    }
+   ],
+   "precio_venta_chile_clp": 49990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005010089129589.html",
+    "precio_usd": null,
+    "precio_clp": 14200,
+    "vendidos": "10.000+",
+    "nota": "4,9; el 1005010530015631 que se usó antes cuesta $26.544 normal ($12.400 era Nuevo comprador)"
+   },
+   "multiplo": 3.5,
+   "puntaje": 74,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "norma": "SEC (batería de litio recargable)",
+    "condiciones": [
+     "Certificado SEC del mismo modelo y de la batería",
+     "Rotulado en español y garantía 6 meses",
+     "Sin promesas no demostrables en anuncios",
+     "Pedir muestra para comprobar que la presión marcada es correcta",
+     "No usar marcas ni fotos ajenas (AutoPanel)"
+    ]
+   },
+   "riesgos": [
+    "SEC (batería de litio recargable)",
+    "rival yoloquiero.cl mini-compresor a $40.990 (creado 24-nov) y Vicalestore $46.990: confirmar si es el mismo modelo; si lo es, el precio debe bajar y la cuenta no pasa",
+    "AutoPanel usa marca propia: no copiar su nombre ni fotos",
+    "costo AliExpress con descuento de temporada: confirmar precio estable con el Buscador de proveedores"
+   ],
+   "cuenta_rapida": {
+    "pasa": false,
+    "ganancia_medio": 10576,
+    "margen_medio_pct": 21.2,
+    "ganancia_pesimista": -3905,
+    "con_oferta_llevas_2": "pasa (pedido promedio $14.129)",
+    "nota": "cerca: pierde $3.905 en pesimista vs tope $3.000; un proveedor mejor lo cierra"
+   },
+   "estado": "busca_proveedor",
+   "motivo": "Cuenta cerca de pasar; falta proveedor con SEC, precio estable y confirmar si rivales ($40.990 / $46.990) venden el mismo modelo.",
+   "creado": "2026-12-18",
+   "historial": [
+    {
+     "fecha": "2026-12-18",
+     "nota": "Creado desde C-037. Filtro legal en_riesgo (SEC). Tarea para el Buscador (Mac): proveedor con certificado SEC, precio AliExpress sin cupón estable, y revisar si yoloquiero.cl/Vicalestore venden el mismo modelo."
+    }
+   ]
   }
  ]
 }

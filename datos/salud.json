@@ -1,26 +1,19 @@
 {
- "fecha": "2026-12-18T13:53:10Z",
- "estado": "ojo",
+ "fecha": "2026-12-18T16:30:06Z",
+ "estado": "bien",
  "graves": 0,
- "avisos": 1,
- "problemas": [
-  {
-   "nivel": "aviso",
-   "quien": "Cazador",
-   "que": "7 búsquedas seguidas sin candidatos",
-   "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
-  }
- ],
+ "avisos": 0,
+ "problemas": [],
  "conteo": {
-  "candidatos": 36,
-  "ganadores": 37,
-  "en_busca_proveedor": 0,
+  "candidatos": 37,
+  "ganadores": 38,
+  "en_busca_proveedor": 1,
   "fichas_listas": 0,
   "tiendas_seguidas": 23,
-  "tiendas_revisadas": 20,
-  "senales_espia": 65,
+  "tiendas_revisadas": 23,
+  "senales_espia": 72,
   "en_espera": 1,
-  "packs_probados": 0,
+  "packs_probados": 2,
   "packs_que_pasan": 0,
   "pistas_pendientes": 0
  }
