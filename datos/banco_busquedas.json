@@ -91,6 +91,11 @@
      "fecha": "2026-12-18",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-18",
+     "tiendas": 3,
+     "con_30_dias": 1
     }
    }
   },
@@ -194,6 +199,11 @@
      "fecha": "2026-12-18",
      "tiendas": 2,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-18",
+     "tiendas": 4,
+     "con_30_dias": 2
     }
    }
   },
@@ -222,7 +232,13 @@
   {
    "t": "esmeril angular inalámbrico",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 7,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "sierra caladora",
@@ -400,7 +416,13 @@
   {
    "t": "picadora eléctrica",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 10,
+     "con_30_dias": 5
+    }
+   }
   },
   {
    "t": "mini procesador",
@@ -568,7 +590,7 @@
     },
     "CL": {
      "fecha": "2026-12-18",
-     "tiendas": 1,
+     "tiendas": 2,
      "con_30_dias": 0
     },
     "EC": {
@@ -580,13 +602,24 @@
      "fecha": "2026-12-18",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-18",
+     "tiendas": 12,
+     "con_30_dias": 6
     }
    }
   },
   {
    "t": "bandas elásticas",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 33,
+     "con_30_dias": 9
+    }
+   }
   },
   {
    "t": "máquina de abdominales",
@@ -641,6 +674,11 @@
   {
    "t": "set de herramientas regalo",
    "cat": "regalo",
+   "paises": {}
+  },
+  {
+   "t": "combo tabla push up + rueda abdominal",
+   "cat": "deporte",
    "paises": {}
   }
  ],

@@ -1781,6 +1781,57 @@
     "rueda abdominal inteligente: Casa Serena EC desde hoy, 1 tienda; mapa 7 afuera vs 1 en Chile pero precio bajo"
    ],
    "resumen": "Se rescata el inflador de neumáticos portátil: AutoPanel lo vende a $49.990 desde febrero y es su 4º más vendido, y el costo que lo había descartado era un precio de 'Nuevo comprador'; con el modelo de $14.200 gana 21% en el escenario medio, pero hay un rival chileno a $40.990 que hay que comparar. El banco en EC/ES no dio señal y los packs de antena y cargador no pasan por costo."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "16:40",
+   "fuentes": [
+    "espia (topicks.cl, globalgoods.cl, yoloquiero.cl)",
+    "banco_mapa (rueda abdominal: afuera 7 / Chile 1)",
+    "meta CO/CL/MX",
+    "aliexpress",
+    "alibaba (mayorista)",
+    "mindsetchile.com products.json"
+   ],
+   "paises": [
+    "CO",
+    "CL",
+    "MX"
+   ],
+   "leidos": 211,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "topicks.cl",
+    "globalgoods.cl",
+    "yoloquiero.cl"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 31,
+    "SACADO": 0
+   },
+   "banco": [
+    "CO cámara de retroceso (3 tiendas, 1 con 30d)",
+    "CO rueda abdominal (~40 anuncios, 12 tiendas, 6 con 30d)",
+    "CO atornillador eléctrico (4, 2 con 30d)",
+    "CL picadora eléctrica (10, 5 con 30d; ya vista)",
+    "CL esmeril angular inalámbrico (7, 1 con 30d; ferreterías a $99–160 mil)",
+    "CL bandas elásticas (33, 9 con 30d; gimnasios y ropa, disperso)",
+    "CL rueda abdominal (2, 0 con 30d)",
+    "CL/MX tabla push up (0 tiendas del producto)",
+    "CO set de cuchillos: no buscado (prohibido por regla 'cuchill')",
+    "CL '\"54.990\" pagas al recibir' (5: drenaje linfático en frascos = suplemento, fuera)",
+    "CL '\"49.990\" envío gratis pagas al recibir' (7, ninguno con 30d)"
+   ],
+   "packs": [],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "Combo tabla push-up + bandas + rueda abdominal: 6 tiendas con 30+ días en Colombia (PS Compra 28-oct a COP 89.900 '+1.375 compraron', Mercanova 2-nov COP 100.000, Cómprelo Aquí, Miyagi, Tienda Fitness, Casa Serena) y casi nadie en Chile, pero solo 1 país y no pasa la cuenta: AliExpress precio normal $48.202 (el $22.600 es 'Nuevo comprador'); mayorista Alibaba CLP 8.809 (1–199 u, 1,5 kg bruto) con aéreo ESTIMADO US$8/kg queda en $29.374 puesto → a $49.990 pierde 5,6% en el escenario medio",
+    "Pack Pilates / reformer portátil Mindset Chile (anuncios desde 29-sep, '+4.000 mujeres'): marca propia a $81.990–82.490, sobre el rango"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas siguen vendiendo lo mismo a $15–40 mil, y la mejor señal del mapa (rueda abdominal) resultó ser un combo fitness con 6 tiendas de 30+ días en Colombia que no pasa la cuenta ni con precio mayorista por el peso (1,5 kg). Las búsquedas por precio en Chile solo mostraron un suplemento (fuera por regla). No se probaron packs esta ronda."
   }
  ],
  "candidatos": [
@@ -4463,8 +4514,8 @@
    "nombre": "Topicks",
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
-   "revisada": "2026-12-17",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido)"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba"
   },
   {
    "nombre": "Colores Shop",
@@ -4491,15 +4542,15 @@
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "2026-12-17",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas"
   },
   {
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "2026-12-17",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000)"
   },
   {
    "nombre": "Paga en tu casa Chile",
