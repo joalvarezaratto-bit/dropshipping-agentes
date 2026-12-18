@@ -3529,6 +3529,389 @@
     }
    },
    "resumen": "OJO: el mismo tipo de adaptador 4 en 1 se vende en MercadoLibre a $13.876 (y genéricos en Ripley $16.990, Falabella $29.990), muy por debajo de nuestro precio de $59.990: según la regla del paso 3b el Juez lo descarta. Las cuentas pasan (Chile Mayoristas medio +$12.747, pesimista −$2.942; importando 20 de Grandnavi medio +$17.787, pesimista +$3.055), pero ningún proveedor muestra SEC/SUBTEL."
+  },
+  {
+   "ganador": "G-038",
+   "fecha": "2026-12-18",
+   "nota": "CJ Dropshipping pidió verificación humana (captcha, no resuelto: no revisado). Dropi pide iniciar sesión (no revisado). Made-in-China no revisado (Alibaba sí tiene el modelo). Ningún proveedor ni tienda muestra sello SEC. Dólar $950 para pasar CLP de Alibaba a USD; el envío de Alibaba no se publica sin sesión, la cuenta de importar va con envío 0 (falta sumarlo). La cuenta Chile usa $9.990 (precio publicado de Espacio Importaciones) sin factura; el precio por mayor real puede ser menor.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "AirJet Tech Store",
+     "url": "https://es.aliexpress.com/item/1005010089129589.html",
+     "precio": 14200,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "28-31 dic",
+     "resenas": "4,9 · 2.438 valoraciones · 10.000+ vendidos (reseñas agregadas de varios vendedores del mismo artículo); etiquetas: funciona bien (184), entrega rápida (81), altamente recomendado (80), buena calidad (55)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005010089129589.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (AirJet Tech Store)"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 5,
+     "nota": "Link del ganador. $14.200 es -49% sobre $28.332 tachado, sin etiqueta 'Nuevo comprador' (cupón aparte -$2.100 en $15.400). 171 disponibles. Batería incluida, 0,51 kg. Protección AliExpress (reembolso si no llega en 45 días, por dañado). Factura, garantía propia, stock de reposición y certificado SEC: no publicados (sin sello SEC). Puntaje: ganancia 2, mismo modelo 2, garantía 1."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Shop1105484312 Store",
+     "url": "https://es.aliexpress.com/item/1005013337511679.html",
+     "precio": 14500,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis",
+     "dias": "29 dic - 3 ene",
+     "resenas": "4,7 · 193 valoraciones · 1.000+ vendidos (9 de Chile); etiquetas: calidad profesional (8), fácil de usar (8), entrega rápida (7), rendimiento fiable (7)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1105484312",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 4,
+     "nota": "Mismo cuerpo (pantalla, botones en cruz, rejilla). $14.500 es 'Oferta por tiempo limitado Choice' (tachado $35.700), máx. 3 u por comprador: precio NO estable. Variantes Wireless-1/2/3. Sin SEC, factura ni garantía publicadas. Puntaje: ganancia 1, modelo 2, garantía AliExpress 1."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Shenzhen Hengyejia Technology Co., Ltd.",
+     "url": "https://www.alibaba.com/product-detail/Mini-Portable-Wireless-Electric-ABS-Car_1601890126911.html",
+     "precio": 8281,
+     "moneda": "CLP",
+     "minimo": 2,
+     "envio_chile": "por definir (no publicado sin sesión)",
+     "dias": "no publicado",
+     "resenas": "producto sin reseñas, 500 vendidos; tienda 4,6/5 (1.264), 12 años, Verified, respuesta ≤3h, 96,3% despacho a tiempo, ingresos online US$500K–1M",
+     "contacto": {
+      "web": "https://hengyejia.en.alibaba.com/",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma: botón Chatear ahora / Contactar en Alibaba"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 7,
+     "nota": "Modelo EG26, 150 PSI, batería 4000 mAh (power bank), apagado automático, luz LED. CLP 8.281 (2-999 u) / 7.970 (≥1.000). Certificados publicados: CE, RoHS, Declaration of Conformity (2). NO muestra SEC. Garantía 12 meses publicada; acepta muestras (precio no publicado). Puntaje: ganancia 3 (sin envío), modelo 2 (por foto), garantía 1, responde ≤24h 1."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Espacio Importaciones (tienda mayorista)",
+     "url": "https://www.espacioimportaciones.cl/compresor-inflador-de-aire-neumaticos-portatil-recargable-auto-bicicleta-pelotas",
+     "precio": 9990,
+     "moneda": "CLP",
+     "minimo": "compras sobre $20.000 (tienda mayorista)",
+     "envio_chile": "bodega en Cerrillos (ver 'Información de Envío')",
+     "dias": "no publicado",
+     "resenas": "sin reseñas publicadas",
+     "contacto": {
+      "web": "https://www.espacioimportaciones.cl",
+      "correo": null,
+      "whatsapp": "+56947331472",
+      "telefono": null,
+      "instagram": "https://www.instagram.com/espacioimportaciones.cl",
+      "como": "WhatsApp publicado en la página; bodega Av. Lonquén Lateral 7785, Cerrillos (Bodega D-48, ingreso previo aviso), L-V 10-17, Sáb 10-14"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 5,
+     "nota": "Misma carcasa que el ganador (pantalla, botones en cruz, rejilla), con caja negra/naranja. Precio por mayor por cantidad, factura, stock, garantía y SEC: no publicados. Puntaje: ganancia 3, modelo 2 (por foto)."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Sumex Importadora",
+     "url": "https://sumeximportadora.cl/producto/inflador-portable/",
+     "precio": 9500,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no publicado",
+     "dias": "no publicado",
+     "resenas": "sin reseñas publicadas",
+     "contacto": {
+      "web": "https://sumeximportadora.cl",
+      "correo": null,
+      "whatsapp": "+56959431799",
+      "telefono": "+56959431799",
+      "instagram": "https://www.instagram.com/sumeximportadora_/",
+      "como": "WhatsApp/teléfono publicado; Abate Molina 90, Santiago Centro; L-V 9:30-18:30, Sáb 10-15"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 5,
+     "nota": "Mismo cuerpo (foto con 250, botones en cruz, rejilla); dice que sirve de power bank. $9.500 precio al detalle publicado; precio por mayor, factura, stock, garantía y SEC no publicados. Puntaje: ganancia 3, modelo 2."
+    }
+   ],
+   "retail_chile": [
+    {
+     "tienda": "MercadoLibre",
+     "url": "https://www.mercadolibre.cl/compresor-digital-de-aire-inflador-de-neumaticos-portatil/up/MLCU3054873665",
+     "precio": 14990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-18",
+     "nota": "envío local 'Llega gratis mañana', 5,0, +50 vendidos. También Bienok MLC47253161 $14.922 (+1.000 vendidos, FULL, mismo cuerpo con marca Bienok) e internacional MLC2037092536 $10.102. Sin sello SEC visible en el listado."
+    },
+    {
+     "tienda": "Falabella",
+     "url": "https://www.falabella.com/falabella-cl/search?Ntt=inflador+neumaticos+inalambrico",
+     "precio": 16990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-18",
+     "nota": "más barato visible: inflador 150 PSI pantalla LED (Higgas) $16.990; el mismo modelo no apareció"
+    },
+    {
+     "tienda": "Paris",
+     "url": "https://www.paris.cl/search?q=inflador%20portatil",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-18",
+     "nota": "búsqueda devolvió 0 productos"
+    },
+    {
+     "tienda": "Ripley",
+     "url": "https://simple.ripley.cl/search/inflador%20neumaticos%20portatil?sort=price_asc",
+     "precio": 16990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-18",
+     "nota": "Click Ventas bomba de aire inteligente 150 PSI $16.990; mismo modelo no apareció"
+    },
+    {
+     "tienda": "Líder",
+     "url": "https://www.lider.cl/ip/Inflador-Neumaticos-Portatil-Digital-150PSI-Compresor/00046601646808",
+     "precio": 12990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-18",
+     "nota": "genérico 150 PSI con pantalla, cuerpo parecido (botón redondo, no en cruz), envío 3+ días"
+    },
+    {
+     "tienda": "Sodimac",
+     "url": "https://www.sodimac.cl/sodimac-cl/buscar?Ntt=inflador+portatil+inalambrico",
+     "precio": 12990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-18",
+     "nota": "inflador de llantas inalámbrico genérico $12.990 (otro diseño)"
+    },
+    {
+     "tienda": "Easy",
+     "url": "https://www.easy.cl/search/inflador%20portatil",
+     "precio": 14990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-18",
+     "nota": "compresor de aire portátil genérico $14.990 / inflador genérico $15.990; mismo modelo no apareció"
+    }
+   ],
+   "mejor_chile": "Espacio Importaciones ($9.990, tienda mayorista, WhatsApp +56947331472); respaldo Sumex Importadora ($9.500, WhatsApp +56959431799)",
+   "mejor_afuera": "Shenzhen Hengyejia (Alibaba, CLP 8.281 desde 2 u, CE/RoHS, garantía 12 meses, solo por la plataforma); respaldo AirJet Tech Store en AliExpress ($14.200, envío gratis)",
+   "mensajes": [
+    {
+     "para": "Shenzhen Hengyejia Technology (Alibaba, botón Chatear ahora)",
+     "idioma": "en",
+     "texto": "Hello, I sell in Chile (cash on delivery, online ads). I am interested in your model EG26 cordless tire inflator (150 PSI, digital display, LED light): https://www.alibaba.com/product-detail/Mini-Portable-Wireless-Electric-ABS-Car_1601890126911.html\nPlease tell me:\n1) price for 10 / 30 / 50 units;\n2) shipping cost and time to Santiago, Chile by courier (it has a lithium battery: can you ship it?);\n3) is it exactly this model (display, cross buttons, vent grid)? Please send a real video;\n4) sample price;\n5) warranty if items arrive broken (you show 12 months: how does it work?);\n6) Does this model have a SEC (Chile) electrical certificate? Can you send the certificate number or a photo of the label? If not, can you send the battery test report (UN38.3 / MSDS) and the CE/RoHS documents?\n7) Is the pressure reading accurate? Please show a test against a gauge.\nThank you."
+    },
+    {
+     "para": "Espacio Importaciones (WhatsApp +56947331472) y Sumex Importadora (WhatsApp +56959431799)",
+     "idioma": "es",
+     "texto": "Hola, soy [nombre de la tienda]. Vendo por anuncios con pago contra entrega en todo Chile y me interesa su compresor/inflador de neumáticos portátil recargable (pantalla digital, botones en cruz): [link de su página].\nAntes de partir quiero confirmar:\n1) precio por 10, 30 y 50 unidades;\n2) que es exactamente el modelo de la foto (¿me pueden mandar un video real?);\n3) si dan factura;\n4) stock y cada cuánto reponen;\n5) en cuántos días despachan / si puedo retirar en su bodega en Santiago;\n6) garantía (días y cómo se hace el cambio) y qué pasa si llega roto;\n7) ¿el modelo tiene certificado SEC para Chile (batería de litio)? ¿Me pueden enviar el número o foto del sello?\n8) ¿viene con manual/rotulado en español?\nGracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 49990,
+     "costo_unitario_puesto_clp": 9990,
+     "ganancia_por_venta_clp": 15519,
+     "margen_pct": 31.0,
+     "pasa": true,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 9990,
+      "flete": 5000,
+      "recaudo": 1500,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 7982
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 66990,
+      "ganancia_pack_2_clp": 19304,
+      "margen_pack_2_pct": 28.8,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 16654,
+      "margen_pedido_promedio_pct": 30.2,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 4000,
+        "recaudo": 0.03,
+        "factura": true
+       },
+       "ganancia_1_clp": 19225,
+       "margen_1_pct": 38.5,
+       "ganancia_pedido_promedio_con_oferta2_clp": 20360
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 5000,
+        "recaudo": 0.04,
+        "factura": true
+       },
+       "ganancia_1_clp": 12519,
+       "margen_1_pct": 25.0,
+       "ganancia_pedido_promedio_con_oferta2_clp": 13604
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 6500,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 305,
+       "margen_1_pct": 0.6,
+       "ganancia_pedido_promedio_con_oferta2_clp": 1338
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 18415,
+     "cpa_maximo_para_20pct_clp": 10417,
+     "plata": {
+      "muestra_clp": 14990,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 74990,
+      "perdida_maxima_clp": 74990
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 124150
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Sin factura del proveedor: el IVA de la compra no se descuenta.",
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 49990,
+     "costo_unitario_puesto_clp": 9858,
+     "ganancia_por_venta_clp": 17225,
+     "margen_pct": 34.5,
+     "pasa": true,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 9858,
+      "flete": 5000,
+      "recaudo": 1500,
+      "rechazos": 2500,
+      "anuncio": 7500,
+      "iva_neto": 6408
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 66990,
+      "ganancia_pack_2_clp": 22716,
+      "margen_pack_2_pct": 33.9,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 18872,
+      "margen_pedido_promedio_pct": 34.3,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 4000,
+        "recaudo": 0.03,
+        "factura": true
+       },
+       "ganancia_1_clp": 20931,
+       "margen_1_pct": 41.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 22578
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 5000,
+        "recaudo": 0.04,
+        "factura": true
+       },
+       "ganancia_1_clp": 14225,
+       "margen_1_pct": 28.5,
+       "ganancia_pedido_promedio_con_oferta2_clp": 15821
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 6500,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 437,
+       "margen_1_pct": 0.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 1510
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 19780,
+     "cpa_maximo_para_20pct_clp": 11781,
+     "plata": {
+      "muestra_clp": 9858,
+      "stock_clp": 295739,
+      "unidades_stock": 30,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 365597,
+      "perdida_maxima_clp": 365597
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 137798
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 5000,
+      "rechazo": 0.2,
+      "recaudo": 0.03,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$262 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $950 (verificar el día de la compra). Hay que comprar 30 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "resumen": "El mismo modelo se vende en Chile por MercadoLibre con envío local a $14.990 (y Bienok a $14.922, +1.000 vendidos), y dos importadoras de Santiago lo publican a $9.500–9.990: nuestro precio de $49.990 está muy por encima del mismo modelo, así que según el paso 3b el Juez lo descarta aunque la calculadora dé +$12.519 por venta en el escenario medio. Ningún proveedor muestra certificado SEC."
   }
  ]
 }
