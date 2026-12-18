@@ -1628,6 +1628,55 @@
     "olla a presión 6 L (CO, 4 tiendas desde ago): voluminosa/pesada, sin revisar Chile"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas seguidas que tocaban no sirven (Detodo sin tienda real, Goldenfy es bisutería, Room Essentials no existe como tienda chilena) y el banco en CO/ES solo repitió mini aspiradoras ya vistas. La extensión de Chrome respondió muy lento, así que la ronda fue más corta."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "06:40",
+   "fuentes": [
+    "espía: pulperiaurbana.cl (sin cambios; 8 ESTABLE ya vistos: cargador reparador de baterías $31.990, clóset armable $34.990, chupón saca abolladuras, olla acero para freír, cortina y malla antimosquitos, máscara de soldar, luz solar — todos bajo $45.000)",
+    "espía: tiendafaroexpress.com (67 NUEVO de oct–dic a $25–40 mil: la tienda prueba varios por semana; no se anotan todavía)",
+    "espía: tendflux.store (sin cambios; top: limpiador de mascotas $24.990, masajeador cervical, rodillera, suplementos prohibidos)",
+    "banco meta CL: 'olla acero inoxidable' (35 anuncios, 16 páginas, 6 con 30+ días: casi todo tablas de picar de acero (Cocina Inoxidable Chile 9 anuncios desde 11-oct, ya vista) y limpiadores; no hay ollas de dropshipping)",
+    "banco meta CL: 'partidor de batería' (29 anuncios, 9 páginas, 0 con 30+ días: todas entraron en diciembre; Vicalestore $46.990 desde 15-dic)",
+    "banco meta PE: 'atornillador eléctrico' (4 anuncios, 2 con 30+ días: Makita y liquidación, nada de dropshipping)",
+    "banco meta PE: 'aspiradora para auto' (120 anuncios, 34 páginas, 17 con 30+ días: mini aspiradoras S/79–99 y kit carwash x4 Magic Importaciones S/98,90 desde 15-sept — = pack hidrolavadora+aspiradora ya visto)",
+    "precio meta CL: '49.990 pagas al recibir' (13 anuncios, 0 con 30+ días: zapatillas réplica, almohada $40.000, relojes ya vistos)",
+    "precio meta CL: '54.990 envío gratis' (62 anuncios, 5 con 30+ días: suplementos 'drenaje linfático' Mega Mercado y Detodo (prohibidos), Braloy Mascotas marca propia, lentes de sol)",
+    "meta CL: 'proyector pagas al recibir' (18 anuncios, 2 con 30+ días: proyectores infantiles $15–30 mil; nada en rango)",
+    "fuente B: aliexpress 'limpieza' más vendidos: cepillos, tabletas, paños y limpiador a vapor (ya visto): todo chico y barato",
+    "pistas: ninguna pendiente",
+    "dropdata: no toca (ronda antes de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; el espía se leyó comprimido (huellas de 3 letras por producto) porque la extensión corta la salida a ~850 caracteres"
+   ],
+   "paises": [
+    "CL",
+    "PE"
+   ],
+   "leidos": 349,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tiendafaroexpress.com",
+    "tendflux.store"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 0,
+    "NUEVO": 67,
+    "SACADO": 0
+   },
+   "banco": [
+    "olla acero inoxidable CL",
+    "partidor de batería CL",
+    "atornillador eléctrico PE",
+    "aspiradora para auto PE"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "partidor de batería (Vicalestore $46.990 y 8 páginas más en CL): ninguna con 30 días, todas empezaron en diciembre — revisar en enero si siguen"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas no tienen nada nuevo en $45–60 mil (Faro Express agrega muchos productos a $25–40 mil, en prueba) y el banco en CL/PE solo repitió tablas de acero, mini aspiradoras y combos ya vistos. Lo único con señal es el partidor de batería en Chile (9 páginas, una a $46.990), pero todas empezaron en diciembre: falta que cumplan 30 días."
   }
  ],
  "candidatos": [
@@ -4067,14 +4116,14 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
   },
   {
@@ -4088,7 +4137,7 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {

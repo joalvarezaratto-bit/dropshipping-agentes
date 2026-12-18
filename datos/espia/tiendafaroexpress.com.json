@@ -28,6 +28,34 @@
    ],
    "senales": 7,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-18",
+   "productos": 98,
+   "mas_vendidos": [
+    "grifo-lavado-rotacion-360-multifuncional",
+    "m-corta-cesped-recortadora-con-rueda",
+    "taladro-inalambrico-2-bat-con-accs",
+    "tapete-de-cocina-de-2-pcs-antideslizante",
+    "combo-juego-set-de-cocina-de-2-piezas",
+    "broca-sierra-dentada-6-pcs",
+    "telescopio-monocular-de-vision-optica-hd",
+    "m-ventilador-con-4-aspas-inteligente",
+    "motosierra-electrica-portatil-recargable",
+    "cubrecalzado-impermeable-con-zuela-unsex",
+    "e-tabla-acero-de-cortar-39x28cm",
+    "irrigador-bucal-anti-mal-olor",
+    "limpiador-vidrios-magnetico-triangular",
+    "solahuyenta-repelente-solar-ultrasonico-jardin",
+    "anillo-masajeador-corporal-vibratorio",
+    "brocas-escalonada-sierra-estuche-6-pieza",
+    "cuchillo-de-chef",
+    "robot-limpia-vidrios-inteligente",
+    "trampa-para-ratones-segura-y-efectiva",
+    "juego-set-lonchera-chic-de-oficina"
+   ],
+   "senales": 67,
+   "error": ""
   }
  ],
  "productos": {
@@ -415,85 +443,1416 @@
    },
    "estado": "activo",
    "tachado": 56990
+  },
+  "autocama-colchon-inflable-auto": {
+   "t": "autocama colchon inflable auto",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 36990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "revivbat-cargador-reparador-baterias": {
+   "t": "revivbat cargador reparador baterias",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "relaxdrive-asiento-masajeador-calor": {
+   "t": "relaxdrive asiento masajeador calor",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 39990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pelostop-filtro-adhesivo-atrapa-pelos": {
+   "t": "pelostop filtro adhesivo atrapa pelos",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 25990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "limpipatitas-guantes-humedos-mascotas": {
+   "t": "limpipatitas guantes humedos mascotas",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 30990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "tapifix-rollo-cuero-adhesivo": {
+   "t": "tapifix rollo cuero adhesivo",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "girobate-batidor-semiautomatico": {
+   "t": "girobate batidor semiautomatico",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 28990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "micheborde-escarchador-vasos-3-en-1": {
+   "t": "micheborde escarchador vasos 3 en 1",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "climadual-calefactor-ventilador-pared-2-en-1": {
+   "t": "climadual calefactor ventilador pared 2 en 1",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 39990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pataquieta-patas-antivibracion-lavadora": {
+   "t": "pataquieta patas antivibracion lavadora",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 26990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "molifresco-molinillo-cafe-electrico-portatil": {
+   "t": "molifresco molinillo cafe electrico portatil",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 36990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "voltiauto-inversor-corriente-auto": {
+   "t": "voltiauto inversor corriente auto",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "podafacil-adaptador-motosierra-taladro": {
+   "t": "podafacil adaptador motosierra taladro",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 35990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "reposaire-sillon-inflable-tumbona": {
+   "t": "reposaire sillon inflable tumbona",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 38990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "multidado-dado-universal-ajustable": {
+   "t": "multidado dado universal ajustable",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "vetaviva-cera-selladora-madera": {
+   "t": "vetaviva cera selladora madera",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "letramagica-cuadernos-caligrafia-ninos": {
+   "t": "letramagica cuadernos caligrafia ninos",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 27990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "brisaduo-ventilador-doble-humidificador": {
+   "t": "brisaduo ventilador doble humidificador",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "acuapeque-alfombra-agua-sensorial-bebe": {
+   "t": "acuapeque alfombra agua sensorial bebe",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 27990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ordenafacil-closet-armable-de-tela": {
+   "t": "ordenafacil closet armable de tela",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 36990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "carriferia-bolso-carro-compras-ruedas": {
+   "t": "carriferia bolso carro compras ruedas",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "motorcheck-escaner-obd2-bluetooth": {
+   "t": "motorcheck escaner obd2 bluetooth",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 27990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "velovista-velocimetro-hud": {
+   "t": "velovista velocimetro hud",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "soldafacil-pistola-soldadora": {
+   "t": "soldafacil pistola soldadora",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "peluflot-filtro-flotante-atrapa-pelusas-lavadora": {
+   "t": "peluflot filtro flotante atrapa pelusas lavadora",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 28990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "parriroll-cepillo-electrico-parrilla": {
+   "t": "parriroll cepillo electrico parrilla",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 39990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "crackfix-relleno-grietas-concreto-pack-4": {
+   "t": "crackfix relleno grietas concreto pack 4",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "atornimax-atornillador-inalambrico-maletin": {
+   "t": "atornimax atornillador inalambrico maletin",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pantaxl-amplificador-pantalla-celular": {
+   "t": "pantaxl amplificador pantalla celular",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 27990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "castimagia-carpa-castillo-princesa": {
+   "t": "castimagia carpa castillo princesa",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 38990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "banojet-ducha-mano-llave-doble": {
+   "t": "banojet ducha mano llave doble",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cachorrin-perrito-peluche-que-camina": {
+   "t": "cachorrin perrito peluche que camina",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 37990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "guardafresco-bolsas-hermeticas-reutilizables": {
+   "t": "guardafresco bolsas hermeticas reutilizables",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 28990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "paseocalma-adiestrador-ultrasonico-perros": {
+   "t": "paseocalma adiestrador ultrasonico perros",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "sonotactil-audifonos-pantalla-tactil": {
+   "t": "sonotactil audifonos pantalla tactil",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "limpialimon-limpiador-antigrasa-cocina-spray": {
+   "t": "limpialimon limpiador antigrasa cocina spray",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "noctiluz-luz-led-sensor-movimiento-recargable": {
+   "t": "noctiluz luz led sensor movimiento recargable",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 28990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "esferanoel-cortina-solar-esferas-papa-noel": {
+   "t": "esferanoel cortina solar esferas papa noel",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mosquiluz-lampara-mata-mosquitos-recargable": {
+   "t": "mosquiluz lampara mata mosquitos recargable",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 27990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "voluraiz-pinza-volumen-raiz": {
+   "t": "voluraiz pinza volumen raiz",
+   "creado": "2026-12-01",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 34990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "gallefacil-prensa-galletas": {
+   "t": "gallefacil prensa galletas",
+   "creado": "2026-12-01",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ondasol-lentes-sol-bluetooth": {
+   "t": "ondasol lentes sol bluetooth",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "entraluz-farol-solar-sensor": {
+   "t": "entraluz farol solar sensor",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cortapro-tabla-picar-acero-inoxidable-v3": {
+   "t": "cortapro tabla picar acero inoxidable v3",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cizafix-cortador-laminas-taladro": {
+   "t": "cizafix cortador laminas taladro",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 30990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "orbireto-esfera-laberinto-3d": {
+   "t": "orbireto esfera laberinto 3d",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "presilanza-pistola-agua-manguera": {
+   "t": "presilanza pistola agua manguera",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 34990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pasofirme-rodillera-con-resortes": {
+   "t": "pasofirme rodillera con resortes",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 39990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "secalibre-gorro-secador": {
+   "t": "secalibre gorro secador",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cintoflex-cinturon-sin-hebilla": {
+   "t": "cintoflex cinturon sin hebilla",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lectoluz-lampara-de-lectura": {
+   "t": "lectoluz lampara de lectura",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 35990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "navisenda-estacas-navidenas-solares": {
+   "t": "navisenda estacas navidenas solares",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "brisalibre-ventilador-de-cuello-recargable": {
+   "t": "brisalibre ventilador de cuello recargable",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 29990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "colorikit-maletin-de-arte-145-piezas": {
+   "t": "colorikit maletin de arte 145 piezas",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 35990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "zancustop-lampara-atrapa-zancudos": {
+   "t": "zancustop lampara atrapa zancudos",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "peladuo-pelador-multiuso": {
+   "t": "peladuo pelador multiuso",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 28990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "ordenvista-organizador-de-ropa": {
+   "t": "ordenvista organizador de ropa",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 35990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "luzcascada-luces-cascada-estrella-arbol": {
+   "t": "luzcascada luces cascada estrella arbol",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 34990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "imanduelo-juego-de-mesa-magnetico": {
+   "t": "imanduelo juego de mesa magnetico",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 30990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "duchaorden-set-5-repisas-ducha-sin-perforar": {
+   "t": "duchaorden set 5 repisas ducha sin perforar",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 36990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "mandaluz-lampara-solar-pared-mandala": {
+   "t": "mandaluz lampara solar pared mandala",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "cortiluz-cortina-luces-led-calida-3x2": {
+   "t": "cortiluz cortina luces led calida 3x2",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "sensoluz-barra-led-sensor-movimiento": {
+   "t": "sensoluz barra led sensor movimiento",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 32990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "luzvista-gafas-luz-led-manos-libres": {
+   "t": "luzvista gafas luz led manos libres",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "luces-led-escalera-navidad-papa-noel": {
+   "t": "luces led escalera navidad papa noel",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 33990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "descanso-express-asiento-plegable": {
+   "t": "descanso express asiento plegable",
+   "creado": "2026-10-29",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 31990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "tren-navideno-musical-con-luz-y-sonido": {
+   "t": "tren navideno musical con luz y sonido",
+   "creado": "2026-10-20",
+   "visto_desde": "2026-12-18",
+   "precios": {
+    "2026-12-18": 34990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
   }
  },
  "ultimas_senales": [
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "PowerCut Max | Olvídate de los cabl",
-   "url": "https://tiendafaroexpress.com/products/m-corta-cesped-recortadora-con-rueda",
-   "precio": 48990,
-   "creado": "2026-09-10",
-   "dias": 98,
-   "puesto": 2,
-   "senal": "ESTABLE",
-   "como_venderlo": "solo"
+   "producto": "autocama colchon inflable auto",
+   "url": "https://tiendafaroexpress.com/products/autocama-colchon-inflable-auto",
+   "precio": 36990,
+   "creado": "2026-12-17",
+   "dias": 1,
+   "puesto": null,
+   "senal": "NUEVO"
   },
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "DrillCut™ – Deja de cambiar brocas:",
-   "url": "https://tiendafaroexpress.com/products/broca-sierra-dentada-6-pcs",
-   "precio": 31990,
-   "creado": "2026-08-28",
-   "dias": 111,
-   "puesto": 6,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "tiendafaroexpress.com",
-   "producto": "COMBO Tapetes DryStep™ - Evita acci",
-   "url": "https://tiendafaroexpress.com/products/combo-juego-set-de-cocina-de-2-piezas",
-   "precio": 31990,
-   "creado": "2026-05-28",
-   "dias": 203,
-   "puesto": 5,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "tiendafaroexpress.com",
-   "producto": "Fundas DryWalk™ - Tus zapatos secos",
-   "url": "https://tiendafaroexpress.com/products/cubrecalzado-impermeable-con-zuela-unsex",
+   "producto": "revivbat cargador reparador baterias",
+   "url": "https://tiendafaroexpress.com/products/revivbat-cargador-reparador-baterias",
    "precio": 33990,
-   "creado": "2026-04-15",
-   "dias": 246,
-   "puesto": 10,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
+   "creado": "2026-12-17",
+   "dias": 1,
+   "puesto": null,
+   "senal": "NUEVO"
   },
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "Grifo AquaGiro Plus™ - Limpieza cóm",
-   "url": "https://tiendafaroexpress.com/products/grifo-lavado-rotacion-360-multifuncional",
-   "precio": 29990,
-   "creado": "2026-03-29",
-   "dias": 263,
-   "puesto": 1,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
+   "producto": "relaxdrive asiento masajeador calor",
+   "url": "https://tiendafaroexpress.com/products/relaxdrive-asiento-masajeador-calor",
+   "precio": 39990,
+   "creado": "2026-12-17",
+   "dias": 1,
+   "puesto": null,
+   "senal": "NUEVO"
   },
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "VistaPro Zoom® | Acerca paisajes y ",
-   "url": "https://tiendafaroexpress.com/products/telescopio-monocular-de-vision-optica-hd",
-   "precio": 29990,
-   "creado": "2026-01-29",
-   "dias": 322,
-   "puesto": 7,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
+   "producto": "pelostop filtro adhesivo atrapa pelos",
+   "url": "https://tiendafaroexpress.com/products/pelostop-filtro-adhesivo-atrapa-pelos",
+   "precio": 25990,
+   "creado": "2026-12-17",
+   "dias": 1,
+   "puesto": null,
+   "senal": "NUEVO"
   },
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "Combo Tapetes SafeStep Home - Evita",
-   "url": "https://tiendafaroexpress.com/products/tapete-de-cocina-de-2-pcs-antideslizante",
+   "producto": "limpipatitas guantes humedos mascotas",
+   "url": "https://tiendafaroexpress.com/products/limpipatitas-guantes-humedos-mascotas",
+   "precio": 30990,
+   "creado": "2026-12-16",
+   "dias": 2,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "tapifix rollo cuero adhesivo",
+   "url": "https://tiendafaroexpress.com/products/tapifix-rollo-cuero-adhesivo",
    "precio": 29990,
-   "creado": "2026-01-20",
-   "dias": 331,
-   "puesto": 4,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
+   "creado": "2026-12-16",
+   "dias": 2,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "girobate batidor semiautomatico",
+   "url": "https://tiendafaroexpress.com/products/girobate-batidor-semiautomatico",
+   "precio": 28990,
+   "creado": "2026-12-16",
+   "dias": 2,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "micheborde escarchador vasos 3 en 1",
+   "url": "https://tiendafaroexpress.com/products/micheborde-escarchador-vasos-3-en-1",
+   "precio": 29990,
+   "creado": "2026-12-15",
+   "dias": 3,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "climadual calefactor ventilador pared 2 en 1",
+   "url": "https://tiendafaroexpress.com/products/climadual-calefactor-ventilador-pared-2-en-1",
+   "precio": 39990,
+   "creado": "2026-12-15",
+   "dias": 3,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "pataquieta patas antivibracion lavadora",
+   "url": "https://tiendafaroexpress.com/products/pataquieta-patas-antivibracion-lavadora",
+   "precio": 26990,
+   "creado": "2026-12-15",
+   "dias": 3,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "molifresco molinillo cafe electrico portatil",
+   "url": "https://tiendafaroexpress.com/products/molifresco-molinillo-cafe-electrico-portatil",
+   "precio": 36990,
+   "creado": "2026-12-14",
+   "dias": 4,
+   "puesto": null,
+   "prohibido": "cafe",
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "voltiauto inversor corriente auto",
+   "url": "https://tiendafaroexpress.com/products/voltiauto-inversor-corriente-auto",
+   "precio": 29990,
+   "creado": "2026-12-14",
+   "dias": 4,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "podafacil adaptador motosierra taladro",
+   "url": "https://tiendafaroexpress.com/products/podafacil-adaptador-motosierra-taladro",
+   "precio": 35990,
+   "creado": "2026-12-14",
+   "dias": 4,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "reposaire sillon inflable tumbona",
+   "url": "https://tiendafaroexpress.com/products/reposaire-sillon-inflable-tumbona",
+   "precio": 38990,
+   "creado": "2026-12-14",
+   "dias": 4,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "multidado dado universal ajustable",
+   "url": "https://tiendafaroexpress.com/products/multidado-dado-universal-ajustable",
+   "precio": 33990,
+   "creado": "2026-12-14",
+   "dias": 4,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "vetaviva cera selladora madera",
+   "url": "https://tiendafaroexpress.com/products/vetaviva-cera-selladora-madera",
+   "precio": 32990,
+   "creado": "2026-12-13",
+   "dias": 5,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "letramagica cuadernos caligrafia ninos",
+   "url": "https://tiendafaroexpress.com/products/letramagica-cuadernos-caligrafia-ninos",
+   "precio": 27990,
+   "creado": "2026-12-12",
+   "dias": 6,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "brisaduo ventilador doble humidificador",
+   "url": "https://tiendafaroexpress.com/products/brisaduo-ventilador-doble-humidificador",
+   "precio": 31990,
+   "creado": "2026-12-12",
+   "dias": 6,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "acuapeque alfombra agua sensorial bebe",
+   "url": "https://tiendafaroexpress.com/products/acuapeque-alfombra-agua-sensorial-bebe",
+   "precio": 27990,
+   "creado": "2026-12-12",
+   "dias": 6,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "ordenafacil closet armable de tela",
+   "url": "https://tiendafaroexpress.com/products/ordenafacil-closet-armable-de-tela",
+   "precio": 36990,
+   "creado": "2026-12-11",
+   "dias": 7,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "carriferia bolso carro compras ruedas",
+   "url": "https://tiendafaroexpress.com/products/carriferia-bolso-carro-compras-ruedas",
+   "precio": 31990,
+   "creado": "2026-12-11",
+   "dias": 7,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "motorcheck escaner obd2 bluetooth",
+   "url": "https://tiendafaroexpress.com/products/motorcheck-escaner-obd2-bluetooth",
+   "precio": 27990,
+   "creado": "2026-12-11",
+   "dias": 7,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "velovista velocimetro hud",
+   "url": "https://tiendafaroexpress.com/products/velovista-velocimetro-hud",
+   "precio": 32990,
+   "creado": "2026-12-10",
+   "dias": 8,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "soldafacil pistola soldadora",
+   "url": "https://tiendafaroexpress.com/products/soldafacil-pistola-soldadora",
+   "precio": 32990,
+   "creado": "2026-12-09",
+   "dias": 9,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "peluflot filtro flotante atrapa pelusas lavadora",
+   "url": "https://tiendafaroexpress.com/products/peluflot-filtro-flotante-atrapa-pelusas-lavadora",
+   "precio": 28990,
+   "creado": "2026-12-08",
+   "dias": 10,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "parriroll cepillo electrico parrilla",
+   "url": "https://tiendafaroexpress.com/products/parriroll-cepillo-electrico-parrilla",
+   "precio": 39990,
+   "creado": "2026-12-08",
+   "dias": 10,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "crackfix relleno grietas concreto pack 4",
+   "url": "https://tiendafaroexpress.com/products/crackfix-relleno-grietas-concreto-pack-4",
+   "precio": 31990,
+   "creado": "2026-12-08",
+   "dias": 10,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "atornimax atornillador inalambrico maletin",
+   "url": "https://tiendafaroexpress.com/products/atornimax-atornillador-inalambrico-maletin",
+   "precio": 32990,
+   "creado": "2026-12-07",
+   "dias": 11,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "pantaxl amplificador pantalla celular",
+   "url": "https://tiendafaroexpress.com/products/pantaxl-amplificador-pantalla-celular",
+   "precio": 27990,
+   "creado": "2026-12-07",
+   "dias": 11,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "castimagia carpa castillo princesa",
+   "url": "https://tiendafaroexpress.com/products/castimagia-carpa-castillo-princesa",
+   "precio": 38990,
+   "creado": "2026-12-07",
+   "dias": 11,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "banojet ducha mano llave doble",
+   "url": "https://tiendafaroexpress.com/products/banojet-ducha-mano-llave-doble",
+   "precio": 33990,
+   "creado": "2026-12-06",
+   "dias": 12,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "cachorrin perrito peluche que camina",
+   "url": "https://tiendafaroexpress.com/products/cachorrin-perrito-peluche-que-camina",
+   "precio": 37990,
+   "creado": "2026-12-05",
+   "dias": 13,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "guardafresco bolsas hermeticas reutilizables",
+   "url": "https://tiendafaroexpress.com/products/guardafresco-bolsas-hermeticas-reutilizables",
+   "precio": 28990,
+   "creado": "2026-12-04",
+   "dias": 14,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "paseocalma adiestrador ultrasonico perros",
+   "url": "https://tiendafaroexpress.com/products/paseocalma-adiestrador-ultrasonico-perros",
+   "precio": 33990,
+   "creado": "2026-12-04",
+   "dias": 14,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "sonotactil audifonos pantalla tactil",
+   "url": "https://tiendafaroexpress.com/products/sonotactil-audifonos-pantalla-tactil",
+   "precio": 33990,
+   "creado": "2026-12-03",
+   "dias": 15,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "limpialimon limpiador antigrasa cocina spray",
+   "url": "https://tiendafaroexpress.com/products/limpialimon-limpiador-antigrasa-cocina-spray",
+   "precio": 29990,
+   "creado": "2026-12-03",
+   "dias": 15,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "noctiluz luz led sensor movimiento recargable",
+   "url": "https://tiendafaroexpress.com/products/noctiluz-luz-led-sensor-movimiento-recargable",
+   "precio": 28990,
+   "creado": "2026-12-03",
+   "dias": 15,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "esferanoel cortina solar esferas papa noel",
+   "url": "https://tiendafaroexpress.com/products/esferanoel-cortina-solar-esferas-papa-noel",
+   "precio": 32990,
+   "creado": "2026-12-02",
+   "dias": 16,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "mosquiluz lampara mata mosquitos recargable",
+   "url": "https://tiendafaroexpress.com/products/mosquiluz-lampara-mata-mosquitos-recargable",
+   "precio": 27990,
+   "creado": "2026-12-02",
+   "dias": 16,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "voluraiz pinza volumen raiz",
+   "url": "https://tiendafaroexpress.com/products/voluraiz-pinza-volumen-raiz",
+   "precio": 34990,
+   "creado": "2026-12-01",
+   "dias": 17,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "gallefacil prensa galletas",
+   "url": "https://tiendafaroexpress.com/products/gallefacil-prensa-galletas",
+   "precio": 32990,
+   "creado": "2026-12-01",
+   "dias": 17,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "ondasol lentes sol bluetooth",
+   "url": "https://tiendafaroexpress.com/products/ondasol-lentes-sol-bluetooth",
+   "precio": 32990,
+   "creado": "2026-11-29",
+   "dias": 19,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "entraluz farol solar sensor",
+   "url": "https://tiendafaroexpress.com/products/entraluz-farol-solar-sensor",
+   "precio": 32990,
+   "creado": "2026-11-29",
+   "dias": 19,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "cortapro tabla picar acero inoxidable v3",
+   "url": "https://tiendafaroexpress.com/products/cortapro-tabla-picar-acero-inoxidable-v3",
+   "precio": 29990,
+   "creado": "2026-11-28",
+   "dias": 20,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "cizafix cortador laminas taladro",
+   "url": "https://tiendafaroexpress.com/products/cizafix-cortador-laminas-taladro",
+   "precio": 30990,
+   "creado": "2026-11-27",
+   "dias": 21,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "orbireto esfera laberinto 3d",
+   "url": "https://tiendafaroexpress.com/products/orbireto-esfera-laberinto-3d",
+   "precio": 32990,
+   "creado": "2026-11-27",
+   "dias": 21,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "presilanza pistola agua manguera",
+   "url": "https://tiendafaroexpress.com/products/presilanza-pistola-agua-manguera",
+   "precio": 34990,
+   "creado": "2026-11-26",
+   "dias": 22,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "pasofirme rodillera con resortes",
+   "url": "https://tiendafaroexpress.com/products/pasofirme-rodillera-con-resortes",
+   "precio": 39990,
+   "creado": "2026-11-25",
+   "dias": 23,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "secalibre gorro secador",
+   "url": "https://tiendafaroexpress.com/products/secalibre-gorro-secador",
+   "precio": 31990,
+   "creado": "2026-11-25",
+   "dias": 23,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "cintoflex cinturon sin hebilla",
+   "url": "https://tiendafaroexpress.com/products/cintoflex-cinturon-sin-hebilla",
+   "precio": 31990,
+   "creado": "2026-11-22",
+   "dias": 26,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "lectoluz lampara de lectura",
+   "url": "https://tiendafaroexpress.com/products/lectoluz-lampara-de-lectura",
+   "precio": 35990,
+   "creado": "2026-11-24",
+   "dias": 24,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "navisenda estacas navidenas solares",
+   "url": "https://tiendafaroexpress.com/products/navisenda-estacas-navidenas-solares",
+   "precio": 31990,
+   "creado": "2026-11-24",
+   "dias": 24,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "brisalibre ventilador de cuello recargable",
+   "url": "https://tiendafaroexpress.com/products/brisalibre-ventilador-de-cuello-recargable",
+   "precio": 29990,
+   "creado": "2026-11-22",
+   "dias": 26,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "colorikit maletin de arte 145 piezas",
+   "url": "https://tiendafaroexpress.com/products/colorikit-maletin-de-arte-145-piezas",
+   "precio": 35990,
+   "creado": "2026-11-23",
+   "dias": 25,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "zancustop lampara atrapa zancudos",
+   "url": "https://tiendafaroexpress.com/products/zancustop-lampara-atrapa-zancudos",
+   "precio": 31990,
+   "creado": "2026-11-21",
+   "dias": 27,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "peladuo pelador multiuso",
+   "url": "https://tiendafaroexpress.com/products/peladuo-pelador-multiuso",
+   "precio": 28990,
+   "creado": "2026-11-21",
+   "dias": 27,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "ordenvista organizador de ropa",
+   "url": "https://tiendafaroexpress.com/products/ordenvista-organizador-de-ropa",
+   "precio": 35990,
+   "creado": "2026-11-21",
+   "dias": 27,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "luzcascada luces cascada estrella arbol",
+   "url": "https://tiendafaroexpress.com/products/luzcascada-luces-cascada-estrella-arbol",
+   "precio": 34990,
+   "creado": "2026-11-19",
+   "dias": 29,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "imanduelo juego de mesa magnetico",
+   "url": "https://tiendafaroexpress.com/products/imanduelo-juego-de-mesa-magnetico",
+   "precio": 30990,
+   "creado": "2026-11-18",
+   "dias": 30,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "duchaorden set 5 repisas ducha sin perforar",
+   "url": "https://tiendafaroexpress.com/products/duchaorden-set-5-repisas-ducha-sin-perforar",
+   "precio": 36990,
+   "creado": "2026-11-18",
+   "dias": 30,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "mandaluz lampara solar pared mandala",
+   "url": "https://tiendafaroexpress.com/products/mandaluz-lampara-solar-pared-mandala",
+   "precio": 33990,
+   "creado": "2026-11-16",
+   "dias": 32,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "cortiluz cortina luces led calida 3x2",
+   "url": "https://tiendafaroexpress.com/products/cortiluz-cortina-luces-led-calida-3x2",
+   "precio": 33990,
+   "creado": "2026-11-13",
+   "dias": 35,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "sensoluz barra led sensor movimiento",
+   "url": "https://tiendafaroexpress.com/products/sensoluz-barra-led-sensor-movimiento",
+   "precio": 32990,
+   "creado": "2026-11-13",
+   "dias": 35,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "luzvista gafas luz led manos libres",
+   "url": "https://tiendafaroexpress.com/products/luzvista-gafas-luz-led-manos-libres",
+   "precio": 33990,
+   "creado": "2026-11-05",
+   "dias": 43,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "luces led escalera navidad papa noel",
+   "url": "https://tiendafaroexpress.com/products/luces-led-escalera-navidad-papa-noel",
+   "precio": 33990,
+   "creado": "2026-11-12",
+   "dias": 36,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "descanso express asiento plegable",
+   "url": "https://tiendafaroexpress.com/products/descanso-express-asiento-plegable",
+   "precio": 31990,
+   "creado": "2026-10-29",
+   "dias": 50,
+   "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "tren navideno musical con luz y sonido",
+   "url": "https://tiendafaroexpress.com/products/tren-navideno-musical-con-luz-y-sonido",
+   "precio": 34990,
+   "creado": "2026-10-20",
+   "dias": 59,
+   "puesto": null,
+   "senal": "NUEVO"
   }
  ]
 }
