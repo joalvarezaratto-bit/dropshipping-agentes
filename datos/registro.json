@@ -5818,6 +5818,21 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya hecha hoy. Sin candidatos nuevos ni lecturas de proveedores nuevas; G-037 sigue esperando proveedor (Buscador, Mac). Sin fichas FALTA para cerrar."
+  },
+  {
+   "inicio": "2026-12-18T00:28:37Z",
+   "fin": "2026-12-18T00:50:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-037",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [],
+   "resumen": "Sin candidatos nuevos. G-037 (adaptador CarPlay) se descartó: está en MercadoLibre a $13.876–$16.133 y la prueba pasa el tope."
   }
  ]
 }

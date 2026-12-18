@@ -809,6 +809,60 @@
    ],
    "abogado": "No sobrevive: la misma guía está en Falabella desde $15.990 y en Líder a $30.990 (precios leídos del buscador, ESTIMADOS: no se pudo abrir esas páginas), y la cuenta ya pierde en el pesimista.",
    "pasos_dueno": []
+  },
+  {
+   "id": "G-037",
+   "nombre": "Adaptador inalámbrico CarPlay y Android Auto 4 en 1 (con pantalla espejo)",
+   "fecha": "2026-12-17",
+   "veredicto": "DESCARTAR",
+   "por_que": "Juez y Abogado: el mismo tipo de adaptador 4 en 1 está en MercadoLibre a $13.876–$16.133 (Ripley $16.990, Falabella $29.990, Paris $33.990; Buscador, 2026-12-17). Vender a $59.990 es 3,7–4,3 veces más. Además la prueba (~$86.140 a $123.000) pasa el tope de $75.000 y el pesimista queda en -$2.942 (límite -$3.000).",
+   "puntaje": 2,
+   "precio_venta_clp": 59990,
+   "ganador": "AutoPanel (Chile) lo anuncia desde 10-mar-2026; AutoLinkr desde 31-jul. Hay demanda, pero es un producto genérico.",
+   "opcion_recomendada": "ninguna",
+   "opciones": {
+    "chile": {
+     "proveedor": "Chile Mayoristas",
+     "url": "https://chilemayoristas.cl/single?id=333153&k=adaptador-inalambrico-para-carplay",
+     "costo_unitario": 21140,
+     "ganancia_por_venta": 12747,
+     "margen_pct": 21.2,
+     "plata_total": 86140,
+     "perdida_maxima": 86140,
+     "contacto": "ventas@chinagroup.cl / +56 9 4445 2630"
+    },
+    "importar": {
+     "proveedor": "Grandnavi (Alibaba)",
+     "url": "https://www.alibaba.com/product-detail/Grandnavi-4in1-Wireless-CarPlay-Android-Auto_1601666319182.html",
+     "costo_unitario": 15177,
+     "ganancia_por_venta": 17758,
+     "margen_pct": 29.6,
+     "plata_total": 393724,
+     "perdida_maxima": 393724,
+     "unidades": 20,
+     "dias": "entrega 1 ene - 27 feb",
+     "contacto": "solo chat de Alibaba"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Compras Aquí",
+    "url": "https://comprasaqui.cl/convertidor-de-juegos-de-coche-q1carplay-adaptador-inalambrico-para-carplay-y-android-auto-112242",
+    "contacto": "contacto@comprasaqui.cl / +56 9 4029 5365"
+   },
+   "contactos": [],
+   "mensajes": [],
+   "falta": [
+    "Un modelo distinto que no se venda bajo $40.000 en tiendas grandes",
+    "SEC/SUBTEL del modelo"
+   ],
+   "riesgos": [
+    "Mismo tipo de producto en MercadoLibre a $13.876–$16.133",
+    "Prueba pasa el tope de $75.000",
+    "Solo sirve en autos con CarPlay/Android Auto con cable (devoluciones)",
+    "Marcas CarPlay/Android Auto en el anuncio"
+   ],
+   "abogado": "No sobrevive: producto genérico donde gana el más barato.",
+   "pasos_dueno": []
   }
  ]
 }

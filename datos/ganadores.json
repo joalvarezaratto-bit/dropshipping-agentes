@@ -2383,8 +2383,8 @@
      "aclarar compatibilidad"
     ]
    },
-   "estado": "busca_proveedor",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "Juez y Abogado: el mismo tipo de adaptador 4 en 1 está en MercadoLibre a $13.876–$16.133 (Ripley $16.990, Falabella $29.990, Paris $33.990; Buscador, 2026-12-17). Vender a $59.990 es 3,7–4,3 veces más. Además la prueba (~$86.140 a $123.000) pasa el tope de $75.000 y el pesimista queda en -$2.942 (límite -$3.000).",
    "cuenta_rapida": {
     "precio": 59990,
     "costo": 20400,
@@ -2404,6 +2404,10 @@
     {
      "fecha": "2026-12-17",
      "nota": "Filtro: en riesgo (SEC/SUBTEL), no descarta. Cuenta rápida pasa. Falta proveedor con contacto y certificado SEC (tarea del Buscador, Mac)."
+    },
+    {
+     "fecha": "2026-12-17",
+     "nota": "Juez: DESCARTAR (puntaje 2). Abogado: no sobrevive. Se revive solo si hay un modelo distinto que no esté bajo $40.000 en tiendas grandes, con proveedor mínimo 1 unidad y prueba ≤ $75.000."
     }
    ]
   }
