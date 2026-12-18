@@ -1523,6 +1523,67 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Paga en tu casa, A un Click, Innovarte) venden casi todo a $17–35 mil o son suplementos, y sus herramientas a $45–60 mil ya estaban descartadas por la calculadora. Las fundas elásticas para sillas de comedor (5 tiendas chilenas, la más antigua desde febrero) y el pack hidrolavadora + aspiradora (Balki desde octubre) tienen señal, pero se venden a $28–35 mil: fuera por precio."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "00:45",
+   "fuentes": [
+    "espía: alternativastools.cl (4 ESTABLE: llave de impacto 350 Nm $49.990 puesto 1 desde 2025-04 (ya descartada: AliExpress cuesta ~lo mismo), hidrolavadora, taladro y mini motosierra 2 baterías $34.990 (vistos/C-007))",
+    "espía: tiendahyt.cl (5 ESTABLE: fundas de sillón/sofá, sábanas, cubre colchón $21–33 mil; funda sofá impermeable set 3C+1C+1C $54.990, producto creado 2025-11-27, puesto 8)",
+    "espía: balkichile.com (6 ESTABLE: pack hidrolavadora+aspiradora $32.990 (visto), shampoo anticaída (cosmética, fuera), cuadernos/pizarra LED $19–22 mil: todo bajo $45.000)",
+    "rescate fundas sillón/sofá (caída el 13-dic por múltiplo): meta CL 'funda sillón' (~150; 58 tarjetas: Todofundasytextiles desde 18-mar-2024, The dogs Chile 2-jul, Tienda H y T 20-ago, Eurofunda 28-oct, La Total 29-oct, Casa Nerola x15 desde 12-nov a $30.490) + meta CL 'funda sofá impermeable' (~3: sin señal) + aliexpress 'funda sofa impermeable' (más vendidos <1.000, precios 'desde' de 1 cuerpo) → set 3+1+1 a $54.990 no pasa ni con costo $24.000 (17,1%) y lleva tallas por cuerpos: fuera por cuenta",
+    "rescate limpiadora a vapor: a $54.990 con costo $16.700 la calculadora pasa, pero tiendavalkyria.com .json la vende a $42.990 (los $53.990 son el precio tachado): no podemos ir más caro que el rival → sigue fuera",
+    "banco meta MX: 'aspiradora para auto' (~80; 40 páginas, 12 con 30+ días: casi todo lavados de autos/servicios, Shopalia 3-jun, Tusti 14-ago): sin señal",
+    "banco meta MX: 'rueda abdominal' (0 resultados)",
+    "precio meta MX '\"pago contra entrega\" \"$999\"' (~100; 34 páginas, 8 con 30+ días: organizador de baño Mexora (visto), SafeRazor 3-ago, suplementos/colágeno (prohibido)): nada",
+    "banco meta EC: 'inflador de neumáticos' (~10; 5 páginas, 1 con 30+ días: arrancadores y ferreterías): sin señal",
+    "banco meta EC: 'taladro inalámbrico' (~160; 35 páginas, 7 con 30+ días: réplicas Makita/DeWalt Pizdo, kits ZUKKO/Monkey LOCO/Nexora $44.99–49.99): taladros 2 baterías ya descartados",
+    "precio meta EC '\"pago contra entrega\" \"$49.99\"' (~140; 26 páginas, 12 con 30+ días: limpiador a vapor antiácaros Tecnology Ec x17 desde 12-oct y Nova Supply 27-sept (visto), combos de creador de contenido Cellmobile 7-jun (micrófonos/aros, varios productos), cajas misteriosas, salud (prohibido)): nada nuevo",
+    "banco meta CL: 'cámara de retroceso' (~1.100; 38 páginas, 29 con 30+ días: casi todo automotoras; AutoPanel desde 13-ago-2025 (tienda seguida)): sin señal de dropshipping",
+    "banco meta CL: 'máscara de soldar automática' (0) y 'rueda abdominal' (1 página, libros): sin señal; la rueda tiene 7 tiendas afuera pero es barata ($10–15 mil)",
+    "precio meta CL '\"47.990\" \"envío gratis\"' (~60; 16 páginas, 4 con 30+ días: tabla de mesón acero inoxidable Cocina Inoxidable Chile x18 desde 11-nov, cojín ortopédico cobrevida 24-nov (menos de 30 días, riesgo de promesa médica), suplementos)",
+    "precio meta CL '\"57.990\"' (~240; 51 páginas, 17 con 30+ días: ópticas, clínicas, autos, suplementos, fundas reclinables Todofundas): nada",
+    "tabla de picar acero inoxidable: meta CL (~43; 8 páginas: Cocina Inoxidable Chile x28 desde 12-oct, Bienbueno desde 5-jun, Wolfy, Be Nova, Mercado Futuro $29.990, Lo Quiero Ya $28.700) → cocinainoxidable.cl .json: 30x40 $46.990 (creado 2026-10-11), estándar $36.990, 47x70 $74.990 → aliexpress 1005012127573036 (822 vendidos, 4,4) 28x39 cm $16.600 → a $46.990 no pasa ni con costo $12.000: fuera por cuenta",
+    "fuente B: aliexpress más vendidos 'regalo' (llaveros, peluches de marca, pulseras $500–4.400): nada",
+    "pistas: ninguna pendiente",
+    "dropdata: no toca (ronda antes de las 9:00)",
+    "amazon: no usado (bloqueado para la extensión)",
+    "Chrome: sin captchas; espía de balkichile.com guardado reducido (handles cortados a 40 caracteres)"
+   ],
+   "paises": [
+    "MX",
+    "EC",
+    "CL"
+   ],
+   "leidos": 315,
+   "leidos_nota": "páginas/tiendas distintas leídas en la Biblioteca de Meta",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "alternativastools.cl",
+    "tiendahyt.cl",
+    "balkichile.com"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "aspiradora para auto MX",
+    "rueda abdominal MX",
+    "inflador de neumáticos EC",
+    "taladro inalámbrico EC",
+    "cámara de retroceso CL",
+    "máscara de soldar automática CL",
+    "rueda abdominal CL"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Tabla de picar acero inoxidable 30x40: 1 tienda fuerte (Cocina Inoxidable, 28 anuncios desde 12-oct) y el resto a $28–30 mil; costo AliExpress $16.600 no deja margen a $46.990",
+    "Set fundas impermeables de sofá 3+1+1: solo Tienda H y T a $54.990; las demás tiendas venden la funda suelta a ~$30 mil"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Alternativas Tools, Tienda H y T, Balki) solo mostraron productos ya vistos, bajo $45.000 o prohibidos, y el banco en MX, EC y CL no dio señal nueva. Se revisaron de nuevo las fundas de sofá, la limpiadora a vapor y una tabla de picar de acero a $46.990, pero ninguna pasa la calculadora o tiene un rival chileno más barato."
   }
  ],
  "candidatos": [
@@ -4088,7 +4149,7 @@
    "nombre": "Alternativas Tools",
    "url": "https://alternativastools.cl",
    "desde": "",
-   "revisada": "",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
@@ -4102,14 +4163,14 @@
    "nombre": "Tienda H y T",
    "url": "https://tiendahyt.cl",
    "desde": "2026-11-09",
-   "revisada": "",
+   "revisada": "2026-12-18",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
   },
   {
    "nombre": "Tienda Balki",
    "url": "https://balkichile.com",
    "desde": "2026-10-04",
-   "revisada": "",
+   "revisada": "2026-12-18",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
   },
   {
