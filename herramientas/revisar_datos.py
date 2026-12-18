@@ -129,6 +129,14 @@ for pi in pistas:
     if pi.get("estado", "pendiente") == "pendiente" and (horas_desde(fecha(pi.get("fecha"))) or 0) > 72:
         p("aviso", "Cazador", f"pista '{pi.get('buscar','')[:50]}' pendiente hace más de 3 días", "el Cazador la toma en el paso 3a")
 
+# 6b. Lista de espera vencida y packs sin cuenta
+espera = (leer("en_espera.json") or {}).get("productos", [])
+hoy_s = AHORA.strftime("%Y-%m-%d")
+for e in espera:
+    if e.get("estado") == "esperando" and e.get("revisar", "9999") <= hoy_s and (horas_desde(fecha(e["revisar"])) or 0) > 72:
+        p("aviso", "Cazador", f"{e['id']} '{e['nombre'][:40]}' tocaba revisarlo el {e['revisar']}", "espera.py vencidos (paso 3a de cazar.md)")
+packs = (leer("packs.json") or {}).get("packs", [])
+
 # 7. ¿Los agentes están corriendo?
 rondas = caza.get("rondas", [])
 if rondas:
@@ -180,6 +188,9 @@ salud = {
         "tiendas_seguidas": len(ts),
         "tiendas_revisadas": len(ts) - len(sin_rev),
         "senales_espia": sum(1 for r in glob.glob(D("espia", "*.json")) for s in json.load(open(r, encoding="utf-8")).get("ultimas_senales", []) if s.get("senal") == "ESTABLE" and not s.get("prohibido")),
+        "en_espera": sum(1 for e in espera if e.get("estado") == "esperando"),
+        "packs_probados": len(packs),
+        "packs_que_pasan": sum(1 for x in packs if x.get("pasa")),
         "pistas_pendientes": sum(1 for pi in pistas if pi.get("estado", "pendiente") == "pendiente"),
     },
 }
