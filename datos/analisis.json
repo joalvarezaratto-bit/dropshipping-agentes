@@ -1,4 +1,227 @@
 {
  "nota": "Analista de producto (Mac, 14:00 y 22:00): reseñas (qué falla) + anuncios ganadores (cómo lo venden). Ver .claude/commands/analista.md",
- "productos": []
+ "productos": [
+  {
+   "id": "G-038",
+   "nombre": "Inflador de neumáticos portátil inalámbrico con pantalla digital (150 PSI, corte automático, linterna LED)",
+   "fecha": "2026-12-18",
+   "resenas": {
+    "fuentes": [
+     {
+      "sitio": "AliExpress (1005010089129589, el del candidato)",
+      "url": "https://es.aliexpress.com/item/1005010089129589.html",
+      "leidas": 200,
+      "nota": "4,9 (2.439 valoraciones: 87% 5★, 10% 4★, 2,6% 3★, 0% 1–2★); de las 200 leídas, 191 de 5★ y 9 de 4★. Ojo: AliExpress casi no muestra reseñas malas de este modelo"
+     },
+     {
+      "sitio": "MercadoLibre Chile — compresor mini genérico recargable (+1000 vendidos, $16.621)",
+      "url": "https://www.mercadolibre.cl/compresor-de-aire-mini-electrico-portatil-generica-portable-rechargeable-0ml-0163hp/p/MLC44717442",
+      "leidas": 154,
+      "nota": "4,8 (429 opiniones: 88,6% 5★, 5,1% 4★, 2,6% 3★, 1,4% 2★, 2,3% 1★); leí todas las de 1–3★ (19) y 135 de 4–5★"
+     },
+     {
+      "sitio": "MercadoLibre Chile — Grand Prix (+1000 vendidos, $29.990, mismo formato)",
+      "url": "https://www.mercadolibre.cl/compresor-de-aire-portatil-grand-prix-inflador-de-neumaticos-gris-claro/p/MLC63890723",
+      "leidas": 72,
+      "nota": "4,6 (1.574 opiniones: 80,9% 5★, 11% 4★, 3,3% 3★, 1,2% 2★, 3,5% 1★); leí las de 1–3★ visibles (37+9+26)"
+     }
+    ],
+    "quejas": [
+     {
+      "tema": "La batería dura poco (1–2 neumáticos de auto por carga) o se muere a las semanas",
+      "veces": 24,
+      "ejemplo": "Infló una rueda de bici unas 5 veces y después la batería ya no cargó (ML, 2★)"
+     },
+     {
+      "tema": "Dejó de funcionar o llegó malo (no enciende, no carga, murió a los 2 meses)",
+      "veces": 19,
+      "ejemplo": "Lo usaron 10 minutos, se calentó y no volvió a prender (ML Grand Prix, 1★)"
+     },
+     {
+      "tema": "Ruido muy fuerte (suena como taladro)",
+      "veces": 16,
+      "ejemplo": "Varios dicen que infla bien pero hace mucho más ruido del que esperaban"
+     },
+     {
+      "tema": "Lento o con poca potencia en neumáticos de auto/SUV",
+      "veces": 12,
+      "ejemplo": "Rápido en bici y moto, pero en un SUV tarda varios minutos por rueda"
+     },
+     {
+      "tema": "Se calienta (sobre todo la manguera y el conector)",
+      "veces": 12,
+      "ejemplo": "Después de una rueda de moto hubo que esperar que se enfriara"
+     },
+     {
+      "tema": "Llegó otro producto o distinto a la foto",
+      "veces": 7,
+      "ejemplo": "Compradores de ML recibieron un modelo que no se parecía al de la foto"
+     },
+     {
+      "tema": "Boquilla/acople plástico frágil o se escapa aire al sacarlo",
+      "veces": 5,
+      "ejemplo": "La boquilla de plástico se siente débil y se pierde algo de aire al desconectar"
+     },
+     {
+      "tema": "Más grande o pesado de lo esperado; la batería anunciada es menor que la real",
+      "veces": 3,
+      "ejemplo": "Un comprador dice que anuncian 6.000 mAh y trae bastante menos"
+     },
+     {
+      "tema": "La linterna LED no funcionaba",
+      "veces": 1,
+      "ejemplo": "Todo bien salvo la luz, que llegó sin funcionar (AliExpress, 4★)"
+     }
+    ],
+    "elogios": [
+     {
+      "tema": "Compacto, cabe en la guantera o la mochila, fácil de usar",
+      "veces": 40
+     },
+     {
+      "tema": "Sirve muy bien para bici, moto, scooter y balones",
+      "veces": 45
+     },
+     {
+      "tema": "Sirve para salir del apuro con un neumático de auto bajo",
+      "veces": 25
+     },
+     {
+      "tema": "Infla rápido",
+      "veces": 20
+     },
+     {
+      "tema": "Se apaga solo al llegar a la presión elegida y la presión que marca es correcta",
+      "veces": 8
+     },
+     {
+      "tema": "Trae varias boquillas (válvula de auto, bici, balones, inflables)",
+      "veces": 6
+     }
+    ],
+    "pct_quejas_graves": 6.6,
+    "riesgo_devolucion": "bajo",
+    "que_prometer": [
+     "Infla auto, moto, bici y balones sin cables, con la batería cargada",
+     "Eliges la presión en la pantalla y se apaga solo",
+     "Cabe en la guantera: para emergencias y para revisar la presión en casa",
+     "Trae boquillas para distintas válvulas y balones",
+     "Linterna LED y carga por USB-C"
+    ],
+    "que_no_prometer": [
+     "'Infla las 4 ruedas varias veces con una carga' (en auto rinde 1–2 neumáticos de bajo a lleno)",
+     "'Silencioso' (todos son ruidosos)",
+     "'En segundos' para autos o SUV (en bici sí es rápido; en auto son minutos)",
+     "Que reemplaza a un compresor de taller o sirve para neumáticos de camión",
+     "mAh de batería que no estén comprobados en la muestra"
+    ],
+    "aclarar_en_anuncio": [
+     "Es para completar presión o salir del apuro: en auto alcanza para 1–2 neumáticos por carga; cárgalo antes de un viaje",
+     "Hace ruido y se calienta la boquilla si se usa seguido: dejar descansar entre ruedas",
+     "Mostrar el tamaño real en la mano y el modelo exacto que llega (hay rivales que mandan otro modelo y por eso los rechazan)",
+     "Garantía 6 meses (la ley la exige y baja el miedo a que 'se muera a los 2 meses')"
+    ],
+    "preguntas_para_proveedor": [
+     "¿Cuántos mAh tiene de verdad la batería y cuántos neumáticos de auto (de 25 a 35 PSI) infla con una carga?",
+     "¿Cuál es la tasa de fallas o devoluciones de este modelo y cambian unidades que lleguen sin cargar o mueran en los primeros meses?",
+     "¿La boquilla es de metal o de plástico, y el producto tiene certificado de la batería (para SEC)?"
+    ]
+   },
+   "anuncios": {
+    "leidos": 12,
+    "ganadores": [
+     {
+      "tienda": "Corono tienda (Colombia)",
+      "url": "https://www.facebook.com/ads/library/?id=1581643570112097",
+      "desde": "2026-10-04",
+      "escalando": "14 anuncios activos del mismo inflador desde el 4-oct (imagen y video); no vi el rótulo 'N anuncios usan este contenido'",
+      "formato": "imagen y video",
+      "gancho": "Pregunta: ¿se te bajó una llanta en el peor momento?",
+      "oferta": "COP 49.900 + envío gratis + pago al recibir",
+      "angulo": "emergencia en la ruta / no quedarse varado",
+      "cta": "Comprar"
+     },
+     {
+      "tienda": "Pago cuando recibo (Colombia)",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&q=inflador%20port%C3%A1til&search_type=keyword_unordered&media_type=all",
+      "desde": "2026-05-26",
+      "escalando": null,
+      "formato": "video (23 s) con testimonio",
+      "gancho": "\"No te quedes varado por una llanta baja\"",
+      "oferta": "envío gratis + pago contra entrega o en cuotas",
+      "angulo": "emergencia + comodidad (pantalla y apagado automático)",
+      "cta": "Más información"
+     },
+     {
+      "tienda": "Cazatec Store (Perú)",
+      "url": "https://www.facebook.com/ads/library/?id=1605166014275051",
+      "desde": "2026-08-18",
+      "escalando": null,
+      "formato": "imagen",
+      "gancho": "Se te bajó la llanta lejos de una bencinera",
+      "oferta": "S/109 + envío gratis nacional; pedido por WhatsApp",
+      "angulo": "emergencia; lista de usos (auto, moto, bici) y linterna",
+      "cta": "Enviar mensaje de WhatsApp"
+     },
+     {
+      "tienda": "HomeTech Store (Perú)",
+      "url": "https://www.facebook.com/ads/library/?id=1315925874943940",
+      "desde": "2026-10-12",
+      "escalando": null,
+      "formato": "video (28 s) demostración",
+      "gancho": "\"Infla tus llantas en segundos\", sin pedir ayuda",
+      "oferta": "S/99; delivery en Lima, provincia con adelanto de S/20",
+      "angulo": "comodidad: no ir más a la bencinera; muestra lo fácil (conectar, elegir presión, listo); también powerbank",
+      "cta": "Comprar"
+     },
+     {
+      "tienda": "Jhordanstore (Perú)",
+      "url": "https://www.facebook.com/ads/library/?id=1128664563028237",
+      "desde": "2026-10-17",
+      "escalando": "3 anuncios distintos del mismo combo activos (17, 24 y 31-oct: ids 1128664563028237, 1629238735274399, 1902957634003673)",
+      "formato": "imagen",
+      "gancho": "Que una llanta baja no te detenga en la carretera",
+      "oferta": "combo 3 en 1 (inflador + cargador de batería + kit de herramientas) por S/129",
+      "angulo": "kit de emergencia del auto / más cosas por el mismo precio",
+      "cta": "no anotado"
+     },
+     {
+      "tienda": "Be Amazing People (Chile)",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=inflador%20de%20neum%C3%A1ticos&search_type=keyword_unordered&media_type=all",
+      "desde": "2026-07-15",
+      "escalando": null,
+      "formato": "video",
+      "gancho": "El gadget de emergencia que todo auto debería tener",
+      "oferta": "no anotado (es arrancador + powerbank + inflador, no el mismo producto)",
+      "angulo": "emergencia en el auto",
+      "cta": "no anotado"
+     }
+    ],
+    "patrones": {
+     "ganchos": "Todos parten del problema: la llanta baja en el peor momento / quedarse varado / ir a la bencinera y la máquina está mala. Segundo gancho: 'infla en segundos/minutos'.",
+     "oferta_comun": "Precio único + envío gratis + pago al recibir (o por WhatsApp). En Perú se arma combo de emergencia del auto (inflador + cargador + herramientas).",
+     "precio_tipico": "Colombia COP 49.900 (~$11.500 CLP); Perú S/99–129 (~$25–32 mil CLP). En Chile los anuncios de diciembre van de $12.990 a $38.990 (HabitaHogar $12.990, Aníbal Venegas $14.990, Alexander Alvarez $30.000, MallVirtual $38.990) y ML vende el genérico a $16.621 y Grand Prix a $29.990. En Chile NO hay anuncios de este mismo inflador con 30+ días (todos parten en diciembre).",
+     "formato": "Video corto (20–30 s) mostrando conectar → elegir presión → se apaga solo; las imágenes son listas de usos con el precio grande."
+    },
+    "ideas": [
+     {
+      "gancho": "¿Neumático bajo y la máquina de la bencinera mala?",
+      "oferta": "Kit de emergencia para el auto: inflador + linterna (o 2 infladores para regalar) · envío gratis · pagas al recibir",
+      "video": "Neumático un poco bajo en un estacionamiento real; sacan el inflador de la guantera, conectan, eligen 35 PSI y se ve cómo se detiene solo. Cierre con el aparato en la mano para mostrar el tamaño."
+     },
+     {
+      "gancho": "El regalo para el que maneja (y anda en bici)",
+      "oferta": "Pack de 2 (uno para el auto y otro para la casa/bici) · pagas al recibir",
+      "video": "Demostración pura en 3 escenas: rueda de bici, balón de fútbol y neumático de auto; textos grandes: 'sin cables', 'eliges la presión', 'se apaga solo'. Sin decir 'silencioso' ni 'en segundos' para el auto."
+     },
+     {
+      "gancho": "Revisa la presión antes del viaje sin salir de tu casa",
+      "oferta": "Precio único con envío gratis · garantía 6 meses · pagas al recibir",
+      "video": "Persona en su casa la noche antes de un viaje: enchufa a cargar por USB-C, al otro día completa la presión de las 4 ruedas (de 30 a 35 PSI) mostrando la pantalla. Mensaje en pantalla: 'cárgalo antes del viaje'."
+     }
+    ]
+   },
+   "resumen": "Las reseñas son buenas (riesgo de devolución bajo, ~7% de quejas graves) pero hay que avisar que en auto rinde 1–2 neumáticos por carga, que hace ruido y dar garantía de 6 meses. Ojo con el precio: en Chile el mismo tipo de inflador se vende a $13–30 mil en ML y en anuncios nuevos de diciembre, así que $49.990 solo se sostiene en pack o combo de emergencia."
+  }
+ ]
 }
