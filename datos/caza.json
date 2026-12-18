@@ -1832,6 +1832,62 @@
     "Pack Pilates / reformer portátil Mindset Chile (anuncios desde 29-sep, '+4.000 mujeres'): marca propia a $81.990–82.490, sobre el rango"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas siguen vendiendo lo mismo a $15–40 mil, y la mejor señal del mapa (rueda abdominal) resultó ser un combo fitness con 6 tiendas de 30+ días en Colombia que no pasa la cuenta ni con precio mayorista por el peso (1,5 kg). Las búsquedas por precio en Chile solo mostraron un suplemento (fuera por regla). No se probaron packs esta ronda."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "19:40",
+   "fuentes": [
+    "espía (catálogos públicos leídos desde la terminal, porque la extensión corta cada lectura a ~1.000 caracteres): pagaentucasachile.com (42; ESTABLE solo parches, 'Glucora' contra la diabetes y calcetines $19.990: todo prohibido o bajo $45.000), tiendaaunclickchile.com (43; top = kits de herramientas 2 baterías $29.990–69.990 creados 2024–25: llave de impacto, taladro, motosierra, cortacésped, pulverizador de pintura; todos vistos/descartados por costo), coloresshop.com (más vendidos bloqueado con 429: solo catálogo, cosmética y climatizadores $22–40 mil)",
+    "espía: historiales NO actualizados hoy: las claves guardadas en datos/espia/ tienen largos irregulares (recortes de 34–38 caracteres) y la lectura completa daba NUEVO/SACADO falsos; se dejaron como estaban (arreglo pendiente en espia.py: comparar por handle completo)",
+    "banco meta PE: 'cámara de retroceso' (~960: concesionarias y radios de auto; NiceMotors 13-oct, Audrip 25-abr): sin señal",
+    "banco meta PE: 'máscara de soldar automática' (~14): en realidad soldadoras MMA con máscara, ~10 tiendas casi todas desde el 20-nov (Herramientas Perú, Rumper, Novedades Lima) → lista de espera E-002",
+    "banco meta PE: 'freidora de aire' + contra entrega (~3): sin señal",
+    "banco meta PE: 'bandas elásticas' (~53: combos gym en casa Vital Home S/79 desde 27-oct, tabla de flexiones Romafit 19-sept; parecido a rueda abdominal ya descartada por peso): sin señal nueva",
+    "meta CL 'soldadora inverter' (~23: ferreterías FerreOnline $89.993 1-sept, Punto Mayorista $69.990; dropshipping solo Riverizos Store 17-dic): sin señal todavía",
+    "precio meta CL '49.990 pagas al recibir' (~13: zapatillas réplica, relojes, almohada Nappy Pillow, todo diciembre): nada",
+    "rescate pulverizador de pintura inalámbrico (caído por la regla 4x; A un Click $44.990 desde 2025-05-23 puesto 17, Alternativas Tools, BiggieShop, PE): mayorista Alibaba = CAPTCHA (saltado); Made-in-China JH10L US$18,50 x10–99 (https://xinchentools.en.made-in-china.com/product/LgfUomnBJDVF/) → ficha_decision a $44.990 con 30 u y envío aéreo estimado US$480: -38% (costo puesto $45.342): fuera",
+    "packs: cinta doble contacto Global Goods (ya es pack de 3 rollos: sin sentido), fundas de sillón Tienda H y T (AliExpress jacquard $20.300+: -23%), sellador impermeable 2x1 Topicks (AliExpress $6.100 c/u → 4%): ninguno pasa",
+    "fuente B: aliexpress más vendidos 'belleza herramienta' (máquinas láser profesionales $90 mil–1,4 millones y repuestos de $1.000): nada",
+    "pistas: ninguna pendiente; espera: 0 vencidos"
+   ],
+   "paises": [
+    "PE",
+    "CL"
+   ],
+   "leidos": 190,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "pagaentucasachile.com",
+    "tiendaaunclickchile.com",
+    "coloresshop.com"
+   ],
+   "senales": {
+    "ESTABLE": 4,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "cámara de retroceso PE",
+    "máscara de soldar automática PE",
+    "freidora de aire PE",
+    "bandas elásticas PE",
+    "soldadora inverter CL",
+    "soldadora inverter PE"
+   ],
+   "packs": [
+    "cinta adhesiva doble contacto multifuncional",
+    "Fundas de sillón - Renuevalo sin cambiarlo",
+    "Sellador impermeable PROMO 2x1"
+   ],
+   "espera": [
+    "E-002"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Soldadora inverter MMA: ~10 tiendas en Perú pero desde el 20-nov (menos de 30 días); en Chile casi solo ferreterías"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas venden lo ya visto (parches prohibidos, kits de herramientas descartados por costo) y el rescate del pulverizador de pintura no pasa ni con precio mayorista (-38%). La señal nueva es la soldadora inverter con máscara en Perú (~10 tiendas desde el 20-nov), que queda en lista de espera hasta el 28-dic."
   }
  ],
  "candidatos": [
@@ -4521,7 +4577,7 @@
    "nombre": "Colores Shop",
    "url": "https://coloresshop.com",
    "desde": "2026-11-10",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango)"
   },
   {
@@ -4556,14 +4612,14 @@
    "nombre": "Paga en tu casa Chile",
    "url": "https://pagaentucasachile.com",
    "desde": "",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "2026-12-17",
+   "revisada": "2026-12-18",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
