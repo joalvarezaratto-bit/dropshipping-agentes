@@ -112,13 +112,24 @@
      "fecha": "2026-12-18",
      "tiendas": 9,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-18",
+     "tiendas": 12,
+     "con_30_dias": 4
     }
    }
   },
   {
    "t": "cargador reparador de baterías",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "pulidora para auto",
@@ -209,6 +220,11 @@
      "fecha": "2026-12-18",
      "tiendas": 4,
      "con_30_dias": 2
+    },
+    "ES": {
+     "fecha": "2026-12-18",
+     "tiendas": 3,
+     "con_30_dias": 1
     }
    }
   },
@@ -253,7 +269,13 @@
   {
    "t": "sierra caladora",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 4,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "kit de herramientas",
@@ -409,6 +431,11 @@
      "fecha": "2026-12-18",
      "tiendas": 3,
      "con_30_dias": 1
+    },
+    "ES": {
+     "fecha": "2026-12-18",
+     "tiendas": 7,
+     "con_30_dias": 5
     }
    }
   },
@@ -453,7 +480,13 @@
   {
    "t": "mini procesador",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "sartén antiadherente",
@@ -649,13 +682,24 @@
      "fecha": "2026-12-18",
      "tiendas": 14,
      "con_30_dias": 11
+    },
+    "ES": {
+     "fecha": "2026-12-18",
+     "tiendas": 14,
+     "con_30_dias": 6
     }
    }
   },
   {
    "t": "máquina de abdominales",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-18",
+     "tiendas": 2,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "banco de pesas plegable",

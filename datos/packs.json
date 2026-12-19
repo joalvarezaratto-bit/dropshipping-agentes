@@ -331,6 +331,104 @@
     }
    ],
    "motivo": "el mejor pack deja 4.0% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-18",
+   "nombre": "estuche maquillaje espejo luz led",
+   "precio_chile_suelto": 29990.0,
+   "url_chile": "https://saleclick.cl/products/estuche-maquillaje-espejo-luz-led",
+   "costo_unidad": {
+    "clp": 7200.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005010207819004.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 49990,
+    "unidades": 2,
+    "por_unidad": 24995,
+    "pasa": false,
+    "margen_medio_pct": 20.8,
+    "gana_medio_clp": 10408,
+    "pesimista_clp": -4105
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": 14.2,
+     "gana_medio_clp": 6406,
+     "pesimista_clp": -8057
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": 20.8,
+     "gana_medio_clp": 10408,
+     "pesimista_clp": -4105
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": 0.8,
+     "gana_medio_clp": 356,
+     "pesimista_clp": -15257
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 8.7,
+     "gana_medio_clp": 4358,
+     "pesimista_clp": -11305
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": 15.2,
+     "gana_medio_clp": 8359,
+     "pesimista_clp": -7354
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": 20.6,
+     "gana_medio_clp": 12361,
+     "pesimista_clp": -3402
+    }
+   ],
+   "motivo": "el mejor pack deja 20.8% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-18",
+   "nombre": "calefactor portatil para auto 2 en",
+   "url_chile": "https://innovartesantiago.com/products/calefactor-portatil-para-auto-2-en-1",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "costo: el más barato en AliExpress (más vendidos) está a $14.800 c/u y el tope del pack x3 es $4.400; además es de invierno",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-18",
+   "nombre": "Chupón Succionador Multiuso",
+   "url_chile": "https://pulperiaurbana.cl/products/chupon-succionador-para-sacar-abolladura",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: saca abolladuras, nadie necesita 2 o 3",
+   "mejor": null
   }
  ]
 }

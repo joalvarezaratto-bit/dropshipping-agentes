@@ -1888,6 +1888,68 @@
     "Soldadora inverter MMA: ~10 tiendas en Perú pero desde el 20-nov (menos de 30 días); en Chile casi solo ferreterías"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas venden lo ya visto (parches prohibidos, kits de herramientas descartados por costo) y el rescate del pulverizador de pintura no pasa ni con precio mayorista (-38%). La señal nueva es la soldadora inverter con máscara en Perú (~10 tiendas desde el 20-nov), que queda en lista de espera hasta el 28-dic."
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "21:30",
+   "fuentes": [
+    "espía: innovartesantiago.com (34 productos, catálogo completo: todo a $17–35 mil; los 14 NUEVO son falsos: la lectura anterior era reducida a 20)",
+    "espía: buenasofertas.shop = Detodo (url encontrada; suplementos y bisutería, más vendidos no ordena)",
+    "espía: saleclick.cl (tienda nueva; ESTABLE estuche maquillaje LED $29.990, cargador reparador, antena: todo bajo $45 mil)",
+    "Pulpería Urbana y Faro Express no se releyeron: ya tenían lectura completa de hoy (06:40) y espia.py guarda una por día",
+    "pista G-038 (accesorios de auto recargables): meta CL 'pulidora auto' (~56; 5 páginas: G & G Co. x15 27 días, Confialia x32 17 días, Trendo $24.990 12 días — pastas y ceras, no pulidoras eléctricas): nada",
+    "banco meta CL: 'cargador reparador de baterías' (1: Saleclick 39 días), 'mini procesador' (9 páginas, casi todo mini PC; cocina solo Urban Sale $21.990), 'máquina de abdominales' (13: gimnasios/apps; Lumen Tienda $27.990 y Tienda Punto con <30 días), 'sierra caladora' (4, 0 con 30+ días: A un Click $25.990, Bauker/Sodimac)",
+    "banco meta ES: 'arrancador batería coche' (~51; 14 páginas: Arnold Clase x11 31 días, Valtor x10 27, Fresh Picks x5 25, Soldius 31, LUXNEXO 24, Orvenisa x9 10, Hiperbelmonte 39,99€ 'pagas al recibirlo') → refuerza E-001 (partidor en CL), y Faro Express agregó ArrancaYa $47.990 el 14-dic; sigue en espera hasta enero",
+    "banco meta ES: 'freidora de aire contra reembolso' (7: mayoría papel/limpiador de freidora), 'bandas elásticas' (29: pilates/gimnasios), 'atornillador eléctrico' (3): sin señal",
+    "precio meta CL '\"54.990\" pagas al recibir' (5: suplementos de Mega Mercado/Detodo/Bien Bueno, prohibidos): nada",
+    "meta CL 'cámara wifi pagas al recibir' (26; 8 páginas: Faro Express VigiDúo $56.990 desde 10-dic, Comercial Andes x11 17-dic, Chusit $68.990, Estelarstore $39.990, Inversiones pym solar doble lente) → lista de espera E-003 (revisar 2027-01-09)",
+    "meta CL 'cortapelos mascotas' (3 páginas, todas de diciembre): sin señal",
+    "fuente B: aliexpress más vendidos 'mascota accesorio' (juguetes, bolsas, cepillos $500–8.400; bebedero ROJECO $13.500 ya parecido a vistos): nada",
+    "Chrome: sin captchas; la extensión corta cada lectura a ~850 caracteres: catálogos leídos en partes con browser_batch; curl desde el Mac recibió 429 de Shopify"
+   ],
+   "paises": [
+    "CL",
+    "ES"
+   ],
+   "leidos": 281,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "innovartesantiago.com",
+    "buenasofertas.shop",
+    "saleclick.cl"
+   ],
+   "senales": {
+    "ESTABLE": 9,
+    "SUBE": 0,
+    "NUEVO": 14,
+    "SACADO": 0
+   },
+   "banco": [
+    "cargador reparador de baterías CL",
+    "mini procesador CL",
+    "máquina de abdominales CL",
+    "sierra caladora CL",
+    "partidor de batería ES",
+    "freidora de aire ES",
+    "bandas elásticas ES",
+    "atornillador eléctrico ES"
+   ],
+   "packs": [
+    "estuche maquillaje espejo luz led (x2/x3 con costo AliExpress $7.200: 20,8% medio, no pasa; modelo sin confirmar)",
+    "calefactor portatil para auto 2 en (descartado: AliExpress más barato $14.800 vs tope $4.400, y de invierno)",
+    "Chupón Succionador Multiuso (pack sin sentido)"
+   ],
+   "espera": [
+    "E-003 agregado (cámara wifi doble lente)",
+    "E-001 reforzado (arrancador: 12 tiendas en ES, Faro Express $47.990 desde 14-dic)"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "cámara wifi doble lente: en rango ($56.990 Faro Express) y 5+ tiendas en CL, pero todas desde diciembre (falta 30 días) → E-003",
+    "partidor/arrancador de batería: 12 tiendas en ES y 9+ en CL, pero en CL todas desde diciembre → E-001",
+    "estuche maquillaje con espejo LED: SaleClick puesto 1 por 100 días, pero suelto $29.990 y el pack no pasa la cuenta (20,8%)"
+   ],
+   "resumen": "Ronda sin candidatos: las tiendas espiadas (Innovarte, Detodo y la nueva SaleClick) venden casi todo bajo $35 mil o cosas prohibidas, y ningún pack pasó. Lo nuevo es la cámara wifi doble lente a $56.990 en Chile (5+ tiendas, todas de diciembre), que queda en lista de espera hasta el 9-ene; el arrancador de batería suma 12 tiendas en España y espera su revisión de enero."
   }
  ],
  "candidatos": [
@@ -4512,10 +4574,10 @@
   },
   {
    "nombre": "Detodo",
-   "url": "detodo.cl (confirmar)",
+   "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
    "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {
    "nombre": "TendFlux",
@@ -4633,8 +4695,8 @@
    "nombre": "Innovarte",
    "url": "https://innovartesantiago.com",
    "desde": "2026-06-09",
-   "revisada": "2026-12-17",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-18",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18 21:40: catálogo completo leído (34 productos); top todo a $17–35 mil, nada en rango"
   },
   {
    "nombre": "Tienda H y T",
@@ -4656,6 +4718,13 @@
    "desde": "2026-02-08",
    "revisada": "2026-12-18",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-18: solo Instagram, fundas de sillas/sofá a medida (taller propio, no dropshipping): no espiable"
+  },
+  {
+   "nombre": "SaleClick",
+   "url": "https://saleclick.cl",
+   "desde": "2026-11-09",
+   "revisada": "2026-12-18",
+   "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
   }
  ]
 }
