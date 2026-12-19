@@ -19,6 +19,25 @@
    ],
    "senales": 5,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-19",
+   "productos": 11,
+   "mas_vendidos": [
+    "fundas-sillas-pack-6-unidades-elasticas",
+    "funda-sillon-tela-gruesa-cuadrille-colores",
+    "polar-sabanas",
+    "sabanas-colores-lisos",
+    "cubre-colchon-impermeable",
+    "cobertor-trenzado",
+    "set-de-fundas-de-asientos-4-6-u-8-unidades",
+    "fundas-impermeables-para-sofa",
+    "funda-sillon-poltrona-tela-cuadrille",
+    "bata-unisex-microfibra",
+    "par-de-cortinas-black-out"
+   ],
+   "senales": 5,
+   "error": ""
   }
  ],
  "productos": {
@@ -27,10 +46,12 @@
    "creado": "2025-11-27",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 32990
+    "2026-12-18": 32990,
+    "2026-12-19": 32990
    },
    "puestos": {
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-19": 8
    },
    "estado": "activo",
    "tachado": 102990
@@ -40,10 +61,12 @@
    "creado": "2026-06-23",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 25990
+    "2026-12-18": 25990,
+    "2026-12-19": 25990
    },
    "puestos": {
-    "2026-12-18": 10
+    "2026-12-18": 10,
+    "2026-12-19": 10
    },
    "estado": "activo",
    "tachado": 27990
@@ -53,10 +76,12 @@
    "creado": "2026-04-23",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 37990
+    "2026-12-18": 37990,
+    "2026-12-19": 37990
    },
    "puestos": {
-    "2026-12-18": 6
+    "2026-12-18": 6,
+    "2026-12-19": 6
    },
    "estado": "activo",
    "tachado": 43000
@@ -66,10 +91,12 @@
    "creado": "2026-04-14",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 25990
+    "2026-12-18": 25990,
+    "2026-12-19": 25990
    },
    "puestos": {
-    "2026-12-18": 3
+    "2026-12-18": 3,
+    "2026-12-19": 3
    },
    "estado": "activo",
    "tachado": 30990
@@ -79,10 +106,12 @@
    "creado": "2026-02-06",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 27990
+    "2026-12-18": 27990,
+    "2026-12-19": 27990
    },
    "puestos": {
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-19": 4
    },
    "estado": "activo",
    "tachado": 31990
@@ -92,10 +121,12 @@
    "creado": "2026-01-31",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 26990
+    "2026-12-18": 26990,
+    "2026-12-19": 26990
    },
    "puestos": {
-    "2026-12-18": 5
+    "2026-12-18": 5,
+    "2026-12-19": 5
    },
    "estado": "activo",
    "tachado": 31990
@@ -105,10 +136,12 @@
    "creado": "2024-05-31",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 29990
+    "2026-12-18": 29990,
+    "2026-12-19": 29990
    },
    "puestos": {
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 2
    },
    "estado": "activo",
    "tachado": 51990
@@ -118,10 +151,12 @@
    "creado": "2025-04-27",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 24990
+    "2026-12-18": 24990,
+    "2026-12-19": 24990
    },
    "puestos": {
-    "2026-12-18": 9
+    "2026-12-18": 9,
+    "2026-12-19": 9
    },
    "estado": "activo",
    "tachado": 25990
@@ -131,10 +166,12 @@
    "creado": "2024-08-12",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 20990
+    "2026-12-18": 20990,
+    "2026-12-19": 20990
    },
    "puestos": {
-    "2026-12-18": 7
+    "2026-12-18": 7,
+    "2026-12-19": 7
    },
    "estado": "activo",
    "tachado": 27990
@@ -144,10 +181,12 @@
    "creado": "2024-07-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 31990
+    "2026-12-18": 31990,
+    "2026-12-19": 31990
    },
    "puestos": {
-    "2026-12-18": 11
+    "2026-12-18": 11,
+    "2026-12-19": 11
    },
    "estado": "activo",
    "tachado": 33990
@@ -157,10 +196,12 @@
    "creado": "2024-05-08",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 23990
+    "2026-12-18": 23990,
+    "2026-12-19": 23990
    },
    "puestos": {
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
    },
    "estado": "activo",
    "tachado": 35000
@@ -173,7 +214,7 @@
    "url": "https://tiendahyt.cl/products/fundas-impermeables-para-sofa",
    "precio": 32990,
    "creado": "2025-11-27",
-   "dias": 386,
+   "dias": 387,
    "puesto": 8,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -184,7 +225,7 @@
    "url": "https://tiendahyt.cl/products/sabanas-colores-lisos",
    "precio": 27990,
    "creado": "2026-02-06",
-   "dias": 315,
+   "dias": 316,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -195,7 +236,7 @@
    "url": "https://tiendahyt.cl/products/cubre-colchon-impermeable",
    "precio": 26990,
    "creado": "2026-01-31",
-   "dias": 321,
+   "dias": 322,
    "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -206,7 +247,7 @@
    "url": "https://tiendahyt.cl/products/funda-sillon-tela-gruesa-cuadrille-colores",
    "precio": 29990,
    "creado": "2024-05-31",
-   "dias": 931,
+   "dias": 932,
    "puesto": 2,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -217,7 +258,7 @@
    "url": "https://tiendahyt.cl/products/set-de-fundas-de-asientos-4-6-u-8-unidades",
    "precio": 20990,
    "creado": "2024-08-12",
-   "dias": 858,
+   "dias": 859,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"

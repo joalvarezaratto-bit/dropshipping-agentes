@@ -54,6 +54,18 @@ def ingerir(snap):
     hist = json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else {"tienda": tienda, "lecturas": [], "productos": {}}
     hist["lecturas"] = [l for l in hist["lecturas"] if l["fecha"] != hoy]  # una lectura por día
     previa = hist["lecturas"][-1]["fecha"] if hist["lecturas"] else None
+    # Arreglo 2026-12-19: lecturas viejas guardaron el handle recortado (34-45 letras).
+    # Si un handle nuevo empieza con una clave vieja recortada, se renombra la clave (no es producto nuevo ni sacado).
+    todos = [p["h"] for p in snap.get("productos", [])] + list(snap.get("en_rango", [])) + list(snap.get("mas_vendidos", []))
+    for h in todos:
+        if h in hist["productos"]:
+            continue
+        viejas = [k for k in hist["productos"] if len(k) >= 20 and len(k) < len(h) and h.startswith(k.rstrip("-"))]
+        if len(viejas) == 1:
+            hist["productos"][h] = hist["productos"].pop(viejas[0])
+            if hist["productos"][h].get("estado") == "sacado":
+                hist["productos"][h]["estado"] = "activo"
+                hist["productos"][h].pop("sacado", None)
     rank = {h: i + 1 for i, h in enumerate(snap.get("mas_vendidos", []))}
     res = snap.get("resenas") or {}
     actuales = set()

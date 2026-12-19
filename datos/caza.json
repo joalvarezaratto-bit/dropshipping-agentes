@@ -1950,6 +1950,59 @@
     "estuche maquillaje con espejo LED: SaleClick puesto 1 por 100 días, pero suelto $29.990 y el pack no pasa la cuenta (20,8%)"
    ],
    "resumen": "Ronda sin candidatos: las tiendas espiadas (Innovarte, Detodo y la nueva SaleClick) venden casi todo bajo $35 mil o cosas prohibidas, y ningún pack pasó. Lo nuevo es la cámara wifi doble lente a $56.990 en Chile (5+ tiendas, todas de diciembre), que queda en lista de espera hasta el 9-ene; el arrancador de batería suma 12 tiendas en España y espera su revisión de enero."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "00:30",
+   "fuentes": [
+    "espía: tendflux.store (74 + 272 nombres; ESTABLE Wonder Core $29.990 415 días, pistola de soldar $29.990 196 días, otoscopio $29.990 75 días; el resto del top es suplementos/EMS/ortopédico, prohibidos), yoloquiero.cl (117; ESTABLE mini cámara espía WiFi $27.990 y máscaras de pestañas: todo bajo $45 mil o cosmética), tiendahyt.cl (11; fundas y ropa de cama $21–38 mil, igual que siempre)",
+    "espía: arreglado espia.py — las lecturas viejas guardaban el handle recortado y la lectura completa daba SACADO falsos (23 en Yoloquiero); ahora renombra la clave vieja si el handle nuevo empieza con ella; los historiales de hoy se repararon a mano (0 sacados reales)",
+    "lectura completa: get_page_text sobre una página con el JSON (window._espia escrito en el documento) lee 25 mil caracteres de una vez; javascript_tool sigue cortando en ~900",
+    "banco meta MX: 'taladro inalámbrico' + contra entrega (~15; 13 tiendas, 2 con 30+ días: Comercial Mayorista Vari INGCO 24-oct, Lujo Mexicano 10-oct; ya descartado por costo), 'partidor/arrancador de batería' (4: Ofertas y Productos a tu Casa, Herramientas Mérida, todo diciembre), 'olla acero inoxidable' (~16: AURA HOME batería de cocina 28-oct, Expo-Outlet 1-dic, Ofertas Imperdibles), 'bandas elásticas' (1, otro producto)",
+    "banco meta CO: 'arrancador de batería' + contra entrega (~40; 6 tiendas: Garpelli 10-nov, Mariana Rodrigues 19-nov, Comercol x22 3-dic, Importaciones LS, Regalos a tu casa, ShopOn) → refuerza E-001, pero AliExpress más barato $31.000 (genérico 2000A/600A, 4,7) da -6% a $46.990 y mayorista Made-in-China US$22,50 + aéreo estimado da -18%: no pasa ni con mayorista; 'bandas elásticas' (~57; 11 páginas, ~5 con 30+ días: Comprandoya 2-ago, Clicompras 13-oct, PS Compra 28-oct, Anturio x29 13-nov: kits de gimnasio en casa, parecidos a lo ya descartado por peso), 'máscara de soldar automática' (0 resultados); 'set de cuchillos' no se buscó (cuchillos fuera por regla)",
+    "precio meta CO '\"199.900\" pago contra entrega' (~72: jeans, calzado, joyas): nada; MX '\"$999\" pago contra entrega' (~96: organizador sobre inodoro Mexora 19-may ya visto/voluminoso, desodorante, cojín Clicko visto): nada; CL '\"59.990\" pagas al recibir' (~17: regalos KairosChile, várices Tientanova, Dra Fernanda, cámara Estelarstore 18-dic): nada",
+    "packs: mini cámara espía WiFi Yoloquiero (ya la venden 2x1 a $27.990; A9 en AliExpress $5.500 con -50%, 2.000+ vendidos, 4,9 → un pack a $49.990 queda caro), pistola de soldar TendFlux (nadie compra 2), cubre colchón H y T (tiene tallas): los 3 descartados",
+    "fuente B: Amazon Movers & Shakers bloqueado para la extensión; AliExpress más vendidos 'celular accesorio' (soportes y cables de $800–1.100): nada",
+    "pistas: ninguna pendiente; espera: 0 vencidos; Dropdata: no toca (antes de las 9:00); sin captchas"
+   ],
+   "paises": [
+    "MX",
+    "CO",
+    "CL"
+   ],
+   "leidos": 420,
+   "fuera_por_precio": 6,
+   "tiendas_espiadas": [
+    "tendflux.store",
+    "yoloquiero.cl",
+    "tiendahyt.cl"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "taladro inalámbrico MX",
+    "partidor de batería MX",
+    "olla acero inoxidable MX",
+    "bandas elásticas MX",
+    "partidor de batería CO",
+    "bandas elásticas CO",
+    "máscara de soldar automática CO"
+   ],
+   "packs": [
+    "Mini Cámara Espía WiFi",
+    "PISTOLA DE SOLDAR CON CAJA",
+    "Cubre Colchón Impermeable"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "arrancador de batería: 12 tiendas ES + 6 CO + 2 MX (5 con 30+ días) y $46.990–47.990 en Chile, pero el costo no da: -6% con AliExpress ($31.000) y -18% con mayorista (US$22,50); E-001 sigue en espera, aunque el costo no va a cambiar con el tiempo"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas venden lo de siempre bajo $45 mil (o suplementos), y el arrancador de batería, con la mejor prueba de venta (18+ tiendas en 3 países), no da la cuenta ni con precio mayorista. Se arregló el espía: las lecturas completas ya no marcan SACADO falsos, y get_page_text lee el catálogo entero de una vez."
   }
  ],
  "candidatos": [
@@ -4583,8 +4636,8 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
+   "revisada": "2026-12-19",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil"
   },
   {
    "nombre": "Goldenfy",
@@ -4667,8 +4720,8 @@
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000)"
+   "revisada": "2026-12-19",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000) · 2026-12-19 00:45: 117 productos, todo $23–43 mil; prueba ~10 productos nuevos por semana; mini cámara espía ya en 2x1 a $27.990; historial reparado (claves recortadas → completas)"
   },
   {
    "nombre": "Paga en tu casa Chile",
@@ -4702,8 +4755,8 @@
    "nombre": "Tienda H y T",
    "url": "https://tiendahyt.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-18",
-   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
+   "revisada": "2026-12-19",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-19 00:50: 11 productos (fundas, sábanas, cubre colchón $21–38 mil), sin cambios"
   },
   {
    "nombre": "Tienda Balki",
