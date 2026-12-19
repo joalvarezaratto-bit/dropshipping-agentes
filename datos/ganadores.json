@@ -2520,6 +2520,89 @@
      "nota": "Ficha DESCARTAR (Juez + Abogado). Tarea Cazador: antes de pasar un producto de >$25.000, revisar MercadoLibre Chile; si está a menos de la mitad de nuestro precio, no pasarlo."
     }
    ]
+  },
+  {
+   "id": "G-039",
+   "caza_id": "C-038",
+   "nombre": "Cinta selladora impermeable antimoho para baño y cocina (pack x3 rollos)",
+   "que_es": "Cinta de PVC autoadhesiva que tapa la junta entre lavaplatos/tina/ducha y la pared: sella filtraciones y evita el moho sin herramientas ni silicona.",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "coloresshop.com (Shopify .json, espía)",
+     "url": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+     "desde": "2023-12-03 (creado)",
+     "anuncios": null,
+     "precio_local": "$20.990 (tachado $50.990), puesto 3 en más vendidos"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cinta%20selladora%20ba%C3%B1o&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-15",
+     "anuncios": 10,
+     "precio_local": "$20.990 (tienda)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/cinta-selladora-para-bano-y-cocina-autoadhesiva",
+     "desde": "2026-12-06 (anuncios; en tienda desde 2026-11-15)",
+     "anuncios": 4,
+     "precio_local": "$22.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "ClickBam",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cinta%20selladora%20ba%C3%B1o&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-11",
+     "anuncios": 1,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006864838218.html",
+    "precio_usd": 3.36,
+    "vendidos": "1.000+",
+    "nota": "4,5 (242). Precio normal 2,2 cm × 3,2 m $3.126 CLP ($2.082 es solo Nuevo comprador); 3,8 cm × 3,2 m $3.819 → pack x3 baja a 21,8% (no pasa)"
+   },
+   "multiplo": 0,
+   "puntaje": 76,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "riesgos": [
+     "'antimoho' puede leerse como biocida: pedir ficha técnica sin fungicida",
+     "No prometer 'elimina el moho'",
+     "Sin marcas ajenas",
+     "Rotulado en español, garantía 6 meses, retracto 10 días"
+    ]
+   },
+   "cuenta_rapida": {
+    "pack": "x3 a $54.990",
+    "costo_estimado_clp": 12400,
+    "pasa": true,
+    "ganancia_medio_clp": 19140,
+    "margen_pct": 34.8,
+    "nota": "costo = 3 rollos AliExpress a ~$4.100 puesto (estimado)"
+   },
+   "riesgos": [
+    "Sodimac vendía la cinta suelta a $12.990 (dato del 2026-12-11, G-006): x3 = $38.970 < pack $54.990. Verificar que sea el mismo modelo",
+    "Pasa solo con rollo angosto 2,2 cm"
+   ],
+   "estado": "busca_proveedor",
+   "motivo": "Cuenta del pack pasa; falta verificar Sodimac y proveedor (tarea del Mac).",
+   "creado": "2026-12-19",
+   "historial": [
+    {
+     "fecha": "2026-12-19",
+     "nota": "Turno: pack x3 pasa la cuenta (34,8% medio). Tarea Buscador: confirmar precio/modelo Sodimac y proveedor con contacto."
+    }
+   ]
   }
  ]
 }
