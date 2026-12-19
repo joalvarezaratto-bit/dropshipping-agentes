@@ -2276,6 +2276,60 @@
     "pistola de silicona eléctrica: 3 tiendas CL pero a $22.990 y un pack no tiene sentido"
    ],
    "resumen": "Un candidato de pack: la cinta selladora antimoho que Colores Shop vende hace 3 años (3º más vendido, anuncios desde el 15-sept) y que ya copiaron Trendo y ClickBam; en pack x3 a $54.990 pasa justo (25,6%) con el rollo angosto. Las 3 tiendas espiadas y el banco de Ecuador y Chile no trajeron nada más en rango."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "18:30",
+   "fuentes": [
+    "espia: innovartesantiago.com (34 productos, 6 ESTABLE todas a $17–33 mil), saleclick.cl (30, casi todo cosmética/suplementos; ESTABLE estuche LED, cargador reparador, antena: ya probados en pack), pulperiaurbana.cl (98, top sin cambios)",
+    "banco meta CO: 'pulidora para auto' (~15; 5 tiendas, 3 con 30+ días: talleres y una llave de impacto $285.000), 'picadora eléctrica' (~32; 11 tiendas, 2 con 30+ días: Paga al recibir 24-sept y E market colombia 28-sept; en Chile la venden Pulpería $29.990 e Innovarte $22.990: bajo el rango), 'banco de pesas plegable' (0), 'esmeril angular inalámbrico' (0)",
+    "banco meta ES: 'pulidora para coche' (~46; 13 tiendas, 7 con 30+ días: kits y sprays de detailing, DallasSunny Shop x17 desde 1-oct), 'set de cuchillos' (~21; cuchillos fuera por regla), 'pistola de calor' (~140; 40 anunciantes pero casi todo ruido: velas, masajeadores, termorretráctiles)",
+    "banco meta CL: 'organizador de maletero' (~2: Pichintun 5-nov, accesorios de bebé), 'medidor láser' (~5: Be Amazing People 5-oct, una sola tienda)",
+    "precio meta CL: '49.990 pagas al recibir' (~14: zapatillas con talla, relojes), '59.990 pagas al recibir' (~11: nada con 30 días), '49.990 envío gratis' (~62; 7 con 30+ días: comida de mascotas, mochila, cortacésped $496.990, pulseras, miel: nada)",
+    "packs: perchero móvil Trendo (ya es 2x1), sábanas H y T (tallas), corrector de postura Innovarte (uno por persona, talla): descartados",
+    "fuente B: aliexpress más vendidos 'organizador hogar' (ganchos magnéticos y cestas de $2–4 mil, 20K–40K vendidos): nada en rango"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL"
+   ],
+   "leidos": 250,
+   "fuera_por_precio": 10,
+   "tiendas_espiadas": [
+    "innovartesantiago.com",
+    "saleclick.cl",
+    "pulperiaurbana.cl"
+   ],
+   "senales": {
+    "ESTABLE": 9,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "pulidora para auto CO",
+    "picadora eléctrica CO",
+    "banco de pesas plegable CO",
+    "esmeril angular inalámbrico CO",
+    "pulidora para auto ES",
+    "set de cuchillos ES",
+    "pistola de calor ES",
+    "organizador de maletero CL",
+    "medidor láser CL"
+   ],
+   "packs": [
+    "Pack 2x1 Perchero Móvil",
+    "Par de Sábanas 200 Hilos",
+    "Corrector de Postura Posturex"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "detector/medidor láser de pared (Be Amazing People CL): 1 sola tienda, 76 días, sin precio",
+    "picadora eléctrica 2–3 L: 2 tiendas CO con 80+ días, pero en Chile se vende a $22–30 mil y un pack no tiene sentido"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas siguen vendiendo todo a $17–35 mil (o cosmética/suplementos) y los 3 packs pendientes no tienen sentido. El banco en Colombia, España y Chile y las búsquedas por precio solo trajeron ruido o productos bajo el rango; Lista de espera y pistas sin pendientes."
   }
  ],
  "candidatos": [
@@ -4982,7 +5036,7 @@
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
    "revisada": "2026-12-19",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy)"
   },
   {
    "nombre": "Faro Express",
@@ -5114,7 +5168,7 @@
    "nombre": "Innovarte",
    "url": "https://innovartesantiago.com",
    "desde": "2026-06-09",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18 21:40: catálogo completo leído (34 productos); top todo a $17–35 mil, nada en rango"
   },
   {
@@ -5142,7 +5196,7 @@
    "nombre": "SaleClick",
    "url": "https://saleclick.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
   },
   {
