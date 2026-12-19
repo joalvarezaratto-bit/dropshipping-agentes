@@ -2507,13 +2507,17 @@
     "con_oferta_llevas_2": "pasa (pedido promedio $14.129)",
     "nota": "cerca: pierde $3.905 en pesimista vs tope $3.000; un proveedor mejor lo cierra"
    },
-   "estado": "busca_proveedor",
-   "motivo": "Cuenta cerca de pasar; falta proveedor con SEC, precio estable y confirmar si rivales ($40.990 / $46.990) venden el mismo modelo.",
+   "estado": "descartado",
+   "motivo": "Juez y Abogado: mismo modelo en MercadoLibre $14.990 y mayoristas $9.500–9.990 vs nuestro $49.990; sin SEC.",
    "creado": "2026-12-18",
    "historial": [
     {
      "fecha": "2026-12-18",
      "nota": "Creado desde C-037. Filtro legal en_riesgo (SEC). Tarea para el Buscador (Mac): proveedor con certificado SEC, precio AliExpress sin cupón estable, y revisar si yoloquiero.cl/Vicalestore venden el mismo modelo."
+    },
+    {
+     "fecha": "2026-12-18",
+     "nota": "Ficha DESCARTAR (Juez + Abogado). Tarea Cazador: antes de pasar un producto de >$25.000, revisar MercadoLibre Chile; si está a menos de la mitad de nuestro precio, no pasarlo."
     }
    ]
   }

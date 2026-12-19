@@ -863,6 +863,59 @@
    ],
    "abogado": "No sobrevive: producto genérico donde gana el más barato.",
    "pasos_dueno": []
+  },
+  {
+   "id": "G-038",
+   "nombre": "Inflador de neumáticos portátil inalámbrico con pantalla digital (150 PSI, corte automático, linterna LED)",
+   "fecha": "2026-12-18",
+   "veredicto": "DESCARTAR",
+   "por_que": "El mismo modelo está en MercadoLibre a $14.990 (Bienok $14.922, +1.000 vendidos) y en importadoras chilenas a $9.500–9.990; nosotros pediríamos $49.990, más del triple, y el cliente lo rechazaría al ver el precio. Además ningún proveedor muestra sello SEC (batería de litio).",
+   "puntaje": 2,
+   "precio_venta_clp": 49990,
+   "ganador": "AliExpress 10.000+ vendidos, nota 4,9 (https://es.aliexpress.com/item/1005010089129589.html); anuncios Meta en Chile desde 2026-03-18 (Importadora JAK) y rivales autopanel.cl $49.990 / yoloquiero $40.990.",
+   "opcion_recomendada": "ninguna",
+   "opciones": {
+    "chile": {
+     "proveedor": "Espacio Importaciones",
+     "url": "https://www.espacioimportaciones.cl/compresor-inflador-de-aire-neumaticos-portatil-recargable-auto-bicicleta-pelotas",
+     "costo_unitario": 9990,
+     "ganancia_por_venta": 15519,
+     "margen_pct": 31.0,
+     "plata_total": 74990,
+     "perdida_maxima": 74990,
+     "contacto": "WhatsApp +56947331472"
+    },
+    "importar": {
+     "proveedor": "Shenzhen Hengyejia (Alibaba)",
+     "url": "https://www.alibaba.com/product-detail/Mini-Portable-Wireless-Electric-ABS-Car_1601890126911.html",
+     "costo_unitario": 9858,
+     "ganancia_por_venta": 17225,
+     "margen_pct": 34.5,
+     "plata_total": 365597,
+     "perdida_maxima": 365597,
+     "contacto": "Chat de Alibaba",
+     "unidades": 30,
+     "dias": "no publicado"
+    }
+   },
+   "respaldo": {
+    "proveedor": "Sumex Importadora",
+    "url": "https://sumeximportadora.cl/producto/inflador-portable/",
+    "contacto": "WhatsApp +56959431799"
+   },
+   "contactos": [],
+   "mensajes": [],
+   "falta": [],
+   "riesgos": [
+    "Mismo modelo en MercadoLibre a $14.990 (2026-12-18): rechazo en la puerta",
+    "Batería de litio sin sello SEC",
+    "Costo de $9.990 es precio de tienda mayorista, no confirmado",
+    "Importar exige $365.597 (sobre el tope)"
+   ],
+   "abogado": "Lo maté con el mismo producto: está en MercadoLibre a $14.990 con envío al día siguiente, pedir $49.990 es invitar al rechazo.",
+   "pasos_dueno": [
+    "(Para después de las bases) Ninguno: no hay que pedir muestra, escribir a proveedores ni poner plata en este producto."
+   ]
   }
  ]
 }

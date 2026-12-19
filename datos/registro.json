@@ -5885,6 +5885,21 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya hecha hoy. Sin candidatos nuevos; G-038 sigue esperando lectura de proveedores del Mac. Sin fichas FALTA para cerrar."
+  },
+  {
+   "inicio": "2026-12-19T00:28:49Z",
+   "fin": "2026-12-19T00:40:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-038",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [],
+   "resumen": "G-038 (inflador) cerrado como DESCARTAR: mismo modelo a $14.990 en MercadoLibre vs $49.990 nuestro y sin SEC. Sin candidatos nuevos; todos los ganadores quedan descartados."
   }
  ]
 }
