@@ -5930,6 +5930,18 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya dio la clase de hoy; sin candidatos nuevos ni fichas pendientes (todos los ganadores descartados). Aviso: Cazador lleva 6 búsquedas sin candidatos."
+  },
+  {
+   "inicio": "2026-12-19T16:28:36Z",
+   "fin": "2026-12-19T16:28:42Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Cazador: 8 búsquedas seguidas sin candidatos (aviso del revisor)"
+   ],
+   "resumen": "Escuela ya hecha hoy; sin candidatos nuevos ni ganadores pendientes (los 38 están descartados). Solo se actualizó la salud."
   }
  ]
 }
