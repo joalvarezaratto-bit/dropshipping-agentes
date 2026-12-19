@@ -2058,6 +2058,59 @@
     "máscara de soldar automática: 6 tiendas en EC (1 con 30+ días) + Pulpería Urbana en Chile 172 días, pero se vende a $31.990 (bajo $45.000) y nadie compra 2"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Alternativas Tools, Balki, Pulpería Urbana) venden sus éxitos a $18–35 mil y los packs de mosquitero y luz solar no pasan porque AliExpress cobra más de lo que permite el pack. La llave de impacto de $49.990 (puesto 1 de Alternativas Tools, 623 días) tampoco pasa con precio mayorista de Alibaba por el peso (3,2 kg)."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "06:30",
+   "fuentes": [
+    "espía: tiendafaroexpress.com (99 productos + 137 nombres; 3 NUEVO: tabla de picar acero $29.990, sombrero con ventiladores solares $31.990, encendedor recargable $27.990; en $45–60 mil solo VigiDúo $56.990 (= E-003, en espera), ArrancaYa $47.990 (= E-001) y llave de impacto TuercaFácil $54.990 (ya descartada por peso))",
+    "espía: buenacompraonline.com = Compra Ideal (50 + 270 nombres; 0 señales nuevas; top en rango: podadora PowerBlade $54.990 y escurridor 2 niveles MasterRack $49.990, ambos ya descartados por costo; nuevo compresor+partidor+power bank AllBatery $59.990 desde 26-oct fuera del top)",
+    "espía: eldecoro.com (61 + 280 nombres; 6 ESTABLE todos a $19.990: alfombras cocina 2x1, rack microondas, 24 ganchos adhesivos, panty, bolsa lavar zapatos, cinta butilo 3x1, tabla de ejercicios; 2 cuchillos fuera por regla; 4 NUEVO juguetes de Navidad)",
+    "packs: 24 ganchos adhesivos El Decoro (AliExpress 1005008750806148 mini ganchos transparentes, normal $2.426 x10 / ~$4.778 x30, 4.000+ vendidos, 4,7) → x3 a $49.990 deja 16,5% medio: no pasa; alfombras absorbentes 2x1 (AliExpress alfombra suelta $5.200–8.300, tope $4.400 por unidad de 2): descartado por costo; rack microondas: pack sin sentido",
+    "banco meta CL: 'pulidora para auto' (~60; 4 tiendas de pastas/ceras: Trendo $24.990, Confialia, Primatez, G & G Co. 21-nov: 0 con 30+ días), 'sartén antiadherente' (~120; ~11 tiendas, 3 con 30+ días: Haussen batería 22-abr, Camila Tips 1-jun, BuyPepo sartén doble CampChef x17 desde 29-sept a $29.990 (https://buypepo.com/products/sarten-doble-antiadherente-para-tortilla, creado 2026-09-28)), 'banco de pesas' (~21: Speediance (marca), nada), 'kit de herramientas' (~700: ruido; ferreterías y marcas)",
+    "banco meta MX: 'atornillador eléctrico pago contra entrega' (3: Tienda Havan taladro 27-sept), 'máquina de abdominales' (~24: Gymtone 26-oct, Twist & Shape MX$850 de dic; resto gimnasios/clínicas), 'cargador reparador de baterías' (0 resultados); 'set de cuchillos' no se buscó (cuchillos fuera por regla)",
+    "precio meta CL '\"44.990\" pagas al recibir' (~5: zapatillas réplica y ropa): nada; MX '\"$899\" pago contra entrega' (~51; 23 páginas: suplementos, cosmética, filtro de ducha Numa x6 desde 8-dic (ya visto), lentes bifocales): nada",
+    "fuente B: aliexpress más vendidos 'limpieza hogar' (cepillos, pastillas de inodoro, paños $800–4.600): nada",
+    "pistas: ninguna pendiente; espera: 0 vencidos; dropdata: no (antes de las 9:00); Chrome: sin captchas"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 240,
+   "fuera_por_precio": 7,
+   "tiendas_espiadas": [
+    "tiendafaroexpress.com",
+    "buenacompraonline.com",
+    "eldecoro.com"
+   ],
+   "senales": {
+    "ESTABLE": 6,
+    "SUBE": 0,
+    "NUEVO": 7,
+    "SACADO": 0
+   },
+   "banco": [
+    "pulidora para auto CL",
+    "sartén antiadherente CL",
+    "banco de pesas plegable CL",
+    "kit de herramientas CL",
+    "atornillador eléctrico MX",
+    "máquina de abdominales MX",
+    "cargador reparador de baterías MX"
+   ],
+   "packs": [
+    "PACK 24 GANCHOS SÚPER ADHERENTES | ADHIX™",
+    "2x1 ALFOMBRAS ULTRAS ABSORBENTES ANTIDESLIZANTES PARA COCINA | DRYMAT™",
+    "RACK ORGANIZADOR DE MICROONDAS Y COCINA | NIVELA™"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "sartén doble CampChef (BuyPepo): 1 sola tienda con 30+ días (81 días, 17 anuncios) y $29.990 suelto; pack sin mucho sentido",
+    "24 ganchos adhesivos (El Decoro, 96 días, puesto 4): pack x3 deja 16,5% (le falta un proveedor ~10% más barato)"
+   ],
+   "resumen": "Ronda sin candidatos: Faro Express, Compra Ideal y El Decoro venden sus éxitos a $20–35 mil o ya están vistos, y el mejor pack (24 ganchos adhesivos x3 a $49.990) queda en 16,5%, bajo la regla. Lo nuevo es BuyPepo, tienda chilena con la sartén doble anunciada hace 81 días, que se suma a las tiendas seguidas."
   }
  ],
  "candidatos": [
@@ -4677,7 +4730,7 @@
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
   },
   {
@@ -4712,14 +4765,14 @@
    "nombre": "Compra Ideal",
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic)"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX)"
   },
   {
@@ -4833,6 +4886,13 @@
    "desde": "2026-11-09",
    "revisada": "2026-12-18",
    "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
+  },
+  {
+   "nombre": "BuyPepo",
+   "url": "https://buypepo.com",
+   "desde": "2026-09-29",
+   "revisada": "",
+   "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol"
   }
  ]
 }

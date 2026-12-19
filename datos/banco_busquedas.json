@@ -148,13 +148,24 @@
      "fecha": "2026-12-18",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
   {
    "t": "pulidora para auto",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 4,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "removedor de rayones",
@@ -250,6 +261,11 @@
      "fecha": "2026-12-18",
      "tiendas": 3,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
@@ -320,7 +336,13 @@
   {
    "t": "kit de herramientas",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "pistola de silicona eléctrica",
@@ -541,7 +563,13 @@
   {
    "t": "sartén antiadherente",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 11,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "organizador de especias",
@@ -768,13 +796,24 @@
      "fecha": "2026-12-19",
      "tiendas": 4,
      "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
   {
    "t": "banco de pesas plegable",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "bicicleta estática plegable",
@@ -824,6 +863,11 @@
   {
    "t": "combo tabla push up + rueda abdominal",
    "cat": "deporte",
+   "paises": {}
+  },
+  {
+   "t": "sartén doble para tortillas",
+   "cat": "cocina",
    "paises": {}
   }
  ],

@@ -624,6 +624,69 @@
     }
    ],
    "motivo": "el mejor pack deja -32.2% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "PACK 24 GANCHOS SÚPER ADHERENTES | ADHIX™",
+   "precio_chile_suelto": 19990.0,
+   "url_chile": "https://eldecoro.com/products/pack-24-ganchos-en-forma-de-manzanitas-adhix™",
+   "costo_unidad": {
+    "usd": 5.0,
+    "envio_usd": 0.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005008750806148.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 49990,
+    "unidades": 3,
+    "por_unidad": 16663,
+    "pasa": false,
+    "margen_medio_pct": 16.5,
+    "gana_medio_clp": 8259,
+    "pesimista_clp": -6663
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": 9.5,
+     "gana_medio_clp": 4257,
+     "pesimista_clp": -10615
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 16.5,
+     "gana_medio_clp": 8259,
+     "pesimista_clp": -6663
+    }
+   ],
+   "motivo": "el mejor pack deja 16.5% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "2x1 ALFOMBRAS ULTRAS ABSORBENTES ANTIDESLIZANTES PARA COCINA | DRYMAT™",
+   "url_chile": "https://eldecoro.com/products/alfombras-ultras-absorbentes-antideslizantes-para-cocina-drymat",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "costo: en AliExpress (más vendidos 'alfombra absorbente cocina') la alfombra suelta parte en $5.200–8.300 (diatomita 1005007805737304 $7.600, 784 vendidos, 4,9); cada unidad del 2x1 son 2 alfombras (≥ $10.400) y el tope del pack x3 es $4.400",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "RACK ORGANIZADOR DE MICROONDAS Y COCINA | NIVELA™",
+   "url_chile": "https://eldecoro.com/products/rack-organizador-de-microondas",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: un rack por microondas, nadie compra 2 o 3",
+   "mejor": null
   }
  ]
 }
