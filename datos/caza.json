@@ -2003,6 +2003,61 @@
     "arrancador de batería: 12 tiendas ES + 6 CO + 2 MX (5 con 30+ días) y $46.990–47.990 en Chile, pero el costo no da: -6% con AliExpress ($31.000) y -18% con mayorista (US$22,50); E-001 sigue en espera, aunque el costo no va a cambiar con el tiempo"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas venden lo de siempre bajo $45 mil (o suplementos), y el arrancador de batería, con la mejor prueba de venta (18+ tiendas en 3 países), no da la cuenta ni con precio mayorista. Se arregló el espía: las lecturas completas ya no marcan SACADO falsos, y get_page_text lee el catálogo entero de una vez."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "03:30",
+   "fuentes": [
+    "espía: alternativastools.cl (4 ESTABLE: llave de impacto 350 Nm $49.990 puesto 1, 623 días; hidrolavadora, taladro y mini motosierra 2 baterías $34.990 (vistos); 16 NUEVO falsos por primera lectura completa de productos viejos)",
+    "espía: balkichile.com (6 ESTABLE, todo $18–33 mil o cosmética: hidrolavadora+aspiradora, polvo de desagües, shampoo anticaída, cepillo eléctrico, pizarra LED, batería 48V; SACADO cuadernos Montessori)",
+    "espía: pulperiaurbana.cl (8 ESTABLE a $28–35 mil: cargador reparador de baterías, ClosetPro, chupón, olla para freír, cortina y malla mosquitera, máscara de soldar automática $31.990 (172 días), luz solar con sensor; SUBE cuchillo carnicero 2x1 (fuera por regla: cuchillos))",
+    "segunda mirada de costo (5c): llave de impacto brushless 350 Nm 2 baterías → Alibaba https://www.alibaba.com/product-detail/High-Torque-Brushless-Cordless-Impact-350nm_1601879597239.html CLP 21.390 (2–299 u), 3,2 kg → ficha_decision --precio 49990 --usd 22.5 --envio_usd 768 --unidades 30: costo puesto $61.640, -53,9%: descartada",
+    "packs: malla mosquitera magnética 2x1 Pulpería ($31.990; AliExpress 1005007707879378 normal $17.491 c/u, 1.000+ vendidos 4,7) -96%; luz solar con sensor 2 focos ($27.990; AliExpress 1005009771131088 normal $11.484 c/u, 6K+ 4,6) -32%: no pasan",
+    "banco meta EC: 'cámara de retroceso' (~53, todo autos: 0), 'máscara de soldar automática' (~15; 6 tiendas, 1 con 30+ días: Ofertecno 18-sept, Andrevi 10-dic, Capitan Store, Ecuquick US$24,99, NanoMarket US$34,99, Total Market US$25,99), 'bandas elásticas' (~31; 3 tiendas: Compraecuador 26-oct, Casa Serena 21-nov, Dropify), 'olla acero inoxidable' (~39; ~10 tiendas, 5 con 30+ días: ollas para freír La Cotidiana 26-sept/Nova 18-oct/GlobalBuy US$19,99 (= olla Pulpería vista), juegos de ollas)",
+    "banco meta PE: 'partidor de batería' (1: Implementos Perú S/699), 'máquina de abdominales' (~35; gimnasios y máquinas grandes; Gymtone 26-oct, Activelife 4-nov), 'pistola de calor' (~99; ferreterías Rankor/TTSC, resto ruido)",
+    "meta EC '\"49,99\" \"pago contra entrega\"' (~14: perfumes, crema, omega 3, saco de boxeo KZM 6-ago): nada",
+    "meta PE '\"199.90\" \"pago contra entrega\"' (~16: combo parlante 'Charge 6' (réplica JBL, prohibido), sillas, muebles): nada",
+    "fuente B: MercadoLibre Chile más vendidos (escuela): marcas (Xiaomi, JBL, Oster, Ursus) y pesados; en $38–65 mil solo freidoras de marca, horno, máquina de coser portátil $41.980: nada",
+    "dropdata: no (antes de las 9:00)",
+    "espera: 0 vencidos; pistas: 0 pendientes"
+   ],
+   "paises": [
+    "EC",
+    "PE",
+    "CL"
+   ],
+   "leidos": 260,
+   "fuera_por_precio": 9,
+   "tiendas_espiadas": [
+    "alternativastools.cl",
+    "balkichile.com",
+    "pulperiaurbana.cl"
+   ],
+   "senales": {
+    "ESTABLE": 18,
+    "SUBE": 1,
+    "NUEVO": 17,
+    "SACADO": 1
+   },
+   "banco": [
+    "EC cámara de retroceso",
+    "EC máscara de soldar automática",
+    "EC bandas elásticas",
+    "EC olla acero inoxidable",
+    "PE partidor de batería",
+    "PE máquina de abdominales",
+    "PE pistola de calor"
+   ],
+   "packs": [
+    "Mallix 2x1 - Malla Mosquitera Magnetica Ventana 150x180",
+    "LuzMax — Luz Solar con Sensor (2 focos)"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "máscara de soldar automática: 6 tiendas en EC (1 con 30+ días) + Pulpería Urbana en Chile 172 días, pero se vende a $31.990 (bajo $45.000) y nadie compra 2"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (Alternativas Tools, Balki, Pulpería Urbana) venden sus éxitos a $18–35 mil y los packs de mosquitero y luz solar no pasan porque AliExpress cobra más de lo que permite el pack. La llave de impacto de $49.990 (puesto 1 de Alternativas Tools, 623 días) tampoco pasa con precio mayorista de Alibaba por el peso (3,2 kg)."
   }
  ],
  "candidatos": [
@@ -4615,7 +4670,7 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {
@@ -4741,7 +4796,7 @@
    "nombre": "Alternativas Tools",
    "url": "https://alternativastools.cl",
    "desde": "",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
@@ -4762,7 +4817,7 @@
    "nombre": "Tienda Balki",
    "url": "https://balkichile.com",
    "desde": "2026-10-04",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
   },
   {

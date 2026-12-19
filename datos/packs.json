@@ -459,6 +459,171 @@
    "pasa": false,
    "motivo": "pack sin sentido: tiene tallas (1, 1,5 y 2 plazas), regla sin tallas",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "Mallix 2x1 - Malla Mosquitera Magnetica Ventana 150x180",
+   "precio_chile_suelto": 31990.0,
+   "url_chile": "https://pulperiaurbana.cl/products/malla-mosquitera-magnetica-ventana",
+   "costo_unidad": {
+    "clp": 34982.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005007707879378.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 2,
+    "por_unidad": 27495,
+    "pasa": false,
+    "margen_medio_pct": -58.7,
+    "gana_medio_clp": -32283,
+    "pesimista_clp": -55718
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -89.5,
+     "gana_medio_clp": -40286,
+     "pesimista_clp": -63621
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": -72.6,
+     "gana_medio_clp": -36284,
+     "pesimista_clp": -59669
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 2,
+     "por_unidad": 27495,
+     "pasa": false,
+     "margen_medio_pct": -58.7,
+     "gana_medio_clp": -32283,
+     "pesimista_clp": -55718
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -154.9,
+     "gana_medio_clp": -69683,
+     "pesimista_clp": -98603
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -131.4,
+     "gana_medio_clp": -65681,
+     "pesimista_clp": -94651
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -112.2,
+     "gana_medio_clp": -61679,
+     "pesimista_clp": -90700
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -96.1,
+     "gana_medio_clp": -57678,
+     "pesimista_clp": -86748
+    }
+   ],
+   "motivo": "el mejor pack deja -58.7% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "LuzMax — Luz Solar con Sensor (2 focos)",
+   "precio_chile_suelto": 27990.0,
+   "url_chile": "https://pulperiaurbana.cl/products/lumiduo-luz-solar-con-efecto-dual",
+   "costo_unidad": {
+    "clp": 22968.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005009771131088.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 49990,
+    "unidades": 2,
+    "por_unidad": 24995,
+    "pasa": false,
+    "margen_medio_pct": -32.2,
+    "gana_medio_clp": -16093,
+    "pesimista_clp": -35641
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -44.7,
+     "gana_medio_clp": -20095,
+     "pesimista_clp": -39593
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": -32.2,
+     "gana_medio_clp": -16093,
+     "pesimista_clp": -35641
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -87.6,
+     "gana_medio_clp": -39395,
+     "pesimista_clp": -62561
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -70.8,
+     "gana_medio_clp": -35394,
+     "pesimista_clp": -58609
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -57.1,
+     "gana_medio_clp": -31392,
+     "pesimista_clp": -54658
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -45.7,
+     "gana_medio_clp": -27390,
+     "pesimista_clp": -50706
+    }
+   ],
+   "motivo": "el mejor pack deja -32.2% en el escenario medio: no pasa la regla"
   }
  ]
 }

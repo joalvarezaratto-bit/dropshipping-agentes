@@ -28,57 +28,93 @@
    ],
    "senales": 4,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-19",
+   "productos": 42,
+   "mas_vendidos": [
+    "llave-de-impacto-dos-baterias-con-maleta-accesorios",
+    "hidrolavadora-portatil-con-2-baterias-y-maleta",
+    "taladro-inalambrico-2-baterias",
+    "mini-motosierra-6-inalambrica-2-baterias",
+    "cortadora-de-pasto-y-orilladora-inalambrica-1",
+    "cortadora-de-pasto-y-orilladora-inalambrica",
+    "motosierra-inalambrica-16-pulgadas-2-baterias-mcasa",
+    "soldadora",
+    "nivel-laser-16-lineas-2-baterias-tasbel",
+    "cadena-de-sierra-de-6-pugadas",
+    "set-taladro-inalambrico-2-baterias-98v-mas-herramientas",
+    "sierra-circular-inalambrica-2-baterias",
+    "pistola-pintura-inalambrica-2-baterias-mcasa",
+    "motosierra-inalambrica-16-pulgadas-2-baterias-98v",
+    "kit-caja-herramientas-manuales-15-piezas",
+    "caja-herramientas-85-piezas-5-niveles",
+    "motosierra-inalambrica-10-pulgadas-2-baterias-48v",
+    "taladro-de-impacto-inalambrico-mcasa-2-baterias-98v-800nm",
+    "mini-esmeril-angular-inalambrico-mcasa",
+    "set-taladro-y-llave-impacto-tasbel-2-baterias-98v-mas-accesorios"
+   ],
+   "senales": 20,
+   "error": ""
   }
  ],
  "productos": {
   "llave-de-impacto-dos-baterias-con-maleta-accesorios": {
-   "t": "LLAVE DE IMPACTO INALAMBRICA 350NM BRUSHLESS 2 BATERIAS",
+   "t": "LLAVE DE IMPACTO INALAMBRICA 350NM BRUSHLESS 2 BATERÍAS MÁS ACCESORIOS",
    "creado": "2025-04-05",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 49990
+    "2026-12-18": 49990,
+    "2026-12-19": 49990
    },
    "puestos": {
-    "2026-12-18": 1
+    "2026-12-18": 1,
+    "2026-12-19": 1
    },
    "estado": "activo",
    "tachado": 79990
   },
   "hidrolavadora-portatil-con-2-baterias-y-maleta": {
-   "t": "HIDROLAVADORA CON 2 BATERIAS Y ACCESORIOS",
+   "t": "HIDROLAVADORA CON 2 BATERÍAS Y ACCESORIOS",
    "creado": "2025-04-05",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 34990
+    "2026-12-18": 34990,
+    "2026-12-19": 34990
    },
    "puestos": {
-    "2026-12-18": 2
+    "2026-12-18": 2,
+    "2026-12-19": 2
    },
    "estado": "activo",
    "tachado": 49990
   },
   "taladro-inalambrico-2-baterias": {
-   "t": "TALADRO INALAMBRICO 2 BATERIAS 48V MAS ACCESORIOS",
+   "t": "TALADRO INALÁMBRICO 2 BATERÍAS 48V MÁS ACCESORIOS",
    "creado": "2025-03-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 34990
+    "2026-12-18": 34990,
+    "2026-12-19": 34990
    },
    "puestos": {
-    "2026-12-18": 3
+    "2026-12-18": 3,
+    "2026-12-19": 3
    },
    "estado": "activo",
    "tachado": 49990
   },
   "mini-motosierra-6-inalambrica-2-baterias": {
-   "t": "MINI MOTOSIERRA 6 INALAMBRICA 2 BATERIAS 2 CADENAS",
+   "t": "MINI MOTOSIERRA 6\" INALÁMBRICA 2 BATERIAS 2 CADENAS",
    "creado": "2025-07-15",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 34990
+    "2026-12-18": 34990,
+    "2026-12-19": 34990
    },
    "puestos": {
-    "2026-12-18": 4
+    "2026-12-18": 4,
+    "2026-12-19": 4
    },
    "estado": "activo",
    "tachado": 49990
@@ -88,10 +124,12 @@
    "creado": "2026-10-29",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 37990
+    "2026-12-18": 37990,
+    "2026-12-19": 37990
    },
    "puestos": {
-    "2026-12-18": 5
+    "2026-12-18": 5,
+    "2026-12-19": 5
    },
    "estado": "activo",
    "tachado": 59990
@@ -101,23 +139,27 @@
    "creado": "2025-07-05",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 44990
+    "2026-12-18": 44990,
+    "2026-12-19": 44990
    },
    "puestos": {
-    "2026-12-18": 6
+    "2026-12-18": 6,
+    "2026-12-19": 6
    },
    "estado": "agotado",
    "tachado": 59990
   },
   "motosierra-inalambrica-16-pulgadas-2-baterias-mcasa": {
-   "t": "MOTOSIERRA INALAMBRICA 16 PULGADAS 2 BATERIAS MCASA",
+   "t": "MOTOSIERRA INALÁMBRICA 16 PULGADAS 2 BATERÍAS MCASA",
    "creado": "2026-04-11",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 89990
+    "2026-12-18": 89990,
+    "2026-12-19": 89990
    },
    "puestos": {
-    "2026-12-18": 7
+    "2026-12-18": 7,
+    "2026-12-19": 7
    },
    "estado": "agotado",
    "tachado": 119990
@@ -127,10 +169,12 @@
    "creado": "2025-06-17",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 59990
+    "2026-12-18": 59990,
+    "2026-12-19": 59990
    },
    "puestos": {
-    "2026-12-18": 8
+    "2026-12-18": 8,
+    "2026-12-19": 8
    },
    "estado": "agotado",
    "tachado": 74990
@@ -140,10 +184,12 @@
    "creado": "2026-06-16",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 89990
+    "2026-12-18": 89990,
+    "2026-12-19": 89990
    },
    "puestos": {
-    "2026-12-18": 9
+    "2026-12-18": 9,
+    "2026-12-19": 9
    },
    "estado": "activo",
    "tachado": 119990
@@ -153,23 +199,27 @@
    "creado": "2026-08-18",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 10000
+    "2026-12-18": 10000,
+    "2026-12-19": 10000
    },
    "puestos": {
-    "2026-12-18": 10
+    "2026-12-18": 10,
+    "2026-12-19": 10
    },
    "estado": "activo",
    "tachado": 0
   },
   "set-taladro-inalambrico-2-baterias-98v-mas-herramientas": {
-   "t": "SET TALADRO INALAMBRICO MAS HERRAMIENTAS",
+   "t": "SET TALADRO INALÁMBRICO MÁS HERRAMIENTAS",
    "creado": "2025-03-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 49990
+    "2026-12-18": 49990,
+    "2026-12-19": 49990
    },
    "puestos": {
-    "2026-12-18": 11
+    "2026-12-18": 11,
+    "2026-12-19": 11
    },
    "estado": "activo",
    "tachado": 69990
@@ -179,36 +229,42 @@
    "creado": "2025-07-04",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 79990
+    "2026-12-18": 79990,
+    "2026-12-19": 79990
    },
    "puestos": {
-    "2026-12-18": 12
+    "2026-12-18": 12,
+    "2026-12-19": 12
    },
    "estado": "activo",
    "tachado": 94990
   },
   "pistola-pintura-inalambrica-2-baterias-mcasa": {
-   "t": "PISTOLA PINTURA INALAMBRICA 2 BATERIAS MCASA",
+   "t": "PISTOLA PINTURA INALÁMBRICA 2 BATERÍAS MCASA",
    "creado": "2026-02-16",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 39990
+    "2026-12-18": 39990,
+    "2026-12-19": 39990
    },
    "puestos": {
-    "2026-12-18": 13
+    "2026-12-18": 13,
+    "2026-12-19": 13
    },
    "estado": "activo",
    "tachado": 59990
   },
   "motosierra-inalambrica-16-pulgadas-2-baterias-98v": {
-   "t": "MOTOSIERRA INALAMBRICA 16 PULGADAS 2 BATERIAS",
+   "t": "MOTOSIERRA INALÁMBRICA 16 PULGADAS 2 BATERÍAS",
    "creado": "2026-07-25",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 79990
+    "2026-12-18": 79990,
+    "2026-12-19": 79990
    },
    "puestos": {
-    "2026-12-18": 14
+    "2026-12-18": 14,
+    "2026-12-19": 14
    },
    "estado": "agotado",
    "tachado": 119990
@@ -218,10 +274,12 @@
    "creado": "2026-09-11",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 19990
+    "2026-12-18": 19990,
+    "2026-12-19": 19990
    },
    "puestos": {
-    "2026-12-18": 15
+    "2026-12-18": 15,
+    "2026-12-19": 15
    },
    "estado": "activo",
    "tachado": 0
@@ -231,23 +289,27 @@
    "creado": "2025-06-17",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 84990
+    "2026-12-18": 84990,
+    "2026-12-19": 84990
    },
    "puestos": {
-    "2026-12-18": 16
+    "2026-12-18": 16,
+    "2026-12-19": 16
    },
    "estado": "activo",
    "tachado": 99990
   },
   "motosierra-inalambrica-10-pulgadas-2-baterias-48v": {
-   "t": "MOTOSIERRA INALAMBRICA 10 PULGADAS 2 BATERIAS 48V MALETA",
+   "t": "MOTOSIERRA INALÁMBRICA 10 PULGADAS 2 BATERÍAS 48V MALETA",
    "creado": "2025-03-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 69990
+    "2026-12-18": 69990,
+    "2026-12-19": 69990
    },
    "puestos": {
-    "2026-12-18": 17
+    "2026-12-18": 17,
+    "2026-12-19": 17
    },
    "estado": "agotado",
    "tachado": 94990
@@ -257,75 +319,87 @@
    "creado": "2025-11-26",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 79990
+    "2026-12-18": 79990,
+    "2026-12-19": 79990
    },
    "puestos": {
-    "2026-12-18": 18
+    "2026-12-18": 18,
+    "2026-12-19": 18
    },
    "estado": "activo",
    "tachado": 99990
   },
   "mini-esmeril-angular-inalambrico-mcasa": {
-   "t": "MINI ESMERIL ANGULAR INALAMBRICO MCASA",
+   "t": "MINI ESMERIL ANGULAR INALÁMBRICO MCASA",
    "creado": "2026-02-16",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 39990
+    "2026-12-18": 39990,
+    "2026-12-19": 39990
    },
    "puestos": {
-    "2026-12-18": 19
+    "2026-12-18": 19,
+    "2026-12-19": 19
    },
    "estado": "activo",
    "tachado": 54990
   },
   "set-taladro-y-llave-impacto-tasbel-2-baterias-98v-mas-accesorios": {
-   "t": "SET TALADRO Y LLAVE IMPACTO TASBEL 2 BATERIAS 98V MAS ACCESORIOS",
+   "t": "SET TALADRO Y LLAVE IMPACTO TASBEL™ 2 BATERÍAS 98V MÁS ACCESORIOS",
    "creado": "2025-12-12",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 69990
+    "2026-12-18": 69990,
+    "2026-12-19": 69990
    },
    "puestos": {
-    "2026-12-18": 20
+    "2026-12-18": 20,
+    "2026-12-19": 20
    },
    "estado": "activo",
    "tachado": 89990
   },
   "esmeril-inalambrico-con-bateria-de-98v-mas-maleta": {
-   "t": "ESMERIL INALAMBRICO CON 2 BATERIAS MAS MALETA",
+   "t": "ESMERÍL INALÁMBRICO CON 2 BATERIAS MÁS MALETA",
    "creado": "2025-03-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 54990
+    "2026-12-18": 54990,
+    "2026-12-19": 54990
    },
    "puestos": {
-    "2026-12-18": 21
+    "2026-12-18": 21,
+    "2026-12-19": 21
    },
    "estado": "activo",
    "tachado": 69990
   },
   "kit-sierra-de-sable-inalambrica-reciproca": {
-   "t": "SIERRA DE SABLE RECIPROCA INALAMBRICA BATERIA 68V CON MALETA",
+   "t": "SIERRA DE SABLE RECIPROCA INALÁMBRICA BATERIA 68V CON MALETA",
    "creado": "2025-03-19",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 49990
+    "2026-12-18": 49990,
+    "2026-12-19": 49990
    },
    "puestos": {
-    "2026-12-18": 22
+    "2026-12-18": 22,
+    "2026-12-19": 22
    },
    "estado": "activo",
    "tachado": 59990
   },
   "soplador-inalambrico-potente-2-baterias-mcasa-48v": {
-   "t": "SOPLADOR INALAMBRICO POTENTE 2 BATERIAS MCASA 48V",
+   "t": "SOPLADOR INALAMBRICO POTENTE 2 BATERÍAS MCASA 48V",
    "creado": "2026-02-16",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 44990
+    "2026-12-18": 44990,
+    "2026-12-19": 44990
    },
    "puestos": {
-    "2026-12-18": 23
+    "2026-12-18": 23,
+    "2026-12-19": 28
    },
    "estado": "activo",
    "tachado": 59990
@@ -335,55 +409,426 @@
    "creado": "2026-12-03",
    "visto_desde": "2026-12-18",
    "precios": {
-    "2026-12-18": 19990
+    "2026-12-18": 19990,
+    "2026-12-19": 19990
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-19": 35
+   },
    "estado": "activo",
    "tachado": 0
+  },
+  "kit-herramientas-jardineria-acero": {
+   "t": "KIT HERRAMIENTAS JARDINERÍA ACERO",
+   "creado": "2025-05-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 24990
+   },
+   "puestos": {
+    "2026-12-19": 32
+   },
+   "estado": "activo",
+   "tachado": 39990
+  },
+  "kit-rodillos-antiderrame-6-piezas": {
+   "t": "Kit Rodillos Antiderrame 6 Piezas",
+   "creado": "2026-10-15",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990
+   },
+   "puestos": {
+    "2026-12-19": 36
+   },
+   "estado": "activo",
+   "tachado": 24990
+  },
+  "kit-2-herramientas-impacto-esmeril-bateria-98v": {
+   "t": "KIT LLAVE DE IMPACTO MÁS ESMERIL",
+   "creado": "2025-04-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 69990
+   },
+   "puestos": {
+    "2026-12-19": 26
+   },
+   "estado": "activo",
+   "tachado": 89990
+  },
+  "set-taladro-y-llave-impacto-tasbel™-2-baterias-mas-accesorios": {
+   "t": "SET TALADRO Y LLAVE IMPACTO TASBEL™ 2 BATERÍAS MÁS ACCESORIOS",
+   "creado": "2026-03-17",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 69990
+   },
+   "puestos": {
+    "2026-12-19": 31
+   },
+   "estado": "activo",
+   "tachado": 99990
+  },
+  "kit-remaches-para-autos-240-piezas": {
+   "t": "KIT REMACHES PARA AUTOS 240 PIEZAS",
+   "creado": "2026-09-23",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990
+   },
+   "puestos": {
+    "2026-12-19": 37
+   },
+   "estado": "activo",
+   "tachado": 24990
+  },
+  "chicharra-inalambrica-2-baterias-48v-con-maleta": {
+   "t": "CHICHARRA INALÁMBRICA 2 BATERIAS CON MALETA",
+   "creado": "2025-03-25",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 64990
+   },
+   "puestos": {
+    "2026-12-19": 33
+   },
+   "estado": "activo",
+   "tachado": 69990
+  },
+  "cadena-repuesto-sierra-de-6-pugadas": {
+   "t": "Cadenas de Repuesto Sierra De 6 Pulgadas",
+   "creado": "2026-08-21",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 29990
+   },
+   "puestos": {
+    "2026-12-19": 34
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "rotomartillo-inalambrico-3200w": {
+   "t": "ROTOMARTILLO INALAMBRICO 3200W MINI CANGO",
+   "creado": "2026-08-10",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 99990
+   },
+   "puestos": {
+    "2026-12-19": 40
+   },
+   "estado": "activo",
+   "tachado": 119990
+  },
+  "set-4-herramnientas-jardin-tasbel": {
+   "t": "SET 4 HERRAMNIENTAS JARDIN TASBEL",
+   "creado": "2026-06-08",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 89990
+   },
+   "puestos": {
+    "2026-12-19": 24
+   },
+   "estado": "activo",
+   "tachado": 99990
+  },
+  "taladro-demoledor-1500w": {
+   "t": "TALADRO ROTOMARTILLO IMPACTO 1500W",
+   "creado": "2025-06-17",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 69990
+   },
+   "puestos": {
+    "2026-12-19": 29
+   },
+   "estado": "activo",
+   "tachado": 89990
+  },
+  "kit-3-herramientas-impacto-esmeril-y-taladro-2-baterias-98v": {
+   "t": "KIT 3 HERRAMIENTAS - IMPACTO, ESMERIL Y TALADRO 2 BATERÍAS 98V",
+   "creado": "2025-04-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 99990
+   },
+   "puestos": {
+    "2026-12-19": 27
+   },
+   "estado": "agotado",
+   "tachado": 149900
+  },
+  "kit-4-herramientas-impacto-esmeril-rotomartillo-y-taladro-bateria-128v": {
+   "t": "KIT 4 HERRAMIENTAS - IMPACTO - ESMERIL - ROTOMARTILLO Y TALADRO BATERÍ",
+   "creado": "2025-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 129990
+   },
+   "puestos": {
+    "2026-12-19": 25
+   },
+   "estado": "activo",
+   "tachado": 199990
+  },
+  "kit-juego-dados-216-piezas-con-chicharras-llaves-y-puntas": {
+   "t": "KIT JUEGO DADOS 216 PIEZAS CON CHICHARRAS, LLAVES Y PUNTAS",
+   "creado": "2025-04-15",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 89990
+   },
+   "puestos": {
+    "2026-12-19": 23
+   },
+   "estado": "activo",
+   "tachado": 99990
+  },
+  "cango-demoledor-3800w": {
+   "t": "CANGO DEMOLEDOR 3800W",
+   "creado": "2025-07-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 139990
+   },
+   "puestos": {
+    "2026-12-19": 38
+   },
+   "estado": "activo",
+   "tachado": 179990
+  },
+  "kit-juego-dados-53-piezas-con-chicharra-y-puntas": {
+   "t": "KIT JUEGO DADOS 53 PIEZAS CON CHICHARRA Y PUNTAS",
+   "creado": "2025-04-15",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 34990
+   },
+   "puestos": {
+    "2026-12-19": 39
+   },
+   "estado": "activo",
+   "tachado": 39990
+  },
+  "kit-herramientas-combinadas-187-piezas-maletin-aluminio": {
+   "t": "KIT HERRAMIENTAS COMBINADAS 187 PIEZAS MALETÍN",
+   "creado": "2025-04-11",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 94990
+   },
+   "puestos": {
+    "2026-12-19": 30
+   },
+   "estado": "activo",
+   "tachado": 129990
   }
  },
  "ultimas_senales": [
   {
    "tienda": "alternativastools.cl",
-   "producto": "LLAVE DE IMPACTO INALAMBRICA 350NM BRUSHLESS 2 BATERIAS",
+   "producto": "KIT HERRAMIENTAS JARDINERÍA ACERO",
+   "url": "https://alternativastools.cl/products/kit-herramientas-jardineria-acero",
+   "precio": 24990,
+   "creado": "2025-05-03",
+   "dias": 595,
+   "puesto": 32,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "Kit Rodillos Antiderrame 6 Piezas",
+   "url": "https://alternativastools.cl/products/kit-rodillos-antiderrame-6-piezas",
+   "precio": 19990,
+   "creado": "2026-10-15",
+   "dias": 65,
+   "puesto": 36,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT LLAVE DE IMPACTO MÁS ESMERIL",
+   "url": "https://alternativastools.cl/products/kit-2-herramientas-impacto-esmeril-bateria-98v",
+   "precio": 69990,
+   "creado": "2025-04-05",
+   "dias": 623,
+   "puesto": 26,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "SET TALADRO Y LLAVE IMPACTO TASBEL™ 2 BATERÍAS MÁS ACCESORIOS",
+   "url": "https://alternativastools.cl/products/set-taladro-y-llave-impacto-tasbel™-2-baterias-mas-accesorios",
+   "precio": 69990,
+   "creado": "2026-03-17",
+   "dias": 277,
+   "puesto": 31,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT REMACHES PARA AUTOS 240 PIEZAS",
+   "url": "https://alternativastools.cl/products/kit-remaches-para-autos-240-piezas",
+   "precio": 19990,
+   "creado": "2026-09-23",
+   "dias": 87,
+   "puesto": 37,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "CHICHARRA INALÁMBRICA 2 BATERIAS CON MALETA",
+   "url": "https://alternativastools.cl/products/chicharra-inalambrica-2-baterias-48v-con-maleta",
+   "precio": 64990,
+   "creado": "2025-03-25",
+   "dias": 634,
+   "puesto": 33,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "Cadenas de Repuesto Sierra De 6 Pulgadas",
+   "url": "https://alternativastools.cl/products/cadena-repuesto-sierra-de-6-pugadas",
+   "precio": 29990,
+   "creado": "2026-08-21",
+   "dias": 120,
+   "puesto": 34,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "ROTOMARTILLO INALAMBRICO 3200W MINI CANGO",
+   "url": "https://alternativastools.cl/products/rotomartillo-inalambrico-3200w",
+   "precio": 99990,
+   "creado": "2026-08-10",
+   "dias": 131,
+   "puesto": 40,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "LLAVE DE IMPACTO INALAMBRICA 350NM BRUSHLESS 2 BATERÍAS MÁS ACCESORIOS",
    "url": "https://alternativastools.cl/products/llave-de-impacto-dos-baterias-con-maleta-accesorios",
    "precio": 49990,
    "creado": "2025-04-05",
-   "dias": 622,
+   "dias": 623,
    "puesto": 1,
    "senal": "ESTABLE",
    "como_venderlo": "solo"
   },
   {
    "tienda": "alternativastools.cl",
-   "producto": "HIDROLAVADORA CON 2 BATERIAS Y ACCESORIOS",
-   "url": "https://alternativastools.cl/products/hidrolavadora-portatil-con-2-baterias-y-maleta",
-   "precio": 34990,
-   "creado": "2025-04-05",
-   "dias": 622,
-   "puesto": 2,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
+   "producto": "SET 4 HERRAMNIENTAS JARDIN TASBEL",
+   "url": "https://alternativastools.cl/products/set-4-herramnientas-jardin-tasbel",
+   "precio": 89990,
+   "creado": "2026-06-08",
+   "dias": 194,
+   "puesto": 24,
+   "senal": "NUEVO"
   },
   {
    "tienda": "alternativastools.cl",
-   "producto": "TALADRO INALAMBRICO 2 BATERIAS 48V MAS ACCESORIOS",
+   "producto": "TALADRO INALÁMBRICO 2 BATERÍAS 48V MÁS ACCESORIOS",
    "url": "https://alternativastools.cl/products/taladro-inalambrico-2-baterias",
    "precio": 34990,
    "creado": "2025-03-19",
-   "dias": 639,
+   "dias": 640,
    "puesto": 3,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
   },
   {
    "tienda": "alternativastools.cl",
-   "producto": "MINI MOTOSIERRA 6 INALAMBRICA 2 BATERIAS 2 CADENAS",
+   "producto": "TALADRO ROTOMARTILLO IMPACTO 1500W",
+   "url": "https://alternativastools.cl/products/taladro-demoledor-1500w",
+   "precio": 69990,
+   "creado": "2025-06-17",
+   "dias": 550,
+   "puesto": 29,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT 3 HERRAMIENTAS - IMPACTO, ESMERIL Y TALADRO 2 BATERÍAS 98V",
+   "url": "https://alternativastools.cl/products/kit-3-herramientas-impacto-esmeril-y-taladro-2-baterias-98v",
+   "precio": 99990,
+   "creado": "2025-04-05",
+   "dias": 623,
+   "puesto": 27,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "MINI MOTOSIERRA 6\" INALÁMBRICA 2 BATERIAS 2 CADENAS",
    "url": "https://alternativastools.cl/products/mini-motosierra-6-inalambrica-2-baterias",
    "precio": 34990,
    "creado": "2025-07-15",
-   "dias": 521,
+   "dias": 522,
    "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT 4 HERRAMIENTAS - IMPACTO - ESMERIL - ROTOMARTILLO Y TALADRO BATERÍ",
+   "url": "https://alternativastools.cl/products/kit-4-herramientas-impacto-esmeril-rotomartillo-y-taladro-bateria-128v",
+   "precio": 129990,
+   "creado": "2025-12-03",
+   "dias": 381,
+   "puesto": 25,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT JUEGO DADOS 216 PIEZAS CON CHICHARRAS, LLAVES Y PUNTAS",
+   "url": "https://alternativastools.cl/products/kit-juego-dados-216-piezas-con-chicharras-llaves-y-puntas",
+   "precio": 89990,
+   "creado": "2025-04-15",
+   "dias": 613,
+   "puesto": 23,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "CANGO DEMOLEDOR 3800W",
+   "url": "https://alternativastools.cl/products/cango-demoledor-3800w",
+   "precio": 139990,
+   "creado": "2025-07-05",
+   "dias": 532,
+   "puesto": 38,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT JUEGO DADOS 53 PIEZAS CON CHICHARRA Y PUNTAS",
+   "url": "https://alternativastools.cl/products/kit-juego-dados-53-piezas-con-chicharra-y-puntas",
+   "precio": 34990,
+   "creado": "2025-04-15",
+   "dias": 613,
+   "puesto": 39,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "KIT HERRAMIENTAS COMBINADAS 187 PIEZAS MALETÍN",
+   "url": "https://alternativastools.cl/products/kit-herramientas-combinadas-187-piezas-maletin-aluminio",
+   "precio": 94990,
+   "creado": "2025-04-11",
+   "dias": 617,
+   "puesto": 30,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "alternativastools.cl",
+   "producto": "HIDROLAVADORA CON 2 BATERÍAS Y ACCESORIOS",
+   "url": "https://alternativastools.cl/products/hidrolavadora-portatil-con-2-baterias-y-maleta",
+   "precio": 34990,
+   "creado": "2025-04-05",
+   "dias": 623,
+   "puesto": 2,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
   }
