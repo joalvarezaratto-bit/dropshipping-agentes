@@ -769,6 +769,57 @@
    "pasa": false,
    "motivo": "pack sin sentido: Trendo ya lo vende 2x1 (2 guantes por $22.990); un pack x3 serían 6 guantes para una mascota",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "Cinta Adhesiva Impermeable para Baño y Cocina – Renueva tu H",
+   "precio_chile_suelto": 20990.0,
+   "url_chile": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+   "costo_unidad": {
+    "usd": 3.36,
+    "envio_usd": 1.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005006864838218.html",
+   "costo_es": "real (link)",
+   "pasa": true,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 3,
+    "por_unidad": 18330,
+    "pasa": true,
+    "margen_medio_pct": 25.6,
+    "gana_medio_clp": 14084,
+    "pesimista_clp": -541
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": 13.5,
+     "gana_medio_clp": 6081,
+     "pesimista_clp": -8444
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 20.2,
+     "gana_medio_clp": 10083,
+     "pesimista_clp": -4492
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": true,
+     "margen_medio_pct": 25.6,
+     "gana_medio_clp": 14084,
+     "pesimista_clp": -541
+    }
+   ]
   }
  ]
 }

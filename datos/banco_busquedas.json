@@ -137,6 +137,11 @@
      "fecha": "2026-12-19",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -190,7 +195,13 @@
   {
    "t": "removedor de rayones",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "organizador de maletero",
@@ -343,6 +354,11 @@
      "fecha": "2026-12-19",
      "tiendas": 29,
      "con_30_dias": 12
+    },
+    "EC": {
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
@@ -387,7 +403,13 @@
   {
    "t": "pistola de silicona eléctrica",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 3,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "medidor láser",
@@ -634,7 +656,13 @@
   {
    "t": "organizador de especias",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "dispensador de agua eléctrico",

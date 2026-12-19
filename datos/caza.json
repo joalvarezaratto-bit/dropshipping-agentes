@@ -2225,6 +2225,57 @@
     "gafas AI con cámara (AliExpress 10K+ vendidos, 4,9): costo $60.700 en AliExpress, sobre el precio de venta de Chile"
    ],
    "resumen": "Ronda sin candidatos: el banco en México y Perú solo mostró señal fuerte en ollas de acero (pesadas) y pulidoras para auto (ya vistas), y las búsquedas por precio en Chile trajeron sobre todo gotas y suplementos prohibidos. Del espía, AutoPanel confirma sus 2 éxitos ya anotados (C-036 y C-037) y Trendo sigue vendiendo todo a $22–30 mil; la manilla de baño en pack no pasa porque en AliExpress cuesta $8.825 a precio normal."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "15:30",
+   "fuentes": [
+    "espía: globalgoods.cl (8 ESTABLE, todo $15–20 mil: pintura antióxido, cinta doble contacto, sellador, lámparas solares pack 4), pagaentucasachile.com (casi todo parches/suplementos/cosmética prohibidos; 14 NUEVO a $22–40 mil), tiendaaunclickchile.com (24 NUEVO falsos: kits de herramientas creados 2025 que la lectura anterior no tenía; llave de impacto, esmeril, pulverizador Tasbel $44.990–59.990 ya descartados por costo)",
+    "nota: el espía se leyó con un equivalente en Python del mismo espia_tienda.js (mismo products.json público) porque la extensión corta la salida a ~900 caracteres",
+    "banco meta EC: 'partidor de batería' (0), 'pistola de calor' (~83, casi todo ruido; Compraecuador US$29 desde 16-sept, FerreKasa 17-dic); 'set de cuchillos' no se buscó (regla); 'máquina de abdominales' no alcanzó",
+    "banco meta CL: 'removedor de rayones' (0), 'organizador de especias' (~4: Jior 18-dic), 'pistola de silicona' (~31: Colores Shop 14-sept, Trendo $22.990 x17 desde 7-dic, Vertys 16-dic: barata, pack sin sentido)",
+    "meta CL producto 'proyector portátil' (~55: Xpertshop proyector Byintek P70 desde 1-ene-2026 = marca ajena; G&G Co, UrbanHome $18.990): nada",
+    "precio meta CL '\"44.990\" \"paga al recibir\"' (~3: revestimientos, arena de gato): nada",
+    "meta EC 'aspiradora pago contra entrega' (~29: Nova Supply US$40 desde 27-sept, Tendenciasecu 5-nov, Bacan 29-nov = aspiradora 3 en 1 ya vista)",
+    "fuente B: Amazon bloqueado para la extensión; AliExpress más vendidos 'herramientas auto' (escáner OBD2, kits de pinchazo, embudos: accesorios chicos): nada",
+    "packs: cinta selladora antimoho Colores Shop x3 → PASA con rollo 2,2 cm (25,6%) → C-038; meta CL 'cinta selladora baño' (~15) y 'cinta antimoho' (~2) confirman 3 tiendas",
+    "dropdata: ya revisado hoy 09:32; espera: 0 vencidos; pistas: 0 pendientes; Chrome: sin captchas"
+   ],
+   "paises": [
+    "EC",
+    "CL"
+   ],
+   "leidos": 250,
+   "fuera_por_precio": 10,
+   "tiendas_espiadas": [
+    "globalgoods.cl",
+    "pagaentucasachile.com",
+    "tiendaaunclickchile.com"
+   ],
+   "senales": {
+    "ESTABLE": 12,
+    "SUBE": 0,
+    "NUEVO": 38,
+    "SACADO": 0
+   },
+   "banco": [
+    "EC partidor de batería",
+    "EC pistola de calor",
+    "CL removedor de rayones",
+    "CL organizador de especias",
+    "CL pistola de silicona eléctrica"
+   ],
+   "packs": [
+    "Cinta Adhesiva Impermeable para Baño y Cocina – Renueva tu H"
+   ],
+   "espera": [],
+   "candidatos": [
+    "C-038"
+   ],
+   "debiles": [
+    "pistola de silicona eléctrica: 3 tiendas CL pero a $22.990 y un pack no tiene sentido"
+   ],
+   "resumen": "Un candidato de pack: la cinta selladora antimoho que Colores Shop vende hace 3 años (3º más vendido, anuncios desde el 15-sept) y que ya copiaron Trendo y ClickBam; en pack x3 a $54.990 pasa justo (25,6%) con el rollo angosto. Las 3 tiendas espiadas y el banco de Ecuador y Chile no trajeron nada más en rango."
   }
  ],
  "candidatos": [
@@ -4673,6 +4724,74 @@
    ],
    "puntaje": 74,
    "nivel": "fuerte"
+  },
+  {
+   "id": "C-038",
+   "fecha": "2026-12-19",
+   "nombre": "Cinta selladora impermeable antimoho para baño y cocina (pack x3 rollos)",
+   "que_es": "Cinta de PVC autoadhesiva que tapa la junta entre lavaplatos/tina/ducha y la pared: sella filtraciones y evita el moho sin herramientas ni silicona.",
+   "por_que_ganador": "Colores Shop (Chile) la tiene en su tienda desde el 3-dic-2023 a $20.990 (tachado $50.990), es su 3º más vendido (1.112 días, señal ESTABLE del espía) y la anuncia en Meta CL con 10+ anuncios activos desde el 15-sept-2026 (95 días). Trendo Chile la vende a $22.990 (en su tienda desde el 15-nov, anuncios desde el 6-dic) y ClickBam la anuncia desde el 11-dic: 3 tiendas chilenas. Suelta no pasa ($20.990); en pack x3 a $54.990 ($18.330 c/u, más barato que Colores y Trendo) la cuenta de packs.py da 25,6% medio con el rollo de 2,2 cm × 3,2 m de AliExpress ($3.126 precio normal). Consumible que se usa en baño y cocina: comprar 3 tiene sentido.",
+   "fuente": "pack",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "coloresshop.com (Shopify .json, espía)",
+     "url": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+     "desde": "2023-12-03 (creado)",
+     "anuncios": null,
+     "precio_local": "$20.990 (tachado $50.990), puesto 3 en más vendidos"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Colores Shop",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cinta%20selladora%20ba%C3%B1o&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-15",
+     "anuncios": 10,
+     "precio_local": "$20.990 (tienda)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/cinta-selladora-para-bano-y-cocina-autoadhesiva",
+     "desde": "2026-12-06 (anuncios; en tienda desde 2026-11-15)",
+     "anuncios": 4,
+     "precio_local": "$22.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "ClickBam",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cinta%20selladora%20ba%C3%B1o&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-12-11",
+     "anuncios": 1,
+     "precio_local": ""
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "precio_venta_es": "real: tienda chilena $20.990 suelta (https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho) → pack x3 sugerido $54.990",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006864838218.html",
+    "precio_usd": 3.36,
+    "vendidos": "1.000+",
+    "nota": "4,5 (242). Precio normal 2,2 cm × 3,2 m $3.126 CLP ($2.082 es solo Nuevo comprador); 3,8 cm × 3,2 m $3.819 → pack x3 baja a 21,8% (no pasa)"
+   },
+   "multiplo": 0,
+   "pack": {
+    "unidades": 3,
+    "precio_pack_sugerido": 54990
+   },
+   "alertas": [
+    "justo en el límite: pasa solo con el rollo angosto (2,2 cm); con 3,8 cm no pasa",
+    "medidas del rollo de Colores Shop no publicadas: confirmar ancho y largo",
+    "envío AliExpress estimado US$1 por rollo",
+    "rival Trendo $22.990 suelto"
+   ],
+   "puntaje": 76,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
@@ -4960,7 +5079,7 @@
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas"
   },
   {
@@ -4974,14 +5093,14 @@
    "nombre": "Paga en tu casa Chile",
    "url": "https://pagaentucasachile.com",
    "desde": "",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
