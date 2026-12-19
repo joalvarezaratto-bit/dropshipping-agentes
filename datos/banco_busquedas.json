@@ -163,6 +163,11 @@
      "fecha": "2026-12-19",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -174,6 +179,11 @@
      "fecha": "2026-12-19",
      "tiendas": 4,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 5,
+     "con_30_dias": 3
     }
    }
   },
@@ -307,6 +317,11 @@
      "fecha": "2026-12-19",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -338,6 +353,11 @@
     "CL": {
      "fecha": "2026-12-18",
      "tiendas": 7,
+     "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-19",
+     "tiendas": 3,
      "con_30_dias": 1
     }
    }
@@ -549,6 +569,11 @@
      "fecha": "2026-12-19",
      "tiendas": 27,
      "con_30_dias": 13
+    },
+    "PE": {
+     "fecha": "2026-12-19",
+     "tiendas": 29,
+     "con_30_dias": 13
     }
    }
   },
@@ -565,6 +590,11 @@
      "fecha": "2026-12-19",
      "tiendas": 34,
      "con_30_dias": 19
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 38,
+     "con_30_dias": 8
     }
    }
   },
@@ -818,9 +848,9 @@
    "cat": "deporte",
    "paises": {
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 2,
-     "con_30_dias": 0
+     "fecha": "2026-12-19",
+     "tiendas": 12,
+     "con_30_dias": 6
     },
     "PE": {
      "fecha": "2026-12-19",
@@ -851,6 +881,16 @@
     "CL": {
      "fecha": "2026-12-19",
      "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 4,
+     "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
      "con_30_dias": 0
     }
    }

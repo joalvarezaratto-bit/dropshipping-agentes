@@ -2166,6 +2166,65 @@
     "Masajeador con ventosa (#1 Dropdata del día): ya en vistos; en Chile se vende a $27.990–29.990"
    ],
    "resumen": "Ronda sin candidatos: Dropdata trae como #1 del día el masajeador con ventosa (ya visto, se vende a $28–30 mil) y las 3 tiendas espiadas (BuyPepo, Topicks, Colores Shop) venden todo a $21–40 mil. Los packs de linterna táctica y lona no pasan, y la máscara de soldar del mapa sí existe en Chile pero a $31.990."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:30",
+   "fuentes": [
+    "banco meta MX: 'pulidora para auto' (17 páginas; 5 tiendas reales, 3 con 30+ días: Comprabien pulidora Adir 73 días, Wow Products BrilloMax 54 días, Casaluxe 30 días; Tecnoxxo 28 días): ya visto (pulidora inalámbrica para auto)",
+    "banco meta MX: 'set de cuchillos' (38 páginas, 8 con 30+ días: baterías de cocina, InStock Chile NoxSteel Pro 112 días): cuchillos prohibidos por regla",
+    "banco meta MX: 'banco de pesas plegable' (4, todos de diciembre) y 'máscara de soldar automática' (0)",
+    "banco meta PE: 'cargador reparador de baterías' (0), 'olla acero inoxidable' (29 páginas, 13 con 30+ días: ollas/baterías de cocina, pesadas, no caben en caja de zapatos), 'banco de pesas plegable' (1), 'esmeril angular inalámbrico' (3, 1 con 30+ días: Lorteg combo 6 herramientas 73 días)",
+    "banco meta CL: 'máquina de abdominales' (12 páginas, 6 con 30+ días: gimnasios, cursos y máquinas grandes de $128.990+): sin producto de dropshipping",
+    "meta CL precio '54.990 pagas al recibir' (5: gotas de drenaje linfático, prohibido), '49.990 envío gratis' (58: comida de mascota, mochila, joyas, miel, suplementos: nada), '59.990 pagas al recibir' (14: gotas, regalo, cámara foco 360 de 1 día): nada",
+    "meta CL 'aspiradora pagas al recibir' (88 anuncios, 11 páginas: mini robot aspiradora AuroClara $32.990 desde 10-oct y Villa Descuentos 2x1 $39.999 desde 17-nov; resto de diciembre)",
+    "meta CL 'proyector pagas al recibir': la extensión bloqueó la lectura (no se pudo leer)",
+    "espía: buenasofertas.shop (Detodo) leída pero NO guardada: tienda casi toda de suplementos/cremas a $29.990 y su colección de más vendidos no ordena (1 producto); autopanel.cl (2 ESTABLE: inflador $49.990 = C-037, adaptador CarPlay 4 en 1 $59.990 = C-036); trendochile.cl (6 ESTABLE, todos $22–30 mil; 2 SUBE; 3 NUEVO; perfume fuera por regla)",
+    "packs: manilla de seguridad para baño 2x1 Colores Shop (AliExpress 1005006966204755 a $8.825 normal, $3.192 solo nuevo comprador: pasa el tope), PetGlove 2x1 Trendo (pack sin sentido)",
+    "fuente B: aliexpress más vendidos 'regalo hombre' desde $10.000 (zapatillas, calcetines, relojes, gafas AI con cámara 10K+ vendidos pero a $60.700 en AliExpress: costo sobre el precio de Chile)",
+    "lista de espera: 0 vencidos; pistas: 0 pendientes; Dropdata ya revisado hoy a las 09:32"
+   ],
+   "paises": [
+    "MX",
+    "PE",
+    "CL"
+   ],
+   "leidos": 392,
+   "fuera_por_precio": 8,
+   "tiendas_espiadas": [
+    "buenasofertas.shop",
+    "autopanel.cl",
+    "trendochile.cl"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 2,
+    "NUEVO": 3,
+    "SACADO": 0
+   },
+   "banco": [
+    "pulidora para auto MX",
+    "set de cuchillos MX",
+    "banco de pesas plegable MX",
+    "máscara de soldar automática MX",
+    "cargador reparador de baterías PE",
+    "olla acero inoxidable PE",
+    "banco de pesas plegable PE",
+    "esmeril angular inalámbrico PE",
+    "máquina de abdominales CL"
+   ],
+   "packs": [
+    "Manilla de Seguridad para Baño (2x1) – Soporte Antideslizant",
+    "🎁 Pack 2x1 PetGlove - Cuida y limpia a tu mascota sin estrés"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "mini robot aspiradora (AuroClara 70 días + Villa Descuentos 32 días): se vende a $32.990–39.999, bajo el rango, y pack sin sentido (aparato que nadie tiene repetido)",
+    "olla/batería de cocina de acero (PE 13 tiendas con 30+ días): pesada y voluminosa, no cabe en caja de zapatos",
+    "gafas AI con cámara (AliExpress 10K+ vendidos, 4,9): costo $60.700 en AliExpress, sobre el precio de venta de Chile"
+   ],
+   "resumen": "Ronda sin candidatos: el banco en México y Perú solo mostró señal fuerte en ollas de acero (pesadas) y pulidoras para auto (ya vistas), y las búsquedas por precio en Chile trajeron sobre todo gotas y suplementos prohibidos. Del espía, AutoPanel confirma sus 2 éxitos ya anotados (C-036 y C-037) y Trendo sigue vendiendo todo a $22–30 mil; la manilla de baño en pack no pasa porque en AliExpress cuesta $8.825 a precio normal."
   }
  ],
  "candidatos": [
@@ -4817,7 +4876,7 @@
    "nombre": "Detodo",
    "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {
@@ -4887,14 +4946,14 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "2026-12-18",
+   "revisada": "2026-12-19",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
