@@ -153,6 +153,16 @@
      "fecha": "2026-12-19",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -274,9 +284,9 @@
    "cat": "herramientas",
    "paises": {
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 0,
-     "con_30_dias": 0
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 1
     },
     "PE": {
      "fecha": "2026-12-18",
@@ -292,6 +302,11 @@
      "fecha": "2026-12-19",
      "tiendas": 6,
      "con_30_dias": 1
+    },
+    "ES": {
+     "fecha": "2026-12-19",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -308,6 +323,11 @@
      "fecha": "2026-12-19",
      "tiendas": 2,
      "con_30_dias": 2
+    },
+    "CO": {
+     "fecha": "2026-12-19",
+     "tiendas": 29,
+     "con_30_dias": 12
     }
    }
   },
@@ -524,6 +544,11 @@
      "fecha": "2026-12-19",
      "tiendas": 10,
      "con_30_dias": 5
+    },
+    "ES": {
+     "fecha": "2026-12-19",
+     "tiendas": 27,
+     "con_30_dias": 13
     }
    }
   },
@@ -535,6 +560,11 @@
      "fecha": "2026-12-18",
      "tiendas": 6,
      "con_30_dias": 3
+    },
+    "CO": {
+     "fecha": "2026-12-19",
+     "tiendas": 34,
+     "con_30_dias": 19
     }
    }
   },
@@ -798,6 +828,16 @@
      "con_30_dias": 2
     },
     "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-19",
+     "tiendas": 15,
+     "con_30_dias": 6
+    },
+    "ES": {
      "fecha": "2026-12-19",
      "tiendas": 2,
      "con_30_dias": 1

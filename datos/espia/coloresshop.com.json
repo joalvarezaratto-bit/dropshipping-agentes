@@ -1,0 +1,998 @@
+{
+ "tienda": "coloresshop.com",
+ "lecturas": [
+  {
+   "fecha": "2026-12-19",
+   "productos": 234,
+   "mas_vendidos": [
+    "glamglow-base-de-maquillaje",
+    "linterna-tactica",
+    "cinta-adhesiva-impermeable-antimoho",
+    "easygrip-manilla-de-seguridad",
+    "parches-antihongos",
+    "plantilla-pie-4d-talla-ajustable",
+    "hearmax-audifono-amplificador-sonido",
+    "mini-masajeador-portatil-alivio-muscular",
+    "mascara-pestanas-2-en-1-volumen-longitud",
+    "shampoo-cubre-canas-unisex",
+    "delineador-ojos-maxima-duracion",
+    "lentes-vision-hd-conduccion-segura-dia-noche",
+    "batidora-portatil",
+    "serum-24k-1",
+    "delineador-cejas-microblading-waterproof-flower-secret",
+    "proyector-luces-navidenas-led-figuras",
+    "pintura-antioxido-reparacion-metalica",
+    "parches-adelgazantes-naturales",
+    "mini-proyector-planetas-luz-nocturna-usb",
+    "serum-roll-on-contorno-ojos"
+   ],
+   "senales": 7,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "aire-acondicionado-2-en-1": {
+   "t": "Aire Acondicionado 2 en 1 Portátil con Control Remoto | Frescura en Ve",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 39990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "shampoo-cubre-canas-organico-dexe": {
+   "t": "Shampoo Cubre Canas en Sobres: Color Negro Natural en 5 Minutos, Sin M",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "ventilador-y-humificador-portatil-usb": {
+   "t": "Climatizador Portátil USB con Agua y Hielo: Aire Fresco Personal para ",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "papel-vinil-adhesivo-marmoleado-10m": {
+   "t": "MarmoLook · Vinilo Adhesivo Efecto Mármol 10 m · Renueva tu Cocina sin",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 23990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "mopa-con-spray-giratorio-de-360-grados": {
+   "t": "Mopa Giratoria 360° con Spray: Limpia Pisos y Grasa sin Balde",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "mini-afilador-electrico-profesional": {
+   "t": "Mini Afilador Eléctrico de Cuchillos: Filo Como Nuevo en Segundos",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "cinta-adhesiva-selladora-reparadora-6-m": {
+   "t": "Cinta Selladora Impermeable 6 m: Sella Lavaplatos y Mesón sin Maestro",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "lampara-escritorio-conejito-sacapuntas": {
+   "t": "Lámpara de Escritorio Conejito con Sacapuntas y Portalápices – Rincón ",
+   "creado": "2026-12-01",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "tableta-de-escritura-dibujo-digital-lcd": {
+   "t": "Tableta LCD Mágica para Dibujar Niños – Dibuja y Borra Sin Papel ni Pa",
+   "creado": "2026-12-01",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "lampara-escritorio-de-vaquita-sacapuntas": {
+   "t": "Lámpara de Escritorio Vaquita con Sacapuntas y Portalápices – Luz y Or",
+   "creado": "2026-12-01",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "m-lampara-astronauta-proyector-galaxia": {
+   "t": "Lámpara Astronauta Proyector de Galaxia: Llena su Pieza de Estrellas",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "libro-aprendizaje-ninos": {
+   "t": "Libro de Aprendizaje para Niños: Aprende Jugando Desde Casa",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "l-puzzle-game-magnetico-juego-infantil": {
+   "t": "Puzzle Magnético para Niños: Juego Creativo Sin Pantallas",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "papel-tapiz-adhesivo-aluminio-30x40-cm": {
+   "t": "Papel Adhesivo de Aluminio para Cocina: Protege tu Cubierta de Grasa y",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "raspador-sellador-calafateo-removedor": {
+   "t": "Raspador Removedor de Silicona: Saca la Silicona Vieja Sin Rayar",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "compresor-de-aire-portable-rueda": {
+   "t": "Compresor de Aire Portátil para Auto: Infla tu Rueda en Minutos",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lightguardian-luz-de-advertencia-🚗🚧": {
+   "t": "Baliza de Emergencia LED para Auto: Que Te Vean en la Ruta de Noche",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lampara-led-sensor-decoracion-recargable": {
+   "t": "Lámpara LED con Sensor de Movimiento Recargable: Camina Seguro de Noch",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "pizarra-led-acrilica-20x30-7-plumones": {
+   "t": "Pizarra LED Acrílica con 7 Plumones: Dibuja, Brilla y Estimula su Crea",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lampara-luna-control-remoto-rgb-18cm": {
+   "t": "Lámpara Luna RGB con Control Remoto 18 cm: Luz Suave y Relajante para ",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lampara-proyector-espanta-cuco": {
+   "t": "Lámpara Proyector Espanta Cuco: Tu Hijo Duerme Sin Miedo a la Oscurida",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "tripack-parches-para-artritis-x3": {
+   "t": "Parche para la Artritis: Alivio del Dolor de Rodillas y Articulaciones",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 30990.0
+  },
+  "m-oximetro-de-pulso": {
+   "t": "Oxímetro de Pulso Digital: Mide Oxígeno y Pulso en Segundos",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 30990.0
+  },
+  "gr-lentes-one-power-full": {
+   "t": "Lentes de Lectura One Power Autoajustables: Ve Nítido de Cerca y Lejos",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 30990.0
+  },
+  "dron-avion-de-combate-aero-jet-rc": {
+   "t": "Dron Avión de Combate Aero Jet RC | Regálale su primer vuelo",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 43990.0
+  },
+  "mini-proyector-planetas-luz-nocturna-usb": {
+   "t": "Proyector de Planetas y Luz Nocturna | La hora de dormir que todos esp",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 19
+   },
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "pack-x3-mini-arbol-de-navidad-15-cm": {
+   "t": "Mini Árboles de Navidad Nevados (Pack de 3) | Decora tu Mesa en Segund",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0
+  },
+  "lapiz-impresora-3d": {
+   "t": "Lápiz Impresora 3D – Convierte dibujos en figuras que puedes tocar",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "magic-jellykins-peluche-sorpresa": {
+   "t": "Magic Jellykins: Peluche Sorpresa que Aparece al Agregar Agua",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "m-fundas-navidenas-para-puerta-viral": {
+   "t": "Funda Navideña para Puertas – Transforma tu Entrada en Segundos",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "lampara-solar-de-pared-mandala": {
+   "t": "Lámpara Solar de Pared Mandala | Dale vida a tu patio con luz y color",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "pizarra-magica-led-transparente": {
+   "t": "Pizarra Mágica LED Transparente | ¡Dibujos que Sorprenden!",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "guirnalda-solar-10m-10-ampolletas": {
+   "t": "Guirnalda Solar 10 Metros con 10 Ampolletas – Ilumina tu Terraza sin E",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "proyector-luces-navidenas-led-figuras": {
+   "t": "Proyector LED Navideño 16 Diseños | Decora tu Casa Sin Colgar Luces",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 16
+   },
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "luces-de-cortina-para-exteriores-3x1-m": {
+   "t": "Cortina de Luces LED 3x2m | Ilumina y Transforma tu Hogar",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 24990.0
+  },
+  "delineador-gel-cejas-microblading": {
+   "t": "Delineador Gel de Cejas | Efecto Microblading 24H | Promo 2x1",
+   "creado": "2026-07-16",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 25990.0
+   },
+   "puestos": {
+    "2026-12-19": 37
+   },
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "delineador-cejas-microblading-resistente-agua": {
+   "t": "Delineador de Cejas Efecto Microblading | Resistente al Agua y Larga D",
+   "creado": "2026-05-30",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 23990.0
+   },
+   "puestos": {
+    "2026-12-19": 24
+   },
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "mascara-pestanas-2-en-1-volumen-longitud": {
+   "t": "Máscara de Pestañas 2 en 1 – Volumen y Longitud sin Pestañas Postizas ",
+   "creado": "2026-05-10",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 23990.0
+   },
+   "puestos": {
+    "2026-12-19": 9
+   },
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "delineador-ojos-maxima-duracion": {
+   "t": "Delineador de Ojos Máxima Duración | Secado Rápido y Trazo Preciso | 2",
+   "creado": "2026-05-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 11
+   },
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "delineador-cejas-microblading-waterproof-flower-secret": {
+   "t": "Delineador de Cejas Flower Secret — Efecto Microblading 4 Puntas | 2x1",
+   "creado": "2026-04-21",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 25990.0
+   },
+   "puestos": {
+    "2026-12-19": 15
+   },
+   "estado": "activo",
+   "tachado": 33990.0
+  },
+  "shampoo-cubre-canas-natural": {
+   "t": "Shampoo Cubre Canas Instantáneo – Coloración Natural Sin Tintura para ",
+   "creado": "2026-01-11",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 22
+   },
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "parches-kinoki-desintoxicantes-10-unidades-limpia-tu-cuerpo-mientras-duermes-con-tecnologia-natural-japonesa-of": {
+   "t": "Parches Kinoki Desintoxicantes 10 Unidades – Limpia tu Cuerpo Mientras",
+   "creado": "2025-10-14",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 34
+   },
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "crema-hidratante-manos-pies": {
+   "t": "Crema Hidratante para Pies y Manos con Urea 30% – Suaviza Callos y Res",
+   "creado": "2025-09-22",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 40
+   },
+   "estado": "activo",
+   "tachado": 51990.0
+  },
+  "parches-adelgazantes-naturales": {
+   "t": "Pack 3x1 | Parches Adelgazantes Naturales para Reducir Barriga y Contr",
+   "creado": "2025-09-14",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 18
+   },
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "kit-nasal-anti-ronquidos-chile": {
+   "t": "KIT Nasal Anti Ronquidos – Dispositivo Magnético para Abrir Fosas Nasa",
+   "creado": "2025-09-07",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 39
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "parches-kinoki-desintoxicantes-detox-pies": {
+   "t": "Parches Kinoki Desintoxicantes 10 Unidades – Limpia tu Cuerpo Mientras",
+   "creado": "2025-07-20",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 31
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "sellador-impermeable-transparente-300g-t": {
+   "t": "Sellador Transparente Impermeable 300g - Alta Adherencia para Reparar ",
+   "creado": "2025-07-31",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 26
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "parches-antihongos": {
+   "t": "Parches Antihongos para Uñas – Mejora Visiblemente la Apariencia de tu",
+   "creado": "2025-07-12",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 23990.0
+   },
+   "puestos": {
+    "2026-12-19": 5
+   },
+   "estado": "activo",
+   "tachado": 53990.0
+  },
+  "pintura-antioxido-reparacion-metalica": {
+   "t": "Convertidor de Óxido 500 g | Renueva tus Rejas y Portones de Manera Fá",
+   "creado": "2025-06-29",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 17
+   },
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "parches-ojeras-acido-hialuronico": {
+   "t": "Parches de Ojeras con Ácido Hialurónico – Reduce Bolsas y Ojeras al In",
+   "creado": "2025-06-15",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 23
+   },
+   "estado": "activo",
+   "tachado": 69990.0
+  },
+  "serum-24k-1": {
+   "t": "Serum Facial 24K Gold – Hidratación Profunda y Piel Más Radiante en Dí",
+   "creado": "2025-05-12",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 14
+   },
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "parches-caracol-ojos-rejuvenecedor": {
+   "t": "Parches para Ojos con Extracto de Caracol – Reduce Bolsas y Ojeras Vis",
+   "creado": "2025-05-04",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 27
+   },
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "kit-limpiador-oidos-camara-hd": {
+   "t": "Kit Limpiador de Oídos con Cámara HD y Luz LED | Limpieza Segura y Pre",
+   "creado": "2025-01-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 25990.0
+   },
+   "puestos": {
+    "2026-12-19": 35
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "crema-antiestrias": {
+   "t": "Crema Antiestrías con Colágeno, 120ml, Hidratación y Regeneración, Ide",
+   "creado": "2024-11-19",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 38
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "botox-capilar-efecto-liso-500ml": {
+   "t": "Botox Capilar Efecto Liso 500ml - Tratamiento Profesional Anti-Frizz c",
+   "creado": "2024-11-14",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 36
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "serum-roll-on-contorno-ojos": {
+   "t": "Serum Roll-On Contorno de Ojos - Reduce Arrugas, Bolsas y Ojeras con C",
+   "creado": "2024-11-12",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 20
+   },
+   "estado": "activo",
+   "tachado": 29990.0
+  },
+  "shampoo-cubre-canas-unisex": {
+   "t": "Shampoo Cubre Canas Unisex, 400ml - Cobertura Instantánea y Natural, S",
+   "creado": "2024-10-12",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 25990.0
+   },
+   "puestos": {
+    "2026-12-19": 10
+   },
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "lentes-vision-hd-conduccion-segura-dia-noche": {
+   "t": "Lentes Vision HD | Protege tu Vista Día y Noche - Conducción Segura y ",
+   "creado": "2024-09-01",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 12
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "foco-solar-exterior-sensor-movimiento-iluminacion-segura": {
+   "t": "Farol Solar Pack 3x1 para Exteriores con Sensor de Movimiento, Resiste",
+   "creado": "2024-08-27",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 25990.0
+   },
+   "puestos": {
+    "2026-12-19": 25
+   },
+   "estado": "activo",
+   "tachado": 55990.0
+  },
+  "hearmax-audifono-amplificador-sonido": {
+   "t": "HearMax™ Audífono Amplificador de Sonido – Diseño Discreto y Ajustable",
+   "creado": "2024-08-08",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 7
+   },
+   "estado": "activo",
+   "tachado": 70990.0
+  },
+  "papel-marmol-adhesivo-cocina-renovacion": {
+   "t": "Papel Autoadhesivo de Mármol Impermeable - Renueva Mesones y Muebles F",
+   "creado": "2024-07-17",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 32
+   },
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "linterna-tactica": {
+   "t": "Linterna Táctica Multiuso 4 en 1 - Recargable y de Emergencia",
+   "creado": "2024-07-02",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 2
+   },
+   "estado": "activo",
+   "tachado": 70990.0
+  },
+  "aspiramax-aspiradora-portatil": {
+   "t": "Aspiradora Inalámbrica USB | Portátil, Recargable y Compacta | Ideal p",
+   "creado": "2024-06-29",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 28
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "alfombra-para-bano-anti-deslizante-y-ultra-absorbente": {
+   "t": "Alfombra de Baño Antideslizante: Evita Resbalones y Caídas",
+   "creado": "2024-04-21",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 21
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "plantilla-pie-4d-talla-ajustable": {
+   "t": "Plantillas Ortopédicas de Gel | Alivio Instantáneo del Dolor de Pies y",
+   "creado": "2024-04-08",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 6
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "cinta-adhesiva-doble-faz-superfuerte": {
+   "t": "CINTA ADHESIVA DOBLE FAZ SUPERFUERTE (6 METROS)",
+   "creado": "2024-04-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 29
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "alfombra-masajeador-electrico-para-pies": {
+   "t": "MASAJEADOR ELÉCTRICO PARA PIES",
+   "creado": "2024-04-02",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 30
+   },
+   "estado": "activo",
+   "tachado": 29990.0
+  },
+  "easygrip-manilla-de-seguridad": {
+   "t": "Manilla de Seguridad para Baño (2x1) – Soporte Antideslizante para Per",
+   "creado": "2024-04-01",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 4
+   },
+   "estado": "activo",
+   "tachado": 32990.0
+  },
+  "mini-masajeador-portatil-alivio-muscular": {
+   "t": "Mini Masajeador Eléctrico Portátil Recargable 3x1 – Alivia Dolores Mus",
+   "creado": "2024-02-07",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 22990.0
+   },
+   "puestos": {
+    "2026-12-19": 8
+   },
+   "estado": "activo",
+   "tachado": 72990.0
+  },
+  "glamglow-base-de-maquillaje": {
+   "t": "Base de Maquillaje Hidratante, Cobertura Perfecta, Resistente al Agua ",
+   "creado": "2024-01-18",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 21990.0
+   },
+   "puestos": {
+    "2026-12-19": 1
+   },
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "cinta-adhesiva-impermeable-antimoho": {
+   "t": "Cinta Adhesiva Impermeable para Baño y Cocina – Renueva tu Hogar Fácil",
+   "creado": "2023-12-03",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 20990.0
+   },
+   "puestos": {
+    "2026-12-19": 3
+   },
+   "estado": "activo",
+   "tachado": 50990.0
+  },
+  "cepillo-quitapelos-de-mascotas": {
+   "t": "CEPILLO QUITAPELOS DE MASCOTAS",
+   "creado": "2023-09-10",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 19990.0
+   },
+   "puestos": {
+    "2026-12-19": 33
+   },
+   "estado": "activo",
+   "tachado": 29990.0
+  },
+  "batidora-portatil": {
+   "t": "BATIDORA PORTÁTIL",
+   "creado": "2023-09-05",
+   "visto_desde": "2026-12-19",
+   "precios": {
+    "2026-12-19": 23990.0
+   },
+   "puestos": {
+    "2026-12-19": 13
+   },
+   "estado": "activo",
+   "tachado": 31990.0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "coloresshop.com",
+   "producto": "HearMax™ Audífono Amplificador de Sonido – Diseño Discreto y Ajustable",
+   "url": "https://coloresshop.com/products/hearmax-audifono-amplificador-sonido",
+   "precio": 20990.0,
+   "creado": "2024-08-08",
+   "dias": 863,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Linterna Táctica Multiuso 4 en 1 - Recargable y de Emergencia",
+   "url": "https://coloresshop.com/products/linterna-tactica",
+   "precio": 21990.0,
+   "creado": "2024-07-02",
+   "dias": 900,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Plantillas Ortopédicas de Gel | Alivio Instantáneo del Dolor de Pies y",
+   "url": "https://coloresshop.com/products/plantilla-pie-4d-talla-ajustable",
+   "precio": 20990.0,
+   "creado": "2024-04-08",
+   "dias": 985,
+   "puesto": 6,
+   "prohibido": "Ortopédic",
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Manilla de Seguridad para Baño (2x1) – Soporte Antideslizante para Per",
+   "url": "https://coloresshop.com/products/easygrip-manilla-de-seguridad",
+   "precio": 22990.0,
+   "creado": "2024-04-01",
+   "dias": 992,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Mini Masajeador Eléctrico Portátil Recargable 3x1 – Alivia Dolores Mus",
+   "url": "https://coloresshop.com/products/mini-masajeador-portatil-alivio-muscular",
+   "precio": 22990.0,
+   "creado": "2024-02-07",
+   "dias": 1046,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Base de Maquillaje Hidratante, Cobertura Perfecta, Resistente al Agua ",
+   "url": "https://coloresshop.com/products/glamglow-base-de-maquillaje",
+   "precio": 21990.0,
+   "creado": "2024-01-18",
+   "dias": 1066,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "coloresshop.com",
+   "producto": "Cinta Adhesiva Impermeable para Baño y Cocina – Renueva tu Hogar Fácil",
+   "url": "https://coloresshop.com/products/cinta-adhesiva-impermeable-antimoho",
+   "precio": 20990.0,
+   "creado": "2023-12-03",
+   "dias": 1112,
+   "puesto": 3,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  }
+ ]
+}

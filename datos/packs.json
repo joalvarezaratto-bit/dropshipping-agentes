@@ -687,6 +687,68 @@
    "pasa": false,
    "motivo": "pack sin sentido: un rack por microondas, nadie compra 2 o 3",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "Linterna Táctica Multiuso 4 en 1 - Recargable y de Emergencia",
+   "precio_chile_suelto": 21990.0,
+   "url_chile": "https://coloresshop.com/products/linterna-tactica",
+   "costo_unidad": {
+    "usd": 7.5,
+    "envio_usd": 0.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005009121988802.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 3,
+    "por_unidad": 18330,
+    "pasa": false,
+    "margen_medio_pct": 9.3,
+    "gana_medio_clp": 5135,
+    "pesimista_clp": -11190
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -6.4,
+     "gana_medio_clp": -2868,
+     "pesimista_clp": -19093
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 2.3,
+     "gana_medio_clp": 1134,
+     "pesimista_clp": -15142
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": 9.3,
+     "gana_medio_clp": 5135,
+     "pesimista_clp": -11190
+    }
+   ],
+   "motivo": "el mejor pack deja 9.3% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-19",
+   "nombre": "Lona Impermeable Multiuso 3x6 m",
+   "url_chile": "https://trendochile.cl/products/lona-impermeable-multiuso-3x6-m",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "costo: en AliExpress (más vendidos 'lona impermeable 3x6') la lona PE con ojales más vendida (10K+, 4,9) parte en $16.330 (tamaño chico) y el tope del pack x2 es $6.600 c/u; además pesa >1 kg",
+   "mejor": null
   }
  ]
 }
