@@ -2607,6 +2607,97 @@
      "nota": "Juez y Abogado: DESCARTAR. Regla 4: el mismo pack x3 genérico está a $26.990 en Easy/Paris/Líder/Ripley y el rollo a $2.490 en MercadoLibre (2026-12-19); a ese precio la ganancia es ~$170 por venta y queda bajo $45.000. Además 'antimoho' puede ser biocida (ISP) y hay quejas de poca adhesión."
     }
    ]
+  },
+  {
+   "id": "G-040",
+   "caza_id": "C-039",
+   "nombre": "Gafas multifocales fotocromáticas (lectura + lejos) — pack x3",
+   "que_es": "Lentes de lectura multifocales/progresivos con cristal que se oscurece al sol; un solo par para leer, pantalla y lejos. Se vende de a 3 (casa, auto, cartera / pareja).",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "10+ tiendas (bienbuenochile.com, Detodo.cl, Topicks, nexolabmarket.com, fokus-cl.shop, Yo lo Quiero, Trendo, plugsymarket.com, gyrasol)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=gafas%20multifocales&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-04",
+     "anuncios": 150,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "JATUN SHOP PERU (jatunshopperu.com) + ópticas",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=lentes%20multifocales&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-03",
+     "anuncios": 240,
+     "precio_local": ""
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/gafas-multifocales",
+     "desde": "2026-08-03",
+     "anuncios": 8,
+     "precio_local": "$22.990 (tachado $32.990)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/gafas-multifocales",
+     "desde": "2026-07-22",
+     "anuncios": 20,
+     "precio_local": "$29.990 (tachado $49.990)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, vista gratis)",
+     "url": "https://www.dropdata.app/dashboard-preview",
+     "desde": "2026-12-20",
+     "anuncios": 0,
+     "precio_local": "Lente Multifocal ID 198938, proveedor Esteban, $2.000, 90 ventas el 20-dic (puesto 21, ▲24)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "KairosChile",
+     "url": "https://kairoschile.com/products/lente-optico-smart-zoom-tr90",
+     "desde": "2026-11-24 (creado en la tienda)",
+     "anuncios": 0,
+     "precio_local": "$26.990 (puesto 4 en más vendidos)"
+    }
+   ],
+   "precio_venta_chile_clp": 22990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006374489756.html",
+    "precio_usd": 0,
+    "precio_clp_mostrado": 5500,
+    "vendidos": "3K+",
+    "nota": 4.5,
+    "obs": "$5.500 CLP mostrado incluye $1.044 de descuento nuevo comprador → normal ~$6.544; el modelo viene por aumento (+1,0 a +4,0)"
+   },
+   "multiplo": 0,
+   "puntaje": 82,
+   "legal": {
+    "veredicto": "no_pasa",
+    "fuente": "https://chile.justia.com/nacionales/leyes/ley-n-20-029/gdoc"
+   },
+   "cuenta_rapida": {
+    "nota": "Cuenta rápida pack x3 $59.990, costo $6.000 c/u: pasa en la calculadora (medio +$25.470), pero el legal lo tumba.",
+    "pasa": true,
+    "ganancia_medio": 25470
+   },
+   "estado": "descartado",
+   "motivo": "Legal no_pasa (filtro 2026-12-20): Ley 20.029 solo permite vender sin receta lentes de presbicia de una sola graduación; multifocal no calza. Promesa 'lectura + lejos' = salud (Meta/ISP). Mismo producto que G-002. Alternativa (lentes simples) en riesgo ISP y margen bajo.",
+   "creado": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-12-20",
+     "nota": "Legal no_pasa (filtro 2026-12-20): Ley 20.029 solo permite vender sin receta lentes de presbicia de una sola graduación; multifocal no calza. Promesa 'lectura + lejos' = salud (Meta/ISP). Mismo producto que G-002. Alternativa (lentes simples) en riesgo ISP y margen bajo."
+    }
+   ]
   }
  ]
 }
