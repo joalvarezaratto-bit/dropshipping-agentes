@@ -2698,6 +2698,106 @@
      "nota": "Legal no_pasa (filtro 2026-12-20): Ley 20.029 solo permite vender sin receta lentes de presbicia de una sola graduación; multifocal no calza. Promesa 'lectura + lejos' = salud (Meta/ISP). Mismo producto que G-002. Alternativa (lentes simples) en riesgo ISP y margen bajo."
     }
    ]
+  },
+  {
+   "id": "G-041",
+   "caza_id": "C-040",
+   "nombre": "Cargador reparador inteligente de baterías 12V (auto/moto) — pack x2",
+   "que_es": "Cargador automático 12V 6A con reparación por pulsos y pantalla LCD; se deja conectado a la batería del auto o moto y la mantiene cargada. Pack x2: uno por vehículo / regalo.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-26",
+     "anuncios": 14,
+     "precio_local": "$31.990 (tachado $63.980)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Saleclick",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-09",
+     "anuncios": 3,
+     "precio_local": "$29.900 (+ GPS de regalo)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-23",
+     "anuncios": 2,
+     "precio_local": "$34.990"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana (tienda)",
+     "url": "https://pulperiaurbana.cl/products/cargador-reparador-de-baterias-para-auto",
+     "desde": "2026-02-26",
+     "anuncios": 0,
+     "precio_local": "$31.990"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Saleclick (tienda)",
+     "url": "https://saleclick.cl/products/cargador-reparador-de-baterias-para-auto-1",
+     "desde": "2026-08-23",
+     "anuncios": 0,
+     "precio_local": "$29.900"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Topicks (tienda)",
+     "url": "https://topicks.cl/products/cargador-reparador-baterias-12v-voltapro",
+     "desde": "2026-11-23",
+     "anuncios": 0,
+     "precio_local": "$34.990"
+    }
+   ],
+   "precio_venta_chile_clp": 59990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008487547964.html",
+    "precio_usd": 15.5,
+    "vendidos": "sin dato en la lista",
+    "nota": "4,8 · CLP 14.500 (12V 6A con reparación)"
+   },
+   "multiplo": 0,
+   "puntaje": 70,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "condiciones": [
+     "Certificado SEC del mismo modelo, enchufe chileno 220V, rotulado y manual en español",
+     "No prometer 'repara/revive baterías'",
+     "Sin marcas ajenas",
+     "Protección polaridad/cortocircuito/sobrecarga comprobable",
+     "Confirmar con el dueño que 'baterías de vehículos fuera' no incluye cargadores (reglas_legales.md)"
+    ]
+   },
+   "cuenta_rapida": {
+    "pasa": false,
+    "medio_margen_pct": 12.1,
+    "nota": "ficha_decision --precio 59990 --usd 11.14 --envio_usd 240 --unidades 30 (costo Alibaba ESTIMADO); pesimista pierde; pack x2 sin descuento frente a 2 sueltos de Saleclick $59.800"
+   },
+   "riesgos": [
+    "SEC (cargador a 220V)",
+    "pack sin descuento real",
+    "stock 30 packs ≈ $808.000 supera el presupuesto: no proponer"
+   ],
+   "estado": "busca_proveedor",
+   "motivo": "Cuenta cerca (medio +12%) con costo estimado; falta proveedor chileno/SEC con precio real",
+   "creado": "2026-12-20",
+   "historial": [
+    {
+     "fecha": "2026-12-20",
+     "nota": "Creado desde C-040. Filtro: en_riesgo (SEC). Tarea Buscador: proveedor en Chile con SEC y precio real."
+    }
+   ]
   }
  ]
 }

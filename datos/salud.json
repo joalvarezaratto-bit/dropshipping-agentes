@@ -1,20 +1,20 @@
 {
- "fecha": "2026-12-20T16:30:11Z",
+ "fecha": "2026-12-20T20:30:02Z",
  "estado": "bien",
  "graves": 0,
  "avisos": 0,
  "problemas": [],
  "conteo": {
-  "candidatos": 39,
-  "ganadores": 40,
-  "en_busca_proveedor": 0,
+  "candidatos": 40,
+  "ganadores": 41,
+  "en_busca_proveedor": 1,
   "fichas_listas": 0,
   "tiendas_seguidas": 26,
   "tiendas_revisadas": 26,
   "senales_espia": 76,
   "en_espera": 6,
-  "packs_probados": 36,
+  "packs_probados": 40,
   "packs_que_pasan": 2,
-  "pistas_pendientes": 1
+  "pistas_pendientes": 0
  }
 }

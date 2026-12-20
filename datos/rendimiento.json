@@ -38,6 +38,15 @@
    "valor": 12.2
   },
   {
+   "fuente": "banco_mapa",
+   "candidatos": 1,
+   "sobreviven_turno": 1,
+   "con_ficha": 0,
+   "listas": 0,
+   "puntaje_promedio": 70,
+   "valor": 12.0
+  },
+  {
    "fuente": "tienda_seguida",
    "candidatos": 3,
    "sobreviven_turno": 0,
@@ -57,8 +66,7 @@
   }
  ],
  "sin_datos_aun": [
-  "banco_mapa",
   "pista"
  ],
- "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): banco_mapa, pista."
+ "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): pista."
 }
