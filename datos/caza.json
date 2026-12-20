@@ -2433,6 +2433,61 @@
     "pulidora para auto PE: el anunciante grande (MonoCar) vende un compuesto pulidor, no la máquina; sin tienda chilena"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (TendFlux, Yoloquiero, H y T) no cambiaron y sus 3 packs pendientes no tienen sentido. El banco de Perú y Chile y las búsquedas por precio solo trajeron marcas, productos ya vistos (adaptador CarPlay = C-036, hidrolavadora) o cosas bajo $45.000."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "03:30",
+   "fuentes": [
+    "meta",
+    "banco",
+    "espia",
+    "rescate",
+    "mayorista"
+   ],
+   "paises": [
+    "EC",
+    "CL",
+    "MX"
+   ],
+   "leidos": 250,
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tiendafaroexpress.com",
+    "buenasofertas.shop"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 0,
+    "NUEVO": 26,
+    "SACADO": 0
+   },
+   "banco": [
+    "esmeril angular inalámbrico EC",
+    "cargador reparador de baterías EC",
+    "máquina de abdominales EC",
+    "barra de dominadas CL",
+    "motosierra inalámbrica CL"
+   ],
+   "packs": [],
+   "espera": [
+    "RelaxDrive asiento masajeador (agregado)"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Máquina de boxeo musical de pared (Bluetooth + guantes): venta fuerte (7 tiendas CL con el mismo producto: Topicks $44.990 desde 2025-11-12, Tienda Valkyria $39.990 con anuncios desde ~21-jul-2026, Pulpería Urbana $47.990, Spezial $35.990, Aura Festiva, Vellyka; EC KZM Store US$49,99 desde ~6-ago), pero no pasa la cuenta: Dropi $16.990 (dato 2026-12-14) → 9,4% medio a $44.990 y 0,6% al precio del rival del mismo modelo ($39.990, Valkyria); mayorista Alibaba ~CLP 10.900/u (Shantou Pinchi Toys, MOQ 1, 4,6/5 con 211 opiniones) → $27.367 puesto con envío aéreo estimado de 1 kg, medio -22,8% a $39.990. Puntaje 46. Se revisaría solo si aparece en Dropi a ≤ ~$12.000",
+    "Mini motosierra inalámbrica 6\" 2 baterías: 5 tiendas CL (A un Click 102 días $29.990, Alternativas Tools 166 días $34.990, Mavirezo $44.999 desde 10-dic, 1Click Store, LOI) pero el precio de los rivales está bajo $45.000 y nadie compra 2 motosierras (fuera por precio)",
+    "Cargador reparador de baterías: EC 5+ tiendas nuevas (<20 días) y Pulpería Urbana #1; ya probado en pack (no pasa)",
+    "Máquina de abdominales EC: CasaMiel US$58,90, Dropify, Multibox, todos <30 días y voluminosa",
+    "Asiento masajeador RelaxDrive (Faro Express $39.990, anuncios desde 18-dic; MX sin tiendas con 30+ días): a la lista de espera"
+   ],
+   "notas": [
+    "espía: el catálogo se leyó en el navegador (products.json público) pero no se pudo pasar entero a espia.py (la salida del navegador se corta a ~1.000 caracteres y la lectura desde la terminal da 429); se revisó a mano: Pulpería Urbana top 12 sin cambios (8 ESTABLE ya probados), Faro Express 25 productos nuevos 12–19 dic (verano: alfombra de agua, manguera, carpa, ventilador), Detodo solo agregó un suplemento. Historial de datos/espia no se actualizó esta ronda",
+    "precio: CL '54.990 paga al recibir' (6: autos, bebé, suplemento) y EC '49.99 pago contra entrega' (14: perfumes, crema, máquina de boxeo KZM)",
+    "sierra sable inalámbrica CL: 0 anuncios (Alternativas Tools la vende a $49.990 desde 2025-03)",
+    "fuente B (AliExpress/Amazon) no se hizo esta ronda; Dropdata no toca (antes de las 9:00); pistas y lista de espera sin pendientes"
+   ],
+   "resumen": "Ronda sin candidatos: la máquina de boxeo musical tiene venta probada (7 tiendas chilenas, hasta 13 meses, y Ecuador) pero no deja plata al precio del rival ni con Dropi ($16.990) ni con mayorista de Alibaba. La mini motosierra también vende en Chile pero bajo $45.000; las 3 tiendas espiadas no muestran señales nuevas aparte de productos de verano en prueba."
   }
  ],
  "candidatos": [
@@ -5138,21 +5193,21 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy)"
   },
   {
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
   },
   {
    "nombre": "Detodo",
    "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {
@@ -5308,6 +5363,13 @@
    "desde": "2026-09-29",
    "revisada": "2026-12-19",
    "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol"
+  },
+  {
+   "nombre": "Tienda Valkyria",
+   "url": "https://tiendavalkyria.com",
+   "desde": "2026-07-21",
+   "revisada": "",
+   "nota": "agregada 2026-12-20 desde Meta CL (máquina de boxeo / mini motosierra)"
   }
  ]
 }
