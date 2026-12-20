@@ -943,6 +943,85 @@
    "pasa": false,
    "motivo": "pack sin sentido: un calentador por ducha, nadie compra 2 o 3; además eléctrico de alto consumo (SEC)",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "Gafas Multifocales",
+   "precio_chile_suelto": 22990.0,
+   "url_chile": "https://trendochile.cl/products/gafas-multifocales",
+   "costo_unidad": {
+    "clp": 2000.0
+   },
+   "costo_url": "https://www.dropdata.app/dashboard-preview (Lente Multifocal ID 198938, Esteban, Dropi CL)",
+   "costo_es": "real (link)",
+   "pasa": true,
+   "mejor": {
+    "precio_pack": 59990,
+    "unidades": 3,
+    "por_unidad": 19997,
+    "pasa": true,
+    "margen_medio_pct": 42.5,
+    "gana_medio_clp": 25470,
+    "pesimista_clp": 12198
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": 29.9,
+     "gana_medio_clp": 13465,
+     "pesimista_clp": 343
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": true,
+     "margen_medio_pct": 34.9,
+     "gana_medio_clp": 17467,
+     "pesimista_clp": 4295
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": true,
+     "margen_medio_pct": 39.0,
+     "gana_medio_clp": 21468,
+     "pesimista_clp": 8246
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": true,
+     "margen_medio_pct": 42.5,
+     "gana_medio_clp": 25470,
+     "pesimista_clp": 12198
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "📱 Soporte Magnético para Celular 2x1",
+   "url_chile": "https://topicks.cl/products/x-soporte-celular-magnetico-x2",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: Topicks ya lo vende 2x1; un pack x2 serían 4 soportes",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "🤖 Aspiradora Robot Inteligente",
+   "url_chile": "https://topicks.cl/products/aspiradora-robot",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: nadie tiene 2 aspiradoras robot",
+   "mejor": null
   }
  ]
 }

@@ -45,6 +45,21 @@
    ],
    "senales": 2,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "productos": 8,
+   "mas_vendidos": [
+    "autopanel-prime",
+    "autopanelpro",
+    "autopanel-link-adaptador-inalambrico-carplay-android-auto",
+    "autopanel®-air-inflador-de-neumaticos-portatil",
+    "autopanelboost",
+    "cargador",
+    "autopanel®-link-pro"
+   ],
+   "senales": 2,
+   "error": ""
   }
  ],
  "productos": {
@@ -103,11 +118,12 @@
    "precios": {
     "2026-12-17": 74990,
     "2026-12-18": 74990.0,
-    "2026-12-19": 74990
+    "2026-12-19": 74990,
+    "2026-12-20": 74990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 139980
+   "tachado": 139980.0
   },
   "autopanel®-link-pro": {
    "t": "Adaptador 4 en 1 CarPlay y Android Auto Inalámbrico + Envío Gratis | A",
@@ -116,15 +132,17 @@
    "precios": {
     "2026-12-17": 59990,
     "2026-12-18": 59990.0,
-    "2026-12-19": 59990
+    "2026-12-19": 59990,
+    "2026-12-20": 59990.0
    },
    "puestos": {
     "2026-12-17": 7,
     "2026-12-18": 7,
-    "2026-12-19": 7
+    "2026-12-19": 7,
+    "2026-12-20": 7
    },
    "estado": "activo",
-   "tachado": 79990
+   "tachado": 79990.0
   },
   "cargador": {
    "t": "Cargador Rápido USB - AutoPanel®",
@@ -133,15 +151,17 @@
    "precios": {
     "2026-12-17": 9990,
     "2026-12-18": 9990.0,
-    "2026-12-19": 9990
+    "2026-12-19": 9990,
+    "2026-12-20": 9990.0
    },
    "puestos": {
     "2026-12-17": 6,
     "2026-12-18": 6,
-    "2026-12-19": 6
+    "2026-12-19": 6,
+    "2026-12-20": 6
    },
    "estado": "activo",
-   "tachado": 15990
+   "tachado": 15990.0
   },
   "autopanelboost": {
    "t": "Partidor de Batería + Envío Gratis | AutoPanel® Boost",
@@ -150,15 +170,17 @@
    "precios": {
     "2026-12-17": 93990,
     "2026-12-18": 93990.0,
-    "2026-12-19": 93990
+    "2026-12-19": 93990,
+    "2026-12-20": 93990.0
    },
    "puestos": {
     "2026-12-17": 5,
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 5
    },
    "estado": "activo",
-   "tachado": 149990
+   "tachado": 149990.0
   },
   "autopanel®-air-inflador-de-neumaticos-portatil": {
    "t": "Inflador Portátil para Neumáticos + Envío Gratis | AutoPanel® Air Resc",
@@ -167,15 +189,17 @@
    "precios": {
     "2026-12-17": 49990,
     "2026-12-18": 49990.0,
-    "2026-12-19": 49990
+    "2026-12-19": 49990,
+    "2026-12-20": 49990.0
    },
    "puestos": {
     "2026-12-17": 4,
     "2026-12-18": 4,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-20": 4
    },
    "estado": "activo",
-   "tachado": 79990
+   "tachado": 79990.0
   },
   "autopanel-link-adaptador-inalambrico-carplay-android-auto": {
    "t": "Adaptador CarPlay y Android Auto Inalámbrico + Envío Gratis | AutoPane",
@@ -184,15 +208,17 @@
    "precios": {
     "2026-12-17": 43990,
     "2026-12-18": 43990.0,
-    "2026-12-19": 43990
+    "2026-12-19": 43990,
+    "2026-12-20": 43990.0
    },
    "puestos": {
     "2026-12-17": 3,
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3
    },
    "estado": "activo",
-   "tachado": 69990
+   "tachado": 69990.0
   },
   "autopanel-prime": {
    "t": "Pantalla CarPlay y Android Auto 7\" + Cámara de Retroceso de Regalo + E",
@@ -201,15 +227,17 @@
    "precios": {
     "2026-12-17": 89990,
     "2026-12-18": 89990.0,
-    "2026-12-19": 89990
+    "2026-12-19": 89990,
+    "2026-12-20": 89990.0
    },
    "puestos": {
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
    },
    "estado": "activo",
-   "tachado": 144990
+   "tachado": 144990.0
   },
   "autopanelpro": {
    "t": "Pantalla CarPlay y Android Auto 10,2\" + Cámara de Retroceso de Regalo ",
@@ -218,15 +246,17 @@
    "precios": {
     "2026-12-17": 159990,
     "2026-12-18": 159990.0,
-    "2026-12-19": 159990
+    "2026-12-19": 159990,
+    "2026-12-20": 159990.0
    },
    "puestos": {
     "2026-12-17": 2,
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 2
    },
    "estado": "activo",
-   "tachado": 215980
+   "tachado": 215980.0
   }
  },
  "ultimas_senales": [
@@ -234,9 +264,9 @@
    "tienda": "autopanel.cl",
    "producto": "Adaptador 4 en 1 CarPlay y Android Auto Inalámbrico + Envío Gratis | A",
    "url": "https://autopanel.cl/products/autopanel®-link-pro",
-   "precio": 59990,
+   "precio": 59990.0,
    "creado": "2026-09-03",
-   "dias": 107,
+   "dias": 108,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "solo"
@@ -245,9 +275,9 @@
    "tienda": "autopanel.cl",
    "producto": "Inflador Portátil para Neumáticos + Envío Gratis | AutoPanel® Air Resc",
    "url": "https://autopanel.cl/products/autopanel®-air-inflador-de-neumaticos-portatil",
-   "precio": 49990,
+   "precio": 49990.0,
    "creado": "2026-02-12",
-   "dias": 310,
+   "dias": 311,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "solo"

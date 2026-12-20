@@ -2552,6 +2552,64 @@
     "Dropdata no toca (antes de las 9:00); pistas y lista de espera sin pendientes"
    ],
    "resumen": "Ronda sin candidatos: Colombia y España dieron poco en el banco (solo la picadora de carne eléctrica en 6 tiendas ES, pesada y sin Chile) y las búsquedas por precio repitieron productos vistos. Se rescató la limpiadora a vapor 2500W (top 3 de Valkyria) pero no deja plata ni con AliExpress ni con mayorista de Alibaba; el espía ahora puede leer catálogos completos."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "09:30",
+   "fuentes": [
+    "dropdata (vista gratis)",
+    "espía (Python, mismas URLs públicas que espia_tienda.js)",
+    "meta CL banco + precio",
+    "meta MX banco + precio",
+    "meta CL/PE 'gafas multifocales' (confirmación)",
+    "aliexpress más vendidos 'auto' (solo ampolletas LED: nada) y 'gafas multifocales fotocromaticas'",
+    "amazon: sitio bloqueado para Claude, saltado"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "PE"
+   ],
+   "leidos": 330,
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "topicks.cl",
+    "autopanel.cl",
+    "trendochile.cl"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 1,
+    "NUEVO": 2,
+    "SACADO": 0
+   },
+   "banco": [
+    "sopladora inalámbrica CL",
+    "chupón sacar abolladuras CL",
+    "molinillo eléctrico CL",
+    "combo tabla push up + rueda abdominal CL",
+    "organizador de maletero MX",
+    "mini procesador MX",
+    "esmeril angular inalámbrico MX",
+    "bicicleta estática plegable MX"
+   ],
+   "packs": [
+    "Gafas Multifocales (x3 $59.990 con Dropi $2.000: pasa, 42,5% medio)",
+    "Soporte Magnético 2x1 (sin sentido)",
+    "Aspiradora Robot (sin sentido)"
+   ],
+   "espera": [
+    "E-005"
+   ],
+   "candidatos": [
+    "C-039"
+   ],
+   "debiles": [
+    "Ventilador/calefactor 2 en 1: 14 tiendas CL pero 11 desde dic y todas bajo $45.000 → lista de espera E-005",
+    "Esmeril/combo inalámbrico MX: 5 vendedores chicos, solo 2 con 30+ días y sin tiendas CL",
+    "Trendo nuevos: masajeador cuello con calor $26.990 y guantes húmedos mascotas $22.990 (NUEVO: vigilar)"
+   ],
+   "resumen": "Las gafas multifocales fotocromáticas tienen la prueba más fuerte de la ronda (10+ tiendas en Chile desde junio, Perú desde julio, top 3 en Topicks y Trendo, 90 ventas/día en Dropi a $2.000) y pasan en pack x3 a $59.990. El banco de CL/MX y las búsquedas por precio no dieron nada nuevo; el calefactor 2 en 1 quedó en espera por precio bajo el rango."
   }
  ],
  "candidatos": [
@@ -5068,17 +5126,97 @@
    ],
    "puntaje": 76,
    "nivel": "fuerte"
+  },
+  {
+   "id": "C-039",
+   "fecha": "2026-12-20",
+   "nombre": "Gafas multifocales fotocromáticas (lectura + lejos) — pack x3",
+   "que_es": "Lentes de lectura multifocales/progresivos con cristal que se oscurece al sol; un solo par para leer, pantalla y lejos. Se vende de a 3 (casa, auto, cartera / pareja).",
+   "por_que_ganador": "Meta CL ~150 anuncios activos de 10+ tiendas distintas, la más antigua desde 2026-06-04 (El Rincón de la Belleza/bienbuenochile y Detodo.cl), Topicks 20 anuncios desde 2026-07-29, Reseña de Karla 23 anuncios desde 2026-10-16; Perú también (Jatun Shop desde 2026-07-03). En el espía: puesto 3 en Topicks (151 días) y puesto 2 en Trendo (139 días). Dropdata Chile: 'Lente Multifocal' 90 ventas el 20-dic, costo Dropi $2.000.",
+   "fuente": "pack",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "10+ tiendas (bienbuenochile.com, Detodo.cl, Topicks, nexolabmarket.com, fokus-cl.shop, Yo lo Quiero, Trendo, plugsymarket.com, gyrasol)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=gafas%20multifocales&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-06-04",
+     "anuncios": 150,
+     "precio_local": ""
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "JATUN SHOP PERU (jatunshopperu.com) + ópticas",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=lentes%20multifocales&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-03",
+     "anuncios": 240,
+     "precio_local": ""
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Trendo Chile",
+     "url": "https://trendochile.cl/products/gafas-multifocales",
+     "desde": "2026-08-03",
+     "anuncios": 8,
+     "precio_local": "$22.990 (tachado $32.990)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://topicks.cl/products/gafas-multifocales",
+     "desde": "2026-07-22",
+     "anuncios": 20,
+     "precio_local": "$29.990 (tachado $49.990)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Dropdata (Dropi Chile, vista gratis)",
+     "url": "https://www.dropdata.app/dashboard-preview",
+     "desde": "2026-12-20",
+     "anuncios": 0,
+     "precio_local": "Lente Multifocal ID 198938, proveedor Esteban, $2.000, 90 ventas el 20-dic (puesto 21, ▲24)"
+    }
+   ],
+   "precio_venta_chile_clp": 22990,
+   "precio_venta_es": "real (Trendo Chile $22.990 suelto: https://trendochile.cl/products/gafas-multifocales); nuestro pack x3 sugerido $59.990",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006374489756.html",
+    "precio_usd": 0,
+    "precio_clp_mostrado": 5500,
+    "vendidos": "3K+",
+    "nota": 4.5,
+    "obs": "$5.500 CLP mostrado incluye $1.044 de descuento nuevo comprador → normal ~$6.544; el modelo viene por aumento (+1,0 a +4,0)"
+   },
+   "costo_dropi_clp": 2000,
+   "pack": {
+    "unidades": 3,
+    "precio_pack_sugerido": 59990
+   },
+   "multiplo": 0,
+   "alertas": [
+    "el aumento (+1,0…+4,0) funciona como talla: confirmar si el proveedor Dropi lo ofrece en un solo aumento o por variante",
+    "sin promesas médicas ni de 'corregir la vista' (óptica)",
+    "costo Dropi visto en Dropdata (nombre corto): el Buscador de proveedores confirma que es el mismo modelo fotocromático",
+    "competencia fuerte en Chile (10+ tiendas)"
+   ],
+   "puntaje": 82,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-19",
-  "fuente": "https://www.dropdata.app/productos-ganadores-dropi/chile + /dashboard-preview (vista gratis, solo lectura; no se abrieron llaves nuevas)",
-  "nota": "Cierre 18-dic: 18.312 u., 1.035 productos, 88 proveedores; 19-dic 18.586 u. Nombres del top 25 ocultos salvo #7 Pack pastilla lavadora x24 (Vida y Hogar, $1.600), #8 Carillas Snap On Smile (Mario, $2.500), #9 Pack 30 bolsas herméticas (Vida y Hogar, $3.800). Abiertos del día: #1 Masajeador con ventosa (Smartdrop, ID 114307, $9.000, 234 ventas, subió 138 puestos; en Meta CL Antonia te Sugiere desde 17-oct y 4 tiendas más a $27.990–29.990: ya estaba en vistos), Colgante mata mosquitos (#12, $2.500), Antena digital (#14), Aire acondicionado anti frío (#37, Meibo $13.800), resto vetados (colágeno, magnesio, linfático) o baratos.",
+  "fecha": "2026-12-20",
+  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura; sin abrir llaves nuevas)",
+  "nota": "Cierre 19-dic: 18.586 u., 1.048 productos, 82 proveedores; 20-dic parcial 13.807 u. Top 25 (14 días) oculto salvo #20 Antena HD TV Digital (Oferfly $2.000, 1.005) y #23 Mascarilla Max Belle x5 (Jimy $2.000, 967). Abiertos en ventas del día: Cuchillo de chef fino (Valentina $2.228), Glucora (vetado), Colgante mata mosquitos (Vida y Hogar $2.500), Pack 40 bolsas herméticas ($3.500), Lente Multifocal (Esteban $2.000, 90/día ▲24 → C-039), Calentador Ventilador Eléctrico (Tao ID 120997 $11.000, 77/día ▲59 → espera E-005), oxímetro, marcadores mágicos, magnesio/colágeno (vetados), lentes One Power, pastillas lavadora.",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2182,
+    "ventas_14d": 2399,
     "precio_proveedor": 5800,
     "proveedor": ""
    },
@@ -5092,162 +5230,162 @@
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 1987,
+    "ventas_14d": 2049,
     "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 1860,
-    "precio_proveedor": 6500,
+    "ventas_14d": 2030,
+    "precio_proveedor": 4643,
     "proveedor": ""
    },
    {
     "puesto": 5,
     "nombre": "oculto",
-    "ventas_14d": 1838,
-    "precio_proveedor": 4679,
+    "ventas_14d": 1946,
+    "precio_proveedor": 6500,
     "proveedor": ""
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 1714,
-    "precio_proveedor": 4990,
+    "ventas_14d": 1707,
+    "precio_proveedor": 1600,
     "proveedor": ""
    },
    {
     "puesto": 7,
-    "nombre": "Pack Pastilla Lavadora X24 Unid. 2 Caj",
-    "ventas_14d": 1707,
-    "precio_proveedor": 1600,
-    "proveedor": "Vida Y Hogar Spa"
+    "nombre": "oculto",
+    "ventas_14d": 1699,
+    "precio_proveedor": 2500,
+    "proveedor": ""
    },
    {
     "puesto": 8,
-    "nombre": "CARILLAS DENTALES-SNAPON SMILE",
-    "ventas_14d": 1699,
-    "precio_proveedor": 2500,
-    "proveedor": "Mario"
+    "nombre": "oculto",
+    "ventas_14d": 1598,
+    "precio_proveedor": 1709,
+    "proveedor": ""
    },
    {
     "puesto": 9,
-    "nombre": "Pack 30 Bolsas Herméticas Reutilizables",
-    "ventas_14d": 1567,
-    "precio_proveedor": 3800,
-    "proveedor": "Vida Y Hogar Spa"
+    "nombre": "oculto",
+    "ventas_14d": 1493,
+    "precio_proveedor": 3500,
+    "proveedor": ""
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1541,
-    "precio_proveedor": 11500,
+    "ventas_14d": 1474,
+    "precio_proveedor": 6200,
     "proveedor": ""
    },
    {
     "puesto": 11,
     "nombre": "oculto",
-    "ventas_14d": 1512,
+    "ventas_14d": 1386,
     "precio_proveedor": 11500,
     "proveedor": ""
    },
    {
     "puesto": 12,
     "nombre": "oculto",
-    "ventas_14d": 1494,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1384,
+    "precio_proveedor": 11500,
     "proveedor": ""
    },
    {
     "puesto": 13,
     "nombre": "oculto",
-    "ventas_14d": 1466,
-    "precio_proveedor": 1700,
+    "ventas_14d": 1348,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 14,
     "nombre": "oculto",
-    "ventas_14d": 1430,
-    "precio_proveedor": 6200,
+    "ventas_14d": 1300,
+    "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
     "puesto": 15,
     "nombre": "oculto",
-    "ventas_14d": 1361,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1275,
+    "precio_proveedor": 3800,
     "proveedor": ""
    },
    {
     "puesto": 16,
-    "nombre": "oculto",
-    "ventas_14d": 1192,
-    "precio_proveedor": 2000,
+    "nombre": "oculto (probable Cuchillo de chef fino)",
+    "ventas_14d": 1181,
+    "precio_proveedor": 2228,
     "proveedor": ""
    },
    {
     "puesto": 17,
     "nombre": "oculto",
-    "ventas_14d": 1182,
-    "precio_proveedor": 2000,
+    "ventas_14d": 1120,
+    "precio_proveedor": 5500,
     "proveedor": ""
    },
    {
     "puesto": 18,
     "nombre": "oculto",
-    "ventas_14d": 1139,
-    "precio_proveedor": 5500,
+    "ventas_14d": 1048,
+    "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
     "puesto": 19,
     "nombre": "oculto",
-    "ventas_14d": 1104,
-    "precio_proveedor": 2228,
+    "ventas_14d": 1029,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 20,
-    "nombre": "oculto",
-    "ventas_14d": 1013,
-    "precio_proveedor": 4500,
-    "proveedor": ""
+    "nombre": "Antena Hd De Televisión Digital Smart Tv",
+    "ventas_14d": 1005,
+    "precio_proveedor": 2000,
+    "proveedor": "Importadora Oferfly"
    },
    {
     "puesto": 21,
     "nombre": "oculto",
-    "ventas_14d": 981,
+    "ventas_14d": 997,
     "precio_proveedor": 5990,
     "proveedor": ""
    },
    {
     "puesto": 22,
     "nombre": "oculto",
-    "ventas_14d": 974,
-    "precio_proveedor": 5000,
+    "ventas_14d": 996,
+    "precio_proveedor": 700,
     "proveedor": ""
    },
    {
     "puesto": 23,
-    "nombre": "oculto",
-    "ventas_14d": 972,
-    "precio_proveedor": 3500,
-    "proveedor": ""
+    "nombre": "MASCARILLA FACIAL MAX BELLE X5",
+    "ventas_14d": 967,
+    "precio_proveedor": 2000,
+    "proveedor": "Jimy"
    },
    {
     "puesto": 24,
     "nombre": "oculto",
-    "ventas_14d": 968,
-    "precio_proveedor": 700,
+    "ventas_14d": 913,
+    "precio_proveedor": 5500,
     "proveedor": ""
    },
    {
     "puesto": 25,
     "nombre": "oculto",
-    "ventas_14d": 910,
-    "precio_proveedor": 2000,
+    "ventas_14d": 894,
+    "precio_proveedor": 5000,
     "proveedor": ""
    }
   ]
@@ -5327,7 +5465,7 @@
    "nombre": "Topicks",
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba"
   },
   {
@@ -5341,14 +5479,14 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
   },
   {
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {

@@ -246,6 +246,11 @@
      "fecha": "2026-12-19",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 4,
+     "con_30_dias": 1
     }
    }
   },
@@ -274,7 +279,13 @@
   {
    "t": "chupón sacar abolladuras",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 2,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "compresor de aire portátil",
@@ -453,6 +464,11 @@
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 5,
+     "con_30_dias": 2
     }
    }
   },
@@ -562,7 +578,13 @@
   {
    "t": "sopladora inalámbrica",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 2,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "malla mosquitera magnética",
@@ -781,6 +803,11 @@
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -831,7 +858,13 @@
   {
    "t": "molinillo eléctrico",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 6,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "proyector portátil",
@@ -1110,6 +1143,11 @@
      "fecha": "2026-12-20",
      "tiendas": 2,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -1168,7 +1206,13 @@
   {
    "t": "combo tabla push up + rueda abdominal",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "sartén doble para tortillas",
