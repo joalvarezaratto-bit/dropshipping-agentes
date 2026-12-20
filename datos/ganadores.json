@@ -2594,13 +2594,17 @@
     "Sodimac vendía la cinta suelta a $12.990 (dato del 2026-12-11, G-006): x3 = $38.970 < pack $54.990. Verificar que sea el mismo modelo",
     "Pasa solo con rollo angosto 2,2 cm"
    ],
-   "estado": "busca_proveedor",
-   "motivo": "Cuenta del pack pasa; falta verificar Sodimac y proveedor (tarea del Mac).",
+   "estado": "descartado",
+   "motivo": "Regla 4: el mismo pack x3 genérico está a $26.990 en Easy/Paris/Líder/Ripley y el rollo a $2.490 en MercadoLibre (2026-12-19); a ese precio la ganancia es ~$170 por venta y queda bajo $45.000. Además 'antimoho' puede ser biocida (ISP) y hay quejas de poca adhesión.",
    "creado": "2026-12-19",
    "historial": [
     {
      "fecha": "2026-12-19",
      "nota": "Turno: pack x3 pasa la cuenta (34,8% medio). Tarea Buscador: confirmar precio/modelo Sodimac y proveedor con contacto."
+    },
+    {
+     "fecha": "2026-12-20",
+     "nota": "Juez y Abogado: DESCARTAR. Regla 4: el mismo pack x3 genérico está a $26.990 en Easy/Paris/Líder/Ripley y el rollo a $2.490 en MercadoLibre (2026-12-19); a ese precio la ganancia es ~$170 por venta y queda bajo $45.000. Además 'antimoho' puede ser biocida (ISP) y hay quejas de poca adhesión."
     }
    ]
   }

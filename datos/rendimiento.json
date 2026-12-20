@@ -11,6 +11,15 @@
    "valor": 20.8
   },
   {
+   "fuente": "pack",
+   "candidatos": 1,
+   "sobreviven_turno": 0,
+   "con_ficha": 1,
+   "listas": 0,
+   "puntaje_promedio": 86,
+   "valor": 16.1
+  },
+  {
    "fuente": "espia",
    "candidatos": 1,
    "sobreviven_turno": 0,
@@ -18,15 +27,6 @@
    "listas": 0,
    "puntaje_promedio": 79,
    "valor": 15.4
-  },
-  {
-   "fuente": "pack",
-   "candidatos": 1,
-   "sobreviven_turno": 1,
-   "con_ficha": 0,
-   "listas": 0,
-   "puntaje_promedio": 86,
-   "valor": 13.6
   },
   {
    "fuente": "meta_frase",
@@ -60,5 +60,5 @@
   "banco_mapa",
   "pista"
  ],
- "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): banco_mapa, pista."
+ "consejo": "Más tiempo a: dropdata, pack. Probar sí o sí (nuevas): banco_mapa, pista."
 }

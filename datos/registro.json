@@ -5952,6 +5952,21 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya hecha hoy. C-038 (pack cinta selladora) pasa la cuenta y queda G-039 en busca_proveedor; falta confirmar Sodimac y proveedor desde el Mac."
+  },
+  {
+   "inicio": "2026-12-20T00:28:53Z",
+   "fin": "2026-12-20T00:40:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-039",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [],
+   "resumen": "Escuela ya dada hoy. G-039 (cinta selladora) cerrado como DESCARTAR por Juez y Abogado: mismo pack a $26.990 en tiendas grandes. Pista de kit no comparable al Cazador."
   }
  ]
 }
