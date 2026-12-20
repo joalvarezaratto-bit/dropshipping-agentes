@@ -2488,6 +2488,70 @@
     "fuente B (AliExpress/Amazon) no se hizo esta ronda; Dropdata no toca (antes de las 9:00); pistas y lista de espera sin pendientes"
    ],
    "resumen": "Ronda sin candidatos: la máquina de boxeo musical tiene venta probada (7 tiendas chilenas, hasta 13 meses, y Ecuador) pero no deja plata al precio del rival ni con Dropi ($16.990) ni con mayorista de Alibaba. La mini motosierra también vende en Chile pero bajo $45.000; las 3 tiendas espiadas no muestran señales nuevas aparte de productos de verano en prueba."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "06:30",
+   "fuentes": [
+    "espia",
+    "banco",
+    "meta",
+    "rescate",
+    "mayorista",
+    "pack",
+    "aliexpress"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL"
+   ],
+   "leidos": 265,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "tiendavalkyria.com",
+    "eldecoro.com",
+    "buenacompraonline.com"
+   ],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "removedor de rayones CO",
+    "mini procesador CO",
+    "bicicleta estática plegable CO",
+    "sierra caladora CO",
+    "removedor de rayones ES",
+    "picadora eléctrica ES",
+    "banco de pesas plegable ES",
+    "esmeril angular inalámbrico ES",
+    "moledora de carne eléctrica CL"
+   ],
+   "packs": [
+    "BOLSA PARA LAVAR ZAPATOS EN LAVADORA (LLEVA 2, PAGA 1) | LAV (no pasa: 5,1% medio)",
+    "CALENTADOR DE AGUA CON DUCHA ULTRA RÁPIDO (sin sentido)"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "Limpiadora a vapor 2500W (rescate; Valkyria #3 en más vendidos a $42.990, creada 2026-03-11; 5 tiendas CL desde may-2026): no pasa ni con AliExpress ($16.700 → 6,7% medio a $42.990) ni con mayorista Alibaba (Suzhou Yunrui / Cixi Meizhi 2500W CLP 13.473–14.509, MOQ 8; con envío aéreo ESTIMADO 1,8 kg/u queda en $39.590 puesto → -39% medio)",
+    "Cortadora/desbrozadora inalámbrica 48V 2 baterías (Valkyria #6 a $39.990 desde 2025-12-07 y versión nueva con ruedas a $46.990 creada 2026-11-26; ~10 tiendas CL): bajo/al borde de $45.000, AliExpress $45.400+, voluminosa y de temporada; mayorista no se probó por peso",
+    "Picadora/moledora de carne eléctrica ES (All Hogar desde 18-sep, Tienda Contrareembolso desde 8-oct, Parafax 7 anuncios y TritaForce desde dic): 0 anuncios en Chile, pero pesada (3+ kg); queda en el banco",
+    "Adaptador sierra caladora para taladro CO (Viral Compras desde 24-sep, Nova Hogar 5 anuncios desde 5-dic): accesorio barato (Valkyria lo tiene), fuera por precio"
+   ],
+   "notas": [
+    "espía: el truco nuevo funciona — poner window._espia como texto de la página y leerlo con get_page_text (no se corta). Valkyria (primera lectura, 54 productos, top 40) guardada en datos/espia; en_rango (91 nombres viejos) no se copió por largo: la próxima lectura puede marcarlos como NUEVO por error",
+    "intento de pasar datos a un receptor local (127.0.0.1) se colgó: Chrome pide permiso de red local; se abandonó y se detuvo el receptor",
+    "El Decoro y Compra Ideal (espiadas ayer): top 10 igual; El Decoro solo agregó 4 juguetes de Navidad a $19.990–24.990",
+    "tiendas sin url: Goldenfy = goldenfy.cl (mascarillas, cosmético: fuera); Room Essentials y Casa Pavic venden solo por WhatsApp/Instagram",
+    "precio: ES '\"49,99\" contra reembolso' (~400; 68 leídos): pedaleadora Jupplies desde 25-ago (ya vista), Cuidalia limpieza sin químicos (ya vista), NAD+ (suplemento), pulseras; CO '\"pago contra entrega\" herramienta' (~890): casi todo WhatsApp/marcas",
+    "fuente B: Amazon Movers & Shakers bloqueado para Chrome; se usó AliExpress más vendidos 'auto' (ampolletas LED por socket, cintas y protectores bajo $5.000: nada)",
+    "Dropdata no toca (antes de las 9:00); pistas y lista de espera sin pendientes"
+   ],
+   "resumen": "Ronda sin candidatos: Colombia y España dieron poco en el banco (solo la picadora de carne eléctrica en 6 tiendas ES, pesada y sin Chile) y las búsquedas por precio repitieron productos vistos. Se rescató la limpiadora a vapor 2500W (top 3 de Valkyria) pero no deja plata ni con AliExpress ni con mayorista de Alibaba; el espía ahora puede leer catálogos completos."
   }
  ],
  "candidatos": [
@@ -5219,30 +5283,30 @@
   },
   {
    "nombre": "Goldenfy",
-   "url": "",
+   "url": "https://goldenfy.cl",
    "desde": "2026-08-25",
-   "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: Goldenfy Co en Meta CL (~160 anuncios desde 25-ago-2026): pulseras religiosas = bisutería, fuera de categoría"
+   "revisada": "2026-12-20",
+   "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta"
   },
   {
    "nombre": "Room Essentials",
    "url": "",
    "desde": "2026-07-01",
-   "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: Meta CL \"room essentials\" (~320): solo ruido (SHEIN HOME, anuncios en inglés); no se encontró tienda chilena"
+   "revisada": "2026-12-20",
+   "nota": "sin web: anuncios llevan a WhatsApp (desde 30-jun-2026)"
   },
   {
    "nombre": "Compra Ideal",
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic)"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX)"
   },
   {
@@ -5347,8 +5411,8 @@
    "nombre": "Casa Pavic",
    "url": "",
    "desde": "2026-02-08",
-   "revisada": "2026-12-18",
-   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-18: solo Instagram, fundas de sillas/sofá a medida (taller propio, no dropshipping): no espiable"
+   "revisada": "2026-12-20",
+   "nota": "sin web: anuncios llevan a Instagram (desde 7-feb-2026)"
   },
   {
    "nombre": "SaleClick",
@@ -5368,7 +5432,7 @@
    "nombre": "Tienda Valkyria",
    "url": "https://tiendavalkyria.com",
    "desde": "2026-07-21",
-   "revisada": "",
+   "revisada": "2026-12-20",
    "nota": "agregada 2026-12-20 desde Meta CL (máquina de boxeo / mini motosierra)"
   }
  ]

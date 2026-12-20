@@ -890,6 +890,59 @@
    "pasa": false,
    "motivo": "pack sin sentido: aparato de ejercicio que nadie tiene repetido",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "BOLSA PARA LAVAR ZAPATOS EN LAVADORA (LLEVA 2, PAGA 1) | LAV",
+   "precio_chile_suelto": 19990.0,
+   "url_chile": "https://eldecoro.com/products/bolsa-para-lavar-zapatos-en-lavadora-lleva-2-paga-1-lavix™",
+   "costo_unidad": {
+    "usd": 7.0,
+    "envio_usd": 0.0
+   },
+   "costo_url": "https://es.aliexpress.com/w/wholesale-bolsa-lavar-zapatos-lavadora.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 49990,
+    "unidades": 3,
+    "por_unidad": 16663,
+    "pasa": false,
+    "margen_medio_pct": 5.1,
+    "gana_medio_clp": 2559,
+    "pesimista_clp": -13446
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -3.2,
+     "gana_medio_clp": -1443,
+     "pesimista_clp": -17398
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 5.1,
+     "gana_medio_clp": 2559,
+     "pesimista_clp": -13446
+    }
+   ],
+   "motivo": "el mejor pack deja 5.1% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "CALENTADOR DE AGUA CON DUCHA ULTRA RÁPIDO",
+   "url_chile": "https://innovartesantiago.com/products/calentador-de-agua-con-ducha-ultra-rapido",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: un calentador por ducha, nadie compra 2 o 3; además eléctrico de alto consumo (SEC)",
+   "mejor": null
   }
  ]
 }
