@@ -261,6 +261,11 @@
      "fecha": "2026-12-20",
      "tiendas": 4,
      "con_30_dias": 2
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 3,
+     "con_30_dias": 3
     }
    }
   },
@@ -272,6 +277,11 @@
      "fecha": "2026-12-19",
      "tiendas": 2,
      "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -505,6 +515,16 @@
      "fecha": "2026-12-20",
      "tiendas": 4,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -830,6 +850,11 @@
      "con_30_dias": 0
     },
     "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "ES": {
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
@@ -1183,6 +1208,11 @@
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 1,
+     "con_30_dias": 0
     }
    }
   },
@@ -1199,6 +1229,11 @@
      "fecha": "2026-12-20",
      "tiendas": 3,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -1258,6 +1293,22 @@
    "t": "sartén doble para tortillas",
    "cat": "cocina",
    "paises": {}
+  },
+  {
+   "t": "llave de impacto inalámbrica",
+   "cat": "herramientas",
+   "paises": {
+    "MX": {
+     "fecha": "2026-12-20",
+     "tiendas": 8,
+     "con_30_dias": 5
+    },
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 5,
+     "con_30_dias": 1
+    }
+   }
   }
  ],
  "actualizado": "2026-12-20"

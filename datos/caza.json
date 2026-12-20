@@ -2666,6 +2666,66 @@
     "KairosChile (anuncia '59.990 envío gratis'): casi todo suplementos y gotas (prohibido); solo suma una tienda más de gafas multifocales para C-039"
    ],
    "resumen": "Ronda sin candidatos: el banco de Colombia y Ecuador trajo sobre todo ruido (marcas, ferreterías, cursos) y la única señal limpia, el organizador de maletero de Señora Oferta en Colombia, todavía no cumple 30 días y quedó en espera. Las búsquedas por precio en Chile mostraron casi solo suplementos; el espía de Colores Shop, Global Goods y Paga en tu Casa confirma productos estables bajo $25.000 que no pasan en pack."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "15:30",
+   "fuentes": [
+    "pista G-040 (meta CL+MX)",
+    "espía (Python, mismas URLs públicas que espia_tienda.js)",
+    "meta ES banco",
+    "meta MX banco",
+    "meta CL precio ('44.990' pagas al recibir, '49.990' contra entrega, '49.990' envío gratis)",
+    "meta CL/MX 'llave de impacto' (confirmación espía)",
+    "mapa: 'cargador batería auto' CL",
+    "aliexpress (llave de impacto, cargador reparador)",
+    "alibaba mayorista (llave de impacto, cargador)",
+    "packs"
+   ],
+   "paises": [
+    "ES",
+    "MX",
+    "CL"
+   ],
+   "leidos": 420,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "tiendaaunclickchile.com",
+    "alternativastools.cl",
+    "innovartesantiago.com"
+   ],
+   "senales": {
+    "ESTABLE": 10,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "organizador de maletero ES",
+    "mini procesador ES",
+    "sierra caladora ES",
+    "bicicleta estática plegable ES",
+    "soporte celular auto MX",
+    "sierra caladora MX",
+    "colchoneta yoga MX",
+    "llave de impacto inalámbrica CL/MX (nueva)",
+    "cargador reparador de baterías CL"
+   ],
+   "packs": [
+    "HIDROLAVADORA CON 2 BATERÍAS Y ACCESORIOS (sin sentido)",
+    "TALADRO INALÁMBRICO 2 BATERÍAS 48V (sin sentido)",
+    "MINI MOTOSIERRA 6\" (sin sentido)",
+    "Cargador Reparador Inteligente de Baterías (AliExpress no pasa, 3,9%)"
+   ],
+   "espera": [],
+   "candidatos": [
+    "C-040"
+   ],
+   "debiles": [
+    "Llave de impacto inalámbrica 350Nm 2 baterías (Alternativas Tools $49.990, puesto 1, anuncios desde 2026-06-14; MX 5+ tiendas 30+ días): costo — AliExpress ~$38.200 y mayorista 5 kg con envío aéreo → pierde",
+    "Organizador de maletero ES: 3 tiendas 30+ días pero ya en vistos/espera"
+   ],
+   "resumen": "El mapa (cargador reparador de baterías: 8 tiendas afuera, pocas en Chile) llevó a C-040: Pulpería Urbana lo tiene en el puesto 1 con anuncios desde agosto, más Saleclick y Topicks; solo pasa en pack x2 a $59.990 con costo mayorista estimado (12% medio). La llave de impacto de Alternativas Tools (puesto 1, $49.990, también fuerte en México) se cayó por costo, y la pista de lentes simples no existe en el mercado."
   }
  ],
  "candidatos": [
@@ -5271,6 +5331,100 @@
    ],
    "puntaje": 82,
    "nivel": "fuerte"
+  },
+  {
+   "id": "C-040",
+   "fecha": "2026-12-20",
+   "nombre": "Cargador reparador inteligente de baterías 12V (auto/moto) — pack x2",
+   "que_es": "Cargador automático 12V 6A con reparación por pulsos y pantalla LCD; se deja conectado a la batería del auto o moto y la mantiene cargada. Pack x2: uno por vehículo / regalo.",
+   "por_que_ganador": "Pulpería Urbana lo tiene en el puesto 1 de más vendidos (espía 17–19 dic, producto creado 2026-02-26) con 14 anuncios activos en Meta CL desde 2026-08-26; Saleclick lo vende desde 2026-08-23 (puesto 6, anuncios desde 2026-11-09) y Topicks lanzó VoltaPro el 2026-11-23. 3 tiendas chilenas, la más antigua con ~116 días de anuncios. Banco: 8 tiendas fuera de Chile ('cargador reparador de baterías').",
+   "fuente": "banco_mapa",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-26",
+     "anuncios": 14,
+     "precio_local": "$31.990 (tachado $63.980)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Saleclick",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-09",
+     "anuncios": 3,
+     "precio_local": "$29.900 (+ GPS de regalo)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Topicks",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=cargador%20bater%C3%ADa%20auto&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-11-23",
+     "anuncios": 2,
+     "precio_local": "$34.990"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Pulpería Urbana (tienda)",
+     "url": "https://pulperiaurbana.cl/products/cargador-reparador-de-baterias-para-auto",
+     "desde": "2026-02-26",
+     "anuncios": 0,
+     "precio_local": "$31.990"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Saleclick (tienda)",
+     "url": "https://saleclick.cl/products/cargador-reparador-de-baterias-para-auto-1",
+     "desde": "2026-08-23",
+     "anuncios": 0,
+     "precio_local": "$29.900"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Topicks (tienda)",
+     "url": "https://topicks.cl/products/cargador-reparador-baterias-12v-voltapro",
+     "desde": "2026-11-23",
+     "anuncios": 0,
+     "precio_local": "$34.990"
+    }
+   ],
+   "precio_venta_chile_clp": 59990,
+   "precio_venta_es": "real (suelto $29.900–34.990 en Saleclick/Pulpería/Topicks); pack x2 $59.990 estimado = 2 × precio suelto, sin descuento real",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008487547964.html",
+    "precio_usd": 15.5,
+    "vendidos": "sin dato en la lista",
+    "nota": "4,8 · CLP 14.500 (12V 6A con reparación)"
+   },
+   "costo_mayorista": {
+    "url": "https://www.alibaba.com/product-detail/12V-6A-Smart-Automatic-Pulse-Repair_1602050096835.html",
+    "usd": 5.57,
+    "moq": 1,
+    "envio_estimado_usd": 240,
+    "nota": "CLP 5.182 (1–99 u), 4.664 (100–499); 0,5 kg; enchufe UE/AU; envío aéreo ESTIMADO 30 packs × 2 × 0,5 kg × US$8"
+   },
+   "pack": {
+    "unidades": 2,
+    "precio_pack_sugerido": 59990
+   },
+   "cuenta": "ficha_decision --precio 59990 --usd 11.14 --envio_usd 240 --unidades 30: medio +12,1%, pasa=false (pesimista pierde); a $54.990 medio +5,9%; con AliExpress (packs.py) el mejor pack deja 3,9%",
+   "multiplo": 0,
+   "alertas": [
+    "SEC (se enchufa a 220V)",
+    "costo mayorista estimado: lo confirma el Buscador de proveedores",
+    "pack x2 a $59.990 no tiene descuento frente a 2 sueltos de Saleclick ($59.800): necesita regalo o ángulo 'uno por vehículo'",
+    "stock 30 packs ≈ $808.000 (compra de inventario, decisión del dueño)"
+   ],
+   "puntaje": 70,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
@@ -5579,21 +5733,21 @@
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "Alternativas Tools",
    "url": "https://alternativastools.cl",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "Innovarte",
    "url": "https://innovartesantiago.com",
    "desde": "2026-06-09",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18 21:40: catálogo completo leído (34 productos); top todo a $17–35 mil, nada en rango"
   },
   {

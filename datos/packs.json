@@ -1052,6 +1052,123 @@
    "pasa": false,
    "motivo": "pack sin sentido: ya se vende de a 5 por $19.990; un x3 serían 15 organizadores y el tope sería $4.400 por pack de 5",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "HIDROLAVADORA CON 2 BATERÍAS Y ACCESORIOS",
+   "url_chile": "https://alternativastools.cl/products/hidrolavadora-portatil-con-2-baterias-y-maleta",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: aparato que nadie tiene repetido (una hidrolavadora por casa)",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "TALADRO INALÁMBRICO 2 BATERÍAS 48V MÁS ACCESORIOS",
+   "url_chile": "https://alternativastools.cl/products/taladro-inalambrico-2-baterias",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: nadie compra 2 taladros iguales",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "MINI MOTOSIERRA 6\" INALÁMBRICA 2 BATERIAS 2 CADENAS",
+   "url_chile": "https://alternativastools.cl/products/mini-motosierra-6-inalambrica-2-baterias",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: herramienta que nadie tiene repetida",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "nombre": "Cargador Reparador Inteligente de Baterías",
+   "precio_chile_suelto": 31990.0,
+   "url_chile": "https://pulperiaurbana.cl/products/cargador-reparador-de-baterias-para-auto",
+   "costo_unidad": {
+    "clp": 14500.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005008487547964.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 2,
+    "por_unidad": 27495,
+    "pasa": false,
+    "margen_medio_pct": 3.9,
+    "gana_medio_clp": 2141,
+    "pesimista_clp": -14754
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -13.0,
+     "gana_medio_clp": -5863,
+     "pesimista_clp": -22657
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": -3.7,
+     "gana_medio_clp": -1861,
+     "pesimista_clp": -18705
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 2,
+     "por_unidad": 27495,
+     "pasa": false,
+     "margen_medio_pct": 3.9,
+     "gana_medio_clp": 2141,
+     "pesimista_clp": -14754
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -40.1,
+     "gana_medio_clp": -18047,
+     "pesimista_clp": -37157
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -28.1,
+     "gana_medio_clp": -14046,
+     "pesimista_clp": -33205
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -18.3,
+     "gana_medio_clp": -10044,
+     "pesimista_clp": -29254
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -10.1,
+     "gana_medio_clp": -6042,
+     "pesimista_clp": -25302
+    }
+   ],
+   "motivo": "el mejor pack deja 3.9% en el escenario medio: no pasa la regla"
   }
  ]
 }
