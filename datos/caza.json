@@ -2610,6 +2610,62 @@
     "Trendo nuevos: masajeador cuello con calor $26.990 y guantes húmedos mascotas $22.990 (NUEVO: vigilar)"
    ],
    "resumen": "Las gafas multifocales fotocromáticas tienen la prueba más fuerte de la ronda (10+ tiendas en Chile desde junio, Perú desde julio, top 3 en Topicks y Trendo, 90 ventas/día en Dropi a $2.000) y pasan en pack x3 a $59.990. El banco de CL/MX y las búsquedas por precio no dieron nada nuevo; el calefactor 2 en 1 quedó en espera por precio bajo el rango."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:30",
+   "fuentes": [
+    "espía (Chrome en coloresshop.com + mismas URLs públicas en Python para el resto)",
+    "meta CO banco",
+    "meta EC banco",
+    "meta CL precio ('54.990' pagas al recibir, '59.990' envío gratis)",
+    "aliexpress más vendidos 'limpieza hogar'",
+    "packs (aliexpress)"
+   ],
+   "paises": [
+    "CO",
+    "EC",
+    "CL"
+   ],
+   "leidos": 267,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "coloresshop.com",
+    "globalgoods.cl",
+    "pagaentucasachile.com"
+   ],
+   "senales": {
+    "ESTABLE": 19,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "organizador de maletero CO",
+    "sartén antiadherente CO",
+    "colchoneta yoga CO",
+    "kit de herramientas CO",
+    "pulidora para auto EC",
+    "set de cuchillos EC",
+    "banco de pesas plegable EC",
+    "sierra caladora EC"
+   ],
+   "packs": [
+    "Mini Masajeador 3x1 Colores Shop (costo: AliExpress $20.900 vs tope $5.700)",
+    "Foco Solar Diseño Cámara Trendo (sin mismo modelo; LuzMax similar -32%)",
+    "Organizador de Ropa Pack 5 Global Goods (sin sentido)"
+   ],
+   "espera": [
+    "E-006"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Organizador de maletero CO: Señora Oferta 44 anuncios pero solo 24 días; Rakutencol 44 días → lista de espera E-006 (revisar 27-dic)",
+    "Sartén antiadherente CO: 39 páginas, 18 con 30+ días pero mezcla de baterías de cocina y marcas (Zepter $499.000); pesado y nada claro en $45–60 mil",
+    "Banco de pesas plegable EC: solo 2 tiendas (Compraecuador $99, FitNatural), pesado",
+    "KairosChile (anuncia '59.990 envío gratis'): casi todo suplementos y gotas (prohibido); solo suma una tienda más de gafas multifocales para C-039"
+   ],
+   "resumen": "Ronda sin candidatos: el banco de Colombia y Ecuador trajo sobre todo ruido (marcas, ferreterías, cursos) y la única señal limpia, el organizador de maletero de Señora Oferta en Colombia, todavía no cumple 30 días y quedó en espera. Las búsquedas por precio en Chile mostraron casi solo suplementos; el espía de Colores Shop, Global Goods y Paga en tu Casa confirma productos estables bajo $25.000 que no pasan en pack."
   }
  ],
  "candidatos": [
@@ -5180,6 +5236,15 @@
      "desde": "2026-12-20",
      "anuncios": 0,
      "precio_local": "Lente Multifocal ID 198938, proveedor Esteban, $2.000, 90 ventas el 20-dic (puesto 21, ▲24)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "KairosChile",
+     "url": "https://kairoschile.com/products/lente-optico-smart-zoom-tr90",
+     "desde": "2026-11-24 (creado en la tienda)",
+     "anuncios": 0,
+     "precio_local": "$26.990 (puesto 4 en más vendidos)"
     }
    ],
    "precio_venta_chile_clp": 22990,
@@ -5472,7 +5537,7 @@
    "nombre": "Colores Shop",
    "url": "https://coloresshop.com",
    "desde": "2026-11-10",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango)"
   },
   {
@@ -5493,7 +5558,7 @@
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas"
   },
   {
@@ -5507,7 +5572,7 @@
    "nombre": "Paga en tu casa Chile",
    "url": "https://pagaentucasachile.com",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
