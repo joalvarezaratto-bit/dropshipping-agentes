@@ -38,6 +38,25 @@
    ],
    "senales": 5,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "productos": 11,
+   "mas_vendidos": [
+    "fundas-sillas-pack-6-unidades-elasticas",
+    "funda-sillon-tela-gruesa-cuadrille-colores",
+    "polar-sabanas",
+    "sabanas-colores-lisos",
+    "cubre-colchon-impermeable",
+    "cobertor-trenzado",
+    "set-de-fundas-de-asientos-4-6-u-8-unidades",
+    "fundas-impermeables-para-sofa",
+    "funda-sillon-poltrona-tela-cuadrille",
+    "bata-unisex-microfibra",
+    "par-de-cortinas-black-out"
+   ],
+   "senales": 5,
+   "error": ""
   }
  ],
  "productos": {
@@ -47,14 +66,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 32990,
-    "2026-12-19": 32990
+    "2026-12-19": 32990,
+    "2026-12-20": 32990.0
    },
    "puestos": {
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 8,
+    "2026-12-20": 8
    },
    "estado": "activo",
-   "tachado": 102990
+   "tachado": 102990.0
   },
   "bata-unisex-microfibra": {
    "t": "BATA Plush",
@@ -62,14 +83,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990,
+    "2026-12-20": 25990.0
    },
    "puestos": {
     "2026-12-18": 10,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-20": 10
    },
    "estado": "activo",
-   "tachado": 27990
+   "tachado": 27990.0
   },
   "cobertor-trenzado": {
    "t": "Cobertor Trenzado",
@@ -77,14 +100,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990,
+    "2026-12-20": 37990.0
    },
    "puestos": {
     "2026-12-18": 6,
-    "2026-12-19": 6
+    "2026-12-19": 6,
+    "2026-12-20": 6
    },
    "estado": "activo",
-   "tachado": 43000
+   "tachado": 43000.0
   },
   "polar-sabanas": {
    "t": "Par de Sábanas de Polar Premium Térmicas para Invierno",
@@ -92,14 +117,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990,
+    "2026-12-20": 25990.0
    },
    "puestos": {
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3
    },
    "estado": "activo",
-   "tachado": 30990
+   "tachado": 30990.0
   },
   "sabanas-colores-lisos": {
    "t": "Par de Sábanas 200 Hilos 100% Algodón+fundas",
@@ -107,14 +134,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990,
+    "2026-12-20": 27990.0
    },
    "puestos": {
     "2026-12-18": 4,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-20": 4
    },
    "estado": "activo",
-   "tachado": 31990
+   "tachado": 31990.0
   },
   "cubre-colchon-impermeable": {
    "t": "Cubre Colchón Impermeable",
@@ -122,14 +151,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 26990,
-    "2026-12-19": 26990
+    "2026-12-19": 26990,
+    "2026-12-20": 26990.0
    },
    "puestos": {
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 5
    },
    "estado": "activo",
-   "tachado": 31990
+   "tachado": 31990.0
   },
   "funda-sillon-tela-gruesa-cuadrille-colores": {
    "t": "Fundas de sillón - Renuevalo sin cambiarlo",
@@ -137,14 +168,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-20": 29990.0
    },
    "puestos": {
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 2
    },
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "funda-sillon-poltrona-tela-cuadrille": {
    "t": "Funda para Poltrona – Tela Cuadrillé",
@@ -152,14 +185,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 9,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-20": 9
    },
    "estado": "activo",
-   "tachado": 25990
+   "tachado": 25990.0
   },
   "set-de-fundas-de-asientos-4-6-u-8-unidades": {
    "t": "Pack de Fundas para Asientos de Comedor",
@@ -167,14 +202,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 20990,
-    "2026-12-19": 20990
+    "2026-12-19": 20990,
+    "2026-12-20": 20990.0
    },
    "puestos": {
     "2026-12-18": 7,
-    "2026-12-19": 7
+    "2026-12-19": 7,
+    "2026-12-20": 7
    },
    "estado": "activo",
-   "tachado": 27990
+   "tachado": 27990.0
   },
   "par-de-cortinas-black-out": {
    "t": "Par de Cortinas Blackout",
@@ -182,14 +219,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990,
+    "2026-12-20": 31990.0
    },
    "puestos": {
     "2026-12-18": 11,
-    "2026-12-19": 11
+    "2026-12-19": 11,
+    "2026-12-20": 11
    },
    "estado": "activo",
-   "tachado": 33990
+   "tachado": 33990.0
   },
   "fundas-sillas-pack-6-unidades-elasticas": {
    "t": "Pack Fundas de Sillas de Comedor Elásticas",
@@ -197,14 +236,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-20": 23990.0
    },
    "puestos": {
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
    },
    "estado": "activo",
-   "tachado": 35000
+   "tachado": 35000.0
   }
  },
  "ultimas_senales": [
@@ -212,9 +253,9 @@
    "tienda": "tiendahyt.cl",
    "producto": "Funda para Sofá Impermeable",
    "url": "https://tiendahyt.cl/products/fundas-impermeables-para-sofa",
-   "precio": 32990,
+   "precio": 32990.0,
    "creado": "2025-11-27",
-   "dias": 387,
+   "dias": 388,
    "puesto": 8,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -223,9 +264,9 @@
    "tienda": "tiendahyt.cl",
    "producto": "Par de Sábanas 200 Hilos 100% Algodón+fundas",
    "url": "https://tiendahyt.cl/products/sabanas-colores-lisos",
-   "precio": 27990,
+   "precio": 27990.0,
    "creado": "2026-02-06",
-   "dias": 316,
+   "dias": 317,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -234,9 +275,9 @@
    "tienda": "tiendahyt.cl",
    "producto": "Cubre Colchón Impermeable",
    "url": "https://tiendahyt.cl/products/cubre-colchon-impermeable",
-   "precio": 26990,
+   "precio": 26990.0,
    "creado": "2026-01-31",
-   "dias": 322,
+   "dias": 323,
    "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -245,9 +286,9 @@
    "tienda": "tiendahyt.cl",
    "producto": "Fundas de sillón - Renuevalo sin cambiarlo",
    "url": "https://tiendahyt.cl/products/funda-sillon-tela-gruesa-cuadrille-colores",
-   "precio": 29990,
+   "precio": 29990.0,
    "creado": "2024-05-31",
-   "dias": 932,
+   "dias": 933,
    "puesto": 2,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -256,9 +297,9 @@
    "tienda": "tiendahyt.cl",
    "producto": "Pack de Fundas para Asientos de Comedor",
    "url": "https://tiendahyt.cl/products/set-de-fundas-de-asientos-4-6-u-8-unidades",
-   "precio": 20990,
+   "precio": 20990.0,
    "creado": "2024-08-12",
-   "dias": 859,
+   "dias": 860,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"

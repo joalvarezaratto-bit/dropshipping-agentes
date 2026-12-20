@@ -199,6 +199,11 @@
      "fecha": "2026-12-19",
      "tiendas": 13,
      "con_30_dias": 7
+    },
+    "PE": {
+     "fecha": "2026-12-20",
+     "tiendas": 6,
+     "con_30_dias": 3
     }
    }
   },
@@ -243,7 +248,13 @@
   {
    "t": "adaptador carplay inalámbrico",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 10,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "chupón sacar abolladuras",
@@ -428,6 +439,11 @@
      "fecha": "2026-12-18",
      "tiendas": 4,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-20",
+     "tiendas": 9,
+     "con_30_dias": 2
     }
    }
   },
@@ -494,7 +510,13 @@
   {
    "t": "hidrolavadora inalámbrica",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 10,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "motosierra inalámbrica",
@@ -676,6 +698,11 @@
      "fecha": "2026-12-19",
      "tiendas": 14,
      "con_30_dias": 5
+    },
+    "PE": {
+     "fecha": "2026-12-20",
+     "tiendas": 13,
+     "con_30_dias": 4
     }
    }
   },
@@ -747,7 +774,13 @@
   {
    "t": "selladora al vacío",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 16,
+     "con_30_dias": 11
+    }
+   }
   },
   {
    "t": "molinillo eléctrico",
@@ -1011,13 +1044,24 @@
      "fecha": "2026-12-19",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-20",
+     "tiendas": 2,
+     "con_30_dias": 0
     }
    }
   },
   {
    "t": "colchoneta yoga",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 3,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "barra de dominadas",
@@ -1065,5 +1109,5 @@
    "paises": {}
   }
  ],
- "actualizado": "2026-12-19"
+ "actualizado": "2026-12-20"
 }

@@ -2381,6 +2381,58 @@
     "bebedero con filtro para gatos: sin tienda chilena vista y costo AliExpress $28.500 (no pasa a $54.990)"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas no cambian (todo a $25–35 mil o ya probado) y Faro Express solo agregó productos de verano por vigilar. El banco en Chile y México y las búsquedas por precio solo trajeron marcas, ruido o suplementos; la cortina antimosquitos en pack no pasa por el envío."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "00:30",
+   "fuentes": [
+    "espía (equivalente en Python de espia_tienda.js, mismo products.json público): tendflux.store (74; ESTABLE Wonder Core $29.990, pistola de soldar $29.990, otoscopio Otovia $29.990; resto suplementos/EMS/ortopédico, fuera), yoloquiero.cl (115; ESTABLE mini cámara espía $27.990, ya probada), tiendahyt.cl (11; ESTABLE fundas sillón/sábanas/cubre colchón ya probadas, fundas comedor $20.990–25.990, funda sofá impermeable set 3+1+1 $54.990 con tallas por cuerpos). 0 SUBE, 0 NUEVO, 0 SACADO",
+    "banco meta PE: 'pulidora para auto' (~23: MonoCar Pulimax x15 desde 21-oct, Suminex 23-ago, marcas), 'sierra caladora' (~17: marcas Bauker/Makita/EMTOP; La Bombonera 2-dic-2025, Bresmy 27-ago), 'set de cuchillos' (~63: Daikor 17-ago, Mirakel 19-sept, Pakas 20-oct; cuchillos fuera por regla), 'bicicleta estática plegable' (~3: nada)",
+    "banco meta CL: 'adaptador carplay inalámbrico' (~71: AutoPanel desde 9-abr, AutoLinkr 31-jul, 8 tiendas nuevas en dic; ya es C-036), 'selladora al vacío' (~81: 16 tiendas, 11 con 30+ días, pero a $14.990 y nadie compra 2 selladoras), 'colchoneta yoga' (~7: nada), 'hidrolavadora inalámbrica' (~29: Balki 4-oct, Econoria $46.990 19-dic, resto nuevo; ya vista)",
+    "precio meta CL '44.990 pagas al recibir' (~5: ropa/zapatillas) y '59.990 envío gratis' (~110: relojes, suplementos, ollas, ropa): nada; PE '149.90 pago contra entrega' (~19: perfumes, maquillaje, suplementos): nada",
+    "packs: funda sofá impermeable H y T (tallas, set ya a $54.990), fundas comedor H y T (ya vienen en packs de 4–8), Wonder Core TendFlux (aparato que nadie repite): los 3 descartados",
+    "fuente B: aliexpress más vendidos 'limpieza hogar' (escoba mágica $5.800 20K+ vendidos, pastillas de inodoro, paños, limpiador a vapor de mano = ya visto): nada en rango",
+    "Dropdata: no toca (primera ronda después de las 9:00); lista de espera 0 vencidos; pistas 0 pendientes"
+   ],
+   "paises": [
+    "PE",
+    "CL"
+   ],
+   "leidos": 428,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "tendflux.store",
+    "yoloquiero.cl",
+    "tiendahyt.cl"
+   ],
+   "senales": {
+    "ESTABLE": 9,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "pulidora para auto PE",
+    "sierra caladora PE",
+    "set de cuchillos PE",
+    "bicicleta estática plegable PE",
+    "adaptador carplay inalámbrico CL",
+    "selladora al vacío CL",
+    "colchoneta yoga CL",
+    "hidrolavadora inalámbrica CL"
+   ],
+   "packs": [
+    "Funda para Sofá Impermeable",
+    "Pack de Fundas para Asientos de Comedor",
+    "Smart Wonder Core 6 en 1"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "selladora al vacío: 11 tiendas con 30+ días en CL pero se vende a $14.990 y un pack de 2 selladoras no tiene sentido",
+    "pulidora para auto PE: el anunciante grande (MonoCar) vende un compuesto pulidor, no la máquina; sin tienda chilena"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas (TendFlux, Yoloquiero, H y T) no cambiaron y sus 3 packs pendientes no tienen sentido. El banco de Perú y Chile y las búsquedas por precio solo trajeron marcas, productos ya vistos (adaptador CarPlay = C-036, hidrolavadora) o cosas bajo $45.000."
   }
  ],
  "candidatos": [
@@ -5107,7 +5159,7 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil"
   },
   {
@@ -5191,7 +5243,7 @@
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000) · 2026-12-19 00:45: 117 productos, todo $23–43 mil; prueba ~10 productos nuevos por semana; mini cámara espía ya en 2x1 a $27.990; historial reparado (claves recortadas → completas)"
   },
   {
@@ -5226,7 +5278,7 @@
    "nombre": "Tienda H y T",
    "url": "https://tiendahyt.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-19 00:50: 11 productos (fundas, sábanas, cubre colchón $21–38 mil), sin cambios"
   },
   {
