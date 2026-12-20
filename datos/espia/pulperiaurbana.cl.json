@@ -77,10 +77,10 @@
     "x-licuadora-2litros-profesional",
     "calefactor-de-auto-portatil-electrico",
     "leggings-gruesos-pack-2-m-4xl",
+    "cuchillo-chef-carnicero-multiusos",
     "pack-2-repisa-organizadora-con-adhesivo",
     "sosten-corrector-de-postura-ortopedico",
-    "j-rasuradora-femenina-adios-pelitos",
-    "cuchillo-chef-carnicero-multiusos"
+    "j-rasuradora-femenina-adios-pelitos"
    ],
    "senales": 9,
    "error": ""
@@ -93,11 +93,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "pack-6-estacas-riego-goteo-inteligente": {
    "t": "AquaGoteo™ - Riego automático que resiste las olas de calor",
@@ -204,7 +204,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {
     "2026-12-17": 28,
@@ -219,11 +219,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "bolsas-para-zapatos-limpias-2pack": {
    "t": "ZapaWash™ - Zapatillas limpias en la lavadora",
@@ -231,11 +231,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "j-gran-juego-de-tablero-de-ajedrez-mag": {
    "t": "MagnaPiedras™ - El juego que atrapa a la familia",
@@ -243,11 +243,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "u-tren-navidad-con-efecto-humo-real": {
    "t": "Tren Mágico™ - Navidad con humo y luces",
@@ -255,11 +255,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75990
+   "tachado": 75990.0
   },
   "kit-destornilladores-precision-24-en-1": {
    "t": "TorniPro 24™ - Todas las puntas en un estuche",
@@ -267,11 +267,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63990
+   "tachado": 63990.0
   },
   "picadora-de-alimentos-2-litros": {
    "t": "PicaTodo™ - Pica en segundos sin llorar",
@@ -279,11 +279,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "ventilador-de-dron-luz": {
    "t": "DronAire™ - Luz y ventilador en un foco",
@@ -291,11 +291,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75990
+   "tachado": 75990.0
   },
   "film-electrostatico-para-vidrios": {
    "t": "PrivaGlass™ - Tú ves hacia afuera, ellos no",
@@ -303,11 +303,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "ampolleta-led-zapping-2-en-1-antiplagas": {
    "t": "ZancuLuz 3x1™ - Ilumina y atrapa zancudos",
@@ -315,13 +315,13 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {
     "2026-12-19": 32
    },
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "llave-multifuncional-8-en-2": {
    "t": "LlaveMax™ - Reemplaza 52 herramientas en un regalo",
@@ -329,11 +329,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "traba-pedal-para-auto": {
    "t": "Inmovilix™ - El auto no arranca si no eres tú",
@@ -341,11 +341,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "lampara-cubo-de-tulipanes-cuadrado-diy": {
    "t": "TulipanLuz 2x1™ - El regalo de Navidad que arman juntos en familia",
@@ -353,11 +353,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25990
+   "tachado": 25990.0
   },
   "dispensador-de-huevo-4-niveles-huevera": {
    "t": "GuardaHuevo 2x1™ - Organiza tu refri sin cajas de cartón",
@@ -365,11 +365,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "cortador-de-papas-en-espiral": {
    "t": "SpiralPro™ - Papas en espiral listas en 10 segundos",
@@ -377,11 +377,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "espanta-perros-ultrasonico-adiestrador": {
    "t": "SonidoCan™ - Espanta perros sin que tú lo escuches",
@@ -389,14 +389,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990.0
    },
    "puestos": {
     "2026-12-17": 21,
     "2026-12-19": 23
    },
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "juego-de-ortografia": {
    "t": "Vocabulín™ - Horas de juego en familia sin pantallas",
@@ -404,11 +404,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "tijera-electrica-inalambrica-cargador-1": {
    "t": "CorteMax™ - Adiós al dolor al cortar telas y cartón",
@@ -449,11 +449,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "bolso-deportivo-de-mano-para-viaje-y-gym": {
    "t": "ViajeBag™ - Todo tu viaje en un solo bolso",
@@ -461,11 +461,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "pelota-plana-frisbee": {
    "t": "PlatiBol™ - Lánzalo como disco y cae como pelota",
@@ -473,11 +473,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "silla-inflable-portatil": {
    "t": "RelaxAire™ - Tu sillón para la playa y el patio",
@@ -485,7 +485,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -497,11 +497,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "proyector-velocimetro-digital": {
    "t": "VelociMax™ - Tu velocidad a la vista sin bajar la mirada",
@@ -509,14 +509,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 27,
     "2026-12-19": 27
    },
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "asiento-adaptador-escalera-inodoro-ninos": {
    "t": "PeldañoKids™ - Va solo al baño sin ayuda",
@@ -524,7 +524,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -536,11 +536,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "magic-jellykins-peluche-sorpresa": {
    "t": "Jellykins™ - La sorpresa que aparece con agua",
@@ -548,11 +548,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "perro-de-peluche-interactiv": {
    "t": "PeluPerrito™ - El perrito que camina y ladra de verdad",
@@ -560,7 +560,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -572,7 +572,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -584,11 +584,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "estuche-espejo-maquillaje-luz-led": {
    "t": "BellaLuz™ - Maquíllate con buena luz donde vayas",
@@ -596,11 +596,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "manguera-de-riego-extensible-22-5-metros": {
    "t": "RiegaFácil™ - Riega y lava sin enredos ni peso",
@@ -608,11 +608,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "piscina-alfombra-infantil-didactica": {
    "t": "AguaPeces 2x1™ - Tu bebé feliz boca abajo",
@@ -620,11 +620,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "libro-aprendizaje-ninos": {
    "t": "Libro Parlante™ - Aprende letras y números jugando",
@@ -632,7 +632,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -644,11 +644,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "pack-2-estacas-medusas-solares-multicolo": {
    "t": "Medusas Solares™ - Tu jardín brilla de colores cada noche",
@@ -656,11 +656,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "ventilador-humidificador-aire-2-en-1": {
    "t": "FrescoCubo™ - Aire fresco en tu velador con agua y hielo",
@@ -668,11 +668,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "brisa-doble-fresca-2-0-ventilador-port": {
    "t": "BrisaDúo™ - Doble ventilador con brisa de agua donde vayas",
@@ -680,11 +680,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55990
+   "tachado": 55990.0
   },
   "c-gorra-con-ventilador-solar": {
    "t": "SolBrisa™ - El sombrero que te da brisa con el sol",
@@ -692,11 +692,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63990
+   "tachado": 63990.0
   },
   "mini-camara-llavero-digital-retro": {
    "t": "RetroClick™ - Fotos de recuerdo colgando del llavero",
@@ -704,11 +704,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75990
+   "tachado": 75990.0
   },
   "foco-recargable-solar-portatil-1000w": {
    "t": "SolarMax 1000™ - Luz potente donde no hay enchufe",
@@ -716,11 +716,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55990
+   "tachado": 55990.0
   },
   "carpa-de-playa-con-piscina-pop-up": {
    "t": "PlayaKids™ - Sombra y piscina en una sola carpa",
@@ -728,7 +728,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -740,11 +740,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "pistola-lanza-agua-electrica-automatica": {
    "t": "AquaRáfaga™ - La pistola de agua que dispara sola",
@@ -752,11 +752,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "luces-de-cortina-blanca-de-3x1-metros": {
    "t": "LuzCortina™ - Tu ventana brilla esta Navidad",
@@ -764,11 +764,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "mini-lavadora-portatil": {
    "t": "LavaMini™ - Lava donde quieras",
@@ -776,11 +776,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69990
+   "tachado": 69990.0
   },
   "hidrolavadora-inalambrica-2bateria-48v": {
    "t": "HidroMax 48V™ - Lava el auto sin enchufe",
@@ -788,11 +788,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75990
+   "tachado": 75990.0
   },
   "tranca-volante-al-cinturon-de-seguridad-1": {
    "t": "TrabaSegura™ - Tu auto trabado en 5 segundos",
@@ -800,11 +800,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "dron-avion-de-combate-aero-jet-rc": {
    "t": "AeroJet™ - El dron que vuela como avión",
@@ -812,11 +812,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63990
+   "tachado": 63990.0
   },
   "gr-cable-carga-rapida-240w-2en1-tipo-c": {
    "t": "CargaFlex 2x1™ - Carga rápida y celular de pie",
@@ -824,11 +824,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "a-ajusta-sella-y-conserva-tus-aliment": {
    "t": "Sellín™ - Sella y guarda tus alimentos",
@@ -836,11 +836,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "pizarra-magica-led-transparente-con-sopo": {
    "t": "LumiDibujo™ - Sus dibujos brillan de noche",
@@ -848,11 +848,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "j-lampara-de-pared-mandala-mandala": {
    "t": "MandaLuz™ - Tu muro se vuelve arte",
@@ -860,11 +860,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "q-cojin-apoyabrazos-consola-para-auto": {
    "t": "ConsolaConfort™ - Tu auto ordenado y cómodo",
@@ -872,11 +872,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "cuchillo-chef-carnicero-multiusos": {
    "t": "Hachefix 2x1™ - Corta carne y hueso sin esfuerzo",
@@ -884,14 +884,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {
     "2026-12-17": 24,
-    "2026-12-19": 20
+    "2026-12-19": 17
    },
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "luces-led-escalera-navidad-papa-noel": {
    "t": "Escalera Noel™ - Papá Noel trepa tu casa",
@@ -899,11 +899,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "pistola-lanza-aviones-juguete-viral": {
    "t": "AeroLanza 2x1™ - El regalo que despega",
@@ -911,11 +911,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "alicate-grapadora-mas-50-broches": {
    "t": "BrocheFix™ - Pon broches sin aguja ni hilo",
@@ -923,11 +923,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "botella-con-soporte-magnetico-celular": {
    "t": "MagBotella™ - Tu botella y trípode en uno",
@@ -935,11 +935,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63990
+   "tachado": 63990.0
   },
   "lampara-solar-sensor-mata-mosquitos": {
    "t": "Mosquix Solar™ - Tu patio iluminado y sin zancudos",
@@ -947,11 +947,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51990
+   "tachado": 51990.0
   },
   "descanso-express-asiento-plegable": {
    "t": "Descansín™ - Tu asiento cabe en un bolso",
@@ -959,11 +959,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "maquina-de-hgacer-donas-1200w": {
    "t": "Donix™ - El regalo de Navidad que nadie repite",
@@ -971,11 +971,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "proyector-led-portatil-full-hd-1080p-hdm": {
    "t": "CineCasa™ - Navidad en familia sin salir ni gastar en entradas",
@@ -983,14 +983,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 39990,
-    "2026-12-19": 39990
+    "2026-12-19": 39990.0
    },
    "puestos": {
     "2026-12-17": 30,
     "2026-12-19": 30
    },
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "coche-teledirigido-activado-por-gestos": {
    "t": "AutoVolt™ - La sorpresa de Navidad que brilla y da vueltas",
@@ -998,14 +998,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 45990,
-    "2026-12-19": 45990
+    "2026-12-19": 45990.0
    },
    "puestos": {
     "2026-12-17": 14,
     "2026-12-19": 13
    },
    "estado": "activo",
-   "tachado": 91980
+   "tachado": 91980.0
   },
   "juego-de-cubiertos-de-24-piezas-dorado": {
    "t": "Brillix™ - Cubiertos sin óxido que lucen como nuevos siempre",
@@ -1013,11 +1013,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 39990,
-    "2026-12-19": 39990
+    "2026-12-19": 39990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "llave-taladro-impacto-inalambri-amarillo": {
    "t": "Torquex™ - Arregla el auto y la casa en un solo fin de semana",
@@ -1025,11 +1025,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 59990,
-    "2026-12-19": 59990
+    "2026-12-19": 59990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 119980
+   "tachado": 119980.0
   },
   "rueda-abdominal-digital": {
    "t": "AbdoMax™ - Entrena fuerte sin dolor de espalda",
@@ -1037,7 +1037,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 37990,
-    "2026-12-19": 37990
+    "2026-12-19": 37990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1049,11 +1049,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 39990,
-    "2026-12-19": 39990
+    "2026-12-19": 39990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "rociador-de-aceite-en-spray": {
    "t": "AceitePro™ - Regalo navideño que ahorra en cada comida",
@@ -1061,11 +1061,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "pack-x4-aspersor-riego-jardin-360": {
    "t": "AutoRiega™ - Jardín regado sin mover un dedo",
@@ -1073,11 +1073,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 39990,
-    "2026-12-19": 39990
+    "2026-12-19": 39990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "tripode-con-ia-seguimiento-automatico": {
    "t": "Tripode Inteligente™ - Graba solo, sin que nadie te sostenga la cámara",
@@ -1085,11 +1085,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 49990,
-    "2026-12-19": 49990
+    "2026-12-19": 49990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 99980
+   "tachado": 99980.0
   },
   "cama-hinchable-para-auto-con-compresor": {
    "t": "Confortrip™ - El colchón que hace placentero cada viaje",
@@ -1097,11 +1097,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 45990,
-    "2026-12-19": 45990
+    "2026-12-19": 45990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 91980
+   "tachado": 91980.0
   },
   "fondue-chocolate-maquina-de-chocolate": {
    "t": "Fondumax™ - Momentos dulces en familia esta Navidad",
@@ -1109,11 +1109,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "sella-huecos-auto-premium-2-unidades": {
    "t": "Atrapix™ - Tus cosas ya no desaparecen bajo el asiento",
@@ -1286,14 +1286,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 22,
     "2026-12-19": 22
    },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "hojas-limpiadoras-solubles-para-pisos": {
    "t": "Disolvix™ - Limpieza exprés para recibir a la familia",
@@ -1467,7 +1467,7 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-18": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 12,
@@ -1475,7 +1475,7 @@
     "2026-12-19": 12
    },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "cortacesped-inalambrica-48v2bat-1": {
    "t": "Cortix™ - Pasto corto sin cables ni complicaciones",
@@ -1505,7 +1505,7 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {
     "2026-12-17": 29,
@@ -1565,7 +1565,7 @@
    "precios": {
     "2026-12-17": 31990,
     "2026-12-18": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {
     "2026-12-17": 7,
@@ -1573,7 +1573,7 @@
     "2026-12-19": 7
    },
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "basurero-automatico-recargable-higiene-inteligente-para-todos-los-dias-copia": {
    "t": "Tachín Sensor™ - Higiene total sin manchar tus manos",
@@ -1747,7 +1747,7 @@
    "precios": {
     "2026-12-17": 27990,
     "2026-12-18": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 6,
@@ -1755,7 +1755,7 @@
     "2026-12-19": 6
    },
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "guia-perforadora-para-bisagras-35mm": {
    "t": "BisagraMax - Guia Perforadora Para Bisagras 35mm",
@@ -1840,14 +1840,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 26,
     "2026-12-19": 26
    },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "parlante-tipo-alexa": {
    "t": "Alaxe Sonora™ - Música y voz que acompañan tus tardes frías",
@@ -2042,14 +2042,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 49990,
-    "2026-12-19": 49990
+    "2026-12-19": 49990.0
    },
    "puestos": {
     "2026-12-17": 13,
     "2026-12-19": 14
    },
    "estado": "activo",
-   "tachado": 99980
+   "tachado": 99980.0
   },
   "armario-de-bano-multifuncional": {
    "t": "Ordenín - Todo tu baño organizado en un solo mueble",
@@ -2101,14 +2101,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 19,
-    "2026-12-19": 19
+    "2026-12-19": 20
    },
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "vinil-adhesivo-anti-uv-60cm-x-5metros": {
    "t": "UVCool Max - Vinil Adhesivo Anti Uv 60 Cm X 5 Mtrs",
@@ -2150,7 +2150,7 @@
    "precios": {
     "2026-12-17": 34990,
     "2026-12-18": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990.0
    },
    "puestos": {
     "2026-12-17": 2,
@@ -2158,7 +2158,7 @@
     "2026-12-19": 2
    },
    "estado": "activo",
-   "tachado": 69990
+   "tachado": 69990.0
   },
   "aspiradora-de-mano-3-en-1": {
    "t": "MiniMax  - ASPIRADORA DE MANO 3 EN 1",
@@ -2453,7 +2453,7 @@
    "precios": {
     "2026-12-17": 24990,
     "2026-12-18": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990.0
    },
    "puestos": {
     "2026-12-17": 11,
@@ -2461,7 +2461,7 @@
     "2026-12-19": 11
    },
    "estado": "activo",
-   "tachado": 47980
+   "tachado": 47980.0
   },
   "kit-skincare-bioaqua-rutina-facial": {
    "t": "Kit Skincare Bioaqua Rutina Facial",
@@ -2865,14 +2865,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {
     "2026-12-17": 25,
     "2026-12-19": 25
    },
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "mini-maquina-de-coser-de-mesa": {
    "t": "Mini Maquina De Coser De Mesa",
@@ -2903,7 +2903,7 @@
    "precios": {
     "2026-12-17": 23990,
     "2026-12-18": 23990,
-    "2026-12-19": 23990
+    "2026-12-19": 23990.0
    },
    "puestos": {
     "2026-12-17": 10,
@@ -2911,7 +2911,7 @@
     "2026-12-19": 10
    },
    "estado": "activo",
-   "tachado": 47980
+   "tachado": 47980.0
   },
   "dron-avion-de-combate-con-control-remoto": {
    "t": "AcrobatMax - Dron Avión De Combate Con Control Remoto",
@@ -2919,14 +2919,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {
     "2026-12-17": 23,
     "2026-12-19": 24
    },
    "estado": "activo",
-   "tachado": 64980
+   "tachado": 64980.0
   },
   "sosten-corrector-de-postura-ortopedico": {
    "t": "NaturalLift - Sosten Corrector De Postura Ortopédico",
@@ -2934,11 +2934,11 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 18,
-    "2026-12-19": 18
+    "2026-12-19": 19
    },
    "estado": "activo",
    "tachado": 0
@@ -3103,14 +3103,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 20,
     "2026-12-19": 21
    },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "limpiador-automatico-de-patas": {
    "t": "PataClean -  LIMPIADOR AUTOMÁTICO DE PATAS",
@@ -3173,14 +3173,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 25990,
-    "2026-12-19": 25990
+    "2026-12-19": 25990.0
    },
    "puestos": {
     "2026-12-17": 17,
-    "2026-12-19": 17
+    "2026-12-19": 18
    },
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "mascara-de-soldar": {
    "t": "VisorPro — Máscara de Soldar Automática",
@@ -3189,7 +3189,7 @@
    "precios": {
     "2026-12-17": 31990,
     "2026-12-18": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {
     "2026-12-17": 8,
@@ -3197,7 +3197,7 @@
     "2026-12-19": 8
    },
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "juguete-erizo-motricidad-fina-montessori": {
    "t": "Erizo Montessori — Juguete Motricidad Fina",
@@ -3238,14 +3238,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 16,
     "2026-12-19": 16
    },
    "estado": "activo",
-   "tachado": 55990
+   "tachado": 55990.0
   },
   "sopapo-destapador-wc-inodoro-presion-red": {
    "t": "Sopapo Destapador Pro — alta presión 120 PSI",
@@ -3529,7 +3529,7 @@
    "precios": {
     "2026-12-17": 27990,
     "2026-12-18": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 9,
@@ -3537,7 +3537,7 @@
     "2026-12-19": 9
    },
    "estado": "activo",
-   "tachado": 55990
+   "tachado": 55990.0
   },
   "calefactor-de-auto-portatil-electrico": {
    "t": "AireInstant Pro",
@@ -3545,14 +3545,14 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 15,
     "2026-12-19": 15
    },
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "removedor-de-silicona": {
    "t": "SellaPro 5 en 1 - Removedor silicona",
@@ -3572,7 +3572,7 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-18": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990.0
    },
    "puestos": {
     "2026-12-17": 5,
@@ -3580,7 +3580,7 @@
     "2026-12-19": 5
    },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "mopa-limpiador-a-vapor-amarillo-1": {
    "t": "Vapor Pro 3000",
@@ -3599,13 +3599,13 @@
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 54990,
-    "2026-12-19": 54990
+    "2026-12-19": 54990.0
    },
    "puestos": {
     "2026-12-19": 31
    },
    "estado": "activo",
-   "tachado": 109980
+   "tachado": 109980.0
   },
   "kit-de-6-moldes-de-silicona-para-freidor": {
    "t": "SilicoFryer Pro — Pack 12",
@@ -3911,7 +3911,7 @@
    "precios": {
     "2026-12-17": 27990,
     "2026-12-18": 27990,
-    "2026-12-19": 27990
+    "2026-12-19": 27990.0
    },
    "puestos": {
     "2026-12-17": 3,
@@ -3919,7 +3919,7 @@
     "2026-12-19": 3
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "manta-calefactora-electrica-carga-usb": {
    "t": "Manta Calefactora Eléctrica Carga USB",
@@ -4054,13 +4054,13 @@
    "tachado": 0
   },
   "cargador-reparador-de-baterias-para-auto": {
-   "t": "Cargador Reparador Inteligente de Baterías",
+   "t": "Cargador Reparador Inteligente  de Baterías",
    "creado": "2026-02-26",
    "visto_desde": "2026-12-17",
    "precios": {
     "2026-12-17": 31990,
     "2026-12-18": 31990,
-    "2026-12-19": 31990
+    "2026-12-19": 31990.0
    },
    "puestos": {
     "2026-12-17": 1,
@@ -4068,7 +4068,7 @@
     "2026-12-19": 1
    },
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "sierra-circular-2-baterias-5-discos": {
    "t": "Sierra Circular Total Pro",
@@ -4077,7 +4077,7 @@
    "precios": {
     "2026-12-17": 79990,
     "2026-12-18": 79990,
-    "2026-12-19": 79990
+    "2026-12-19": 79990.0
    },
    "puestos": {
     "2026-12-17": 4,
@@ -4085,7 +4085,7 @@
     "2026-12-19": 4
    },
    "estado": "activo",
-   "tachado": 169980
+   "tachado": 169980.0
   },
   "x-cuello-inflable-cervical": {
    "t": "NeckRelief – Tracción Cervical Inflable",
@@ -4104,18 +4104,18 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "Hachefix 2x1™ - Corta carne y hueso sin esfuerzo",
    "url": "https://pulperiaurbana.cl/products/cuchillo-chef-carnicero-multiusos",
-   "precio": 25990,
+   "precio": 25990.0,
    "creado": "2026-11-05",
    "dias": 44,
-   "puesto": 20,
+   "puesto": 17,
    "senal": "SUBE",
-   "antes": 24
+   "antes": 20
   },
   {
    "tienda": "pulperiaurbana.cl",
    "producto": "Mallix 2x1 - Malla Mosquitera Magnetica Ventana 150 cm x 180 cm",
    "url": "https://pulperiaurbana.cl/products/malla-mosquitera-magnetica-ventana",
-   "precio": 31990,
+   "precio": 31990.0,
    "creado": "2026-09-28",
    "dias": 82,
    "puesto": 7,
@@ -4126,7 +4126,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "Zancudex™ - Frena la entrada de mosquitos en segundos",
    "url": "https://pulperiaurbana.cl/products/cortina-de-puerta-anti-mosquitos",
-   "precio": 27990,
+   "precio": 27990.0,
    "creado": "2026-09-14",
    "dias": 96,
    "puesto": 6,
@@ -4137,7 +4137,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "ClosetPro — Arma tu clóset en 20 minutos, sin herramientas",
    "url": "https://pulperiaurbana.cl/products/armario-closet-ropero-armable-1",
-   "precio": 34990,
+   "precio": 34990.0,
    "creado": "2026-05-14",
    "dias": 219,
    "puesto": 2,
@@ -4148,7 +4148,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "VisorPro — Máscara de Soldar Automática",
    "url": "https://pulperiaurbana.cl/products/mascara-de-soldar",
-   "precio": 31990,
+   "precio": 31990.0,
    "creado": "2026-06-30",
    "dias": 172,
    "puesto": 8,
@@ -4159,7 +4159,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "LuzMax — Luz Solar con Sensor",
    "url": "https://pulperiaurbana.cl/products/lumiduo-luz-solar-con-efecto-dual",
-   "precio": 27990,
+   "precio": 27990.0,
    "creado": "2026-06-08",
    "dias": 194,
    "puesto": 9,
@@ -4170,7 +4170,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "Olla acero 304 inoxidable para freir",
    "url": "https://pulperiaurbana.cl/products/olla-acero-304-inoxidable-para-freir",
-   "precio": 29990,
+   "precio": 29990.0,
    "creado": "2026-01-29",
    "dias": 324,
    "puesto": 5,
@@ -4181,7 +4181,7 @@
    "tienda": "pulperiaurbana.cl",
    "producto": "Chupón Succionador Multiuso",
    "url": "https://pulperiaurbana.cl/products/chupon-succionador-para-sacar-abolladura",
-   "precio": 27990,
+   "precio": 27990.0,
    "creado": "2025-09-02",
    "dias": 473,
    "puesto": 3,
@@ -4190,9 +4190,9 @@
   },
   {
    "tienda": "pulperiaurbana.cl",
-   "producto": "Cargador Reparador Inteligente de Baterías",
+   "producto": "Cargador Reparador Inteligente  de Baterías",
    "url": "https://pulperiaurbana.cl/products/cargador-reparador-de-baterias-para-auto",
-   "precio": 31990,
+   "precio": 31990.0,
    "creado": "2026-02-26",
    "dias": 296,
    "puesto": 1,

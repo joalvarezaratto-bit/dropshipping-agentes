@@ -2330,6 +2330,57 @@
     "picadora eléctrica 2–3 L: 2 tiendas CO con 80+ días, pero en Chile se vende a $22–30 mil y un pack no tiene sentido"
    ],
    "resumen": "Ronda sin candidatos: las 3 tiendas espiadas siguen vendiendo todo a $17–35 mil (o cosmética/suplementos) y los 3 packs pendientes no tienen sentido. El banco en Colombia, España y Chile y las búsquedas por precio solo trajeron ruido o productos bajo el rango; Lista de espera y pistas sin pendientes."
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "21:30",
+   "fuentes": [
+    "espía: pulperiaurbana.cl (98 productos; 8 ESTABLE a $27–35 mil ya vistos o probados; SUBE Hachefix cuchillo carnicero (fuera por regla)), tiendafaroexpress.com (102; 3 NUEVO de verano: alfombra de agua con chorros $32.990, manguera extensible $30.990, carpa automática $40.990: vigilar), buenasofertas.shop (37; 0 señales)",
+    "nota: el espía se leyó con el equivalente en Python de espia_tienda.js (mismo products.json público) porque la extensión corta la salida",
+    "banco meta CL: 'nivel láser' (~210: clínicas y marcas; Ubermann x4 desde 30-nov), 'soporte celular auto' (~140: ClickBam 24-oct, AutoPanel x8 = C-036), 'dispensador de agua eléctrico' (~13: Aqualitat $29.990 27-sept, TuHousechile 11-jun, Tienda Driverpo $44.990 18-dic), 'bicicleta estática plegable' (~27: marcas de fitness, pesado)",
+    "banco meta MX: 'removedor de rayones' (~3), 'pistola de calor' (~190, ruido: secadores, ceras; Firelye desde ago-2025), 'picadora eléctrica' (~8: Pronova MX$199); 'bicicleta estática plegable' no se buscó (pesada, marcas)",
+    "precio meta CL '54.990 pagas al recibir' (~6: gotas drenaje linfático, prohibido) y '59.990 paga al recibir' (~17: gotas, ollas 10 piezas, botox en crema): nada",
+    "pista 'kit de baño con cinta selladora': meta CL 'kit baño cinta selladora' (0) y 'renueva tu baño kit' (~6: cerramientos, regalos): nada",
+    "packs: Zancudex cortina antimosquitos Pulpería x2 → AliExpress 1005002613974045 $3.831 (90x210) pero envío $22.611; las de envío gratis $14.900–22.900 > tope $6.600: descartado",
+    "fuente B: aliexpress más vendidos 'bebedero gato fuente filtro' (fuentes $28.500–38.000, el resto filtros de repuesto $2–6 mil): cuenta a $54.990 con costo $28.500 da 10,2%, no pasa",
+    "dropdata: ya revisado hoy 09:32; espera: 0 vencidos; Chrome: sin captchas"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 335,
+   "fuera_por_precio": 9,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tiendafaroexpress.com",
+    "buenasofertas.shop"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 1,
+    "NUEVO": 3,
+    "SACADO": 0
+   },
+   "banco": [
+    "nivel láser CL",
+    "soporte celular auto CL",
+    "dispensador de agua eléctrico CL",
+    "bicicleta estática plegable CL",
+    "removedor de rayones MX",
+    "pistola de calor MX",
+    "picadora eléctrica MX"
+   ],
+   "packs": [
+    "Zancudex™ - Frena la entrada de mosquitos en segundos"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "dispensador de agua eléctrico: 5 tiendas en Chile pero solo 2 con 30+ días y a $29.990 (bajo el rango)",
+    "bebedero con filtro para gatos: sin tienda chilena vista y costo AliExpress $28.500 (no pasa a $54.990)"
+   ],
+   "resumen": "Ronda sin candidatos: las 3 tiendas espiadas no cambian (todo a $25–35 mil o ya probado) y Faro Express solo agregó productos de verano por vigilar. El banco en Chile y México y las búsquedas por precio solo trajeron marcas, ruido o suplementos; la cortina antimosquitos en pack no pasa por el envío."
   }
  ],
  "candidatos": [

@@ -210,6 +210,11 @@
      "fecha": "2026-12-19",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 0
     }
    }
   },
@@ -227,7 +232,13 @@
   {
    "t": "soporte celular auto",
    "cat": "auto",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 2,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "adaptador carplay inalámbrico",
@@ -380,6 +391,11 @@
      "fecha": "2026-12-19",
      "tiendas": 40,
      "con_30_dias": 11
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 5,
+     "con_30_dias": 3
     }
    }
   },
@@ -451,7 +467,13 @@
   {
    "t": "nivel láser",
    "cat": "herramientas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "soldadora inverter",
@@ -670,6 +692,11 @@
      "fecha": "2026-12-19",
      "tiendas": 11,
      "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-19",
+     "tiendas": 3,
+     "con_30_dias": 1
     }
    }
   },
@@ -709,7 +736,13 @@
   {
    "t": "dispensador de agua eléctrico",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 5,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "selladora al vacío",
@@ -973,7 +1006,13 @@
   {
    "t": "bicicleta estática plegable",
    "cat": "deporte",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-19",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "colchoneta yoga",
