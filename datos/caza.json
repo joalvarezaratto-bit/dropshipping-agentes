@@ -2726,6 +2726,62 @@
     "Organizador de maletero ES: 3 tiendas 30+ días pero ya en vistos/espera"
    ],
    "resumen": "El mapa (cargador reparador de baterías: 8 tiendas afuera, pocas en Chile) llevó a C-040: Pulpería Urbana lo tiene en el puesto 1 con anuncios desde agosto, más Saleclick y Topicks; solo pasa en pack x2 a $59.990 con costo mayorista estimado (12% medio). La llave de impacto de Alternativas Tools (puesto 1, $49.990, también fuerte en México) se cayó por costo, y la pista de lentes simples no existe en el mercado."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "18:30",
+   "fuentes": [
+    "espía (Chrome en balkichile.com con espia_tienda.js + mismas URLs públicas en Python para SaleClick y BuyPepo)",
+    "meta PE banco",
+    "meta CL banco",
+    "meta CL precio ('39.990' pagas al recibir)",
+    "meta MX 'fuente de agua para gatos' (confirmación)",
+    "meta CL 'maletín de herramientas' (mapa: kit de herramientas)",
+    "aliexpress más vendidos 'fuente agua gato filtro' y 'bebedero automatico gato' (rotación: mascota accesorio)",
+    "aliexpress 'pizarra acrilica led' (pack)",
+    "packs"
+   ],
+   "paises": [
+    "PE",
+    "CL",
+    "MX"
+   ],
+   "leidos": 330,
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "balkichile.com",
+    "saleclick.cl",
+    "buypepo.com"
+   ],
+   "senales": {
+    "ESTABLE": 9,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "kit de herramientas PE (~1000; 8 tiendas reales: Herramientas Lima x10 desde 6-may, Mundo Herramientas x7 16-oct, Novedades Perú kit de poda 5-sept, Jhordanstore 17-oct; resto marcas/cursos)",
+    "removedor de rayones PE (1: JEOV 8-dic)",
+    "picadora eléctrica PE (~27; BM Import x5 6-dic, Casa Pura x6 12-dic, Daryjos 23-nov: todo nuevo)",
+    "compresor de aire portátil CL (~30; inflador portátil ZonaClick 1-sept, Multiverso360 23-oct, HabitaHogar $12.990 2-dic: ya visto como inflador)",
+    "bebedero para mascotas CL (~20; PodGats vidrio/cobre 21-oct, AuroClara $24.990 29-nov, Mundo Patitas x5 19-dic, Pulpería Urbana x6 20-dic → lista de espera E-007)"
+   ],
+   "packs": [
+    "Pizarra LED Creativa Balki (costo: AliExpress $11.903 normal, tope $4.400)",
+    "ClosetPro Pulpería (sin sentido)",
+    "Olla acero para freír Pulpería (sin sentido)"
+   ],
+   "espera": [
+    "E-007"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Fuente de agua con filtro para mascotas: en Chile todas las tiendas empezaron 29-nov a 20-dic (Pulpería Urbana y Mundo Patitas recién), MX BioPetsco x34 desde 23-nov (27 días); AliExpress $14.600–54.900 contra $24.990 en Chile → lista de espera E-007 (revisar 28-dic, idea: set fuente + filtros)",
+    "Llave de impacto/atornillador Torquex Pulpería Urbana $59.990 (anuncios x10 desde 18-nov): a $59.990 con costo AliExpress ~$38.200 da 2,5% base y -2,6% medio → no pasa",
+    "AtorniMax atornillador con maletín Faro Express $32.990: creado 7-dic, anuncios desde 12-dic (NUEVO, bajo rango)",
+    "Cámara endoscopio PipeVision BuyPepo $31.990: NUEVO en la tienda, ya estaba en vistos"
+   ],
+   "resumen": "Ronda sin candidatos: el espía de Balki, SaleClick y BuyPepo solo repitió productos ya vistos, y el banco de Perú y Chile trajo sobre todo ferreterías y tiendas recién empezando. La señal nueva es la fuente de agua con filtro para mascotas (Pulpería Urbana y Mundo Patitas empezaron esta semana, México escala desde el 23-nov), que quedó en espera hasta el 28-dic; la llave de impacto de Pulpería a $59.990 no pasa la cuenta."
   }
  ],
  "candidatos": [
@@ -5761,7 +5817,7 @@
    "nombre": "Tienda Balki",
    "url": "https://balkichile.com",
    "desde": "2026-10-04",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
   },
   {
@@ -5775,14 +5831,14 @@
    "nombre": "SaleClick",
    "url": "https://saleclick.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
   },
   {
    "nombre": "BuyPepo",
    "url": "https://buypepo.com",
    "desde": "2026-09-29",
-   "revisada": "2026-12-19",
+   "revisada": "2026-12-20",
    "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol"
   },
   {

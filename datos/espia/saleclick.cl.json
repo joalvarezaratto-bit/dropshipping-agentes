@@ -56,6 +56,34 @@
    ],
    "senales": 3,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "productos": 30,
+   "mas_vendidos": [
+    "estuche-maquillaje-espejo-luz-led",
+    "y-shampoo-anticanas",
+    "shampoo-batana-crecimiento-cabello",
+    "gotas-liquidas-suplemento-berberina",
+    "creatina-for-women",
+    "cargador-reparador-de-baterias-para-auto-1",
+    "antena-tv-digital-hd-1",
+    "mascarilla-pax-de-2-tratamiento-capilar",
+    "x-drone-avion-de-control-remoto-avion",
+    "carillas-dentales-snapon-smile",
+    "cepillo-alisador-rizador-multifuncional",
+    "shampoo-anticaida-hair-care-disaar-200-m",
+    "shilajit-betteralt-92-minerales",
+    "mini-camara-go-pro™",
+    "lingo-leap",
+    "dr-melaxin-peel-shot",
+    "clorofila-benevolent-x-60-ml",
+    "hair-growth-tratamiento-capilar",
+    "lapiz-blanqueador-dientes-instantaneo",
+    "maxcalm-glicinato-citrato-magnesio-453-g"
+   ],
+   "senales": 3,
+   "error": ""
   }
  ],
  "productos": {
@@ -65,11 +93,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990.0,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-20": 29990.0
    },
    "puestos": {
     "2026-12-18": 9,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-20": 9
    },
    "estado": "activo",
    "tachado": 0
@@ -80,14 +110,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 22990.0,
-    "2026-12-19": 22990
+    "2026-12-19": 22990,
+    "2026-12-20": 22990.0
    },
    "puestos": {
     "2026-12-18": 10,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-20": 10
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "mini-camara-go-pro™": {
    "t": "Mini Camara Espia Go PRO™",
@@ -95,11 +127,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 14,
-    "2026-12-19": 14
+    "2026-12-19": 14,
+    "2026-12-20": 14
    },
    "estado": "activo",
    "tachado": 0
@@ -110,14 +144,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 22,
-    "2026-12-19": 22
+    "2026-12-19": 22,
+    "2026-12-20": 22
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "creatina-for-women": {
    "t": "CREATINA MONOHIDRATADA old school 300 g +Botella gel de regalo",
@@ -125,29 +161,33 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 5
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "mascarilla-pax-de-2-tratamiento-capilar": {
-   "t": "2 Mascarilla capilar con colágeno 500 cc cada uno  + 🎁 ¡Aceite de bat",
+   "t": "2 Mascarilla capilar con colágeno 500 cc cada uno  + 🎁 ¡Aceite de bata",
    "creado": "2026-11-06",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 25990.0,
-    "2026-12-19": 25990
+    "2026-12-19": 25990,
+    "2026-12-20": 25990.0
    },
    "puestos": {
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 8,
+    "2026-12-20": 8
    },
    "estado": "activo",
-   "tachado": 44990
+   "tachado": 44990.0
   },
   "gotas-liquidas-suplemento-berberina": {
    "t": "BERBERINA EN GOTAS 60 ml+ gotas de drenaje linfático gratis por 2 unid",
@@ -155,14 +195,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 4,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-20": 4
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "lingo-leap": {
    "t": "Lingo Leap™ | Suplemento Natural para Desarrollo del Lenguaje Infantil",
@@ -170,14 +212,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 15,
-    "2026-12-19": 15
+    "2026-12-19": 15,
+    "2026-12-20": 15
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "evil-good-balsamo-de-ternera-y-miel": {
    "t": "BALSAMO DE  SEBO DE RES Y MIEL + aceite de batana gratis",
@@ -185,14 +229,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 23,
-    "2026-12-19": 23
+    "2026-12-19": 23,
+    "2026-12-20": 23
    },
    "estado": "activo",
-   "tachado": 69900
+   "tachado": 69900.0
   },
   "shampoo-batana-crecimiento-cabello": {
    "t": "Shampoo Batana Crecimiento Cabello 500 ml+ aceite de batana de regalo ",
@@ -200,14 +246,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990.0,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-20": 23990.0
    },
    "puestos": {
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3
    },
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "cepillo-alisador-rizador-multifuncional": {
    "t": "Cepillo Alisador Tymo Rings + Guante Termico",
@@ -215,14 +263,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 34990.0,
-    "2026-12-19": 34990
+    "2026-12-19": 34990,
+    "2026-12-20": 34990.0
    },
    "puestos": {
     "2026-12-18": 11,
-    "2026-12-19": 11
+    "2026-12-19": 11,
+    "2026-12-20": 11
    },
    "estado": "activo",
-   "tachado": 69990
+   "tachado": 69990.0
   },
   "b-espuma-anti-grasa-naranja": {
    "t": "ESPUMA ANTI GRASA LIMON",
@@ -230,14 +280,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990.0,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-20": 21990.0
    },
    "puestos": {
     "2026-12-18": 24,
-    "2026-12-19": 24
+    "2026-12-19": 24,
+    "2026-12-20": 24
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "pack-shampoo-y-serum-anticaida-jengibre": {
    "t": "Pack Shampoo Y Serum Anticaida Jengibre",
@@ -245,14 +297,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990.0,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-20": 29990.0
    },
    "puestos": {
     "2026-12-18": 25,
-    "2026-12-19": 25
+    "2026-12-19": 25,
+    "2026-12-20": 25
    },
    "estado": "activo",
-   "tachado": 44990
+   "tachado": 44990.0
   },
   "shampoo-anticaida-hair-care-disaar-200-m": {
    "t": "Shampoo Anticaida Hair Care Disaar 400 ml+serum de regalo",
@@ -260,14 +314,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 12,
-    "2026-12-19": 12
+    "2026-12-19": 12,
+    "2026-12-20": 12
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "vascu-glow-clean-nutra-x-60-ml": {
    "t": "VASCU GLOW ANTI VARICES 60 ML",
@@ -275,14 +331,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 26,
-    "2026-12-19": 26
+    "2026-12-19": 26,
+    "2026-12-20": 26
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "shilajit-betteralt-92-minerales": {
    "t": "SHILAJIT BETTERALT 92 MINERALES",
@@ -290,11 +348,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 13,
-    "2026-12-19": 13
+    "2026-12-19": 13,
+    "2026-12-20": 13
    },
    "estado": "activo",
    "tachado": 0
@@ -305,14 +365,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 26990.0,
-    "2026-12-19": 26990
+    "2026-12-19": 26990,
+    "2026-12-20": 26990.0
    },
    "puestos": {
     "2026-12-18": 18,
-    "2026-12-19": 18
+    "2026-12-19": 18,
+    "2026-12-20": 18
    },
    "estado": "activo",
-   "tachado": 36990
+   "tachado": 36990.0
   },
   "lapiz-blanqueador-dientes-instantaneo": {
    "t": "Lapiz Blanqueador Dientes Instantaneo",
@@ -320,14 +382,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 19,
-    "2026-12-19": 19
+    "2026-12-19": 19,
+    "2026-12-20": 19
    },
    "estado": "activo",
-   "tachado": 33990
+   "tachado": 33990.0
   },
   "maxcalm-glicinato-citrato-magnesio-453-g": {
    "t": "MAGNESIO 453 G  GLICINATO CITRATO MAXCALM",
@@ -335,14 +399,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 27990.0,
-    "2026-12-19": 27990
+    "2026-12-19": 27990,
+    "2026-12-20": 27990.0
    },
    "puestos": {
     "2026-12-18": 20,
-    "2026-12-19": 20
+    "2026-12-19": 20,
+    "2026-12-20": 20
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "pack2-mascara-de-pestafias-transparente": {
    "t": "Pack 2 Reafirmante de Pestañas y Cejas",
@@ -350,14 +416,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 22990.0,
-    "2026-12-19": 22990
+    "2026-12-19": 22990,
+    "2026-12-20": 22990.0
    },
    "puestos": {
     "2026-12-18": 27,
-    "2026-12-19": 27
+    "2026-12-19": 27,
+    "2026-12-20": 27
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "grifo-lavado-rotacion-360-multifuncional": {
    "t": "Grifo Lavado Rotación 360 Multifuncional",
@@ -365,14 +433,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 21,
-    "2026-12-19": 21
+    "2026-12-19": 21,
+    "2026-12-20": 21
    },
    "estado": "activo",
-   "tachado": 36990
+   "tachado": 36990.0
   },
   "y-shampoo-anticanas": {
    "t": "Shampoo Anticanas ARGAN 450 ml+ Aceite de Batana 30 ml gratis",
@@ -380,14 +450,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 2
    },
    "estado": "activo",
-   "tachado": 69990
+   "tachado": 69990.0
   },
   "crece-up-plus-60-capsulas": {
    "t": "CRECE UP PLUS 60 CAPSULAS",
@@ -395,14 +467,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 28,
-    "2026-12-19": 28
+    "2026-12-19": 28,
+    "2026-12-20": 28
    },
    "estado": "activo",
-   "tachado": 36990
+   "tachado": 36990.0
   },
   "balsamo-pdrn-hidratante-colageno": {
    "t": "Bálsamo Facial Con  Colágeno Hidratante",
@@ -410,14 +484,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 22990.0,
-    "2026-12-19": 22990
+    "2026-12-19": 22990,
+    "2026-12-20": 22990.0
    },
    "puestos": {
     "2026-12-18": 29,
-    "2026-12-19": 29
+    "2026-12-19": 29,
+    "2026-12-20": 29
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "antena-tv-digital-hd-1": {
    "t": "ANTENA TV DIGITAL HD + 1.000 CANALES",
@@ -425,14 +501,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 7,
-    "2026-12-19": 7
+    "2026-12-19": 7,
+    "2026-12-20": 7
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "cargador-reparador-de-baterias-para-auto-1": {
    "t": "CARGADOR REPARADOR DE BATERIAS PARA AUTO + gps de regalo",
@@ -440,14 +518,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29900.0,
-    "2026-12-19": 29900
+    "2026-12-19": 29900,
+    "2026-12-20": 29900.0
    },
    "puestos": {
     "2026-12-18": 6,
-    "2026-12-19": 6
+    "2026-12-19": 6,
+    "2026-12-20": 6
    },
    "estado": "activo",
-   "tachado": 64990
+   "tachado": 64990.0
   },
   "clorofila-benevolent-x-60-ml": {
    "t": "CLOROFILA BENEVOLENT X 60 ML",
@@ -455,14 +535,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990.0,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-20": 23990.0
    },
    "puestos": {
     "2026-12-18": 17,
-    "2026-12-19": 17
+    "2026-12-19": 17,
+    "2026-12-20": 17
    },
    "estado": "activo",
-   "tachado": 34900
+   "tachado": 34900.0
   },
   "lentes-bifocales-1": {
    "t": "LENTES FOTOCROMATICOS BIFOCALES",
@@ -470,14 +552,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990.0,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-20": 23990.0
    },
    "puestos": {
     "2026-12-18": 30,
-    "2026-12-19": 30
+    "2026-12-19": 30,
+    "2026-12-20": 30
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "dr-melaxin-peel-shot": {
    "t": "EXFOLIANTE CORPORAL Dr Melaxin Peel Shot",
@@ -485,14 +569,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 27990.0,
-    "2026-12-19": 27990
+    "2026-12-19": 27990,
+    "2026-12-20": 27990.0
    },
    "puestos": {
     "2026-12-18": 16,
-    "2026-12-19": 16
+    "2026-12-19": 16,
+    "2026-12-20": 16
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "estuche-maquillaje-espejo-luz-led": {
    "t": "Cosmetiquero Maquillaje Espejo Luz LED + Balsamo Facial gratis",
@@ -500,14 +586,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990.0,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-20": 29990.0
    },
    "puestos": {
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
    },
    "estado": "activo",
-   "tachado": 84990
+   "tachado": 84990.0
   }
  },
  "ultimas_senales": [
@@ -515,9 +603,9 @@
    "tienda": "saleclick.cl",
    "producto": "ANTENA TV DIGITAL HD + 1.000 CANALES",
    "url": "https://saleclick.cl/products/antena-tv-digital-hd-1",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-08-30",
-   "dias": 111,
+   "dias": 112,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -526,9 +614,9 @@
    "tienda": "saleclick.cl",
    "producto": "CARGADOR REPARADOR DE BATERIAS PARA AUTO + gps de regalo",
    "url": "https://saleclick.cl/products/cargador-reparador-de-baterias-para-auto-1",
-   "precio": 29900,
+   "precio": 29900.0,
    "creado": "2026-08-23",
-   "dias": 118,
+   "dias": 119,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -537,9 +625,9 @@
    "tienda": "saleclick.cl",
    "producto": "Cosmetiquero Maquillaje Espejo Luz LED + Balsamo Facial gratis",
    "url": "https://saleclick.cl/products/estuche-maquillaje-espejo-luz-led",
-   "precio": 29990,
+   "precio": 29990.0,
    "creado": "2026-09-09",
-   "dias": 101,
+   "dias": 102,
    "puesto": 1,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"

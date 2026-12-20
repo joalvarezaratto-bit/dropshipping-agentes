@@ -56,6 +56,34 @@
    ],
    "senales": 8,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-20",
+   "productos": 25,
+   "mas_vendidos": [
+    "set-cuaderno-magic-caligrafia-montessori",
+    "cepillo-electrico-recargable-para-limpie",
+    "pack-2-en-1™-hidrolavadora-aspiradora",
+    "aprendizaje-preescolar-montessori",
+    "polvo-limpiador-de-drenaje-x3pcs",
+    "shampoo-anticaida-hair-care-disaar-200-m",
+    "hombrera-termica-3-niveles-de-calor",
+    "cleanpro-regalos",
+    "pizarra-lampara-led-acrilica-7-colores",
+    "bateria",
+    "lampara-atrapa-zancudos-uv",
+    "serum-anticaida-disaar",
+    "juego-matematica-montessori-2-a-4-anos",
+    "w-cepillo-de-limpieza-de-parrilla-recarg",
+    "mini-masajeador-muscular",
+    "pack-proyector-navideno-cortina-luces",
+    "tableta-magica-lcd-8-5",
+    "set-cuaderno-magic-caligrafia-montessori-1",
+    "luces-de-cortina-luz-amarillo-de-3x2-m",
+    "crema-limpia-olla-multiuso"
+   ],
+   "senales": 6,
+   "error": ""
   }
  ],
  "productos": {
@@ -65,11 +93,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 14990,
-    "2026-12-19": 14990
+    "2026-12-19": 14990,
+    "2026-12-20": 14990.0
    },
    "puestos": {
     "2026-12-18": 24,
-    "2026-12-19": 24
+    "2026-12-19": 24,
+    "2026-12-20": 24
    },
    "estado": "activo",
    "tachado": 0
@@ -80,11 +110,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 16990,
-    "2026-12-19": 16990
+    "2026-12-19": 16990,
+    "2026-12-20": 16990.0
    },
    "puestos": {
     "2026-12-18": 17,
-    "2026-12-19": 17
+    "2026-12-19": 17,
+    "2026-12-20": 17
    },
    "estado": "activo",
    "tachado": 0
@@ -95,14 +127,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-20": 21990.0
    },
    "puestos": {
     "2026-12-18": 9,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-20": 9
    },
    "estado": "activo",
-   "tachado": 36990
+   "tachado": 36990.0
   },
   "malla-mosquitera-magnetica-upsell": {
    "t": "Malla Mosquitera Magnética para Ventana",
@@ -110,11 +144,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-20": 21990.0
    },
    "puestos": {
     "2026-12-18": 22,
-    "2026-12-19": 22
+    "2026-12-19": 22,
+    "2026-12-20": 22
    },
    "estado": "activo",
    "tachado": 0
@@ -125,11 +161,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-20": 21990.0
    },
    "puestos": {
     "2026-12-18": 11,
-    "2026-12-19": 11
+    "2026-12-19": 11,
+    "2026-12-20": 11
    },
    "estado": "agotado",
    "tachado": 0
@@ -140,14 +178,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 26990,
-    "2026-12-19": 26990
+    "2026-12-19": 26990,
+    "2026-12-20": 26990.0
    },
    "puestos": {
     "2026-12-18": 25,
-    "2026-12-19": 25
+    "2026-12-19": 25,
+    "2026-12-20": 25
    },
    "estado": "activo",
-   "tachado": 26990
+   "tachado": 26990.0
   },
   "calvistop-tonico-anti-caida": {
    "t": "Calvistop Tónico Anti-Caída",
@@ -155,11 +195,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 26990,
-    "2026-12-19": 26990
+    "2026-12-19": 26990,
+    "2026-12-20": 26990.0
    },
    "puestos": {
     "2026-12-18": 23,
-    "2026-12-19": 23
+    "2026-12-19": 23,
+    "2026-12-20": 23
    },
    "estado": "activo",
    "tachado": 0
@@ -170,11 +212,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 26990,
-    "2026-12-19": 26990
+    "2026-12-19": 26990,
+    "2026-12-20": 26990.0
    },
    "puestos": {
     "2026-12-18": 16,
-    "2026-12-19": 16
+    "2026-12-19": 16,
+    "2026-12-20": 16
    },
    "estado": "activo",
    "tachado": 0
@@ -185,11 +229,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 16990,
-    "2026-12-19": 16990
+    "2026-12-19": 16990,
+    "2026-12-20": 16990.0
    },
    "puestos": {
     "2026-12-18": 19,
-    "2026-12-19": 19
+    "2026-12-19": 19,
+    "2026-12-20": 19
    },
    "estado": "activo",
    "tachado": 0
@@ -200,14 +246,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-20": 29990.0
    },
    "puestos": {
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 8,
+    "2026-12-20": 8
    },
    "estado": "activo",
-   "tachado": 44990
+   "tachado": 44990.0
   },
   "bateria": {
    "t": "Batería de Litio 48V™",
@@ -215,11 +263,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 10,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-20": 10
    },
    "estado": "activo",
    "tachado": 0
@@ -230,11 +280,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 18990,
-    "2026-12-19": 18990
+    "2026-12-19": 18990,
+    "2026-12-20": 18990.0
    },
    "puestos": {
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 5
    },
    "estado": "activo",
    "tachado": 0
@@ -245,14 +297,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 32990,
-    "2026-12-19": 32990
+    "2026-12-19": 32990,
+    "2026-12-20": 32990.0
    },
    "puestos": {
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-20": 3
    },
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "crema-limpia-olla-multiuso": {
    "t": "CREMA LIMPIA OLLA MULTIUSO",
@@ -260,11 +314,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 14990,
-    "2026-12-19": 14990
+    "2026-12-19": 14990,
+    "2026-12-20": 14990.0
    },
    "puestos": {
     "2026-12-18": 20,
-    "2026-12-19": 20
+    "2026-12-19": 20,
+    "2026-12-20": 20
    },
    "estado": "activo",
    "tachado": 0
@@ -275,14 +331,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-20": 2
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "w-cepillo-de-limpieza-de-parrilla-recarg": {
    "t": "El asado terminó. Tú también. Cepillo Eléctrico Para Parrilla",
@@ -290,14 +348,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 34990,
-    "2026-12-19": 34990
+    "2026-12-19": 34990,
+    "2026-12-20": 34990.0
    },
    "puestos": {
     "2026-12-18": 14,
-    "2026-12-19": 14
+    "2026-12-19": 14,
+    "2026-12-20": 14
    },
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "mini-masajeador-muscular": {
    "t": "Mini Masajeador Muscular",
@@ -305,11 +365,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 17990,
-    "2026-12-19": 17990
+    "2026-12-19": 17990,
+    "2026-12-20": 17990.0
    },
    "puestos": {
     "2026-12-18": 15,
-    "2026-12-19": 15
+    "2026-12-19": 15,
+    "2026-12-20": 15
    },
    "estado": "activo",
    "tachado": 0
@@ -320,14 +382,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 7,
-    "2026-12-19": 7
+    "2026-12-19": 7,
+    "2026-12-20": 7
    },
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "aprendizaje-preescolar-montessori": {
    "t": "🐘 Set Aprendizaje Montessori™",
@@ -335,11 +399,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 14990,
-    "2026-12-19": 14990
+    "2026-12-19": 14990,
+    "2026-12-20": 14990.0
    },
    "puestos": {
     "2026-12-18": 4,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-20": 4
    },
    "estado": "activo",
    "tachado": 0
@@ -350,11 +416,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 13,
-    "2026-12-19": 13
+    "2026-12-19": 13,
+    "2026-12-20": 13
    },
    "estado": "activo",
    "tachado": 0
@@ -379,14 +447,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-20": 24990.0
    },
    "puestos": {
     "2026-12-18": 21,
-    "2026-12-19": 21
+    "2026-12-19": 21,
+    "2026-12-20": 21
    },
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "serum-anticaida-disaar": {
    "t": "Aceite Disaar Hair Care®",
@@ -394,11 +464,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 12,
-    "2026-12-19": 12
+    "2026-12-19": 12,
+    "2026-12-20": 12
    },
    "estado": "activo",
    "tachado": 0
@@ -409,14 +481,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-20": 21990.0
    },
    "puestos": {
     "2026-12-18": 6,
-    "2026-12-19": 6
+    "2026-12-19": 6,
+    "2026-12-20": 6
    },
    "estado": "activo",
-   "tachado": 43980
+   "tachado": 43980.0
   },
   "set-cuaderno-magic-caligrafia-montessori-1": {
    "t": "Set 4 Cuadernos Mágicos",
@@ -424,27 +498,31 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
     "2026-12-18": 1,
-    "2026-12-19": 18
+    "2026-12-19": 18,
+    "2026-12-20": 18
    },
    "estado": "activo",
-   "tachado": 25990
+   "tachado": 25990.0
   },
   "set-cuaderno-magic-caligrafia-montessori": {
    "t": "Set 4 Cuadernos Mágicos Reutilizables",
    "creado": "2026-05-01",
    "visto_desde": "2026-12-19",
    "precios": {
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-20": 19990.0
    },
    "puestos": {
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
    },
    "estado": "agotado",
-   "tachado": 25990
+   "tachado": 25990.0
   }
  },
  "ultimas_senales": [
@@ -452,9 +530,9 @@
    "tienda": "balkichile.com",
    "producto": "Pizarra LED Creativa",
    "url": "https://balkichile.com/products/pizarra-lampara-led-acrilica-7-colores",
-   "precio": 21990,
+   "precio": 21990.0,
    "creado": "2026-07-23",
-   "dias": 149,
+   "dias": 150,
    "puesto": 9,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -463,9 +541,9 @@
    "tienda": "balkichile.com",
    "producto": "CleanPro™ — Cepillo Eléctrico Recargable",
    "url": "https://balkichile.com/products/cleanpro-regalos",
-   "precio": 29990,
+   "precio": 29990.0,
    "creado": "2026-11-08",
-   "dias": 41,
+   "dias": 42,
    "puesto": 8,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -474,9 +552,9 @@
    "tienda": "balkichile.com",
    "producto": "Batería de Litio 48V™",
    "url": "https://balkichile.com/products/bateria",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-10-28",
-   "dias": 52,
+   "dias": 53,
    "puesto": 10,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -485,9 +563,9 @@
    "tienda": "balkichile.com",
    "producto": "DrenaPro™ — Polvo Limpiador de Desagües Pack 3.",
    "url": "https://balkichile.com/products/polvo-limpiador-de-drenaje-x3pcs",
-   "precio": 18990,
+   "precio": 18990.0,
    "creado": "2026-10-10",
-   "dias": 70,
+   "dias": 71,
    "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -496,39 +574,23 @@
    "tienda": "balkichile.com",
    "producto": "Pack 2 en 1™ — Hidrolavadora + Aspiradora",
    "url": "https://balkichile.com/products/pack-2-en-1™-hidrolavadora-aspiradora",
-   "precio": 32990,
+   "precio": 32990.0,
    "creado": "2026-09-26",
-   "dias": 84,
+   "dias": 85,
    "puesto": 3,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
   },
   {
    "tienda": "balkichile.com",
-   "producto": "Set 4 Cuadernos Mágicos Reutilizables",
-   "url": "https://balkichile.com/products/set-cuaderno-magic-caligrafia-montessori",
-   "precio": 19990,
-   "creado": "2026-05-01",
-   "dias": 232,
-   "puesto": 1,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "balkichile.com",
    "producto": "Shampoo Anticaída Disaar® Hair Care 200ml",
    "url": "https://balkichile.com/products/shampoo-anticaida-hair-care-disaar-200-m",
-   "precio": 21990,
+   "precio": 21990.0,
    "creado": "2026-03-16",
-   "dias": 278,
+   "dias": 279,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
-  },
-  {
-   "tienda": "balkichile.com",
-   "producto": "set cuaderno magic caligrafia montessori b",
-   "senal": "SACADO",
-   "dias": 179
   }
  ]
 }
