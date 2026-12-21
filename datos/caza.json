@@ -2782,6 +2782,64 @@
     "Cámara endoscopio PipeVision BuyPepo $31.990: NUEVO en la tienda, ya estaba en vistos"
    ],
    "resumen": "Ronda sin candidatos: el espía de Balki, SaleClick y BuyPepo solo repitió productos ya vistos, y el banco de Perú y Chile trajo sobre todo ferreterías y tiendas recién empezando. La señal nueva es la fuente de agua con filtro para mascotas (Pulpería Urbana y Mundo Patitas empezaron esta semana, México escala desde el 23-nov), que quedó en espera hasta el 28-dic; la llave de impacto de Pulpería a $59.990 no pasa la cuenta."
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "21:30",
+   "fuentes": [
+    "espía (Chrome en goldenfy.cl con espia_tienda.js + mismas URLs públicas en Python para TendFlux y Yoloquiero)",
+    "meta CO banco",
+    "meta ES banco",
+    "meta CL banco",
+    "meta CL precio ('59.990' pagas al recibir, '49.990' paga al recibir)",
+    "mapa: 'pistola de calor' CL, 'organizador de especias' CL + 'especiero giratorio' CO",
+    "aliexpress más vendidos 'organizador' (rotación)",
+    "aliexpress 'lampara solar pared exterior' (pack)",
+    "packs"
+   ],
+   "paises": [
+    "CO",
+    "ES",
+    "CL"
+   ],
+   "leidos": 630,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "goldenfy.cl",
+    "tendflux.store",
+    "yoloquiero.cl"
+   ],
+   "senales": {
+    "ESTABLE": 4,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "soporte celular auto CO",
+    "organizador de especias CO",
+    "barra de dominadas CO",
+    "pistola de silicona eléctrica CO",
+    "soporte celular auto ES",
+    "sartén antiadherente ES",
+    "colchoneta yoga ES",
+    "kit de herramientas ES",
+    "sartén doble para tortillas CL",
+    "malla mosquitera magnética CL"
+   ],
+   "packs": [
+    "EcoBright™ | Lámpara Solar de Pared | Pack 4 Unidades",
+    "Cepillo Limpiador eléctrico de alta potencia 7 en 1",
+    "Picador de Alimentos Pro 2lts"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "dispensador de granos/cereales (Sowi Colombia, 9 anuncios desde 11-nov, buscado como 'organizador de especias' CO): una sola tienda, sin precio visible y en Chile casi nadie lo anuncia; producto de cocina barato",
+    "pistola de calor 2000 W (Pulpería Urbana, 11 anuncios desde 21-oct): ya en vistos, $37.990 y AliExpress ~1x",
+    "sartén doble para tortillas (solo BuyPepo, 15 anuncios desde 29-sep): una sola tienda en Chile, ya espiada"
+   ],
+   "resumen": "Ronda sin candidatos: el banco de Colombia y España trajo sobre todo marcas, gimnasios y ferreterías (conteos de tiendas ya limpios de ruido), y en Chile las búsquedas por precio solo mostraron suplementos, regalos y un smartwatch. El primer espía de Goldenfy (catálogo recargado el 19-dic) es casi todo suplementos y joyas; TendFlux y Yoloquiero repiten lo ya probado, y los 3 packs revisados (lámparas solares x4, cepillo eléctrico, picador) no pasan."
   }
  ],
  "candidatos": [
@@ -5699,7 +5757,7 @@
    "url": "https://goldenfy.cl",
    "desde": "2026-08-25",
    "revisada": "2026-12-20",
-   "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta"
+   "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta · 2026-12-20 21:40: primer espía (204 con detalle); todo el catálogo aparece creado el 2026-12-19 (recargado) y el top 25 es casi todo suplementos, cosmética y joyas (prohibidos o bajo $30 mil): nada en $45–60 mil"
   },
   {
    "nombre": "Room Essentials",

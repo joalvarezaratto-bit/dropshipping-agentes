@@ -287,6 +287,16 @@
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-20",
+     "tiendas": 6,
+     "con_30_dias": 4
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 8,
+     "con_30_dias": 4
     }
    }
   },
@@ -557,6 +567,11 @@
      "fecha": "2026-12-20",
      "tiendas": 8,
      "con_30_dias": 6
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 25,
+     "con_30_dias": 10
     }
    }
   },
@@ -568,6 +583,11 @@
      "fecha": "2026-12-19",
      "tiendas": 3,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -645,7 +665,13 @@
   {
    "t": "malla mosquitera magnética",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "cortina antimosquitos",
@@ -895,6 +921,11 @@
      "fecha": "2026-12-20",
      "tiendas": 39,
      "con_30_dias": 18
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 20,
+     "con_30_dias": 9
     }
    }
   },
@@ -906,6 +937,11 @@
      "fecha": "2026-12-19",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-20",
+     "tiendas": 14,
+     "con_30_dias": 5
     }
    }
   },
@@ -1261,6 +1297,11 @@
      "fecha": "2026-12-20",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-20",
+     "tiendas": 12,
+     "con_30_dias": 5
     }
    }
   },
@@ -1272,6 +1313,11 @@
      "fecha": "2026-12-20",
      "tiendas": 7,
      "con_30_dias": 5
+    },
+    "CO": {
+     "fecha": "2026-12-20",
+     "tiendas": 10,
+     "con_30_dias": 4
     }
    }
   },
@@ -1319,7 +1365,13 @@
   {
    "t": "sartén doble para tortillas",
    "cat": "cocina",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-20",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "llave de impacto inalámbrica",
