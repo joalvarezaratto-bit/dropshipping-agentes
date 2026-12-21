@@ -4943,6 +4943,143 @@
     "importar": false
    },
    "resumen": "El MISMO modelo se vende en Chile a $8.110 en MercadoLibre y $9.990 en Falabella (Dvc Importaciones, llega mañana), contra nuestro pack x2 a $59.990 (≈$30.000 c/u): el Juez lo descarta. Además ninguna cuenta pasa el escenario medio (Chile +$8.344 por pack, importar +$4.831 con envío estimado) y ambas pierden en el pesimista; ningún proveedor muestra SEC."
+  },
+  {
+   "ganador": "C-041",
+   "fecha": "2026-12-21",
+   "tipo": "precheck_mac",
+   "nota": "No había ganadores en busca_proveedor: solo paso 3b y precio de AliExpress. No se buscó en CJ, Alibaba, Made-in-China, mayoristas chilenos ni Dropi.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "Fun Uncle Shop Store",
+     "url": "https://es.aliexpress.com/item/1005009606117437.html",
+     "precio": 42800,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis (Choice)",
+     "dias": "30 dic - 4 ene",
+     "resenas": "4,7 · 507 valoraciones · 4.000+ vendidos; etiquetas: buena calidad (26), funciona bien (25), cumple con las expectativas (20)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005009606117437.html",
+      "correo": "",
+      "whatsapp": "",
+      "telefono": "",
+      "instagram": "",
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "si",
+     "nota": "$42.800 es el pack 17L de 2 bolsas + 1 bomba; 1 bolsa + 1 bomba $29.200; la 9L sin bomba $13.400. La página dice que el IVA se calcula al final. Certificado SEC y factura: no vistos en la página."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Smart Auto Vacuum Bags… (nombre cortado en la página)",
+     "url": "https://es.aliexpress.com/item/1005010531114082.html",
+     "precio": 26300,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "gratis (Choice)",
+     "dias": "30 dic - 4 ene",
+     "resenas": "4,7 · 204 valoraciones · 1.000+ vendidos; etiquetas: excelente calidad (12), fácil de usar (7), buena calidad (7), entrega rápida (6)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005010531114082.html",
+      "correo": "",
+      "whatsapp": "",
+      "telefono": "",
+      "instagram": "",
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "parecido",
+     "nota": "Bomba integrada en la bolsa (como el modelo mayorista de Made-in-China). $26.300 mostrado con -49% (tachado $52.548); $25.000 c/u desde 2 unidades = $50.000 el par. Quedaban 3 del negro. IVA se calcula al final. Certificado SEC: no visto."
+    }
+   ],
+   "retail_chile": [
+    {
+     "tienda": "MercadoLibre",
+     "url": "https://www.mercadolibre.cl/kit-bolsas-vacio-viaje-17l-tpu-bomba-electrica-usb-ropa/p/MLC2129139731",
+     "precio": 18657,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-21",
+     "nota": "1 bolsa 17L + bomba USB, internacional China, llega 4-8 ene; la página muestra además impuestos estimados $3.540; vendedor nuevo con +5 ventas"
+    },
+    {
+     "tienda": "MercadoLibre (pack x2)",
+     "url": "https://www.mercadolibre.cl/bolsas-compresoras-viaje-2-piezas-bomba-ahorra-80/p/MLC2099080559",
+     "precio": 35798,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-21",
+     "nota": "2 bolsas + bomba, internacional China, 5,0 (4), +5 vendidos; impuestos estimados $6.806 aparte; 211 opciones de compra desde ese precio"
+    },
+    {
+     "tienda": "MercadoLibre (pack x2)",
+     "url": "https://www.mercadolibre.cl/bolsa-de-compresion-viaje-con-bomba-electrica-doble-sello/p/MLC2099272401",
+     "precio": 38311,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-21",
+     "nota": "2 bolsas 17L + bomba 1200 mAh, FULL internacional, 4,3 (12), +25 vendidos; impuestos estimados $7.284 aparte; 85 opciones de compra"
+    },
+    {
+     "tienda": "MercadoLibre (local)",
+     "url": "https://www.mercadolibre.cl/bolsas-compresion-bolsa-viaje-bomba-guardar-ropa-vacio-16-litros-negro-gac-101315-gaccoa/p/MLC72704029",
+     "precio": 28791,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-21",
+     "nota": "Gaccoa, tienda oficial, 1 bolsa 16L + bomba, 4,6 (45), +100 vendidos, llega en 2 días con envío gratis; tachado $35.990"
+    },
+    {
+     "tienda": "Falabella",
+     "url": "https://www.falabella.com/falabella-cl/search?Ntt=bolsa+compresora+viaje+impermeable+bomba+recargable",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "3 búsquedas, primeros resultados: solo bombas sueltas ($10.990-$13.190) y bolsas plásticas"
+    },
+    {
+     "tienda": "Paris",
+     "url": "https://www.paris.cl/search/?q=bolsa+al+vacio+viaje+bomba",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "19 resultados; 8 bolsas plásticas + bomba eléctrica Norplat $16.800; mochilas con bomba $64.990-$69.990"
+    },
+    {
+     "tienda": "Ripley",
+     "url": "https://simple.ripley.cl/search/bolsa%20al%20vacio%20viaje%20bomba",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "bolsas plásticas desde $16.990; mochila Luxgear con bomba $69.990 ($62.990 con tarjeta)"
+    },
+    {
+     "tienda": "Líder",
+     "url": "https://www.lider.cl/search?q=bolsa%20al%20vacio%20viaje%20bomba",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "solo bolsas plásticas y bombas sueltas en los primeros resultados"
+    },
+    {
+     "tienda": "Sodimac",
+     "url": "https://www.sodimac.cl/sodimac-cl/search?Ntt=bolsa+al+vacio+viaje+bomba",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "11 resultados, bolsas plásticas de almacenaje sin bomba"
+    },
+    {
+     "tienda": "Easy",
+     "url": "https://www.easy.cl/search/bolsa%20al%20vacio%20bomba",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-21",
+     "nota": "10 resultados; 8 bolsas plásticas + bomba Norplat $16.800; mochila Kolke con bomba $64.990"
+    }
+   ],
+   "mejor_chile": null,
+   "mejor_afuera": "Fun Uncle Shop Store (AliExpress) $42.800 el pack de 2 bolsas + bomba",
+   "mensajes": [],
+   "cuentas": {},
+   "resumen": "El mismo pack de 2 bolsas + bomba está en MercadoLibre desde $35.798 (internacional; $42.604 si se suman los impuestos estimados), más barato que nuestro precio de $54.990, y una bolsa parecida con bomba se vende local a $28.791: por la regla de mismo modelo, el Juez debería descartarlo. AliExpress cuesta $42.800 el pack, así que no sirve al por menor; en las otras 6 tiendas grandes no apareció el modelo."
   }
  ]
 }
