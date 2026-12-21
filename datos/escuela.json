@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-20",
+ "ultima_fecha": "2026-12-21",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -233,6 +233,21 @@
    "fuentes_de_ganadores": [],
    "cambia_regla": "",
    "resumen": "Rotulado en español y retracto de 10 días son exigencias verificables; falta leer art. 32 Ley 19.496. Sin tarifas oficiales de courier; contra entrega con envío directo desde China es inviable por plazos."
+  },
+  {
+   "fecha": "2026-12-21",
+   "tema": "Anuncios en Meta/TikTok: costo por pedido y creativos (métricas de corte)",
+   "lecciones": [
+    "Regla de corte para parar una prueba: pausar si no hay ventas tras gastar 2 veces el precio del producto (con venta de $45.000-$60.000 serían $90.000-$120.000, casi todo el tope de $130.000); conviene un tope por prueba más bajo, ej. 1 vez el precio. (opinión, https://www.andreybusiness.com/colombia/herramientas/calculadora-testeo-tiktok-ads-colombia, 2026-12-21; solo resumen de búsqueda; agencia que vende servicios, calibrada para Colombia)",
+    "Fijar el CPA máximo ANTES de lanzar, desde el margen: si no baja de ese CPA con gasto suficiente, cambiar precio, página o creativo en vez de seguir gastando. El escenario pesimista ($12.000) es el techo. (opinión, https://www.copyfy.io/es/blog/calcular-roas-equilibrio, 2026-12-21; solo resumen de búsqueda)",
+    "Definir límite de pérdida y condiciones de parada antes del primer anuncio. El tope de $130.000 ya lo cumple; falta un tope por producto. (opinión, https://www.tradelle.io/es/blog/dropshipping-product-validation-before-ads-2027/, 2026-12-21; solo resumen de búsqueda)",
+    "Entrega típica en zonas urbanas 70-85% con confirmación previa por WhatsApp; estimación sin respaldo público, coherente con 20-30% de rechazo de la calculadora. (opinión, https://www.andreybusiness.com/chile/blog/facebook-ads-dropshipping-contra-entrega-chile-estrategia, 2026-12-21; solo resumen de búsqueda)",
+    "Alertas de anuncio para Chile: costo por clic bajo $500 CLP; CPM bajo $10.000 CLP según un artículo, otro da USD 1,50-5,00 (se contradicen): usar solo como alerta. (opinión, https://www.andreybusiness.com/chile/blog/testeo-de-productos-facebook-ads-2026-metodologia-sin-quemar-presupuesto, 2026-12-21; solo resumen de búsqueda)",
+    "No hay cifra pública confiable de costo por pedido contra entrega en Chile; todo viene de un blog que vende mentorías. El único dato real será la prueba del dueño. Dropi: comisión 2-5%, pago 2-7 días hábiles tras entrega. (opinión, mismo blog, 2026-12-21; solo resumen de búsqueda)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": "Escribir en la ficha un tope de gasto por producto (ej. 1 vez el precio de venta sin ventas = parar), además del tope total de $130.000 (fuente: andreybusiness.com, opinión)",
+   "resumen": "Poco y todo opinión de un blog comercial; lo aplicable: parar tras gastar 1-2 veces el precio sin venta y fijar tope por producto."
   }
  ],
  "fuentes_de_ganadores": [
@@ -307,6 +322,10 @@
   {
    "fecha": "2026-12-16",
    "propuesta": "Agregar a la ficha una nota de riesgo: el cliente puede devolver dentro de 10 días (retracto) y 6 meses (garantía) aunque pagó contra entrega; decidir si se reserva ~5% de devoluciones post-entrega en el escenario pesimista (hoy solo cuenta rechazo en puerta). Falta confirmar si el retracto aplica igual en contra entrega y quién paga el flete de vuelta (fuente: Sernac, https://www.sernac.cl/portal/618/w3-propertyvalue-20982.html)"
+  },
+  {
+   "fecha": "2026-12-21",
+   "propuesta": "Escribir en la ficha un tope de gasto por producto (ej. 1 vez el precio de venta sin ventas = parar), además del tope total de $130.000 (fuente: andreybusiness.com, opinión)"
   }
  ]
 }
