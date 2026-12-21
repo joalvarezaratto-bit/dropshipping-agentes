@@ -317,6 +317,11 @@
      "fecha": "2026-12-21",
      "tiendas": 7,
      "con_30_dias": 5
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 4,
+     "con_30_dias": 0
     }
    }
   },
@@ -342,6 +347,11 @@
     "PE": {
      "fecha": "2026-12-21",
      "tiendas": 6,
+     "con_30_dias": 3
+    },
+    "ES": {
+     "fecha": "2026-12-21",
+     "tiendas": 3,
      "con_30_dias": 3
     }
    }
@@ -679,6 +689,11 @@
      "fecha": "2026-12-21",
      "tiendas": 2,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-21",
+     "tiendas": 2,
+     "con_30_dias": 0
     }
    }
   },
@@ -799,7 +814,13 @@
   {
    "t": "aspiradora robot",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 14,
+     "con_30_dias": 5
+    }
+   }
   },
   {
    "t": "trapeador giratorio",
@@ -1023,6 +1044,11 @@
      "fecha": "2026-12-21",
      "tiendas": 2,
      "con_30_dias": 1
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -1081,6 +1107,11 @@
      "fecha": "2026-12-21",
      "tiendas": 3,
      "con_30_dias": 2
+    },
+    "ES": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -1192,7 +1223,13 @@
   {
    "t": "depiladora eléctrica",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 9,
+     "con_30_dias": 5
+    }
+   }
   },
   {
    "t": "secador de pelo",
@@ -1244,7 +1281,13 @@
   {
    "t": "cepillo quitapelo",
    "cat": "mascotas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "comedero automático",
@@ -1469,6 +1512,11 @@
      "fecha": "2026-12-21",
      "tiendas": 5,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -1490,6 +1538,11 @@
      "fecha": "2026-12-21",
      "tiendas": 12,
      "con_30_dias": 10
+    },
+    "ES": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 0
     }
    }
   },
@@ -1518,7 +1571,13 @@
   {
    "t": "lámpara luna 3d",
    "cat": "regalo",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 2,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "reloj táctico",

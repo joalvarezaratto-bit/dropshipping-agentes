@@ -3169,6 +3169,71 @@
     "Mochila ViajaLigera (Pulpería Urbana): 1 tienda, 7 días de anuncios"
    ],
    "resumen": "Se encontró la bolsa comprimible al vacío para viaje: 3 tiendas chilenas con 30+ días de anuncios (MENNT desde agosto, Limited.cl, The2Packbag también en México) a $39.990; al por menor en AliExpress no deja plata, pero con precio mayorista de Made-in-China pasa en pack x2 a $54.990 (C-041, falta un proveedor con mínimo bajo). El espía de Trendo, Global Goods y Colores no trajo nada nuevo (todo ya probado o a $15–38 mil) y el CarPlay C-036 sumó evidencia en Perú."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "18:30",
+   "fuentes": [
+    "meta CL precio ('\"49.990\" envío gratis' ~78, '\"59.990\" pagas al recibir' ~12, '\"44.990\" envío gratis' ~38, '\"lleva 2\" \"49.990\"' ~11): alimentos, suplementos, ropa y marcas: nada",
+    "meta ES 'contra reembolso envío gratis' (~6300, leídos los primeros ~150) y EC 'pago contra entrega envío gratis' (~4000, leídos ~95): nada nuevo en rango",
+    "meta CL por producto: mochila expandible/roll top (MENNT, Xclusive), ducha portátil, consola retro, binoculares, piano plegable; MX y ES mochila de cabina",
+    "meta banco ES (carplay, dispensador de agua, barra de dominadas, medidor láser), EC (soporte celular, mini procesador, colchoneta), CL (aspiradora robot, cepillo quitapelo, depiladora, lámpara luna)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): mennt.cl, pagaentucasachile.com, balkichile.com, tiendaaunclickchile.com",
+    "aliexpress más vendidos (organizador; ducha portátil $29.300–62.500; mochila expandible $25.800–94.800)",
+    "made-in-china 'expandable travel backpack' (enrollable US$8,80–10,80 MOQ 500; US$7,33–21,98 MOQ 200)",
+    "mercadolibre CL mochila de cabina ($16.566–27.599 con +1000 vendidos) y roll top (Xclusive $38.790, AIZO $29.704)",
+    "amazon movers & shakers: SITIO BLOQUEADO para la herramienta (saltado)"
+   ],
+   "paises": [
+    "CL",
+    "ES",
+    "EC",
+    "MX"
+   ],
+   "leidos": 900,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "mennt.cl",
+    "pagaentucasachile.com",
+    "balkichile.com",
+    "tiendaaunclickchile.com"
+   ],
+   "senales": {
+    "ESTABLE": 18,
+    "SUBE": 29,
+    "NUEVO": 3,
+    "SACADO": 1
+   },
+   "banco": [
+    "aspiradora robot CL",
+    "cepillo quitapelo CL",
+    "depiladora eléctrica CL",
+    "lámpara luna 3d CL",
+    "adaptador carplay inalámbrico ES",
+    "dispensador de agua eléctrico ES",
+    "barra de dominadas ES",
+    "medidor láser ES",
+    "soporte celular auto EC",
+    "mini procesador EC",
+    "colchoneta yoga EC"
+   ],
+   "packs": [
+    "THE GADGET BOX",
+    "BANANO IMPERMEABLE TRIP ON BAG",
+    "Pack 2 en 1 Hidrolavadora + Aspiradora"
+   ],
+   "espera": [
+    "E-010"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Mochila enrollable (roll top) para notebook: MENNT Roll Bag $49.990 (anuncios desde 20-ago) y Xclusive Urban (desde 21-sept, $54.990 web pero $38.790 en ML); con mayorista US$8,80 + aéreo ESTIMADO deja 16% medio a $49.990, pero 0% a $39.990; MOQ 500 y ML tiene otras desde $15.990: falta proveedor con mínimo bajo y algo que la distinga",
+    "Mochila de cabina expandible: mucha venta (Xclusive y MENNT a $57.990–79.990) pero ML vende parecidas a $16.566–27.599 con +1000 vendidos",
+    "Ducha portátil recargable: Pulpería Urbana 86 días, Compra Ideal $36.990, MultiShop $17.990; AliExpress $29.300+ y de verano: no da",
+    "Consola retro: 5+ tiendas con 30+ días a $36.990–59.990, pero trae juegos copiados de Nintendo y otras marcas: fuera por regla"
+   ],
+   "resumen": "Ronda sin candidatos: la mejor señal fue la mochila enrollable (MENNT y Xclusive con 90+ días de anuncios), pero al precio del rival en MercadoLibre no queda ganancia. España y Ecuador casi no aportaron; CarPlay C-036 sumó evidencia en España y la lámpara AstroGlow quedó en espera."
   }
  ],
  "candidatos": [
@@ -5533,6 +5598,15 @@
      "desde": "2026-07-31",
      "anuncios": 6,
      "precio_local": "no aparece"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "AutoLinkr",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=carplay%20inal%C3%A1mbrico&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-31",
+     "anuncios": 7,
+     "precio_local": "no aparece"
     }
    ],
    "precio_venta_chile_clp": 59990,
@@ -6280,15 +6354,15 @@
    "nombre": "Paga en tu casa Chile",
    "url": "https://pagaentucasachile.com",
    "desde": "",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-21 18:40: 42 productos, top salud/parches (prohibido) y calcetines: nada"
   },
   {
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-21 18:40: 46 productos; SUBE en bloque (casi todos suben 3 puestos juntos: no es señal real); llaves de impacto y pulverizadores ya probados"
   },
   {
    "nombre": "Alternativas Tools",
@@ -6315,8 +6389,8 @@
    "nombre": "Tienda Balki",
    "url": "https://balkichile.com",
    "desde": "2026-10-04",
-   "revisada": "2026-12-20",
-   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30"
+   "revisada": "2026-12-21",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-21 18:40: 26 productos, todo a $18–33 mil: nada nuevo"
   },
   {
    "nombre": "Casa Pavic",
@@ -6357,8 +6431,15 @@
    "nombre": "MENNT",
    "url": "https://mennt.cl",
    "desde": "2026-08-07",
+   "revisada": "2026-12-21",
+   "nota": "agregada 2026-12-21: accesorios de viaje comprimibles (bolsa al vacío $39.990, mochila airless $79.990); marca propia · espiada 2026-12-21 18:40: 39 productos; top mochila Carry On Pro $59.990, Business Bag $57.990, Roll Bag $49.990; todo marca propia"
+  },
+  {
+   "nombre": "Xclusive Chile",
+   "url": "https://xclusive.cl",
+   "desde": "2026-09-21",
    "revisada": "",
-   "nota": "agregada 2026-12-21: accesorios de viaje comprimibles (bolsa al vacío $39.990, mochila airless $79.990); marca propia"
+   "nota": "agregada 2026-12-21 desde Meta CL 'mochila expandible': mochilas de marca propia (Urban Roll Top $54.990 web, $38.790 en ML); vende +1000 en ML"
   }
  ]
 }
