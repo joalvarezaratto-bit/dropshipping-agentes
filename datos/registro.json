@@ -6062,6 +6062,18 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Sin candidatos nuevos del Cazador ni fichas por cerrar; Escuela ya dada hoy. Salud BIEN."
+  },
+  {
+   "inicio": "2026-12-21T16:28:43Z",
+   "fin": "2026-12-21T16:31:00Z",
+   "escuela": "-",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [],
+   "fallas": [
+    "Aviso salud: Cazador con 7 búsquedas seguidas sin candidatos"
+   ],
+   "resumen": "Escuela ya dada hoy, sin candidatos nuevos ni fichas pendientes. Salud OJO por Cazador sin candidatos."
   }
  ]
 }
