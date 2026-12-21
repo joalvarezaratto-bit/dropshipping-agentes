@@ -281,6 +281,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -343,6 +348,11 @@
     "CL": {
      "fecha": "2026-12-20",
      "tiendas": 2,
+     "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
      "con_30_dias": 1
     }
    }
@@ -628,6 +638,11 @@
      "fecha": "2026-12-21",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
@@ -644,6 +659,11 @@
      "fecha": "2026-12-21",
      "tiendas": 2,
      "con_30_dias": 2
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 2,
+     "con_30_dias": 0
     }
    }
   },
@@ -713,6 +733,11 @@
    "paises": {
     "CL": {
      "fecha": "2026-12-20",
+     "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-21",
      "tiendas": 0,
      "con_30_dias": 0
     }
@@ -1035,6 +1060,11 @@
      "fecha": "2026-12-20",
      "tiendas": 16,
      "con_30_dias": 11
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 11,
+     "con_30_dias": 5
     }
    }
   },

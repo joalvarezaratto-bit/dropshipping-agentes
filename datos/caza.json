@@ -3011,6 +3011,62 @@
     "dashcam MX: 1 tienda con 39 días, el resto empieza → E-008"
    ],
    "resumen": "Sexta ronda sin candidatos: el banco de Perú y España y las búsquedas por precio en Chile solo trajeron productos baratos, ya vistos (C-030 soplador turbo, antena TV, tijera de injerto) o suplementos. Se encontró la web de Mega Mercado (bienbuenochile.com, mismo catálogo de suplementos que Detodo); los 8 ESTABLE de Pulpería Urbana ya estaban probados en pack y la dashcam quedó en lista de espera."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "09:30",
+   "fuentes": [
+    "dropdata (vista gratis, primera ronda después de las 9:00)",
+    "meta CL 'closet portátil' (~20: solo Wenapoh desde 30-oct con el clóset; resto Detodo perchero bolsos, Global Goods organizadores/luces)",
+    "meta CO banco (selladora al vacío ~29: 11 tiendas, 5 con 30+ días, Empacko 251 d, PrimeMarket 154 d, COP 79.900–139.000 = ya vista en MX a $14.990 CL; malla mosquitera magnética 0; medidor láser 3: Sata Tools 16 d, Bumbay 2 d; chupón sacar abolladuras 2: taller PDR 33 d)",
+    "meta EC banco (organizador de maletero 0; pistola de silicona 2: Sky Blue 98 d, Sofía 2 d)",
+    "meta CL precio ('\"49.990\" pagas al recibir' ~12: zapatillas réplica, relojes, SmartShip $24.990): nada",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): tendflux.store, goldenfy.cl, topicks.cl",
+    "meta CL/MX 'desbrozadora inalámbrica' + CL 'podadora inalámbrica' (CL ~95: Valkyria desde 7-dic-2025, Faro Express PowerCut $48.990 desde 11-sept con 10+ anuncios, PowerGarden $44.990 desde 19-oct, Alternativas Tools $37.990 desde 3-nov, Trendo/Mercado Futuro/Aurora $37.990–39.990 desde 26-nov a 14-dic; MX ~36: 14 tiendas, 5 con 30+ días)",
+    "aliexpress más vendidos 'desbrozadora inalámbrica 2 baterías' ($41.700–148.400 CLP, 452–925 vendidos)",
+    "alibaba mayorista 'cordless grass trimmer 21v 2 batteries wheels' (Hangzhou Hustech 3 en 1 CLP 12.414 MOQ 100; Wenzhou MVM CLP 8.283–9.836 MOQ 20; Ningxia Niudeheng CLP 9.225–20.965 MOQ 1)",
+    "mercadolibre CL 'desbrozadora inalámbrica 2 baterías' (MÁS VENDIDO 21V 2 baterías $19.890 +500 vendidos; 88V $19.880 +50)",
+    "packs (pistola de soldar y Hongo y Moho Clear descartados: pack sin sentido)"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "EC",
+    "MX"
+   ],
+   "leidos": 230,
+   "fuera_por_precio": 1,
+   "tiendas_espiadas": [
+    "tendflux.store",
+    "goldenfy.cl",
+    "topicks.cl"
+   ],
+   "senales": {
+    "ESTABLE": 10,
+    "SUBE": 6,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "selladora al vacío CO",
+    "malla mosquitera magnética CO",
+    "medidor láser CO",
+    "chupón sacar abolladuras CO",
+    "organizador de maletero EC",
+    "pistola de silicona eléctrica EC"
+   ],
+   "packs": [
+    "PISTOLA DE SOLDAR CON CAJA",
+    "Hongo y Moho Clear (Promoción 2x1)"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "dropdata": "vista gratis leída",
+   "debiles": [
+    "Organizador portátil clóset armario (Dropdata 72/día, Shafik $10.550): en Meta CL solo 1 tienda (Wenapoh, 52 días)",
+    "Desbrozadora/cortacésped inalámbrica 2 baterías (ya descartada antes): señal muy fuerte (7+ tiendas CL, Valkyria 379 días, Faro Express 101 días escalando) pero se vende a $37.990–48.990 y en ML Chile el 21V 2 baterías está a $19.890 con +500 vendidos; mayorista Alibaba US$13,5 + aéreo ESTIMADO 2,5 kg/u da costo puesto $44.144 → -27% medio a $48.990; pasaría solo con costo local ≤ ~$12.000 (Dropi/importador nacional), y es voluminosa y de temporada"
+   ],
+   "resumen": "Séptima ronda sin candidatos: Dropdata solo abrió productos baratos o vetados, el banco de Colombia y Ecuador dio poca competencia útil y el espía de TendFlux, Goldenfy y Topicks no trajo nada nuevo. La desbrozadora inalámbrica tiene la señal de venta más fuerte de Chile, pero sigue sin pasar la cuenta: en ML el mismo modelo está a $19.890 y desde China por aire el costo puesto queda en ~$44 mil."
   }
  ],
  "candidatos": [
@@ -5713,183 +5769,183 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-20",
-  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura; sin abrir llaves nuevas)",
-  "nota": "Cierre 19-dic: 18.586 u., 1.048 productos, 82 proveedores; 20-dic parcial 13.807 u. Top 25 (14 días) oculto salvo #20 Antena HD TV Digital (Oferfly $2.000, 1.005) y #23 Mascarilla Max Belle x5 (Jimy $2.000, 967). Abiertos en ventas del día: Cuchillo de chef fino (Valentina $2.228), Glucora (vetado), Colgante mata mosquitos (Vida y Hogar $2.500), Pack 40 bolsas herméticas ($3.500), Lente Multifocal (Esteban $2.000, 90/día ▲24 → C-039), Calentador Ventilador Eléctrico (Tao ID 120997 $11.000, 77/día ▲59 → espera E-005), oxímetro, marcadores mágicos, magnesio/colágeno (vetados), lentes One Power, pastillas lavadora.",
+  "fecha": "2026-12-21",
+  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura; no se abrieron llaves nuevas)",
+  "nota": "Cierre 20-dic: 13.807 u.; 21-dic 14.797 u. (▼14,9% vs 7 días), 1.031 productos, 84 proveedores, ticket $5.892. Abiertos hoy en ventas del día: Ventilador de techo con luz y control (Tao ID 101559 $6.990, 116/día ▲173; ventilador de techo ya descartado por temporada), Organizador portátil clóset armario (Shafik ID 143861 $10.550, 72/día; en Meta CL solo Wenapoh desde 30-oct → débil), Lonchera eléctrica (ya C-014), Mini cámara espía (Vida y Hogar $3.000), Riñonera antirrobo (Adma $7.300), Mini Dremel manicure (Rvg $3.800), Pack 40 bolsas herméticas, depiladora facial, lentes One Power, shampoos/magnesio/bálsamo (vetados).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2399,
+    "ventas_14d": 2215,
     "precio_proveedor": 5800,
     "proveedor": ""
    },
    {
     "puesto": 2,
     "nombre": "oculto",
-    "ventas_14d": 2085,
-    "precio_proveedor": 2500,
+    "ventas_14d": 2195,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2049,
-    "precio_proveedor": 3500,
+    "ventas_14d": 2160,
+    "precio_proveedor": 4607,
     "proveedor": ""
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 2030,
-    "precio_proveedor": 4643,
+    "ventas_14d": 1893,
+    "precio_proveedor": 2500,
     "proveedor": ""
    },
    {
     "puesto": 5,
-    "nombre": "oculto",
-    "ventas_14d": 1946,
+    "nombre": "DEEP COLLAGEN (vetado: colágeno)",
+    "ventas_14d": 1838,
     "precio_proveedor": 6500,
-    "proveedor": ""
+    "proveedor": "Neil"
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 1707,
+    "ventas_14d": 1787,
     "precio_proveedor": 1600,
     "proveedor": ""
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1699,
-    "precio_proveedor": 2500,
+    "ventas_14d": 1581,
+    "precio_proveedor": 1718,
     "proveedor": ""
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1598,
-    "precio_proveedor": 1709,
+    "ventas_14d": 1509,
+    "precio_proveedor": 6200,
     "proveedor": ""
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1493,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1507,
+    "precio_proveedor": 11455,
     "proveedor": ""
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1474,
-    "precio_proveedor": 6200,
+    "ventas_14d": 1464,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 11,
     "nombre": "oculto",
-    "ventas_14d": 1386,
+    "ventas_14d": 1232,
     "precio_proveedor": 11500,
     "proveedor": ""
    },
    {
     "puesto": 12,
     "nombre": "oculto",
-    "ventas_14d": 1384,
-    "precio_proveedor": 11500,
+    "ventas_14d": 1199,
+    "precio_proveedor": 2228,
     "proveedor": ""
    },
    {
     "puesto": 13,
     "nombre": "oculto",
-    "ventas_14d": 1348,
-    "precio_proveedor": 3500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 14,
-    "nombre": "oculto",
-    "ventas_14d": 1300,
+    "ventas_14d": 1196,
     "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
+    "puesto": 14,
+    "nombre": "M | BOLSAS REUTILIZABLES CIERRE X30PCS",
+    "ventas_14d": 1183,
+    "precio_proveedor": 3500,
+    "proveedor": "Meibo Cl"
+   },
+   {
     "puesto": 15,
     "nombre": "oculto",
-    "ventas_14d": 1275,
-    "precio_proveedor": 3800,
+    "ventas_14d": 1156,
+    "precio_proveedor": 5500,
     "proveedor": ""
    },
    {
     "puesto": 16,
-    "nombre": "oculto (probable Cuchillo de chef fino)",
-    "ventas_14d": 1181,
-    "precio_proveedor": 2228,
+    "nombre": "oculto",
+    "ventas_14d": 1070,
+    "precio_proveedor": 700,
     "proveedor": ""
    },
    {
     "puesto": 17,
     "nombre": "oculto",
-    "ventas_14d": 1120,
-    "precio_proveedor": 5500,
+    "ventas_14d": 1069,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 18,
     "nombre": "oculto",
-    "ventas_14d": 1048,
-    "precio_proveedor": 2000,
+    "ventas_14d": 1043,
+    "precio_proveedor": 5990,
     "proveedor": ""
    },
    {
     "puesto": 19,
     "nombre": "oculto",
-    "ventas_14d": 1029,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1021,
+    "precio_proveedor": 3800,
     "proveedor": ""
    },
    {
     "puesto": 20,
-    "nombre": "Antena Hd De Televisión Digital Smart Tv",
-    "ventas_14d": 1005,
-    "precio_proveedor": 2000,
-    "proveedor": "Importadora Oferfly"
+    "nombre": "oculto",
+    "ventas_14d": 1010,
+    "precio_proveedor": 5200,
+    "proveedor": ""
    },
    {
     "puesto": 21,
-    "nombre": "oculto",
-    "ventas_14d": 997,
-    "precio_proveedor": 5990,
-    "proveedor": ""
+    "nombre": "COMBO: FL NV X2",
+    "ventas_14d": 980,
+    "precio_proveedor": 5500,
+    "proveedor": "Meibo Cl"
    },
    {
     "puesto": 22,
     "nombre": "oculto",
-    "ventas_14d": 996,
-    "precio_proveedor": 700,
+    "ventas_14d": 977,
+    "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
     "puesto": 23,
-    "nombre": "MASCARILLA FACIAL MAX BELLE X5",
-    "ventas_14d": 967,
+    "nombre": "oculto",
+    "ventas_14d": 963,
     "precio_proveedor": 2000,
-    "proveedor": "Jimy"
+    "proveedor": ""
    },
    {
     "puesto": 24,
     "nombre": "oculto",
-    "ventas_14d": 913,
-    "precio_proveedor": 5500,
+    "ventas_14d": 936,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 25,
     "nombre": "oculto",
-    "ventas_14d": 894,
-    "precio_proveedor": 5000,
+    "ventas_14d": 919,
+    "precio_proveedor": 1350,
     "proveedor": ""
    }
   ]
@@ -5920,15 +5976,15 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
   },
   {
    "nombre": "Goldenfy",
    "url": "https://goldenfy.cl",
    "desde": "2026-08-25",
-   "revisada": "2026-12-20",
-   "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta · 2026-12-20 21:40: primer espía (204 con detalle); todo el catálogo aparece creado el 2026-12-19 (recargado) y el top 25 es casi todo suplementos, cosmética y joyas (prohibidos o bajo $30 mil): nada en $45–60 mil"
+   "revisada": "2026-12-21",
+   "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta · 2026-12-20 21:40: primer espía (204 con detalle); todo el catálogo aparece creado el 2026-12-19 (recargado) y el top 25 es casi todo suplementos, cosmética y joyas (prohibidos o bajo $30 mil): nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
   },
   {
    "nombre": "Room Essentials",
@@ -5969,8 +6025,8 @@
    "nombre": "Topicks",
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
   },
   {
    "nombre": "Colores Shop",
