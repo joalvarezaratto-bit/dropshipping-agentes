@@ -3113,6 +3113,62 @@
     "caja rosa eterna + collar: bisutería de temporada, Atrevitty < 30 días, ya cubierto por C-021"
    ],
    "resumen": "Octava ronda sin candidatos: la mejor señal fue la pistola de pintar inalámbrica (3 tiendas chilenas y anuncios de 45–67 días en MX y PE), pero ni con precio mayorista pasa la cuenta (~$65 mil puesto contra $44.990). El espía de BuyPepo, SaleClick y Yoloquiero solo repitió productos ya probados (cosmetiquero LED, cargador de baterías, antena, cámara espía)."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "15:30",
+   "fuentes": [
+    "meta PE banco 'nivel láser' (~630: 6 tiendas reales con 30+ días, Rumperu desde 15-dic-2025, S/159 ≈ $41 mil; en CL solo Ubermann/Sodimac; ya en vistos y en ML a ~$38 mil: nada)",
+    "meta CO banco 'compresor de aire portátil' (71: 24 tiendas, 10 con 30+ días, COP 59.900–110.000; = inflador C-037)",
+    "meta PE banco 'adaptador carplay inalámbrico' (37: 6 tiendas, 3 con 30+ días: Velora 11-jul, AutoLinkr 31-jul, Ottocast marca; Espora S/89,90) → evidencia para C-036",
+    "meta CL '\"54.990\" envío gratis' (51: suplementos de Mega Mercado/Detodo, calzado: nada)",
+    "meta CL banco 'organizador de zapatos' (54: 14 tiendas, zapateros a $17.990; Pulpería Urbana mochila ViajaLigera 2x$54.990 desde 14-dic → espera E-009)",
+    "meta CL 'mochila de viaje' (89: casi todo marcas; Limited.cl bolsa al vacío desde 13-oct)",
+    "meta CL 'bolsa al vacío mochila' (67: MENNT 7-ago, Limited 13-oct, The2Packbag 27-oct) → C-041",
+    "meta MX 'bolsa al vacío viaje' (75: The2Packbag desde 3-sept)",
+    "shopify .json limited.cl y mennt.cl",
+    "aliexpress 'bolsa al vacio viaje bomba electrica' más vendidos (17L con bomba $29.200, 4.000+, 4,7)",
+    "alibaba: CAPTCHA (saltado)",
+    "made-in-china 'travel vacuum bag electric pump' (25 L bomba integrada US$3,96–4,26 MOQ 500)"
+   ],
+   "paises": [
+    "PE",
+    "CO",
+    "CL",
+    "MX"
+   ],
+   "leidos": 452,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "trendochile.cl",
+    "globalgoods.cl",
+    "coloresshop.com"
+   ],
+   "senales": {
+    "ESTABLE": 14,
+    "SUBE": 0,
+    "NUEVO": 2,
+    "SACADO": 0
+   },
+   "banco": [
+    "nivel láser PE",
+    "nivel láser CL",
+    "compresor de aire portátil CO",
+    "adaptador carplay inalámbrico PE",
+    "organizador de zapatos CL"
+   ],
+   "packs": [],
+   "espera": [
+    "E-009"
+   ],
+   "candidatos": [
+    "C-041"
+   ],
+   "debiles": [
+    "Nivel láser 16 líneas 4D: 6 tiendas en PE con 30+ días y 0 en Chile, pero ML vende el mismo a ~$38 mil y ya estaba en vistos",
+    "Mochila ViajaLigera (Pulpería Urbana): 1 tienda, 7 días de anuncios"
+   ],
+   "resumen": "Se encontró la bolsa comprimible al vacío para viaje: 3 tiendas chilenas con 30+ días de anuncios (MENNT desde agosto, Limited.cl, The2Packbag también en México) a $39.990; al por menor en AliExpress no deja plata, pero con precio mayorista de Made-in-China pasa en pack x2 a $54.990 (C-041, falta un proveedor con mínimo bajo). El espía de Trendo, Global Goods y Colores no trajo nada nuevo (todo ya probado o a $15–38 mil) y el CarPlay C-036 sumó evidencia en Perú."
   }
  ],
  "candidatos": [
@@ -5459,6 +5515,24 @@
      "desde": "2026-10-27 (creado)",
      "anuncios": null,
      "precio_local": "$49.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "Velora Autos Perú (WhatsApp)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=adaptador%20carplay%20inal%C3%A1mbrico&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-11",
+     "anuncios": 1,
+     "precio_local": "no aparece"
+    },
+    {
+     "fuente": "meta",
+     "pais": "PE",
+     "tienda": "AutoLinkr (theautolinkr.com)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=PE&q=adaptador%20carplay%20inal%C3%A1mbrico&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-31",
+     "anuncios": 6,
+     "precio_local": "no aparece"
     }
    ],
    "precio_venta_chile_clp": 59990,
@@ -5812,6 +5886,99 @@
    ],
    "puntaje": 70,
    "nivel": "fuerte"
+  },
+  {
+   "id": "C-041",
+   "fecha": "2026-12-21",
+   "nombre": "Bolsa comprimible al vacío para viaje con bomba eléctrica recargable (17–25 L) — pack x2",
+   "que_es": "Bolsa para maleta o mochila: metes la ropa, la cierras y una mini bomba USB le saca el aire; ocupa la mitad del espacio en el equipaje de mano. Pack x2: una por maleta o por persona.",
+   "por_que_ganador": "3 tiendas chilenas la anuncian hace 30+ días: MENNT (anuncios desde 2026-08-07; producto creado 2025-09-29 a $39.990), Limited.cl (anuncios desde 2026-10-13, 13 activos; producto creado 2026-02-05 a $39.990, puesto 6 de más vendidos) y The2Packbag (desde 2026-10-27 en CL y desde 2026-09-03 en MX con influencers; oferta 'compra 2 y lleva 1'). 2 países. AliExpress: el modelo 17L con bomba tiene 4.000+ vendidos y 4,7.",
+   "fuente": "meta_frase",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "MENNT (mennt.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bolsa%20al%20vac%C3%ADo%20mochila&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-07",
+     "anuncios": 7,
+     "precio_local": "$39.990 bolsa 20L (tachado $51.990) https://mennt.cl/products/bolsa-al-vacio-para-maletas; anuncio de kit $63.900"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "mennt.cl (Shopify .json)",
+     "url": "https://mennt.cl/products/bolsa-al-vacio-para-maletas",
+     "desde": "2025-09-29 (creado)",
+     "anuncios": 0,
+     "precio_local": "$39.990"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Limited.cl",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bolsa%20al%20vac%C3%ADo%20mochila&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-13",
+     "anuncios": 13,
+     "precio_local": "desde $39.990 (anuncio); $44.990 en otro anuncio"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "limited.cl (Shopify .json, puesto 6 más vendidos)",
+     "url": "https://limited.cl/products/bolsa-comprimibile-para-mochila",
+     "desde": "2026-02-05 (creado)",
+     "anuncios": 0,
+     "precio_local": "$39.990 (tachado $44.990)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "The2Packbag (the2packbag.com)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bolsa%20al%20vac%C3%ADo%20mochila&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-27",
+     "anuncios": 5,
+     "precio_local": "no aparece; oferta compra 2 lleva 1 + mini bomba gratis"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "The2Packbag (vía 'Viajando con Santiago')",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=bolsa%20al%20vac%C3%ADo%20viaje&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-03",
+     "anuncios": 11,
+     "precio_local": "no aparece (bomba de vacío recargable por USB)"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "precio_venta_es": "real suelto: $39.990 en MENNT y Limited.cl (links arriba); pack x2 a $54.990 estimado por nosotros (más barato por unidad que los rivales)",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009606117437.html",
+    "precio_usd": 30.7,
+    "vendidos": "4.000+",
+    "nota": 4.7,
+    "detalle": "precio normal CLP: 17L 1 bolsa + 1 bomba $29.200; 17L 2 bolsas + 1 bomba $42.800 (no pasa al por menor: -18% suelto)"
+   },
+   "costo_mayorista": {
+    "url": "https://heanoobag.en.made-in-china.com/product/PrQpMRgvgjkW/",
+    "usd": 4.26,
+    "moq": 500,
+    "envio_estimado_usd": 120,
+    "nota": "25 L con bomba eléctrica integrada, nailon-TPU IPX7, US$3,96–4,26; envío ESTIMADO 30 u × 0,5 kg × US$8. Cuenta con 30 u: suelto $39.990 da 23,9% (no pasa) pero 'lleva 2 a $53.990' pasa; pack x2 a $54.990 da 25,2% (medio 19,7%, pesimista -8,1%). Alibaba pidió captcha: no se revisó."
+   },
+   "multiplo": 0,
+   "alertas": [
+    "SEC (bomba con batería recargable)",
+    "costo mayorista estimado: lo confirma el Buscador de proveedores",
+    "el proveedor mayorista pide mínimo 500 unidades (~US$2.100): falta uno que venda 30–50",
+    "US$4 con bomba integrada es sospechosamente barato: pedir muestra y confirmar que incluye la bomba",
+    "MENNT y Limited son marcas con tienda propia; no copiar nombre ni fotos",
+    "AliExpress al por menor no pasa: solo sirve con compra mayorista (stock propio)",
+    "puntaje avisa rival a $39.990 (MENNT y Limited, la bolsa suelta): nuestro pack x2 a $54.990 sale $27.495 por bolsa, más barato por unidad; no vender suelta a más de $39.990"
+   ],
+   "puntaje": 62,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
@@ -6078,8 +6245,8 @@
    "nombre": "Colores Shop",
    "url": "https://coloresshop.com",
    "desde": "2026-11-10",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango)"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango) · 2026-12-21: 239 productos, top todo $20–26 mil (cosmética, plantillas, linterna); en rango solo dron $44.990 de 2024; no se guardó historial"
   },
   {
    "nombre": "AutoPanel",
@@ -6092,14 +6259,14 @@
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
   },
   {
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas"
   },
   {
@@ -6185,6 +6352,13 @@
    "desde": "2026-08-06",
    "revisada": "2026-12-21",
    "nota": "agregada 2026-12-21 desde Meta CL 'máquina de coser portátil' (6 anuncios desde 6-ago); 49 productos; máquina de coser de mano $24.900 creada 2026-08-05"
+  },
+  {
+   "nombre": "MENNT",
+   "url": "https://mennt.cl",
+   "desde": "2026-08-07",
+   "revisada": "",
+   "nota": "agregada 2026-12-21: accesorios de viaje comprimibles (bolsa al vacío $39.990, mochila airless $79.990); marca propia"
   }
  ]
 }

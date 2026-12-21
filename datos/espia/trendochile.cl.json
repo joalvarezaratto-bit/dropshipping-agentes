@@ -107,6 +107,34 @@
    ],
    "senales": 9,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-21",
+   "productos": 78,
+   "mas_vendidos": [
+    "petglove-cuida-y-limpia-a-tu-mascota-sin-estres",
+    "gafas-multifocales",
+    "perchero-movil-con-ruedas",
+    "lona-impermeable-multiuso-3x6-m",
+    "cortina-de-luces-led-calidas-3x2-m",
+    "foco-solar-con-sensor-de-movimiento-diseno-camara",
+    "pack-2-x1-perchero-movil-con-ruedas",
+    "serum-roll-on-contorno-de-ojos-con-acido-hialuronico",
+    "espejo-led-plegable-maquillaje",
+    "estirador-lumbar-masajeador-de-espalda-3-niveles",
+    "amplificador-de-pantalla-3d-para-celular",
+    "pelador-multifuncion-madera-x2",
+    "climatizador-2-en-1-frio-y-calor-de-pared",
+    "luces-solares-de-flores-para-jardin",
+    "cinta-selladora-para-bano-y-cocina-autoadhesiva",
+    "kit-solar-de-emergencia-5v-con-3-ampolletas-led",
+    "cortacesped-desbrozadora-inalambrica-con-2-baterias",
+    "lampara-solar-de-pared-mandala",
+    "repelente-solar-ultrasonico-para-animales",
+    "pistola-agua-alta-presion-5-en-1"
+   ],
+   "senales": 7,
+   "error": ""
   }
  ],
  "productos": {
@@ -132,16 +160,18 @@
     "2026-12-17": 22990,
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 2
    },
    "estado": "activo",
-   "tachado": 32990.0
+   "tachado": 32990
   },
   "perchero-movil-con-ruedas": {
    "t": "🎁 Pack 2x1 Perchero Móvil con Ruedas",
@@ -151,16 +181,18 @@
     "2026-12-17": 29990,
     "2026-12-18": 29990.0,
     "2026-12-19": 29990,
-    "2026-12-20": 29990.0
+    "2026-12-20": 29990.0,
+    "2026-12-21": 29990
    },
    "puestos": {
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 3
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "lona-impermeable-multiuso-3x6-m": {
    "t": "Lona Impermeable Multiuso 3x6 m",
@@ -170,16 +202,18 @@
     "2026-12-17": 29990,
     "2026-12-18": 29990.0,
     "2026-12-19": 29990,
-    "2026-12-20": 29990.0
+    "2026-12-20": 29990.0,
+    "2026-12-21": 29990
    },
    "puestos": {
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 4,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 4
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "cortina-de-luces-led-calidas-3x2-m": {
    "t": "Cortina de Luces LED Cálidas 3x2 m",
@@ -189,16 +223,18 @@
     "2026-12-17": 24990,
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-17": 5,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 5
+    "2026-12-20": 5,
+    "2026-12-21": 5
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "foco-solar-con-sensor-de-movimiento-diseno-ca": {
    "t": "foco solar con sensor de movimiento diseno ca",
@@ -222,16 +258,18 @@
     "2026-12-17": 29990,
     "2026-12-18": 29990.0,
     "2026-12-19": 29990,
-    "2026-12-20": 29990.0
+    "2026-12-20": 29990.0,
+    "2026-12-21": 29990
    },
    "puestos": {
     "2026-12-17": 7,
     "2026-12-18": 7,
     "2026-12-19": 7,
-    "2026-12-20": 7
+    "2026-12-20": 7,
+    "2026-12-21": 7
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "serum-roll-on-contorno-de-ojos-con-acido-hial": {
    "t": "serum roll on contorno de ojos con acido hial",
@@ -255,16 +293,18 @@
     "2026-12-17": 26990,
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {
     "2026-12-17": 9,
     "2026-12-18": 9,
     "2026-12-19": 9,
-    "2026-12-20": 9
+    "2026-12-20": 9,
+    "2026-12-21": 9
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "estirador-lumbar-masajeador-de-espalda-3-nive": {
    "t": "estirador lumbar masajeador de espalda 3 nive",
@@ -288,16 +328,18 @@
     "2026-12-17": 31990,
     "2026-12-18": 31990.0,
     "2026-12-19": 31990,
-    "2026-12-20": 31990.0
+    "2026-12-20": 31990.0,
+    "2026-12-21": 31990
    },
    "puestos": {
     "2026-12-17": 11,
     "2026-12-18": 11,
     "2026-12-19": 11,
-    "2026-12-20": 12
+    "2026-12-20": 12,
+    "2026-12-21": 13
    },
    "estado": "activo",
-   "tachado": 44990.0
+   "tachado": 44990
   },
   "amplificador-de-pantalla-3d-para-celular": {
    "t": "Amplificador de Pantalla 3D para Celular",
@@ -307,16 +349,18 @@
     "2026-12-17": 24990,
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-17": 12,
     "2026-12-18": 12,
     "2026-12-19": 12,
-    "2026-12-20": 11
+    "2026-12-20": 11,
+    "2026-12-21": 11
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "luces-solares-de-flores-para-jardin": {
    "t": "Luces Solares de Flores para Jardín",
@@ -326,16 +370,18 @@
     "2026-12-17": 22990,
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-17": 13,
     "2026-12-18": 13,
     "2026-12-19": 13,
-    "2026-12-20": 14
+    "2026-12-20": 14,
+    "2026-12-21": 14
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "kit-solar-de-emergencia-5v-con-3-ampolletas-l": {
    "t": "kit solar de emergencia 5v con 3 ampolletas l",
@@ -372,11 +418,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "escarchador-de-vasos-3-compartimentos": {
    "t": "Escarchador de Vasos 3 Compartimentos",
@@ -385,11 +432,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "cuchillo-fino-bolsillo-funda-roscada": {
    "t": "Cuchillo Fino de Bolsillo con Funda Roscada",
@@ -398,11 +446,12 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "cepillo-desenredador-bruma-vapor": {
    "t": "Cepillo Desenredador con Bruma de Vapor Recargable",
@@ -411,11 +460,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "grifo-cocina-giratorio-brazo-articulado": {
    "t": "Grifo de Cocina Giratorio 1080° con Brazo Articulado",
@@ -424,11 +474,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "bolsas-reutilizables-cierre-alimentos-x30": {
    "t": "Bolsas Reutilizables con Cierre para Alimentos x30",
@@ -437,14 +488,16 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-19": 38,
-    "2026-12-20": 38
+    "2026-12-20": 38,
+    "2026-12-21": 38
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "parasol-plegable-paraguas-parabrisas": {
    "t": "Parasol Plegable tipo Paraguas para Parabrisas",
@@ -453,11 +506,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "sellador-grietas-pisos-techos": {
    "t": "Sellador de Grietas para Pisos y Techos",
@@ -466,11 +520,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "luces-de-navidad-solares-20-m": {
    "t": "Luces de Navidad Solares 20 m — 200 LED",
@@ -479,15 +534,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 39,
     "2026-12-19": 36,
-    "2026-12-20": 33
+    "2026-12-20": 33,
+    "2026-12-21": 31
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "pinza-termica-volumen-raices": {
    "t": "Pinza Térmica Voluminizadora para Raíces",
@@ -496,15 +553,17 @@
    "precios": {
     "2026-12-18": 27990.0,
     "2026-12-19": 27990,
-    "2026-12-20": 27990.0
+    "2026-12-20": 27990.0,
+    "2026-12-21": 27990
    },
    "puestos": {
     "2026-12-18": 35,
     "2026-12-19": 32,
-    "2026-12-20": 32
+    "2026-12-20": 32,
+    "2026-12-21": 33
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "caja-300-fusibles-automotrices": {
    "t": "Caja de 300 Fusibles Automotrices Surtidos",
@@ -513,11 +572,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "pelota-transformable-2-en-1-con-luces": {
    "t": "Pelota Transformable 2 en 1 con Luces",
@@ -526,11 +586,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "corrector-de-juanetes-ajustable-180": {
    "t": "Corrector de Juanetes Ajustable 180°",
@@ -539,15 +600,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 33,
     "2026-12-19": 31,
-    "2026-12-20": 31
+    "2026-12-20": 31,
+    "2026-12-21": 30
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "sellador-cera-maderas-500g": {
    "t": "Sellador de Cera para Maderas 500 g",
@@ -556,15 +619,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 30,
     "2026-12-19": 28,
-    "2026-12-20": 26
+    "2026-12-20": 26,
+    "2026-12-21": 26
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "lapiz-cauterizador-verrugas-lunares": {
    "t": "Lápiz Cauterizador de Verrugas y Lunares",
@@ -573,11 +638,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "serum-crecimiento-pestanas-x2": {
    "t": "Sérum de Crecimiento de Pestañas Pack x2",
@@ -586,11 +652,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "marcador-reparador-juntas": {
    "t": "Marcador Reparador de Juntas Blanco",
@@ -599,15 +666,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 21,
     "2026-12-19": 22,
-    "2026-12-20": 22
+    "2026-12-20": 22,
+    "2026-12-21": 22
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "pelador-multifuncion-madera-x2": {
    "t": "Pelador Multifunción de Madera Pack x2",
@@ -616,15 +685,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 16,
     "2026-12-19": 14,
-    "2026-12-20": 13
+    "2026-12-20": 13,
+    "2026-12-21": 12
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "juego-mesa-magnetico": {
    "t": "Juego de Mesa Magnético para Niños",
@@ -633,13 +704,14 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 40
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "guirnalda-led-hada-multicolor-5-m": {
    "t": "Guirnalda LED Hada Multicolor 5 m",
@@ -648,11 +720,12 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "happy-cleaner-detox-7-dias-sabor-sandia": {
    "t": "Happy Cleaner Detox 7 Días Sabor Sandía",
@@ -661,11 +734,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "pasta-pulidora-quita-rayones-para-auto": {
    "t": "Pasta Pulidora Quita Rayones para Auto",
@@ -674,15 +748,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 24,
     "2026-12-19": 24,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-21": 24
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "escaner-automotriz-obd2-bluetooth": {
    "t": "Escáner Automotriz OBD2 Bluetooth",
@@ -691,11 +767,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "estuche-de-maquillaje-con-espejo-y-luz-led": {
    "t": "Estuche de Maquillaje con Espejo y Luz LED",
@@ -704,15 +781,17 @@
    "precios": {
     "2026-12-18": 31990.0,
     "2026-12-19": 31990,
-    "2026-12-20": 31990.0
+    "2026-12-20": 31990.0,
+    "2026-12-21": 31990
    },
    "puestos": {
     "2026-12-18": 29,
     "2026-12-19": 29,
-    "2026-12-20": 29
+    "2026-12-20": 29,
+    "2026-12-21": 28
    },
    "estado": "activo",
-   "tachado": 44990.0
+   "tachado": 44990
   },
   "bloques-magneticos-armables-75-piezas": {
    "t": "Bloques Magnéticos Armables 75 Piezas",
@@ -721,11 +800,12 @@
    "precios": {
     "2026-12-18": 27990.0,
     "2026-12-19": 27990,
-    "2026-12-20": 27990.0
+    "2026-12-20": 27990.0,
+    "2026-12-21": 27990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "kit-riego-por-goteo-20-metros": {
    "t": "Kit de Riego por Goteo 20 Metros",
@@ -734,11 +814,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "ventilador-personal-recargable-turbo": {
    "t": "Ventilador Personal Recargable Turbo",
@@ -747,11 +828,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "tobillera-de-compresion-ajustable": {
    "t": "Tobillera de Compresión Ajustable",
@@ -760,11 +842,12 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "ventilador-de-cuello-recargable-sin-aspas": {
    "t": "Ventilador de Cuello Recargable sin Aspas",
@@ -773,15 +856,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 34,
     "2026-12-19": 35,
-    "2026-12-20": 36
+    "2026-12-20": 36,
+    "2026-12-21": 36
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "delineador-pluma-a-prueba-de-agua": {
    "t": "Delineador Pluma a Prueba de Agua",
@@ -790,11 +875,12 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "lima-de-unas-electrica-inalambrica-con-luz-led": {
    "t": "Lima de Uñas Eléctrica Inalámbrica con Luz LED",
@@ -803,15 +889,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 22,
     "2026-12-19": 21,
-    "2026-12-20": 21
+    "2026-12-20": 21,
+    "2026-12-21": 21
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "lapiz-3d-para-dibujar-en-el-aire": {
    "t": "Lápiz 3D para Dibujar en el Aire",
@@ -820,11 +908,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "parches-para-unas-con-hongos": {
    "t": "Parches para Uñas con Hongos (Caja de 21)",
@@ -833,15 +922,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 36,
     "2026-12-19": 37,
-    "2026-12-20": 37
+    "2026-12-20": 37,
+    "2026-12-21": 37
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "llave-trinquete-para-gata-de-auto": {
    "t": "Llave Trinquete para Gata de Auto",
@@ -850,11 +941,12 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "ventilador-de-techo-con-luz-led-y-control": {
    "t": "Ventilador de Techo con Luz LED y Control Remoto",
@@ -863,15 +955,17 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {
     "2026-12-18": 28,
     "2026-12-19": 30,
-    "2026-12-20": 30
+    "2026-12-20": 30,
+    "2026-12-21": 32
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "fuente-solar-flotante-piscina": {
    "t": "Fuente Solar Flotante para Piscina",
@@ -880,15 +974,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 23,
     "2026-12-19": 23,
-    "2026-12-20": 23
+    "2026-12-20": 23,
+    "2026-12-21": 23
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "malla-mosquitera-ventana-sin-taladro": {
    "t": "Malla Mosquitera Ventana Sin Taladro",
@@ -897,15 +993,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 37,
     "2026-12-19": 39,
-    "2026-12-20": 39
+    "2026-12-20": 39,
+    "2026-12-21": 39
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "repelente-solar-ultrasonico-para-animales": {
    "t": "Repelente Solar Ultrasónico para Animales",
@@ -914,15 +1012,17 @@
    "precios": {
     "2026-12-18": 27990.0,
     "2026-12-19": 27990,
-    "2026-12-20": 27990.0
+    "2026-12-20": 27990.0,
+    "2026-12-21": 27990
    },
    "puestos": {
     "2026-12-18": 19,
     "2026-12-19": 19,
-    "2026-12-20": 19
+    "2026-12-20": 19,
+    "2026-12-21": 19
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "cortacesped-desbrozadora-inalambrica-con-2-baterias": {
    "t": "Cortacésped Desbrozadora Inalámbrica con 2 Baterías",
@@ -931,15 +1031,17 @@
    "precios": {
     "2026-12-18": 37990.0,
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {
     "2026-12-18": 17,
     "2026-12-19": 17,
-    "2026-12-20": 17
+    "2026-12-20": 17,
+    "2026-12-21": 17
    },
    "estado": "activo",
-   "tachado": 49990.0
+   "tachado": 49990
   },
   "reloj-digital-deportivo-tactico-militar": {
    "t": "Reloj Digital Deportivo Táctico Militar",
@@ -948,15 +1050,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 31,
     "2026-12-19": 33,
-    "2026-12-20": 34
+    "2026-12-20": 34,
+    "2026-12-21": 34
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "cinta-selladora-para-bano-y-cocina-autoadhesiva": {
    "t": "Cinta Selladora para Baño y Cocina Autoadhesiva",
@@ -965,15 +1069,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 14,
     "2026-12-19": 15,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-21": 15
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "lampara-solar-de-pared-mandala": {
    "t": "Lámpara Solar de Pared Mandala",
@@ -982,15 +1088,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 18,
     "2026-12-19": 18,
-    "2026-12-20": 18
+    "2026-12-20": 18,
+    "2026-12-21": 18
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "ducha-bidet-de-mano-para-wc": {
    "t": "Ducha bidet de mano para WC",
@@ -999,15 +1107,17 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {
     "2026-12-18": 26,
     "2026-12-19": 26,
-    "2026-12-20": 28
+    "2026-12-20": 28,
+    "2026-12-21": 27
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "spray-natural-antipulgas-y-garrapatas-para-perros-y-gatos": {
    "t": "Spray Natural Antipulgas y Garrapatas para Perros y Gatos",
@@ -1016,15 +1126,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 32,
     "2026-12-19": 34,
-    "2026-12-20": 35
+    "2026-12-20": 35,
+    "2026-12-21": 35
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "pelota-saltarina-con-luces-para-ninos": {
    "t": "Pelota Saltarina con Luces para Niños",
@@ -1033,15 +1145,17 @@
    "precios": {
     "2026-12-18": 29990.0,
     "2026-12-19": 29990,
-    "2026-12-20": 29990.0
+    "2026-12-20": 29990.0,
+    "2026-12-21": 29990
    },
    "puestos": {
     "2026-12-18": 25,
     "2026-12-19": 25,
-    "2026-12-20": 25
+    "2026-12-20": 25,
+    "2026-12-21": 25
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "arbol-navidad-solar-luces-led": {
    "t": "Árbol de Navidad Solar con Luces LED",
@@ -1050,11 +1164,12 @@
    "precios": {
     "2026-12-18": 26990.0,
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "pistola-agua-alta-presion-5-en-1": {
    "t": "Pistola de Agua Alta Presión 5 en 1",
@@ -1063,15 +1178,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 20,
     "2026-12-19": 20,
-    "2026-12-20": 20
+    "2026-12-20": 20,
+    "2026-12-21": 20
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "kit-solar-de-emergencia-5v-con-3-ampolletas-led": {
    "t": "Kit Solar de Emergencia 5V con 3 Ampolletas LED",
@@ -1080,15 +1197,17 @@
    "precios": {
     "2026-12-18": 34990.0,
     "2026-12-19": 34990,
-    "2026-12-20": 34990.0
+    "2026-12-20": 34990.0,
+    "2026-12-21": 34990
    },
    "puestos": {
     "2026-12-18": 15,
     "2026-12-19": 16,
-    "2026-12-20": 16
+    "2026-12-20": 16,
+    "2026-12-21": 16
    },
    "estado": "activo",
-   "tachado": 44990.0
+   "tachado": 44990
   },
   "audifonos-bluetooth-p47": {
    "t": "Audífonos Bluetooth P47",
@@ -1097,15 +1216,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 27,
     "2026-12-19": 27,
-    "2026-12-20": 27
+    "2026-12-20": 27,
+    "2026-12-21": 29
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "audifonos-traductores-inalambricos": {
    "t": "Audífonos Traductores Inalámbricos",
@@ -1114,15 +1235,17 @@
    "precios": {
     "2026-12-18": 29990.0,
     "2026-12-19": 29990,
-    "2026-12-20": 29990.0
+    "2026-12-20": 29990.0,
+    "2026-12-21": 29990
    },
    "puestos": {
     "2026-12-18": 38,
     "2026-12-19": 40,
-    "2026-12-20": 40
+    "2026-12-20": 40,
+    "2026-12-21": 40
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "serum-roll-on-contorno-de-ojos-con-acido-hialuronico": {
    "t": "Pack 2x1 Sérum Roll-On Contorno de Ojos con Ácido Hialurónico",
@@ -1131,15 +1254,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 8,
     "2026-12-19": 8,
-    "2026-12-20": 8
+    "2026-12-20": 8,
+    "2026-12-21": 8
    },
    "estado": "activo",
-   "tachado": 59980.0
+   "tachado": 59980
   },
   "estirador-lumbar-masajeador-de-espalda-3-niveles": {
    "t": "Estirador Lumbar Masajeador de Espalda 3 Niveles",
@@ -1148,15 +1273,17 @@
    "precios": {
     "2026-12-18": 24990.0,
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-18": 10,
     "2026-12-19": 10,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-21": 10
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "foco-solar-con-sensor-de-movimiento-diseno-camara": {
    "t": "Foco Solar con Sensor de Movimiento — Diseño Cámara",
@@ -1165,15 +1292,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 6,
     "2026-12-19": 6,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-21": 6
    },
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "petglove-cuida-y-limpia-a-tu-mascota-sin-estres": {
    "t": "🎁 Pack 2x1 PetGlove - Cuida y limpia a tu mascota sin estrés",
@@ -1182,15 +1311,17 @@
    "precios": {
     "2026-12-18": 22990.0,
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
    },
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "set-12-marcadores-unas": {
    "t": "Set de 12 Marcadores para Uñas",
@@ -1198,11 +1329,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "papelera-plegable-9-litros": {
    "t": "Papelera Plegable 9 Litros",
@@ -1210,11 +1342,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "peinetas-tiza-colores-cabello": {
    "t": "Set de Tizas de Colores para el Cabello",
@@ -1222,11 +1355,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 22990,
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
   },
   "perfume-feromonas-mujer": {
    "t": "Perfume con Feromonas para Mujer",
@@ -1234,74 +1368,67 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "masajeador-cuello-cervical-calor": {
    "t": "Masajeador de Cuello Cervical con Calor",
    "creado": "2026-12-19",
    "visto_desde": "2026-12-20",
    "precios": {
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "guantes-humedos-limpieza-mascotas": {
    "t": "Guantes Húmedos de Limpieza para Mascotas",
    "creado": "2026-12-19",
    "visto_desde": "2026-12-20",
    "precios": {
-    "2026-12-20": 22990.0
+    "2026-12-20": 22990.0,
+    "2026-12-21": 22990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990.0
+   "tachado": 29990
+  },
+  "depiladora-facial-y-corporal": {
+   "t": "Depiladora Facial y Corporal Recargable",
+   "creado": "2026-12-20",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 24990
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 34990
   }
  },
  "ultimas_senales": [
   {
    "tienda": "trendochile.cl",
-   "producto": "Masajeador de Cuello Cervical con Calor",
-   "url": "https://trendochile.cl/products/masajeador-cuello-cervical-calor",
-   "precio": 26990.0,
-   "creado": "2026-12-19",
+   "producto": "Depiladora Facial y Corporal Recargable",
+   "url": "https://trendochile.cl/products/depiladora-facial-y-corporal",
+   "precio": 24990,
+   "creado": "2026-12-20",
    "dias": 1,
    "puesto": null,
    "senal": "NUEVO"
-  },
-  {
-   "tienda": "trendochile.cl",
-   "producto": "Guantes Húmedos de Limpieza para Mascotas",
-   "url": "https://trendochile.cl/products/guantes-humedos-limpieza-mascotas",
-   "precio": 22990.0,
-   "creado": "2026-12-19",
-   "dias": 1,
-   "puesto": null,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "trendochile.cl",
-   "producto": "Luces de Navidad Solares 20 m — 200 LED",
-   "url": "https://trendochile.cl/products/luces-de-navidad-solares-20-m",
-   "precio": 24990.0,
-   "creado": "2026-12-10",
-   "dias": 10,
-   "puesto": 33,
-   "senal": "SUBE",
-   "antes": 36
   },
   {
    "tienda": "trendochile.cl",
    "producto": "Lona Impermeable Multiuso 3x6 m",
    "url": "https://trendochile.cl/products/lona-impermeable-multiuso-3x6-m",
-   "precio": 29990.0,
+   "precio": 29990,
    "creado": "2026-10-21",
-   "dias": 60,
+   "dias": 61,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -1310,9 +1437,9 @@
    "tienda": "trendochile.cl",
    "producto": "Gafas Multifocales",
    "url": "https://trendochile.cl/products/gafas-multifocales",
-   "precio": 22990.0,
+   "precio": 22990,
    "creado": "2026-08-03",
-   "dias": 139,
+   "dias": 140,
    "puesto": 2,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1321,9 +1448,9 @@
    "tienda": "trendochile.cl",
    "producto": "Foco Solar con Sensor de Movimiento — Diseño Cámara",
    "url": "https://trendochile.cl/products/foco-solar-con-sensor-de-movimiento-diseno-camara",
-   "precio": 22990.0,
+   "precio": 22990,
    "creado": "2026-06-29",
-   "dias": 174,
+   "dias": 175,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1332,9 +1459,9 @@
    "tienda": "trendochile.cl",
    "producto": "🎁 Pack 2 x 1 Perchero Móvil con Ruedas",
    "url": "https://trendochile.cl/products/pack-2-x1-perchero-movil-con-ruedas",
-   "precio": 29990.0,
+   "precio": 29990,
    "creado": "2026-05-14",
-   "dias": 220,
+   "dias": 221,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -1343,9 +1470,9 @@
    "tienda": "trendochile.cl",
    "producto": "🎁 Pack 2x1 PetGlove - Cuida y limpia a tu mascota sin estrés",
    "url": "https://trendochile.cl/products/petglove-cuida-y-limpia-a-tu-mascota-sin-estres",
-   "precio": 22990.0,
+   "precio": 22990,
    "creado": "2026-02-24",
-   "dias": 299,
+   "dias": 300,
    "puesto": 1,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1354,9 +1481,9 @@
    "tienda": "trendochile.cl",
    "producto": "🎁 Pack 2x1 Perchero Móvil con Ruedas",
    "url": "https://trendochile.cl/products/perchero-movil-con-ruedas",
-   "precio": 29990.0,
+   "precio": 29990,
    "creado": "2025-08-28",
-   "dias": 479,
+   "dias": 480,
    "puesto": 3,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
