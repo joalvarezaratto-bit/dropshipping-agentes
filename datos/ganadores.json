@@ -2789,13 +2789,17 @@
     "pack sin descuento real",
     "stock 30 packs ≈ $808.000 supera el presupuesto: no proponer"
    ],
-   "estado": "busca_proveedor",
-   "motivo": "Cuenta cerca (medio +12%) con costo estimado; falta proveedor chileno/SEC con precio real",
+   "estado": "descartado",
+   "motivo": "El mismo modelo está a $8.110 (MercadoLibre) y $9.990 (Falabella); ninguna cuenta pasa el escenario medio y ambas pierden en el pesimista",
    "creado": "2026-12-20",
    "historial": [
     {
      "fecha": "2026-12-20",
      "nota": "Creado desde C-040. Filtro: en_riesgo (SEC). Tarea Buscador: proveedor en Chile con SEC y precio real."
+    },
+    {
+     "fecha": "2026-12-21",
+     "nota": "Juez: DESCARTAR (puntaje 2)."
     }
    ]
   }

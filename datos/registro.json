@@ -6017,6 +6017,21 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Escuela ya hecha hoy. C-040 cargador de baterías pasa a G-041 en busca_proveedor (SEC en riesgo, cuenta cercana). Sin fichas nuevas."
+  },
+  {
+   "inicio": "2026-12-21T00:28:34Z",
+   "fin": "2026-12-21T00:28:34Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-041",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [],
+   "resumen": "Sin candidatos nuevos ni Escuela (ya hecha). G-041 cargador de baterías descartado: el mismo modelo cuesta $8–10 mil en MercadoLibre/Falabella."
   }
  ]
 }

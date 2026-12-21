@@ -29,6 +29,15 @@
    "valor": 14.9
   },
   {
+   "fuente": "banco_mapa",
+   "candidatos": 1,
+   "sobreviven_turno": 0,
+   "con_ficha": 1,
+   "listas": 0,
+   "puntaje_promedio": 70,
+   "valor": 14.5
+  },
+  {
    "fuente": "meta_frase",
    "candidatos": 28,
    "sobreviven_turno": 0,
@@ -36,15 +45,6 @@
    "listas": 0,
    "puntaje_promedio": 54,
    "valor": 12.2
-  },
-  {
-   "fuente": "banco_mapa",
-   "candidatos": 1,
-   "sobreviven_turno": 1,
-   "con_ficha": 0,
-   "listas": 0,
-   "puntaje_promedio": 70,
-   "valor": 12.0
   },
   {
    "fuente": "tienda_seguida",
