@@ -2956,6 +2956,61 @@
     "pantalla flexible LED para auto (Valkyria $34.990): NUEVO en la tienda, vigilar"
    ],
    "resumen": "Quinta ronda sin candidatos: el banco de Colombia trajo la tabla push-up/kit gym en casa con venta larga (desde febrero), pero en Chile se vende a ~$24 mil y no sirve en pack; la máquina de coser de mano tiene 3 tiendas chilenas con 30+ días, pero a $16–25 mil y el pack x3 no llega al 10%. El espía de AutoPanel, Alternativas Tools y Valkyria repitió lo ya probado (Valkyria prueba una pantalla LED para auto)."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "06:30",
+   "fuentes": [
+    "meta PE banco (soporte celular auto ~7 tiendas reales, 5 con 30+ días pero producto barato; medidor láser: Perla 63 d y Ailine 53 d)",
+    "meta ES banco (organizador de especias: Jupplies 122 d; pistola de silicona eléctrica: 0)",
+    "meta CL precio ('54.990' pagas al recibir: solo suplemento drenaje linfático de Mega Mercado/Detodo = prohibido; sirvió para hallar la web de Mega Mercado: bienbuenochile.com)",
+    "espía (Chrome en bienbuenochile.com con espia_tienda.js; mismas URLs públicas en Python para guardar Mega Mercado, Pulpería Urbana y Detodo)",
+    "amazon movers & shakers: BLOQUEADO para Claude in Chrome",
+    "fuente B: aliexpress más vendidos 'accesorios auto' (todo accesorio chico de $1.000–6.300)",
+    "meta CL 'cojin lumbar auto' (cobrevida.cl 27 d, ortopédico; no Shopify)",
+    "meta PE 'pago contra entrega envío gratis' (38 avisos 30+ días: ropa, joyas, maquinaria; tijera de injerto y antena TV ya vistas)",
+    "meta CL/MX 'soplador inalámbrico' (MX 7 tiendas; es el mini soplador turbo ya C-030)",
+    "meta CL/MX 'dashcam / cámara para auto' (MX 4 tiendas recién empezando → lista de espera E-008)"
+   ],
+   "paises": [
+    "PE",
+    "ES",
+    "CL",
+    "MX"
+   ],
+   "leidos": 180,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "Mega Mercado (bienbuenochile.com)",
+    "Pulpería Urbana",
+    "Detodo"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 1,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "soporte celular auto PE",
+    "medidor láser PE",
+    "organizador de especias ES",
+    "pistola de silicona eléctrica ES",
+    "soplador inalámbrico MX/CL (nueva)",
+    "cámara para auto (dashcam) MX/CL (nueva)"
+   ],
+   "packs": [],
+   "espera": [
+    "E-008"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "soporte celular auto PE: 5 tiendas con 30+ días pero se vende a ~S/22 (bajo $45 mil y pack x2 sin sentido)",
+    "medidor láser PE: solo 2 tiendas (63 y 53 días), 0 en Chile",
+    "cojín lumbar ortopédico (cobrevida.cl): 1 tienda, 27 días, palabra médica",
+    "dashcam MX: 1 tienda con 39 días, el resto empieza → E-008"
+   ],
+   "resumen": "Sexta ronda sin candidatos: el banco de Perú y España y las búsquedas por precio en Chile solo trajeron productos baratos, ya vistos (C-030 soplador turbo, antena TV, tijera de injerto) o suplementos. Se encontró la web de Mega Mercado (bienbuenochile.com, mismo catálogo de suplementos que Detodo); los 8 ESTABLE de Pulpería Urbana ya estaban probados en pack y la dashcam quedó en lista de espera."
   }
  ],
  "candidatos": [
@@ -5844,7 +5899,7 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy)"
   },
   {
@@ -5858,7 +5913,7 @@
    "nombre": "Detodo",
    "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {
@@ -5898,10 +5953,10 @@
   },
   {
    "nombre": "Mega Mercado",
-   "url": "",
+   "url": "https://bienbuenochile.com",
    "desde": "",
-   "revisada": "2026-12-18",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: sin url conocida; vende suplementos/EMS (prohibido): no seguir"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: sin url conocida; vende suplementos/EMS (prohibido): no seguir · 2026-12-21: mismo catálogo que Detodo (buenasofertas.shop), casi todo suplementos"
   },
   {
    "nombre": "CentralDrop",
