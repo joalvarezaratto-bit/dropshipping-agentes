@@ -612,6 +612,11 @@
      "fecha": "2026-12-21",
      "tiendas": 5,
      "con_30_dias": 5
+    },
+    "MX": {
+     "fecha": "2026-12-21",
+     "tiendas": 15,
+     "con_30_dias": 4
     }
    }
   },
@@ -757,7 +762,13 @@
   {
    "t": "clóset armable",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 2,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "organizador de zapatos",
@@ -1149,7 +1160,13 @@
   {
    "t": "cortapelo inalámbrico",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "depiladora eléctrica",
@@ -1469,7 +1486,13 @@
   {
    "t": "caja de regalo rosa eterna",
    "cat": "regalo",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 6,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "lámpara luna 3d",

@@ -3067,6 +3067,52 @@
     "Desbrozadora/cortacésped inalámbrica 2 baterías (ya descartada antes): señal muy fuerte (7+ tiendas CL, Valkyria 379 días, Faro Express 101 días escalando) pero se vende a $37.990–48.990 y en ML Chile el 21V 2 baterías está a $19.890 con +500 vendidos; mayorista Alibaba US$13,5 + aéreo ESTIMADO 2,5 kg/u da costo puesto $44.144 → -27% medio a $48.990; pasaría solo con costo local ≤ ~$12.000 (Dropi/importador nacional), y es voluminosa y de temporada"
    ],
    "resumen": "Séptima ronda sin candidatos: Dropdata solo abrió productos baratos o vetados, el banco de Colombia y Ecuador dio poca competencia útil y el espía de TendFlux, Goldenfy y Topicks no trajo nada nuevo. La desbrozadora inalámbrica tiene la señal de venta más fuerte de Chile, pero sigue sin pasar la cuenta: en ML el mismo modelo está a $19.890 y desde China por aire el costo puesto queda en ~$44 mil."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "12:30",
+   "fuentes": [
+    "meta CL 'kit de herramientas' (~720, casi todo marcas y ML): nada",
+    "meta CL precio ('\"49.990\" pagas al recibir' 7: zapatillas réplica, reloj mujer ya visto C-019; '\"54.990\" envío gratis' 51: suplementos, marca Temper, gimnasio): nada",
+    "meta CL banco (clóset armable 8: Wenapoh desde 30-oct solo WhatsApp, Faro Express OrdenaFácil $36.990 creado 11-dic; cortapelo inalámbrico 2: solo Wahl de Kartmela, marca ajena; caja de regalo rosa eterna 81: Atrevitty collar+rosa $39.990/x2 $54.990 creado 25-nov, Caleni desde 5-oct, igual a C-021 y de temporada)",
+    "meta MX banco ('kit de herramientas pago contra entrega' 59: remachadora de clavos fulminantes Apex MX 4-nov y Cima MX 25-nov = usa cargas explosivas, fuera; SprayMaster pistola de pintar Ofertas Imperdibles desde 15-oct)",
+    "meta CL 'pistola para pintar' (18: Alternativas Tools $39.990 desde 4-nov, Eden Chile Seese $44.990 creado 4-dic, BiggieShop Tasbel $49.990 desde 20-dic; Suminex Perú desde 6-nov)",
+    "aliexpress más vendidos 'pistola pintura inalámbrica' (sin batería $41.100–50.500 CLP, 1K+ vendidos 4,9)",
+    "alibaba mayorista (Vertak 18V con batería CLP 32.457–36.784)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): buypepo.com, saleclick.cl, yoloquiero.cl"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 224,
+   "fuera_por_precio": 9,
+   "tiendas_espiadas": [
+    "buypepo.com",
+    "saleclick.cl",
+    "yoloquiero.cl"
+   ],
+   "senales": {
+    "ESTABLE": 4,
+    "SUBE": 0,
+    "NUEVO": 3,
+    "SACADO": 0
+   },
+   "banco": [
+    "clóset armable CL",
+    "cortapelo inalámbrico CL",
+    "caja de regalo rosa eterna CL",
+    "kit de herramientas MX"
+   ],
+   "packs": [],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "pistola de pintar inalámbrica: 3 tiendas CL ($39.990–49.990) + MX 67 d + PE 45 d, pero el costo no da: Alibaba ~US$35 con batería + ~2 kg aéreo → $65 mil puesto (-75%)",
+    "clóset armable de tela: 2 tiendas (Wenapoh 52 d por WhatsApp, Faro Express 10 d), $36.990, voluminoso y sin sentido en pack",
+    "caja rosa eterna + collar: bisutería de temporada, Atrevitty < 30 días, ya cubierto por C-021"
+   ],
+   "resumen": "Octava ronda sin candidatos: la mejor señal fue la pistola de pintar inalámbrica (3 tiendas chilenas y anuncios de 45–67 días en MX y PE), pero ni con precio mayorista pasa la cuenta (~$65 mil puesto contra $44.990). El espía de BuyPepo, SaleClick y Yoloquiero solo repitió productos ya probados (cosmetiquero LED, cargador de baterías, antena, cámara espía)."
   }
  ],
  "candidatos": [
@@ -6060,7 +6106,7 @@
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000) · 2026-12-19 00:45: 117 productos, todo $23–43 mil; prueba ~10 productos nuevos por semana; mini cámara espía ya en 2x1 a $27.990; historial reparado (claves recortadas → completas)"
   },
   {
@@ -6116,14 +6162,14 @@
    "nombre": "SaleClick",
    "url": "https://saleclick.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
   },
   {
    "nombre": "BuyPepo",
    "url": "https://buypepo.com",
    "desde": "2026-09-29",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol"
   },
   {

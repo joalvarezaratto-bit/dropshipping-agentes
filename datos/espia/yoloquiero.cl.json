@@ -81,6 +81,34 @@
    ],
    "senales": 3,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-21",
+   "productos": 132,
+   "mas_vendidos": [
+    "m-base-para-oxido-de-300gr",
+    "2-mascara-de-pestana-super-volumen",
+    "crema-alisadora-sin-plancha-cabello-liso-en-casa-envio-gratis",
+    "mini-camara-espia-de-seguridad",
+    "collagen-peptides-multi",
+    "cepillo-3-en-1",
+    "reloj-digital-deportivo-tactico-resistente-y-con-luz-envio-gratis",
+    "celimax-retinal-shot-serum-reafirmante-antiarrugas-50ml",
+    "cuadernos-magicos-de-caligrafia-reutilizables-letras-sin-pantallas-envio-gratis",
+    "estuche-de-maquillaje-con-espejo-led-recargable-envio-gratis",
+    "dropi-cup-crema-para-varices",
+    "mascara-pestanas-mega-volumen-waterproof",
+    "gafas-multifocales-que-se-oscurecen-al-sol-envio-gratis",
+    "pack-set-de-cuchillos-profesional-2x1",
+    "taoters-vitamina-d3-k2-cuida-tus-huesos-y-articulaciones-envio-gratis",
+    "basurero-plegable-colgante-para-cocina-libera-tu-piso-envio-gratis",
+    "g-gorro-con-bufanda",
+    "delineador-de-pluma-negro-trazo-fino-sin-correrse-envio-gratis",
+    "barra-led-para-moto-ve-mejor-de-noche-envio-gratis",
+    "reparador-de-esmalte-dental-en-gotas-cuida-tu-sonrisa-envio-gratis"
+   ],
+   "senales": 3,
+   "error": ""
   }
  ],
  "productos": {
@@ -91,15 +119,17 @@
    "precios": {
     "2026-12-17": 25490,
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {
     "2026-12-17": 1,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
    },
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "2-mascara-de-pestana-super-volumen": {
    "t": "Máscara de Pestañas Efecto Postizas · Vienen 2 + Envío Gratis",
@@ -108,15 +138,17 @@
    "precios": {
     "2026-12-17": 47990,
     "2026-12-19": 47990,
-    "2026-12-20": 47990.0
+    "2026-12-20": 47990.0,
+    "2026-12-21": 47990
    },
    "puestos": {
     "2026-12-17": 2,
     "2026-12-19": 2,
-    "2026-12-20": 2
+    "2026-12-20": 2,
+    "2026-12-21": 2
    },
    "estado": "activo",
-   "tachado": 47990.0
+   "tachado": 47990
   },
   "collagen-peptides-multi": {
    "t": "Colágeno Hidrolizado para Piel, Pelo y Articulaciones + Envío Gratis",
@@ -125,15 +157,17 @@
    "precios": {
     "2026-12-17": 38990,
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {
     "2026-12-17": 3,
     "2026-12-19": 5,
-    "2026-12-20": 5
+    "2026-12-20": 5,
+    "2026-12-21": 5
    },
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "mini-camara-espia-de-seguridad": {
    "t": "Mini Cámara Espía WiFi: Mira Tu Casa en Vivo + Envío Gratis",
@@ -142,15 +176,17 @@
    "precios": {
     "2026-12-17": 27990,
     "2026-12-19": 27990,
-    "2026-12-20": 27990.0
+    "2026-12-20": 27990.0,
+    "2026-12-21": 27990
    },
    "puestos": {
     "2026-12-17": 4,
     "2026-12-19": 4,
-    "2026-12-20": 4
+    "2026-12-20": 4,
+    "2026-12-21": 4
    },
    "estado": "activo",
-   "tachado": 27990.0
+   "tachado": 27990
   },
   "cepillo-3-en-1": {
    "t": "Cepillo Secador 3 en 1: Alisa y Da Volumen + Envío Gratis",
@@ -159,15 +195,17 @@
    "precios": {
     "2026-12-17": 37990,
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {
     "2026-12-17": 6,
     "2026-12-19": 6,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-21": 6
    },
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "mascara-pestanas-mega-volumen-waterproof": {
    "t": "Máscara de Pestañas Efecto Postizas Waterproof · Vienen 2 + Envío Grat",
@@ -176,15 +214,17 @@
    "precios": {
     "2026-12-17": 49990,
     "2026-12-19": 49990,
-    "2026-12-20": 49990.0
+    "2026-12-20": 49990.0,
+    "2026-12-21": 49990
    },
    "puestos": {
     "2026-12-17": 10,
     "2026-12-19": 10,
-    "2026-12-20": 12
+    "2026-12-20": 12,
+    "2026-12-21": 12
    },
    "estado": "activo",
-   "tachado": 49990.0
+   "tachado": 49990
   },
   "dropi-cup-crema-para-varices": {
    "t": "Crema que Elimina las Varices y Alivia tus Piernas + Envío Gratis",
@@ -193,15 +233,17 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990,
-    "2026-12-20": 41990.0
+    "2026-12-20": 41990.0,
+    "2026-12-21": 41990
    },
    "puestos": {
     "2026-12-17": 11,
     "2026-12-19": 11,
-    "2026-12-20": 11
+    "2026-12-20": 11,
+    "2026-12-21": 11
    },
    "estado": "activo",
-   "tachado": 41990.0
+   "tachado": 41990
   },
   "pack-set-de-cuchillos-profesional-2x1": {
    "t": "Set de Cuchillos Profesional 2x1 Pela y Corta Fácil + Envío Gratis",
@@ -210,15 +252,17 @@
    "precios": {
     "2026-12-17": 47980,
     "2026-12-19": 47980,
-    "2026-12-20": 47980.0
+    "2026-12-20": 47980.0,
+    "2026-12-21": 47980
    },
    "puestos": {
     "2026-12-17": 14,
     "2026-12-19": 14,
-    "2026-12-20": 14
+    "2026-12-20": 14,
+    "2026-12-21": 14
    },
    "estado": "activo",
-   "tachado": 47980.0
+   "tachado": 47980
   },
   "g-gorro-con-bufanda": {
    "t": "Gorro Térmico con Bufanda de Polar + Envío Gratis",
@@ -227,15 +271,17 @@
    "precios": {
     "2026-12-17": 24590,
     "2026-12-19": 24590,
-    "2026-12-20": 24590.0
+    "2026-12-20": 24590.0,
+    "2026-12-21": 24590
    },
    "puestos": {
     "2026-12-17": 15,
     "2026-12-19": 15,
-    "2026-12-20": 15
+    "2026-12-20": 15,
+    "2026-12-21": 17
    },
    "estado": "activo",
-   "tachado": 24590.0
+   "tachado": 24590
   },
   "picador-procesadora-de-alimentos-2l": {
    "t": "picador procesadora de alimentos 2l",
@@ -254,11 +300,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 36990,
-    "2026-12-20": 36990.0
+    "2026-12-20": 36990.0,
+    "2026-12-21": 36990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 36990.0
+   "tachado": 36990
   },
   "manguera-expandible-con-pistola-de-7-funciones-envio-gratis": {
    "t": "Manguera Expandible con Pistola de 7 Funciones + Envío Gratis",
@@ -266,11 +313,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "batidor-semiautomatico-de-acero-bate-sin-cansarte-envio-gratis": {
    "t": "Batidor Semiautomático de Acero: Bate Sin Cansarte + Envío Gratis",
@@ -278,11 +326,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 24990.0
+   "tachado": 24990
   },
   "magnesio-12-en-1-12-formas-en-un-solo-frasco-envio-gratis": {
    "t": "Magnesio 12 en 1: 12 Formas en un Solo Frasco + Envío Gratis",
@@ -290,11 +339,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "fuente-de-agua-electrica-para-gatos-con-filtro-envio-gratis": {
    "t": "Fuente de Agua Eléctrica para Gatos con Filtro + Envío Gratis",
@@ -302,11 +352,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "lampara-atardecer-con-control-remoto-ambiente-calido-en-tu-pieza-envio-gratis": {
    "t": "Lámpara Atardecer con Control Remoto: Ambiente Cálido en Tu Pieza + En",
@@ -314,11 +365,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "elimina-olores-de-mascotas-en-spray-1000-ml-envio-gratis": {
    "t": "Elimina Olores de Mascotas en Spray 1000 ml + Envío Gratis",
@@ -326,11 +378,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "ejercitador-de-dedos-de-silicona-mas-fuerza-de-agarre-envio-gratis": {
    "t": "Ejercitador de Dedos de Silicona: Más Fuerza de Agarre + Envío Gratis",
@@ -338,11 +391,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 23990,
-    "2026-12-20": 23990.0
+    "2026-12-20": 23990.0,
+    "2026-12-21": 23990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 23990.0
+   "tachado": 23990
   },
   "extractor-de-puntos-negros-al-vacio-4-cabezales-envio-gratis": {
    "t": "Extractor de Puntos Negros al Vacío 4 Cabezales + Envío Gratis",
@@ -350,11 +404,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 24990.0
+   "tachado": 24990
   },
   "guantes-humedos-para-mascotas-limpia-a-tu-perro-sin-bano-envio-gratis": {
    "t": "Guantes Húmedos para Mascotas: Limpia a Tu Perro Sin Baño + Envío Grat",
@@ -362,14 +417,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {
     "2026-12-19": 26,
-    "2026-12-20": 26
+    "2026-12-20": 26,
+    "2026-12-21": 24
    },
    "estado": "activo",
-   "tachado": 26990.0
+   "tachado": 26990
   },
   "mopa-rociadora-sin-balde-piso-limpio-en-minutos-envio-gratis": {
    "t": "Mopa Rociadora Sin Balde: Piso Limpio en Minutos + Envío Gratis",
@@ -377,11 +434,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "organizador-esquinero-de-ducha-4-niveles-sin-perforar-envio-gratis": {
    "t": "Organizador Esquinero de Ducha 4 Niveles Sin Perforar + Envío Gratis",
@@ -389,11 +447,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "abridor-de-latas-portatil-convierte-tu-lata-en-vaso-envio-gratis": {
    "t": "Abridor de Latas Portátil: Convierte Tu Lata en Vaso + Envío Gratis",
@@ -401,14 +460,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {
     "2026-12-19": 31,
-    "2026-12-20": 30
+    "2026-12-20": 30,
+    "2026-12-21": 30
    },
    "estado": "activo",
-   "tachado": 26990.0
+   "tachado": 26990
   },
   "masajeador-de-cabeza-pulpo-recargable-tu-pausa-en-casa-envio-gratis": {
    "t": "Masajeador de Cabeza Pulpo Recargable: Tu Pausa en Casa + Envío Gratis",
@@ -416,11 +477,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "licuadora-portatil-400-ml-tu-batido-en-un-instante-envio-gratis": {
    "t": "Licuadora Portátil 400 ml: Tu Batido en un Instante + Envío Gratis",
@@ -428,11 +490,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "inositol-40-1-en-capsulas-con-vitamina-d3-tu-rutina-diaria-envio-gratis": {
    "t": "Inositol 40:1 en Cápsulas con Vitamina D3: Tu Rutina Diaria + Envío Gr",
@@ -440,11 +503,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "audifono-amplificador-recargable-escucha-mas-claro-cada-dia-envio-gratis": {
    "t": "Audífono Amplificador Recargable: Escucha Más Claro Cada Día + Envío G",
@@ -452,11 +516,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "pelador-electrico-de-uvas-y-frutas-pequenas-pela-sin-esfuerzo-envio-gratis": {
    "t": "Pelador Eléctrico de Uvas y Frutas Pequeñas: Pela Sin Esfuerzo + Envío",
@@ -464,11 +529,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "omega-3-en-capsulas-para-tu-rutina-diaria-envio-gratis": {
    "t": "Omega 3 en Cápsulas para tu Rutina Diaria + Envío Gratis",
@@ -476,11 +542,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "basurero-plegable-colgante-para-cocina-libera-tu-piso-envio-gratis": {
    "t": "Basurero Plegable Colgante para Cocina: Libera Tu Piso + Envío Gratis",
@@ -488,14 +555,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 27490,
-    "2026-12-20": 27490.0
+    "2026-12-20": 27490.0,
+    "2026-12-21": 27490
    },
    "puestos": {
     "2026-12-19": 21,
-    "2026-12-20": 18
+    "2026-12-20": 18,
+    "2026-12-21": 16
    },
    "estado": "activo",
-   "tachado": 27490.0
+   "tachado": 27490
   },
   "plato-giratorio-360-antiderrame-para-bebe-comidas-sin-desorden-envio-gratis": {
    "t": "Plato Giratorio 360° Antiderrame para Bebé: Comidas Sin Desorden + Env",
@@ -503,11 +572,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 24990.0
+   "tachado": 24990
   },
   "sarten-4-espacios-antiadherente-todo-el-desayuno-en-una-envio-gratis": {
    "t": "Sartén 4 Espacios Antiadherente: Todo el Desayuno en Una + Envío Grati",
@@ -515,11 +585,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "balsamo-de-sebo-y-miel-para-piel-seca-envio-gratis": {
    "t": "Bálsamo de Sebo y Miel para Piel Seca + Envío Gratis",
@@ -527,11 +598,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "sarten-antiadherente-3-espacios-desayuno-listo-en-una-sola-sarten-envio-gratis": {
    "t": "Sartén Antiadherente 3 Espacios: Desayuno Listo en Una Sola Sartén + E",
@@ -539,11 +611,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "infusion-de-hierbas-adelgamate-tu-tacita-de-cada-noche-envio-gratis": {
    "t": "Infusión de Hierbas Adelgamate: Tu Tacita de Cada Noche + Envío Gratis",
@@ -551,11 +624,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "taoters-vitamina-d3-k2-cuida-tus-huesos-y-articulaciones-envio-gratis": {
    "t": "Taoters Vitamina D3+K2: Cuida Tus Huesos y Articulaciones + Envío Grat",
@@ -563,14 +637,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {
     "2026-12-19": 17,
-    "2026-12-20": 17
+    "2026-12-20": 17,
+    "2026-12-21": 15
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "set-6-tapas-elasticas-de-silicona-adios-al-papel-film-envio-gratis": {
    "t": "Set 6 Tapas Elásticas de Silicona: Adiós al Papel Film + Envío Gratis",
@@ -578,11 +654,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 23990,
-    "2026-12-20": 23990.0
+    "2026-12-20": 23990.0,
+    "2026-12-21": 23990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 23990.0
+   "tachado": 23990
   },
   "cinta-led-neon-rgb-musical-de-5-metros-envio-gratis": {
    "t": "Cinta LED Neón RGB Musical de 5 Metros + Envío Gratis",
@@ -590,11 +667,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "soporte-magnetico-plegable-para-celular-firme-al-manejar-envio-gratis": {
    "t": "Soporte Magnético Plegable para Celular: Firme al Manejar + Envío Grat",
@@ -602,11 +680,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 36990,
-    "2026-12-20": 36990.0
+    "2026-12-20": 36990.0,
+    "2026-12-21": 36990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 36990.0
+   "tachado": 36990
   },
   "alicate-cortaunas-para-unas-gruesas-del-pie-envio-gratis": {
    "t": "Alicate Cortaúñas para Uñas Gruesas del Pie + Envío Gratis",
@@ -614,11 +693,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "adelgamate-infusion-de-hierbas-tu-tacita-de-cada-dia-envio-gratis": {
    "t": "Adelgamate Infusión de Hierbas: Tu Tacita de Cada Día + Envío Gratis",
@@ -626,11 +706,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "electroestimulador-digital-portatil-4-electrodos-relajate-en-casa-envio-gratis": {
    "t": "Electroestimulador Digital Portátil 4 Electrodos: Relájate en Casa + E",
@@ -638,11 +719,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "manguera-expandible-22-5-m-con-pistola-7-chorros-envio-gratis": {
    "t": "Manguera Expandible 22,5 m con Pistola 7 Chorros + Envío Gratis",
@@ -650,11 +732,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "barra-led-para-moto-ve-mejor-de-noche-envio-gratis": {
    "t": "Barra LED para Moto: Ve Mejor de Noche + Envío Gratis",
@@ -662,14 +745,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {
     "2026-12-19": 18,
-    "2026-12-20": 19
+    "2026-12-20": 19,
+    "2026-12-21": 19
    },
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "kit-cortapelos-inalambrico-para-mascotas-corta-en-casa-sin-peluqueria-envio-gratis": {
    "t": "Kit Cortapelos Inalámbrico para Mascotas: Corta en Casa, Sin Peluquerí",
@@ -677,11 +762,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "uro-vaginal-probiotic-en-capsulas-cuidado-intimo-diario-envio-gratis": {
    "t": "Uro Vaginal Probiotic en Cápsulas: Cuidado Íntimo Diario + Envío Grati",
@@ -689,11 +775,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "detox-organico-60-capsulas-retoma-tu-rutina-envio-gratis": {
    "t": "Detox Orgánico 60 Cápsulas: Retoma Tu Rutina + Envío Gratis",
@@ -701,11 +788,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "shilajit-ultra-60-capsulas-energia-y-vitalidad-cada-dia-envio-gratis": {
    "t": "Shilajit Ultra 60 Cápsulas: Energía y Vitalidad Cada Día + Envío Grati",
@@ -713,11 +801,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "cepillo-de-vapor-para-mascotas-menos-pelos-envio-gratis": {
    "t": "Cepillo de Vapor para Mascotas, Menos Pelos + Envío Gratis",
@@ -725,11 +814,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 24990.0
+   "tachado": 24990
   },
   "cepillo-2-en-1-con-shampoo-incluido-para-banar-mascotas-envio-gratis": {
    "t": "Cepillo 2 en 1 con Shampoo Incluido para Bañar Mascotas + Envío Gratis",
@@ -737,11 +827,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "peine-electrico-aspirador-de-piojos-y-liendres-con-luz-azul-envio-gratis": {
    "t": "Peine Eléctrico Aspirador de Piojos y Liendres con Luz Azul + Envío Gr",
@@ -749,11 +840,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "monocular-hd-16x52-ve-lejos-con-nitidez-envio-gratis": {
    "t": "Monocular HD 16x52: Ve Lejos con Nitidez + Envío Gratis",
@@ -761,11 +853,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "peine-electrico-antipiojos-con-aspirador-y-luz-azul-envio-gratis": {
    "t": "Peine Eléctrico Antipiojos con Aspirador y Luz Azul + Envío Gratis",
@@ -773,11 +866,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "caja-organizadora-plegable-closet-ordenado-y-a-la-vista-envio-gratis": {
    "t": "Caja Organizadora Plegable: Clóset Ordenado y a la Vista + Envío Grati",
@@ -785,11 +879,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25990,
-    "2026-12-20": 25990.0
+    "2026-12-20": 25990.0,
+    "2026-12-21": 25990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25990.0
+   "tachado": 25990
   },
   "aceite-de-semilla-negra-etiope-60-capsulas-envio-gratis": {
    "t": "Aceite de Semilla Negra Etíope 60 Cápsulas + Envío Gratis",
@@ -797,14 +892,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {
     "2026-12-19": 28,
-    "2026-12-20": 28
+    "2026-12-20": 28,
+    "2026-12-21": 28
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "pinza-pelacables-plegable-7-en-1-una-sola-herramienta-envio-gratis": {
    "t": "Pinza Pelacables Plegable 7 en 1: Una Sola Herramienta + Envío Gratis",
@@ -812,11 +909,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "purificador-de-agua-para-llave-filtra-en-tu-cocina-envio-gratis": {
    "t": "Purificador de Agua para Llave: Filtra en tu Cocina + Envío Gratis",
@@ -824,11 +922,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 36990,
-    "2026-12-20": 36990.0
+    "2026-12-20": 36990.0,
+    "2026-12-21": 36990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 36990.0
+   "tachado": 36990
   },
   "ampolleta-ventilador-con-control-luz-y-brisa-juntas-envio-gratis": {
    "t": "Ampolleta Ventilador con Control: Luz y Brisa Juntas + Envío Gratis",
@@ -836,11 +935,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "filtro-de-6-capas-agua-mas-limpia-en-tu-llave-envio-gratis": {
    "t": "Filtro de 6 Capas: Agua Más Limpia en tu Llave + Envío Gratis",
@@ -848,11 +948,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 23490,
-    "2026-12-20": 23490.0
+    "2026-12-20": 23490.0,
+    "2026-12-21": 23490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 23490.0
+   "tachado": 23490
   },
   "spray-bucal-para-perros-y-gatos-aliento-fresco-envio-gratis": {
    "t": "Spray Bucal para Perros y Gatos: Aliento Fresco + Envío Gratis",
@@ -860,11 +961,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "caja-300-fusibles-automotriz-repuesto-a-mano-sin-taller-envio-gratis": {
    "t": "Caja 300 Fusibles Automotriz: Repuesto a Mano, Sin Taller + Envío Grat",
@@ -872,14 +974,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {
     "2026-12-19": 22,
-    "2026-12-20": 22
+    "2026-12-20": 22,
+    "2026-12-21": 22
    },
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "parches-slim-patch-para-el-abdomen-caja-de-30-discretos-envio-gratis": {
    "t": "Parches Slim Patch para el Abdomen: Caja de 30, Discretos + Envío Grat",
@@ -887,11 +991,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "guante-quitapelos-mascotas-saca-el-pelo-del-sofa-envio-gratis": {
    "t": "Guante Quitapelos Mascotas: Saca el Pelo del Sofá + Envío Gratis",
@@ -899,11 +1004,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 23490,
-    "2026-12-20": 23490.0
+    "2026-12-20": 23490.0,
+    "2026-12-21": 23490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 23490.0
+   "tachado": 23490
   },
   "shampoo-en-barra-anticaida-con-ginseng-cuida-tu-cabello-envio-gratis": {
    "t": "Shampoo en Barra Anticaída con Ginseng: Cuida Tu Cabello + Envío Grati",
@@ -911,11 +1017,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25990,
-    "2026-12-20": 25990.0
+    "2026-12-20": 25990.0,
+    "2026-12-21": 25990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25990.0
+   "tachado": 25990
   },
   "funda-cubre-moto-impermeable-contra-lluvia-y-sol-envio-gratis": {
    "t": "Funda Cubre Moto Impermeable Contra Lluvia y Sol + Envío Gratis",
@@ -923,11 +1030,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "alfombra-de-bano-super-absorbente-piso-seco-al-tiro-envio-gratis": {
    "t": "Alfombra de Baño Súper Absorbente: Piso Seco al Tiro + Envío Gratis",
@@ -935,11 +1043,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26490,
-    "2026-12-20": 26490.0
+    "2026-12-20": 26490.0,
+    "2026-12-21": 26490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 26490.0
+   "tachado": 26490
   },
   "corrector-de-postura-ajustable-hombros-alineados-envio-gratis-1": {
    "t": "Corrector de Postura Ajustable: Hombros Alineados + Envío Gratis",
@@ -947,11 +1056,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "soporte-de-celular-para-retrovisor-con-brazo-ajustable-envio-gratis": {
    "t": "Soporte de Celular para Retrovisor con Brazo Ajustable + Envío Gratis",
@@ -959,11 +1069,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 26990.0
+   "tachado": 26990
   },
   "molde-de-silicona-para-freidora-de-aire-lava-en-segundos-envio-gratis": {
    "t": "Molde de Silicona para Freidora de Aire: Lava en Segundos + Envío Grat",
@@ -971,11 +1082,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24490,
-    "2026-12-20": 24490.0
+    "2026-12-20": 24490.0,
+    "2026-12-21": 24490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 24490.0
+   "tachado": 24490
   },
   "delineador-de-pluma-negro-trazo-fino-sin-correrse-envio-gratis": {
    "t": "Delineador de Pluma Negro: Trazo Fino Sin Correrse + Envío Gratis",
@@ -983,14 +1095,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 25490,
-    "2026-12-20": 25490.0
+    "2026-12-20": 25490.0,
+    "2026-12-21": 25490
    },
    "puestos": {
     "2026-12-19": 16,
-    "2026-12-20": 16
+    "2026-12-20": 16,
+    "2026-12-21": 18
    },
    "estado": "activo",
-   "tachado": 25490.0
+   "tachado": 25490
   },
   "dispensador-de-huevos-4-niveles-nevera-ordenada-envio-gratis": {
    "t": "Dispensador de Huevos 4 Niveles: Nevera Ordenada + Envío Gratis",
@@ -998,11 +1112,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 34990,
-    "2026-12-20": 34990.0
+    "2026-12-20": 34990.0,
+    "2026-12-21": 34990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990.0
+   "tachado": 34990
   },
   "audifonos-bluetooth-con-pantalla-de-bateria-sin-cables-envio-gratis": {
    "t": "Audífonos Bluetooth con Pantalla de Batería: Sin Cables + Envío Gratis",
@@ -1010,11 +1125,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "ganchos-adhesivos-para-gorras-cuelga-y-ordena-sin-taladro-envio-gratis": {
    "t": "Pack de 10 unidades · Ganchos Adhesivos para Gorras: Cuelga y Ordena S",
@@ -1022,14 +1138,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 259900,
-    "2026-12-20": 259900.0
+    "2026-12-20": 259900.0,
+    "2026-12-21": 259900
    },
    "puestos": {
     "2026-12-19": 20,
-    "2026-12-20": 21
+    "2026-12-20": 21,
+    "2026-12-21": 21
    },
    "estado": "activo",
-   "tachado": 259900.0
+   "tachado": 259900
   },
   "citrato-de-magnesio-premium-100-capsulas-para-tu-rutina-envio-gratis": {
    "t": "Citrato de Magnesio Premium: 100 Cápsulas Para Tu Rutina + Envío Grati",
@@ -1037,11 +1155,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "mini-gps-magnetico-ubica-tu-auto-desde-el-celular-envio-gratis": {
    "t": "Mini GPS Magnético: Ubica Tu Auto Desde el Celular + Envío Gratis",
@@ -1049,11 +1168,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "aislante-de-puerta-frena-calor-polvo-y-bichos-envio-gratis": {
    "t": "Aislante de Puerta: Frena Calor, Polvo y Bichos + Envío Gratis",
@@ -1061,11 +1181,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 23490,
-    "2026-12-20": 23490.0
+    "2026-12-20": 23490.0,
+    "2026-12-21": 23490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 23490.0
+   "tachado": 23490
   },
   "pizarra-magica-con-luz-led-dibuja-y-borra-envio-gratis": {
    "t": "Pizarra Mágica con Luz LED: Dibuja y Borra + Envío Gratis",
@@ -1073,11 +1194,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "gotas-liquidas-con-berberina-tu-rutina-sin-capsulas-envio-gratis": {
    "t": "Gotas Líquidas con Berberina: Tu Rutina Sin Cápsulas + Envío Gratis",
@@ -1085,11 +1207,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "medias-de-compresion-con-cierre-lateral-faciles-de-poner-envio-gratis": {
    "t": "Medias de Compresión con Cierre Lateral: Fáciles de Poner + Envío Grat",
@@ -1097,11 +1220,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26990,
-    "2026-12-20": 26990.0
+    "2026-12-20": 26990.0,
+    "2026-12-21": 26990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 26990.0
+   "tachado": 26990
   },
   "proyector-de-luces-navidenas-led-decora-tu-pared-en-minutos-envio-gratis": {
    "t": "Proyector de Luces Navideñas LED: Decora Tu Pared en Minutos + Envío G",
@@ -1109,11 +1233,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 36990,
-    "2026-12-20": 36990.0
+    "2026-12-20": 36990.0,
+    "2026-12-21": 36990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 36990.0
+   "tachado": 36990
   },
   "rodillera-con-resortes-laterales-apoyo-para-escaleras-envio-gratis": {
    "t": "Rodillera con Resortes Laterales: Apoyo Para Escaleras + Envío Gratis",
@@ -1121,11 +1246,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "curvy-gummies-aguaje-gomitas-sabor-frutos-rojos-envio-gratis": {
    "t": "Curvy Gummies Aguaje: Gomitas Sabor Frutos Rojos + Envío Gratis",
@@ -1133,13 +1259,15 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {
-    "2026-12-20": 31
+    "2026-12-20": 31,
+    "2026-12-21": 31
    },
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "gel-exfoliante-facial-esencia-arabe-piel-suave-y-fresca-envio-gratis-1": {
    "t": "Gel Exfoliante Facial Esencia Árabe: Piel Suave y Fresca + Envío Grati",
@@ -1147,11 +1275,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 26490,
-    "2026-12-20": 26490.0
+    "2026-12-20": 26490.0,
+    "2026-12-21": 26490
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 26490.0
+   "tachado": 26490
   },
   "crema-calmante-migrastil-para-cuello-y-hombros-envio-gratis": {
    "t": "Crema Calmante Migrastil para Cuello y Hombros + Envío Gratis",
@@ -1159,11 +1288,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "creatina-monohidrato-mujer-mas-fuerza-en-cada-entrenamiento-envio-gratis": {
    "t": "Creatina Monohidrato Mujer: Más Fuerza en Cada Entrenamiento + Envío G",
@@ -1171,11 +1301,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "soporte-plegable-para-celular-con-parlante-manos-libres-envio-gratis": {
    "t": "Soporte Plegable para Celular con Parlante: Manos Libres + Envío Grati",
@@ -1183,11 +1314,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "boquilla-para-manguera-de-alta-presion": {
    "t": "Boquilla Alta Presión: Lava Tu Auto Sin Esfuerzo + Envío Gratis",
@@ -1195,11 +1327,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "set-de-cuchillos-negro": {
    "t": "Set de 4 Cuchillos, Tijeras y Pelador + Envío Gratis",
@@ -1207,11 +1340,12 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "dental-cavity-healing": {
    "t": "Sérum Dental para el Cuidado del Esmalte + Envío Gratis",
@@ -1219,14 +1353,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 39990,
-    "2026-12-20": 39990.0
+    "2026-12-20": 39990.0,
+    "2026-12-21": 39990
    },
    "puestos": {
     "2026-12-19": 30,
-    "2026-12-20": 32
+    "2026-12-20": 32,
+    "2026-12-21": 32
    },
    "estado": "activo",
-   "tachado": 39990.0
+   "tachado": 39990
   },
   "aurelys-drenaje-linfatico": {
    "t": "Gotas de Drenaje Linfático para Sentirte Liviana + Envío Gratis",
@@ -1234,14 +1370,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 37990,
-    "2026-12-20": 37990.0
+    "2026-12-20": 37990.0,
+    "2026-12-21": 37990
    },
    "puestos": {
     "2026-12-19": 24,
-    "2026-12-20": 24
+    "2026-12-20": 24,
+    "2026-12-21": 25
    },
    "estado": "activo",
-   "tachado": 37990.0
+   "tachado": 37990
   },
   "rizos-pro": {
    "t": "Crema para Rizos Definidos y Sin Frizz + Envío Gratis",
@@ -1249,14 +1387,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 38990,
-    "2026-12-20": 38990.0
+    "2026-12-20": 38990.0,
+    "2026-12-21": 38990
    },
    "puestos": {
     "2026-12-19": 25,
-    "2026-12-20": 25
+    "2026-12-20": 25,
+    "2026-12-21": 26
    },
    "estado": "activo",
-   "tachado": 38990.0
+   "tachado": 38990
   },
   "manilla-adherente-soporte-seguridad-bano": {
    "t": "Manilla de Seguridad con Ventosas para Ducha + Envío Gratis",
@@ -1264,14 +1404,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 24990,
-    "2026-12-20": 24990.0
+    "2026-12-20": 24990.0,
+    "2026-12-21": 24990
    },
    "puestos": {
     "2026-12-19": 29,
-    "2026-12-20": 29
+    "2026-12-20": 29,
+    "2026-12-21": 29
    },
    "estado": "activo",
-   "tachado": 24990.0
+   "tachado": 24990
   },
   "q-tablas-de-picar-alimento-de-acero": {
    "t": "Tabla de Picar de Acero Inoxidable Higiénica + Envío Gratis",
@@ -1279,14 +1421,16 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 29490,
-    "2026-12-20": 29490.0
+    "2026-12-20": 29490.0,
+    "2026-12-21": 29490
    },
    "puestos": {
     "2026-12-19": 27,
-    "2026-12-20": 27
+    "2026-12-20": 27,
+    "2026-12-21": 27
    },
    "estado": "activo",
-   "tachado": 29490.0
+   "tachado": 29490
   },
   "magnesio-complex-8-en-1": {
    "t": "Magnesio Complex 8 en 1 · 1000mg Energía y Descanso + Envío Gratis",
@@ -1308,15 +1452,17 @@
    "precios": {
     "2026-12-17": 36990,
     "2026-12-19": 36990,
-    "2026-12-20": 36990.0
+    "2026-12-20": 36990.0,
+    "2026-12-21": 36990
    },
    "puestos": {
     "2026-12-17": 5,
     "2026-12-19": 3,
-    "2026-12-20": 3
+    "2026-12-20": 3,
+    "2026-12-21": 3
    },
    "estado": "activo",
-   "tachado": 36990.0
+   "tachado": 36990
   },
   "reloj-digital-deportivo-tactico-resistente-y-con-luz-envio-gratis": {
    "t": "Reloj Digital Deportivo Táctico: Resistente y con Luz + Envío Gratis",
@@ -1325,15 +1471,17 @@
    "precios": {
     "2026-12-17": 35990,
     "2026-12-19": 35990,
-    "2026-12-20": 35990.0
+    "2026-12-20": 35990.0,
+    "2026-12-21": 35990
    },
    "puestos": {
     "2026-12-17": 7,
     "2026-12-19": 7,
-    "2026-12-20": 7
+    "2026-12-20": 7,
+    "2026-12-21": 7
    },
    "estado": "activo",
-   "tachado": 35990.0
+   "tachado": 35990
   },
   "celimax-retinal-shot-serum-reafirmante-antiarrugas-50ml": {
    "t": "Sérum Reafirmante Retinal Celimax + Envío Gratis",
@@ -1342,15 +1490,17 @@
    "precios": {
     "2026-12-17": 33990,
     "2026-12-19": 33990,
-    "2026-12-20": 33990.0
+    "2026-12-20": 33990.0,
+    "2026-12-21": 33990
    },
    "puestos": {
     "2026-12-17": 8,
     "2026-12-19": 8,
-    "2026-12-20": 8
+    "2026-12-20": 8,
+    "2026-12-21": 8
    },
    "estado": "activo",
-   "tachado": 33990.0
+   "tachado": 33990
   },
   "cuadernos-magicos-de-caligrafia-reutilizables-letras-sin-pantallas-envio-gratis": {
    "t": "Pack de 4 unidades · Cuadernos Mágicos de Caligrafía Reutilizables: Le",
@@ -1359,15 +1509,17 @@
    "precios": {
     "2026-12-17": 95960,
     "2026-12-19": 95960,
-    "2026-12-20": 95960.0
+    "2026-12-20": 95960.0,
+    "2026-12-21": 95960
    },
    "puestos": {
     "2026-12-17": 9,
     "2026-12-19": 9,
-    "2026-12-20": 9
+    "2026-12-20": 9,
+    "2026-12-21": 9
    },
    "estado": "activo",
-   "tachado": 95960.0
+   "tachado": 95960
   },
   "gafas-multifocales-que-se-oscurecen-al-sol-envio-gratis": {
    "t": "Gafas Multifocales que se Oscurecen al Sol + Envío Gratis",
@@ -1376,15 +1528,17 @@
    "precios": {
     "2026-12-17": 26490,
     "2026-12-19": 26490,
-    "2026-12-20": 26490.0
+    "2026-12-20": 26490.0,
+    "2026-12-21": 26490
    },
    "puestos": {
     "2026-12-17": 12,
     "2026-12-19": 13,
-    "2026-12-20": 13
+    "2026-12-20": 13,
+    "2026-12-21": 13
    },
    "estado": "activo",
-   "tachado": 26490.0
+   "tachado": 26490
   },
   "estuche-de-maquillaje-con-espejo-led-recargable-envio-gratis": {
    "t": "Estuche de Maquillaje con Espejo LED Recargable + Envío Gratis",
@@ -1393,15 +1547,17 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990,
-    "2026-12-20": 41990.0
+    "2026-12-20": 41990.0,
+    "2026-12-21": 41990
    },
    "puestos": {
     "2026-12-17": 13,
     "2026-12-19": 12,
-    "2026-12-20": 10
+    "2026-12-20": 10,
+    "2026-12-21": 10
    },
    "estado": "activo",
-   "tachado": 41990.0
+   "tachado": 41990
   },
   "reparador-de-esmalte-dental-en-gotas-cuida-tu-sonrisa-envio-gratis": {
    "t": "Reparador de Esmalte Dental en Gotas: Cuida Tu Sonrisa + Envío Gratis",
@@ -1410,15 +1566,17 @@
    "precios": {
     "2026-12-17": 40990,
     "2026-12-19": 40990,
-    "2026-12-20": 40990.0
+    "2026-12-20": 40990.0,
+    "2026-12-21": 40990
    },
    "puestos": {
     "2026-12-17": 16,
     "2026-12-19": 19,
-    "2026-12-20": 20
+    "2026-12-20": 20,
+    "2026-12-21": 20
    },
    "estado": "activo",
-   "tachado": 40990.0
+   "tachado": 40990
   },
   "15-day-cleanse-gut-support-apoya-tu-digestion-30-capsulas-envio-gratis": {
    "t": "15 Day Cleanse Gut Support: Apoya Tu Digestión, 30 Cápsulas + Envío Gr",
@@ -1427,15 +1585,17 @@
    "precios": {
     "2026-12-17": 40990,
     "2026-12-19": 40990,
-    "2026-12-20": 40990.0
+    "2026-12-20": 40990.0,
+    "2026-12-21": 40990
    },
    "puestos": {
     "2026-12-17": 17,
     "2026-12-19": 23,
-    "2026-12-20": 23
+    "2026-12-20": 23,
+    "2026-12-21": 23
    },
    "estado": "activo",
-   "tachado": 40990.0
+   "tachado": 40990
   },
   "audifonos-bluetooth-con-pantalla-tactil-en-el-estuche-envio-gratis": {
    "t": "Audífonos Bluetooth con Pantalla Táctil en el Estuche + Envío Gratis",
@@ -1444,11 +1604,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "camara-endoscopica-para-celular-ve-donde-no-llegas-envio-gratis": {
    "t": "Cámara Endoscópica para Celular: Ve Donde No Llegas + Envío Gratis",
@@ -1457,11 +1618,12 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990,
-    "2026-12-20": 41990.0
+    "2026-12-20": 41990.0,
+    "2026-12-21": 41990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 41990.0
+   "tachado": 41990
   },
   "neurazenx-apoyo-diario-para-tus-nervios-envio-gratis": {
    "t": "NeuraZenx: Apoyo Diario para Tus Nervios + Envío Gratis",
@@ -1470,11 +1632,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "doppler-fetal-portatil-escucha-el-latido-desde-casa-envio-gratis": {
    "t": "Doppler Fetal Portátil: Escucha el Latido desde Casa + Envío Gratis",
@@ -1483,11 +1646,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "mascara-de-soldar-con-lente-automatico-ligera-envio-gratis": {
    "t": "Máscara de Soldar con Lente Automático Ligera + Envío Gratis",
@@ -1496,11 +1660,12 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990,
-    "2026-12-20": 41990.0
+    "2026-12-20": 41990.0,
+    "2026-12-21": 41990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 41990.0
+   "tachado": 41990
   },
   "ojos-led-malvados-para-parabrisas-tu-auto-con-mirada-propia-envio-gratis": {
    "t": "Ojos LED Malvados para Parabrisas: Tu Auto con Mirada Propia + Envío G",
@@ -1509,11 +1674,12 @@
    "precios": {
     "2026-12-17": 40990,
     "2026-12-19": 40990,
-    "2026-12-20": 40990.0
+    "2026-12-20": 40990.0,
+    "2026-12-21": 40990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 40990.0
+   "tachado": 40990
   },
   "mini-compresor-de-aire-portatil-infla-tu-llanta-donde-estes-envio-gratis": {
    "t": "Mini Compresor de Aire Portátil: Infla Tu Llanta Donde Estés + Envío G",
@@ -1522,11 +1688,12 @@
    "precios": {
     "2026-12-17": 40990,
     "2026-12-19": 40990,
-    "2026-12-20": 40990.0
+    "2026-12-20": 40990.0,
+    "2026-12-21": 40990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 40990.0
+   "tachado": 40990
   },
   "te-de-18-hierbas-para-tu-ritual-de-la-noche-envio-gratis": {
    "t": "Té de 18 Hierbas, Caja de 30 Bolsitas + Envío Gratis",
@@ -1535,11 +1702,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "botella-con-soporte-magnetico-tu-celular-siempre-a-mano-envio-gratis": {
    "t": "Botella con Soporte Magnético: Tu Celular Siempre a Mano + Envío Grati",
@@ -1548,11 +1716,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "crema-nida-niacinamida-piel-hidratada-y-luminosa-envio-gratis": {
    "t": "Crema NIDA Niacinamida: Piel Hidratada y Luminosa + Envío Gratis",
@@ -1561,11 +1730,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "bloques-magneticos-con-pista-para-canicas-42-piezas-envio-gratis": {
    "t": "Bloques Magnéticos con Pista para Canicas 42 Piezas + Envío Gratis",
@@ -1574,11 +1744,12 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990,
-    "2026-12-20": 41990.0
+    "2026-12-20": 41990.0,
+    "2026-12-21": 41990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 41990.0
+   "tachado": 41990
   },
   "glucometro-digital-con-tiras-y-lancetas-midete-en-casa-envio-gratis": {
    "t": "Glucómetro Digital con Tiras y Lancetas: Mídete en Casa + Envío Gratis",
@@ -1587,11 +1758,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "tapete-de-cocina-absorbente-antideslizante-2x1-piso-seco-y-seguro-envio-gratis": {
    "t": "Pack de 2 unidades · Tapete de Cocina Absorbente Antideslizante 2x1: P",
@@ -1600,11 +1772,12 @@
    "precios": {
     "2026-12-17": 53980,
     "2026-12-19": 53980,
-    "2026-12-20": 53980.0
+    "2026-12-20": 53980.0,
+    "2026-12-21": 53980
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 53980.0
+   "tachado": 53980
   },
   "colageno-hidrolizado-en-polvo-200-g-cuidate-desde-adentro-envio-gratis": {
    "t": "Colágeno Hidrolizado en Polvo 200 g: Cuídate Desde Adentro + Envío Gra",
@@ -1613,11 +1786,12 @@
    "precios": {
     "2026-12-17": 42990,
     "2026-12-19": 42990,
-    "2026-12-20": 42990.0
+    "2026-12-20": 42990.0,
+    "2026-12-21": 42990
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 42990.0
+   "tachado": 42990
   },
   "placas-para-reparar-bisagras-de-muebles-pack-3-envio-gratis": {
    "t": "Pack de 3 unidades · Placas para Reparar Bisagras de Muebles: Pack 3 +",
@@ -1626,11 +1800,12 @@
    "precios": {
     "2026-12-17": 70470,
     "2026-12-19": 70470,
-    "2026-12-20": 70470.0
+    "2026-12-20": 70470.0,
+    "2026-12-21": 70470
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 70470.0
+   "tachado": 70470
   }
  },
  "ultimas_senales": [
@@ -1638,9 +1813,9 @@
    "tienda": "yoloquiero.cl",
    "producto": "Mini Cámara Espía WiFi: Mira Tu Casa en Vivo + Envío Gratis",
    "url": "https://yoloquiero.cl/products/mini-camara-espia-de-seguridad",
-   "precio": 27990.0,
+   "precio": 27990,
    "creado": "2026-10-29",
-   "dias": 52,
+   "dias": 53,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x2"
@@ -1649,9 +1824,9 @@
    "tienda": "yoloquiero.cl",
    "producto": "Máscara de Pestañas Efecto Postizas · Vienen 2 + Envío Gratis",
    "url": "https://yoloquiero.cl/products/2-mascara-de-pestana-super-volumen",
-   "precio": 47990.0,
+   "precio": 47990,
    "creado": "2026-08-03",
-   "dias": 139,
+   "dias": 140,
    "puesto": 2,
    "prohibido": "Pestañ",
    "senal": "ESTABLE",
@@ -1661,9 +1836,9 @@
    "tienda": "yoloquiero.cl",
    "producto": "Sérum Reafirmante Retinal Celimax + Envío Gratis",
    "url": "https://yoloquiero.cl/products/celimax-retinal-shot-serum-reafirmante-antiarrugas-50ml",
-   "precio": 33990.0,
+   "precio": 33990,
    "creado": "2026-06-19",
-   "dias": 184,
+   "dias": 185,
    "puesto": 8,
    "prohibido": "Sérum",
    "senal": "ESTABLE",
