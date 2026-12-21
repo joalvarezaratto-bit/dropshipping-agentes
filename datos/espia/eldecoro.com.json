@@ -56,6 +56,34 @@
    ],
    "senales": 13,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-21",
+   "productos": 341,
+   "mas_vendidos": [
+    "2x1-cuchillo-pelador-multifuncional-cocinery™",
+    "alfombras-ultras-absorbentes-antideslizantes-para-cocina-drymat",
+    "rack-organizador-de-microondas",
+    "cuchillo-doble-filo-paga-1-lleva-2-cortix",
+    "pack-24-ganchos-en-forma-de-manzanitas-adhix™",
+    "2x1-panty-efecto-piel-polar™",
+    "bolsa-para-lavar-zapatos-en-lavadora-lleva-2-paga-1-lavix™",
+    "3x1-cinta-adhesiva-de-butilo-sellafix",
+    "1-1-cera-para-autos-pano-de-microfibra-lumicar",
+    "tabla-multifuncion-para-entrenar-en-casa-gympro",
+    "caja-de-arena-interactiva-imagix",
+    "2x1-soporte-magnetico-para-celular-magnix",
+    "3x1-plantillas-de-soporte-y-alivio-ergonomicas-comfy",
+    "cepillo-9-en-1-para-limpieza-profunda-vortex",
+    "2-cabezales-de-ducha-alta-potencia-4-filtros-hidropress",
+    "2x1-cuchillo-multifuncional-cortimix",
+    "rack-organizador-de-microondas-2-niveles-nivela™",
+    "rack-organizador-de-verduras-vertimax",
+    "maquina-recortador-de-pelos-para-mascotas-petmy",
+    "vaso-batidor-multifuncional-inteligente-vitalfit"
+   ],
+   "senales": 11,
+   "error": ""
   }
  ],
  "productos": {
@@ -65,11 +93,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "set-8-luces-destellos-de-meteorito-lux": {
    "t": "SET 8 LUCES DESTELLOS DE METEORITO | LUX™",
@@ -77,11 +106,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35880
+   "tachado": 35880.0
   },
   "divertido-helicoptero-flotador-helikids": {
    "t": "DIVERTIDO HELICOPTERO FLOTADOR HELIKIDS™",
@@ -89,11 +119,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "set-de-6-lipstick-de-tonos-variados-livea": {
    "t": "SET DE 6 LIPSTICK DE TONOS VARIADOS LIVÉA™",
@@ -101,11 +132,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "2x1-parasol-para-auto-sombrix": {
    "t": "2x1 PARASOL PARA AUTO SOMBRIX™",
@@ -113,23 +145,25 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "tarjeta-parlante-para-aprender-jugando-paga-1-lleva-2-nikids": {
-   "t": "TARJETA PARLANTE PARA APRENDER JUGANDO (PAGA 1, LLEVA 2) NIKIDS™",
+   "t": "TARJETA PARLANTE PARA APRENDER JUGANDO (PAGA 1, LLEVA 2)  NIKIDS™",
    "creado": "2026-12-02",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "caja-de-arena-interactiva-imagix": {
    "t": "CAJA DE ARENA INTERACTIVA (PAGA 1, LLEVA 2🎁 ) IMAGIX™",
@@ -137,15 +171,17 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 14,
-    "2026-12-19": 14
+    "2026-12-19": 14,
+    "2026-12-21": 11
    },
    "estado": "activo",
-   "tachado": 39990,
-   "resenas": 102
+   "tachado": 39990.0,
+   "resenas": 104
   },
   "super-base-con-ruedas-para-galones-de-gas-movigas": {
    "t": "SÚPER BASE CON RUEDAS PARA GALONES DE GAS | MOVIGAS™",
@@ -153,23 +189,25 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "mascara-de-pestanas-sky": {
-   "t": "MÁSCARA DE PESTAÑAS (PAGA 1, LLEVA 2) | SKY™",
+   "t": "MÁSCARA DE PESTAÑAS (PAGA 1, LLEVA 2) |  SKY™",
    "creado": "2026-11-24",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 17990.0,
-    "2026-12-19": 17990
+    "2026-12-19": 17990,
+    "2026-12-21": 17990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "cuchillo-doble-filo-multifuncional-cortix™": {
    "t": "CUCHILLO DOBLE FILO MULTIFUNCIONAL | CORTIX™",
@@ -177,11 +215,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 11990.0,
-    "2026-12-19": 11990
+    "2026-12-19": 11990,
+    "2026-12-21": 11990.0
    },
    "puestos": {
     "2026-12-18": 33,
-    "2026-12-19": 33
+    "2026-12-19": 33,
+    "2026-12-21": 32
    },
    "estado": "activo",
    "tachado": 0
@@ -192,14 +232,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
     "2026-12-18": 15,
-    "2026-12-19": 15
+    "2026-12-19": 15,
+    "2026-12-21": 14
    },
    "estado": "activo",
-   "tachado": 45990,
+   "tachado": 45990.0,
    "resenas": 100
   },
   "cuchillo-doble-filo-paga-1-lleva-2-cortix": {
@@ -208,11 +250,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 17990.0,
-    "2026-12-19": 17990
+    "2026-12-19": 17990,
+    "2026-12-21": 17990.0
    },
    "puestos": {
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-21": 4
    },
    "estado": "activo",
    "tachado": 0,
@@ -224,11 +268,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 17990.0,
-    "2026-12-19": 17990
+    "2026-12-19": 17990,
+    "2026-12-21": 17990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 35980
+   "tachado": 35980.0
   },
   "potente-ventilador-con-sistema-giratorio-airix™": {
    "t": "POTENTE VENTILADOR CON SISTEMA GIRATORIO | AIRIX™",
@@ -236,11 +281,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 34990.0,
-    "2026-12-19": 34990
+    "2026-12-19": 34990,
+    "2026-12-21": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "tren-magnetico-para-aprender-los-numeros-dinitoys": {
    "t": "🚂 TREN MAGNÉTICO PARA APRENDER LOS NÚMEROS 🦕 | DINITOYS™",
@@ -248,11 +294,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "kit-para-karaoke-con-dos-microfonos-sonix™": {
    "t": "KIT PARA KARAOKE CON DOS MICROFONOS 🎤 | SONIX™",
@@ -260,11 +307,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990.0,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-21": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "pistola-de-agua-electrica-turbix": {
    "t": "PISTOLA DE AGUA ELÉCTRICA QUE NO SE TRABA 🔫 | TURBIX™",
@@ -272,11 +320,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59990
+   "tachado": 59990.0
   },
   "2x1-base-beauty-en-barra-de-alta-cobertura-evora": {
    "t": "2x1 BASE BEAUTY EN BARRA DE ALTA COBERTURA ÉVORA™",
@@ -284,23 +333,25 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 26690
+   "tachado": 26690.0
   },
   "mesa-didactica-para-armar-bloques-imagia": {
-   "t": "MESA DIDÁCTICA PARA ARMAR BLOQUES (89 PIEZAS) IMAGIA™",
+   "t": "MESA DIDÁCTICA PARA ARMAR BLOQUES (89 PIEZAS)  IMAGIA™",
    "creado": "2026-11-09",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 29990.0,
-    "2026-12-19": 29990
+    "2026-12-19": 29990,
+    "2026-12-21": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49990
+   "tachado": 49990.0
   },
   "1-funda-para-lavar-zapatillas-facilmente-lavix": {
    "t": "1 FUNDA PARA LAVAR ZAPATILLAS FÁCILMENTE | LAVIX™",
@@ -308,11 +359,13 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 14990.0,
-    "2026-12-19": 14990
+    "2026-12-19": 14990,
+    "2026-12-21": 14990.0
    },
    "puestos": {
     "2026-12-18": 40,
-    "2026-12-19": 40
+    "2026-12-19": 40,
+    "2026-12-21": 40
    },
    "estado": "activo",
    "tachado": 0
@@ -323,7 +376,8 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 14300.0,
-    "2026-12-19": 14300
+    "2026-12-19": 14300,
+    "2026-12-21": 14300.0
    },
    "puestos": {},
    "estado": "activo",
@@ -335,11 +389,12 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "mascarilla-capilar-reparadora-de-colageno-kerasell": {
    "t": "MASCARILLA CAPILAR REPARADORA DE COLÁGENO (PAGA 1, LLEVA 2) | KERASELL",
@@ -347,7 +402,8 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -359,14 +415,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 25,
-    "2026-12-19": 25
+    "2026-12-19": 25,
+    "2026-12-21": 26
    },
    "estado": "activo",
-   "tachado": 39990,
+   "tachado": 39990.0,
    "resenas": 108
   },
   "maquina-recortador-de-pelos-para-mascotas-petmy": {
@@ -375,14 +433,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 19,
-    "2026-12-19": 19
+    "2026-12-19": 19,
+    "2026-12-21": 19
    },
    "estado": "activo",
-   "tachado": 39990,
+   "tachado": 39990.0,
    "resenas": 102
   },
   "2x1-lampara-led-con-sensor-de-movimiento-y-fijacion-magnetica-lumex": {
@@ -398,19 +458,21 @@
    "tachado": 39990
   },
   "2x1-polvo-de-alta-cobertura-cc-cream-lumea": {
-   "t": "BASE DE ALTA COBERTURA (PAGA 1, LLEVA 2) | LUMÉA™",
+   "t": "BASE DE ALTA COBERTURA (PAGA 1, LLEVA 2) |  LUMÉA™",
    "creado": "2026-10-12",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 36,
-    "2026-12-19": 36
+    "2026-12-19": 36,
+    "2026-12-21": 36
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 108
   },
   "sosten-deportivo-super-comodo-liva": {
@@ -419,46 +481,52 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
     "2026-12-18": 32,
-    "2026-12-19": 32
+    "2026-12-19": 32,
+    "2026-12-21": 33
    },
    "estado": "activo",
-   "tachado": 39990,
+   "tachado": 39990.0,
    "resenas": 93
   },
   "tabla-multifuncion-para-entrenar-en-casa-gympro": {
-   "t": "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
+   "t": "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
    "creado": "2026-10-07",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 10,
-    "2026-12-19": 10
+    "2026-12-19": 10,
+    "2026-12-21": 10
    },
    "estado": "activo",
-   "tachado": 39990,
+   "tachado": 39990.0,
    "resenas": 85
   },
   "bolsa-para-lavar-zapatos-en-lavadora-lleva-2-paga-1-lavix™": {
-   "t": "BOLSA PARA LAVAR ZAPATOS EN LAVADORA (LLEVA 2, PAGA 1) | LAVIX™",
+   "t": "BOLSA PARA LAVAR ZAPATOS EN LAVADORA  (LLEVA 2, PAGA 1) | LAVIX™",
    "creado": "2026-09-15",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 7,
-    "2026-12-19": 7
+    "2026-12-19": 7,
+    "2026-12-21": 7
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 95
   },
   "pack-24-ganchos-en-forma-de-manzanitas-adhix™": {
@@ -467,14 +535,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 4,
-    "2026-12-19": 4
+    "2026-12-19": 4,
+    "2026-12-21": 5
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 67
   },
   "2x1-cuchillo-multifuncional-cortimix": {
@@ -483,30 +553,34 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 16,
-    "2026-12-19": 16
+    "2026-12-19": 16,
+    "2026-12-21": 16
    },
    "estado": "activo",
-   "tachado": 39990,
+   "tachado": 39990.0,
    "resenas": 95
   },
   "pack-300-bolsas-recubre-alimentos-cubrix™": {
-   "t": "PACK 300 BOLSAS RECUBRE ALIMENTOS | CUBRIX™",
+   "t": "PACK 300 BOLSAS RECUBRE ALIMENTOS |  CUBRIX™",
    "creado": "2026-09-04",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 26,
-    "2026-12-19": 26
+    "2026-12-19": 26,
+    "2026-12-21": 27
    },
    "estado": "activo",
-   "tachado": 30850,
+   "tachado": 30850.0,
    "resenas": 96
   },
   "2x1-serum-antihongos-para-unas-puravia": {
@@ -515,14 +589,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990.0,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-21": 23990.0
    },
    "puestos": {
     "2026-12-18": 30,
-    "2026-12-19": 30
+    "2026-12-19": 30,
+    "2026-12-21": 30
    },
    "estado": "activo",
-   "tachado": 47980,
+   "tachado": 47980.0,
    "resenas": 96
   },
   "mascara-para-soldar-soldax": {
@@ -531,14 +607,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
     "2026-12-18": 31,
-    "2026-12-19": 31
+    "2026-12-19": 31,
+    "2026-12-21": 31
    },
    "estado": "activo",
-   "tachado": 34990,
+   "tachado": 34990.0,
    "resenas": 81
   },
   "base-con-ruedas-para-galones-de-gas-movigas™": {
@@ -547,14 +625,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
     "2026-12-18": 39,
-    "2026-12-19": 39
+    "2026-12-19": 39,
+    "2026-12-21": 39
    },
    "estado": "activo",
-   "tachado": 49990,
+   "tachado": 49990.0,
    "resenas": 99
   },
   "2x1-alfombra-de-bano-antideslizante-dryhome": {
@@ -563,14 +643,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 23,
-    "2026-12-19": 23
+    "2026-12-19": 23,
+    "2026-12-21": 23
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 102
   },
   "vaso-batidor-multifuncional-inteligente-vitalfit": {
@@ -579,14 +661,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 20,
-    "2026-12-19": 20
+    "2026-12-19": 20,
+    "2026-12-21": 20
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 98
   },
   "juegos-con-bolitas-magneticas-ingenix": {
@@ -595,30 +679,34 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 29,
-    "2026-12-19": 29
+    "2026-12-19": 29,
+    "2026-12-21": 29
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 82
   },
   "2x1-panty-efecto-piel-polar™": {
-   "t": "PANTY EFECTO PIEL (LLEVA 2 Y PAGA 1) | POLAR™",
+   "t": "PANTY EFECTO PIEL (LLEVA 2 Y PAGA 1)  | POLAR™",
    "creado": "2026-06-09",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 6,
-    "2026-12-19": 6
+    "2026-12-19": 6,
+    "2026-12-21": 6
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 100
   },
   "guantes-touch-de-invierno-veltor™": {
@@ -627,14 +715,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 22,
-    "2026-12-19": 22
+    "2026-12-19": 22,
+    "2026-12-21": 22
    },
    "estado": "activo",
-   "tachado": 33320,
+   "tachado": 33320.0,
    "resenas": 100
   },
   "2x1-cuchillo-pelador-multifuncional-cocinery™": {
@@ -643,14 +733,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-21": 1
    },
    "estado": "activo",
-   "tachado": 33990,
+   "tachado": 33990.0,
    "resenas": 102
   },
   "3x1-plantillas-de-soporte-y-alivio-ergonomicas-comfy": {
@@ -659,30 +751,34 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 12,
-    "2026-12-19": 12
+    "2026-12-19": 12,
+    "2026-12-21": 13
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 83
   },
   "2-cabezales-de-ducha-alta-potencia-4-filtros-hidropress": {
-   "t": "2 CABEZALES DE DUCHA ALTA POTENCIA + 4 FILTROS PURIFICANTE DE REGALO",
+   "t": "2 CABEZALES DE DUCHA ALTA POTENCIA + 4 FILTROS PURIFICANTE DE REGALO 🎁",
    "creado": "2026-03-25",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 13,
-    "2026-12-19": 13
+    "2026-12-19": 13,
+    "2026-12-21": 15
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 70
   },
   "3x1-cinta-adhesiva-de-butilo-sellafix": {
@@ -691,14 +787,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 8,
-    "2026-12-19": 8
+    "2026-12-19": 8,
+    "2026-12-21": 8
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 83
   },
   "alfombras-ultras-absorbentes-antideslizantes-para-cocina-drymat": {
@@ -707,14 +805,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 2,
-    "2026-12-19": 2
+    "2026-12-19": 2,
+    "2026-12-21": 2
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 103
   },
   "foco-con-panel-solar-y-sensor-de-movimiento-lumisol": {
@@ -723,14 +823,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 24990.0,
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
     "2026-12-18": 37,
-    "2026-12-19": 37
+    "2026-12-19": 37,
+    "2026-12-21": 37
    },
    "estado": "activo",
-   "tachado": 49980,
+   "tachado": 49980.0,
    "resenas": 100
   },
   "rack-organizador-de-microondas": {
@@ -739,14 +841,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 3,
-    "2026-12-19": 3
+    "2026-12-19": 3,
+    "2026-12-21": 3
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 94
   },
   "organizador-giratorio-360-para-cocina-orvix": {
@@ -755,30 +859,34 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 21990.0,
-    "2026-12-19": 21990
+    "2026-12-19": 21990,
+    "2026-12-21": 21990.0
    },
    "puestos": {
     "2026-12-18": 34,
-    "2026-12-19": 34
+    "2026-12-19": 34,
+    "2026-12-21": 34
    },
    "estado": "activo",
-   "tachado": 43980,
+   "tachado": 43980.0,
    "resenas": 98
   },
   "rack-organizador-de-microondas-2-niveles-nivela™": {
-   "t": "RACK ORGANIZADOR DE MICROONDAS 2 NIVELES | NIVELA™",
+   "t": "RACK ORGANIZADOR DE MICROONDAS 2 NIVELES |  NIVELA™",
    "creado": "2026-01-30",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 17,
-    "2026-12-19": 17
+    "2026-12-19": 17,
+    "2026-12-21": 17
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "cortador-de-pelo-toallitas-de-limpieza-mascoty™": {
    "t": "CORTADOR DE PELO + TOALLITAS DE LIMPIEZA | MASCOTY™",
@@ -786,14 +894,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 21,
-    "2026-12-19": 21
+    "2026-12-19": 21,
+    "2026-12-21": 21
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "2x1-soporte-magnetico-para-celular-magnix": {
    "t": "2X1 SOPORTE MAGNÉTICO PARA CELULAR | MAGNIX™",
@@ -801,14 +911,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 11,
-    "2026-12-19": 11
+    "2026-12-19": 11,
+    "2026-12-21": 12
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "1-1-cera-para-autos-pano-de-microfibra-lumicar": {
    "t": "2x1 CERA PARA AUTOS + PAÑO DE MICROFIBRA | LUMICAR™",
@@ -816,14 +928,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 23990.0,
-    "2026-12-19": 23990
+    "2026-12-19": 23990,
+    "2026-12-21": 23990.0
    },
    "puestos": {
     "2026-12-18": 9,
-    "2026-12-19": 9
+    "2026-12-19": 9,
+    "2026-12-21": 9
    },
    "estado": "activo",
-   "tachado": 35990
+   "tachado": 35990.0
   },
   "3x1-liquidor-para-exterminar-cucarachas-exterminax": {
    "t": "3x1 LIQUIDO PARA ELIMINAR CUCARACHAS | EXTERMINAX ™",
@@ -831,14 +945,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 17990.0,
-    "2026-12-19": 17990
+    "2026-12-19": 17990,
+    "2026-12-21": 17990.0
    },
    "puestos": {
     "2026-12-18": 38,
-    "2026-12-19": 38
+    "2026-12-19": 38,
+    "2026-12-21": 38
    },
    "estado": "activo",
-   "tachado": 28990
+   "tachado": 28990.0
   },
   "rack-organizador-de-verduras-vertimax": {
    "t": "RACK ORGANIZADOR DE VERDURAS | VERTIMAX™",
@@ -846,14 +962,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 34990.0,
-    "2026-12-19": 34990
+    "2026-12-19": 34990,
+    "2026-12-21": 34990.0
    },
    "puestos": {
     "2026-12-18": 18,
-    "2026-12-19": 18
+    "2026-12-19": 18,
+    "2026-12-21": 18
    },
    "estado": "activo",
-   "tachado": 48990
+   "tachado": 48990.0
   },
   "mejor-regalo-para-navidad-caja-de-arena-imagia": {
    "t": "1+1 EL MEJOR REGALO PARA NAVIDAD CAJA DE ARENA INTERACTIVA | IMAGIA™",
@@ -861,14 +979,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 27,
-    "2026-12-19": 27
+    "2026-12-19": 27,
+    "2026-12-21": 28
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "escoba-multifuncional-guante-limpro™": {
    "t": "ESCOBA MULTIFUNCIONAL + GUANTE | LIMPRO™",
@@ -876,14 +996,16 @@
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990.0,
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
     "2026-12-18": 35,
-    "2026-12-19": 35
+    "2026-12-19": 35,
+    "2026-12-21": 35
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "soporte-magnetico-para-celular-fijax": {
    "t": "2X1 SOPORTE PARA CELULAR AJUSTABLE | MAGNIX™",
@@ -918,35 +1040,39 @@
    "creado": "2026-12-18",
    "visto_desde": "2026-12-19",
    "precios": {
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "juguete-en-forma-de-tetris-oferta-navidena-tetra™": {
    "t": "JUEGO DE EQUILIBRIO APILABLE (OFERTA NAVIDEÑA) | TETRA™",
    "creado": "2026-12-18",
    "visto_desde": "2026-12-19",
    "precios": {
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 30980
+   "tachado": 30980.0
   },
   "divertida-muneca-patinadora-belly": {
    "t": "(EL MEJOR REGALO 🎁) DIVERTIDA MUÑECA PATINADORA BELLY™",
    "creado": "2026-11-30",
    "visto_desde": "2026-12-19",
    "precios": {
-    "2026-12-19": 24990
+    "2026-12-19": 24990,
+    "2026-12-21": 24990.0
    },
    "puestos": {
-    "2026-12-19": 28
+    "2026-12-19": 28,
+    "2026-12-21": 24
    },
    "estado": "activo",
-   "tachado": 49990,
+   "tachado": 49990.0,
    "resenas": 100
   },
   "soporte-magnetico-para-celular": {
@@ -954,77 +1080,71 @@
    "creado": "2026-03-20",
    "visto_desde": "2026-12-19",
    "precios": {
-    "2026-12-19": 19990
+    "2026-12-19": 19990,
+    "2026-12-21": 19990.0
    },
    "puestos": {
-    "2026-12-19": 24
+    "2026-12-19": 24,
+    "2026-12-21": 25
    },
    "estado": "activo",
-   "tachado": 29990,
+   "tachado": 29990.0,
    "resenas": 49
   }
  },
  "ultimas_senales": [
   {
    "tienda": "eldecoro.com",
-   "producto": "TABLETA DE DIBUJO MÁGICA (PAGA 1, LLEVA 2) CREAKID™",
-   "url": "https://eldecoro.com/products/tableta-de-dibujo-magica-paga-1-lleva-2-creakid",
-   "precio": 19990,
-   "creado": "2026-12-18",
-   "dias": 1,
-   "puesto": null,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "eldecoro.com",
-   "producto": "JUEGO DE EQUILIBRIO APILABLE (OFERTA NAVIDEÑA) | TETRA™",
-   "url": "https://eldecoro.com/products/juguete-en-forma-de-tetris-oferta-navidena-tetra™",
-   "precio": 19990,
-   "creado": "2026-12-18",
-   "dias": 1,
-   "puesto": null,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "eldecoro.com",
    "producto": "(EL MEJOR REGALO 🎁) DIVERTIDA MUÑECA PATINADORA BELLY™",
    "url": "https://eldecoro.com/products/divertida-muneca-patinadora-belly",
-   "precio": 24990,
+   "precio": 24990.0,
    "creado": "2026-11-30",
-   "dias": 19,
-   "puesto": 28,
-   "senal": "NUEVO"
+   "dias": 21,
+   "puesto": 24,
+   "senal": "SUBE",
+   "antes": 28
+  },
+  {
+   "tienda": "eldecoro.com",
+   "producto": "CAJA DE ARENA INTERACTIVA (PAGA 1, LLEVA 2🎁 ) IMAGIX™",
+   "url": "https://eldecoro.com/products/caja-de-arena-interactiva-imagix",
+   "precio": 19990.0,
+   "creado": "2026-11-26",
+   "dias": 25,
+   "puesto": 11,
+   "senal": "SUBE",
+   "antes": 14
   },
   {
    "tienda": "eldecoro.com",
    "producto": "CUCHILLO DOBLE FILO (PAGA 1, LLEVA 2) | CORTIX™",
    "url": "https://eldecoro.com/products/cuchillo-doble-filo-paga-1-lleva-2-cortix",
-   "precio": 17990,
+   "precio": 17990.0,
    "creado": "2026-11-19",
-   "dias": 30,
-   "puesto": 5,
+   "dias": 32,
+   "puesto": 4,
    "prohibido": "CUCHILL",
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
   },
   {
    "tienda": "eldecoro.com",
-   "producto": "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
+   "producto": "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
    "url": "https://eldecoro.com/products/tabla-multifuncion-para-entrenar-en-casa-gympro",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-10-07",
-   "dias": 73,
+   "dias": 75,
    "puesto": 10,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
   },
   {
    "tienda": "eldecoro.com",
-   "producto": "BOLSA PARA LAVAR ZAPATOS EN LAVADORA (LLEVA 2, PAGA 1) | LAVIX™",
+   "producto": "BOLSA PARA LAVAR ZAPATOS EN LAVADORA  (LLEVA 2, PAGA 1) | LAVIX™",
    "url": "https://eldecoro.com/products/bolsa-para-lavar-zapatos-en-lavadora-lleva-2-paga-1-lavix™",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-09-15",
-   "dias": 95,
+   "dias": 97,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1033,20 +1153,20 @@
    "tienda": "eldecoro.com",
    "producto": "PACK 24 GANCHOS SÚPER ADHERENTES | ADHIX™",
    "url": "https://eldecoro.com/products/pack-24-ganchos-en-forma-de-manzanitas-adhix™",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-09-14",
-   "dias": 96,
-   "puesto": 4,
+   "dias": 98,
+   "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
   },
   {
    "tienda": "eldecoro.com",
-   "producto": "PANTY EFECTO PIEL (LLEVA 2 Y PAGA 1) | POLAR™",
+   "producto": "PANTY EFECTO PIEL (LLEVA 2 Y PAGA 1)  | POLAR™",
    "url": "https://eldecoro.com/products/2x1-panty-efecto-piel-polar™",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-06-09",
-   "dias": 193,
+   "dias": 195,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1055,9 +1175,9 @@
    "tienda": "eldecoro.com",
    "producto": "2X1 CUCHILLO PELADOR MULTIFUNCIONAL | COCIMAX™",
    "url": "https://eldecoro.com/products/2x1-cuchillo-pelador-multifuncional-cocinery™",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-05-19",
-   "dias": 214,
+   "dias": 216,
    "puesto": 1,
    "prohibido": "CUCHILL",
    "senal": "ESTABLE",
@@ -1067,30 +1187,20 @@
    "tienda": "eldecoro.com",
    "producto": "3x1 CINTA ADHESIVA DE BUTILO | SELLAFIX™",
    "url": "https://eldecoro.com/products/3x1-cinta-adhesiva-de-butilo-sellafix",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-03-24",
-   "dias": 270,
+   "dias": 272,
    "puesto": 8,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
   },
   {
    "tienda": "eldecoro.com",
-   "producto": "2X1 SOPORTE PARA CELULAR AJUSTABLE | MAGNIX™",
-   "url": "https://eldecoro.com/products/soporte-magnetico-para-celular",
-   "precio": 19990,
-   "creado": "2026-03-20",
-   "dias": 274,
-   "puesto": 24,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "eldecoro.com",
    "producto": "2x1 ALFOMBRAS ULTRAS ABSORBENTES ANTIDESLIZANTES PARA COCINA | DRYMAT™",
    "url": "https://eldecoro.com/products/alfombras-ultras-absorbentes-antideslizantes-para-cocina-drymat",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-03-12",
-   "dias": 282,
+   "dias": 284,
    "puesto": 2,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1099,9 +1209,9 @@
    "tienda": "eldecoro.com",
    "producto": "RACK ORGANIZADOR DE MICROONDAS Y COCINA | NIVELA™",
    "url": "https://eldecoro.com/products/rack-organizador-de-microondas",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-03-10",
-   "dias": 284,
+   "dias": 286,
    "puesto": 3,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"

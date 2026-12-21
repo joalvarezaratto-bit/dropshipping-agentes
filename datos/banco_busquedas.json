@@ -245,6 +245,11 @@
      "fecha": "2026-12-20",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -307,6 +312,11 @@
     "CL": {
      "fecha": "2026-12-20",
      "tiendas": 10,
+     "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-21",
+     "tiendas": 4,
      "con_30_dias": 2
     }
    }
@@ -572,6 +582,11 @@
      "fecha": "2026-12-20",
      "tiendas": 25,
      "con_30_dias": 10
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 5,
+     "con_30_dias": 5
     }
    }
   },
@@ -676,7 +691,13 @@
   {
    "t": "cortina antimosquitos",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "clóset armable",
@@ -879,6 +900,11 @@
      "fecha": "2026-12-20",
      "tiendas": 3,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 8,
+     "con_30_dias": 3
     }
    }
   },
@@ -981,7 +1007,13 @@
   {
    "t": "proyector portátil",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 7,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "parlante bluetooth",
@@ -1031,7 +1063,13 @@
   {
    "t": "afeitadora eléctrica",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 5,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "cortapelo inalámbrico",
@@ -1082,7 +1120,13 @@
   {
    "t": "cortapelo para mascotas",
    "cat": "mascotas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "cepillo quitapelo",
@@ -1276,6 +1320,11 @@
      "fecha": "2026-12-20",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "EC": {
+     "fecha": "2026-12-21",
+     "tiendas": 4,
+     "con_30_dias": 1
     }
    }
   },
@@ -1318,13 +1367,24 @@
      "fecha": "2026-12-20",
      "tiendas": 10,
      "con_30_dias": 4
+    },
+    "MX": {
+     "fecha": "2026-12-21",
+     "tiendas": 12,
+     "con_30_dias": 10
     }
    }
   },
   {
    "t": "set de regalo hombre",
    "cat": "regalo",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "caja de regalo rosa eterna",
@@ -1390,5 +1450,5 @@
    }
   }
  ],
- "actualizado": "2026-12-20"
+ "actualizado": "2026-12-21"
 }

@@ -2840,6 +2840,63 @@
     "sartén doble para tortillas (solo BuyPepo, 15 anuncios desde 29-sep): una sola tienda en Chile, ya espiada"
    ],
    "resumen": "Ronda sin candidatos: el banco de Colombia y España trajo sobre todo marcas, gimnasios y ferreterías (conteos de tiendas ya limpios de ruido), y en Chile las búsquedas por precio solo mostraron suplementos, regalos y un smartwatch. El primer espía de Goldenfy (catálogo recargado el 19-dic) es casi todo suplementos y joyas; TendFlux y Yoloquiero repiten lo ya probado, y los 3 packs revisados (lámparas solares x4, cepillo eléctrico, picador) no pasan."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "00:30",
+   "fuentes": [
+    "meta EC banco (kit de herramientas ~580: Pizdo réplicas Makita/DeWalt = prohibido, resto ferreterías y cursos; removedor de rayones 0; picadora eléctrica ~13: Technology shop triturador 3 L US$28 desde jun, ya descartada por costo AliExpress; bicicleta estática plegable ~4)",
+    "meta CL banco (cortina antimosquitos 0, cortapelo mascotas 0, afeitadora eléctrica ~26: My cocos 242 días, G&G MiniShave 2x1 29 días = precio bajo ya visto; set de regalo hombre: solo apps de series; proyector portátil ~18: Xpertshop Byintek (marca), UrbanHome/Hogarclick $18.990, ya revisado)",
+    "meta CL precio ('49.990 pagas al recibir': zapatillas réplica y relojes; '54.990 envío gratis paga al recibir': suplemento bienbuenochile = prohibido)",
+    "meta MX banco (adaptador carplay inalámbrico: AutoLinkr 321 días = ya es C-036; barra de dominadas: gimnasios y máquinas grandes)",
+    "espía (lectura pública de products.json, mismo resultado que en Chrome: 45/40/275 en Compra Ideal)",
+    "packs (aliexpress 'polvo limpiador desagües')",
+    "fuente B: MercadoLibre Chile más vendidos (celulares/computación: solo marcas Xiaomi, JBL, Samsung, MasterG): nada"
+   ],
+   "paises": [
+    "EC",
+    "CL",
+    "MX"
+   ],
+   "leidos": 180,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [
+    "buenacompraonline.com",
+    "eldecoro.com",
+    "tiendafaroexpress.com"
+   ],
+   "senales": {
+    "ESTABLE": 7,
+    "SUBE": 2,
+    "NUEVO": 2,
+    "SACADO": 0
+   },
+   "banco": [
+    "kit de herramientas EC",
+    "removedor de rayones EC",
+    "picadora eléctrica EC",
+    "bicicleta estática plegable EC",
+    "cortina antimosquitos CL",
+    "cortapelo para mascotas CL",
+    "afeitadora eléctrica CL",
+    "set de regalo hombre CL",
+    "proyector portátil CL",
+    "adaptador carplay inalámbrico MX",
+    "barra de dominadas MX"
+   ],
+   "packs": [
+    "DrenaPro Polvo Limpiador de Desagües Pack 3",
+    "Banda Elástica Pedalfit",
+    "Pintura Convertidor de Óxido 2x1"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "MiniShave 2x1 (G&G Co): 1 tienda, 29 días, precio bajo $45.000",
+    "Triturador 3 L (Technology shop EC, 196 días): solo 1 tienda y AliExpress más caro que el precio Chile"
+   ],
+   "dropdata": "no corresponde (ronda antes de las 9:00)",
+   "resumen": "Cuarta ronda seguida sin candidatos: el banco de Ecuador, Chile y México y las búsquedas por precio en Chile solo trajeron réplicas de marca, ferreterías, gimnasios, suplementos o productos ya vistos (el CarPlay de AutoLinkr ya es C-036). El espía de Compra Ideal, El Decoro y Faro Express no mostró nada nuevo (El Decoro: ESTABLE ya probados en pack; Faro: 2 NUEVO a vigilar) y los 3 packs revisados no pasan."
   }
  ],
  "candidatos": [
@@ -5735,7 +5792,7 @@
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
   },
   {
@@ -5770,14 +5827,14 @@
    "nombre": "Compra Ideal",
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic)"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "2026-12-20",
+   "revisada": "2026-12-21",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX)"
   },
   {
