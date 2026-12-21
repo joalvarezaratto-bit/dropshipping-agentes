@@ -2897,6 +2897,65 @@
    ],
    "dropdata": "no corresponde (ronda antes de las 9:00)",
    "resumen": "Cuarta ronda seguida sin candidatos: el banco de Ecuador, Chile y México y las búsquedas por precio en Chile solo trajeron réplicas de marca, ferreterías, gimnasios, suplementos o productos ya vistos (el CarPlay de AutoLinkr ya es C-036). El espía de Compra Ideal, El Decoro y Faro Express no mostró nada nuevo (El Decoro: ESTABLE ya probados en pack; Faro: 2 NUEVO a vigilar) y los 3 packs revisados no pasan."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "03:30",
+   "fuentes": [
+    "meta CO banco (medidor láser ~7: Sata Tools/Bumbay ferretería; carplay ~46: AutoLinkr = C-036, Ottocast marca, Super Deals Col desde 21-jun; dispensador de agua eléctrico ~9: Ktronix marca, Zaffary $22.900 COP; combo tabla push up + rueda ~15: 5 tiendas)",
+    "meta CO 'tabla push up' (~36: Cómprelo Aquí desde 27-feb, In house 9-abr, PS Compra 28-oct $89.900 COP, Anturio 21-nov, ZaviaShop/Umbral Fit 20-dic) → confirmación CL 'kit gym en casa' (0 del producto) y MX 'tabla push up' (~5, todo dic)",
+    "mercadolibre CL 'tabla push up kit rueda abdominal': el kit se vende a $23.740 → fuera por precio",
+    "meta PE banco (organizador de maletero ~1, mini procesador ~39 = mini PC, colchoneta yoga ~10 gimnasios, pistola de silicona ~1): nada",
+    "espía (Chrome en alternativastools.cl + mismas URLs públicas en Python para AutoPanel, Alternativas Tools y Valkyria)",
+    "meta CL 'cámara de seguridad solar', 'masajeador de pies', 'aspiradora para auto inalámbrica', '\"59.990\" pago contra entrega' (0): todo ya visto (Looma, Hogar Seguro, ImperiuX, Marta Guardado, Chile exclusivo, Balki)",
+    "fuente B: MercadoLibre Chile más vendidos (celulares, computación, electrodomésticos, vehículos: marcas y productos bajo $30 mil; máquina de coser portátil $41.980 → seguida en Meta)",
+    "meta CL/MX 'máquina de coser portátil' (CL ~23: Lapro Chile desde 6-ago, Room Essentials $15.990 desde 12-ago, UrbanHome $16.990 desde 15-sept, BuyPepo y 1Click; MX ~36: Hada Shop 17-jun, Geoandmore 30-oct)",
+    "aliexpress (máscara de soldar automática: $21.909 normal; máquina de coser de mano 1005009460539187: $10.405 normal, 2.000+ vendidos, 4,9)",
+    "packs (VisorPro, máquina de coser de mano probados; GYMPRO y cinta butilo descartados)"
+   ],
+   "paises": [
+    "CO",
+    "PE",
+    "CL",
+    "MX"
+   ],
+   "leidos": 230,
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "autopanel.cl",
+    "alternativastools.cl",
+    "tiendavalkyria.com"
+   ],
+   "senales": {
+    "ESTABLE": 6,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "adaptador carplay inalámbrico CO",
+    "dispensador de agua eléctrico CO",
+    "combo tabla push up + rueda abdominal CO",
+    "medidor láser CO",
+    "organizador de maletero PE",
+    "mini procesador PE",
+    "colchoneta yoga PE",
+    "pistola de silicona eléctrica PE"
+   ],
+   "packs": [
+    "VisorPro — Máscara de Soldar Automática",
+    "Máquina de Coser Portátil de Mano",
+    "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
+    "3x1 CINTA ADHESIVA DE BUTILO | SELLAFIX™"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "debiles": [
+    "kit tabla push-up + rueda abdominal: venta fuerte en Colombia (Cómprelo Aquí desde 27-feb, 3 tiendas con 30+ días) pero en Chile casi no se anuncia y se vende a $23.740 en MercadoLibre; pack sin sentido (implemento para una persona)",
+    "máquina de coser portátil de mano: 3 tiendas chilenas con 30+ días (Lapro desde 6-ago, Room Essentials 12-ago, UrbanHome 15-sept) a $15.990–24.900; costo AliExpress $10.405: pack x3 a $59.990 deja solo 7,1% medio y es un aparato que nadie compra repetido",
+    "pantalla flexible LED para auto (Valkyria $34.990): NUEVO en la tienda, vigilar"
+   ],
+   "resumen": "Quinta ronda sin candidatos: el banco de Colombia trajo la tabla push-up/kit gym en casa con venta larga (desde febrero), pero en Chile se vende a ~$24 mil y no sirve en pack; la máquina de coser de mano tiene 3 tiendas chilenas con 30+ días, pero a $16–25 mil y el pack x3 no llega al 10%. El espía de AutoPanel, Alternativas Tools y Valkyria repitió lo ya probado (Valkyria prueba una pantalla LED para auto)."
   }
  ],
  "candidatos": [
@@ -5869,8 +5928,8 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/)"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 8 productos; ESTABLE inflador $49.990 (=C-037) y CarPlay $59.990 (=C-036): nada nuevo"
   },
   {
    "nombre": "Trendo Chile",
@@ -5911,8 +5970,8 @@
    "nombre": "Alternativas Tools",
    "url": "https://alternativastools.cl",
    "desde": "",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 43 productos, top igual (llave de impacto $49.990, hidrolavadora/taladro/mini motosierra $34.990, ya probados)"
   },
   {
    "nombre": "Innovarte",
@@ -5960,8 +6019,15 @@
    "nombre": "Tienda Valkyria",
    "url": "https://tiendavalkyria.com",
    "desde": "2026-07-21",
-   "revisada": "2026-12-20",
-   "nota": "agregada 2026-12-20 desde Meta CL (máquina de boxeo / mini motosierra)"
+   "revisada": "2026-12-21",
+   "nota": "agregada 2026-12-20 desde Meta CL (máquina de boxeo / mini motosierra) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 53 productos; NUEVO pantalla flexible LED para auto $34.990 (vigilar)"
+  },
+  {
+   "nombre": "Lapro Chile",
+   "url": "https://laprochile.com",
+   "desde": "2026-08-06",
+   "revisada": "2026-12-21",
+   "nota": "agregada 2026-12-21 desde Meta CL 'máquina de coser portátil' (6 anuncios desde 6-ago); 49 productos; máquina de coser de mano $24.900 creada 2026-08-05"
   }
  ]
 }
