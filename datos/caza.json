@@ -3468,6 +3468,84 @@
     "Escáner OBD2: Faro Express desde 2026-12-12 y Hari $24.990; barato y ya en vistos"
    ],
    "resumen": "Ronda sin candidatos: la señal más fuerte fue la cinta selladora para puertas de auto (160 días de anuncios en Chile), pero es una sola tienda, no pasa la cuenta a su precio y MercadoLibre la vende por menos de $10.000 el rollo. Se agregó Home Ready a las tiendas seguidas (~1.500 anuncios, todo a $15-33 mil)."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "03:32",
+   "fuentes": [
+    "meta CL precio ('\"49.990\"' con pagas al recibir/recargable/inalámbrico/portátil, '\"59.990\"' inalámbrico, '\"54.990\"' portátil): nada con 30 días en rango",
+    "meta CL frases (paga al recibir auto, pagas al recibir casa, paga en casa envío gratis batería, contra entrega herramienta)",
+    "meta CL producto (caja fuerte, radio solar, foco ventilador, malla sombra, amoladora, alicates, taladro, licuadora, extractor de jugo, puff baúl, kit solar, cubiertos dorados, pedalera, silla postura, bidet)",
+    "meta banco CL, MX, CO, PE; bidet también ES",
+    "espía (URLs públicas de espia_tienda.js en Python)",
+    "aliexpress más vendidos (bidé no eléctrico)",
+    "made-in-china (bidé no eléctrico US$8,5-15, MOQ 100-300)",
+    "mercadolibre CL (bidet)",
+    "google trends CL 'bidet': todo el año, con alzas sueltas"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO",
+    "PE",
+    "ES"
+   ],
+   "leidos": 900,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 6,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tendflux.store",
+    "topicks.cl",
+    "autopanel.cl",
+    "bizoni.cl",
+    "gygcostore.com",
+    "alinclusivechile.com",
+    "superentregas.cl"
+   ],
+   "senales": {
+    "ESTABLE": 44,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "dispensador de jabón automático CL",
+    "plancha de pelo CL",
+    "billetera inteligente CL",
+    "rastreador gps mascota CL",
+    "malla mosquitera magnética MX",
+    "medidor láser MX",
+    "organizador de especias MX",
+    "clóset armable CO",
+    "sartén doble para tortillas CO",
+    "cepillo quitapelo CO",
+    "motosierra inalámbrica PE/CL",
+    "barra de dominadas PE",
+    "bidet adaptador wc CL/MX/PE",
+    "malla sombra terraza CL/CO"
+   ],
+   "packs": [
+    "SafeTrap Home",
+    "VistaPro Zoom",
+    "Soporte para Bidón de Agua"
+   ],
+   "espera": [
+    "E-012"
+   ],
+   "candidatos": [
+    "C-042"
+   ],
+   "dropdata": "no tocaba: se lee en la primera ronda después de las 9:00",
+   "debiles": [
+    "Malla de sombra para patio: 2 tiendas (Atacama Entregas 108 días, Pulpería Urbana 82 días) pero a $29.990 la de 3x3 y es de verano",
+    "VoltMaster kit 4 alicates (Nitrógeno): 1 tienda, 46 días, $27.900",
+    "Kit solar de emergencia: Trendo 45 días a $34.990 y Topicks $39.990 en su web: bajo el rango",
+    "Motosierra inalámbrica de 12-16 pulgadas: 9 tiendas en Perú con 30+ días y casi nada en Chile, pero pesada y herramienta de corte (la de 6 pulgadas ya cayó por legal)",
+    "Foco ventilador de techo: 3 tiendas a $19.990-25.000, bajo el rango",
+    "Taladro de impacto Tasbel con accesorios: 2 tiendas a $44.990-45.990 en su web, sin anuncios de 30 días encontrados"
+   ],
+   "resumen": "Se encontró el adaptador de bidé para WC sin enchufe: Bizoni lo anuncia hace 4 meses a $69.990 y es su más vendido. Pasa la cuenta a $54.990 con precio mayorista, pero MercadoLibre tiene parecidos desde $14.790: ese es el riesgo principal."
   }
  ],
  "candidatos": [
@@ -6287,6 +6365,97 @@
    ],
    "puntaje": 62,
    "nivel": "fuerte"
+  },
+  {
+   "id": "C-042",
+   "fecha": "2026-12-22",
+   "nombre": "Adaptador de bidé para WC sin electricidad (doble boquilla, se pone bajo el asiento)",
+   "que_es": "Placa delgada que se instala bajo el asiento del WC y se conecta al agua del estanque: lava con un chorro regulable, con boquilla trasera y frontal. No usa enchufe ni pilas.",
+   "por_que_ganador": "Bizoni (bizoni.cl) lo anuncia en Chile desde 2026-08-17 con unos 26 anuncios activos en la búsqueda 'bidet'; es el puesto 1 de su tienda, creado 2025-12-14, a $69.990. Un segundo anunciante chileno (Marcelo CiviloAdmi, 'Bidet Facil WC', modelo más delgado) lo anuncia desde 2026-07-21. En MercadoLibre Chile varios modelos parecidos tienen +1.000 vendidos (4,7-4,8). AliExpress: SAMODRA 2.000+ vendidos, 4,9.",
+   "fuente": "espia",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bizoni (bizoni.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-17",
+     "anuncios": 26,
+     "precio_local": "$69.000 en el anuncio (id 2406674713199637); anuncio más antiguo id 1078628228173918"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "bizoni.cl (Shopify .json, puesto 1 más vendidos)",
+     "url": "https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet",
+     "desde": "2025-12-14 (creado)",
+     "anuncios": 0,
+     "precio_local": "$69.990 (tachado $89.990); pack doble $125.982"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Marcelo CiviloAdmi (Bidet Facil WC)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-21",
+     "anuncios": 1,
+     "precio_local": "no aparece (id 1733633851169952)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre: GDPLUS (modelo de una perilla, parecido, no idéntico)",
+     "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$14.790, +1.000 vendidos, 4,8 (leído 2026-12-22)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre: Bienok doble boquilla (parecido, no idéntico)",
+     "url": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$15.190, +100 vendidos, 5,0 (leído 2026-12-22)"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "precio_venta_es": "estimado por nosotros: bajo Bizoni ($69.990, https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet) y dentro del rango; ojo con MercadoLibre, donde hay parecidos a $14.790-28.390",
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007171445277.html",
+    "precio_usd": 40.1,
+    "vendidos": "2.000+",
+    "nota": 4.9,
+    "detalle": "$38.100 CLP en el listado (USD convertido a ~950, ESTIMADO); el más barato con ventas: 1005009495075008 a $33.300 (829 vendidos, 4,5). Al por menor no pasa."
+   },
+   "costo_mayorista": {
+    "url": "https://tianyun.en.made-in-china.com/product/WAwUZLdHZQpk/",
+    "usd": 10,
+    "moq": 100,
+    "envio_estimado_usd": 145,
+    "nota": "US$10 FOB doble boquilla ABS. Envío ESTIMADO 30 u x 0,6 kg x US$8. A $54.990 pasa (costo puesto $16.769; con oferta 'llevas 2', 26,1%). A $49.990 no pasa. Con US$8,5 (aobowy, MOQ 100) tampoco pasa a $49.990."
+   },
+   "costo_local": {
+    "url": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+    "clp": 15190,
+    "nota": "Comprado en Chile al precio público pasa a $54.990 (con oferta 'llevas 2', 29%); no se sabe si dan factura."
+   },
+   "multiplo": 0,
+   "alertas": [
+    "RIVAL BARATO: MercadoLibre tiene modelos parecidos (no idénticos al de Bizoni) a $14.790-28.390 con +1.000 vendidos; el cliente que compare no pagará $54.990. El Juez debe decidir si la diferencia de modelo alcanza",
+    "costo mayorista estimado: lo confirma el Buscador de proveedores",
+    "mayorista pide mínimo 100 unidades (~US$1.000), más que la plata total del dueño: buscar uno de 10-30 o importador chileno",
+    "sin electricidad: no debería necesitar SEC (confirmar en el filtro legal)",
+    "riesgo de filtración o de no calzar con el WC: revisar reseñas",
+    "no prometer salud (hemorroides, irritación): solo limpieza",
+    "Bizoni es marca chilena: no copiar nombre ni fotos",
+    "evidencia solo de Chile; en MX, CO, PE y ES lo anunciado son duchas de mano, no este modelo"
+   ],
+   "puntaje": 71,
+   "nivel": "fuerte",
+   "puntaje_nota": "la herramienta cuenta 5 tiendas porque suma MercadoLibre y a Bizoni dos veces; anunciantes reales en Meta: 2 (con 2 daría cerca de 63)"
   }
  ],
  "dropdata": {
@@ -6476,8 +6645,8 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy)"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy) · 2026-12-22 03:45: espiada (URLs públicas en Python); 8 ESTABLE, nada nuevo en rango (Trituramax $49.990 puesto 14)"
   },
   {
    "nombre": "Faro Express",
@@ -6497,8 +6666,8 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar"
   },
   {
    "nombre": "Goldenfy",
@@ -6546,8 +6715,8 @@
    "nombre": "Topicks",
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); sin cambios"
   },
   {
    "nombre": "Colores Shop",
@@ -6560,8 +6729,8 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 8 productos; ESTABLE inflador $49.990 (=C-037) y CarPlay $59.990 (=C-036): nada nuevo"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 8 productos; ESTABLE inflador $49.990 (=C-037) y CarPlay $59.990 (=C-036): nada nuevo · 2026-12-22 03:45: espiada (URLs públicas en Python); inflador y CarPlay ESTABLE (= C-037 y C-036)"
   },
   {
    "nombre": "Trendo Chile",
@@ -6688,6 +6857,34 @@
    "desde": "2026-06-01",
    "revisada": "2026-12-22",
    "nota": "agregada 2026-12-22 desde Meta CL (~1.500 resultados al buscar homeready.cl; también anuncia con páginas Camila Tips, Cami Recomienda, Javiera Tips, Pauli Hogar y Maestro Ferretero); 59 productos, todo a $15-33 mil, ofertas por 2 y 3 unidades"
+  },
+  {
+   "nombre": "Bizoni",
+   "url": "https://bizoni.cl",
+   "desde": "2026-08-17",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL; bidé para WC $69.990 puesto 1 (C-042); marca propia, 6 productos"
+  },
+  {
+   "nombre": "G & G Co.",
+   "url": "https://gygcostore.com",
+   "desde": "2026-11-13",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL; unos 1.400 anuncios en la búsqueda; 435 productos y varios a $39-55 mil (puff baúl $46.990, saca jugos $49.990): seguir de cerca"
+  },
+  {
+   "nombre": "All Inclusive Chile",
+   "url": "https://alinclusivechile.com",
+   "desde": "2026-09-23",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL; 32 productos a $18-46 mil; mismo catálogo que Compra Aquí Santiago (compraquisantiago.com)"
+  },
+  {
+   "nombre": "Atacama Entregas",
+   "url": "https://superentregas.cl",
+   "desde": "2026-09-05",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL; 73 productos a $20-30 mil; malla de sombra 3x3 $29.990 puesto 5"
   }
  ]
 }

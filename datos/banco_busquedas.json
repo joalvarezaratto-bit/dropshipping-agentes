@@ -709,6 +709,11 @@
      "fecha": "2026-12-21",
      "tiendas": 2,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -775,9 +780,14 @@
    "cat": "herramientas",
    "paises": {
     "CL": {
-     "fecha": "2026-12-20",
-     "tiendas": 5,
-     "con_30_dias": 3
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 12,
+     "con_30_dias": 9
     }
    }
   },
@@ -810,6 +820,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 2
     }
    }
   },
@@ -837,6 +852,11 @@
      "fecha": "2026-12-21",
      "tiendas": 2,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 6,
+     "con_30_dias": 5
     }
    }
   },
@@ -887,7 +907,13 @@
   {
    "t": "dispensador de jabón automático",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "repisa sin perforar",
@@ -1148,6 +1174,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -1313,7 +1344,13 @@
   {
    "t": "plancha de pelo",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 5,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "masajeador de pies",
@@ -1370,6 +1407,11 @@
      "fecha": "2026-12-21",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -1398,7 +1440,13 @@
   {
    "t": "rastreador gps mascota",
    "cat": "mascotas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "rueda abdominal",
@@ -1639,6 +1687,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 3
     }
    }
   },
@@ -1689,7 +1742,13 @@
   {
    "t": "billetera inteligente",
    "cat": "regalo",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "set de herramientas regalo",
@@ -1723,6 +1782,11 @@
    "paises": {
     "CL": {
      "fecha": "2026-12-20",
+     "tiendas": 1,
+     "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-22",
      "tiendas": 1,
      "con_30_dias": 1
     }
@@ -1842,6 +1906,43 @@
      "fecha": "2026-12-22",
      "tiendas": 15,
      "con_30_dias": 3
+    }
+   }
+  },
+  {
+   "t": "bidet adaptador wc",
+   "cat": "hogar",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
+  },
+  {
+   "t": "malla sombra terraza",
+   "cat": "hogar",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 2
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   }

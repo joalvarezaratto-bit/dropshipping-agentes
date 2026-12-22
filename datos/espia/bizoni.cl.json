@@ -1,0 +1,100 @@
+{
+ "tienda": "bizoni.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-22",
+   "productos": 6,
+   "mas_vendidos": [
+    "instantbidet-bizoni-adaptador-bidet",
+    "botella-perineal-bidet-manual-bizoni",
+    "bizoni-safeseat-cubre-asiento-biodegradable-flushable",
+    "spray-de-bano-eliminador-de-olores-dejapoo-70-ml",
+    "pack-higiene-total-bidet-para-w-c-bidet-portatil",
+    "pack-doble-instantbidet-tu-bano-el-de-visitas"
+   ],
+   "senales": 0,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "pack-doble-instantbidet-tu-bano-el-de-visitas": {
+   "t": "Pack Doble InstantBidet: Tu Baño + El de Visitas",
+   "creado": "2026-07-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 125982.0
+   },
+   "puestos": {
+    "2026-12-22": 6
+   },
+   "estado": "activo",
+   "tachado": 179980.0
+  },
+  "pack-higiene-total-bidet-para-w-c-bidet-portatil": {
+   "t": "Pack Higiene Total | Bidet para W.C + Botella de higiene portátil",
+   "creado": "2026-09-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 81980.0
+   },
+   "puestos": {
+    "2026-12-22": 5
+   },
+   "estado": "activo",
+   "tachado": 119980.0
+  },
+  "spray-de-bano-eliminador-de-olores-dejapoo-70-ml": {
+   "t": "Spray de Baño Eliminador de Olores | Dejapoo®",
+   "creado": "2026-06-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 8990.0
+   },
+   "puestos": {
+    "2026-12-22": 4
+   },
+   "estado": "activo",
+   "tachado": 9990.0
+  },
+  "instantbidet-bizoni-adaptador-bidet": {
+   "t": "Adaptador Bidet para W.C | InstantBidet Bizoni®",
+   "creado": "2025-12-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 69990.0
+   },
+   "puestos": {
+    "2026-12-22": 1
+   },
+   "estado": "activo",
+   "tachado": 89990.0
+  },
+  "bizoni-safeseat-cubre-asiento-biodegradable-flushable": {
+   "t": "Cubre Asiento Biodegradable Flushable | SafeSeat Bizoni®",
+   "creado": "2025-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 2990.0
+   },
+   "puestos": {
+    "2026-12-22": 3
+   },
+   "estado": "activo",
+   "tachado": 3990.0
+  },
+  "botella-perineal-bidet-manual-bizoni": {
+   "t": "Botella de Higiene Íntima | PeriFresh Bizoni®",
+   "creado": "2025-08-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 14990.0
+   },
+   "puestos": {
+    "2026-12-22": 2
+   },
+   "estado": "activo",
+   "tachado": 29990.0
+  }
+ },
+ "ultimas_senales": []
+}

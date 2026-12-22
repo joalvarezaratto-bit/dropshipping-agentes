@@ -1,0 +1,4963 @@
+{
+ "tienda": "gygcostore.com",
+ "lecturas": [
+  {
+   "fecha": "2026-12-22",
+   "productos": 989,
+   "mas_vendidos": [
+    "limpiadora-a-vapor-multiuso-elimina-gra",
+    "espalda-relief-max-menos-dolor-mas-vida",
+    "gafas-de-conducion-2x1-dia-y-noche",
+    "saunafit-pro-reduce-volumen-mientras-entrenas",
+    "pack-rodillerasflex-duo-coderas-de-regalo-soporte-360-para-tus-dos-rodillas",
+    "sujetador-deportivo-corrector-lumbar",
+    "masajeador-facial-3-en-1",
+    "j-ventilador-de-cuello-recargable-cu",
+    "mini-afeitadora-electrica-recargable",
+    "orderbox-vision-x3-ve-tu-ropa-sin-abrir-la-caja",
+    "ordenamax-ordena-21-pares-en-un-solo-mueble",
+    "fascitis-plant-amortiguacion-en-cada-pisada",
+    "pelota-inteligente-mascota-con-cuerda",
+    "sartenflip-pro-dos-lados-un-solo-movimiento",
+    "cabezal-de-ducha-alta-presion-redonda",
+    "mini-afeitadora-portatil-recargable",
+    "petclean-pro-retira-pelo-suelto-una-sola-pasada",
+    "limpia-olla-multiuso-pasta-crema",
+    "extractor-exprimidor-saca-jugo-electrico",
+    "pack-2moledor-de-cafe-y-granos-molinillo"
+   ],
+   "senales": 7,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "taza-de-ceramica-termica": {
+   "t": "CalidMug - Tu Café Sigue Caliente",
+   "creado": "2026-12-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cubiertas-taza-10cm-pomos-surtidos": {
+   "t": "Cubiertas Taza 10cm + Pomos Surtidos",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "batidor-manual-semiautomatico": {
+   "t": "BatiMano - Batido Fácil, Sin Enchufes",
+   "creado": "2026-12-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "silla-flotante-inflable-viernes-negro": {
+   "t": "FloatRelax - Relájate Flotando",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cepillo-con-boton-expulsor-para-mascotas": {
+   "t": "Cepillo con botón expulsor para mascotas",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pasta-limpiador-de-utencilios-de-cocina": {
+   "t": "PASTA LIMPIADOR DE UTENCILIOS DE COCINA",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "sellador-adhesivo-impermeable-300-gr": {
+   "t": "Sellador Adhesivo Impermeable 300 gr",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "pack-30-mini-macetas-suculentas": {
+   "t": "PACK 30 MINI MACETAS SUCULENTAS",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "lampara-solar-sensor-mata-mosquitos": {
+   "t": "Lámpara Solar Sensor Mata Mosquitos",
+   "creado": "2026-12-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cepillo-enrollable-para-pasta-reparadora-1": {
+   "t": "Cepillo Enrollable Para Pasta Reparadora",
+   "creado": "2026-12-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "set-dados-para-taladro-y-tuercas-14-pcs": {
+   "t": "Set Dados Para Taladro Y Tuercas 14 Pcs",
+   "creado": "2026-12-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "auriculares-inalambricos-p9-bluetooth": {
+   "t": "Auriculares Inalámbricos P9 Bluetooth",
+   "creado": "2026-12-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "flotador-de-delfin-para-playa-60-cm": {
+   "t": "Flotador de Delfín para playa 60 cm",
+   "creado": "2026-12-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "maquina-de-boxeo-profesional": {
+   "t": "BoxPro - Practica Tu Golpe",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 41990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "set-cepillo-tizas-cabello-arcoiris": {
+   "t": "TizaMix - Color Temporal, Se Lava Fácil",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "taza-batidora-magnetica-usb-380ml": {
+   "t": "MagnaMix - Mezcla Sola, Sin Cuchara",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "marcador-de-reparacion-de-juntas-de-bald": {
+   "t": "JuntaPro - Juntas Prolijas, Sin Complicarte",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "encrespador-de-pestanas-electrico": {
+   "t": "Encrespador de pestañas Eléctrico",
+   "creado": "2026-12-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cepillo-vapor-multifuncional-de-mascota": {
+   "t": "Cepillo Vapor Multifuncional de Mascota",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "power-bank-10000mah-4-en-1": {
+   "t": "PowerQuad 10000 - Energía Lista Donde Estés",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "tripode-soporte-extensible-original": {
+   "t": "TRIPODE SOPORTE EXTENSIBLE ORIGINAL",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "futbol-mini-taca-taca-de-mesa-pequeno": {
+   "t": "TacaMini - Diversión de Mesa en Familia",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "almohada-cervical-masajeador": {
+   "t": "NuquaRelax - Cuello Más Relajado en Minutos",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "set-reloj-3-pulseras-lujo-mujer": {
+   "t": "BrilloSet - Look Completo, Listo Para Regalar",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "mini-peine-cepillo-alisador-portatil": {
+   "t": "Mini Peine Cepillo Alisador Portátil",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "set-reloj-2-pulseras-vintage-hombre": {
+   "t": "RelojBoho Set - Estilo Listo para tu Muñeca",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "huevera-plastica-con-tapa-24-huevos": {
+   "t": "Huevera Plástica con Tapa 24 Huevos",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "perchas-de-terciopelo-10-pack": {
+   "t": "Perchas de terciopelo 10 pack",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cepillo-secador-5-en-1-version-pro": {
+   "t": "StyleAir 5 en 1 - Seca y Peina en Uno",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "organizador-de-maquillaje-giratorio-360": {
+   "t": "Organizador De Maquillaje Giratorio 360°",
+   "creado": "2026-12-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "papel-tapiz-adhesivo-aluminio-30x40-cm": {
+   "t": "AluBrillo - Cocina Fácil de Limpiar",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "amplificador-de-pantalla-celular-26-cm": {
+   "t": "AmpliVista - Pantalla Más Grande, Sin Cables",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "m-cinta-de-luces-led-arbol-de-navidad": {
+   "t": "CintaGlow - Árbol Dorado con Luz Cálida",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "guirnalda-solar-copo-y-esfera-calida": {
+   "t": "Guirnalda Solar copo y esfera calida",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "eliminador-de-pulgas-y-garrapatas-300ml": {
+   "t": "PulgaStop - Protección para Mascota y Hogar",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "sarten-de-4-espacios": {
+   "t": "HuevoCuatro - Cuatro Huevos, Una Sola Sartén",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "ventosa-terapeutica-electrica-masaje": {
+   "t": "CalmaCup - Relaja la Tensión en Casa",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "maquina-electroestimulador-1": {
+   "t": "Maquina Electroestimulador",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "manija-apoyo-doble-ventosa-bano-y-vidrio": {
+   "t": "Manija SoporteSeguro - Apoyo Firme al Ducharte",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "drone-mini-helicoptero-con-sensor-volado": {
+   "t": "Drone Mini Helicóptero Con Sensor Volado",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "castillo-magnetico-de-princesa-33-piezas": {
+   "t": "MagiCastle - Arma, Imagina y Juega",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "bloques-mangneticos-premium-28-piezas": {
+   "t": "MagnoCraft - Construye y Crea Sin Parar",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "set-12-marcadores-para-unas": {
+   "t": "NailDoodle - Diseños Finos Desde Tu Casa",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "kit-de-reparacion-facial-nutritiva": {
+   "t": "LuminaGold - Piel Nutrida, Textura Más Suave",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "serum-crecimiento-pestanas-premiun": {
+   "t": "Serum Crecimiento Pestanas Premiun",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "masajeador-de-pies-doble-x-2": {
+   "t": "Masajeador De Pies Doble x 2",
+   "creado": "2026-12-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "promo-3-packs-parche-kinoki-30-unds": {
+   "t": "PieNoche - Pies Descansados Mientras Duermes",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "proyector-holografico-3d-led": {
+   "t": "HoloFan 3D - Imágenes que Flotan en el Aire",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 62990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 89990.0
+  },
+  "gorro-de-bano-bebe-visera-de-ducha-para": {
+   "t": "Gorro De Baño Bebe Visera De Ducha Para",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "sonajero-sensorial": {
+   "t": "FrutiBall - Texturas para Explorar y Morder",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "baston-ortopedico-retractil-plegable": {
+   "t": "FirmaPaso - Apoyo Firme, Luz en el Mango",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "cepillo-elimina-pelusas-y-peina-mascotas": {
+   "t": "CEPILLO ELIMINA PELUSAS Y PEINA MASCOTAS",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "4in1-pack-de-jirafas-4pcs": {
+   "t": "4in1 Pack de Jirafas 4PCS",
+   "creado": "2026-12-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "silla-plegable-de-playa-camping-pesca": {
+   "t": "SillaGo - Siéntate Donde Quieras",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "juego-de-cubiertos-de-24-piezas-dorado": {
+   "t": "Set OroMesa 24 - Mesa Elegante, Brillo Espejo",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 38990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55990.0
+  },
+  "moldes-helados-forma-paleta-clasica": {
+   "t": "Moldes Helados Forma Paleta Clásica",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cepillo-automatico-vapor-perro-gato-3en1": {
+   "t": "Cepillo Automatico Vapor Perro Gato 3en1",
+   "creado": "2026-12-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cortina-de-luces-led-de-luna-y-estrella": {
+   "t": "Lunaria - Luna y Estrellas en tu Ventana",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "bolso-plegable-con-ruedas-2-en-1": {
+   "t": "RuedaBag - Del Hombro al Carrito",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "hada-voladora": {
+   "t": "Hada Lumina - Vuela Sobre Tu Mano",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "juguete-pulpo-bailarin-interactivo-music": {
+   "t": "BailaPulpo - Música, Luces y Baile Solo",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "ahorcado-juego-de-mesa-para-toda-la-fami": {
+   "t": "Ahorcado del Oeste - Juega en Familia, Sin Pantallas",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "eliminadora-de-pelusas-para-tela": {
+   "t": "Eliminadora de pelusas para tela",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cable-auxiliar-audio-3-5-mm-5-metros-1": {
+   "t": "Cable Auxiliar Audio 3.5 mm 5 Metros",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "luces-led-de-estrellas-forma-cascada": {
+   "t": "Luces Led de estrellas forma cascada",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "guante-quita-pelos-famoso-en-tiktok-x2": {
+   "t": "Guante Quita pelos Famoso en tiktok X2",
+   "creado": "2026-12-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "sujetador-deportivo-corrector-lumbar": {
+   "t": "PostuFit - Soporte Cómodo, Espalda Más Recta",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {
+    "2026-12-22": 6
+   },
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "fly-nova-pro-bola-voladora-bommerang": {
+   "t": "Fly Nova Pro - Bola Voladora Bommerang",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "juego-de-palabras-infantil-deletreo": {
+   "t": "Juego De Palabras Infantil Deletreo",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "taburete-plegable-telescopico-portatil": {
+   "t": "Taburete plegable telescópico portátil",
+   "creado": "2026-12-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "limpiador-espuma-para-zapatillas-blanca": {
+   "t": "Limpiador Espuma Para Zapatillas Blanca",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cinturon-sin-hebilla-pack-2x1": {
+   "t": "Klip - Pantalón Firme, Sin Hebilla",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "soporte-360-computador-table-y-ipad": {
+   "t": "GiroStand 360 - Pantalla Firme, Manos Libres",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "tapa-de-ventilador-solar-viernes-negro": {
+   "t": "FrescoSol - Sombra y Brisa al Aire Libre",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "espejo-luz-led-plegable-maquillaje": {
+   "t": "LumiFold - Luz y Aumento en Un Espejo",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "maquina-fabricadora-empanadas": {
+   "t": "Maquina Fabricadora Empanadas",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cepillo-vapor-3-en-1-perros-gatos-portat": {
+   "t": "Cepillo Vapor 3 en 1 Perros Gatos Portát",
+   "creado": "2026-12-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "zapatero-antipolvo-con-2-cajones": {
+   "t": "ZapaBox - Zapatos Ordenados, Cero Polvo",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 36990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "secador-pelo-portatil-2en1-para-mascotas": {
+   "t": "Secador pelo portátil 2en1 para mascotas",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "limpiador-de-cocina-en-spray-400ml": {
+   "t": "GrasaFuera - Menos Grasa, Menos Refregado",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "x-ventilador-humificador-doble": {
+   "t": "FrescoDuo - Brisa Fresca Donde Quieras",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "guantes-premium-para-lavar-losa-cocina": {
+   "t": "GUANTES PREMIUM PARA LAVAR LOSA COCINA",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "estante-vertical-organizador-2-pisos": {
+   "t": "TorreOrden - Más Orden en Poco Espacio",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "pulidor-torno-esmeril-de-unas-recargable": {
+   "t": "Pulidor Torno Esmeril De Uñas Recargable",
+   "creado": "2026-12-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "lentes-inteligentes-ia-m88-pro": {
+   "t": "VistaIA M88 Pro - Cámara y Traducción Manos Libres",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 52990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 75990.0
+  },
+  "porfiado-boxeo-inflable": {
+   "t": "PuñoFirme - Golpea, Rebota y Repite",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "pistola-burbujas-automatica-luz": {
+   "t": "BurbuLuz - Burbujas Sin Soplar, con Luz",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "maletin-arte-pintura-profesional-145-pzs": {
+   "t": "ArteMaleta 145 - Todo el Arte en un Maletín",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "toalla-para-cabello-secado-rapido": {
+   "t": "TurbanSeco - Secado Rápido, Menos Frizz",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "disco-corte-de-vidrio-100mm": {
+   "t": "CristalCut - Cortes Limpios en Vidrio",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "asad-elixir-100ml-edp-lattafa-hombre": {
+   "t": "Pack Trio Aswad - Aroma Fresco que Dura Horas",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 42990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 61990.0
+  },
+  "pack-2-lamparas-carga-solar-led-jardin": {
+   "t": "LumiFarol - Luz Cálida Sin Cables",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "mascarilla-de-vapor-para-ojos-calmante-d": {
+   "t": "VaporCalm - Calidez que Descansa tus Ojos",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "mouse-con-luz": {
+   "t": "MOUSE CON LUZ",
+   "creado": "2026-12-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "pack-set-de-cuchillos-profesional-2x1": {
+   "t": "PelaChef - Pela Parejo, Corta en Tiras",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "crema-limpiadora-calzado": {
+   "t": "Crema limpiadora calzado 🧴🫧",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "destapador-de-drenage-y-caneria-260-grs": {
+   "t": "Destapador De Drenage y Cañeria 260 Grs",
+   "creado": "2026-12-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "papel-vinil-adhesivo-marmoleado-10m": {
+   "t": "MarmoRoll - Cocina Nueva Sin Obras",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "espejo-maquillaje-rodillo-facial": {
+   "t": "GlowVanity - Maquillaje con Luz y Aire",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "set-utensilios-cocina-multifuncional": {
+   "t": "ChefBlock - Cocina Ordenada, Cortes Fáciles",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "kit-caja-211-pcs-dremel-torno-mandril": {
+   "t": "MiniTorno Pro 211 - Lija, Corta y Pule en Casa",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "cadena-de-luces-solares-100-luces-10-m": {
+   "t": "LumiSol - Luz Solar Sin Cables",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "carpa-en-forma-de-castillo-de-princesa": {
+   "t": "Carpa Castillo Real - Su Propio Reino de Juegos",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 38990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55990.0
+  },
+  "coche-teledirigido-activado-por-gestos": {
+   "t": "GestoDrift - Lo Manejas con tu Mano",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 42990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 61990.0
+  },
+  "juego-de-sabanas-ultra-suave": {
+   "t": "SedaNoche - Suaves y Frescas Cada Noche",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "cargador-portatil-capsula-tipo-llavero": {
+   "t": "CapsuPower - Batería Lista en tu Llavero",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "lampara-solar-led-esferica-exteriores": {
+   "t": "LumiGlobo - Luz Solar Sin Cables",
+   "creado": "2026-11-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "pack-2-munequera-flexible": {
+   "t": "*pack 2 muñequera flexible",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "juego-de-mesa-electronico-basta-3-1": {
+   "t": "Juego De Mesa Electronico Basta 3.0",
+   "creado": "2026-12-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "tijera-laser": {
+   "t": "Tijera Laser",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 15240.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "parasol-para-coche-viernes-negro": {
+   "t": "Parasol para coche Viernes Negro",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "mini-base-de-carga-y-soporte-portatil": {
+   "t": "Mini Base de Carga y Soporte Portátil",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "pistola-de-burbujas-unicornio-luces": {
+   "t": "Pistola De Burbujas Unicornio Luces",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "collar-dije-te-amo-100-idiomas-parejas": {
+   "t": "Collar+Dije Te Amo 100 Idiomas Parejas",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cepillo-vapor-para-mascota": {
+   "t": "Cepillo Vapor Para Mascota",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "esfera-dinamica-voladora-para-ninos": {
+   "t": "Esfera dinámica voladora para niños",
+   "creado": "2026-12-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "guantes-12-pares-color-se-envia-azar": {
+   "t": "Guantes 12 Pares (color se envía azar)",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "audifonos-inalambricos": {
+   "t": "AUDIFONOS INALAMBRICOS",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "oximetro-saturometro-pulsometro": {
+   "t": "OxiPulse - Tu Oxígeno y Pulso en Segundos",
+   "creado": "2026-11-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "set-navideno-de-mantel-6-fundas-silla": {
+   "t": "FestiMesa - Tu Mesa Lista para Navidad",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 36990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "ducha-helice": {
+   "t": "Ducha Helice",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "adaptador-dado-1-4x3-8-para-taladro": {
+   "t": "ADAPTADOR DADO 1/4x3/8 PARA TALADRO",
+   "creado": "2026-12-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "pack-52-autos-juguete-con-caja-organizad": {
+   "t": "AutoBox 52 - Orden y Juego en Una Caja",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "pulidor-de-unas": {
+   "t": "LumiNail - Uñas Lisas sin Ir al Salón",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "pelota-frisbee-magica-2-en-1": {
+   "t": "FlipBall 2 en 1 - De Frisbee a Pelota en Vuelo",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "juego-de-mesa-magnetico-para-ninos": {
+   "t": "MagnaDuelo - Diversión Magnética para Jugar en Familia",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "esfera-laberinto-maze-ball-rompecabezas": {
+   "t": "MazeOrb - Reto de 158 Pasos, Cero Pantallas",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "pack-x3-mini-arbol-de-navidad-15-cm": {
+   "t": "NevaPino - Navidad en Tu Mesa",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "set-mostacillas-24-colores-hilo-y-tijera": {
+   "t": "Set Mostacillas 24 Colores Hilo y Tijera",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "1-funda-respaldo-silla-navidena": {
+   "t": "1 Funda Respaldo Silla Navideña",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cubierta-de-puerta-de-navidad-decoracion": {
+   "t": "PuertaFestiva - Tu Puerta Lista para Navidad",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "bandas-elasticas-resistencia-bienok": {
+   "t": "Bandas Elásticas Resistencia Bienok",
+   "creado": "2026-12-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "decoraciones-navidenas-munecos-de-pie": {
+   "t": "Decoraciones navideñas muñecos de pie",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "juego-fundas-de-silla-elasticas-6un": {
+   "t": "NavidaSilla - Comedor Listo para Navidad",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "corona-navidena-40cm": {
+   "t": "Corona Navideña 40CM",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "pack3-pelota-spinner-antiestre-giratoria": {
+   "t": "GiroPop - Presiona, Gira y Enfócate",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "parlante-portatil-wireless-speaker": {
+   "t": "Parlante Portatil Wireless Speaker",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pack-3-limpiador-ollas-multiusos": {
+   "t": "Pack 3 Limpiador Ollas Multiusos",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "bano-esquinero-organizador-ducha-y-bano": {
+   "t": "RinconOrden - Ducha Ordenada, Sin Perforar",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "compresor-anillo-piston-3-pulgadas": {
+   "t": "Compresor Anillo Piston 3 Pulgadas",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "guirnalda-solar-gotas-color-5m-20led": {
+   "t": "Guirnalda solar gotas color 5m 20led",
+   "creado": "2026-12-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "batidora-de-mano-5-en-1-multifuncional": {
+   "t": "MixPro 5 - Licúa, Pica y Bate Fácil",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 42990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 61990.0
+  },
+  "funda-bolso-herramientas-carpintero": {
+   "t": "Funda Bolso Herramientas Carpintero",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pizarra-led-acrilica-20x30-7-plumones": {
+   "t": "LumiPizarra - Dibuja y Escribe con Luz",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "brasier-top-deportivo-corrector-postura": {
+   "t": "SoftAlign - Espalda Más Recta, Cero Aros",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "mini-soplador-de-aire-jetfan-linterna": {
+   "t": "AireJet - Polvo Fuera de Cada Rincón",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "corrector-de-postura-inteligente-gris-2": {
+   "t": "Corrector De Postura Inteligente Gris",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "cable-auxiliar-audio-3-5-mm-5-metros": {
+   "t": "Cable Auxiliar Audio 3.5 mm 5 Metros",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "escoba-magica-3-en-1": {
+   "t": "GiraClean - Barre y Recoge en una Pasada",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "cepillo-3-en-1-peina-seca-alisa": {
+   "t": "VolumiBrush - Seca, Peina y Alisa en Uno",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "tren-navideno-electrico-humo-decorativo": {
+   "t": "VaporExpress - Vapor y Luces en tu Árbol",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 35990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 51990.0
+  },
+  "rodillo-facial-y-masajeador-para-el-rost": {
+   "t": "RODILLO FACIAL Y MASAJEADOR PARA EL ROST",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "picadora-de-verduras-de-mano": {
+   "t": "Picadora de verduras de mano",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "basurero-plegable-de-puerta": {
+   "t": "Basurero plegable de puerta",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "parasol-quitasol-de-auto": {
+   "t": "PARASOL QUITASOL DE AUTO",
+   "creado": "2026-12-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "mesa-plegable-portatil-camping": {
+   "t": "CampMesa - Se Arma y Se Guarda en Segundos",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "pack-2-lampara-colgante-vintage": {
+   "t": "CuerdaLux - Estilo Rústico para tu Techo",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "delineador-de-ojos-de-pluma-negro": {
+   "t": "PlumaLiner - Trazo Fino, Larga Duración",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "pistola-de-agua-electrica-recargable": {
+   "t": "AquaBlast - Disparo Continuo, Sin Bombear",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "stunt-dumper-360-rc-4-canales": {
+   "t": "Stunt Dumper 360 RC 4 Canales",
+   "creado": "2026-11-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cepillo-electrico-para-mascotas": {
+   "t": "Cepillo Eléctrico para mascotas",
+   "creado": "2026-11-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pack-2-gorros-navidenos-luz-led": {
+   "t": "Pack 2 Gorros Navideños Luz LED",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "erramienta-magica-para-limpiar-poros": {
+   "t": "erramienta mágica para limpiar poros",
+   "creado": "2026-11-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "juguete-squishi-de-monstruo-chillon": {
+   "t": "Juguete Squishi De Monstruo Chillon",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "guirnalda-solar-arbolitos-copos-navidad": {
+   "t": "Guirnalda Solar Arbolitos Copos Navidad",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "luz-solar-efecto-arbol-navidad-calid": {
+   "t": "LuzEstrella - Árbol de Luces en Minutos",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "maquina-para-hacer-galletas-navidad": {
+   "t": "CookiePress Navidad - Galletas con Formas, Sin Moldes",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "lampara-techo-ventilador-cristal-control": {
+   "t": "BrisaCristal - Luz y Aire en un Solo Techo",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 38990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55990.0
+  },
+  "bodyrelax-asiento-masajeador-electrico": {
+   "t": "BodyRelax - Masaje y Calor en tu Asiento",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 57990.0
+  },
+  "luces-led-solares-4pack": {
+   "t": "LuminoSol - Luz Solar que Detecta Movimiento",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "cargador-inteligente-de-bateria-auto": {
+   "t": "VoltaCare - Carga Inteligente, Batería Lista",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "juego-pelotas-voladoras-dark-shot": {
+   "t": "DarkShot - Puntería Flotante, Brilla de Noche",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 41990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "cinta-selladora-impermeable-5mx5cm": {
+   "t": "Cinta Selladora Impermeable 5mx5cm",
+   "creado": "2026-11-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "afilador-de-cuchillo-electrico-4-en-1": {
+   "t": "AFILADOR DE CUCHILLO ELECTRICO 4 EN 1",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "desgranador-de-choclo-picador-manual": {
+   "t": "GranoFácil - Choclo Suelto, Sin Esfuerzo",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "rizador-de-pestanas-electrico-con-calor": {
+   "t": "CurvaLash - Pestañas Rizadas, Mirada Abierta",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "molde-para-hacer-hielo-cubeta-de-silicon": {
+   "t": "Molde Para Hacer Hielo Cubeta De Silicon",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "pelota-spinner-antiestres-giratoria-1": {
+   "t": "Pelota Spinner Antiestres Giratoria",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "grifo-cuello-flexible": {
+   "t": "AquaFlex - Llega a Cada Rincón del Lavaplatos",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "bascula-electronica-de-cocina-gris-10kg": {
+   "t": "Báscula electrónica de cocina gris 10kg",
+   "creado": "2026-11-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "rociador-de-agua-pulpo": {
+   "t": "Rociador De Agua Pulpo",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "t-mini-ventilador-portatil-de-mano-digit": {
+   "t": "T|Mini Ventilador Portatil De Mano DIGIT",
+   "creado": "2026-11-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "j-ventilador-de-cuello-recargable-cu": {
+   "t": "FrescAir - Frescura Sin Usar las Manos",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {
+    "2026-12-22": 8
+   },
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "cepillo-electrico-recargable-para-limpie": {
+   "t": "GiroClean - Limpia Hasta Lo Alto, Sin Cables",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "bomba-de-agua-electrica": {
+   "t": "AquaTouch - Agua a un Toque",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "pack3-foco-solar-tipo-camara-sensor": {
+   "t": "SolarGuard Cam - Luz Solar que se Enciende Sola",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 51990.0
+  },
+  "cuchillo-japones-chef": {
+   "t": "HachuChef - Hoja Ancha, Corte Firme",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "pistola-agua-alta-presion-lavado": {
+   "t": "Pistola Agua Alta Presión Lavado",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "pack-10-rejilla-anti-pelos-viral": {
+   "t": "(PACK 10) REJILLA ANTI PELOS - VIRAL",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "aspirador-de-mano-para-auto": {
+   "t": "Aspirador de mano para Auto",
+   "creado": "2026-11-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "mini-maquina-de-coser-portatil-1": {
+   "t": "CosiMini - Arreglos Rápidos en Casa",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "lampara-solar-de-pared-con-sensor-de-movimiento": {
+   "t": "SolarFaro - Luz Cálida, Cero Cables",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "luces-solares-navidenas-de-20-m-y-200led": {
+   "t": "SolarGlow - Navidad Brillante, Sin Enchufe",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "set-reposteria-silicona-22-piezas": {
+   "t": "DulceHorno - Hornea Fácil, Desmolda Limpio",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 35990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 51990.0
+  },
+  "pack-x2-fundas-de-decorativas-navidad": {
+   "t": "NoelCozy - Navidad en Tu Sala",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "linterna-carga-solar-usb-ventilador": {
+   "t": "SolarBrisa - Luz y Aire Donde Estés",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "pelota-spinner-antiestres-giratoria": {
+   "t": "Pelota Spinner Antiestrés Giratoria",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cepillo-removedor-elimina-pelo-y-pelusa": {
+   "t": "Cepillo Removedor Elimina Pelo Y Pelusa",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "eco-ducha-purificadora-hydrospa": {
+   "t": "HydroSpa - Agua Más Suave, Ducha Spa",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "arbol-navidad-artificial-luces-led": {
+   "t": "LumiPino - Luces de Colores, Cero Enredos",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 38990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55990.0
+  },
+  "manguera-solar-caramelo-navideno-10m": {
+   "t": "CandyLux - Navidad Luminosa en Cada Rincón",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "mini-plancha-rizador-2-en-1": {
+   "t": "MINI PLANCHA RIZADOR 2 EN 1",
+   "creado": "2026-11-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "lampara-bola-3d-planeta": {
+   "t": "AstroGlow - Un Universo en tu Mesa",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "pack3-perfume-aqua-green-noir": {
+   "t": "Trío Aswad - Tres Aromas, Un Solo Pack",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 44990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 64990.0
+  },
+  "pasta-de-rayones-de-auto-winner": {
+   "t": "ShineFix - Rayones Leves, Brillo de Vuelta",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "rollo-vinil-adhesivo-cafe-10m": {
+   "t": "Rollo Vinil Adhesivo cafe 10m",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "rollo-cuero-adhesivo-de-reparacion": {
+   "t": "ReparaCuero - Repara tu Cuero en Segundos",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "pack-2-lamparas-solares-camping-portatil": {
+   "t": "Pack 2 Lámparas Solares Camping Portátil",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "sosten-sujetador-de-silicona": {
+   "t": "Sostén Sujetador de Silicona",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "cortaunas-moderno-electrico-recargable": {
+   "t": "ClipLuz - Corte Preciso, Sin Escombros",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "foco-solar-con-sensor-4-ampolletas": {
+   "t": "Foco Solar con Sensor 4 Ampolletas",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "molde-empanadas-doble": {
+   "t": "MOLDE EMPANADAS DOBLE",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "kit-de-pedicura-electrica-6-en-1": {
+   "t": "Kit de Pedicura Eléctrica 6 en 1",
+   "creado": "2026-11-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "papa-noel-escalador-pack-x2": {
+   "t": "SantaTrepa - Navidad con Movimiento y Música",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 57990.0
+  },
+  "atornillador-inalambrico-con-set-de-47-piezas": {
+   "t": "AtornilloPro 47 - Atornilla Sin Esfuerzo",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "mesa-de-dibujo-infantil-con-proyector": {
+   "t": "DibuGira - Calca, Dibuja y Borra",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "procesador-de-alimentos-electrico-250ml": {
+   "t": "PicaMini USB - Pica en Segundos, Sin Cuchillo",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "velas-navidenas-decorativas-forma-pino": {
+   "t": "Velas Navideñas Decorativas Forma Piño",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "mini-masajeador-electrico": {
+   "t": "Mini Masajeador Eléctrico",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "bateria": {
+   "t": "Batería",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "set-completo-pestananas-punto-a-punto": {
+   "t": "Set Completo Pestañanas Punto a Punto",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "guante-24x17-cm-pelo-mascotas": {
+   "t": "Guante 24x17 cm pelo mascotas",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "pastillas-de-limpieza-para-lavadora-1": {
+   "t": "Pastillas de limpieza para lavadora",
+   "creado": "2026-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "guante-removedor-de-pelo-2-en-1-negro": {
+   "t": "Guante Removedor De Pelo 2 En 1 Negro",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "rizador-de-pestanas-metalico": {
+   "t": "Rizador de pestañas metálico",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "foco-solar-led-exterior-con-sensor": {
+   "t": "Foco Solar Led Exterior Con Sensor",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "camara-digital-webcam-giratoria-vlog-usb-1": {
+   "t": "Camara Digital Webcam Giratoria Vlog USB",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "jabonera-con-tapa-sin-perforar": {
+   "t": "Jabonera con tapa sin perforar",
+   "creado": "2026-11-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "guirnalda-solar-10m-10ampolletas-navidad": {
+   "t": "Guirnalda Solar 10m 10Ampolletas NAVIDAD",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "carro-organizador-con-ruedas": {
+   "t": "RodaOrden - Todo a Mano, Sobre Ruedas",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 57990.0
+  },
+  "faja-moldeadora": {
+   "t": "ShapeLift - Cintura Definida, Glúteos Realzados",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "lima-electrica-de-unas-recargable": {
+   "t": "PuliPen - Uñas Listas en Casa",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "afeitadora-dorada": {
+   "t": "DoradoCut - Perfila Tu Look en Casa",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "b-espuma-anti-grasa-naranja": {
+   "t": "B Espuma Anti Grasa Naranja",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "spinmount-soporte-celular-360-para-aut": {
+   "t": "SpinMount - Celular Firme, Manos Libres",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "escarchador-de-vasos-y-micheladas": {
+   "t": "Escarchador de Vasos y Micheladas",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "faja-sauna-reductora-para-mujeres": {
+   "t": "Faja Sauna Reductora para Mujeres",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "mini-linterna-led-de-mano-recargable-usb": {
+   "t": "Mini Linterna LED de Mano Recargable USB",
+   "creado": "2026-11-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "compresor-de-pintura-amarillo-pistola": {
+   "t": "PintaJet Pro - Pinta Más Rápido y Parejo",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 48990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 69990.0
+  },
+  "selladora-al-vacio-para-alimentos": {
+   "t": "Selladora al vacío para alimentos",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "pack-2-esponjas-magicas-borra-todo": {
+   "t": "PACK 2 ESPONJAS MÁGICAS BORRA TODO",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "luz-solar-esferica-de-3-metros": {
+   "t": "LumiPerla Solar - Tu Jardín Brilla sin Enchufes",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "irrigador-bucal-anti-mal-olor": {
+   "t": "IRRIGADOR BUCAL ANTI MAL OLOR",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "sellador-de-puerta-aislanante-90-cm": {
+   "t": "ThermoSello 90 cm - Adiós al Frío Bajo la Puerta",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cera-restaurador-y-pulidor-de-autos": {
+   "t": "GlossCar - Tu Auto con Brillo de Nuevo",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "jabon-de-carbon-para-hombre": {
+   "t": "JABON DE CARBON PARA HOMBRE",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "chaleco-reductor-zipper-vest": {
+   "t": "ThermoZip - Compresión Doble, Más Sudor",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "mini-afeitadora-electrica-recargable": {
+   "t": "MiniShave - Afeitado Rápido, Donde Estés",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 9
+   },
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "pastillas-de-limpieza-para-lavadora": {
+   "t": "Pastillas de limpieza para lavadora",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "60-parches-de-ojera": {
+   "t": "LumiOjos - Mirada Más Descansada",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "set-5-estacas-arbol-navidad-carga-solar": {
+   "t": "Set 5 Estacas Árbol Navidad Carga Solar",
+   "creado": "2026-11-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "silla-ergonomica-salud-postural": {
+   "t": "PosturaSoft - Siéntate Más Derecho",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 57990.0
+  },
+  "cojin-lumbar-ergonomico": {
+   "t": "LumbarFlex - Apoyo Lumbar Donde lo Necesitas",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 36990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "maquina-de-coser-505-con-mesa-de-extension": {
+   "t": "CosturaPro 505 - Arreglos Listos en Casa",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 54990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 76990.0
+  },
+  "maquina-de-coser-portatil-de-mano": {
+   "t": "Máquina de Coser Portátil de Mano",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "luz-hada-de-20-metros-calida": {
+   "t": "luz hada de 20 metros cálida",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cepillo-deslanador-para-mascotas": {
+   "t": "CEPILLO DESLANADOR PARA MASCOTAS",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pesa-digital-bluetooth-con-app": {
+   "t": "FitScale Smart - Mira Tu Progreso en la App",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "crema-dolor-muscular": {
+   "t": "Crema Dolor Muscular",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "mascara-facial-led-de-7-colores": {
+   "t": "LumiGlow - Cuidado Facial en Casa",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "masajeador-facial-con-microcorriente-1": {
+   "t": "Masajeador Facial Con Microcorriente",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "lumbaflex-estira-tu-espalda-en-casa": {
+   "t": "LumbaFlex - Estira tu Espalda en Casa",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "sombrilla-base-central-exteriores-2-7-m": {
+   "t": "SombraCentral - Sombra Firme para tu Patio",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "limpiador-de-vidrios-de-auto": {
+   "t": "Limpiador de vidrios de auto",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "guante-quita-pelos-viral-tiktok-ng": {
+   "t": "GUANTE QUITA PELOS VIRAL TIKTOK - NG",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cepillo-removedor-pelo-de-mascotas": {
+   "t": "Cepillo Removedor Pelo de Mascotas",
+   "creado": "2026-11-18",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cepillo-masajeador-con-vapor-para-el-pelo": {
+   "t": "Cepillo masajeador con vapor para el pelo",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "hidrolavadora-electrica-inalambrica": {
+   "t": "LavaGo - Lava Sin Cables Ni Baldes",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "glucometro-digital-medidor-de-glucosa": {
+   "t": "GlucoSimple - Control Fácil y Rápido",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "pistola-de-riego-de-alta-presion": {
+   "t": "Pistola de riego de alta presión",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "fuente-para-gato-bebedero-para-mascotas": {
+   "t": "PetFlow - Agua Fresca en Movimiento",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "camara-digital-webcam-giratoria-vlog-usb": {
+   "t": "PocketVlog 4K - Graba en 4K, Tú Solo",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 71990.0
+  },
+  "cuaderno-montessori-interactivo-de-leon": {
+   "t": "CUADERNO MONTESSORI INTERACTIVO DE LEON",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "q-pastillas-para-el-inodoro-mata-olor": {
+   "t": "FreshCubos - Baño Fresco en Cada Descarga",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cable-carga-rapida-2-en-1-premium-x2": {
+   "t": "Cable Carga Rapida 2 En 1 Premium X2",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "sn-sosten-premium-sin-aros-que-moldea": {
+   "t": "SoftCurve - Sin Aros, Copas en su Lugar",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "cortador-de-pina": {
+   "t": "cortador de piña",
+   "creado": "2026-11-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "parasol-para-parabrisas-140-x-70-cm": {
+   "t": "Parasol para parabrisas 140 x 70 cm",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "empapadores-de-entrenamiento": {
+   "t": "PipiPad - Entrenamiento Fácil, Piso Limpio",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "mini-masajeador-ems-mariposa": {
+   "t": "Mini masajeador EMS mariposa",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "ventilador-de-techo-con-luz-led-control": {
+   "t": "AireLuz - Aire y Luz en Uno",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "depiladora-facial-tipo-labial": {
+   "t": "Depiladora facial tipo labial",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "u-tren-navidad-con-efecto-humo-real": {
+   "t": "NavidadExpress - Navidad en Movimiento",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "j-tren-navideno-decorativo-con-30-pcs": {
+   "t": "Tren Navideño Decorativo con 30 PCS",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "faja-termica-de-sauna-femenina": {
+   "t": "ThermoShape - Suda Más, Silueta Más Definida",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "pack-x4-renovamuebles-premium": {
+   "t": "RenovaMuebles - Bisagras Firmes Sin Cambiar el Mueble",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "flawless-depilador-facial-portatil": {
+   "t": "Flawless Depilador Facial Portatil",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "parche-anti-arrugas-100-un": {
+   "t": "PARCHE ANTI ARRUGAS 100 UN",
+   "creado": "2026-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "asiento-lumbar-cojin-gel": {
+   "t": "Asiento Lumbar Cojín Gel",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "plantilla-gel-planta-pie-cojin-ortesis": {
+   "t": "Plantilla Gel Planta Pie Cojin ortesis",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "m-gel-sellador-gris-impermeab-origin": {
+   "t": "GEL SELLADOR GRIS IMPERMEAB - ORIGIN",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "tensiometro-digital": {
+   "t": "TENSIOMETRO DIGITAL",
+   "creado": "2026-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "linterna-led-frontal-cintillo-con-sensor": {
+   "t": "LumiBand - Ilumina Todo, Manos Libres",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "helicoptero-flotante-recargable": {
+   "t": "AeroMano - Vuela Con Solo Acercar la Mano",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cepillo-a-vapor-para-perros-y-gatos-2en1": {
+   "t": "Cepillo a Vapor Para Perros y Gatos 2en1",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "pack-3-canastas-cajas-organizadoras-pleg": {
+   "t": "PlegaOrden - Cada Cosa en su Lugar",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "mini-linterna-llavero-potente-recargle": {
+   "t": "Mini Linterna Llavero Potente Recargle",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "cepillo-alisador-cabello-inalambrico": {
+   "t": "LisoGo - Alisa Sin Cables, Donde Estés",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "caja-organizadora-plegable": {
+   "t": "Caja Organizadora Plegable",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "q-pastillas-anti-olor-para-bano": {
+   "t": "Q - PASTILLAS ANTI OLOR PARA BAÑO",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "parches-magico-skin-care-rostro": {
+   "t": "Parches Magico Skin Care ROSTRO",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "astronebula-tu-cuarto-un-cielo-estrellado": {
+   "t": "AstroNebula - Tu Cuarto, Un Cielo Estrellado",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "cepillo-quita-pelos-para-perros-y-gatos": {
+   "t": "Cepillo Quita Pelos Para Perros Y Gatos",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "renovador-magico-de-ollas-y-metales-400g": {
+   "t": "Renovador Mágico de Ollas y Metales 400g",
+   "creado": "2026-11-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "termoshape-hombre-cintura-mas-plana-mas-sudor": {
+   "t": "TermoShape Hombre - Cintura Más Plana, Más Sudor",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "glutepush-mas-carga-cero-molestia-en-la-cadera": {
+   "t": "GlutePush - Más Carga, Cero Molestia en la Cadera",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "l-foco-solar-mandala-de-pared-solar": {
+   "t": "L - FOCO SOLAR MANDALA DE PARED SOLAR",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "v-line-lift-menton-firme-contorno-definido": {
+   "t": "V-Line Lift - Mentón Firme, Contorno Definido",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "correa-de-estiramiento-tobillo-pie": {
+   "t": "Correa de Estiramiento Tobillo/Pie",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "cinturon-de-apoyo-lumbar-y-postura": {
+   "t": "Cinturon de Apoyo Lumbar y Postura",
+   "creado": "2026-11-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "baulpuff-xl-asiento-y-orden-en-uno": {
+   "t": "BaulPuff XL - Asiento y Orden en Uno",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 46990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 67990.0
+  },
+  "carillas-postiza-dentadura-snapon-smile": {
+   "t": "SmileFit - Sonrisa Lista al Instante",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "ampolleta-fan-blade-3-aspas-45w": {
+   "t": "Ampolleta Fan Blade 3 Aspas 45w",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "organizador-de-cables-pack-3-unidad": {
+   "t": "ORGANIZADOR DE CABLES PACK 3 UNIDAD",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "peelmatic-pelar-facil-sin-usar-cuchillo": {
+   "t": "PeelMatic - Pelar Fácil, Sin Usar Cuchillo",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "curvafit-body-silueta-definida-sin-marcar-la-ropa": {
+   "t": "CurvaFit Body - Silueta Definida, Sin Marcar la Ropa",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "pistola-lanza-aviones": {
+   "t": "PISTOLA LANZA AVIONES",
+   "creado": "2026-11-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "rodillo-masajeador-facial-piedra-jade-1": {
+   "t": "Rodillo Masajeador Facial Piedra Jade 1",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "sedanoche-suaves-y-frescas-cada-noche": {
+   "t": "SedaNoche - Suaves y Frescas Cada Noche",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "hidrojet-pro-chorro-potente-menos-esfuerzo": {
+   "t": "HidroJet Pro - Chorro Potente, Menos Esfuerzo",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "vacuspace-mas-espacio-en-tu-closet": {
+   "t": "VacuSpace - Más Espacio en tu Closet",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "cinta-levantamiento-de-pechos": {
+   "t": "CINTA LEVANTAMIENTO DE PECHOS",
+   "creado": "2026-11-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "mini-camara-hd-1080p-vision-nocturna": {
+   "t": "VigiMini - Mira tu Casa desde el Celular",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "retrobrass-musica-y-luz-sin-enchufe": {
+   "t": "RadioLuz Solar - Música y Luz Sin Enchufe",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "oromesa-mesa-elegante-listo-para-regalar": {
+   "t": "OroMesa - Mesa Elegante, Listo para Regalar",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "mini-camara-espia-de-seguridad": {
+   "t": "Mini Camara Espia De Seguridad",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "corcholuz-luz-calida-en-tus-botellas": {
+   "t": "CorchoLuz - Luz Cálida en Tus Botellas",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29984.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "j-mini-linterna-de-estuche-verde-x2": {
+   "t": "J - MINI LINTERNA DE ESTUCHE VERDE X2",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "exprimidor-manual-acero-inoxidable": {
+   "t": "Exprimidor Manual Acero Inoxidable",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "molde-para-cocinar-en-microondas": {
+   "t": "Molde para cocinar en microondas.",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "juego-de-mesa-futbol-hockey-sling-puck": {
+   "t": "Juego De Mesa Futbol Hockey Sling Puck",
+   "creado": "2026-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "mini-camara-go-pro™-1": {
+   "t": "Mini Camara Go PRO™",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "m-mini-masajeador-mariposa": {
+   "t": "M - Mini masajeador mariposa",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "guante-quitapelos-para-perros-y-gatos": {
+   "t": "PeloFuera - Menos Pelo, Más Hogar Limpio",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "combo-guante-quita-pelos-negro-x3": {
+   "t": "Combo Guante Quita Pelos Negro X3",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "sedafit-sin-costuras-sin-marcas": {
+   "t": "SedaFit - Sin Costuras, Sin Marcas",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "set-pulcera-proyector-te-amo-parejas": {
+   "t": "Set Pulcera Proyector \"Te Amo\" Parejas",
+   "creado": "2026-11-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "abrazoflex-tu-bebe-cerca-manos-libres": {
+   "t": "AbrazoFlex - Tu Bebé Cerca, Manos Libres",
+   "creado": "2026-11-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "sneakspa-lava-tus-zapatillas-sin-golpes": {
+   "t": "SneakSpa - Lava tus Zapatillas sin Golpes",
+   "creado": "2026-11-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "mascarilla-capilar-nutritiva-palta-500-g": {
+   "t": "Mascarilla Capilar Nutritiva Palta 500 g",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "conector-de-grifo-de-720": {
+   "t": "Conector de grifo De 720°",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "selladora-de-bolsas-recargable-portatil": {
+   "t": "Selladora De Bolsas Recargable Portatil",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "m-serum-facial-antiarrugas-centella": {
+   "t": "M - Serum Facial Antiarrugas - Centella",
+   "creado": "2026-11-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "🔴cojin-almohada-reposa-cabeza-bebe-nino": {
+   "t": "🔴Cojin Almohada Reposa Cabeza Bebe Niño",
+   "creado": "2026-11-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "cepillo-para-kit-de-limpieza-de-zapatosc": {
+   "t": "Cepillo para kit de limpieza de zapatosc",
+   "creado": "2026-11-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "lumibrisa-ilumina-y-refresca-tu-pieza": {
+   "t": "LumiBrisa - Ilumina y Refresca tu Pieza",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "lumiforce-duo-luz-potente-en-tu-bolsillo": {
+   "t": "LumiForce Duo - Luz Potente en tu Bolsillo",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "lavamini-turbo-ropa-limpia-sin-fregar": {
+   "t": "LavaMini Turbo - Ropa Limpia Sin Fregar",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "linterna-cintillo-recargable": {
+   "t": "linterna cintillo recargable",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "soquete-para-ampolletas-con-interruptor": {
+   "t": "Soquete Para Ampolletas Con Interruptor",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 35990.0
+  },
+  "20-capsulas-de-gel-lavado-fragancia-dete": {
+   "t": "20 Cápsulas De Gel Lavado Fragancia Dete",
+   "creado": "2026-11-06",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "faja-reductora-doble-broche": {
+   "t": "Faja Reductora Doble Broche",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "lumikey-pro-luz-potente-en-tu-llavero": {
+   "t": "LumiKey Pro - Luz Potente en tu Llavero",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "crema-base-magica-hidratante": {
+   "t": "VelvaCushion - Cobertura Ligera, Cero Brillo",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 30990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "mascara-pestanas-flamenco-pack-de-2": {
+   "t": "MÁSCARA PESTAÑAS FLAMENCO ( pack de 2 )",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "serum-anti-caida-max-belleza": {
+   "t": "SERUM ANTI CAIDA MAX BELLEZA",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "mandolina-cortadora-de-verduras-9-en1": {
+   "t": "🥗 Mandolina Cortadora de Verduras 9 en1",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 41990.0
+  },
+  "vasos-plasticos-50-unidades-500-cc": {
+   "t": "Vasos Plásticos 50 Unidades 500 CC",
+   "creado": "2026-11-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "crema-reparadora-de-rayones-autos": {
+   "t": "Crema Reparadora De Rayones Autos",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "lapiz-blanqueador-dientes-instantaneo-1": {
+   "t": "Lápiz Blanqueador Dientes Instantáneo",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "dentiflow-go-limpia-donde-el-cepillo-no-llega": {
+   "t": "DentiFlow Go - Limpia Donde el Cepillo No Llega",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "rasuradora-depiladora-femenina-2-en-1": {
+   "t": "SilkDuo - Dos Cabezales, Piel Suave",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 45990.0
+  },
+  "crema-depilatoria-sadoer-collagen-sakura": {
+   "t": "Crema Depilatoria Sadoer Collagen Sakura",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "frasco-portatil-hermetico-ensaladas-1l": {
+   "t": "Frasco Portátil Hermético Ensaladas 1L",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "luces-navidad-solar-17m-170led-amarillo": {
+   "t": "Luces Navidad Solar 17m 170led amarillo",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "nievelux-decora-sin-escaleras-ni-enredos": {
+   "t": "NieveLux - Decora sin Escaleras ni Enredos",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cubre-sofa-de-microfibra-acolchada": {
+   "t": "Cubre Sofá de Microfibra Acolchada",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "colgante-mata-mosquitos-recargable": {
+   "t": "Colgante Mata Mosquitos Recargable",
+   "creado": "2026-11-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "sofaguard-3-plazas-tu-sofa-protegido-como-nuevo": {
+   "t": "SofáGuard 3 Plazas - Tu Sofá Protegido Como Nuevo",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "crema-contorno-ojos-caviar-sadoer": {
+   "t": "Crema Contorno Ojos Caviar SADOER",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "lapiz-dermapoint-piel-lisa-desde-tu-casa": {
+   "t": "Lápiz DermaPoint - Piel Lisa Desde tu Casa",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "trazomagico-kids-practica-mil-veces-con-el-mismo-cuaderno": {
+   "t": "TrazoMágico Kids - Practica Mil Veces con el Mismo Cuaderno",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pizarra-tablet-magica-lcd-10-pulgadas": {
+   "t": "Pizarra Tablet Magica LCD 10 Pulgadas",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "corrector-de-postura-para-espalda-y-homb": {
+   "t": "Corrector De Postura Para Espalda Y Homb",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "patitapaseo-su-primer-perrito-su-gran-aventura": {
+   "t": "PatitaPaseo - Su Primer Perrito, Su Gran Aventura",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 37990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "7-ampollas-acido-hialuronico": {
+   "t": "7 AMPOLLAS ÁCIDO HIALURÓNICO",
+   "creado": "2026-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "sculptflow-tu-masaje-facial-en-5-minutos": {
+   "t": "SculptFlow - Tu Masaje Facial en 5 Minutos",
+   "creado": "2026-11-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "faja-curvafit-cintura-marcada-bajo-tu-ropa": {
+   "t": "Faja CurvaFit - Cintura Marcada Bajo Tu Ropa",
+   "creado": "2026-11-02",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "corrector-de-postura-espalda": {
+   "t": "Corrector De Postura Espalda",
+   "creado": "2026-11-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "batidora-portatil-juice-🍉🍇": {
+   "t": "BATIDORA PORTÁTIL JUICE 🍉🍇",
+   "creado": "2026-11-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "slicemaster-menos-tabla-mas-tiempo-libre": {
+   "t": "SliceMaster - Menos Tabla, Más Tiempo Libre",
+   "creado": "2026-11-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "botella-molde-para-hacer-bolas-hielo-1": {
+   "t": "Botella Molde Para Hacer Bolas Hielo",
+   "creado": "2026-10-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "minilicua-duo-preparalo-aqui-tomalo-alla": {
+   "t": "MiniLicua Duo - Prepáralo Aquí, Tómalo Allá",
+   "creado": "2026-10-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "cargador-solar-power-bank-2": {
+   "t": "CARGADOR SOLAR POWER BANK",
+   "creado": "2026-10-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "jetwater-cannon-8-chorros-en-una-sola-pistola": {
+   "t": "JetWater Cannon - 8 Chorros en una Sola Pistola",
+   "creado": "2026-10-30",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "trituradora-9-en-1-con-escurridor": {
+   "t": "Trituradora 9 en 1 con escurridor",
+   "creado": "2026-10-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "vaporizador-electrico-multifuncional": {
+   "t": "VaporLux Home - Todo tu Almuerzo en una Sola Olla",
+   "creado": "2026-10-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 69990.0
+  },
+  "lampara-led-atrapa-mosquitos-usb": {
+   "t": "Lampara LED Atrapa Mosquitos USB",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "espantamoscas-max-tu-mesa-libre-de-moscas": {
+   "t": "EspantaMoscas Max - Tu Mesa Libre de Moscas",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "x-mini-sellador-portatil-x3": {
+   "t": "X - MINI SELLADOR PORTATIL X3",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "flexibasurero-se-pliega-se-cuelga-no-estorba": {
+   "t": "FlexiBasurero - Se Pliega, Se Cuelga, No Estorba",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "dispensador-pasta-diente-dental-organiz": {
+   "t": "Dispensador Pasta Diente Dental Organiz",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "aquaflow-bidet-limpieza-con-agua-al-instante": {
+   "t": "AquaFlow Bidet - Limpieza con Agua al Instante",
+   "creado": "2026-10-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 46990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "humidificador-de-aire": {
+   "t": "HUMIDIFICADOR DE AIRE",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "lumisound-pro-tu-parlante-lampara-y-cargador": {
+   "t": "LumiSound Pro - Tu Parlante, Lámpara y Cargador",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 47990.0
+  },
+  "spray-para-dolores": {
+   "t": "Spray Para Dolores",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "cervicalcare-parche-pega-relaja-y-sigue-tu-dia": {
+   "t": "CervicalCare Parche - Pega, Relaja y Sigue tu Día",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "parche-desintoxicante-pack3-30un-kinoki": {
+   "t": "Parche Desintoxicante Pack3 30un kinoki",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "zeropress-calcetas-cero-marcas-al-final-del-dia": {
+   "t": "ZeroPress Calcetas - Cero Marcas al Final del Día",
+   "creado": "2026-10-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "afilador-de-cuchillos-manual-3-etapas": {
+   "t": "Afilador De Cuchillos Manual 3 Etapas",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "serum-facial-nutritivo-vit-c-sadoer": {
+   "t": "Serum Facial Nutritivo Vit C Sadoer",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "relaxeyes-plus-termina-el-dia-sin-vista-pesada": {
+   "t": "RelaxEyes Plus - Termina el Día Sin Vista Pesada",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "parches-dolor-muscular-pack-8-unidades": {
+   "t": "Parches Dolor Muscular (Pack 8 unidades)",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 19990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "rodillera-magnocalor-calor-que-te-acompana": {
+   "t": "Rodillera MagnoCalor - Calor que Te Acompaña",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 36990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "mini-humidificador-usb-inalambrico-200ml": {
+   "t": "Mini humidificador USB Inalámbrico 200ml",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 38990.0
+  },
+  "calma-pulse-microcorrientes-suaves-para-relajarte": {
+   "t": "Calma Pulse - Microcorrientes suaves para relajarte",
+   "creado": "2026-10-26",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "saunafit-pro-reduce-volumen-mientras-entrenas": {
+   "t": "SaunaFit Pro 2x1 - Reduce Volumen Mientras Entrenas",
+   "creado": "2026-09-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 4
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "fuerzamax-2-en-1-tonifica-todo-tu-cuerpo": {
+   "t": "FuerzaMax 2en1  - Tonifica Todo tu Cuerpo",
+   "creado": "2026-09-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {
+    "2026-12-22": 29
+   },
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "corrector-de-postura-inteligente-gris-1": {
+   "t": "Corrector De Postura Inteligente Gris",
+   "creado": "2026-09-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 22
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "espalda-relief-max-menos-dolor-mas-vida": {
+   "t": "Espalda Relief Max - Menos Dolor, Más Vida",
+   "creado": "2026-09-07",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 2
+   },
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "sartenflip-pro-dos-lados-un-solo-movimiento": {
+   "t": "SarténFlip Pro - Dos Lados, Un Solo Movimiento",
+   "creado": "2026-08-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {
+    "2026-12-22": 14
+   },
+   "estado": "activo",
+   "tachado": 37990.0
+  },
+  "clean-facil-pro-aspira-y-sopla-en-un-solo-paso": {
+   "t": "Clean Fácil Pro - Aspira y sopla en un solo paso",
+   "creado": "2026-08-19",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 23
+   },
+   "estado": "activo",
+   "tachado": 36990.0
+  },
+  "limpia-olla-multiuso-pasta-crema": {
+   "t": "Limpia Olla Multiuso Pasta Crema",
+   "creado": "2026-08-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 21990.0
+   },
+   "puestos": {
+    "2026-12-22": 18
+   },
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "limpiadora-a-vapor-multiuso-elimina-gra": {
+   "t": "VaporClean - Limpieza Profunda sin Esfuerzo",
+   "creado": "2026-08-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 39990.0
+   },
+   "puestos": {
+    "2026-12-22": 1
+   },
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "pack-2moledor-de-cafe-y-granos-molinillo": {
+   "t": "Pack MoliMax - Muele De Todo Sin Esfuerzo",
+   "creado": "2026-08-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 20
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "pelota-inteligente-mascota-con-cuerda": {
+   "t": "PawSpin 360 - Estimula el instinto de juego en segundos",
+   "creado": "2026-08-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 21990.0
+   },
+   "puestos": {
+    "2026-12-22": 13
+   },
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "bolso-mochila-antirobo": {
+   "t": "SafeBag - Lo tuyo, siempre bajo control",
+   "creado": "2026-07-29",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {
+    "2026-12-22": 25
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "chessmag-pro-ajedrez-magnetico-para-toda-la-familia": {
+   "t": "ChessMag Pro - Ajedrez magnético para toda la familia",
+   "creado": "2026-07-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {
+    "2026-12-22": 27
+   },
+   "estado": "activo",
+   "tachado": 36990.0
+  },
+  "thunder-falcon-controla-el-cielo-desde-su-primer-intento": {
+   "t": "Thunder Falcon  - Controla el cielo desde su primer intento",
+   "creado": "2026-07-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 32990.0
+   },
+   "puestos": {
+    "2026-12-22": 24
+   },
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "cabezal-de-ducha-alta-presion-redonda": {
+   "t": "HydroPress Pro (2x1) - Cabezal De Ducha, Más Presión, Menos Agua.",
+   "creado": "2026-07-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 15
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "mini-afeitadora-portatil-recargable": {
+   "t": "ShaveMax Pro - Afeitado Preciso Sin Irritación",
+   "creado": "2026-07-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 16
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "ordenamax-ordena-21-pares-en-un-solo-mueble": {
+   "t": "OrdenaMax - Ordena 18 pares en un solo mueble",
+   "creado": "2026-07-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 11
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "extractor-exprimidor-saca-jugo-electrico": {
+   "t": "NutriFlow Pro - Jugo Natural Sin Esfuerzo",
+   "creado": "2026-07-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 49990.0
+   },
+   "puestos": {
+    "2026-12-22": 19
+   },
+   "estado": "activo",
+   "tachado": 79990.0
+  },
+  "mopa-limpiador-rociador-trapeador": {
+   "t": "HydroSpin Pro - Trapea y rocía en un solo paso",
+   "creado": "2026-07-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 26
+   },
+   "estado": "activo",
+   "tachado": 36990.0
+  },
+  "orderbox-vision-x3-ve-tu-ropa-sin-abrir-la-caja": {
+   "t": "OrderBox Vision X3 – Ve tu ropa sin abrir la caja",
+   "creado": "2026-06-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 10
+   },
+   "estado": "activo",
+   "tachado": 36990.0
+  },
+  "fascitis-plant-amortiguacion-en-cada-pisada": {
+   "t": "Fascitis Plant - Amortiguacion en Cada Pisada",
+   "creado": "2026-06-24",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 21990.0
+   },
+   "puestos": {
+    "2026-12-22": 12
+   },
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "poleron-sherpa-gorro-y-chiporro": {
+   "t": "SherpaMax - Polerón con Capucha y Chiporro Oversize",
+   "creado": "2026-06-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 28
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "petclean-pro-retira-pelo-suelto-una-sola-pasada": {
+   "t": "PetClean Pro - Retira el pelo suelto con una sola pasada.",
+   "creado": "2026-06-04",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 17
+   },
+   "estado": "activo",
+   "tachado": 36990.0
+  },
+  "frazada-con-chiporro-2plzas": {
+   "t": "ChiporroSoft 2P - Tápate y olvídate del frío... para siempre.",
+   "creado": "2026-06-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 31990.0
+   },
+   "puestos": {
+    "2026-12-22": 30
+   },
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "manta-termica-electrica-usb-tipo-poncho": {
+   "t": "ThermaHug™ - Manta Térmica Eléctrica USB Tipo Poncho",
+   "creado": "2026-05-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 32
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "gafas-de-conducion-2x1-dia-y-noche": {
+   "t": "HD VISION - Gafas De Conducción 2x1 Dia Y Noche",
+   "creado": "2026-05-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 21990.0
+   },
+   "puestos": {
+    "2026-12-22": 3
+   },
+   "estado": "activo",
+   "tachado": 31990.0
+  },
+  "tobillera-ortopedica-soporte-y-alivio-inmediato-para-tu-tobillo": {
+   "t": "Tobillera Ortopédica - Soporte y alivio inmediato para tu tobillo",
+   "creado": "2026-05-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 21
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "pack-rodillerasflex-duo-coderas-de-regalo-soporte-360-para-tus-dos-rodillas": {
+   "t": "Pack RodillerasFlex Duo + Coderas de Regalo - Soporte 360° Para Tus Do",
+   "creado": "2026-05-20",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 5
+   },
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "masajeador-cuello-y-espalda": {
+   "t": "NeckRelax Pro - Libera la Tensión de tu Cuello en Minutos",
+   "creado": "2026-04-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {
+    "2026-12-22": 31
+   },
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "masajeador-facial-3-en-1": {
+   "t": "Aura Skin - Siente la diferencia desde el primer uso.",
+   "creado": "2026-04-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 23990.0
+   },
+   "puestos": {
+    "2026-12-22": 7
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "gygcostore.com",
+   "producto": "PostuFit - Soporte Cómodo, Espalda Más Recta",
+   "url": "https://gygcostore.com/products/sujetador-deportivo-corrector-lumbar",
+   "precio": 34990.0,
+   "creado": "2026-11-18",
+   "dias": 34,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "FrescAir - Frescura Sin Usar las Manos",
+   "url": "https://gygcostore.com/products/j-ventilador-de-cuello-recargable-cu",
+   "precio": 31990.0,
+   "creado": "2026-11-21",
+   "dias": 31,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "MiniShave - Afeitado Rápido, Donde Estés",
+   "url": "https://gygcostore.com/products/mini-afeitadora-electrica-recargable",
+   "precio": 29990.0,
+   "creado": "2026-11-17",
+   "dias": 35,
+   "puesto": 9,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "Espalda Relief Max - Menos Dolor, Más Vida",
+   "url": "https://gygcostore.com/products/espalda-relief-max-menos-dolor-mas-vida",
+   "precio": 29990.0,
+   "creado": "2026-09-07",
+   "dias": 106,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "OrderBox Vision X3 – Ve tu ropa sin abrir la caja",
+   "url": "https://gygcostore.com/products/orderbox-vision-x3-ve-tu-ropa-sin-abrir-la-caja",
+   "precio": 26990.0,
+   "creado": "2026-06-24",
+   "dias": 181,
+   "puesto": 10,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "HD VISION - Gafas De Conducción 2x1 Dia Y Noche",
+   "url": "https://gygcostore.com/products/gafas-de-conducion-2x1-dia-y-noche",
+   "precio": 21990.0,
+   "creado": "2026-05-22",
+   "dias": 214,
+   "puesto": 3,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "gygcostore.com",
+   "producto": "Pack RodillerasFlex Duo + Coderas de Regalo - Soporte 360° Para Tus Do",
+   "url": "https://gygcostore.com/products/pack-rodillerasflex-duo-coderas-de-regalo-soporte-360-para-tus-dos-rodillas",
+   "precio": 29990.0,
+   "creado": "2026-05-20",
+   "dias": 216,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  }
+ ]
+}
