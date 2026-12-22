@@ -66,7 +66,31 @@ Listado: https://listado.mercadolibre.cl/mochila-maleta-impermeable-antirrobo-ex
 - Proveedores en Made-in-China de mochilas de viaje **parecidas** de 40 L (no confirmado que sean ese modelo): Guangzhou Qingqing US$17,5 desde 3 unidades; Xiamen Ederbou US$9,99 desde 300; Benshine US$8,99 desde 500. https://www.made-in-china.com/products-search/hot-china-products/Expandable_Travel_Backpack_40l.html
 - Cuenta a $59.990: puede costar hasta **$16.700** puesta en Chile. A US$17,5 con flete **supuesto** de US$10 por unidad queda en $31.089: **no pasa** (pesimista −$17.348). A US$10 + US$4 de flete quedaría en $15.827 y pasaría, pero ese precio hoy pide 300 unidades.
 - El filtro de MercadoLibre da **NO** (mismo modelo más barato). No es candidato.
-- **Falta:** un proveedor de ese modelo a US$10 o menos con pocas unidades, o un mayorista en Chile a $16.700 o menos.
+
+**Calidad (leído en las fichas y opiniones, 2026-12-22):**
+| | MENNT $59.990 | Ipola $27.599 | Colorina (mayorista) |
+|---|---|---|---|
+| Material | nylon y poliéster / Oxford impermeable, forro poliéster | poliéster | no lo dice |
+| Peso | 1,5 kg | la ficha dice 400 g (parece error) | no lo dice |
+| Cierres | la ficha dice YKK y la descripción SBS (se contradice) | "cierre" | no lo dice |
+| Notebook | 17,3" | 15,6" | no lo dice |
+| Opiniones | 4,9 con 294 | 4,9 con 842 | no tiene |
+
+- Varios clientes de la barata dicen que es igual a la MENNT; uno las comparó lado a lado (mismo material, buenos cierres). **O sea: la diferencia de precio es sobre todo la marca.** Fichas: https://www.mercadolibre.cl/p/MLC45104888 y https://www.mercadolibre.cl/p/MLC67998378
+- Queja en MENNT: anuncia un silbato que no venía. En la barata: falta bolsillo lateral para botella.
+
+**Proveedores en Chile (precio por unidad, packs de 6):**
+| Proveedor | Modelo | Precio + IVA | Con IVA | Cuenta a $59.990 |
+|---|---|---|---|---|
+| Colorina, "Mochilas viaje expantible" | gris, **muy parecida** a la MENNT por foto | $13.900 | $16.541 | **pasa**: medio +$15.562, pesimista −$2.800 |
+| Colorina DND260699031 | otro diseño | $11.900 | $14.161 | pasa: medio +$17.562, pesimista −$420 |
+| Colorina DND260699032 | otro diseño, brillante | $16.900 | $20.111 | no pasa |
+| Patronato por Mayor (mismo diseño que la 032) | impermeable | $22.040 | $26.228 | no pasa |
+
+- Link del más parecido: https://www.colorina.cl/product-page/mochilas-viaje-expantible-2 · Colorina: San Alfonso 299, locales 35 y 36, Estación Central; WhatsApp +56 9 7274 6401.
+- Un pack de 6 costaría $99.246 con IVA. No es dropshipping: habría que guardarlas y despacharlas.
+- AliExpress 1005009418771853: $14.400 con envío gratis (IVA aparte), otro diseño; 16 de sus 231 valoraciones llevan la etiqueta "baja calidad". Dropi 46019: $9.990, stock 326, del tipo sencillo que en MercadoLibre está a $16.566.
+- **Decisión:** guardada, no es candidata. El costo ya se resolvió, pero el mismo modelo está a $26.880 en Chile (filtro NO) y la calidad de Colorina está sin confirmar.
 
 **Pistola de masaje.** Howell Pro 8 $49.990, +5.000 vendidos, nota 4,8 con 1.019 opiniones; otra sin marca a $8.530, también +5.000. Howell trae 8 cabezales, 30 niveles, estuche, tienda oficial y +100 mil ventas.
 - Dropi: $8.880–9.990 con stock (107926, 40141, 37517), con 4 cabezales y sin estuche a la vista: son del tipo barato. La cuenta pasa a $52.990 (medio +$15.184, pesimista −$1.782), más caro que Howell.
