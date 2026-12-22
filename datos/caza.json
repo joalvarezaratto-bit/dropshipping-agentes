@@ -3401,6 +3401,73 @@
      }
     ]
    }
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "00:32",
+   "fuentes": [
+    "meta CL precio ('\"54.990\"', '\"59.990\"', '\"49.990\"', '\"44.990\"' con pagas/paga al recibir, contra entrega, envío gratis, 'lleva 2'; 9 búsquedas): suplementos, marcas, réplicas, bisutería: nada",
+    "meta CL banco y producto (selladora de bolsas / al vacío, cama para perro, secador de pelo, reloj táctico, cinta selladora autos, escáner OBD2, plancha coreana, bloques magnéticos)",
+    "meta MX (chupón abolladuras, pistola de silicona, sartén antiadherente, tabla push up, 'pago contra entrega auto' ~1.300, 86 leídos) y CO (soldadora inverter, cortina antimosquitos, cortapelo mascotas, molinillo eléctrico)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): tiendafaroexpress.com, buenacompraonline.com, eldecoro.com y la nueva homeready.cl",
+    "aliexpress más vendidos (burlete puerta de auto, cubrezapatos, extensor de grifo, plancha coreana, bloques magnéticos)",
+    "mercadolibre CL (goma puerta de auto, plancha coreana 34 cm, cubre zapatos, bloques magnéticos)"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO"
+   ],
+   "leidos": 700,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "tiendafaroexpress.com",
+    "buenacompraonline.com",
+    "eldecoro.com",
+    "homeready.cl"
+   ],
+   "senales": {
+    "ESTABLE": 25,
+    "SUBE": 0,
+    "NUEVO": 16,
+    "SACADO": 0
+   },
+   "senales_nota": "SUBE de Faro Express y Compra Ideal no se cuentan: son falsas (puestos anteriores corridos por nombres de imágenes)",
+   "aviso_herramienta": "espia_tienda.js toma como productos los nombres de imágenes con ruta /products/ (ej. 78549/foto.png) y corre los puestos de más vendidos en tiendas como Faro Express y Compra Ideal; hoy se leyó con ese filtro corregido fuera del archivo. Falta corregir el archivo.",
+   "banco": [
+    "selladora de bolsas CL",
+    "cama para perro CL",
+    "secador de pelo CL",
+    "reloj táctico CL",
+    "cinta selladora puertas auto CL/CO/MX",
+    "plancha coreana CL",
+    "bloques magnéticos CL",
+    "soldadora inverter CO",
+    "cortina antimosquitos CO",
+    "cortapelo para mascotas CO",
+    "molinillo eléctrico CO",
+    "chupón sacar abolladuras MX",
+    "pistola de silicona eléctrica MX",
+    "sartén antiadherente MX",
+    "combo tabla push up + rueda abdominal MX"
+   ],
+   "packs": [
+    "Grifo AquaGiro Plus (extensor giratorio)",
+    "Fundas DryWalk (cubrecalzado impermeable)",
+    "Plancha Coreana 34 cm"
+   ],
+   "espera": [],
+   "candidatos": [],
+   "dropdata": "pendiente: toca en la primera ronda después de las 9:00",
+   "debiles": [
+    "Cinta selladora para puertas de auto (6 m): anuncios en Chile desde 2026-07-15 (https://www.facebook.com/ads/library/?id=1096939746005313), 6 páginas pero UNA sola tienda (chiletrend.org y shopytic.org son la misma: mismo producto y precio, $29.990, 2 por ~$39.770, 3 por ~$44.990); en MX Sydneytag desde 2026-02-15 (id 1818062732167677). AliExpress 1005009926439838: rollo de 5 m a $4.918 + IVA, 10.000+ vendidos, 4,6. A los precios del rival no pasa (escenario medio 11,5% con 2 y 8,1% con 3, contando IVA) y MercadoLibre vende rollos equivalentes de 5 m a $6.993-9.990 (hasta +500 vendidos). Le falta: una segunda tienda real y una diferencia frente a ML",
+    "Plancha coreana 34 cm: 6 tiendas en Chile (Home Ready/Camila Tips desde 2026-06-01), pero a $21.990-29.990 y ML tiene una equivalente a $8.350 (+1000 vendidos)",
+    "Bloques magnéticos: muchas tiendas, casi todas desde fines de noviembre (Navidad), ML 100 piezas a $14.530-19.980",
+    "Selladora al vacío: Pulpería Urbana desde 2026-09-12 y Vaku $43.990 desde 2026-12-18; ya estaba en vistos",
+    "Escáner OBD2: Faro Express desde 2026-12-12 y Hari $24.990; barato y ya en vistos"
+   ],
+   "resumen": "Ronda sin candidatos: la señal más fuerte fue la cinta selladora para puertas de auto (160 días de anuncios en Chile), pero es una sola tienda, no pasa la cuenta a su precio y MercadoLibre la vende por menos de $10.000 el rollo. Se agregó Home Ready a las tiendas seguidas (~1.500 anuncios, todo a $15-33 mil)."
   }
  ],
  "candidatos": [
@@ -6416,8 +6483,8 @@
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990)"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes"
   },
   {
    "nombre": "Detodo",
@@ -6451,15 +6518,15 @@
    "nombre": "Compra Ideal",
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic)"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX)"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos"
   },
   {
    "nombre": "Mega Mercado",
@@ -6614,6 +6681,13 @@
    "desde": "2026-10-11",
    "revisada": "2026-12-21",
    "nota": "agregada 2026-12-21 desde Meta CL; solo tablas de acero, 7 productos, 52 anuncios leídos"
+  },
+  {
+   "nombre": "Home Ready",
+   "url": "https://homeready.cl",
+   "desde": "2026-06-01",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL (~1.500 resultados al buscar homeready.cl; también anuncia con páginas Camila Tips, Cami Recomienda, Javiera Tips, Pauli Hogar y Maestro Ferretero); 59 productos, todo a $15-33 mil, ofertas por 2 y 3 unidades"
   }
  ]
 }

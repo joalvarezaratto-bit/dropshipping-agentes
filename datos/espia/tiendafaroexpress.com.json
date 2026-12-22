@@ -112,6 +112,34 @@
    ],
    "senales": 2,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-22",
+   "productos": 243,
+   "mas_vendidos": [
+    "grifo-lavado-rotacion-360-multifuncional",
+    "m-corta-cesped-recortadora-con-rueda",
+    "taladro-inalambrico-2-bat-con-accs",
+    "tapete-de-cocina-de-2-pcs-antideslizante",
+    "combo-juego-set-de-cocina-de-2-piezas",
+    "broca-sierra-dentada-6-pcs",
+    "telescopio-monocular-de-vision-optica-hd",
+    "m-ventilador-con-4-aspas-inteligente",
+    "motosierra-electrica-portatil-recargable",
+    "cubrecalzado-impermeable-con-zuela-unsex",
+    "e-tabla-acero-de-cortar-39x28cm",
+    "irrigador-bucal-anti-mal-olor",
+    "limpiador-vidrios-magnetico-triangular",
+    "solahuyenta-repelente-solar-ultrasonico-jardin",
+    "anillo-masajeador-corporal-vibratorio",
+    "brocas-escalonada-sierra-estuche-6-pieza",
+    "cuchillo-de-chef",
+    "robot-limpia-vidrios-inteligente",
+    "trampa-para-ratones-segura-y-efectiva",
+    "soporte-para-telefono-con-luz-led-selfie"
+   ],
+   "senales": 36,
+   "error": ""
   }
  ],
  "productos": {
@@ -122,7 +150,8 @@
    "precios": {
     "2026-12-17": 47990,
     "2026-12-19": 47990.0,
-    "2026-12-21": 47990.0
+    "2026-12-21": 47990.0,
+    "2026-12-22": 47990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -135,7 +164,8 @@
    "precios": {
     "2026-12-17": 56990,
     "2026-12-19": 56990.0,
-    "2026-12-21": 56990.0
+    "2026-12-21": 56990.0,
+    "2026-12-22": 56990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -148,7 +178,8 @@
    "precios": {
     "2026-12-17": 66990,
     "2026-12-19": 66990.0,
-    "2026-12-21": 66990.0
+    "2026-12-21": 66990.0,
+    "2026-12-22": 66990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -161,7 +192,8 @@
    "precios": {
     "2026-12-17": 54990,
     "2026-12-19": 54990.0,
-    "2026-12-21": 54990.0
+    "2026-12-21": 54990.0,
+    "2026-12-22": 54990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -174,7 +206,8 @@
    "precios": {
     "2026-12-17": 44990,
     "2026-12-19": 44990.0,
-    "2026-12-21": 44990.0
+    "2026-12-21": 44990.0,
+    "2026-12-22": 44990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -187,7 +220,8 @@
    "precios": {
     "2026-12-17": 40990,
     "2026-12-19": 40990.0,
-    "2026-12-21": 40990.0
+    "2026-12-21": 40990.0,
+    "2026-12-22": 40990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -200,7 +234,8 @@
    "precios": {
     "2026-12-17": 41990,
     "2026-12-19": 41990.0,
-    "2026-12-21": 41990.0
+    "2026-12-21": 41990.0,
+    "2026-12-22": 41990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -213,12 +248,14 @@
    "precios": {
     "2026-12-17": 34990,
     "2026-12-19": 34990.0,
-    "2026-12-21": 34990.0
+    "2026-12-21": 34990.0,
+    "2026-12-22": 34990.0
    },
    "puestos": {
     "2026-12-17": 14,
     "2026-12-19": 32,
-    "2026-12-21": 32
+    "2026-12-21": 32,
+    "2026-12-22": 14
    },
    "estado": "activo",
    "tachado": 68990.0
@@ -230,7 +267,8 @@
    "precios": {
     "2026-12-17": 44990,
     "2026-12-19": 44990.0,
-    "2026-12-21": 44990.0
+    "2026-12-21": 44990.0,
+    "2026-12-22": 44990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -243,12 +281,14 @@
    "precios": {
     "2026-12-17": 37990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {
     "2026-12-17": 8,
     "2026-12-19": 26,
-    "2026-12-21": 26
+    "2026-12-21": 26,
+    "2026-12-22": 8
    },
    "estado": "activo",
    "tachado": 72990.0
@@ -271,12 +311,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {
     "2026-12-17": 15,
     "2026-12-19": 33,
-    "2026-12-21": 33
+    "2026-12-21": 33,
+    "2026-12-22": 15
    },
    "estado": "activo",
    "tachado": 58990.0
@@ -288,12 +330,14 @@
    "precios": {
     "2026-12-17": 36990,
     "2026-12-19": 36990.0,
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {
     "2026-12-17": 9,
     "2026-12-19": 27,
-    "2026-12-21": 27
+    "2026-12-21": 27,
+    "2026-12-22": 9
    },
    "estado": "activo",
    "tachado": 75990.0
@@ -305,12 +349,14 @@
    "precios": {
     "2026-12-17": 48990,
     "2026-12-19": 48990.0,
-    "2026-12-21": 48990.0
+    "2026-12-21": 48990.0,
+    "2026-12-22": 48990.0
    },
    "puestos": {
     "2026-12-17": 2,
     "2026-12-19": 20,
-    "2026-12-21": 20
+    "2026-12-21": 20,
+    "2026-12-22": 2
    },
    "estado": "activo",
    "tachado": 88990.0
@@ -322,12 +368,14 @@
    "precios": {
     "2026-12-17": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {
     "2026-12-17": 12,
     "2026-12-19": 30,
-    "2026-12-21": 30
+    "2026-12-21": 30,
+    "2026-12-22": 12
    },
    "estado": "activo",
    "tachado": 58990.0
@@ -339,12 +387,14 @@
    "precios": {
     "2026-12-17": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {
     "2026-12-17": 6,
     "2026-12-19": 24,
-    "2026-12-21": 24
+    "2026-12-21": 24,
+    "2026-12-22": 6
    },
    "estado": "activo",
    "tachado": 58990.0
@@ -356,12 +406,14 @@
    "precios": {
     "2026-12-17": 69990,
     "2026-12-19": 69990.0,
-    "2026-12-21": 69990.0
+    "2026-12-21": 69990.0,
+    "2026-12-22": 69990.0
    },
    "puestos": {
     "2026-12-17": 18,
     "2026-12-19": 36,
-    "2026-12-21": 36
+    "2026-12-21": 36,
+    "2026-12-22": 18
    },
    "estado": "activo",
    "tachado": 139980.0
@@ -373,12 +425,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 16,
     "2026-12-19": 34,
-    "2026-12-21": 34
+    "2026-12-21": 34,
+    "2026-12-22": 16
    },
    "estado": "activo",
    "tachado": 59980.0
@@ -390,12 +444,14 @@
    "precios": {
     "2026-12-17": 34990,
     "2026-12-19": 34990.0,
-    "2026-12-21": 34990.0
+    "2026-12-21": 34990.0,
+    "2026-12-22": 34990.0
    },
    "puestos": {
     "2026-12-17": 22,
     "2026-12-19": 40,
-    "2026-12-21": 40
+    "2026-12-21": 40,
+    "2026-12-22": 20
    },
    "estado": "activo",
    "tachado": 69980.0
@@ -407,12 +463,14 @@
    "precios": {
     "2026-12-17": 39990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {
     "2026-12-17": 3,
     "2026-12-19": 21,
-    "2026-12-21": 21
+    "2026-12-21": 21,
+    "2026-12-22": 3
    },
    "estado": "activo",
    "tachado": 79980.0
@@ -424,12 +482,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 21,
     "2026-12-19": 39,
-    "2026-12-21": 39
+    "2026-12-21": 39,
+    "2026-12-22": 22
    },
    "estado": "activo",
    "tachado": 58980.0
@@ -441,12 +501,14 @@
    "precios": {
     "2026-12-17": 26990,
     "2026-12-19": 26990.0,
-    "2026-12-21": 26990.0
+    "2026-12-21": 26990.0,
+    "2026-12-22": 26990.0
    },
    "puestos": {
     "2026-12-17": 17,
     "2026-12-19": 35,
-    "2026-12-21": 35
+    "2026-12-21": 35,
+    "2026-12-22": 17
    },
    "estado": "activo",
    "tachado": 56980.0
@@ -458,12 +520,14 @@
    "precios": {
     "2026-12-17": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {
     "2026-12-17": 5,
     "2026-12-19": 23,
-    "2026-12-21": 23
+    "2026-12-21": 23,
+    "2026-12-22": 5
    },
    "estado": "activo",
    "tachado": 59980.0
@@ -475,12 +539,14 @@
    "precios": {
     "2026-12-17": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {
     "2026-12-17": 10,
     "2026-12-19": 28,
-    "2026-12-21": 28
+    "2026-12-21": 28,
+    "2026-12-22": 10
    },
    "estado": "activo",
    "tachado": 53990.0
@@ -492,12 +558,14 @@
    "precios": {
     "2026-12-17": 26990,
     "2026-12-19": 26990.0,
-    "2026-12-21": 26990.0
+    "2026-12-21": 26990.0,
+    "2026-12-22": 26990.0
    },
    "puestos": {
     "2026-12-17": 13,
     "2026-12-19": 31,
-    "2026-12-21": 31
+    "2026-12-21": 31,
+    "2026-12-22": 13
    },
    "estado": "activo",
    "tachado": 46990.0
@@ -509,12 +577,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 1,
     "2026-12-19": 19,
-    "2026-12-21": 19
+    "2026-12-21": 19,
+    "2026-12-22": 1
    },
    "estado": "activo",
    "tachado": 48990.0
@@ -526,12 +596,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 20,
     "2026-12-19": 38,
-    "2026-12-21": 38
+    "2026-12-21": 38,
+    "2026-12-22": 21
    },
    "estado": "activo",
    "tachado": 59990.0
@@ -543,12 +615,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 19,
     "2026-12-19": 37,
-    "2026-12-21": 37
+    "2026-12-21": 37,
+    "2026-12-22": 19
    },
    "estado": "activo",
    "tachado": 79990.0
@@ -560,12 +634,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 7,
     "2026-12-19": 25,
-    "2026-12-21": 25
+    "2026-12-21": 25,
+    "2026-12-22": 7
    },
    "estado": "activo",
    "tachado": 49990.0
@@ -577,12 +653,14 @@
    "precios": {
     "2026-12-17": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-17": 4,
     "2026-12-19": 22,
-    "2026-12-21": 22
+    "2026-12-21": 22,
+    "2026-12-22": 4
    },
    "estado": "activo",
    "tachado": 56990.0
@@ -594,7 +672,8 @@
    "precios": {
     "2026-12-18": 36990,
     "2026-12-19": 36990.0,
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -607,7 +686,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -620,7 +700,8 @@
    "precios": {
     "2026-12-18": 39990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -633,7 +714,8 @@
    "precios": {
     "2026-12-18": 25990,
     "2026-12-19": 25990.0,
-    "2026-12-21": 25990.0
+    "2026-12-21": 25990.0,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -646,7 +728,8 @@
    "precios": {
     "2026-12-18": 30990,
     "2026-12-19": 30990.0,
-    "2026-12-21": 30990.0
+    "2026-12-21": 30990.0,
+    "2026-12-22": 30990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -659,7 +742,8 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -672,7 +756,8 @@
    "precios": {
     "2026-12-18": 28990,
     "2026-12-19": 28990.0,
-    "2026-12-21": 28990.0
+    "2026-12-21": 28990.0,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -685,7 +770,8 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -698,7 +784,8 @@
    "precios": {
     "2026-12-18": 39990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -711,7 +798,8 @@
    "precios": {
     "2026-12-18": 26990,
     "2026-12-19": 26990.0,
-    "2026-12-21": 26990.0
+    "2026-12-21": 26990.0,
+    "2026-12-22": 26990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -724,7 +812,8 @@
    "precios": {
     "2026-12-18": 36990,
     "2026-12-19": 36990.0,
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -737,7 +826,8 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -750,7 +840,8 @@
    "precios": {
     "2026-12-18": 35990,
     "2026-12-19": 35990.0,
-    "2026-12-21": 35990.0
+    "2026-12-21": 35990.0,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -763,7 +854,8 @@
    "precios": {
     "2026-12-18": 38990,
     "2026-12-19": 38990.0,
-    "2026-12-21": 38990.0
+    "2026-12-21": 38990.0,
+    "2026-12-22": 38990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -776,7 +868,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -789,9 +882,12 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 30
+   },
    "estado": "activo",
    "tachado": 64990.0
   },
@@ -802,7 +898,8 @@
    "precios": {
     "2026-12-18": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -815,7 +912,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -828,7 +926,8 @@
    "precios": {
     "2026-12-18": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -841,7 +940,8 @@
    "precios": {
     "2026-12-18": 36990,
     "2026-12-19": 36990.0,
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -854,7 +954,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -867,7 +968,8 @@
    "precios": {
     "2026-12-18": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -880,7 +982,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -893,7 +996,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -906,7 +1010,8 @@
    "precios": {
     "2026-12-18": 28990,
     "2026-12-19": 28990.0,
-    "2026-12-21": 28990.0
+    "2026-12-21": 28990.0,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -919,7 +1024,8 @@
    "precios": {
     "2026-12-18": 39990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -932,7 +1038,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -945,7 +1052,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -958,7 +1066,8 @@
    "precios": {
     "2026-12-18": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -971,9 +1080,12 @@
    "precios": {
     "2026-12-18": 38990,
     "2026-12-19": 38990.0,
-    "2026-12-21": 38990.0
+    "2026-12-21": 38990.0,
+    "2026-12-22": 38990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 25
+   },
    "estado": "activo",
    "tachado": 76990.0
   },
@@ -984,7 +1096,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -997,9 +1110,12 @@
    "precios": {
     "2026-12-18": 37990,
     "2026-12-19": 37990.0,
-    "2026-12-21": 37990.0
+    "2026-12-21": 37990.0,
+    "2026-12-22": 37990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 26
+   },
    "estado": "activo",
    "tachado": 74990.0
   },
@@ -1010,7 +1126,8 @@
    "precios": {
     "2026-12-18": 28990,
     "2026-12-19": 28990.0,
-    "2026-12-21": 28990.0
+    "2026-12-21": 28990.0,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1023,7 +1140,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1036,7 +1154,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1049,7 +1168,8 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1062,7 +1182,8 @@
    "precios": {
     "2026-12-18": 28990,
     "2026-12-19": 28990.0,
-    "2026-12-21": 28990.0
+    "2026-12-21": 28990.0,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1075,7 +1196,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1088,7 +1210,8 @@
    "precios": {
     "2026-12-18": 27990,
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1101,7 +1224,8 @@
    "precios": {
     "2026-12-18": 34990,
     "2026-12-19": 34990.0,
-    "2026-12-21": 34990.0
+    "2026-12-21": 34990.0,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1114,7 +1238,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1127,7 +1252,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1140,7 +1266,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1153,7 +1280,8 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1166,7 +1294,8 @@
    "precios": {
     "2026-12-18": 30990,
     "2026-12-19": 30990.0,
-    "2026-12-21": 30990.0
+    "2026-12-21": 30990.0,
+    "2026-12-22": 30990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1179,7 +1308,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1192,7 +1322,8 @@
    "precios": {
     "2026-12-18": 34990,
     "2026-12-19": 34990.0,
-    "2026-12-21": 34990.0
+    "2026-12-21": 34990.0,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1205,7 +1336,8 @@
    "precios": {
     "2026-12-18": 39990,
     "2026-12-19": 39990.0,
-    "2026-12-21": 39990.0
+    "2026-12-21": 39990.0,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1218,7 +1350,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1231,7 +1364,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1244,7 +1378,8 @@
    "precios": {
     "2026-12-18": 35990,
     "2026-12-19": 35990.0,
-    "2026-12-21": 35990.0
+    "2026-12-21": 35990.0,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1257,7 +1392,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1270,9 +1406,12 @@
    "precios": {
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 24
+   },
    "estado": "activo",
    "tachado": 58990.0
   },
@@ -1283,7 +1422,8 @@
    "precios": {
     "2026-12-18": 35990,
     "2026-12-19": 35990.0,
-    "2026-12-21": 35990.0
+    "2026-12-21": 35990.0,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1296,7 +1436,8 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1309,7 +1450,8 @@
    "precios": {
     "2026-12-18": 28990,
     "2026-12-19": 28990.0,
-    "2026-12-21": 28990.0
+    "2026-12-21": 28990.0,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1322,7 +1464,8 @@
    "precios": {
     "2026-12-18": 35990,
     "2026-12-19": 35990.0,
-    "2026-12-21": 35990.0
+    "2026-12-21": 35990.0,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1335,7 +1478,8 @@
    "precios": {
     "2026-12-18": 34990,
     "2026-12-19": 34990.0,
-    "2026-12-21": 34990.0
+    "2026-12-21": 34990.0,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1348,7 +1492,8 @@
    "precios": {
     "2026-12-18": 30990,
     "2026-12-19": 30990.0,
-    "2026-12-21": 30990.0
+    "2026-12-21": 30990.0,
+    "2026-12-22": 30990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1361,7 +1506,8 @@
    "precios": {
     "2026-12-18": 36990,
     "2026-12-19": 36990.0,
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1374,7 +1520,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1387,7 +1534,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1400,7 +1548,8 @@
    "precios": {
     "2026-12-18": 32990,
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1413,7 +1562,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1426,7 +1576,8 @@
    "precios": {
     "2026-12-18": 33990,
     "2026-12-19": 33990.0,
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1439,11 +1590,12 @@
    "precios": {
     "2026-12-18": 31990,
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 0
+   "tachado": 0.0
   },
   "tren-navideno-musical-con-luz-y-sonido": {
    "t": "MagiTren | Decora la Navidad sin perder horas armando adornos",
@@ -1458,17 +1610,19 @@
    "tachado": 69990.0
   },
   "e-tabla-acero-de-cortar-39x28cm-1": {
-   "t": "CortaPro™ | Tabla de Cortar de Acer",
+   "t": "CortaPro™ v2 | Tabla de Cortar de Acero Inoxidable, Higiénica y Fácil ",
    "creado": "2026-06-08",
    "visto_desde": "2026-12-17",
    "precios": {
-    "2026-12-17": 29990
+    "2026-12-17": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {
-    "2026-12-17": 11
+    "2026-12-17": 11,
+    "2026-12-22": 28
    },
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "brisasol-sombrero-ventilador-solar": {
    "t": "BrisaSol™ – Sombrero con 2 ventiladores solares: sombra y brisa en la ",
@@ -1476,7 +1630,8 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 31990.0,
-    "2026-12-21": 31990.0
+    "2026-12-21": 31990.0,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1488,7 +1643,8 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 27990.0,
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1500,11 +1656,13 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 29990.0,
-    "2026-12-21": 29990.0
+    "2026-12-21": 29990.0,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-19": 29,
-    "2026-12-21": 29
+    "2026-12-21": 29,
+    "2026-12-22": 11
    },
    "estado": "activo",
    "tachado": 55980.0
@@ -1515,7 +1673,8 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 32990.0,
-    "2026-12-21": 32990.0
+    "2026-12-21": 32990.0,
+    "2026-12-22": 32990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1527,7 +1686,8 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 30990.0,
-    "2026-12-21": 30990.0
+    "2026-12-21": 30990.0,
+    "2026-12-22": 30990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1539,7 +1699,8 @@
    "visto_desde": "2026-12-19",
    "precios": {
     "2026-12-19": 40990.0,
-    "2026-12-21": 40990.0
+    "2026-12-21": 40990.0,
+    "2026-12-22": 40990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1550,7 +1711,8 @@
    "creado": "2026-12-20",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 30990.0
+    "2026-12-21": 30990.0,
+    "2026-12-22": 30990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -1561,33 +1723,493 @@
    "creado": "2026-12-20",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 33990.0
+    "2026-12-21": 33990.0,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
    "tachado": 66990.0
+  },
+  "aislagoma-cinta-aislante-liquida": {
+   "t": "AislaGoma™ – Cinta aislante líquida: sella tus cables sin cinta que se",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 58990.0
+  },
+  "agarrabano-manilla-apoyo-ventosas": {
+   "t": "AgarraBaño™ – Manilla de apoyo con ventosas: entra y sal de la ducha c",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 58990.0
+  },
+  "cortacesped-inalambrica-48v2bat": {
+   "t": "PowerGarden Max – Deja de luchar con cables y bordes de pasto difícile",
+   "creado": "2026-09-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 44990.0
+   },
+   "puestos": {
+    "2026-12-22": 27
+   },
+   "estado": "activo",
+   "tachado": 88990.0
+  },
+  "3-pack3-adhesivos-300g-dropi-cup": {
+   "t": "SellaPro™ | Elimina filtraciones y grietas sin llamar a un gasfiter | ",
+   "creado": "2026-07-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {
+    "2026-12-22": 31
+   },
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "kit-de-6-moldes-de-silicona-para-freidor": {
+   "t": "AirMold™ | Cocina más limpio y sano, set de 6 moldes | OFERTA 12x6",
+   "creado": "2026-07-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {
+    "2026-12-22": 32
+   },
+   "estado": "activo",
+   "tachado": 57980.0
+  },
+  "manilla-adherente-soporte-seguridad-bano": {
+   "t": "AgarraPro™ | Evita caídas en la Ducha y Baño con soporte antideslizant",
+   "creado": "2026-07-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {
+    "2026-12-22": 23
+   },
+   "estado": "activo",
+   "tachado": 57980.0
+  },
+  "mascara-de-soldar": {
+   "t": "SoldarMax™ | Máscara de soldar con oscurecimiento automático y protecc",
+   "creado": "2026-06-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {
+    "2026-12-22": 29
+   },
+   "estado": "activo",
+   "tachado": 67980.0
   }
  },
  "ultimas_senales": [
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "RocíaFácil™ – Riega tu pasto en círculo sin estar de pie con la mangue",
-   "url": "https://tiendafaroexpress.com/products/rociafacil-aspersor-giratorio-360",
-   "precio": 30990.0,
-   "creado": "2026-12-20",
+   "producto": "AislaGoma™ – Cinta aislante líquida: sella tus cables sin cinta que se",
+   "url": "https://tiendafaroexpress.com/products/aislagoma-cinta-aislante-liquida",
+   "precio": 29990.0,
+   "creado": "2026-12-21",
    "dias": 1,
    "puesto": null,
    "senal": "NUEVO"
   },
   {
    "tienda": "tiendafaroexpress.com",
-   "producto": "ZapaOrden™ – Zapatera de 6 niveles con puertas: tus zapatos ordenados ",
-   "url": "https://tiendafaroexpress.com/products/zapaorden-zapatera-6-niveles-puertas",
-   "precio": 33990.0,
-   "creado": "2026-12-20",
+   "producto": "AgarraBaño™ – Manilla de apoyo con ventosas: entra y sal de la ducha c",
+   "url": "https://tiendafaroexpress.com/products/agarrabano-manilla-apoyo-ventosas",
+   "precio": 29990.0,
+   "creado": "2026-12-21",
    "dias": 1,
    "puesto": null,
    "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "SolAhuyenta™ – Ayuda a alejar animales de tu jardín, sin cables",
+   "url": "https://tiendafaroexpress.com/products/solahuyenta-repelente-solar-ultrasonico-jardin",
+   "precio": 34990.0,
+   "creado": "2026-11-17",
+   "dias": 35,
+   "puesto": 14,
+   "senal": "SUBE",
+   "antes": 32
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "CieloCool 360 – Sin calor ni oscuridad: ventilador con luz sin electri",
+   "url": "https://tiendafaroexpress.com/products/m-ventilador-con-4-aspas-inteligente",
+   "precio": 39990.0,
+   "creado": "2026-10-23",
+   "dias": 60,
+   "puesto": 8,
+   "senal": "SUBE",
+   "antes": 26
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "FasciaRing™ – Masajeador abdominal 3 en 1 que trabaja mientras tú desc",
+   "url": "https://tiendafaroexpress.com/products/anillo-masajeador-corporal-vibratorio",
+   "precio": 33990.0,
+   "creado": "2026-10-02",
+   "dias": 81,
+   "puesto": 15,
+   "senal": "SUBE",
+   "antes": 33
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "PowerGarden Max – Deja de luchar con cables y bordes de pasto difícile",
+   "url": "https://tiendafaroexpress.com/products/cortacesped-inalambrica-48v2bat",
+   "precio": 44990.0,
+   "creado": "2026-09-28",
+   "dias": 85,
+   "puesto": 27,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "PodaFlex Pro – Deja de luchar con ramas: sierra eléctrica de mano",
+   "url": "https://tiendafaroexpress.com/products/motosierra-electrica-portatil-recargable",
+   "precio": 36990.0,
+   "creado": "2026-09-21",
+   "dias": 92,
+   "puesto": 9,
+   "senal": "SUBE",
+   "antes": 27
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "PowerCut Max | Olvídate de los cables y el jardín descuidado para siem",
+   "url": "https://tiendafaroexpress.com/products/m-corta-cesped-recortadora-con-rueda",
+   "precio": 48990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "PowerCut Max | Olvídate de los cables y el jardín descuidado para siem",
+   "url": "https://tiendafaroexpress.com/products/m-corta-cesped-recortadora-con-rueda",
+   "precio": 48990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 2,
+   "senal": "SUBE",
+   "antes": 20
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "OralFlow 360 | Adiós a restos de comida que el cepillo no alcanza",
+   "url": "https://tiendafaroexpress.com/products/irrigador-bucal-anti-mal-olor",
+   "precio": 27990.0,
+   "creado": "2026-09-09",
+   "dias": 104,
+   "puesto": 12,
+   "prohibido": "comida",
+   "senal": "SUBE",
+   "antes": 30
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "DrillCut™ – Deja de cambiar brocas: una herramienta para todo material",
+   "url": "https://tiendafaroexpress.com/products/broca-sierra-dentada-6-pcs",
+   "precio": 31990.0,
+   "creado": "2026-08-28",
+   "dias": 116,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "DrillCut™ – Deja de cambiar brocas: una herramienta para todo material",
+   "url": "https://tiendafaroexpress.com/products/broca-sierra-dentada-6-pcs",
+   "precio": 31990.0,
+   "creado": "2026-08-28",
+   "dias": 116,
+   "puesto": 6,
+   "senal": "SUBE",
+   "antes": 24
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "ClearBot™ – Limpia ventanas sin esfuerzo ni riesgo en altura",
+   "url": "https://tiendafaroexpress.com/products/robot-limpia-vidrios-inteligente",
+   "precio": 69990.0,
+   "creado": "2026-08-05",
+   "dias": 139,
+   "puesto": 18,
+   "senal": "SUBE",
+   "antes": 36
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "BrocaPro 360 – Olvida el resbalón: brocas escalonadas de precisión",
+   "url": "https://tiendafaroexpress.com/products/brocas-escalonada-sierra-estuche-6-pieza",
+   "precio": 29990.0,
+   "creado": "2026-08-02",
+   "dias": 142,
+   "puesto": 16,
+   "senal": "SUBE",
+   "antes": 34
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "MagShot 360 – Fotos y selfies perfectas con agarre magnético y luz LED",
+   "url": "https://tiendafaroexpress.com/products/soporte-para-telefono-con-luz-led-selfie",
+   "precio": 34990.0,
+   "creado": "2026-08-01",
+   "dias": 143,
+   "puesto": 20,
+   "senal": "SUBE",
+   "antes": 40
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "SellaPro™ | Elimina filtraciones y grietas sin llamar a un gasfiter | ",
+   "url": "https://tiendafaroexpress.com/products/3-pack3-adhesivos-300g-dropi-cup",
+   "precio": 27990.0,
+   "creado": "2026-07-22",
+   "dias": 153,
+   "puesto": 31,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "TorquePro™ | Deja de pedir ayuda: perfora madera y acero tú mismo",
+   "url": "https://tiendafaroexpress.com/products/taladro-inalambrico-2-bat-con-accs",
+   "precio": 39990.0,
+   "creado": "2026-07-16",
+   "dias": 159,
+   "puesto": 3,
+   "senal": "SUBE",
+   "antes": 21
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "AirMold™ | Cocina más limpio y sano, set de 6 moldes | OFERTA 12x6",
+   "url": "https://tiendafaroexpress.com/products/kit-de-6-moldes-de-silicona-para-freidor",
+   "precio": 28990.0,
+   "creado": "2026-07-15",
+   "dias": 160,
+   "puesto": 32,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "AgarraPro™ | Evita caídas en la Ducha y Baño con soporte antideslizant",
+   "url": "https://tiendafaroexpress.com/products/manilla-adherente-soporte-seguridad-bano",
+   "precio": 28990.0,
+   "creado": "2026-07-14",
+   "dias": 161,
+   "puesto": 23,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "CargaMax™ | Deja de usar cables sueltos: cargador retráctil 4 en 1 par",
+   "url": "https://tiendafaroexpress.com/products/j-cargador-de-auto-4-en-1-120w",
+   "precio": 29990.0,
+   "creado": "2026-07-06",
+   "dias": 169,
+   "puesto": 22,
+   "senal": "SUBE",
+   "antes": 39
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "ForjaMax™ | TAZAKI | Cuchillo de chef forjado a mano para cortes preci",
+   "url": "https://tiendafaroexpress.com/products/cuchillo-de-chef",
+   "precio": 26990.0,
+   "creado": "2026-07-05",
+   "dias": 170,
+   "puesto": 17,
+   "prohibido": "Cuchill",
+   "senal": "SUBE",
+   "antes": 35
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "SoldarMax™ | Máscara de soldar con oscurecimiento automático y protecc",
+   "url": "https://tiendafaroexpress.com/products/mascara-de-soldar",
+   "precio": 33990.0,
+   "creado": "2026-06-16",
+   "dias": 189,
+   "puesto": 29,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "CortaPro™ | Tabla de Cortar de Acero Inoxidable, Higiénica y Fácil de ",
+   "url": "https://tiendafaroexpress.com/products/e-tabla-acero-de-cortar-39x28cm",
+   "precio": 29990.0,
+   "creado": "2026-06-08",
+   "dias": 197,
+   "puesto": 11,
+   "senal": "SUBE",
+   "antes": 29
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "COMBO Tapetes DryStep™ - Evita accidentes con máxima absorción - OFERT",
+   "url": "https://tiendafaroexpress.com/products/combo-juego-set-de-cocina-de-2-piezas",
+   "precio": 31990.0,
+   "creado": "2026-05-28",
+   "dias": 208,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "COMBO Tapetes DryStep™ - Evita accidentes con máxima absorción - OFERT",
+   "url": "https://tiendafaroexpress.com/products/combo-juego-set-de-cocina-de-2-piezas",
+   "precio": 31990.0,
+   "creado": "2026-05-28",
+   "dias": 208,
+   "puesto": 5,
+   "senal": "SUBE",
+   "antes": 23
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Fundas DryWalk™ - Tus zapatos secos, limpios y protegidos incluso bajo",
+   "url": "https://tiendafaroexpress.com/products/cubrecalzado-impermeable-con-zuela-unsex",
+   "precio": 33990.0,
+   "creado": "2026-04-15",
+   "dias": 251,
+   "puesto": 10,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Fundas DryWalk™ - Tus zapatos secos, limpios y protegidos incluso bajo",
+   "url": "https://tiendafaroexpress.com/products/cubrecalzado-impermeable-con-zuela-unsex",
+   "precio": 33990.0,
+   "creado": "2026-04-15",
+   "dias": 251,
+   "puesto": 10,
+   "senal": "SUBE",
+   "antes": 28
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Limpiador Vidrios ClearMag Pro™  - Limpia ambos lados del vidrio sin s",
+   "url": "https://tiendafaroexpress.com/products/limpiador-vidrios-magnetico-triangular",
+   "precio": 26990.0,
+   "creado": "2026-04-06",
+   "dias": 260,
+   "puesto": 13,
+   "senal": "SUBE",
+   "antes": 31
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Grifo AquaGiro Plus™ - Limpieza cómoda para quien ya no quiere esforza",
+   "url": "https://tiendafaroexpress.com/products/grifo-lavado-rotacion-360-multifuncional",
+   "precio": 29990.0,
+   "creado": "2026-03-29",
+   "dias": 268,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Grifo AquaGiro Plus™ - Limpieza cómoda para quien ya no quiere esforza",
+   "url": "https://tiendafaroexpress.com/products/grifo-lavado-rotacion-360-multifuncional",
+   "precio": 29990.0,
+   "creado": "2026-03-29",
+   "dias": 268,
+   "puesto": 1,
+   "senal": "SUBE",
+   "antes": 19
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Lonchera LunchBox Pro – Tu comida caliente y sin derrames hasta 3 hora",
+   "url": "https://tiendafaroexpress.com/products/juego-set-lonchera-chic-de-oficina",
+   "precio": 29990.0,
+   "creado": "2026-02-20",
+   "dias": 305,
+   "puesto": 21,
+   "prohibido": "comida",
+   "senal": "SUBE",
+   "antes": 38
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Trampas EconoSnap - Ahorra Dinero al Año con Trampas Reutilizables",
+   "url": "https://tiendafaroexpress.com/products/trampa-para-ratones-segura-y-efectiva",
+   "precio": 29990.0,
+   "creado": "2026-02-04",
+   "dias": 321,
+   "puesto": 19,
+   "senal": "SUBE",
+   "antes": 37
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "VistaPro Zoom® | Acerca paisajes y detalles lejanos en segundos",
+   "url": "https://tiendafaroexpress.com/products/telescopio-monocular-de-vision-optica-hd",
+   "precio": 29990.0,
+   "creado": "2026-01-29",
+   "dias": 327,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "VistaPro Zoom® | Acerca paisajes y detalles lejanos en segundos",
+   "url": "https://tiendafaroexpress.com/products/telescopio-monocular-de-vision-optica-hd",
+   "precio": 29990.0,
+   "creado": "2026-01-29",
+   "dias": 327,
+   "puesto": 7,
+   "senal": "SUBE",
+   "antes": 25
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Combo Tapetes SafeStep Home - Evita resbalones con máxima absorción - ",
+   "url": "https://tiendafaroexpress.com/products/tapete-de-cocina-de-2-pcs-antideslizante",
+   "precio": 29990.0,
+   "creado": "2026-01-20",
+   "dias": 336,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "tiendafaroexpress.com",
+   "producto": "Combo Tapetes SafeStep Home - Evita resbalones con máxima absorción - ",
+   "url": "https://tiendafaroexpress.com/products/tapete-de-cocina-de-2-pcs-antideslizante",
+   "precio": 29990.0,
+   "creado": "2026-01-20",
+   "dias": 336,
+   "puesto": 4,
+   "senal": "SUBE",
+   "antes": 22
   }
  ]
 }
