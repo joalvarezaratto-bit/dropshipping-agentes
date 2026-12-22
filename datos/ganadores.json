@@ -2802,6 +2802,56 @@
      "nota": "Juez: DESCARTAR (puntaje 2)."
     }
    ]
+  },
+  {
+   "id": "G-042",
+   "caza_id": "C-041",
+   "nombre": "Bolsa comprimible al vacío para viaje con bomba eléctrica recargable (17–25 L) — pack x2",
+   "que_es": "Bolsa para maleta o mochila: metes la ropa, la cierras y una mini bomba USB le saca el aire; ocupa la mitad del espacio en el equipaje de mano. Pack x2: una por maleta o por persona.",
+   "evidencia": "3 tiendas chilenas la anuncian hace 30+ días: MENNT (anuncios desde 2026-08-07; producto creado 2025-09-29 a $39.990), Limited.cl (anuncios desde 2026-10-13, 13 activos; producto creado 2026-02-05 a $39.990, puesto 6 de más vendidos) y The2Packbag (desde 2026-10-27 en CL y desde 2026-09-03 en MX con influencers; oferta 'compra 2 y lleva 1'). 2 países. AliExpress: el modelo 17L con bomba tiene 4.000+ vendidos y 4,7.",
+   "precio_venta_chile_clp": 54990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005009606117437.html",
+    "precio_usd": 30.7,
+    "vendidos": "4.000+",
+    "nota": 4.7,
+    "detalle": "precio normal CLP: 17L 1 bolsa + 1 bomba $29.200; 17L 2 bolsas + 1 bomba $42.800 (no pasa al por menor: -18% suelto)"
+   },
+   "multiplo": 0,
+   "puntaje": 62,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "condiciones": [
+     "Certificado SEC de bomba y cargador",
+     "Ficha batería litio / UN38.3",
+     "Rotulado en español",
+     "No copiar MENNT/Limited/The2Packbag",
+     "Sin promesas exageradas"
+    ],
+    "alternativa": "bolsas de compresión sin bomba eléctrica"
+   },
+   "cuenta_rapida": {
+    "aliexpress_pack2_clp": 42800,
+    "ganancia_medio_clp": -6406,
+    "margen_pct": -11.6,
+    "pasa": false,
+    "mayorista_estimado": {
+     "costo_unit_puesto_clp": 18676,
+     "ganancia_medio_clp": 13866,
+     "margen_pct": 25.2,
+     "pasa": false,
+     "nota": "ESTIMADO: MIC US$4,26 + envío estimado; mínimo 500 u"
+    }
+   },
+   "estado": "busca_proveedor",
+   "motivo": "AliExpress al por menor no pasa; mayorista estimado sí se acerca. Falta proveedor con 30–50 u y certificado SEC.",
+   "creado": "2026-12-22",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "nota": "Nuevo desde Cazador; filtro en_riesgo (SEC batería). Buscar proveedor sin mínimo 500 u con SEC."
+    }
+   ]
   }
  ]
 }
