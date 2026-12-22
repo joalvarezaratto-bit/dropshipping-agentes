@@ -45,7 +45,7 @@ for f, r in por.items():
     filas.append({"fuente": f, "candidatos": r["candidatos"], "sobreviven_turno": r["sobreviven_turno"], "con_ficha": r["con_ficha"],
                   "listas": r["listas"], "puntaje_promedio": pr, "valor": round(valor, 1)})
 filas.sort(key=lambda x: -x["valor"])
-nuevas = [x for x in ("espia", "banco_mapa", "pista") if x not in por]
+nuevas = [x for x in ("espia", "banco_mapa", "pista", "ml_piso") if x not in por]
 out = {"nota": "Embudo por fuente del Cazador. 'valor' = (listas×10 + con ficha×3 + sobreviven×2) ÷ (candidatos+3) × 10 + puntaje promedio ÷ 10: rinde por candidato, no por volumen. Las fuentes nuevas sin datos se prueban igual.",
        "fuentes": filas, "sin_datos_aun": nuevas,
        "consejo": (f"Más tiempo a: {', '.join(x['fuente'] for x in filas[:2])}. " if filas else "") +

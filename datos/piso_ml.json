@@ -1,0 +1,42 @@
+{
+ "nota": "Búsqueda al revés desde MercadoLibre (piso_ml.py).",
+ "busquedas": {
+  "banco de pesas plegable": {
+   "fecha": "2026-12-22",
+   "leidos_A": 5,
+   "leidos_B": 6,
+   "barato": 0,
+   "marca": 0,
+   "prohibido": 0,
+   "poca_venta": 3,
+   "abierto": 2,
+   "ya_estaba": 0
+  }
+ },
+ "productos": [
+  {
+   "vendidos": 500,
+   "nota": 4.8,
+   "precio": 69990,
+   "id": "MLC2901633992",
+   "titulo": "Banco Multifunción EOLAND Ajustable Reclinable 7 Posiciones Negro",
+   "busqueda": "banco de pesas plegable",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 21100,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.8,
+   "precio": 67991,
+   "id": "MLC624374914",
+   "titulo": "Banca Multifuncional Gym Maquinas De Ejercicios Abdominales",
+   "busqueda": "banco de pesas plegable",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 21100,
+   "estado": "abierto"
+  }
+ ]
+}
