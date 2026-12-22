@@ -30,6 +30,8 @@ Con esos precios ninguno pasa la cuenta.
 - **No está probado:** mantener anuncios por meses sugiere que les funciona, pero no vemos sus ganancias, sus rechazos ni sus gastos.
 - **Riesgo:** con pago al recibir, quien encuentra lo mismo más barato puede rechazar el paquete.
 
+**Estudio hecho el 2026-12-22:** `manuales/bases/14_tiendas_tema.md`. Bizoni vende su bidé a $69.990 también dentro de MercadoLibre (+100 vendidos).
+
 ## Tiendas especialistas para estudiar
 Un solo tema y precios de $45.000–75.000: **Bizoni** (baño), **AutoPanel** (auto), **MENNT** y **Xclusive** (mochilas), **Cocina Inoxidable** (tablas de acero), **Olimantech** (focos solares), **Alternativas Tools** (herramientas).
 Qué mirar: qué prometen, garantía, forma de pago, fotos propias, reseñas, packs y cuánto llevan los anuncios.
