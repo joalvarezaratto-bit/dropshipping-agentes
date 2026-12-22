@@ -2852,6 +2852,102 @@
      "nota": "Nuevo desde Cazador; filtro en_riesgo (SEC batería). Buscar proveedor sin mínimo 500 u con SEC."
     }
    ]
+  },
+  {
+   "id": "G-043",
+   "caza_id": "C-042",
+   "nombre": "Adaptador de bidé para WC sin electricidad (doble boquilla, se pone bajo el asiento)",
+   "que_es": "Placa delgada que se instala bajo el asiento del WC y se conecta al agua del estanque: lava con un chorro regulable, con boquilla trasera y frontal. No usa enchufe ni pilas.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Bizoni (bizoni.cl)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-17",
+     "anuncios": 26,
+     "precio_local": "$69.000 en el anuncio (id 2406674713199637); anuncio más antiguo id 1078628228173918"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "bizoni.cl (Shopify .json, puesto 1 más vendidos)",
+     "url": "https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet",
+     "desde": "2025-12-14 (creado)",
+     "anuncios": 0,
+     "precio_local": "$69.990 (tachado $89.990); pack doble $125.982"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Marcelo CiviloAdmi (Bidet Facil WC)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-07-21",
+     "anuncios": 1,
+     "precio_local": "no aparece (id 1733633851169952)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre: GDPLUS (modelo de una perilla, parecido, no idéntico)",
+     "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$14.790, +1.000 vendidos, 4,8 (leído 2026-12-22)"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "MercadoLibre: Bienok doble boquilla (parecido, no idéntico)",
+     "url": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "$15.190, +100 vendidos, 5,0 (leído 2026-12-22)"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005007171445277.html",
+    "precio_usd": 40.1,
+    "vendidos": "2.000+",
+    "nota": 4.9,
+    "detalle": "$38.100 CLP en el listado (USD convertido a ~950, ESTIMADO); el más barato con ventas: 1005009495075008 a $33.300 (829 vendidos, 4,5). Al por menor no pasa."
+   },
+   "multiplo": 0,
+   "puntaje": 71,
+   "legal": {
+    "veredicto": "en_riesgo",
+    "sin_SEC": true,
+    "condiciones": [
+     "Nombre, fotos y textos propios (no Bizoni)",
+     "Pedir ficha de materiales y prueba de fugas; adaptadores para llaves de estanque chilenas",
+     "Anuncio sin promesas de salud: solo accesorio de baño",
+     "Revisar INAPI por patente/diseño",
+     "Info en español, garantía legal y precio total visibles"
+    ]
+   },
+   "riesgos": [
+    "Rival barato en MercadoLibre ($14.790-28.390, modelos parecidos, +1.000 vendidos)",
+    "Mayorista pide MOQ 100 (~US$1.000), más que la plata del dueño",
+    "Fugas o no calzar con el WC: revisar reseñas"
+   ],
+   "cuenta_rapida": {
+    "base": "costo local MercadoLibre $15.190 (precio público, parecido), precio $54.990",
+    "pasa": true,
+    "ganancia_medio": 13746,
+    "ganancia_pesimista": -944,
+    "con_llevas_2_pedido_promedio": 14478,
+    "nota": "estimado"
+   },
+   "estado": "busca_proveedor",
+   "motivo": "",
+   "creado": "2026-12-22",
+   "historial": [
+    {
+     "fecha": "2026-12-22",
+     "nota": "Pasa filtro con riesgo (marca Bizoni, fugas, Meta higiene). Cuenta rápida pasa con costo local. Buscador: proveedor chileno o mayorista de 10-30 u. con factura, y confirmar si el modelo de ML es equivalente al de Bizoni."
+    }
+   ]
   }
  ]
 }
