@@ -4,32 +4,32 @@
  "productos": [
   {
    "id": "M-001",
-   "nombre": "Pack mochila de viaje + organizadores de maleta",
+   "nombre": "Mochila de viaje negra de cabina (sola o con banano para documentos)",
    "estado": "en la mira",
    "fecha": "2026-12-22",
    "precio_venta_clp": 59990,
-   "por_que": "Es de lo poco que en MercadoLibre se vende caro sin que lo barato lo hunda: varias mochilas de viaje a $50.724–81.390, con +1.000 vendidas y nota 4,9. La tienda Xclusive vende justo este pack a $62.290 (+500 vendidos, nota 4,9).",
+   "por_que": "Las mochilas de viaje son de lo poco que se vende caro y sostiene el precio: Xclusive $62.990 (+1.000 vendidas, nota 4,9), Vancropak $50.724, Kippi $57.990, y MENNT la anuncia desde agosto a $59.990. Colorina vende por mayor una negra de buen aspecto a $14.161 con IVA. No apareció este mismo modelo entre las 64 publicaciones de MercadoLibre comparadas por foto.",
    "opciones": [
     {
-     "nombre": "Mochila de viaje no expandible + 6 organizadores",
-     "costo_clp": 16065,
-     "detalle": "$12.138 + $3.927 con IVA",
-     "ganancia_medio": 15962,
-     "pesimista": -2324,
+     "nombre": "Mochila negra sola",
+     "costo_clp": 14161,
+     "detalle": "$14.161 con IVA",
+     "ganancia_medio": 17562,
+     "pesimista": -420,
      "pasa": true,
-     "minimo_clp": 96390,
-     "url": "https://www.colorina.cl/product-page/mochilas-para-viaje-no-expantible",
-     "foto": "https://static.wixstatic.com/media/217284_0fa296f134fd4cd7a1b607e98fbf962c~mv2.jpg"
+     "minimo_clp": 84966,
+     "url": "https://www.colorina.cl/product-page/mochila-de-viaje-expadible-dnd260699031",
+     "foto": "https://static.wixstatic.com/media/217284_b97f7a32db0247d0bf7427ab24c33405~mv2.jpg"
     },
     {
-     "nombre": "Mochila negra expandible + 6 organizadores (la más parecida a la que se vende caro)",
-     "costo_clp": 18088,
-     "detalle": "$14.161 + $3.927 con IVA",
-     "ganancia_medio": 14262,
-     "pesimista": -4347,
-     "pasa": false,
-     "minimo_clp": 108528,
-     "url": "https://www.colorina.cl/product-page/mochila-de-viaje-expadible-dnd260699031",
+     "nombre": "Mochila negra + banano para documentos",
+     "costo_clp": 16184,
+     "detalle": "$14.161 + $2.023 con IVA",
+     "ganancia_medio": 15862,
+     "pesimista": -2443,
+     "pasa": true,
+     "minimo_clp": 97104,
+     "url": "https://www.colorina.cl/product-page/banano-lona-lisa-gcx260533012",
      "foto": "https://static.wixstatic.com/media/217284_b97f7a32db0247d0bf7427ab24c33405~mv2.jpg"
     }
    ],
@@ -48,49 +48,66 @@
      "que": "Pack Garmento 32 L, $42.740 (el pack parecido más barato)",
      "url": "https://listado.mercadolibre.cl/pack-mochila-viaje-expandible-organizadores",
      "fecha": "2026-12-22"
+    },
+    {
+     "que": "Mochila Xclusive Grand Travel sola, $62.990, +1.000 vendidas, nota 4,9",
+     "url": "https://www.mercadolibre.cl/p/MLC2179083660",
+     "fecha": "2026-12-22"
+    },
+    {
+     "que": "Genéricas expandibles de línea parecida: $40.799 a $49.990",
+     "url": "https://listado.mercadolibre.cl/mochila-viaje-expandible-cabina-impermeable_PriceRange_20000-50000_NoIndex_True",
+     "fecha": "2026-12-22"
+    },
+    {
+     "que": "En AliExpress las expandibles de ese estilo cuestan $38.100 a $57.100 por unidad",
+     "url": "https://es.aliexpress.com/w/wholesale-expandable-travel-backpack-40l-carry-on-black.html?sortType=total_tranpro_desc",
+     "fecha": "2026-12-22"
     }
    ],
    "calidad": {
     "caro": "Pack Xclusive: 45×30×24 cm, de 29 a 39 litros, cierres metálicos, resiste agua, puerto USB, 8 organizadores. Vancropak: nailon y poliéster, 1,08 kg.",
-    "nuestro": "Colorina publica solo fotos: material, peso, litros, cierres y si resiste agua están sin confirmar.",
+    "nuestro": "En las 13 fotos del proveedor se ve tela tejida firme, doble cierre con tiradores que parecen metálicos, compartimento para zapatos, puerto USB y USB-C, correa de pecho, espalda acolchada y banda para la maleta. Sin confirmar: material exacto, peso, litros, si resiste agua y si de verdad se agranda (las fotos no lo muestran). Medida estimada por la hoja A4 de una foto: unos 47×28 cm.",
     "igual_que_el_caro": "sin confirmar",
     "quejas": [
      "un comprador del pack caro esperaba cierres más robustos",
      "agrandada se ve muy abultada"
     ],
     "como_ser_mejores": [
-     "cierres gruesos y probados",
+     "probar los cierres: es la queja del pack caro",
      "medidas reales comparadas con las que acepta cada aerolínea",
-     "foto de todo lo que cabe adentro",
-     "8 piezas en vez de 6"
+     "video metiendo zapatos, notebook y ropa para 4 días",
+     "mostrar el USB-C, que las baratas casi no muestran"
     ]
    },
    "riesgos": [
-    "mochilas sueltas parecidas desde $14.948 y sets de organizadores desde $5.680 en MercadoLibre: el pack tiene que verse claramente mejor",
-    "se compra de a 6 unidades y hay que guardarlas y despacharlas: no es envío directo desde Dropi",
+    "hay mochilas de cabina negras de otros modelos desde $16.566 en MercadoLibre: el anuncio tiene que mostrar por qué esta es mejor",
+    "si no se agranda de verdad, vale menos y no se puede anunciar como expandible",
+    "se compra de a 6 y hay que guardarlas y despacharlas: no es envío directo desde Dropi",
     "el despacho de $7.300 es estimado"
    ],
    "falta": [
-    "confirmar material, peso, litros y cierres de la mochila",
-    "encontrar la expandible a $12.700 o menos con IVA, para que también pase la cuenta",
-    "ver anuncios de packs de viaje activos 30 días o más en Chile"
+    "confirmar material, peso, litros, si resiste agua y si se agranda",
+    "encontrar teléfono o WhatsApp público de Colorina",
+    "leer de qué se quejan los compradores de mochilas caras"
    ],
    "tareas": [
     {
      "n": 1,
      "quien": "buscador",
-     "que": "Confirmar material, peso, litros y cierres de la mochila (foto y ficha del proveedor, o el mismo modelo en otro sitio)",
+     "que": "Confirmar material, peso, litros, si resiste agua y si se agranda la mochila Colorina DND260699031 (buscar el mismo modelo por foto en otros sitios)",
      "estado": "pendiente",
      "creada": "2026-12-22",
-     "resultado": ""
+     "resultado": "Avance: las 13 fotos muestran buena terminación; faltan los datos escritos"
     },
     {
      "n": 2,
      "quien": "buscador",
      "que": "Encontrar la mochila expandible a $12.700 o menos con IVA, de calidad parecida a la que se vende caro",
-     "estado": "pendiente",
+     "estado": "hecha",
      "creada": "2026-12-22",
-     "resultado": ""
+     "resultado": "No hizo falta más barata: sola ($14.161) o con banano ($16.184) ya pasa la cuenta a $59.990",
+     "fecha": "2026-12-22"
     },
     {
      "n": 3,
@@ -108,11 +125,36 @@
      "estado": "pendiente",
      "creada": "2026-12-22",
      "resultado": ""
+    },
+    {
+     "n": 5,
+     "quien": "buscador",
+     "que": "Encontrar el contacto público de Colorina (WhatsApp, teléfono o correo), su despacho y si da factura",
+     "estado": "pendiente",
+     "creada": "2026-12-22",
+     "resultado": ""
     }
-   ]
+   ],
+   "actualizado": "2026-12-22"
   }
  ],
  "revisados_y_fuera": [
+  {
+   "nombre": "Mochila viral de TikTok 40 L (gris, rosada, negra)",
+   "por_que": "buenos datos (poliéster, 1,1 kg, 46×31×20 cm) y $15.280 al por mayor, pero el mismo tipo está en MercadoLibre a $12.667–22.990."
+  },
+  {
+   "nombre": "Mochila no expandible verde + organizadores",
+   "por_que": "la cuenta pasaba, pero se parece mucho a la viral barata."
+  },
+  {
+   "nombre": "Set de 15 cuchillos de acero alemán",
+   "por_que": "se vende a $67.890 y nadie lo copia barato, pero la fábrica cobra US$27,7–36 antes del envío: no da la cuenta."
+  },
+  {
+   "nombre": "Manta de peso 8 kg",
+   "por_que": "$59.990 y +1.000 vendidas, pero no hay proveedor en Chile y el envío de 8 kg es caro."
+  },
   {
    "nombre": "Limpiador a vapor de mano amarillo",
    "por_que": "uno lo vende a $49.990 (+1.000), pero el mismo está a $17.596. En Dropi cuesta $15.500."

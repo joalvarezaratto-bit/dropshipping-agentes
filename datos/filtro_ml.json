@@ -714,6 +714,50 @@
      "url": "https://articulo.mercadolibre.cl/MLC-38203373"
     }
    ]
+  },
+  {
+   "nombre": "Mochila de viaje negra expandible con banano (Colorina DND260699031)",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 59990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 40799,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 40799,
+    "unidades": 1,
+    "url": "https://listado.mercadolibre.cl/mochila-viaje-expandible-cabina-impermeable_PriceRange_20000-50000_NoIndex_True"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 40799,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/mochila-viaje-expandible-cabina-impermeable_PriceRange_20000-50000_NoIndex_True"
+    }
+   ]
+  },
+  {
+   "nombre": "Mochila viral de cabina 40 L con USB y portazapatos (Solo Mayorista 6003193)",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 59990,
+   "unidades": 1,
+   "resultado": "NO",
+   "rival_equivalente_clp": 16983,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 16983,
+    "unidades": 1,
+    "url": "https://listado.mercadolibre.cl/mochila-viaje-usb-compartimento-zapatos"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 16983,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/mochila-viaje-usb-compartimento-zapatos"
+    }
+   ]
   }
  ]
 }

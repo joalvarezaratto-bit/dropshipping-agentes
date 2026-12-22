@@ -110,3 +110,10 @@ Se comparó lo caro contra lo barato en 31 búsquedas de MercadoLibre. Lo que se
 - **Lo que sí aguanta es la mochila de viaje y su pack.** Varios vendedores a $50.724–81.390 con +1.000 ventas y nota 4,9, aunque hay mochilas de $14.948. La gente paga por materiales, medidas de cabina y un pack completo.
 - **El pack se defiende mejor que el producto suelto**, porque cuesta más compararlo.
 - Las pistas abiertas quedan en `piso_ml.py abiertos`: lava tapicería, micrófonos dobles, monitor de bebé, cuna colecho.
+
+## Segundo barrido, 29 categorías más (2026-12-22, noche)
+- **Comparar por foto, no por nombre.** "Mochila de cabina expandible" va de $16.566 a $62.990, y son modelos distintos. La viral de TikTok está a $12.667–22.990; las de línea más sobria a $40.799–62.990. Truco: poner las fotos de los resultados en una sola hoja y mirar cuál es la nuestra.
+- **La calidad de verdad cuesta en fábrica.** El set de cuchillos de acero alemán no tiene copia barata, pero la fábrica cobra US$27,7–36.
+- **Un regalo chico ayuda más que uno grande.** Con banano ($2.023) la mochila pasa la cuenta; con 6 organizadores ($3.927), no.
+- **Abrir la ficha completa del mayorista.** Colorina no escribe datos, pero tiene 13 fotos con cierres, tela y bolsillos.
+- Sin nada que sirviera: accesorios de moto, camping cooler, mascotas, bebé, escritorio, uñas, café, telescopio, caja fuerte, sábanas y cojines.
