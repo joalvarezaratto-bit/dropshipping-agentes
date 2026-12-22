@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Busco contacto de Colorina y datos de la mochila",
- "actualizado": "2026-12-22T22:10:05Z",
+ "estado": "listo",
+ "haciendo": "Sin productos esperando proveedor. Mochila M-001: contacto de Colorina encontrado; la misma foto se vende en MercadoLibre a 18.990",
+ "actualizado": "2026-12-22T22:13:16Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -13,8 +13,8 @@
   },
   {
    "inicio": "2026-12-22T22:09:54Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-22T22:13:16Z",
+   "resumen": "Sin productos esperando proveedor. Mochila M-001: contacto de Colorina encontrado; la misma foto se vende en MercadoLibre a 18.990",
    "pasos": [
     {
      "hora": "2026-12-22T22:09:54Z",
