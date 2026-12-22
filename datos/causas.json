@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-12-22",
+ "ganadores_descartados": 41,
+ "packs_que_no_pasan": 68,
+ "causas": [
+  {
+   "causa": "Nadie compraría 2 o 3",
+   "ganadores": 0,
+   "packs": 38
+  },
+  {
+   "causa": "La cuenta no da",
+   "ganadores": 5,
+   "packs": 28
+  },
+  {
+   "causa": "Regla antigua: 4 veces el costo",
+   "ganadores": 15,
+   "packs": 0
+  },
+  {
+   "causa": "Más barato en otra tienda",
+   "ganadores": 12,
+   "packs": 2
+  },
+  {
+   "causa": "No se puede vender (legal)",
+   "ganadores": 8,
+   "packs": 0
+  },
+  {
+   "causa": "Otra",
+   "ganadores": 1,
+   "packs": 0
+  }
+ ],
+ "que_cambiaria": {
+  "packs_con_costo_real": 19,
+  "pasan_hoy": 2,
+  "pasan_sin_minimo_45000": 2,
+  "pasan_si_todo_sale_optimista": 7
+ },
+ "regla_vieja": {
+  "revisados_de_nuevo": 14,
+  "pasarian_hoy": [
+   {
+    "id": "G-024",
+    "nombre": "Percha multicapa plegable para pantalones (5 en 1, acero, clips antideslizantes) pack x3",
+    "precio_chile": 24990,
+    "costo_estimado": 6942,
+    "unidades": 3,
+    "precio": 59990,
+    "margen_medio_pct": 21.7
+   }
+  ]
+ },
+ "nota": "Causas clasificadas por palabras (guía). 'Pasar' es solo la cuenta: no mira si hay alguien más barato ni lo legal."
+}

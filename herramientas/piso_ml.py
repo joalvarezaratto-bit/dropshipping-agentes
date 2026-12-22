@@ -28,7 +28,7 @@ from espia import PROHIBIDO
 ARCH = os.path.join(RAIZ, "datos", "piso_ml.json")
 HOY = dt.date.today().isoformat()
 MIN, MAX, VENDIDOS = 45000, 59990, 500
-MARCAS = re.compile(r"\b(dewalt|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|total|philips|oster|xiaomi|samsung|"
+MARCAS = re.compile(r"\b(dewalt|ingco|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|total|philips|oster|xiaomi|samsung|"
                     r"apple|sony|jbl|logitech|catit|nike|adidas|lego|tefal|tramontina|braun|oral-b|gamma|ninja|karcher|k[aä]rcher|siegen|thomas|ursus)\b", re.I)
 VACIAS = set("de para con y a la el en los las sin por color negro negra blanco blanca rojo verde azul gris amarillo rosa incluye envio gratis "
              "profesional portatil nuevo original set kit pack".split())

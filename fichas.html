@@ -42,6 +42,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px
 <div class="row" id="equipo"></div>
 <div id="semana"></div>
 <div id="salud"></div>
+<div id="causas"></div>
 
 <h2>Listas para decidir <span id="pausa" class="sub"></span></h2>
 <div id="listas"></div>
@@ -133,6 +134,12 @@ function ficha(f){
  $("salud").innerHTML=`<div class="card"><b>Revisor de salud</b> <b class="${col}">${esc(txt)}</b> <span class="sub">· revisado ${esc(String(S.fecha).slice(0,16).replace("T"," "))} UTC · ${c.en_busca_proveedor||0} esperando proveedor · tiendas seguidas revisadas ${c.tiendas_revisadas||0}/${c.tiendas_seguidas||0} · pistas pendientes ${c.pistas_pendientes||0} · señales del espía ${c.senales_espia||0} · packs probados ${c.packs_probados||0} (pasan ${c.packs_que_pasan||0}) · en lista de espera ${c.en_espera||0}</span>
  ${pr.length?`<ul style="margin:6px 0 0">${pr.map(p=>`<li><b class="${p.nivel=="grave"?"bad":"warn"}">${esc(p.quien)}</b>: ${esc(p.que)}${p.arreglo?` <span class="sub">→ ${esc(p.arreglo)}</span>`:""}</li>`).join("")}</ul>`:""}
  ${RD&&RD.fuentes&&RD.fuentes.length?`<p class="sub" style="margin:8px 0 2px">Qué fuente de búsqueda rinde (por candidato):</p><table><tr><th>Fuente</th><th>Candidatos</th><th>Siguen vivos</th><th>Con ficha</th><th>Puntaje prom.</th></tr>${RD.fuentes.map(f=>`<tr><td>${esc(f.fuente)}</td><td>${f.candidatos}</td><td>${f.sobreviven_turno}</td><td>${f.con_ficha}</td><td>${f.puntaje_promedio}</td></tr>`).join("")}</table><p class="sub">${esc(RD.consejo||"")}</p>`:""}</div>`})();
+(async()=>{const K=await j("causas.json",null);if(!K)return;const q=K.que_cambiaria||{},rv=(K.regla_vieja||{}).pasarian_hoy||[];
+ $("causas").innerHTML=`<div class="card"><b>Por qué se caen los productos</b> <span class="sub">· ${K.ganadores_descartados} productos descartados y ${K.packs_que_no_pasan} packs que no pasaron · ${esc(K.fecha)}</span>
+ <table><tr><th>Causa principal</th><th>Productos</th><th>Packs</th></tr>${(K.causas||[]).map(c=>`<tr><td>${esc(c.causa)}</td><td>${c.ganadores}</td><td>${c.packs}</td></tr>`).join("")}</table>
+ <p><b>¿Qué tendría que cambiar?</b> De ${q.packs_con_costo_real} packs con costo comprobado, hoy pasan la cuenta <b>${q.pasan_hoy}</b>. Sin tu mínimo de $45.000 pasarían <b>${q.pasan_sin_minimo_45000}</b>. Si el anuncio, el envío y los rechazos salieran como en el escenario optimista, tendrían 20% o más de ganancia <b>${q.pasan_si_todo_sale_optimista}</b>.</p>
+ ${rv.length?`<p class="sub">Cayeron por una regla antigua y hoy pasarían la cuenta: ${rv.map(x=>esc(x.nombre)).join("; ")}. El Cazador los revisa de nuevo.</p>`:""}
+ <p class="sub">Es solo la cuenta: no mira si otra tienda vende más barato ni lo legal. Causas clasificadas por palabras, como guía.</p></div>`})();
 (async()=>{const A=await j("analisis.json",{productos:[]});const ps=(A.productos||[]).slice().sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
  if(!ps.length){$("analisis").innerHTML=`<div class="card sub">Todavía ninguno. El Analista corre en tu Mac a las 14:00 y 22:00 y revisa los mejores productos del equipo.</div>`;return}
  const col={alto:"bad",medio:"warn",bajo:"ok"};
