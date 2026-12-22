@@ -22,23 +22,22 @@
 ---
 
 ## Lección 2 · Dónde se va la plata de una venta
-Ejemplo: un producto que vendes a **$39.990** y que en Dropi cuesta **$7.000** (estimado):
+Ejemplo: un producto que vendes a **$49.990** y que en Dropi cuesta **$8.800** (cuenta rehecha el 2026-12-22 con el envío cotizado en Dropi):
 
 | Concepto | Cuánto | Qué es |
 |---|---|---|
-| Lo que paga el cliente | $39.990 | |
-| Producto (proveedor) | −$7.000 | el costo en Dropi |
-| Envío | −$5.000 | (ejemplo antiguo: el 2026-12-22 Dropi cotizó ~$7.300 promedio, así que quedaría menos) |
-| Comisión por cobrar | −$1.200 | ~3% (estimado) |
-| Rechazos | −$2.500 | los envíos de ida y vuelta de los pedidos que no se pagan, repartidos entre los que sí (estimado, 20% de rechazo) |
+| Lo que paga el cliente | $49.990 | |
+| Producto (proveedor) | −$8.800 | el costo en Dropi |
+| Envío | −$7.300 | promedio del país; Dropi no cobra otra comisión por recaudar |
+| Rechazos | −$3.650 | ida y vuelta de los pedidos que no se pagan, repartidos entre los que sí (estimado, 20% de rechazo) |
 | Anuncio | −$7.500 | $6.000 por pedido, repartido entre los que sí se entregan (estimado) |
-| IVA | −$5.267 | el 19% que va al Estado (menos el IVA del producto si hay factura) |
-| **Te queda** | **$11.523 (28,8%)** | |
+| IVA | −$6.577 | el 19% que va al Estado (menos el IVA del producto si hay factura) |
+| **Te queda** | **$16.163 (32%)** | |
 
-**Lo importante:** de cada $40.000 que paga el cliente, a ti te quedan unos $11.500. Casi 3 de cada 4 pesos se van en costos.
-**Por eso el precio importa:** con un producto de $25.000 los costos fijos (envío, anuncio, rechazos) son casi los mismos, y no queda nada. Por eso buscamos productos de **$35.000 o más**.
-**Ojo:** estos números son el caso "normal". Si todo sale mal (anuncio $12.000, 30% de rechazo, envío más caro, sin factura), este mismo producto **pierde** ~$4.600 por venta. Por eso preferimos productos de $45.000–60.000: aguantan aunque salga mal (detalle en la guía 5).
-**Repaso:** si el anuncio sube a $10.000 por pedido, ¿cuánto queda? (respuesta: ~$6.500; la calculadora lo hace).
+**Lo importante:** de cada $50.000 que paga el cliente, a ti te quedan unos $16.000. Unos 2 de cada 3 pesos se van en costos.
+**Por eso el precio importa:** en un producto barato el envío, el anuncio y los rechazos cuestan casi lo mismo, y no queda nada. Por eso buscamos productos de **$45.000 a $60.000**.
+**Ojo:** este es el caso "normal". Si todo sale mal (anuncio $12.000, 30% de rechazo, envío más caro, sin factura), este mismo producto **pierde** unos $3.000 por venta (detalle en la guía 5).
+**Repaso:** si el anuncio sube a $10.000 por pedido, ¿cuánto queda? (respuesta: ~$11.200; la calculadora lo hace).
 
 ---
 

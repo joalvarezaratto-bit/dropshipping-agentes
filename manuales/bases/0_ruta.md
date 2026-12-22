@@ -1,6 +1,6 @@
 # Bases 0 · La ruta en una página (empieza aquí)
 
-> Hay 13 guías y 34 pasos tuyos. No hay que hacerlos todos juntos ni leerlo todo de una vez. Esta es la ruta, **semana a semana**, pensada para alguien con trabajo: unas **3 a 4 horas por semana**.
+> Hay 14 guías. No hay que hacerlos todos juntos ni leerlo todo de una vez. Esta es la ruta, **semana a semana**, pensada para alguien con trabajo: unas **3 a 4 horas por semana**.
 > Regla de oro: **no se gasta en anuncios hasta terminar la semana 5.** Hasta entonces el gasto es solo lo de partida (chip, trámites, contador).
 
 ## Semana 1 · Decidir y entender (≈ 2 h, $0)
@@ -28,6 +28,7 @@
 - ⬜ Cuenta del banco solo para el negocio; separar la plata de las 3 pruebas + $20.000 de reserva para Dropi. (guías 6 y 10)
 - ⬜ Pedido de práctica en Dropi Academy (sin pagar). (guía 6)
 - ⬜ Leer la guía 6 (día a día), la 11 (qué hacer si algo sale mal) y la 12 (tu primer anuncio).
+- ⬜ Aprender la guía 13: comprar poco y vender en MercadoLibre (solo aprender, sin comprar).
 - ⬜ Bajar CapCut y practicar un video de 20 segundos con algo de la casa. (guía 12)
 
 ## Semana 5 · Elegir el primer producto (≈ 1 h tuya)

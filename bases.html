@@ -24,7 +24,7 @@ a{color:var(--accent)}hr{display:none}li{margin:4px 0}
 <article id="doc">Cargando…</article>
 </main>
 <script>
-const GUIAS=[["0_ruta","0 · Empieza aquí"],["1_curso","1 · Aprender"],["2_en_regla","2 · En regla"],["3_cuentas","3 · Cuentas"],["4_numeros","4 · Números reales"],["5_cotizar","5 · Cotizar"],["6_dia_a_dia","6 · Día a día"],["7_expertos","7 · Expertos"],["8_precio","8 · Precio"],["9_kit_partida","9 · Kit de partida"],["10_vale_la_pena","10 · ¿Vale la pena?"],["11_problemas","11 · Si algo sale mal"],["12_primer_anuncio","12 · Primer anuncio"]];
+const GUIAS=[["0_ruta","0 · Empieza aquí"],["1_curso","1 · Aprender"],["2_en_regla","2 · En regla"],["3_cuentas","3 · Cuentas"],["4_numeros","4 · Números reales"],["5_cotizar","5 · Cotizar"],["6_dia_a_dia","6 · Día a día"],["7_expertos","7 · Expertos"],["8_precio","8 · Precio"],["9_kit_partida","9 · Kit de partida"],["10_vale_la_pena","10 · ¿Vale la pena?"],["11_problemas","11 · Si algo sale mal"],["12_primer_anuncio","12 · Primer anuncio"],["13_version_chica","13 · Versión chica"]];
 const f=(new URLSearchParams(location.search).get("f"))||"0_ruta";
 document.getElementById("nav").innerHTML=GUIAS.map(([k,t])=>`<a href="?f=${k}" class="${k==f?"on":""}">${t}</a>`).join("");
 const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
