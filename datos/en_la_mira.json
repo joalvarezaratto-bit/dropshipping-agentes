@@ -63,12 +63,22 @@
      "que": "En AliExpress las expandibles de ese estilo cuestan $38.100 a $57.100 por unidad",
      "url": "https://es.aliexpress.com/w/wholesale-expandable-travel-backpack-40l-carry-on-black.html?sortType=total_tranpro_desc",
      "fecha": "2026-12-22"
+    },
+    {
+     "que": "Misma foto en MercadoLibre a $18.990 (vendedor con +50 ventas; ficha dice 30 L, impermeable)",
+     "url": "https://www.mercadolibre.cl/mochila-expansible-con-espacio-para-zapatilla-impermeable/up/MLCU6012246850",
+     "fecha": "2026-12-22"
+    },
+    {
+     "que": "Ficha de fábrica del mismo modelo (WGX-1922): 40×25×20 cm, 0,85 kg, 1680D, mínimo de prueba 20 unidades",
+     "url": "https://www.wgxbags.com/product/custom-1680d-convertible-travel-backpack-with-shoe-compartment-wgx-1922/",
+     "fecha": "2026-12-22"
     }
    ],
    "calidad": {
     "caro": "Pack Xclusive: 45×30×24 cm, de 29 a 39 litros, cierres metálicos, resiste agua, puerto USB, 8 organizadores. Vancropak: nailon y poliéster, 1,08 kg.",
-    "nuestro": "En las 13 fotos del proveedor se ve tela tejida firme, doble cierre con tiradores que parecen metálicos, compartimento para zapatos, puerto USB y USB-C, correa de pecho, espalda acolchada y banda para la maleta. Sin confirmar: material exacto, peso, litros, si resiste agua y si de verdad se agranda (las fotos no lo muestran). Medida estimada por la hoja A4 de una foto: unos 47×28 cm.",
-    "igual_que_el_caro": "sin confirmar",
+    "nuestro": "Misma foto que el modelo WGX-1922 de la fábrica WGX Bags (https://www.wgxbags.com/product/custom-1680d-convertible-travel-backpack-with-shoe-compartment-wgx-1922/, visto 2026-12-22): 40×25×20 cm (unos 20 litros), 0,85 kg, nailon balístico 1680D, resiste salpicaduras (no es impermeable), apertura completa tipo maleta, bolsillo inferior para zapatos, compartimento acolchado para notebook de hasta 14 pulgadas, conexión USB, correa de pecho, asa lateral y banda para la maleta. La ficha de fábrica no dice que se agrande. Sin confirmar: que la de Colorina sea de esa misma fábrica y no una copia (Colorina no publica material, peso ni medidas).",
+    "igual_que_el_caro": "no",
     "quejas": [
      "un comprador del pack caro esperaba cierres más robustos",
      "agrandada se ve muy abultada"
@@ -78,17 +88,20 @@
      "medidas reales comparadas con las que acepta cada aerolínea",
      "video metiendo zapatos, notebook y ropa para 4 días",
      "mostrar el USB-C, que las baratas casi no muestran"
-    ]
+    ],
+    "prueba": "Ficha de fábrica del modelo de la misma foto: 20 litros y sin expansión, contra 29–39 litros expandible del pack Xclusive y 40 L de Vancropak."
    },
    "riesgos": [
+    "la misma foto se vende en MercadoLibre Chile a $18.990 (https://www.mercadolibre.cl/mochila-expansible-con-espacio-para-zapatilla-impermeable/up/MLCU6012246850 y https://www.mercadolibre.cl/mochila-para-laptop-156-capacidad-40-litros/up/MLCU3457175335, vistos 2026-12-22): a $59.990 no se sostiene",
+    "según la ficha de fábrica tiene unos 20 litros y no se agranda: no se puede anunciar como expandible ni compararla con las de 40 L",
+    "Colorina vende el pack de 6 en colores surtidos: no se puede elegir solo negras sin preguntar",
     "hay mochilas de cabina negras de otros modelos desde $16.566 en MercadoLibre: el anuncio tiene que mostrar por qué esta es mejor",
-    "si no se agranda de verdad, vale menos y no se puede anunciar como expandible",
     "se compra de a 6 y hay que guardarlas y despacharlas: no es envío directo desde Dropi",
     "el despacho de $7.300 es estimado"
    ],
    "falta": [
-    "confirmar material, peso, litros, si resiste agua y si se agranda",
-    "encontrar teléfono o WhatsApp público de Colorina",
+    "que el Juez decida si sigue: mismo modelo a $18.990 en MercadoLibre",
+    "si sigue: preguntar a Colorina si es el modelo de 40×25×20 cm, si hay pack solo negro, despacho y factura",
     "leer de qué se quejan los compradores de mochilas caras"
    ],
    "tareas": [
@@ -96,9 +109,10 @@
      "n": 1,
      "quien": "buscador",
      "que": "Confirmar material, peso, litros, si resiste agua y si se agranda la mochila Colorina DND260699031 (buscar el mismo modelo por foto en otros sitios)",
-     "estado": "pendiente",
+     "estado": "hecha",
      "creada": "2026-12-22",
-     "resultado": "Avance: las 13 fotos muestran buena terminación; faltan los datos escritos"
+     "resultado": "La misma foto es el modelo WGX-1922 de la fábrica WGX Bags: 40×25×20 cm (unos 20 litros), 0,85 kg, nailon 1680D, solo resiste salpicaduras, notebook hasta 14 pulgadas y la ficha NO dice que se agrande (https://www.wgxbags.com/product/custom-1680d-convertible-travel-backpack-with-shoe-compartment-wgx-1922/). Colorina no publica ningún dato escrito; falta confirmar con ellos que su mochila es esa misma. Ojo: la misma foto se vende en MercadoLibre a $18.990 (https://www.mercadolibre.cl/mochila-expansible-con-espacio-para-zapatilla-impermeable/up/MLCU6012246850).",
+     "fecha": "2026-12-22"
     },
     {
      "n": 2,
@@ -130,6 +144,15 @@
      "n": 5,
      "quien": "buscador",
      "que": "Encontrar el contacto público de Colorina (WhatsApp, teléfono o correo), su despacho y si da factura",
+     "estado": "hecha",
+     "creada": "2026-12-22",
+     "resultado": "WhatsApp y teléfono +56 9 7274 6401, fijo +56 2 2689 4453, correo colorinacl@hotmail.com, tienda en San Alfonso 299, locales 35 y 36, Estación Central (lunes a viernes 10 a 19, sábado 10 a 15) (https://www.colorina.cl/contactanos). No publican costo de despacho ni si dan factura (las políticas hablan de boleta): hay que preguntarlo. El pack de 6 viene en colores surtidos, no todas negras.",
+     "fecha": "2026-12-22"
+    },
+    {
+     "n": 6,
+     "quien": "juez",
+     "que": "Revisar si M-001 sigue en la mira: la misma foto de la mochila se vende en MercadoLibre a $18.990 y la ficha de fábrica dice 20 litros y no expandible, lejos de las que se venden a $59.990",
      "estado": "pendiente",
      "creada": "2026-12-22",
      "resultado": ""
@@ -152,6 +175,37 @@
     {
      "que": "Cierres y tela",
      "url": "https://static.wixstatic.com/media/217284_72807c2b1bb04c6f8995c8035734ddcd~mv2.jpg"
+    }
+   ],
+   "contactos": [
+    {
+     "nombre": "Colorina (mayorista, Estación Central)",
+     "web": "https://www.colorina.cl/contactanos",
+     "whatsapp": "+56 9 7274 6401",
+     "telefono": "+56 2 2689 4453",
+     "correo": "colorinacl@hotmail.com",
+     "direccion": "San Alfonso 299, locales 35 y 36, Estación Central",
+     "fecha": "2026-12-22"
+    },
+    {
+     "nombre": "WGX Bags (fábrica, Baoding, China)",
+     "web": "https://www.wgxbags.com/product/custom-1680d-convertible-travel-backpack-with-shoe-compartment-wgx-1922/",
+     "whatsapp": "+86 153 3661 8351",
+     "correo": "Leo@wgxbags.com",
+     "como": "mínimo de prueba 20 unidades; precio solo por cotización",
+     "fecha": "2026-12-22"
+    }
+   ],
+   "mensajes": [
+    {
+     "para": "Colorina (WhatsApp +56 9 7274 6401)",
+     "idioma": "es",
+     "texto": "Hola, me interesa la mochila de viaje DND260699031. ¿Me confirma el material, el peso, las medidas y los litros? ¿Se agranda con cierre o no? ¿Resiste agua? ¿El pack de 6 puede ser solo en negro? ¿Tienen stock, entregan factura, y cuánto cuesta el despacho dentro de Santiago? ¿Me puede enviar fotos reales del producto (no de catálogo) y de los cierres? Gracias."
+    },
+    {
+     "para": "WGX Bags (Leo@wgxbags.com / WhatsApp +86 153 3661 8351)",
+     "idioma": "en",
+     "texto": "Hello, I am interested in your travel backpack WGX-1922 (black). Please quote the unit price for 20, 30 and 50 pieces, shipping cost to Santiago, Chile by courier, and delivery time. Is there an expandable version? What brand are the zippers? Can you send real photos of the product and the price of one sample? Thank you."
     }
    ]
   }
