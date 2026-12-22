@@ -137,6 +137,11 @@ for e in espera:
         p("aviso", "Cazador", f"{e['id']} '{e['nombre'][:40]}' tocaba revisarlo el {e['revisar']}", "espera.py vencidos (paso 3a de cazar.md)")
 packs = (leer("packs.json") or {}).get("packs", [])
 
+# 6c. Candidatos nuevos sin pasar por MercadoLibre
+for c in cand:
+    if str(c.get("fecha", "")) >= "2026-12-23" and not (c.get("filtro_ml") or {}).get("resultado"):
+        p("aviso", "Cazador", f"{c.get('id')} anotado sin pasar el filtro de MercadoLibre", "sección 'Filtro de MercadoLibre' de cazar.md")
+
 # 7. ¿Los agentes están corriendo?
 rondas = caza.get("rondas", [])
 if rondas:
