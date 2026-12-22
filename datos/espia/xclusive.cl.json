@@ -1,0 +1,577 @@
+{
+ "tienda": "xclusive.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-21",
+   "productos": 44,
+   "mas_vendidos": [
+    "executive-travel-bag",
+    "air-backpack",
+    "mochila-nomad",
+    "professional-photography-backpack",
+    "everyday-prime-backpack",
+    "urban-backpack",
+    "slim-backpack",
+    "daily-backpack",
+    "prime-backpack",
+    "executive-backpack",
+    "billetera-modelo-deluxe",
+    "billetera-modelo-airtag",
+    "10_3e96737e-4350-458d-8c76-c7489d562cd5.png",
+    "blackbird-carry-on",
+    "maleta-venture-carry-on",
+    "maleta-venture-mediana",
+    "maleta-venture-de-bodega",
+    "set-completo-3-maletas-venture",
+    "prestige-bag",
+    "atlas-duffle-bag"
+   ],
+   "senales": 2,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "cojin-de-viaje": {
+   "t": "Cojín de viaje",
+   "creado": "2026-12-17",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 19990.0
+   },
+   "puestos": {},
+   "estado": "agotado",
+   "tachado": 29990.0
+  },
+  "funda-notebook-onyx": {
+   "t": "Funda Notebook Onyx",
+   "creado": "2026-09-07",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 26990.0
+   },
+   "puestos": {
+    "2026-12-21": 26
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "atlas-duffle-bag": {
+   "t": "Atlas Duffel Bag",
+   "creado": "2026-09-07",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 64990.0
+   },
+   "puestos": {
+    "2026-12-21": 20
+   },
+   "estado": "activo",
+   "tachado": 74990.0
+  },
+  "slim-essentials-dark-grey": {
+   "t": "Pack Slim Essentials (Dark Grey)",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 74990.0
+   },
+   "puestos": {
+    "2026-12-21": 34
+   },
+   "estado": "activo",
+   "tachado": 114970.0
+  },
+  "daily-essentials-dark-grey": {
+   "t": "Pack Daily Essentials (Dark Grey)",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 79990.0
+   },
+   "puestos": {
+    "2026-12-21": 37
+   },
+   "estado": "activo",
+   "tachado": 119970.0
+  },
+  "slim-essentials-full-black": {
+   "t": "Pack Slim Essentials (Full Black)",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 74990.0
+   },
+   "puestos": {
+    "2026-12-21": 33
+   },
+   "estado": "activo",
+   "tachado": 114970.0
+  },
+  "daily-essentials": {
+   "t": "Pack Daily Essentials (Full Black)",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 79990.0
+   },
+   "puestos": {
+    "2026-12-21": 36
+   },
+   "estado": "activo",
+   "tachado": 119970.0
+  },
+  "urban-essentials": {
+   "t": "Pack Urban Essentials",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 84990.0
+   },
+   "puestos": {
+    "2026-12-21": 31
+   },
+   "estado": "activo",
+   "tachado": 124970.0
+  },
+  "pack-executive-plus-new": {
+   "t": "Pack executive plus",
+   "creado": "2024-09-09",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 84990.0
+   },
+   "puestos": {
+    "2026-12-21": 39
+   },
+   "estado": "activo",
+   "tachado": 124970.0
+  },
+  "slim-essentials-beige": {
+   "t": "Pack Slim Essentials (Beige)",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 74990.0
+   },
+   "puestos": {
+    "2026-12-21": 35
+   },
+   "estado": "activo",
+   "tachado": 114970.0
+  },
+  "set-completo-3-maletas-venture": {
+   "t": "Set Completo 3 Maletas Venture",
+   "creado": "2026-07-22",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 299990.0
+   },
+   "puestos": {
+    "2026-12-21": 18
+   },
+   "estado": "activo",
+   "tachado": 599970.0
+  },
+  "maleta-venture-de-bodega": {
+   "t": "Maleta Venture de Bodega",
+   "creado": "2026-07-22",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 159990.0
+   },
+   "puestos": {
+    "2026-12-21": 17
+   },
+   "estado": "activo",
+   "tachado": 219990.0
+  },
+  "maleta-venture-mediana": {
+   "t": "Maleta Venture Mediana",
+   "creado": "2026-07-22",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 129990.0
+   },
+   "puestos": {
+    "2026-12-21": 16
+   },
+   "estado": "agotado",
+   "tachado": 199990.0
+  },
+  "maleta-venture-carry-on": {
+   "t": "Maleta Venture Carry On",
+   "creado": "2026-07-22",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 119990.0
+   },
+   "puestos": {
+    "2026-12-21": 15
+   },
+   "estado": "agotado",
+   "tachado": 179990.0
+  },
+  "mochila-nomad": {
+   "t": "Nomad Backpack",
+   "creado": "2026-06-10",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 79990.0
+   },
+   "puestos": {
+    "2026-12-21": 3
+   },
+   "estado": "activo",
+   "tachado": 119990.0
+  },
+  "gym-essentials": {
+   "t": "Pack Gym Essentials",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 79990.0
+   },
+   "puestos": {
+    "2026-12-21": 30
+   },
+   "estado": "activo",
+   "tachado": 119970.0
+  },
+  "pack-ultimate-traveller": {
+   "t": "Pack Ultimate Traveller",
+   "creado": "2026-05-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 219990.0
+   },
+   "puestos": {
+    "2026-12-21": 32
+   },
+   "estado": "activo",
+   "tachado": 329970.0
+  },
+  "urban-backpack": {
+   "t": "Urban Backpack",
+   "creado": "2026-05-13",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 54990.0
+   },
+   "puestos": {
+    "2026-12-21": 6
+   },
+   "estado": "activo",
+   "tachado": 64990.0
+  },
+  "daily-backpack": {
+   "t": "Daily Backpack",
+   "creado": "2026-05-13",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 49990.0
+   },
+   "puestos": {
+    "2026-12-21": 8
+   },
+   "estado": "activo",
+   "tachado": 59990.0
+  },
+  "slim-backpack": {
+   "t": "Slim Backpack",
+   "creado": "2026-05-13",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 44990.0
+   },
+   "puestos": {
+    "2026-12-21": 7
+   },
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "botella-termica-easy-flow-710-ml": {
+   "t": "Botella Térmica Easy Flow 710 ml",
+   "creado": "2026-04-28",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 17990.0
+   },
+   "puestos": {
+    "2026-12-21": 23
+   },
+   "estado": "activo",
+   "tachado": 24990.0
+  },
+  "banano-elite-cross": {
+   "t": "Banano Elite Cross",
+   "creado": "2026-03-11",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 24990.0
+   },
+   "puestos": {
+    "2026-12-21": 22
+   },
+   "estado": "agotado",
+   "tachado": 29990.0
+  },
+  "banano-elite": {
+   "t": "Banano Elite",
+   "creado": "2026-03-11",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 19990.0
+   },
+   "puestos": {
+    "2026-12-21": 21
+   },
+   "estado": "agotado",
+   "tachado": 24990.0
+  },
+  "blackbird-carry-on": {
+   "t": "Blackbird Carry On",
+   "creado": "2025-09-16",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 149990.0
+   },
+   "puestos": {
+    "2026-12-21": 14
+   },
+   "estado": "activo",
+   "tachado": 199990.0
+  },
+  "neceser": {
+   "t": "Neceser",
+   "creado": "2025-03-11",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 14990.0
+   },
+   "puestos": {
+    "2026-12-21": 28
+   },
+   "estado": "activo",
+   "tachado": 19990.0
+  },
+  "prime-backpack": {
+   "t": "Prime Backpack",
+   "creado": "2024-09-04",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 49990.0
+   },
+   "puestos": {
+    "2026-12-21": 9
+   },
+   "estado": "agotado",
+   "tachado": 59990.0
+  },
+  "pack-air-backpack-full": {
+   "t": "Pack Air Backpack Full",
+   "creado": "2024-09-11",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 114990.0
+   },
+   "puestos": {
+    "2026-12-21": 38
+   },
+   "estado": "activo",
+   "tachado": 154980.0
+  },
+  "pack-grand-traveller": {
+   "t": "Pack Grand Traveller",
+   "creado": "2024-09-10",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 89990.0
+   },
+   "puestos": {
+    "2026-12-21": 40
+   },
+   "estado": "activo",
+   "tachado": 129980.0
+  },
+  "air-pump": {
+   "t": "Air Pump | Aspiradora Portátil",
+   "creado": "2024-07-15",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 24990.0
+   },
+   "puestos": {
+    "2026-12-21": 29
+   },
+   "estado": "activo",
+   "tachado": 29990.0
+  },
+  "air-backpack": {
+   "t": "Air Backpack",
+   "creado": "2024-07-15",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 99990.0
+   },
+   "puestos": {
+    "2026-12-21": 2
+   },
+   "estado": "activo",
+   "tachado": 124990.0
+  },
+  "billetera-modelo-deluxe": {
+   "t": "Billetera Modelo Deluxe",
+   "creado": "2024-02-06",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 24990.0
+   },
+   "puestos": {
+    "2026-12-21": 11
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "billetera-modelo-airtag": {
+   "t": "Billetera Modelo AirTag",
+   "creado": "2024-03-05",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 29990.0
+   },
+   "puestos": {
+    "2026-12-21": 12
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "funda-notebook-smart-workstation": {
+   "t": "Funda Notebook Smart Workstation",
+   "creado": "2024-03-05",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 26990.0
+   },
+   "puestos": {
+    "2026-12-21": 25
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "professional-photography-backpack": {
+   "t": "Professional Photography Backpack",
+   "creado": "2024-01-23",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 89990.0
+   },
+   "puestos": {
+    "2026-12-21": 4
+   },
+   "estado": "agotado",
+   "tachado": 119990.0
+  },
+  "organizadores-easy-packing": {
+   "t": "Organizadores Easy Packing",
+   "creado": "2023-07-12",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 24990.0
+   },
+   "puestos": {
+    "2026-12-21": 27
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "everyday-prime-backpack": {
+   "t": "Royal Travel Backpack",
+   "creado": "2023-07-12",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 64990.0
+   },
+   "puestos": {
+    "2026-12-21": 5
+   },
+   "estado": "activo",
+   "tachado": 79990.0
+  },
+  "executive-backpack": {
+   "t": "Executive Backpack",
+   "creado": "2023-07-12",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 42990.0
+   },
+   "puestos": {
+    "2026-12-21": 10
+   },
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "prestige-bag": {
+   "t": "Prestige Gym Bag",
+   "creado": "2023-07-12",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 49990.0
+   },
+   "puestos": {
+    "2026-12-21": 19
+   },
+   "estado": "activo",
+   "tachado": 74990.0
+  },
+  "executive-travel-bag": {
+   "t": "Grand Travel Backpack",
+   "creado": "2023-05-05",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 79990.0
+   },
+   "puestos": {
+    "2026-12-21": 1
+   },
+   "estado": "activo",
+   "tachado": 99990.0
+  },
+  "smart-card": {
+   "t": "Localizador Smart Card",
+   "creado": "2021-05-01",
+   "visto_desde": "2026-12-21",
+   "precios": {
+    "2026-12-21": 16990.0
+   },
+   "puestos": {
+    "2026-12-21": 24
+   },
+   "estado": "agotado",
+   "tachado": 22990.0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "xclusive.cl",
+   "producto": "Urban Backpack",
+   "url": "https://xclusive.cl/products/urban-backpack",
+   "precio": 54990.0,
+   "creado": "2026-05-13",
+   "dias": 222,
+   "puesto": 6,
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  },
+  {
+   "tienda": "xclusive.cl",
+   "producto": "Daily Backpack",
+   "url": "https://xclusive.cl/products/daily-backpack",
+   "precio": 49990.0,
+   "creado": "2026-05-13",
+   "dias": 222,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  }
+ ]
+}

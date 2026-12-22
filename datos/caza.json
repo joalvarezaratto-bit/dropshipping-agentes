@@ -3234,6 +3234,173 @@
     "Consola retro: 5+ tiendas con 30+ días a $36.990–59.990, pero trae juegos copiados de Nintendo y otras marcas: fuera por regla"
    ],
    "resumen": "Ronda sin candidatos: la mejor señal fue la mochila enrollable (MENNT y Xclusive con 90+ días de anuncios), pero al precio del rival en MercadoLibre no queda ganancia. España y Ecuador casi no aportaron; CarPlay C-036 sumó evidencia en España y la lámpara AstroGlow quedó en espera."
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "21:32",
+   "fuentes": [
+    "espía (mismas URLs públicas de espia_tienda.js en Python): xclusive.cl, tiendahyt.cl, innovartesantiago.com, cocinainoxidable.cl",
+    "meta CL precio ('\"47.990\" envío gratis' ~54, '\"52.990\" envío gratis' ~23) y '\"pagas al recibir\" recargable' (~410, leída una parte)",
+    "meta CL 'tabla acero inoxidable' (~160), 'tabla mesón 47 x 70' (19), 'escurridor lavaplatos' (36); MX y CO tabla acero",
+    "meta banco CO, PE y CL",
+    "aliexpress más vendidos (tabla acero, tabla con borde, funda sofá)",
+    "made-in-china tabla acero 304 (US$4,10-4,38 MOQ 20, modelo chico)",
+    "mercadolibre CL tablas de acero y plancha inoxidable",
+    "alibaba: CAPTCHA (saltado)",
+    "google trends CL 'tabla de cortar': pocos datos, varios picos sueltos, sin temporada clara"
+   ],
+   "paises": [
+    "CL",
+    "CO",
+    "PE",
+    "MX"
+   ],
+   "leidos": 450,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "xclusive.cl",
+    "tiendahyt.cl",
+    "innovartesantiago.com",
+    "cocinainoxidable.cl"
+   ],
+   "senales": {
+    "ESTABLE": 14,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "cámara para auto (dashcam) CO",
+    "bebedero para mascotas CO",
+    "nivel láser CO",
+    "hidrolavadora inalámbrica PE",
+    "malla mosquitera magnética PE",
+    "chupón sacar abolladuras PE",
+    "parlante bluetooth CL",
+    "trapeador giratorio CL",
+    "comedero automático CL",
+    "tabla de acero inoxidable CL",
+    "tabla de acero inoxidable CO",
+    "tabla de acero inoxidable MX"
+   ],
+   "packs": [
+    "Funda para Sofá Impermeable (3 cuerpos)",
+    "Pack de Fundas para Asientos de Comedor"
+   ],
+   "espera": [
+    "E-011"
+   ],
+   "candidatos": [],
+   "dropdata": "ya leída hoy a las 09:30",
+   "debiles": [
+    "Tabla de mesón de acero 47x70: puntaje 38; 2 tiendas (Cocina Inoxidable 41 días, Pladot 14) y falta costo de fabricación → E-011",
+    "Tabla de mesón 30x40 con borde: Cocina Inoxidable la vende a $46.990, pero ML tiene una equivalente (Wosh) a $13.290",
+    "Lima eléctrica NailGlow 360 (Mora & Co): 1 tienda, 38 días, $24.990 una y $39.990 el pack mayor",
+    "Hidrolavadora inalámbrica: 11 tiendas en Perú con 30+ días, pero barata (S/67,90-99) y ya vista"
+   ],
+   "resumen": "Ronda sin candidatos. La señal nueva es la tabla de mesón de acero 47x70 (Cocina Inoxidable $74.990 desde el 10-nov, Pladot $65.000 desde el 7-dic): saca 38 puntos y queda en espera E-011 hasta el 6-ene; a $59.990 pasaría si una maestranza la entrega terminada por $20.000 o menos (sin cotizar). Los tamaños chicos no sirven: ML los vende desde $13.290.",
+   "detalle_espera": {
+    "fecha": "2026-12-21",
+    "nombre": "Tabla de mesón de acero inoxidable extra grande con borde (47x70 cm)",
+    "que_es": "Plancha de acero inoxidable para picar y amasar que cubre el mesón; un borde doblado se engancha al canto y no se mueve. No usa electricidad ni tiene tallas.",
+    "por_que_ganador": "Cocina Inoxidable Chile vive solo de esto: 52 anuncios leídos, el más antiguo desde 2026-10-11, y la 47x70 a $74.990 con anuncios desde 2026-11-10 (41 días) y nuevos en diciembre. Pladot vende la misma medida a $65.000 (anuncio desde 2026-12-07). La tabla de acero en tamaños chicos la anuncian 9 tiendas en Chile (4 con 30+ días; Faro Express desde 2026-08-21) y 4 en Colombia.",
+    "fuente": "meta_frase",
+    "temporada": "todo el año",
+    "evidencia": [
+     {
+      "fuente": "meta",
+      "pais": "CL",
+      "tienda": "Cocina Inoxidable Chile (47x70)",
+      "url": "https://www.facebook.com/ads/library/?id=2079508729434321",
+      "desde": "2026-11-10",
+      "anuncios": 18,
+      "precio_local": "$74.990 (tachado $119.990) https://cocinainoxidable.cl/products/tabla-de-meson-acero-inoxidable-47x70 (creado 2026-11-02, puesto 4)"
+     },
+     {
+      "fuente": "meta",
+      "pais": "CL",
+      "tienda": "Pladot (47x70)",
+      "url": "https://www.facebook.com/ads/library/?id=1820959209168679",
+      "desde": "2026-12-07",
+      "anuncios": 1,
+      "precio_local": "$65.000 https://www.pladotstore.com/products/tabla-meson-acero-inox-47x70 (creado 2026-11-22)"
+     }
+    ],
+    "precio_venta_chile_clp": 59990,
+    "precio_venta_es": "estimado: $59.990, bajo los dos rivales reales de la misma medida (Pladot $65.000 y Cocina Inoxidable $74.990, links arriba)",
+    "aliexpress": {
+     "url": "https://es.aliexpress.com/item/1005009960310427.html",
+     "precio_usd": 73.6,
+     "vendidos": "2.000+",
+     "nota": 4.9,
+     "detalle": "60x40 cm con borde, $70.000 CLP normal: no pasa. El camino es fabricarla en Chile"
+    },
+    "costo_local_estimado": {
+     "materia_prima": [
+      {
+       "url": "https://www.mercadolibre.cl/plancha-acero-inoxidable-08x1000x1500mm/up/MLCU78856156",
+       "precio_clp": 55500,
+       "rinde": "4 tablas de 47x70 con 3-5 cm para doblar = $13.875 cada una"
+      },
+      {
+       "url": "https://www.mercadolibre.cl/placa-acero-inoxidable-1x500x1000mm/up/MLCU65736736",
+       "precio_clp": 21000,
+       "rinde": "1 tabla de 1 mm"
+      }
+     ],
+     "tope_costo_clp": 20000,
+     "nota": "Falta cotizar corte, doblez y pulido (NO cotizado). Tope: a $20.000 terminada pasa (28% base, 22,8% medio, -3% pesimista); a $24.000 no pasa."
+    },
+    "multiplo": 0,
+    "alertas": [
+     "costo terminado NO confirmado: solo está el precio de la plancha; pedir cotización a maestranzas",
+     "la misma medida la venden solo 2 tiendas y solo 1 tiene 30+ días",
+     "NO vender los tamaños chicos: MercadoLibre tiene la 30x40 con borde a $13.290 (Wosh) y la 35x50 a $21.990 (+500 vendidos); una 50x50 está a $19.560",
+     "ese precio de ML puede hacer ver cara la grande: el anuncio debe mostrar el tamaño",
+     "no cabe en caja de zapatos y pesa ~2-3 kg (estimado): cotizar el despacho",
+     "confirmar que el acero sea 304 y apto para alimentos, y que los bordes no corten",
+     "no prometer 'antibacteriana' ni asustar con microplásticos sin respaldo"
+    ],
+    "evidencia_otros_tamanos": [
+     {
+      "fuente": "meta",
+      "pais": "CL",
+      "tienda": "Cocina Inoxidable Chile (toda la línea)",
+      "url": "https://www.facebook.com/ads/library/?id=2028606224477884",
+      "desde": "2026-10-11",
+      "anuncios": 52,
+      "precio_local": "30x40 $46.990, 30x30 $36.990, 20x30 $27.990"
+     },
+     {
+      "fuente": "meta",
+      "pais": "CL",
+      "tienda": "Faro Express (39x28, plana)",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tabla%20acero%20inoxidable&search_type=keyword_unordered&media_type=all",
+      "desde": "2026-08-21",
+      "anuncios": 1,
+      "precio_local": "$29.990 (otro tamaño)"
+     },
+     {
+      "fuente": "meta",
+      "pais": "CL",
+      "tienda": "Tienda hogar (tamaño chico)",
+      "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=tabla%20acero%20inoxidable&search_type=keyword_unordered&media_type=all",
+      "desde": "2026-11-17",
+      "anuncios": 4,
+      "precio_local": "$29.990"
+     },
+     {
+      "fuente": "meta",
+      "pais": "CO",
+      "tienda": "CribalCol (combo x3 XS, S y M)",
+      "url": "https://www.facebook.com/ads/library/?id=28842853948689379",
+      "desde": "2026-11-17",
+      "anuncios": 1,
+      "precio_local": "no aparece (otro tamaño)"
+     }
+    ]
+   }
   }
  ],
  "candidatos": [
@@ -6375,15 +6542,15 @@
    "nombre": "Innovarte",
    "url": "https://innovartesantiago.com",
    "desde": "2026-06-09",
-   "revisada": "2026-12-20",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18 21:40: catálogo completo leído (34 productos); top todo a $17–35 mil, nada en rango"
+   "revisada": "2026-12-21",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18 21:40: catálogo completo leído (34 productos); top todo a $17–35 mil, nada en rango · 2026-12-21 21:40: 34 productos, todo a $17-33 mil: nada en rango"
   },
   {
    "nombre": "Tienda H y T",
    "url": "https://tiendahyt.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-20",
-   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-19 00:50: 11 productos (fundas, sábanas, cubre colchón $21–38 mil), sin cambios"
+   "revisada": "2026-12-21",
+   "nota": "vista en Biblioteca de Meta 2026-12-17 21:30 · 2026-12-19 00:50: 11 productos (fundas, sábanas, cubre colchón $21–38 mil), sin cambios · 2026-12-21 21:40: 11 productos, sin cambios"
   },
   {
    "nombre": "Tienda Balki",
@@ -6438,8 +6605,15 @@
    "nombre": "Xclusive Chile",
    "url": "https://xclusive.cl",
    "desde": "2026-09-21",
-   "revisada": "",
-   "nota": "agregada 2026-12-21 desde Meta CL 'mochila expandible': mochilas de marca propia (Urban Roll Top $54.990 web, $38.790 en ML); vende +1000 en ML"
+   "revisada": "2026-12-21",
+   "nota": "agregada 2026-12-21 desde Meta CL 'mochila expandible': mochilas de marca propia (Urban Roll Top $54.990 web, $38.790 en ML); vende +1000 en ML · 2026-12-21 21:40: primer espía: 40 productos, mochilas de marca propia; Urban $54.990 puesto 6, Daily $49.990 puesto 8 (ya descartadas por ML)"
+  },
+  {
+   "nombre": "Cocina Inoxidable Chile",
+   "url": "https://cocinainoxidable.cl",
+   "desde": "2026-10-11",
+   "revisada": "2026-12-21",
+   "nota": "agregada 2026-12-21 desde Meta CL; solo tablas de acero, 7 productos, 52 anuncios leídos"
   }
  ]
 }

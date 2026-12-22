@@ -369,6 +369,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-21",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -710,6 +715,11 @@
      "fecha": "2026-12-21",
      "tiendas": 6,
      "con_30_dias": 6
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 8,
+     "con_30_dias": 6
     }
    }
   },
@@ -737,6 +747,11 @@
      "fecha": "2026-12-20",
      "tiendas": 10,
      "con_30_dias": 2
+    },
+    "PE": {
+     "fecha": "2026-12-21",
+     "tiendas": 16,
+     "con_30_dias": 11
     }
    }
   },
@@ -774,6 +789,11 @@
     "CO": {
      "fecha": "2026-12-21",
      "tiendas": 0,
+     "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
      "con_30_dias": 0
     }
    }
@@ -825,7 +845,13 @@
   {
    "t": "trapeador giratorio",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 3,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "selladora de bolsas",
@@ -1156,7 +1182,13 @@
   {
    "t": "parlante bluetooth",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 6,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "audífonos conducción ósea",
@@ -1264,6 +1296,11 @@
      "fecha": "2026-12-20",
      "tiendas": 6,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 0
     }
    }
   },
@@ -1292,7 +1329,13 @@
   {
    "t": "comedero automático",
    "cat": "mascotas",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "cama para perro",
@@ -1650,6 +1693,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -1665,6 +1713,27 @@
     "CL": {
      "fecha": "2026-12-21",
      "tiendas": 2,
+     "con_30_dias": 0
+    }
+   }
+  },
+  {
+   "t": "tabla de acero inoxidable",
+   "cat": "cocina",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-21",
+     "tiendas": 9,
+     "con_30_dias": 4
+    },
+    "CO": {
+     "fecha": "2026-12-21",
+     "tiendas": 4,
+     "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-21",
+     "tiendas": 1,
      "con_30_dias": 0
     }
    }

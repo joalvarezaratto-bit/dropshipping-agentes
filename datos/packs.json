@@ -863,16 +863,6 @@
   },
   {
    "fecha": "2026-12-20",
-   "nombre": "Pack de Fundas para Asientos de Comedor",
-   "url_chile": "https://tiendahyt.cl/products/set-de-fundas-de-asientos-4-6-u-8-unidades",
-   "precio_chile_suelto": null,
-   "costo_es": "-",
-   "pasa": false,
-   "motivo": "pack sin sentido: ya se vende en packs de 4, 6 u 8 fundas ($20.990–25.990); un x3 serían 12–24 fundas",
-   "mejor": null
-  },
-  {
-   "fecha": "2026-12-20",
    "nombre": "Smart Wonder Core™ 6 en 1 – Entrena Todo Tu Cuerpo Desde Cas",
    "url_chile": "https://tendflux.store/products/wondercore-original",
    "precio_chile_suelto": null,
@@ -1465,6 +1455,104 @@
    "costo_es": "-",
    "pasa": false,
    "motivo": "pack sin sentido: ya es un pack de dos aparatos, nadie tiene 2",
+   "mejor": null
+  },
+  {
+   "fecha": "2026-12-21",
+   "nombre": "Funda para Sofá Impermeable (3 cuerpos)",
+   "precio_chile_suelto": 32990.0,
+   "url_chile": "https://tiendahyt.cl/products/fundas-impermeables-para-sofa",
+   "costo_unidad": {
+    "usd": 20.4,
+    "envio_usd": 0.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005009569750429.html",
+   "costo_es": "real (link)",
+   "pasa": false,
+   "mejor": {
+    "precio_pack": 54990,
+    "unidades": 2,
+    "por_unidad": 27495,
+    "pasa": false,
+    "margen_medio_pct": -41.1,
+    "gana_medio_clp": -22575,
+    "pesimista_clp": -42646
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": -68.0,
+     "gana_medio_clp": -30578,
+     "pesimista_clp": -50549
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 2,
+     "por_unidad": 24995,
+     "pasa": false,
+     "margen_medio_pct": -53.2,
+     "gana_medio_clp": -26577,
+     "pesimista_clp": -46597
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 2,
+     "por_unidad": 27495,
+     "pasa": false,
+     "margen_medio_pct": -41.1,
+     "gana_medio_clp": -22575,
+     "pesimista_clp": -42646
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": -113.6,
+     "gana_medio_clp": -51121,
+     "pesimista_clp": -74995
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": -94.3,
+     "gana_medio_clp": -47120,
+     "pesimista_clp": -71043
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": false,
+     "margen_medio_pct": -78.4,
+     "gana_medio_clp": -43118,
+     "pesimista_clp": -67091
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": false,
+     "margen_medio_pct": -65.2,
+     "gana_medio_clp": -39116,
+     "pesimista_clp": -63140
+    }
+   ],
+   "motivo": "el mejor pack deja -41.1% en el escenario medio: no pasa la regla"
+  },
+  {
+   "fecha": "2026-12-21",
+   "nombre": "Pack de Fundas para Asientos de Comedor",
+   "url_chile": "https://tiendahyt.cl/products/set-de-fundas-de-asientos-4-6-u-8-unidades",
+   "precio_chile_suelto": null,
+   "costo_es": "-",
+   "pasa": false,
+   "motivo": "pack sin sentido: ya viene un juego completo de 4 a 8 sillas",
    "mejor": null
   }
  ]
