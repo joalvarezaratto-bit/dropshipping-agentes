@@ -6,9 +6,9 @@
    "cat": "auto",
    "paises": {
     "CL": {
-     "fecha": "2026-12-17",
-     "tiendas": 6,
-     "con_30_dias": 2
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 1
     },
     "MX": {
      "fecha": "2026-12-17",
@@ -985,7 +985,13 @@
   {
    "t": "luz solar con sensor",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 20,
+     "con_30_dias": 6
+    }
+   }
   },
   {
    "t": "cámara de seguridad wifi",
@@ -1018,9 +1024,9 @@
    "cat": "cocina",
    "paises": {
     "CL": {
-     "fecha": "2026-12-17",
-     "tiendas": 38,
-     "con_30_dias": 15
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 2
     },
     "CO": {
      "fecha": "2026-12-17",
@@ -1221,6 +1227,11 @@
      "fecha": "2026-12-22",
      "tiendas": 12,
      "con_30_dias": 4
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 28,
+     "con_30_dias": 3
     }
    }
   },
@@ -1355,7 +1366,13 @@
   {
    "t": "cámara deportiva",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "estabilizador para celular",
@@ -1892,6 +1909,11 @@
      "fecha": "2026-12-22",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 6,
+     "con_30_dias": 1
     }
    }
   },
@@ -1924,6 +1946,11 @@
      "fecha": "2026-12-20",
      "tiendas": 5,
      "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 16,
+     "con_30_dias": 6
     }
    }
   },
@@ -1945,6 +1972,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },

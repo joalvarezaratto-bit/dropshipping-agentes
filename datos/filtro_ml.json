@@ -1,4 +1,171 @@
 {
  "nota": "Revisión de MercadoLibre antes de anotar candidatos (filtro_ml.py).",
- "revisados": []
+ "revisados": [
+  {
+   "nombre": "Llave de impacto inalámbrica 350 Nm brushless 2 baterías",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "NO",
+   "rival_equivalente_clp": 41375,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 41375,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC52368393"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 41375,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC52368393"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 47990,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC38771295"
+    }
+   ]
+  },
+  {
+   "nombre": "Partidor de batería de auto + inflador + power bank",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 27516,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 27516,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC46029201"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 27516,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC46029201"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 38970,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/up/MLCU4333961498"
+    }
+   ]
+  },
+  {
+   "nombre": "Organizador de documentos para auto (AutoFile) pack x2",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 49990,
+   "unidades": 2,
+   "resultado": "NO",
+   "rival_equivalente_clp": 13980,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 6990,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/up/MLC4099683182"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 6990,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/up/MLC4099683182"
+    }
+   ]
+  },
+  {
+   "nombre": "Set 2 tapetes de cocina antideslizantes (SafeStep) pack x2",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 49990,
+   "unidades": 2,
+   "resultado": "NO",
+   "rival_equivalente_clp": 17840,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 8920,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/up/MLCU3828615393"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 8920,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/up/MLCU3828615393"
+    }
+   ]
+  },
+  {
+   "nombre": "Cajas organizadoras de ropa con tapa transparente x3 (OrderBox) pack x3",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 59990,
+   "unidades": 9,
+   "resultado": "AJUSTAR",
+   "rival_equivalente_clp": 49410,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 5490,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/up/MLCU3701315358"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 5490,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/up/MLCU3701315358"
+    }
+   ]
+  },
+  {
+   "nombre": "Percha multicapa plegable para pantalones 5 en 1 pack x3",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 59990,
+   "unidades": 3,
+   "resultado": "NO",
+   "rival_equivalente_clp": 12426,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 4142,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC2049609245"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 4142,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC2049609245"
+    }
+   ]
+  },
+  {
+   "nombre": "Difusor de aroma automático recargable",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "NO",
+   "rival_equivalente_clp": 6316,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 6316,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC2100280470"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 6316,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC2100280470"
+    }
+   ]
+  }
+ ]
 }

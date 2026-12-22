@@ -11,6 +11,39 @@
    "poca_venta": 3,
    "abierto": 2,
    "ya_estaba": 0
+  },
+  "inflador de neumáticos": {
+   "fecha": "2026-12-22",
+   "leidos_A": 5,
+   "leidos_B": 10,
+   "barato": 3,
+   "marca": 2,
+   "prohibido": 0,
+   "poca_venta": 0,
+   "abierto": 0,
+   "ya_estaba": 0
+  },
+  "taladro inalámbrico": {
+   "fecha": "2026-12-22",
+   "leidos_A": 10,
+   "leidos_B": 13,
+   "barato": 7,
+   "marca": 2,
+   "prohibido": 0,
+   "poca_venta": 0,
+   "abierto": 1,
+   "ya_estaba": 0
+  },
+  "malla mosquitera magnética": {
+   "fecha": "2026-12-22",
+   "leidos_A": 2,
+   "leidos_B": 3,
+   "barato": 0,
+   "marca": 0,
+   "prohibido": 0,
+   "poca_venta": 2,
+   "abierto": 0,
+   "ya_estaba": 0
   }
  },
  "productos": [
@@ -24,7 +57,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 59990,
    "costo_max": 21100,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: +500 vendidos (faltan +1.000) y sin anuncios de tiendas en Meta CL; además voluminoso y pesado",
+   "cerrado": "2026-12-22"
   },
   {
    "vendidos": 500,
@@ -36,7 +71,23 @@
    "fecha": "2026-12-22",
    "venderlo_a": 59990,
    "costo_max": 21100,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: +500 vendidos (faltan +1.000) y sin anuncios de tiendas en Meta CL; además voluminoso y pesado",
+   "cerrado": "2026-12-22"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.8,
+   "precio": 50490,
+   "id": "MLC42498707",
+   "titulo": "Taladro Atornillador Percutor 13mm Ingco Cidli206681 Color Amarillo",
+   "busqueda": "taladro inalámbrico",
+   "fecha": "2026-12-22",
+   "venderlo_a": 50490,
+   "costo_max": 13600,
+   "estado": "cerrado",
+   "resultado": "nada: marca ajena (Ingco), +500 vendidos y hay taladros 21V con 2 baterías a $22.990 (Lernen, +5 mil vendidos)",
+   "cerrado": "2026-12-22"
   }
  ]
 }

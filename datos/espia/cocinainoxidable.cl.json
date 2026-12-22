@@ -16,6 +16,22 @@
    ],
    "senales": 2,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-22",
+   "productos": 7,
+   "mas_vendidos": [
+    "cart",
+    "tabla-acero-inoxidable-20x30",
+    "ebook-recetario-cocina-chilena",
+    "tabla-de-meson-acero-inoxidable-47x70",
+    "tabla-de-meson-acero-inoxidable-30x40",
+    "tabla-de-meson-acero-inoxidable",
+    "pack-cocina-completa",
+    "duo-cocinero"
+   ],
+   "senales": 2,
+   "error": ""
   }
  ],
  "productos": {
@@ -24,10 +40,12 @@
    "creado": "2026-11-02",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 74990.0
+    "2026-12-21": 74990.0,
+    "2026-12-22": 74990.0
    },
    "puestos": {
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 4
    },
    "estado": "activo",
    "tachado": 119990.0
@@ -37,10 +55,12 @@
    "creado": "2026-10-11",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 46990.0
+    "2026-12-21": 46990.0,
+    "2026-12-22": 46990.0
    },
    "puestos": {
-    "2026-12-21": 5
+    "2026-12-21": 5,
+    "2026-12-22": 5
    },
    "estado": "activo",
    "tachado": 64990.0
@@ -50,10 +70,12 @@
    "creado": "2026-10-11",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 60990.0
+    "2026-12-21": 60990.0,
+    "2026-12-22": 60990.0
    },
    "puestos": {
-    "2026-12-21": 8
+    "2026-12-21": 8,
+    "2026-12-22": 8
    },
    "estado": "activo",
    "tachado": 69990.0
@@ -63,10 +85,12 @@
    "creado": "2026-10-09",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 5000.0
+    "2026-12-21": 5000.0,
+    "2026-12-22": 5000.0
    },
    "puestos": {
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2026-12-22": 3
    },
    "estado": "activo",
    "tachado": 0.0
@@ -76,10 +100,12 @@
    "creado": "2026-09-28",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 67990.0
+    "2026-12-21": 67990.0,
+    "2026-12-22": 67990.0
    },
    "puestos": {
-    "2026-12-21": 7
+    "2026-12-21": 7,
+    "2026-12-22": 7
    },
    "estado": "activo",
    "tachado": 0.0
@@ -89,10 +115,12 @@
    "creado": "2026-09-28",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 36990.0
+    "2026-12-21": 36990.0,
+    "2026-12-22": 36990.0
    },
    "puestos": {
-    "2026-12-21": 6
+    "2026-12-21": 6,
+    "2026-12-22": 6
    },
    "estado": "activo",
    "tachado": 69990.0
@@ -102,10 +130,12 @@
    "creado": "2026-09-28",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 27990.0
+    "2026-12-21": 27990.0,
+    "2026-12-22": 27990.0
    },
    "puestos": {
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 2
    },
    "estado": "activo",
    "tachado": 49990.0
@@ -118,7 +148,7 @@
    "url": "https://cocinainoxidable.cl/products/tabla-de-meson-acero-inoxidable-30x40",
    "precio": 46990.0,
    "creado": "2026-10-11",
-   "dias": 71,
+   "dias": 72,
    "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "solo"
@@ -129,7 +159,7 @@
    "url": "https://cocinainoxidable.cl/products/tabla-acero-inoxidable-20x30",
    "precio": 27990.0,
    "creado": "2026-09-28",
-   "dias": 84,
+   "dias": 85,
    "puesto": 2,
    "prohibido": "comida",
    "senal": "ESTABLE",
