@@ -103,3 +103,10 @@ Listado: https://listado.mercadolibre.cl/mochila-maleta-impermeable-antirrobo-ex
 ## Tiendas especialistas para estudiar
 Un solo tema y precios de $45.000–75.000: **Bizoni** (baño), **AutoPanel** (auto), **MENNT** y **Xclusive** (mochilas), **Cocina Inoxidable** (tablas de acero), **Olimantech** (focos solares), **Alternativas Tools** (herramientas).
 Qué mirar: qué prometen, garantía, forma de pago, fotos propias, reseñas, packs y cuánto llevan los anuncios.
+
+## Barrido de 31 categorías (2026-12-22, noche)
+Se comparó lo caro contra lo barato en 31 búsquedas de MercadoLibre. Lo que se aprendió:
+- **Lo genérico no aguanta.** Tijera podadora, mini motosierra, vapor, kit solar, soplador y soporte de monitor: siempre hay uno igual o muy parecido a $6.000–20.000.
+- **Lo que sí aguanta es la mochila de viaje y su pack.** Varios vendedores a $50.724–81.390 con +1.000 ventas y nota 4,9, aunque hay mochilas de $14.948. La gente paga por materiales, medidas de cabina y un pack completo.
+- **El pack se defiende mejor que el producto suelto**, porque cuesta más compararlo.
+- Las pistas abiertas quedan en `piso_ml.py abiertos`: lava tapicería, micrófonos dobles, monitor de bebé, cuna colecho.

@@ -11,6 +11,7 @@ Solo lo que queda "abierto" merece buscar costo. (Lo de $60.000–80.000 sirve: 
   ---
   <líneas de ml_piso.js en B>
   FIN
+  python3 herramientas/piso_ml.py barrido <<'FIN'     → anota de una vez muchas búsquedas leídas con ml_barrido.js
   python3 herramientas/piso_ml.py abiertos            → lo que falta revisar (con hasta cuánto puede costar)
   python3 herramientas/piso_ml.py cerrar MLC123 "C-044"   (o "nada: <por qué>")
 
@@ -92,9 +93,9 @@ def siguiente(n):
     for x in orden:
         if d["busquedas"].get(x["t"], {}).get("fecha", "") > (dt.date.today() - dt.timedelta(days=30)).isoformat():
             continue
-        if PROHIBIDO.search(x["t"]) or vistas.get(x["cat"]):
+        if PROHIBIDO.search(x["t"]) or vistas.get(x["cat"], 0) > n // 12:
             continue
-        vistas[x["cat"]] = 1
+        vistas[x["cat"]] = vistas.get(x["cat"], 0) + 1
         sal.append(x)
         if len(sal) == n:
             break
@@ -144,6 +145,36 @@ def anotar(termino):
     print(termino, cuenta)
 
 
+def barrido():
+    """Pega la salida de ml_barrido.js de muchas búsquedas: 'término|A|B|caídos' y debajo sus productos sin parecido barato."""
+    d, termino, n = cargar(), None, 0
+    ids = {p["id"] for p in d["productos"]}
+    for l in sys.stdin.read().splitlines():
+        l = l.strip().strip('",').replace('\\"', '"')
+        c = l.split("|")
+        if len(c) == 4 and all(x.isdigit() for x in c[1:]):
+            termino = c[0]
+            d["busquedas"][termino] = {"fecha": HOY, "leidos_A": int(c[1]), "leidos_B": int(c[2]), "barato": int(c[3]), "abierto": 0, "rapido": True}
+        elif l.startswith("ERROR"):
+            print(" ", l)
+        elif termino and len(c) >= 6 and c[0].isdigit() and c[2].isdigit() and c[4].isdigit():
+            t = " ".join(c[5:])
+            if c[3] in ids or not c[3] or PROHIBIDO.search(t) or MARCAS.search(t):
+                continue
+            venta = min(MAX, int(c[2]), int(c[4]) or MAX)
+            if venta < MIN:
+                continue
+            tope = costo_max(venta, 1)
+            d["productos"].append({"vendidos": int(c[0]), "nota": float(c[1] or 0), "precio": int(c[2]), "id": c[3], "titulo": t, "busqueda": termino,
+                                   "fecha": HOY, "venderlo_a": venta, "costo_max": tope, "estado": "abierto"})
+            d["busquedas"][termino]["abierto"] += 1
+            ids.add(c[3])
+            n += 1
+            print(f"  ABIERTO {c[3]} ${int(c[2])} · +{c[0]} vendidos · {t[:62]} → si cuesta ≤ ${tope}")
+    guardar(d)
+    print(n, "abiertos nuevos")
+
+
 def abiertos():
     ab = [p for p in cargar()["productos"] if p["estado"] == "abierto"]
     for p in sorted(ab, key=lambda p: -p["vendidos"]):
@@ -168,9 +199,10 @@ if __name__ == "__main__":
     sp.add_parser("siguiente").add_argument("n", type=int, nargs="?", default=3)
     sp.add_parser("anotar").add_argument("termino")
     sp.add_parser("abiertos")
+    sp.add_parser("barrido")
     c = sp.add_parser("cerrar")
     c.add_argument("id")
     c.add_argument("resultado")
     a = ap.parse_args()
-    {"siguiente": lambda: siguiente(a.n), "anotar": lambda: anotar(a.termino), "abiertos": abiertos,
+    {"siguiente": lambda: siguiente(a.n), "anotar": lambda: anotar(a.termino), "abiertos": abiertos, "barrido": barrido,
      "cerrar": lambda: cerrar(a.id, a.resultado)}[a.cmd]()

@@ -1,0 +1,104 @@
+{
+ "nota": "Productos concretos que el equipo tiene en la mira: se venden caro de verdad y hay proveedor con precio público. No están aprobados. Solo cuando la calidad quede confirmada pasan al Juez.",
+ "actualizado": "2026-12-22",
+ "productos": [
+  {
+   "id": "M-001",
+   "nombre": "Pack mochila de viaje + organizadores de maleta",
+   "estado": "en la mira",
+   "fecha": "2026-12-22",
+   "precio_venta_clp": 59990,
+   "por_que": "Es de lo poco que en MercadoLibre se vende caro sin que lo barato lo hunda: varias mochilas de viaje a $50.724–81.390, con +1.000 vendidas y nota 4,9. La tienda Xclusive vende justo este pack a $62.290 (+500 vendidos, nota 4,9).",
+   "opciones": [
+    {
+     "nombre": "Mochila de viaje no expandible + 6 organizadores",
+     "costo_clp": 16065,
+     "detalle": "$12.138 + $3.927 con IVA",
+     "ganancia_medio": 15962,
+     "pesimista": -2324,
+     "pasa": true,
+     "minimo_clp": 96390,
+     "url": "https://www.colorina.cl/product-page/mochilas-para-viaje-no-expantible"
+    },
+    {
+     "nombre": "Mochila negra expandible + 6 organizadores (la más parecida a la que se vende caro)",
+     "costo_clp": 18088,
+     "detalle": "$14.161 + $3.927 con IVA",
+     "ganancia_medio": 14262,
+     "pesimista": -4347,
+     "pasa": false,
+     "minimo_clp": 108528,
+     "url": "https://www.colorina.cl/product-page/mochila-de-viaje-expadible-dnd260699031"
+    }
+   ],
+   "referencias": [
+    {
+     "que": "Pack Xclusive Grand Travel, $62.290, 4,9 (123 opiniones)",
+     "url": "https://www.mercadolibre.cl/p/MLC62855890",
+     "fecha": "2026-12-22"
+    },
+    {
+     "que": "Mochila Vancropak 40 L, $50.724, 4,9 (3.621 opiniones, incluye otros países)",
+     "url": "https://www.mercadolibre.cl/p/MLC26946413",
+     "fecha": "2026-12-22"
+    },
+    {
+     "que": "Pack Garmento 32 L, $42.740 (el pack parecido más barato)",
+     "url": "https://listado.mercadolibre.cl/pack-mochila-viaje-expandible-organizadores",
+     "fecha": "2026-12-22"
+    }
+   ],
+   "calidad": {
+    "caro": "Pack Xclusive: 45×30×24 cm, de 29 a 39 litros, cierres metálicos, resiste agua, puerto USB, 8 organizadores. Vancropak: nailon y poliéster, 1,08 kg.",
+    "nuestro": "Colorina publica solo fotos: material, peso, litros, cierres y si resiste agua están sin confirmar.",
+    "igual_que_el_caro": "sin confirmar",
+    "quejas": [
+     "un comprador del pack caro esperaba cierres más robustos",
+     "agrandada se ve muy abultada"
+    ],
+    "como_ser_mejores": [
+     "cierres gruesos y probados",
+     "medidas reales comparadas con las que acepta cada aerolínea",
+     "foto de todo lo que cabe adentro",
+     "8 piezas en vez de 6"
+    ]
+   },
+   "riesgos": [
+    "mochilas sueltas parecidas desde $14.948 y sets de organizadores desde $5.680 en MercadoLibre: el pack tiene que verse claramente mejor",
+    "se compra de a 6 unidades y hay que guardarlas y despacharlas: no es envío directo desde Dropi",
+    "el despacho de $7.300 es estimado"
+   ],
+   "falta": [
+    "confirmar material, peso, litros y cierres de la mochila",
+    "encontrar la expandible a $12.700 o menos con IVA, para que también pase la cuenta",
+    "ver anuncios de packs de viaje activos 30 días o más en Chile"
+   ]
+  }
+ ],
+ "revisados_y_fuera": [
+  {
+   "nombre": "Limpiador a vapor de mano amarillo",
+   "por_que": "uno lo vende a $49.990 (+1.000), pero el mismo está a $17.596. En Dropi cuesta $15.500."
+  },
+  {
+   "nombre": "Tijera podadora eléctrica con 2 baterías",
+   "por_que": "parecía de $59.900 (+5.000), pero está a $17.391."
+  },
+  {
+   "nombre": "Mini motosierra a batería",
+   "por_que": "$43.606–59.998 las buenas, pero hay parecidas desde $14.014."
+  },
+  {
+   "nombre": "Kit solar de emergencia",
+   "por_que": "$47.990 contra $19.093 el mismo (+10.000 vendidos)."
+  },
+  {
+   "nombre": "Alfombra 200×240 diseño 3D",
+   "por_que": "mayorista a $13.685, pero en MercadoLibre está desde $19.980."
+  },
+  {
+   "nombre": "Soporte para 2 monitores",
+   "por_que": "Dropi $15.990, pero en MercadoLibre hay desde $12.920."
+  }
+ ]
+}
