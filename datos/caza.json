@@ -3430,10 +3430,10 @@
    "senales": {
     "ESTABLE": 25,
     "SUBE": 0,
-    "NUEVO": 16,
+    "NUEVO": 3,
     "SACADO": 0
    },
-   "senales_nota": "SUBE de Faro Express y Compra Ideal no se cuentan: son falsas (puestos anteriores corridos por nombres de imágenes)",
+   "senales_nota": "SUBE de Faro Express y Compra Ideal no se cuentan: son falsas (puestos anteriores corridos por nombres de imágenes). NUEVO cuenta solo lo creado en la tienda desde el 2026-12-19; el resto que la herramienta marca como nuevo son productos antiguos que recién entraron a la lectura",
    "aviso_herramienta": "espia_tienda.js toma como productos los nombres de imágenes con ruta /products/ (ej. 78549/foto.png) y corre los puestos de más vendidos en tiendas como Faro Express y Compra Ideal; hoy se leyó con ese filtro corregido fuera del archivo. Falta corregir el archivo.",
    "banco": [
     "selladora de bolsas CL",
