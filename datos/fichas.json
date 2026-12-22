@@ -957,6 +957,44 @@
    "pasos_dueno": [
     "(Para después de las bases) Nada que hacer: está descartado."
    ]
+  },
+  {
+   "id": "G-042",
+   "nombre": "Bolsa comprimible al vacío para viaje con bomba eléctrica recargable (17–25 L) — pack x2",
+   "fecha": "2026-12-22",
+   "veredicto": "DESCARTAR",
+   "por_que": "El producto se vende (3 tiendas chilenas lo anuncian hace 30+ días), pero el mismo pack x2 está en MercadoLibre desde $35.798 (leído 21-dic) y nosotros lo venderíamos a $54.990. Ninguna cuenta pasa: en Chile el pack cuesta ~$59.502 (pierde $23.491 por venta en el medio) y desde China exige 500 bolsas (~$5,5 millones, sobre el tope). Además bomba con batería sin certificado SEC visible.",
+   "puntaje": 2,
+   "precio_venta_clp": 54990,
+   "ganador": "3 tiendas chilenas la anuncian hace 30+ días: MENNT (anuncios desde 2026-08-07; producto creado 2025-09-29 a $39.990), Limited.cl (anuncios desde 2026-10-13, 13 activos; producto creado 2026-02-05 a $39.990, puesto 6 de más vendidos) y The2Packbag (desde 2026-10-27 en CL y desde 2026-09-03 en MX con",
+   "falta": [],
+   "riesgos": [
+    "Más barato en MercadoLibre",
+    "SEC y batería de litio sin certificado",
+    "Mínimo de 500 unidades desde China"
+   ],
+   "abogado": "No se llamó: el Juez no lo marcó LISTO.",
+   "se_revive_si": "Se revive solo con proveedor de pocas unidades a ~$17.000 el pack, modelo que no esté más barato en MercadoLibre y certificado SEC.",
+   "pasos_dueno": []
+  },
+  {
+   "id": "G-043",
+   "nombre": "Adaptador de bidé para WC sin electricidad (doble boquilla, se pone bajo el asiento)",
+   "fecha": "2026-12-22",
+   "veredicto": "DESCARTAR",
+   "por_que": "Bizoni lo vende a $69.990 con 26 anuncios desde agosto, pero con un equipo genérico no podemos sostener $54.990: el mismo equipo se ve en MercadoLibre a $14.790 (+1.000 vendidos) y en Falabella a $18.990. La cuenta pasa solo comprando 10 unidades (pérdida máxima ~$82.000, sobre el tope por prueba) y con factura que Builder no confirma.",
+   "puntaje": 3,
+   "precio_venta_clp": 54990,
+   "ganador": "[{'fuente': 'meta', 'pais': 'CL', 'tienda': 'Bizoni (bizoni.cl)', 'url': 'https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all', 'desde': '2026-08-17', 'anuncios': 26, 'precio_local': '$69.000 en el anuncio (id 2406674",
+   "falta": [],
+   "riesgos": [
+    "Mismo equipo a $14.790–$18.990 en tiendas grandes",
+    "Factura no confirmada",
+    "Mínimo 10 unidades para el costo que pasa"
+   ],
+   "abogado": "No se llamó: el Juez no lo marcó LISTO.",
+   "se_revive_si": "Se revive con un modelo claramente distinto (ej. agua tibia sin electricidad) que no esté bajo $45.000 en MercadoLibre, y proveedor de pocas unidades con factura.",
+   "pasos_dueno": []
   }
  ]
 }

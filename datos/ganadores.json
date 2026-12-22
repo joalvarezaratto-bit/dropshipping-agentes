@@ -2843,13 +2843,17 @@
      "nota": "ESTIMADO: MIC US$4,26 + envío estimado; mínimo 500 u"
     }
    },
-   "estado": "busca_proveedor",
-   "motivo": "AliExpress al por menor no pasa; mayorista estimado sí se acerca. Falta proveedor con 30–50 u y certificado SEC.",
+   "estado": "descartado",
+   "motivo": "El producto se vende (3 tiendas chilenas lo anuncian hace 30+ días), pero el mismo pack x2 está en MercadoLibre desde $35.798 (leído 21-dic) y nosotros lo venderíamos a $54.990. Ninguna cuenta pasa: en Chile el pack cuesta ~$59.502 (pierde $23.491 po",
    "creado": "2026-12-22",
    "historial": [
     {
      "fecha": "2026-12-22",
      "nota": "Nuevo desde Cazador; filtro en_riesgo (SEC batería). Buscar proveedor sin mínimo 500 u con SEC."
+    },
+    {
+     "fecha": "2026-12-22",
+     "nota": "Juez: DESCARTAR. Se revive solo con proveedor de pocas unidades a ~$17.000 el pack, modelo que no esté más barato en MercadoLibre y certificado SEC."
     }
    ]
   },
@@ -2939,13 +2943,17 @@
     "con_llevas_2_pedido_promedio": 14478,
     "nota": "estimado"
    },
-   "estado": "busca_proveedor",
-   "motivo": "",
+   "estado": "descartado",
+   "motivo": "Bizoni lo vende a $69.990 con 26 anuncios desde agosto, pero con un equipo genérico no podemos sostener $54.990: el mismo equipo se ve en MercadoLibre a $14.790 (+1.000 vendidos) y en Falabella a $18.990. La cuenta pasa solo comprando 10 unidades (pé",
    "creado": "2026-12-22",
    "historial": [
     {
      "fecha": "2026-12-22",
      "nota": "Pasa filtro con riesgo (marca Bizoni, fugas, Meta higiene). Cuenta rápida pasa con costo local. Buscador: proveedor chileno o mayorista de 10-30 u. con factura, y confirmar si el modelo de ML es equivalente al de Bizoni."
+    },
+    {
+     "fecha": "2026-12-22",
+     "nota": "Juez: DESCARTAR. Se revive con un modelo claramente distinto (ej. agua tibia sin electricidad) que no esté bajo $45.000 en MercadoLibre, y proveedor de pocas unidades con factura."
     }
    ]
   }

@@ -13,11 +13,11 @@
   {
    "fuente": "espia",
    "candidatos": 2,
-   "sobreviven_turno": 1,
-   "con_ficha": 1,
+   "sobreviven_turno": 0,
+   "con_ficha": 2,
    "listas": 0,
    "puntaje_promedio": 80,
-   "valor": 18.0
+   "valor": 20.0
   },
   {
    "fuente": "pack",
@@ -40,11 +40,11 @@
   {
    "fuente": "meta_frase",
    "candidatos": 29,
-   "sobreviven_turno": 1,
-   "con_ficha": 7,
+   "sobreviven_turno": 0,
+   "con_ficha": 8,
    "listas": 0,
-   "puntaje_promedio": 54,
-   "valor": 12.6
+   "puntaje_promedio": 53,
+   "valor": 12.8
   },
   {
    "fuente": "tienda_seguida",

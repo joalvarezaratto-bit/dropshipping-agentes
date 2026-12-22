@@ -6124,6 +6124,25 @@
    "fichas": [],
    "fallas": [],
    "resumen": "Sin candidatos nuevos ni lecturas nuevas de proveedores para G-042 y G-043 (esperan al Buscador en el Mac). Salud BIEN."
+  },
+  {
+   "inicio": "2026-12-22T16:28:34Z",
+   "fin": "2026-12-22T16:45:00Z",
+   "escuela": "- (ya dada hoy)",
+   "candidatos_revisados": 0,
+   "nuevos_ganadores": 0,
+   "fichas": [
+    {
+     "id": "G-042",
+     "veredicto": "DESCARTAR"
+    },
+    {
+     "id": "G-043",
+     "veredicto": "DESCARTAR"
+    }
+   ],
+   "fallas": [],
+   "resumen": "Las lecturas del Buscador llegaron: G-042 y G-043 descartados por precio (mismo modelo mucho más barato en MercadoLibre/Falabella). Dos pistas nuevas para el Cazador."
   }
  ]
 }
