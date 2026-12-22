@@ -13,7 +13,7 @@ Partes (máximo):
   escala   10  anuncios activos en total (5+ = 5, 15+ = 10): la tienda está escalando
   ranking  15  puesto en "más vendidos" de una tienda seguida (espía): top 3 = 15, top 10 = 9
   ventas   10  AliExpress/Amazon: 1.000+ vendidos = 6, 5.000+ = 10
-               vendido en MercadoLibre Chile (evidencia fuente "mercadolibre", 2026-12-22): 1.000+ = 20, 5.000+ = 25, 10.000+ = 30
+               vendido en MercadoLibre Chile (evidencia fuente "mercadolibre", 2026-12-22): 1.000+ = 25, 5.000+ = 28, 10.000+ = 30
   cuenta   10  calculadora: pasa = 10, medio ≥ 10% = 5
   castigos     muchos vendedores en Chile (8+): −10 · más barato en tienda grande: −25 · sin links: −15
                temporada pura (verano, invierno, Navidad, escolar): −10 (regla del dueño: primero productos de todo el año)
@@ -121,7 +121,7 @@ def puntaje(c, ganador=None, espia=None, analisis=None):
     vend = max([vend] + [num(e.get("vendidos")) for e in ev])
     d["ventas"] = 10 if vend >= 5000 else 6 if vend >= 1000 else 0
     vcl = max([num(e.get("vendidos")) for e in ev if e.get("fuente") == "mercadolibre" and str(e.get("pais", "")).upper().startswith("CL")], default=0)
-    d["ventas"] = max(d["ventas"], 30 if vcl >= 10000 else 25 if vcl >= 5000 else 20 if vcl >= 1000 else 0)
+    d["ventas"] = max(d["ventas"], 30 if vcl >= 10000 else 28 if vcl >= 5000 else 25 if vcl >= 1000 else 0)
     cr = (ganador or {}).get("cuenta_rapida") or c.get("cuenta_rapida") or {}
     if cr.get("pasa"):
         d["cuenta"] = 10
