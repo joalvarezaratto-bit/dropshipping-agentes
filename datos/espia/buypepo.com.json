@@ -84,6 +84,34 @@
    ],
    "senales": 4,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-22",
+   "productos": 285,
+   "mas_vendidos": [
+    "dremel-de-unas-inalambrico-luz-led",
+    "10-bolas-repelente-raton-olor-a-menta",
+    "walleasy™-🖼️-soporte-invisible-sin-taladro-✨",
+    "cepillo-a-vapor-electrico-reduce-friz",
+    "autofile™-🚗-organizador-de-documentos-📄",
+    "limpiador-puntos-negros-cleaner",
+    "sarten-doble-antiadherente-para-tortilla",
+    "l-foco-solar-mandala-de-pared-solar",
+    "funda-x3-de-microfibra-sofa-ancha",
+    "exprimidor-de-frutas-metalico",
+    "boltgrip™-🔩-extractor-de-pernos-danados-🛠️",
+    "pillkeeper™-🗓️-organizador-de-pastillas-💙",
+    "varysbiotic-piernas-livianas",
+    "o-bolsa-para-lavar-zapatos-con-cierre",
+    "dron-avion-de-combate-aero-jet-rc",
+    "corta-unas-electrico-recargable",
+    "brocas-escalonadas",
+    "parasol-plegable-para-parabrisas-1",
+    "depiladora-epilator-perla-marina-1",
+    "silla-flotante-inflable-viernes-negro"
+   ],
+   "senales": 33,
+   "error": ""
   }
  ],
  "productos": {
@@ -94,11 +122,12 @@
    "precios": {
     "2026-12-19": 37990.0,
     "2026-12-20": 37990.0,
-    "2026-12-21": 37990
+    "2026-12-21": 37990,
+    "2026-12-22": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75980
+   "tachado": 75980.0
   },
   "equipo-entrenamiento-de-tenis-individual": {
    "t": "SoloSwing™ 🎾 - Entrenador de tenis con rebote 🔁",
@@ -107,11 +136,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "dispensadores-aceite-2-modos-1": {
    "t": "DripStop™ 🫒 - Aceitera dispensadora antigoteo 💧",
@@ -120,11 +150,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "bolsa-para-lavar-zapatillas": {
    "t": "WashKicks™ 👟 - Bolsa para lavar zapatillas 🫧",
@@ -133,11 +164,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "foco-solar-empalmado": {
    "t": "SunBeam™ ☀️ - Foco solar para exteriores 💡",
@@ -146,11 +178,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "alien-tape-nano-cinta-doble-cara-x-4": {
    "t": "NanoGrip™ 🧲 - Cinta doble cara reutilizable ✨",
@@ -159,11 +192,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "soporte-lavadora": {
    "t": "LiftBase™ 🧺 - Soporte elevador para lavadora 🔧",
@@ -172,11 +206,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 35
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "kit-crimpadora-estuche-1200-terminales": {
    "t": "CrimpMaster™ 🔧 - Kit crimpadora con terminales ⚡",
@@ -185,11 +222,12 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "g-pizarra-con-luz-lapices-magik": {
    "t": "GlowSketch™ ✨ - Pizarra LED con lápices 🎨",
@@ -198,11 +236,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "cinta-aislante-puertas-ventana-2-5-m": {
    "t": "DraftStop™ 🚪 - Cinta aislante para puertas ❄️",
@@ -211,11 +250,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "amoladora-angular-2-baterias": {
    "t": "CutFree™ ⚙️ - Amoladora angular inalámbrica 12V ⚡",
@@ -224,11 +264,12 @@
    "precios": {
     "2026-12-19": 36990.0,
     "2026-12-20": 36990.0,
-    "2026-12-21": 36990
+    "2026-12-21": 36990,
+    "2026-12-22": 36990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 73980
+   "tachado": 73980.0
   },
   "batidor-manual-semiautomatico": {
    "t": "WhiskPress™ 🥚 - Batidor manual semiautomático 🌀",
@@ -237,11 +278,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "pistola-manual-de-clavos-con-20-clavos": {
    "t": "WallPin™ 🔨 - Clavadora manual para muros ⚡",
@@ -250,11 +292,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "artiplen-alivio-rodillas": {
    "t": "ARTIPLEN™ | Alivio para tus Rodillas",
@@ -263,11 +306,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "esfera-dinamica-voladora-para-ninos-1": {
    "t": "SkyOrbit™ 🛸 - Esfera voladora con luces ✨",
@@ -276,11 +320,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 30
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "mini-maquina-de-coser-portatil-de-mano-1": {
    "t": "StitchGo™ 🧵 - Máquina de coser portátil ✂️",
@@ -289,11 +336,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 25
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "mini-portatil-usb-magnetica-sellador-wh-1": {
    "t": "SealSnap™ 🔥 - Sellador de bolsas portátil 🥨",
@@ -302,11 +352,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "triple-lampara-ancha-led-solar": {
    "t": "SolarBeam™ ☀️ - Lámpara solar de muralla 💡",
@@ -315,11 +366,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "verano-naranja-mini-fuente-de-agua-solar": {
    "t": "SunSplash™ ☀️ - Fuente solar flotante 💦",
@@ -328,11 +380,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 37
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "exprimidor-manual-acero-inoxidable": {
    "t": "SqueezeGo™ 🍋 - Exprimidor manual acero inoxidable 🍊",
@@ -341,11 +396,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "pistola-lanza-aviones-juguete-viral": {
    "t": "SkyLauncher™ ✈️ - Lanzador de aviones infantil 🎯",
@@ -354,11 +410,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "combo-juego-bolsas-plasticas-x100-unds": {
    "t": "SaleBag™ 🛍️ - Pack 100 bolsas plásticas 📦",
@@ -367,11 +424,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "juego-de-reflejos-y-reaccion": {
    "t": "QuickCatch™ ⚡ - Juego de reflejos interactivo 🎯",
@@ -380,11 +438,12 @@
    "precios": {
     "2026-12-19": 35990.0,
     "2026-12-20": 35990.0,
-    "2026-12-21": 35990
+    "2026-12-21": 35990,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 71980
+   "tachado": 71980.0
   },
   "tapon-flujolibre": {
    "t": "FlowClean™ 🚰 - Tapón filtro para desagüe 💧",
@@ -393,11 +452,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "sopapo-destapador-wc-inodoro-presion-red-1": {
    "t": "PressFlush™ 🚽 - Sopapo destapador de presión 💨",
@@ -406,11 +466,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "calamar-estimulador-con-sensor-musical-u": {
    "t": "CrawlSquid™ 🦑 - Calamar musical que escapa 🎶",
@@ -419,11 +480,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "cepillo-electrico-para-parrilla-2-en-1": {
    "t": "GrillSpin™ 🔥 - Cepillo eléctrico para parrilla 🧽",
@@ -432,11 +494,12 @@
    "precios": {
     "2026-12-19": 37990.0,
     "2026-12-20": 37990.0,
-    "2026-12-21": 37990
+    "2026-12-21": 37990,
+    "2026-12-22": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75980
+   "tachado": 75980.0
   },
   "limpiador-puntos-negros-cleaner": {
    "t": "PoreVac™ 🌀 - Succionador de puntos negros ✨",
@@ -445,11 +508,14 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 6
+   },
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "sonajero-sensorial-1": {
    "t": "SenseBall™ 🌈 - Sonajero sensorial con texturas 🎁",
@@ -458,11 +524,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 36
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "cinta-para-fuga-de-pvc": {
    "t": "LeakStop™ 💧 - Cinta impermeable para fugas 🔧",
@@ -471,11 +540,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "avion-de-juguete-teledirigido-dropi-cup": {
    "t": "SkyRider™ ✈️ - Avión a control remoto 🎮",
@@ -484,11 +554,12 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "lilyabeille-cadena-de-luces-para-campi": {
    "t": "CampGlow™ ✨ - Cadena de luces camping 🏕️",
@@ -497,11 +568,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "q-luz-led-con-sensor-de-movimiento-red": {
    "t": "NightStep™ 💡 - Luz LED con sensor 🌙",
@@ -510,11 +582,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "alfombra-sensorial-de-estimulacion-rosa": {
    "t": "SplashPlay™ 🐠 - Alfombra sensorial de agua 💧",
@@ -523,11 +596,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "pelota-plana-flat-ball-disco-plano-masco": {
    "t": "FlipOrb™ 🥏 - Disco pelota transformable LED ✨",
@@ -536,11 +610,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "soporte-de-celular-tablet": {
    "t": "TripView™ 📱 - Soporte celular y tablet 🚗",
@@ -549,11 +624,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "ducha-higienica-doble-funcion": {
    "t": "SprayDuo™ 🚿 - Ducha higiénica doble función 💧",
@@ -562,11 +638,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "pelota-antiestres-3d-spinner-spiner": {
    "t": "SpinMorph™ 🌀 - Pelota sensorial transformable 🎁",
@@ -575,11 +652,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "pelota-inteligente-interactiva-mascota-1": {
    "t": "PurrChase™ 🐾 - Pelota interactiva para gatos 🧶",
@@ -588,11 +666,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "porfiado-boxeo-inflable": {
    "t": "PunchBack™ 🥊 - Porfiado de boxeo inflable 💥",
@@ -601,11 +680,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "espejo-luz-led-plegable-maquillaje": {
    "t": "Lumimirror® 💡 - Espejo de maquillaje con luz led ✨",
@@ -614,11 +694,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 32
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "luces-de-cortina-luz-amarillo-de-3x2-m": {
    "t": "GlowCurtain™ ✨ - Cortina de luces decorativa 💡",
@@ -627,11 +710,14 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 40
+   },
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "entrenador-de-piernas": {
    "t": "PelviFlex™ 💜 - Ejercitador de piernas compacto ✨",
@@ -640,11 +726,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "m-fundas-navidenas-para-puerta-viral-1": {
    "t": "DoorJoy™ 🎄 - Funda navideña para puerta 🎅",
@@ -653,11 +740,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "gr-aislante-para-puertas": {
    "t": "DraftBlock™ 🚪 - Aislante bajo puerta ❄️",
@@ -666,11 +754,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "silla-flotante-inflable-viernes-negro": {
    "t": "FloatLounge™ 🌊 - Silla flotante inflable 🏖️",
@@ -679,11 +768,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 20
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "cinturon-menstrual-masajeador-calor": {
    "t": "WarmHug™ 🌸 - Cinturón térmico con masaje 🔥",
@@ -692,11 +784,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "pelota-de-juguete-inteligente-1": {
    "t": "PawRoll™ 🐾 - Pelota inteligente para mascotas 🎾",
@@ -705,11 +798,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "brocas-escalonadas": {
    "t": "StepDrill™ 🔩 - Brocas escalonadas multidiámetro 🛠️",
@@ -718,11 +812,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 17
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "set-5-luces-led-estaca-navidad-exterior": {
    "t": "GlowPath™ 🎄 - Luces solares navideñas estaca ☀️",
@@ -731,11 +828,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "lapiz-impresion-3d-pen-2-arte-manualidad": {
    "t": "DrawLift™ ✏️ - Lápiz de impresión 3D 🎨",
@@ -744,11 +842,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "m-pistola-laser-de-agua-granada": {
    "t": "SplashRay™ 💦 - Pistola de agua láser 🎯",
@@ -757,11 +856,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "ablandador-de-carne-manual-con-agujas-de-1": {
    "t": "TenderPro™ 🥩 - Ablandador de carne manual 🔪",
@@ -770,11 +870,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "disco-corte-de-vidrio-100mm": {
    "t": "ClearCut™ 💎 - Disco para cortar vidrio ✨",
@@ -783,11 +884,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "posavasos-flotante-para-piscina": {
    "t": "FloatCup™ 🍹 - Posavasos flotante para piscina 🌊",
@@ -796,11 +898,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "dremel-de-unas-inalambrico-luz-led-1": {
    "t": "NailGlow™ 💅 - Torno de uñas inalámbrico ✨",
@@ -809,11 +912,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 26
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "10-broche-clip-reparador-auto-universal": {
    "t": "ClipFix™ 🔧 - Pack 10 clips reparadores 🚗",
@@ -822,11 +928,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "llave-inglesa-multifuncional-8-en-1": {
    "t": "FixMaster™ 🔧 - Llave inglesa multifuncional 8en1 🛠️",
@@ -835,11 +942,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "set-de-pistola-para-soldar": {
    "t": "BumperFix™ 🔥 - Pistola soldadora de plástico 🛠️",
@@ -848,11 +956,12 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "picador-16-en-1-mandolina-nicer-dicer": {
    "t": "ChopEase™ 🧅 - Picador y rallador multifunción 🔪",
@@ -861,11 +970,12 @@
    "precios": {
     "2026-12-19": 28990.0,
     "2026-12-20": 28990.0,
-    "2026-12-21": 28990
+    "2026-12-21": 28990,
+    "2026-12-22": 28990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 57980
+   "tachado": 57980.0
   },
   "depiladora-epilator-perla-marina-1": {
    "t": "SilkPearl™ 🦪 - Depiladora compacta portátil ✨",
@@ -874,11 +984,14 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 19
+   },
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "percheros-colgador-multicapa-plegable": {
    "t": "PantsTower™ 👖 - Colgador multicapa para pantalones 🧺",
@@ -887,11 +1000,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "q-picadora-de-verduras-de-mano-1": {
    "t": "ChopSwift™ 🥕 - Picadora de verduras práctica 🔪",
@@ -900,11 +1014,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "cortadora-de-pasto-inalambrica-recargabl": {
    "t": "GrassFlex™ 🌿 - Cortadora de pasto inalámbrica ⚡",
@@ -913,11 +1028,12 @@
    "precios": {
     "2026-12-19": 39990.0,
     "2026-12-20": 39990.0,
-    "2026-12-21": 39990
+    "2026-12-21": 39990,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "masajeador-de-pies-electrico-1": {
    "t": "StepCalm™ 🦶 - Alfombrilla masajeadora de pies ✨",
@@ -926,11 +1042,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "repelente-solar-ultrasonico-animales": {
    "t": "PawGuard™ 🐾 - Repelente solar ultrasónico 🌞",
@@ -939,11 +1056,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "cortador-de-placas-para-taladro-inalamb": {
    "t": "SheetCut™ ⚙️ - Cortador metálico para taladro 🔩",
@@ -952,11 +1070,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "soporte-360-impermeable-para-celular": {
    "t": "RideShield™ 🏍️ - Soporte impermeable para celular 📱",
@@ -965,11 +1084,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "pack3-reloj-deportivo-multifuncional": {
    "t": "TimeSprint™ ⌚ - Pack 3 relojes deportivos 🎁",
@@ -978,11 +1098,12 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "mini-masajeador-ems-mariposa": {
    "t": "RelaxWing™ 🦋 - Masajeador EMS portátil ⚡",
@@ -991,11 +1112,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "base-multiuso-ruedas-cocinas-lavadoras": {
    "t": "MoveBase™ 🛞 - Base con ruedas ajustable 🏠",
@@ -1004,11 +1126,12 @@
    "precios": {
     "2026-12-19": 37990.0,
     "2026-12-20": 37990.0,
-    "2026-12-21": 37990
+    "2026-12-21": 37990,
+    "2026-12-22": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75980
+   "tachado": 75980.0
   },
   "set-10-gancho-multifuncion-blanco-1": {
    "t": "StackHang™ 👕 - Ganchos conectores para colgadores ✨",
@@ -1017,11 +1140,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "cinta-tapagoteras-para-techo-adhesiva": {
    "t": "LeakShield™ ☔ - Cinta selladora impermeable 5mt 🛠️",
@@ -1030,11 +1154,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "j-ventilador-de-cuello-recargable-cu": {
    "t": "BreezeLoop™ 🌬️ - Ventilador de cuello recargable ❄️",
@@ -1043,11 +1168,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "x-soplador-potente-version-pro": {
    "t": "AirBlast™ 💨 - Soplador potente multiuso ⚡",
@@ -1056,11 +1182,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "a-mini-batidora-licuadora-juicing-cup": {
    "t": "BlendGo™ 🥤 - Mini juguera portátil tipo vaso ⚡",
@@ -1069,11 +1196,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "botella-pastillero-2-en-1-organizador": {
    "t": "PillFlow™ 💊 - Botella con pastillero integrado 💧",
@@ -1082,11 +1210,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "carrete-50-mts-multicolor-solar-y-usb": {
    "t": "SunReel™ ☀️ - Luces LED solares 50m 🌈",
@@ -1095,11 +1224,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "bolsa-plegable-tipo-carrito-compras-1": {
    "t": "RollTote™ 🛒 - Bolso carro plegable 🛍️",
@@ -1108,11 +1238,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "mini-aspirador-y-soplador-recargable": {
    "t": "DustBlow™ 🌪️ - Mini aspiradora y soplador 🔋",
@@ -1121,11 +1252,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "cortina-de-luz-con-control-remoto-3x2-m": {
    "t": "GlowDrape™ ✨ - Cortina de luz con control 🎄",
@@ -1134,11 +1266,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "lampara-solar-con-clip-sensor-yx-526": {
    "t": "ClipGlow™ 💡 - Lámpara solar con clip ☀️",
@@ -1147,11 +1280,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "mini-picadora-electrica-recargable-300ml-2": {
    "t": "ChopSwift™ 🧄 - Mini picadora eléctrica recargable 🔋",
@@ -1160,11 +1294,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "luz-solar-led-para-escaleras-y-pared-ext-2": {
    "t": "StepGlow™ 🌙 - Luz solar para escaleras ☀️",
@@ -1173,11 +1308,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "s-estaca-solar-navidena-baston": {
    "t": "CandyGlow™ 🎄 - Estaca solar bastón navideño ✨",
@@ -1186,11 +1322,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "parasol-plegable-para-parabrisas-1": {
    "t": "SunShield™ ☀️ - Parasol plegable para parabrisas 🚗",
@@ -1199,11 +1336,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 18
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "varysbiotic-piernas-livianas": {
    "t": "VARYSBIOTIC™ | Para Piernas Más Livianas",
@@ -1212,11 +1352,14 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 13
+   },
    "estado": "activo",
-   "tachado": 52290
+   "tachado": 52290.0
   },
   "foco-solar-100-led-sensor-movimiento": {
    "t": "SunGuard™ ☀️ - Foco solar con sensor 💡",
@@ -1225,11 +1368,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "ventosa-saca-golpes-carro-abolladuras": {
    "t": "DentPull™ 🚗 - Ventosa saca abolladuras auto 🛠️",
@@ -1238,11 +1382,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "pack-2-luces-solares-diente-de-leon": {
    "t": "FireBloom™ 🎆 - Pack 2 luces solares ✨",
@@ -1251,11 +1396,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "q-cojin-apoyabrazos-consola-para-auto": {
    "t": "ComfyRest™ 🚗 - Cojín apoyabrazos para auto ✨",
@@ -1264,11 +1410,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "set-cuaderno-magic-caligrafia": {
    "t": "MagicWrite™ ✏️ - Cuaderno caligrafía tinta mágica ✨",
@@ -1277,11 +1424,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "entrenador-de-piernas-1": {
    "t": "LegFlex™ 🦵 - Ejercitador de piernas portátil 💪",
@@ -1290,11 +1438,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "juego-de-tarjetas-interactivas-bilingue": {
    "t": "TalkCards™ 🃏 - Tarjetas parlantes bilingües 🔊",
@@ -1303,11 +1452,12 @@
    "precios": {
     "2026-12-19": 26990.0,
     "2026-12-20": 26990.0,
-    "2026-12-21": 26990
+    "2026-12-21": 26990,
+    "2026-12-22": 26990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 53980
+   "tachado": 53980.0
   },
   "lampara-led-recargable-sensor-movimiento": {
    "t": "StepGlow™ 🌙 - Luz LED con sensor 💡",
@@ -1316,11 +1466,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "tijera-corta-alimentos-super-cut-1": {
    "t": "QuickSnip™ ✂️ - Tijera corta alimentos 🥕",
@@ -1329,11 +1480,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "pizarra-led-dibujos-1": {
    "t": "GlowBoard™ ✨ - Pizarra LED para dibujar 🎨",
@@ -1342,11 +1494,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "pistola-lanza-dardos-pelotitas-flotantes": {
    "t": "HoverAim™ 🎯 - Juego de puntería flotante 🎈",
@@ -1355,11 +1508,12 @@
    "precios": {
     "2026-12-19": 44990.0,
     "2026-12-20": 44990.0,
-    "2026-12-21": 44990
+    "2026-12-21": 44990,
+    "2026-12-22": 44990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 89980
+   "tachado": 89980.0
   },
   "camara-endoscopio-digital-para-smartphon-4": {
    "t": "PipeEye™ 🔍 - Cámara endoscópica para celular 📱",
@@ -1368,11 +1522,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "pelota-plana-frisbee-2": {
    "t": "FlipDisc™ 🥏 - Pelota frisbee transformable ✨",
@@ -1381,11 +1536,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "dispensadores-aceite-2-modos": {
    "t": "OilDrop™ 🫒 - Aceitera dispensadora antigoteo 💧",
@@ -1394,11 +1550,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "raspador-de-silicona-calafateo-5x1": {
    "t": "SealPro™ 🛠️ - Raspador de silicona 5 en 1✨",
@@ -1407,11 +1564,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "dron-avion-de-combate-aero-jet-rc": {
    "t": "SkyStrike™ ✈️ - Avión dron control remoto 🎮",
@@ -1420,11 +1578,14 @@
    "precios": {
     "2026-12-19": 33990.0,
     "2026-12-20": 33990.0,
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 15
+   },
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "oferta-encendedor-de-barbacoa-electrico-1": {
    "t": "GrillSpark™ 🔥 - Encendedor eléctrico recargable USB ⚡",
@@ -1433,11 +1594,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "cabezal-ducha-alta-presion-masajeadora-3": {
    "t": "PowerRain™ 🚿 - Cabezal ducha alta presión 💦",
@@ -1446,11 +1608,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "rueda-abdominal-soporte-con-auto-rebote-1": {
    "t": "CoreFlex™ 💪 - Rueda abdominal con rebote 🔄",
@@ -1459,11 +1622,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "bandas-elasticas-resistencia-con-pedal": {
    "t": "PowerPedal™ 🏋️ - Bandas resistencia con pedal 💪",
@@ -1472,11 +1636,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "esferas-de-luces-led-santa-claus-3-m": {
    "t": "SantaGlow™ 🎅 - Esferas LED navideñas colgantes ✨",
@@ -1485,11 +1650,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "l-foco-solar-mandala-de-pared-solar": {
    "t": "MandaGlow™ 🌞 - Lámpara solar de muralla ✨",
@@ -1498,11 +1664,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 8
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "maquina-de-coser-portatil-de-mano": {
    "t": "StitchPocket™ 🧵 - Máquina de coser portátil ✂️",
@@ -1511,11 +1680,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "funda-x3-de-microfibra-sofa-ancha": {
    "t": "SofaShield™ 🛋️ - Funda protectora sofá ancho ✨",
@@ -1524,11 +1694,14 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-22": 9
+   },
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "escurridor-de-loza-3-niveles": {
    "t": "DishTower™ 🍽️ - Escurridor de 3 niveles ✨",
@@ -1537,11 +1710,12 @@
    "precios": {
     "2026-12-19": 37990.0,
     "2026-12-20": 37990.0,
-    "2026-12-21": 37990
+    "2026-12-21": 37990,
+    "2026-12-22": 37990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 75980
+   "tachado": 75980.0
   },
   "masajeador-electrico-dedos-4d-portatil": {
    "t": "RelaxHug™ 💆 - Masajeador cuello con calor 🔥",
@@ -1550,11 +1724,12 @@
    "precios": {
     "2026-12-19": 35990.0,
     "2026-12-20": 35990.0,
-    "2026-12-21": 35990
+    "2026-12-21": 35990,
+    "2026-12-22": 35990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 71980
+   "tachado": 71980.0
   },
   "masajeador-electrico-cuello-antiestres": {
    "t": "RelaxNeck™ 💆 - Masajeador cuello con calor 🔥",
@@ -1563,11 +1738,12 @@
    "precios": {
     "2026-12-19": 39990.0,
     "2026-12-20": 39990.0,
-    "2026-12-21": 39990
+    "2026-12-21": 39990,
+    "2026-12-22": 39990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 79980
+   "tachado": 79980.0
   },
   "proyector-luces-navidenas-led-figuras": {
    "t": "SnowBeam™ 🎄 - Proyector LED navideño ✨",
@@ -1576,11 +1752,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "m-fundas-navidenas-para-puerta-viral": {
    "t": "DoorJoy™ 🎄 - Funda navideña para puerta 🎅",
@@ -1589,11 +1766,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "papel-adhesivo-efecto-marmol": {
    "t": "MarbleWrap™ 🖤 - Papel adhesivo efecto mármol ✨",
@@ -1602,11 +1780,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "papel-tapiz-adhesivo-aluminio-30x40-cm": {
    "t": "SplashGuard™ 🛡️ - Adhesivo protector de cocina 30x40cm ✨",
@@ -1615,11 +1794,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "irrigador-bucal-anti-mal-olor-1": {
    "t": "FreshJet™ 💧 - Irrigador bucal de agua 🦷",
@@ -1628,11 +1808,12 @@
    "precios": {
     "2026-12-19": 27990.0,
     "2026-12-20": 27990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "juego-de-bolsas-plasticas-comida-50-und": {
    "t": "FreshPack™ 🥡 - Pack bolsas elásticas para comida ✨",
@@ -1641,11 +1822,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "usb-cepillo-recargable-portatil-usb": {
    "t": "SleekGo™ 💇‍♀️ - Cepillo alisador recargable USB 🔌",
@@ -1654,11 +1836,12 @@
    "precios": {
     "2026-12-19": 31990.0,
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "cepillo-5-en-1-cocina": {
    "t": "SpinScrub™ 🌀 - Cepillo eléctrico giratorio 5en1 ✨",
@@ -1667,11 +1850,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "almohadilla-antideslizante-para-lavadora": {
    "t": "StillWash™ 🧺 - Soportes antivibración para lavadora 🔇",
@@ -1680,11 +1864,12 @@
    "precios": {
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 49980
+   "tachado": 49980.0
   },
   "luz-solar-led-para-escaleras-y-pared-ext-1": {
    "t": "StepGlow™ ☀️ - Luz solar para escaleras 💡",
@@ -1693,11 +1878,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "lluvia-de-meteoritos-led-navidena": {
    "t": "StarFall™ ☄️ - Luces LED lluvia meteoritos 🎄",
@@ -1706,11 +1892,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "mss-olla-freidora-premium-titanium": {
    "t": "FryBasket™ 🍟 - Olla freidora con cesto 🔥",
@@ -1719,11 +1906,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "luces-led-escalera-navidad-papa-noel": {
    "t": "SantaClimb™ 🎅 - Luces LED escalera navideña ✨",
@@ -1732,11 +1920,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "limpiador-facial-exfoliante-masajeador": {
    "t": "PureSpin™ 🌀 - Cepillo limpiador facial giratorio ✨",
@@ -1745,11 +1934,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "limpiador-de-unas-para-bebe-6-en-2": {
    "t": "TinyFile™ 👶 - Lima de uñas bebé ✨",
@@ -1758,11 +1948,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "gorro-de-bano-bebe": {
    "t": "BathShield™ 🛁 - Gorro de baño infantil 💧",
@@ -1771,11 +1962,12 @@
    "precios": {
     "2026-12-19": 25990.0,
     "2026-12-20": 25990.0,
-    "2026-12-21": 25990
+    "2026-12-21": 25990,
+    "2026-12-22": 25990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 51980
+   "tachado": 51980.0
   },
   "espatula-facial-ultrasonica-exfoliante": {
    "t": "SkinWave™ 🌊 - Espátula facial ultrasónica ✨",
@@ -1784,11 +1976,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "cojin-de-gel-flexible-1": {
    "t": "SeatGel™ 💺 - Cojín de gel flexible ✨",
@@ -1797,11 +1990,12 @@
    "precios": {
     "2026-12-19": 34990.0,
     "2026-12-20": 34990.0,
-    "2026-12-21": 34990
+    "2026-12-21": 34990,
+    "2026-12-22": 34990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 69980
+   "tachado": 69980.0
   },
   "organizador-ollas-y-sartenes-ajustable-1": {
    "t": "PanStack™ 🍳 - Organizador ollas y sartenes 🗂️",
@@ -1810,11 +2004,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "alien-tape-nano-cinta-doble-cara-x-3": {
    "t": "NanoGrip™ 🧲 - Cinta doble cara reutilizable ✨",
@@ -1823,11 +2018,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "guantes-de-jardin-con-garras-1": {
    "t": "DigClaw™ 🌱 - Guantes jardineros con garras 🧤",
@@ -1836,11 +2032,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "lona-carpa-mutiusos-antiagua": {
    "t": "RainShield™ 🛡️ - Lona antiagua multiuso 3x4mt ☔",
@@ -1849,11 +2046,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "mochila-bolso-transparente-mascota": {
    "t": "PetView™ 🐾 - Mochila transparente para mascotas 🎒",
@@ -1862,11 +2060,12 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "pesa-dijital-maleta-equipaje-viajes-50kg-1": {
    "t": "WeighTrip™ 🧳 - Pesa digital para maletas ⚖️",
@@ -1924,11 +2123,12 @@
    "visto_desde": "2026-12-20",
    "precios": {
     "2026-12-20": 31990.0,
-    "2026-12-21": 31990
+    "2026-12-21": 31990,
+    "2026-12-22": 31990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 63980
+   "tachado": 63980.0
   },
   "cinta-de-sellado-de-pvc-para-bano-ducha-1": {
    "t": "SealGuard™ 🚿 - Cinta selladora impermeable 💧",
@@ -1937,86 +2137,720 @@
    "precios": {
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 27990
+    "2026-12-21": 27990,
+    "2026-12-22": 27990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 55980
+   "tachado": 55980.0
   },
   "detector-metales-portatil-localizador": {
-   "t": "Detector Metales Portatil Localizador",
+   "t": "TreasurePoint™ 🔍 - Detector de metales portátil 📡",
    "creado": "2026-12-21",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 33990
+    "2026-12-21": 33990,
+    "2026-12-22": 33990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 67980
+   "tachado": 67980.0
   },
   "picadoras-de-verduras-manuales-1": {
    "t": "ChopPress™ 🥗 - Picadora manual de verduras 🔪",
    "creado": "2026-12-21",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
   },
   "cinta-de-sellado-de-pvc-para-bano-ducha": {
    "t": "SealGuard™ 🛁 - Cinta selladora impermeable PVC 💧",
    "creado": "2026-11-26",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 59980
+   "tachado": 59980.0
+  },
+  "sistema-de-transporte-de-muebles-4-pcs": {
+   "t": "LiftGlide™ 🛋️ - Kit deslizador de muebles 🛞",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "dropi-cup-pelacables-cortador-de-cables": {
+   "t": "WireSnap™ ✂️ - Pelacables portátil de cobre ⚡",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "lentes-para-soldar-fotosensible": {
+   "t": "WeldShade™ 🥽 - Lentes para soldar automáticos ⚡",
+   "creado": "2026-12-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 33990.0
+   },
+   "puestos": {},
+   "estado": "activo",
+   "tachado": 67980.0
+  },
+  "soplador-de-polvo-profesional-negro": {
+   "t": "DustBlast™ 💨 - Soplador de polvo inalámbrico 🔋",
+   "creado": "2026-10-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 35990.0
+   },
+   "puestos": {
+    "2026-12-22": 31
+   },
+   "estado": "activo",
+   "tachado": 71980.0
+  },
+  "repelente-electrico-para-ratones": {
+   "t": "Repelente eléctrico para ratones",
+   "creado": "2026-10-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 5990.0
+   },
+   "puestos": {
+    "2026-12-22": 39
+   },
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "cadena-luces-dorada-solares-100led-10-m": {
+   "t": "SunGlow™ ✨ - Luces solares 10 metros ☀️",
+   "creado": "2026-10-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 22
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "sierra-adaptador-para-taladro-con-3-hoja": {
+   "t": "SawDrill™ 🪚 - Adaptador sierra para taladro 🔧",
+   "creado": "2026-10-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {
+    "2026-12-22": 21
+   },
+   "estado": "activo",
+   "tachado": 51980.0
+  },
+  "serum-capilar-de-keratina-y-colageno": {
+   "t": "Sérum capilar de keratina y colágeno",
+   "creado": "2026-10-05",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 9990.0
+   },
+   "puestos": {
+    "2026-12-22": 38
+   },
+   "estado": "activo",
+   "tachado": 0.0
+  },
+  "sarten-doble-antiadherente-para-tortilla": {
+   "t": "CampChef™ 🏕️ - Sartén doble portátil 🔥",
+   "creado": "2026-09-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 7
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "extractor-tornillos-y-pernos-rotos": {
+   "t": "SacaTodo™ 💪 - Extractor de tornillos rotos 🔧",
+   "creado": "2026-09-23",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 23
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "sopapo-destapador-wc-inodoro-presion-red": {
+   "t": "TurboPress™ 💨 - Destapador alta presión 🚽",
+   "creado": "2026-09-21",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {
+    "2026-12-22": 27
+   },
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "mini-licuadora-rapida-portatil-350-ml": {
+   "t": "MixUp™ 🥝 - Batidora portátil recargable ⚡",
+   "creado": "2026-09-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 28
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "cepillo-a-vapor-electrico-reduce-friz": {
+   "t": "MistGlow™ 💧 - Cepillo spray retráctil ✨",
+   "creado": "2026-09-14",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 4
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "depiladora-epilator-perla-marina": {
+   "t": "SilkPearl™ ✨ - Depiladora corporal precisa 🌸",
+   "creado": "2026-09-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 29
+   },
+   "estado": "activo",
+   "tachado": 49980.0
+  },
+  "autofile™-🚗-organizador-de-documentos-📄": {
+   "t": "AutoFile™ 🚗 - Organizador de documentos 📄",
+   "creado": "2026-09-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {
+    "2026-12-22": 5
+   },
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "rizador-de-pestanas": {
+   "t": "LashGlow™ ✨ - Rizador térmico de pestañas 🔥",
+   "creado": "2026-09-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {
+    "2026-12-22": 33
+   },
+   "estado": "activo",
+   "tachado": 51980.0
+  },
+  "corta-unas-electrico-recargable": {
+   "t": "TrimCare™ ✨ - Cortaúñas eléctrico automático 💅",
+   "creado": "2026-09-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 34990.0
+   },
+   "puestos": {
+    "2026-12-22": 16
+   },
+   "estado": "activo",
+   "tachado": 69980.0
+  },
+  "lampara-repelente-mata-mosquitos": {
+   "t": "VioletTrap™ 💜 - Lámpara UV antimosquitos 💡",
+   "creado": "2026-09-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {
+    "2026-12-22": 24
+   },
+   "estado": "activo",
+   "tachado": 51980.0
+  },
+  "cortina-de-puerta-anti-mosquitos": {
+   "t": "FreshDoor™ 🌬️ - Cortina magnética antimosquitos 🦟",
+   "creado": "2026-09-08",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 34
+   },
+   "estado": "activo",
+   "tachado": 51980.0
+  },
+  "dremel-de-unas-inalambrico-luz-led": {
+   "t": "NailPro™ 💅 - Dremel de uñas LED ✨",
+   "creado": "2026-08-31",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 1
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "exprimidor-de-frutas-metalico": {
+   "t": "JuicePro™ 🍊 - Exprimidor de frutas metálico ✨",
+   "creado": "2026-08-27",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 10
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "o-bolsa-para-lavar-zapatos-con-cierre": {
+   "t": "WashShoe™ 👟 - Bolsa para lavar zapatos ✨",
+   "creado": "2026-08-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 27990.0
+   },
+   "puestos": {
+    "2026-12-22": 14
+   },
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "walleasy™-🖼️-soporte-invisible-sin-taladro-✨": {
+   "t": "WallEasy™ 🖼️ - Pack 15 Soporte invisible sin taladro ✨",
+   "creado": "2026-08-25",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 25990.0
+   },
+   "puestos": {
+    "2026-12-22": 3
+   },
+   "estado": "activo",
+   "tachado": 55980.0
+  },
+  "pillkeeper™-🗓️-organizador-de-pastillas-💙": {
+   "t": "PillKeeper™ 🗓️ - Organizador de pastillas 💙",
+   "creado": "2026-07-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 12
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "boltgrip™-🔩-extractor-de-pernos-danados-🛠️": {
+   "t": "BoltGrip™ 🔩 - Extractor de pernos dañados 🛠️",
+   "creado": "2026-07-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 11
+   },
+   "estado": "activo",
+   "tachado": 59980.0
+  },
+  "10-bolas-repelente-raton-olor-a-menta": {
+   "t": "MintGuard™ 🌿 - Bolas repelentes de roedores 🐭",
+   "creado": "2026-04-28",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 2
+   },
+   "estado": "activo",
+   "tachado": 49980.0
   }
  },
  "ultimas_senales": [
   {
    "tienda": "buypepo.com",
-   "producto": "Detector Metales Portatil Localizador",
-   "url": "https://buypepo.com/products/detector-metales-portatil-localizador",
-   "precio": 33990,
+   "producto": "LiftGlide™ 🛋️ - Kit deslizador de muebles 🛞",
+   "url": "https://buypepo.com/products/sistema-de-transporte-de-muebles-4-pcs",
+   "precio": 27990.0,
    "creado": "2026-12-21",
-   "dias": 0,
+   "dias": 1,
    "puesto": null,
    "senal": "NUEVO"
   },
   {
    "tienda": "buypepo.com",
-   "producto": "SealGuard™ 🚿 - Cinta selladora impermeable 💧",
-   "url": "https://buypepo.com/products/cinta-de-sellado-de-pvc-para-bano-ducha-1",
-   "precio": 27990,
-   "creado": "2026-11-26",
-   "dias": 25,
-   "puesto": null,
-   "senal": "REBAJA",
-   "antes": 29990.0
-  },
-  {
-   "tienda": "buypepo.com",
-   "producto": "ChopPress™ 🥗 - Picadora manual de verduras 🔪",
-   "url": "https://buypepo.com/products/picadoras-de-verduras-manuales-1",
-   "precio": 29990,
+   "producto": "WireSnap™ ✂️ - Pelacables portátil de cobre ⚡",
+   "url": "https://buypepo.com/products/dropi-cup-pelacables-cortador-de-cables",
+   "precio": 27990.0,
    "creado": "2026-12-21",
-   "dias": 0,
+   "dias": 1,
    "puesto": null,
    "senal": "NUEVO"
   },
   {
    "tienda": "buypepo.com",
-   "producto": "SealGuard™ 🛁 - Cinta selladora impermeable PVC 💧",
-   "url": "https://buypepo.com/products/cinta-de-sellado-de-pvc-para-bano-ducha",
-   "precio": 29990,
-   "creado": "2026-11-26",
-   "dias": 25,
+   "producto": "WeldShade™ 🥽 - Lentes para soldar automáticos ⚡",
+   "url": "https://buypepo.com/products/lentes-para-soldar-fotosensible",
+   "precio": 33990.0,
+   "creado": "2026-12-21",
+   "dias": 1,
    "puesto": null,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "MandaGlow™ 🌞 - Lámpara solar de muralla ✨",
+   "url": "https://buypepo.com/products/l-foco-solar-mandala-de-pared-solar",
+   "precio": 29990.0,
+   "creado": "2026-11-03",
+   "dias": 49,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "SofaShield™ 🛋️ - Funda protectora sofá ancho ✨",
+   "url": "https://buypepo.com/products/funda-x3-de-microfibra-sofa-ancha",
+   "precio": 29990.0,
+   "creado": "2026-11-03",
+   "dias": 49,
+   "puesto": 9,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "DustBlast™ 💨 - Soplador de polvo inalámbrico 🔋",
+   "url": "https://buypepo.com/products/soplador-de-polvo-profesional-negro",
+   "precio": 35990.0,
+   "creado": "2026-10-14",
+   "dias": 69,
+   "puesto": 31,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "Repelente eléctrico para ratones",
+   "url": "https://buypepo.com/products/repelente-electrico-para-ratones",
+   "precio": 5990.0,
+   "creado": "2026-10-09",
+   "dias": 74,
+   "puesto": 39,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "SunGlow™ ✨ - Luces solares 10 metros ☀️",
+   "url": "https://buypepo.com/products/cadena-luces-dorada-solares-100led-10-m",
+   "precio": 29990.0,
+   "creado": "2026-10-08",
+   "dias": 75,
+   "puesto": 22,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "SawDrill™ 🪚 - Adaptador sierra para taladro 🔧",
+   "url": "https://buypepo.com/products/sierra-adaptador-para-taladro-con-3-hoja",
+   "precio": 25990.0,
+   "creado": "2026-10-08",
+   "dias": 75,
+   "puesto": 21,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "Sérum capilar de keratina y colágeno",
+   "url": "https://buypepo.com/products/serum-capilar-de-keratina-y-colageno",
+   "precio": 9990.0,
+   "creado": "2026-10-05",
+   "dias": 78,
+   "puesto": 38,
+   "prohibido": "Sérum",
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "CampChef™ 🏕️ - Sartén doble portátil 🔥",
+   "url": "https://buypepo.com/products/sarten-doble-antiadherente-para-tortilla",
+   "precio": 29990.0,
+   "creado": "2026-09-28",
+   "dias": 85,
+   "puesto": 7,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "CampChef™ 🏕️ - Sartén doble portátil 🔥",
+   "url": "https://buypepo.com/products/sarten-doble-antiadherente-para-tortilla",
+   "precio": 29990.0,
+   "creado": "2026-09-28",
+   "dias": 85,
+   "puesto": 7,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "SacaTodo™ 💪 - Extractor de tornillos rotos 🔧",
+   "url": "https://buypepo.com/products/extractor-tornillos-y-pernos-rotos",
+   "precio": 29990.0,
+   "creado": "2026-09-23",
+   "dias": 90,
+   "puesto": 23,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "TurboPress™ 💨 - Destapador alta presión 🚽",
+   "url": "https://buypepo.com/products/sopapo-destapador-wc-inodoro-presion-red",
+   "precio": 27990.0,
+   "creado": "2026-09-21",
+   "dias": 92,
+   "puesto": 27,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "MixUp™ 🥝 - Batidora portátil recargable ⚡",
+   "url": "https://buypepo.com/products/mini-licuadora-rapida-portatil-350-ml",
+   "precio": 29990.0,
+   "creado": "2026-09-14",
+   "dias": 99,
+   "puesto": 28,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "MistGlow™ 💧 - Cepillo spray retráctil ✨",
+   "url": "https://buypepo.com/products/cepillo-a-vapor-electrico-reduce-friz",
+   "precio": 29990.0,
+   "creado": "2026-09-14",
+   "dias": 99,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "MistGlow™ 💧 - Cepillo spray retráctil ✨",
+   "url": "https://buypepo.com/products/cepillo-a-vapor-electrico-reduce-friz",
+   "precio": 29990.0,
+   "creado": "2026-09-14",
+   "dias": 99,
+   "puesto": 4,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "SilkPearl™ ✨ - Depiladora corporal precisa 🌸",
+   "url": "https://buypepo.com/products/depiladora-epilator-perla-marina",
+   "precio": 24990.0,
+   "creado": "2026-09-11",
+   "dias": 102,
+   "puesto": 29,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "AutoFile™ 🚗 - Organizador de documentos 📄",
+   "url": "https://buypepo.com/products/autofile™-🚗-organizador-de-documentos-📄",
+   "precio": 27990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "AutoFile™ 🚗 - Organizador de documentos 📄",
+   "url": "https://buypepo.com/products/autofile™-🚗-organizador-de-documentos-📄",
+   "precio": 27990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 5,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "LashGlow™ ✨ - Rizador térmico de pestañas 🔥",
+   "url": "https://buypepo.com/products/rizador-de-pestanas",
+   "precio": 25990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 33,
+   "prohibido": "pestañ",
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "TrimCare™ ✨ - Cortaúñas eléctrico automático 💅",
+   "url": "https://buypepo.com/products/corta-unas-electrico-recargable",
+   "precio": 34990.0,
+   "creado": "2026-09-10",
+   "dias": 103,
+   "puesto": 16,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "VioletTrap™ 💜 - Lámpara UV antimosquitos 💡",
+   "url": "https://buypepo.com/products/lampara-repelente-mata-mosquitos",
+   "precio": 25990.0,
+   "creado": "2026-09-09",
+   "dias": 104,
+   "puesto": 24,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "FreshDoor™ 🌬️ - Cortina magnética antimosquitos 🦟",
+   "url": "https://buypepo.com/products/cortina-de-puerta-anti-mosquitos",
+   "precio": 24990.0,
+   "creado": "2026-09-08",
+   "dias": 105,
+   "puesto": 34,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "NailPro™ 💅 - Dremel de uñas LED ✨",
+   "url": "https://buypepo.com/products/dremel-de-unas-inalambrico-luz-led",
+   "precio": 29990.0,
+   "creado": "2026-08-31",
+   "dias": 113,
+   "puesto": 1,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "NailPro™ 💅 - Dremel de uñas LED ✨",
+   "url": "https://buypepo.com/products/dremel-de-unas-inalambrico-luz-led",
+   "precio": 29990.0,
+   "creado": "2026-08-31",
+   "dias": 113,
+   "puesto": 1,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "JuicePro™ 🍊 - Exprimidor de frutas metálico ✨",
+   "url": "https://buypepo.com/products/exprimidor-de-frutas-metalico",
+   "precio": 29990.0,
+   "creado": "2026-08-27",
+   "dias": 117,
+   "puesto": 10,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "JuicePro™ 🍊 - Exprimidor de frutas metálico ✨",
+   "url": "https://buypepo.com/products/exprimidor-de-frutas-metalico",
+   "precio": 29990.0,
+   "creado": "2026-08-27",
+   "dias": 117,
+   "puesto": 10,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "WashShoe™ 👟 - Bolsa para lavar zapatos ✨",
+   "url": "https://buypepo.com/products/o-bolsa-para-lavar-zapatos-con-cierre",
+   "precio": 27990.0,
+   "creado": "2026-08-25",
+   "dias": 119,
+   "puesto": 14,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "WallEasy™ 🖼️ - Pack 15 Soporte invisible sin taladro ✨",
+   "url": "https://buypepo.com/products/walleasy™-🖼️-soporte-invisible-sin-taladro-✨",
+   "precio": 25990.0,
+   "creado": "2026-08-25",
+   "dias": 119,
+   "puesto": 3,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "PillKeeper™ 🗓️ - Organizador de pastillas 💙",
+   "url": "https://buypepo.com/products/pillkeeper™-🗓️-organizador-de-pastillas-💙",
+   "precio": 29990.0,
+   "creado": "2026-07-03",
+   "dias": 172,
+   "puesto": 12,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "BoltGrip™ 🔩 - Extractor de pernos dañados 🛠️",
+   "url": "https://buypepo.com/products/boltgrip™-🔩-extractor-de-pernos-danados-🛠️",
+   "precio": 29990.0,
+   "creado": "2026-07-03",
+   "dias": 172,
+   "puesto": 11,
+   "senal": "NUEVO"
+  },
+  {
+   "tienda": "buypepo.com",
+   "producto": "MintGuard™ 🌿 - Bolas repelentes de roedores 🐭",
+   "url": "https://buypepo.com/products/10-bolas-repelente-raton-olor-a-menta",
+   "precio": 24990.0,
+   "creado": "2026-04-28",
+   "dias": 238,
+   "puesto": 2,
    "senal": "NUEVO"
   }
  ]

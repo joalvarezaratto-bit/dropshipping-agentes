@@ -135,6 +135,34 @@
    ],
    "senales": 9,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-22",
+   "productos": 63,
+   "mas_vendidos": [
+    "pintura-anti-oxido-1-kg",
+    "air-phone-holder-soporte-de-celular-para-vehiculo",
+    "vinilo-adhesivo-blanco-efecto-marmol-10mx60cm",
+    "cinta-adhesiva-doble-contacto-multifuncional",
+    "sellador-transparente-impermeable-1kg-brocha",
+    "ecobright™-lampara-solar-de-pared",
+    "organizador-de-ropa-plegable-pack-5-unidades",
+    "molino-electrico-multifuncional",
+    "adhesivo-transparente-impermeable-tapa-goteras-1-kg-brocha",
+    "set-de-5-organizadores-de-ducha-adhesivos",
+    "barra-led-recargable-de-50-cm-con-sensor-de-movimiento-y-3-tonos-de-luz",
+    "panos-metalicos-tipo-malla-pack-20-unidades",
+    "papel-antiadherente-para-air-fryer-100-unidades",
+    "cortina-parasol-retractil-para-vehiculos-y-ventanas-del-hogar",
+    "sellador-transparente-impermeable-300g-brocha-pack-5-unidade",
+    "rollo-aluminio-autoadhesivo-impermeable-60cmx3m",
+    "organizador-multifuncional-expandible-de-2-niveles-oferta-2x1",
+    "cinta-adhesivo-tapagoteras-impermeabilizante-5-cm-x-10-metros-pack-2-unidades",
+    "portabebes-ergonomico",
+    "pack-2-unidades-bandeja-para-almacenamiento-expandible-multifuncional"
+   ],
+   "senales": 8,
+   "error": ""
   }
  ],
  "productos": {
@@ -147,17 +175,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "vinilo-adhesivo-blanco-efecto-marmol-10mx60cm": {
    "t": "MarmoFlex™ | Lámina de Vinilo Adhesivo Efecto Mármol 10mx60cm",
@@ -168,17 +198,19 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-19": 3,
     "2026-12-20": 3,
-    "2026-12-21": 3
+    "2026-12-21": 3,
+    "2026-12-22": 3
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "cinta-adhesiva-doble-contacto-multifuncional": {
    "t": "Cinta Adhesiva Doble Contacto 5 Metros | Pack 3 Unidades",
@@ -189,17 +221,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 4,
     "2026-12-18": 4,
     "2026-12-19": 4,
     "2026-12-20": 4,
-    "2026-12-21": 4
+    "2026-12-21": 4,
+    "2026-12-22": 4
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "sellador-transparente-impermeable-1kg-brocha": {
    "t": "Sellador Transparente Impermeable 1 kg + Brocha",
@@ -210,17 +244,19 @@
     "2026-12-18": 17990,
     "2026-12-19": 17990.0,
     "2026-12-20": 17990.0,
-    "2026-12-21": 17990
+    "2026-12-21": 17990,
+    "2026-12-22": 17990.0
    },
    "puestos": {
     "2026-12-17": 5,
     "2026-12-18": 5,
     "2026-12-19": 5,
     "2026-12-20": 5,
-    "2026-12-21": 5
+    "2026-12-21": 5,
+    "2026-12-22": 5
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "ecobright™-lampara-solar-de-pared": {
    "t": "EcoBright™ | Lámpara Solar de Pared | Pack 4 Unidades",
@@ -231,17 +267,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 6,
     "2026-12-18": 6,
     "2026-12-19": 6,
     "2026-12-20": 6,
-    "2026-12-21": 6
+    "2026-12-21": 6,
+    "2026-12-22": 6
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "organizador-de-ropa-plegable-pack-5-unidades": {
    "t": "Organizador de Ropa Plegable | Pack 5 Unidades",
@@ -252,17 +290,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 7,
     "2026-12-18": 7,
     "2026-12-19": 7,
     "2026-12-20": 7,
-    "2026-12-21": 7
+    "2026-12-21": 7,
+    "2026-12-22": 7
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "molino-electrico-multifuncional": {
    "t": "Triturador de Granos Eléctrico Multifuncional 300W",
@@ -273,17 +313,19 @@
     "2026-12-18": 17990,
     "2026-12-19": 17990.0,
     "2026-12-20": 17990.0,
-    "2026-12-21": 17990
+    "2026-12-21": 17990,
+    "2026-12-22": 17990.0
    },
    "puestos": {
     "2026-12-17": 8,
     "2026-12-18": 8,
     "2026-12-19": 8,
     "2026-12-20": 8,
-    "2026-12-21": 8
+    "2026-12-21": 8,
+    "2026-12-22": 8
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "set-de-5-organizadores-de-ducha-adhesivos": {
    "t": "Set de 5 Organizadores de Ducha Adhesivos",
@@ -294,17 +336,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 10,
     "2026-12-18": 10,
     "2026-12-19": 10,
     "2026-12-20": 10,
-    "2026-12-21": 10
+    "2026-12-21": 10,
+    "2026-12-22": 10
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "panos-metalicos-tipo-malla-pack-20-unidades": {
    "t": "Paños Metálicos Tipo Malla | Pack 20 Unidades",
@@ -315,17 +359,19 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-17": 11,
     "2026-12-18": 11,
     "2026-12-19": 11,
     "2026-12-20": 11,
-    "2026-12-21": 11
+    "2026-12-21": 11,
+    "2026-12-22": 12
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "organizador-de-ropa-plegable-con-tapa-transparente-pack-4-unidades": {
    "t": "Organizador de Ropa Plegable Con Tapa Transparente | Pack 4 Unidades",
@@ -335,11 +381,12 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "organizador-extensible-de-ollas-sartenes-y-tapas-xl-pack-2x1": {
    "t": "Organizador Extensible de Ollas, Sartenes y Tapas XL | Pack 2x1",
@@ -349,11 +396,12 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "adhesivo-transparente-impermeable-tapa-goteras-1-kg-brocha": {
    "t": "Adhesivo Transparente Impermeable Tapa Goteras | 1 kg + Brocha | OFERT",
@@ -364,17 +412,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 9,
     "2026-12-18": 9,
     "2026-12-19": 9,
     "2026-12-20": 9,
-    "2026-12-21": 9
+    "2026-12-21": 9,
+    "2026-12-22": 9
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "organizador-multifuncional-expandible-de-2-niveles-oferta-2x1": {
    "t": "Organizador Multifuncional Expandible de 2 Niveles | Oferta 2x1",
@@ -384,16 +434,18 @@
     "2026-12-18": 24990,
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {
     "2026-12-18": 17,
     "2026-12-19": 17,
     "2026-12-20": 17,
-    "2026-12-21": 17
+    "2026-12-21": 17,
+    "2026-12-22": 17
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "rollo-aluminio-autoadhesivo-impermeable-60cmx3m": {
    "t": "SilverShield | Lámina de Aluminio Adhesiva 60CMx3M | Pack 2 Unidades",
@@ -403,16 +455,18 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-18": 16,
     "2026-12-19": 16,
     "2026-12-20": 16,
-    "2026-12-21": 16
+    "2026-12-21": 16,
+    "2026-12-22": 16
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "malla-adhesiva-para-desagues-100-unidades": {
    "t": "Malla Adhesiva para Desagües | 100 Unidades",
@@ -422,16 +476,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 33,
     "2026-12-19": 33,
     "2026-12-20": 33,
-    "2026-12-21": 33
+    "2026-12-21": 33,
+    "2026-12-22": 33
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "barra-led-recargable-de-50-cm-con-sensor-de-movimiento-y-3-tonos-de-luz": {
    "t": "Barra LED Recargable de 50 cm con Sensor de Movimiento y 3 Tonos de Lu",
@@ -442,17 +498,19 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-17": 12,
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-20": 12,
-    "2026-12-21": 12
+    "2026-12-21": 12,
+    "2026-12-22": 11
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "l-mpara-led-recargable-con-sensor-de-movimiento-pack-6-unidade": {
    "t": "Lámpara LED Recargable con Sensor de Movimiento | Pack 6 Unidades",
@@ -462,35 +520,39 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 22,
     "2026-12-19": 22,
     "2026-12-20": 22,
-    "2026-12-21": 21
+    "2026-12-21": 21,
+    "2026-12-22": 21
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "tendedero-retractil-de-pared-4-2-m-de-longitud": {
-   "t": "Tendedero Retráctil de Pared | 4,2 m de Longitud",
+   "t": "Tendedero Retráctil de Pared | 4,2 m de Longitud",
    "creado": "2025-08-03",
    "visto_desde": "2026-12-18",
    "precios": {
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 29,
     "2026-12-19": 29,
     "2026-12-20": 29,
-    "2026-12-21": 29
+    "2026-12-21": 29,
+    "2026-12-22": 29
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "lamina-autoadhesiva-diseno-marmol-3m-x-1-2m-x-3mm": {
    "t": "Lámina Autoadhesiva PVC Diseño Mármol | 3m x 1.2m x 3mm",
@@ -500,16 +562,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 35,
     "2026-12-19": 35,
     "2026-12-20": 35,
-    "2026-12-21": 35
+    "2026-12-21": 35,
+    "2026-12-22": 35
    },
    "estado": "activo",
-   "tachado": 34990
+   "tachado": 34990.0
   },
   "air-phone-holder-soporte-de-celular-para-vehiculo": {
    "t": "Air Phone Holder™ | Soporte de Celular Para Vehículo | Pack 2 Unidades",
@@ -520,17 +584,19 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-17": 2,
     "2026-12-18": 2,
     "2026-12-19": 2,
     "2026-12-20": 2,
-    "2026-12-21": 2
+    "2026-12-21": 2,
+    "2026-12-22": 2
    },
    "estado": "activo",
-   "tachado": 24990
+   "tachado": 24990.0
   },
   "cinta-adhesivo-tapagoteras-impermeabilizante-5-cm-x-10-metros-pack-2-unidades": {
    "t": "Cinta Adhesiva Tapagoteras Impermeable 10 CM x 5 Metros | Pack 2 Unida",
@@ -540,19 +606,21 @@
     "2026-12-18": 17990,
     "2026-12-19": 17990.0,
     "2026-12-20": 17990.0,
-    "2026-12-21": 17990
+    "2026-12-21": 17990,
+    "2026-12-22": 17990.0
    },
    "puestos": {
     "2026-12-18": 18,
     "2026-12-19": 18,
     "2026-12-20": 18,
-    "2026-12-21": 18
+    "2026-12-21": 18,
+    "2026-12-22": 18
    },
    "estado": "activo",
-   "tachado": 24990
+   "tachado": 24990.0
   },
   "sellador-transparente-impermeable-300g-brocha-pack-5-unidade": {
-   "t": "Sellador Transparente Impermeable 300g + Brocha | Pack 5 Unidades",
+   "t": "Sellador Transparente Impermeable 300g + Brocha  | Pack 5 Unidades",
    "creado": "2026-03-10",
    "visto_desde": "2026-12-17",
    "precios": {
@@ -560,17 +628,19 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-17": 15,
     "2026-12-18": 15,
     "2026-12-19": 15,
     "2026-12-20": 15,
-    "2026-12-21": 15
+    "2026-12-21": 15,
+    "2026-12-22": 15
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "cleanjet™-aspiradora-portatil-inalambrica-3-en-1": {
    "t": "CleanJet™ | Aspiradora Portátil Inalámbrica 3 en 1",
@@ -580,16 +650,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 32,
     "2026-12-19": 32,
     "2026-12-20": 32,
-    "2026-12-21": 32
+    "2026-12-21": 32,
+    "2026-12-22": 32
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "zapatero-plegable-de-6-niveles": {
    "t": "Zapatero Plegable de 6 Niveles Transparente",
@@ -599,16 +671,18 @@
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-18": 40,
     "2026-12-19": 40,
     "2026-12-20": 40,
-    "2026-12-21": 40
+    "2026-12-21": 40,
+    "2026-12-22": 40
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "papel-antiadherente-para-air-fryer-100-unidades": {
    "t": "BANDEJA ANTIADHERENTE PARA AIR FRYER | 200 Unidades",
@@ -619,17 +693,19 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-17": 13,
     "2026-12-18": 13,
     "2026-12-19": 13,
     "2026-12-20": 13,
-    "2026-12-21": 13
+    "2026-12-21": 13,
+    "2026-12-22": 13
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "aspiradora-inalambrica-recargable-4-en-1": {
    "t": "Aspiradora Inalámbrica Recargable 4 en 1",
@@ -639,16 +715,18 @@
     "2026-12-18": 24990,
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {
     "2026-12-18": 39,
     "2026-12-19": 39,
     "2026-12-20": 39,
-    "2026-12-21": 39
+    "2026-12-21": 39,
+    "2026-12-22": 39
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "jetmini™-turboair-soplador-de-mano-inalambrico-con-linterna": {
    "t": "JetMini™ TurboAir | Soplador de Mano Inalámbrico con Linterna",
@@ -658,16 +736,18 @@
     "2026-12-18": 24990,
     "2026-12-19": 24990.0,
     "2026-12-20": 24990.0,
-    "2026-12-21": 24990
+    "2026-12-21": 24990,
+    "2026-12-22": 24990.0
    },
    "puestos": {
     "2026-12-18": 36,
     "2026-12-19": 36,
     "2026-12-20": 36,
-    "2026-12-21": 36
+    "2026-12-21": 36,
+    "2026-12-22": 36
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "pintura-esmerilada-para-vidrios-300g-pack-2-unidades": {
    "t": "Pintura Esmerilada para Vidrios 300g + Brocha | Pack 2 Unidades",
@@ -677,16 +757,18 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-18": 24,
     "2026-12-19": 24,
     "2026-12-20": 24,
-    "2026-12-21": 24
+    "2026-12-21": 24,
+    "2026-12-22": 24
    },
    "estado": "activo",
-   "tachado": 27990
+   "tachado": 27990.0
   },
   "mini-maquina-de-coser-portatil": {
    "t": "Mini Máquina De Coser Portátil",
@@ -696,16 +778,18 @@
     "2026-12-18": 20990,
     "2026-12-19": 20990.0,
     "2026-12-20": 20990.0,
-    "2026-12-21": 20990
+    "2026-12-21": 20990,
+    "2026-12-22": 20990.0
    },
    "puestos": {
     "2026-12-18": 28,
     "2026-12-19": 28,
     "2026-12-20": 28,
-    "2026-12-21": 28
+    "2026-12-21": 28,
+    "2026-12-22": 28
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "safebook™-libro-caja-fuerte": {
    "t": "SafeBook™ | Libro Caja Fuerte",
@@ -715,16 +799,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 30,
     "2026-12-19": 30,
     "2026-12-20": 30,
-    "2026-12-21": 30
+    "2026-12-21": 30,
+    "2026-12-22": 30
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "spin-master™-destornillador-portatil-47-piezas-alargador-flexible": {
    "t": "Spin Master™ | Destornillador Portátil 47 Piezas + Alargador Flexible",
@@ -734,16 +820,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 34,
     "2026-12-19": 34,
     "2026-12-20": 34,
-    "2026-12-21": 34
+    "2026-12-21": 34,
+    "2026-12-22": 34
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "turbine-wash™-lavadora-portatil": {
    "t": "Turbine Wash™ | LAVADORA PORTATIL",
@@ -753,16 +841,18 @@
     "2026-12-18": 13990,
     "2026-12-19": 13990.0,
     "2026-12-20": 13990.0,
-    "2026-12-21": 13990
+    "2026-12-21": 13990,
+    "2026-12-22": 13990.0
    },
    "puestos": {
     "2026-12-18": 37,
     "2026-12-19": 37,
     "2026-12-20": 37,
-    "2026-12-21": 37
+    "2026-12-21": 37,
+    "2026-12-22": 37
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "aircomfort™-sofa-y-puff-inflable": {
    "t": "AirComfort™ | Sofá y Puff Inflable + Inflador Eléctrico",
@@ -772,16 +862,18 @@
     "2026-12-18": 29990,
     "2026-12-19": 29990.0,
     "2026-12-20": 29990.0,
-    "2026-12-21": 29990
+    "2026-12-21": 29990,
+    "2026-12-22": 29990.0
    },
    "puestos": {
     "2026-12-18": 31,
     "2026-12-19": 31,
     "2026-12-20": 31,
-    "2026-12-21": 31
+    "2026-12-21": 31,
+    "2026-12-22": 31
    },
    "estado": "activo",
-   "tachado": 39990
+   "tachado": 39990.0
   },
   "dispensador-de-agua-automatico-electrico": {
    "t": "Dispensador de Agua Automático Eléctrico",
@@ -791,16 +883,18 @@
     "2026-12-18": 9990,
     "2026-12-19": 9990.0,
     "2026-12-20": 9990.0,
-    "2026-12-21": 9990
+    "2026-12-21": 9990,
+    "2026-12-22": 9990.0
    },
    "puestos": {
     "2026-12-18": 38,
     "2026-12-19": 38,
     "2026-12-20": 38,
-    "2026-12-21": 38
+    "2026-12-21": 38,
+    "2026-12-22": 38
    },
    "estado": "activo",
-   "tachado": 14990
+   "tachado": 14990.0
   },
   "afilador-manual-de-cuchillos-y-tijeras-3-en-1": {
    "t": "Afilador Manual de Cuchillos y Tijeras 3 en 1",
@@ -810,16 +904,18 @@
     "2026-12-18": 3990,
     "2026-12-19": 3990.0,
     "2026-12-20": 3990.0,
-    "2026-12-21": 3990
+    "2026-12-21": 3990,
+    "2026-12-22": 3990.0
    },
    "puestos": {
     "2026-12-18": 26,
     "2026-12-19": 26,
     "2026-12-20": 26,
-    "2026-12-21": 26
+    "2026-12-21": 26,
+    "2026-12-22": 26
    },
    "estado": "activo",
-   "tachado": 8990
+   "tachado": 8990.0
   },
   "sarten-de-cuatro-agujeros": {
    "t": "Sartén Antiadherente de Cuatro Divisiones",
@@ -829,16 +925,18 @@
     "2026-12-18": 19990,
     "2026-12-19": 19990.0,
     "2026-12-20": 19990.0,
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {
     "2026-12-18": 23,
     "2026-12-19": 23,
     "2026-12-20": 23,
-    "2026-12-21": 23
+    "2026-12-21": 23,
+    "2026-12-22": 23
    },
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   },
   "pack-2-unidades-agarre-de-seguridad-multifuncional": {
    "t": "Agarre de Seguridad Multifuncional | Pack 2 Unidades",
@@ -848,16 +946,18 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-18": 27,
     "2026-12-19": 27,
     "2026-12-20": 27,
-    "2026-12-21": 27
+    "2026-12-21": 27,
+    "2026-12-22": 27
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "pack-2-unidades-bandeja-para-almacenamiento-expandible-multifuncional": {
    "t": "Bandeja para Almacenamiento Expandible Multifuncional | Pack 2 Unidade",
@@ -867,16 +967,18 @@
     "2026-12-18": 9990,
     "2026-12-19": 9990.0,
     "2026-12-20": 9990.0,
-    "2026-12-21": 9990
+    "2026-12-21": 9990,
+    "2026-12-22": 9990.0
    },
    "puestos": {
     "2026-12-18": 20,
     "2026-12-19": 20,
     "2026-12-20": 20,
-    "2026-12-21": 20
+    "2026-12-21": 20,
+    "2026-12-22": 20
    },
    "estado": "activo",
-   "tachado": 14990
+   "tachado": 14990.0
   },
   "portabebes-ergonomico": {
    "t": "EasyNest™ | Portabebés Ergonómico",
@@ -886,16 +988,18 @@
     "2026-12-18": 13990,
     "2026-12-19": 13990.0,
     "2026-12-20": 13990.0,
-    "2026-12-21": 13990
+    "2026-12-21": 13990,
+    "2026-12-22": 13990.0
    },
    "puestos": {
     "2026-12-18": 19,
     "2026-12-19": 19,
     "2026-12-20": 19,
-    "2026-12-21": 19
+    "2026-12-21": 19,
+    "2026-12-22": 19
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "kit-elevador-de-muebles": {
    "t": "Kit Elevador de Muebles",
@@ -905,16 +1009,18 @@
     "2026-12-18": 14990,
     "2026-12-19": 14990.0,
     "2026-12-20": 14990.0,
-    "2026-12-21": 14990
+    "2026-12-21": 14990,
+    "2026-12-22": 14990.0
    },
    "puestos": {
     "2026-12-18": 21,
     "2026-12-19": 21,
     "2026-12-20": 21,
-    "2026-12-21": 22
+    "2026-12-21": 22,
+    "2026-12-22": 22
    },
    "estado": "activo",
-   "tachado": 19990
+   "tachado": 19990.0
   },
   "cortina-parasol-retractil-para-vehiculos-y-ventanas-del-hogar": {
    "t": "FlexShade™ | Cortina Parasol Retráctil",
@@ -925,17 +1031,19 @@
     "2026-12-18": 11990,
     "2026-12-19": 11990.0,
     "2026-12-20": 11990.0,
-    "2026-12-21": 11990
+    "2026-12-21": 11990,
+    "2026-12-22": 11990.0
    },
    "puestos": {
     "2026-12-17": 14,
     "2026-12-18": 14,
     "2026-12-19": 14,
     "2026-12-20": 14,
-    "2026-12-21": 14
+    "2026-12-21": 14,
+    "2026-12-22": 14
    },
    "estado": "activo",
-   "tachado": 18990
+   "tachado": 18990.0
   },
   "360flex-stand": {
    "t": "360Flex Stand - Soporte Para Celular y Tablet de Aleación de Aluminio",
@@ -945,47 +1053,40 @@
     "2026-12-18": 15990,
     "2026-12-19": 15990.0,
     "2026-12-20": 15990.0,
-    "2026-12-21": 15990
+    "2026-12-21": 15990,
+    "2026-12-22": 15990.0
    },
    "puestos": {
     "2026-12-18": 25,
     "2026-12-19": 25,
     "2026-12-20": 25,
-    "2026-12-21": 25
+    "2026-12-21": 25,
+    "2026-12-22": 25
    },
    "estado": "activo",
-   "tachado": 24990
+   "tachado": 24990.0
   },
   "soplador-turbo-de-aire-inalambrico-con-bateria-de-48v-y-cargador": {
    "t": "Soplador Turbo de Aire Inalámbrico con Batería de 48V y Cargador",
    "creado": "2026-12-21",
    "visto_desde": "2026-12-21",
    "precios": {
-    "2026-12-21": 19990
+    "2026-12-21": 19990,
+    "2026-12-22": 19990.0
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 29990
+   "tachado": 29990.0
   }
  },
  "ultimas_senales": [
   {
    "tienda": "globalgoods.cl",
-   "producto": "Soplador Turbo de Aire Inalámbrico con Batería de 48V y Cargador",
-   "url": "https://globalgoods.cl/products/soplador-turbo-de-aire-inalambrico-con-bateria-de-48v-y-cargador",
-   "precio": 19990,
-   "creado": "2026-12-21",
-   "dias": 0,
-   "puesto": null,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "globalgoods.cl",
    "producto": "Adhesivo Transparente Impermeable Tapa Goteras | 1 kg + Brocha | OFERT",
    "url": "https://globalgoods.cl/products/adhesivo-transparente-impermeable-tapa-goteras-1-kg-brocha",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-03-28",
-   "dias": 268,
+   "dias": 269,
    "puesto": 9,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -994,9 +1095,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Set de 5 Organizadores de Ducha Adhesivos",
    "url": "https://globalgoods.cl/products/set-de-5-organizadores-de-ducha-adhesivos",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-09-23",
-   "dias": 89,
+   "dias": 90,
    "puesto": 10,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1005,9 +1106,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Sellador Transparente Impermeable 1 kg + Brocha",
    "url": "https://globalgoods.cl/products/sellador-transparente-impermeable-1kg-brocha",
-   "precio": 17990,
+   "precio": 17990.0,
    "creado": "2025-05-25",
-   "dias": 575,
+   "dias": 576,
    "puesto": 5,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1016,9 +1117,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Organizador de Ropa Plegable | Pack 5 Unidades",
    "url": "https://globalgoods.cl/products/organizador-de-ropa-plegable-pack-5-unidades",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2026-01-25",
-   "dias": 330,
+   "dias": 331,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1027,9 +1128,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Pintura | Convertidor De Óxido | 1 kg - Negro | OFERTA 2x1",
    "url": "https://globalgoods.cl/products/pintura-anti-oxido-1-kg",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2025-05-27",
-   "dias": 573,
+   "dias": 574,
    "puesto": 1,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1038,9 +1139,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Triturador de Granos Eléctrico Multifuncional 300W",
    "url": "https://globalgoods.cl/products/molino-electrico-multifuncional",
-   "precio": 17990,
+   "precio": 17990.0,
    "creado": "2025-02-26",
-   "dias": 663,
+   "dias": 664,
    "puesto": 8,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1049,9 +1150,9 @@
    "tienda": "globalgoods.cl",
    "producto": "EcoBright™ | Lámpara Solar de Pared | Pack 4 Unidades",
    "url": "https://globalgoods.cl/products/ecobright™-lampara-solar-de-pared",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2024-11-28",
-   "dias": 753,
+   "dias": 754,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -1060,9 +1161,9 @@
    "tienda": "globalgoods.cl",
    "producto": "Cinta Adhesiva Doble Contacto 5 Metros | Pack 3 Unidades",
    "url": "https://globalgoods.cl/products/cinta-adhesiva-doble-contacto-multifuncional",
-   "precio": 19990,
+   "precio": 19990.0,
    "creado": "2024-10-17",
-   "dias": 795,
+   "dias": 796,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"

@@ -3616,6 +3616,85 @@
     "Foco solar 2000W con pedestal: Olimantech $59.990, una tienda y anuncios desde 9-dic → E-013"
    ],
    "resumen": "Ronda sin candidatos. La mejor señal fue la cámara tipo ampolleta en pack de 2 (Nexora $46.499, 30 días de anuncios, y varias tiendas en Colombia), pero MercadoLibre vende el mismo tipo de pack a unos $15.000. Queda en espera el foco solar con pedestal de Olimantech (E-013, 8 de enero)."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "09:32",
+   "fuentes": [
+    "dropdata (vista gratis)",
+    "meta CL precio ('\"49.990\" pagas al recibir', '\"54.990\" pagas al recibir', '\"49.990\" paga en casa', '\"44.990\" recargable', '\"2 por $44.990/$49.990/$54.990/$59.990\"', '\"pago contra entrega\" \"$59.990\"', '\"lleva 2\" \"49.990\"')",
+    "meta CL frases ('\"llevas 2\" pagas al recibir' ~790, '\"segunda unidad\" pagas al recibir' ~120, '\"pack x2\" pagas al recibir' ~270)",
+    "meta CL producto (cepillo parrilla, climatizador, luces interior auto, Auralux, lámpara mandala, manta ignífuga, detector de gas)",
+    "meta EC y ES (contra entrega / contra reembolso + banco); CO LuxGlow; MX luces auto",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 6 tiendas",
+    "aliexpress más vendidos (cepillo parrilla, luz ambiental auto, luz estroboscópica RGB, manta ignífuga, lámpara mandala, accesorios asado)",
+    "made-in-china (cepillo parrilla US$9-15, luz estroboscópica RGB US$2,8-8,7)",
+    "mercadolibre CL (cepillo parrilla, luces auto, manta ignífuga, lámpara mandala)",
+    "amazon movers & shakers: bloqueado para Claude (saltado)",
+    "google trends CL: 'luces led auto' pareja todo el año; 'cepillo parrilla' solo sube en el último mes"
+   ],
+   "consejo": "las búsquedas de frase exacta (search_type=keyword_exact_phrase) con \"2 por $59.990\" salen mucho más limpias: usarlas",
+   "paises": [
+    "CL",
+    "EC",
+    "ES",
+    "CO",
+    "MX"
+   ],
+   "leidos": 1300,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "trendochile.cl",
+    "globalgoods.cl",
+    "yoloquiero.cl",
+    "tiendaaunclickchile.com",
+    "saleclick.cl",
+    "buypepo.com"
+   ],
+   "senales": {
+    "ESTABLE": 31,
+    "SUBE": 3,
+    "NUEVO": 9,
+    "SACADO": 0
+   },
+   "senales_nota": "NUEVO cuenta solo lo creado en la tienda desde el 19-dic: Trendo (masajeador de cuello con calor, guantes húmedos mascotas, depiladora facial), Global Goods (soplador turbo 48V) y BuyPepo (detector de metales, picadora manual, deslizador de muebles, pelacables, lentes para soldar). SUBE cuenta solo Trendo; el SUBE en bloque de A un Click es efecto de la lectura",
+   "banco": [
+    "lámpara solar exterior CL",
+    "cepillo eléctrico limpieza CL",
+    "set de herramientas regalo CL",
+    "reloj inteligente CL",
+    "sartén antiadherente EC",
+    "adaptador carplay EC",
+    "barra de dominadas EC",
+    "medidor láser EC",
+    "chupón abolladuras ES",
+    "selladora al vacío ES",
+    "nivel láser ES",
+    "cepillo eléctrico parrilla CL",
+    "luces interior auto inalámbricas CL/CO",
+    "lámpara solar mandala CL",
+    "manta ignífuga CL/ES"
+   ],
+   "banco_nota": "tiendas contadas solo entre los anuncios leídos; 'lámpara solar exterior' y 'set de herramientas' CL se leyeron a medias",
+   "packs": [
+    "Auralux/LumiLed luces RGB auto",
+    "MandaGlow lámpara solar mandala",
+    "Cepillo eléctrico para parrilla"
+   ],
+   "espera": [
+    "E-005"
+   ],
+   "candidatos": [],
+   "dropdata": "leída",
+   "debiles": [
+    "Luces RGB inalámbricas para interior de auto (kit de 4 + control): venta muy fuerte, ~100 anuncios leídos en Chile desde 2026-09-09 (https://www.facebook.com/ads/library/?id=1986941898691614), pero UNA sola tienda (Shopytic y sus otros dominios) a $29.990; en Colombia Tecno Maker vende otro modelo con USB (52 anuncios leídos, desde 2026-10-22). No pasa: con AliExpress a $12.971 con IVA el pack x2 a $49.990 no llega a la ganancia mínima, y MercadoLibre vende un kit equivalente a $17.493 (https://www.mercadolibre.cl/kit-4-luces-led-recargables-inalambricas-rgb-control-remoto/up/MLCU6259659209) y desde China a $6.602",
+    "Cepillo eléctrico para parrilla: 7 tiendas en Chile, 2 con 30+ días (Faro Express desde 2026-08-13, id 2287135855367017; AlegraMujer desde 2026-08-21, id 1692225505177272); Clickazo da 2 por $49.990. No pasa: MercadoLibre desde $14.990 y mayorista US$9,5 + envío aéreo ESTIMADO pierde plata",
+    "Lámpara solar de muralla mandala: 4 tiendas, solo BuyPepo con 30+ días (2026-11-05); MercadoLibre la vende a $9.200-9.520",
+    "Manta ignífuga: sin anuncios en Chile y MercadoLibre desde $6.988 (+500 vendidos)",
+    "Climatizador 2 en 1: ya lo venden 2 por $59.990 (Nova Marquet 17-dic, Control Tech 18-dic) → sigue en E-005"
+   ],
+   "resumen": "Ronda sin candidatos: lo más fuerte fueron las luces RGB para auto (Auralux) y el cepillo eléctrico de parrilla, con venta probada, pero MercadoLibre los vende a menos de la mitad y los packs no dejan la ganancia mínima. El climatizador se acerca: dos tiendas ya lo venden de a 2 por $59.990 y la cuenta da 15,8% en el escenario medio; falta que cumplan 30 días."
   }
  ],
  "candidatos": [
@@ -6529,183 +6608,183 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura; no se abrieron llaves nuevas)",
-  "nota": "Cierre 20-dic: 13.807 u.; 21-dic 14.797 u. (▼14,9% vs 7 días), 1.031 productos, 84 proveedores, ticket $5.892. Abiertos hoy en ventas del día: Ventilador de techo con luz y control (Tao ID 101559 $6.990, 116/día ▲173; ventilador de techo ya descartado por temporada), Organizador portátil clóset armario (Shafik ID 143861 $10.550, 72/día; en Meta CL solo Wenapoh desde 30-oct → débil), Lonchera eléctrica (ya C-014), Mini cámara espía (Vida y Hogar $3.000), Riñonera antirrobo (Adma $7.300), Mini Dremel manicure (Rvg $3.800), Pack 40 bolsas herméticas, depiladora facial, lentes One Power, shampoos/magnesio/bálsamo (vetados).",
+  "nota": "22-dic: 13.256 u. (▼22,6% vs 7 días), 954 productos, 79 proveedores, ticket $6.317. Abiertos hoy en ventas del día: depiladora facial (Meibo, 144), lentes One Power (Meibo, 118), gafas inteligentes táctiles (Rvg $7.300, 105), lonchera eléctrica (Vida y Hogar $3.990, 67; ya C-014), mini fuente de agua solar (Nelson $6.500, 66 ▲161; verano), calentador ventilador (Tao ID 120997, ahora $12.500, 54; ver E-005), mini plancha vapor (Tendenza $3.990, 53; ya vista), malla mosquitera de puerta (Meibo $2.500, 51), guirnalda solar (Vida y Hogar $4.500, 50); el resto cosmética y suplementos (vetados).",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2215,
-    "precio_proveedor": 5800,
+    "ventas_14d": 2128,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 2,
     "nombre": "oculto",
-    "ventas_14d": 2195,
-    "precio_proveedor": 3500,
+    "ventas_14d": 2098,
+    "precio_proveedor": 4571,
     "proveedor": ""
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2160,
-    "precio_proveedor": 4607,
+    "ventas_14d": 2060,
+    "precio_proveedor": 5800,
     "proveedor": ""
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 1893,
-    "precio_proveedor": 2500,
+    "ventas_14d": 1800,
+    "precio_proveedor": 6500,
     "proveedor": ""
    },
    {
     "puesto": 5,
-    "nombre": "DEEP COLLAGEN (vetado: colágeno)",
-    "ventas_14d": 1838,
-    "precio_proveedor": 6500,
-    "proveedor": "Neil"
+    "nombre": "oculto",
+    "ventas_14d": 1769,
+    "precio_proveedor": 1600,
+    "proveedor": ""
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 1787,
-    "precio_proveedor": 1600,
+    "ventas_14d": 1760,
+    "precio_proveedor": 2500,
     "proveedor": ""
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1581,
-    "precio_proveedor": 1718,
+    "ventas_14d": 1740,
+    "precio_proveedor": 11417,
     "proveedor": ""
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1509,
+    "ventas_14d": 1502,
     "precio_proveedor": 6200,
     "proveedor": ""
    },
    {
     "puesto": 9,
     "nombre": "oculto",
-    "ventas_14d": 1507,
-    "precio_proveedor": 11455,
+    "ventas_14d": 1435,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1464,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1393,
+    "precio_proveedor": 1720,
     "proveedor": ""
    },
    {
     "puesto": 11,
+    "nombre": "oculto",
+    "ventas_14d": 1271,
+    "precio_proveedor": 3500,
+    "proveedor": ""
+   },
+   {
+    "puesto": 12,
+    "nombre": "oculto",
+    "ventas_14d": 1234,
+    "precio_proveedor": 5500,
+    "proveedor": ""
+   },
+   {
+    "puesto": 13,
     "nombre": "oculto",
     "ventas_14d": 1232,
     "precio_proveedor": 11500,
     "proveedor": ""
    },
    {
-    "puesto": 12,
+    "puesto": 14,
     "nombre": "oculto",
-    "ventas_14d": 1199,
-    "precio_proveedor": 2228,
-    "proveedor": ""
-   },
-   {
-    "puesto": 13,
-    "nombre": "oculto",
-    "ventas_14d": 1196,
+    "ventas_14d": 1179,
     "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
-    "puesto": 14,
-    "nombre": "M | BOLSAS REUTILIZABLES CIERRE X30PCS",
-    "ventas_14d": 1183,
-    "precio_proveedor": 3500,
-    "proveedor": "Meibo Cl"
-   },
-   {
     "puesto": 15,
-    "nombre": "oculto",
-    "ventas_14d": 1156,
-    "precio_proveedor": 5500,
-    "proveedor": ""
+    "nombre": "CUCHILLO DE CHEF FINO",
+    "ventas_14d": 1169,
+    "precio_proveedor": 2228,
+    "proveedor": "Valentina"
    },
    {
     "puesto": 16,
     "nombre": "oculto",
-    "ventas_14d": 1070,
+    "ventas_14d": 1109,
     "precio_proveedor": 700,
     "proveedor": ""
    },
    {
     "puesto": 17,
     "nombre": "oculto",
-    "ventas_14d": 1069,
-    "precio_proveedor": 3500,
+    "ventas_14d": 1108,
+    "precio_proveedor": 5200,
     "proveedor": ""
    },
    {
     "puesto": 18,
     "nombre": "oculto",
-    "ventas_14d": 1043,
-    "precio_proveedor": 5990,
+    "ventas_14d": 1093,
+    "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 19,
     "nombre": "oculto",
-    "ventas_14d": 1021,
-    "precio_proveedor": 3800,
+    "ventas_14d": 1006,
+    "precio_proveedor": 5990,
     "proveedor": ""
    },
    {
     "puesto": 20,
     "nombre": "oculto",
-    "ventas_14d": 1010,
-    "precio_proveedor": 5200,
+    "ventas_14d": 1003,
+    "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
     "puesto": 21,
-    "nombre": "COMBO: FL NV X2",
-    "ventas_14d": 980,
+    "nombre": "oculto",
+    "ventas_14d": 998,
     "precio_proveedor": 5500,
-    "proveedor": "Meibo Cl"
+    "proveedor": ""
    },
    {
     "puesto": 22,
-    "nombre": "oculto",
-    "ventas_14d": 977,
-    "precio_proveedor": 2000,
-    "proveedor": ""
+    "nombre": "MÁSCARA PESTAÑAS FLAMENCO (pack de 2) (vetado: cosmético)",
+    "ventas_14d": 996,
+    "precio_proveedor": 3500,
+    "proveedor": "Mario"
    },
    {
     "puesto": 23,
-    "nombre": "oculto",
+    "nombre": "Antena HD de televisión digital (ya C-015)",
     "ventas_14d": 963,
     "precio_proveedor": 2000,
-    "proveedor": ""
+    "proveedor": "Importadora Oferfly"
    },
    {
     "puesto": 24,
     "nombre": "oculto",
-    "ventas_14d": 936,
-    "precio_proveedor": 3500,
+    "ventas_14d": 957,
+    "precio_proveedor": 1350,
     "proveedor": ""
    },
    {
     "puesto": 25,
     "nombre": "oculto",
-    "ventas_14d": 919,
-    "precio_proveedor": 1350,
+    "ventas_14d": 907,
+    "precio_proveedor": 1500,
     "proveedor": ""
    }
   ]
@@ -6806,22 +6885,22 @@
    "nombre": "Trendo Chile",
    "url": "https://trendochile.cl",
    "desde": "",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-22 09:32: top 6 ESTABLE a $23-30 mil, nada en rango"
   },
   {
    "nombre": "Global Goods",
    "url": "https://www.globalgoods.cl",
    "desde": "2025-10-23",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: todo $15–30 mil (sellador, pintura antióxido, cinta doble contacto); historial con llaves cortadas unido a las completas · 2026-12-22 09:32: 8 ESTABLE, todo $15-20 mil"
   },
   {
    "nombre": "Yoloquiero",
    "url": "https://yoloquiero.cl",
    "desde": "",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000) · 2026-12-19 00:45: 117 productos, todo $23–43 mil; prueba ~10 productos nuevos por semana; mini cámara espía ya en 2x1 a $27.990; historial reparado (claves recortadas → completas)"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18: agregó ~17 productos del 4 al 16-dic a $36–43 mil (manguera expandible, fuente para gatos, mopa, organizador ducha, cámara endoscópica, máscara soldar); nada en top en rango; historial no guardado (catálogo de 13,7 mil caracteres, la salida del navegador se corta a ~1.000) · 2026-12-19 00:45: 117 productos, todo $23–43 mil; prueba ~10 productos nuevos por semana; mini cámara espía ya en 2x1 a $27.990; historial reparado (claves recortadas → completas) · 2026-12-22 09:32: top casi todo cosmética"
   },
   {
    "nombre": "Paga en tu casa Chile",
@@ -6834,8 +6913,8 @@
    "nombre": "A un Click",
    "url": "https://tiendaaunclickchile.com",
    "desde": "",
-   "revisada": "2026-12-21",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-21 18:40: 46 productos; SUBE en bloque (casi todos suben 3 puestos juntos: no es señal real); llaves de impacto y pulverizadores ya probados"
+   "revisada": "2026-12-22",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-21 18:40: 46 productos; SUBE en bloque (casi todos suben 3 puestos juntos: no es señal real); llaves de impacto y pulverizadores ya probados · 2026-12-22 09:32: SUBE en bloque (falso); en rango solo llave de impacto (ya descartada)"
   },
   {
    "nombre": "Alternativas Tools",
@@ -6876,15 +6955,15 @@
    "nombre": "SaleClick",
    "url": "https://saleclick.cl",
    "desde": "2026-11-09",
-   "revisada": "2026-12-21",
-   "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990"
+   "revisada": "2026-12-22",
+   "nota": "nueva 2026-12-18: aparece en Meta CL 'cargador reparador de baterías' (anuncio desde ~9-nov); 30 productos guardados; casi todo cosmética/suplementos; ESTABLE: estuche maquillaje espejo LED $29.990 puesto 1, cargador reparador $29.900, antena TV $19.990 · 2026-12-22 09:32: top cosmética y suplementos"
   },
   {
    "nombre": "BuyPepo",
    "url": "https://buypepo.com",
    "desde": "2026-09-29",
-   "revisada": "2026-12-21",
-   "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol"
+   "revisada": "2026-12-22",
+   "nota": "Meta CL: sartén doble CampChef x17 anuncios desde 29-sept ($29.990, creado 2026-09-28); también funda sofá, foco solar mandala, parasol · 2026-12-22 09:32: 7 ESTABLE a $28-30 mil; lámpara mandala probada en pack: no pasa"
   },
   {
    "nombre": "Tienda Valkyria",
@@ -6962,6 +7041,13 @@
    "desde": "2026-12-09",
    "revisada": "2026-12-22",
    "nota": "nueva 2026-12-22: focos y cámaras solares; en rango foco solar 2000W con pedestal $59.990 (puesto 4) y foco 300W $49.990 (puesto 6)"
+  },
+  {
+   "nombre": "Shopytic / Chiletrend",
+   "url": "https://www.shopytic.org",
+   "desde": "2026-09-09",
+   "revisada": "2026-12-22",
+   "nota": "agregada 2026-12-22 desde Meta CL: ~100 anuncios leídos de luces RGB para auto (Auralux y LumiLed, $29.990) con muchas páginas de recomendadoras; chiletrend.org, shopytica.com y comprahoychile.net son la misma tienda. products.json del catálogo no respondió como JSON: leer producto por producto"
   }
  ]
 }
