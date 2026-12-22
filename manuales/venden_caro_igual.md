@@ -48,6 +48,31 @@ Con esos precios ninguno pasa la cuenta.
 - Reseñas: gusta la luz, porque deja ver hasta dónde limar. Queja: no es silencioso y no quita el miedo. **No prometer "silencioso" ni "sin estrés".**
 - **Falta:** flete real, ver si alguien vende ese mismo modelo barato en ML, SEC (batería recargable) y si un vendedor sin marca puede cobrar $54.990. The Dogs ya tiene la marca y lo vende a $39.593 en ML.
 
+## Desde lo más vendido de MercadoLibre, con proveedor afuera (2026-12-22)
+Idea del dueño: vender algo parecido con mejores fotos y mejor oferta. Miramos 13 búsquedas de $42.000–75.000 y seguimos dos productos.
+
+**Mochila maleta expandible 35 L (sin electricidad, todo el año).** Mismo diseño en las fotos, precios muy distintos:
+| Quién | Precio | Vendidos |
+|---|---|---|
+| MENNT (marca, tienda oficial) | $59.990 | +1.000, nota 4,9 |
+| Sin marca | $47.490 y $45.990 | sin dato / +50 |
+| Sin marca | $27.599 | +1.000, nota 4,9 |
+| Sin marca | $26.880 | +100 |
+
+Listado: https://listado.mercadolibre.cl/mochila-maleta-impermeable-antirrobo-expansible-35l
+- Proveedores en Made-in-China de mochilas de viaje **parecidas** de 40 L (no confirmado que sean ese modelo): Guangzhou Qingqing US$17,5 desde 3 unidades; Xiamen Ederbou US$9,99 desde 300; Benshine US$8,99 desde 500. https://www.made-in-china.com/products-search/hot-china-products/Expandable_Travel_Backpack_40l.html
+- Cuenta a $59.990: puede costar hasta **$16.700** puesta en Chile. A US$17,5 con flete **supuesto** de US$10 por unidad queda en $31.089: **no pasa** (pesimista −$17.348). A US$10 + US$4 de flete quedaría en $15.827 y pasaría, pero ese precio hoy pide 300 unidades.
+- El filtro de MercadoLibre da **NO** (mismo modelo más barato). No es candidato.
+- **Falta:** un proveedor de ese modelo a US$10 o menos con pocas unidades, o un mayorista en Chile a $16.700 o menos.
+
+**Pistola de masaje.** Howell Pro 8 $49.990, +5.000 vendidos, nota 4,8 con 1.019 opiniones; otra sin marca a $8.530, también +5.000. Howell trae 8 cabezales, 30 niveles, estuche, tienda oficial y +100 mil ventas.
+- Dropi: $8.880–9.990 con stock (107926, 40141, 37517), con 4 cabezales y sin estuche a la vista: son del tipo barato. La cuenta pasa a $52.990 (medio +$15.184, pesimista −$1.782), más caro que Howell.
+- Alibaba: 8 cabezales y estuche $10.241–11.881 (Shenzhen Future Atomic Tree); 30 velocidades $5.126–15.305, mínimo 2 (Shenzhen Chalk Art). Flete no leído; batería, avisar SEC.
+
+**Otros vistos, sin estudiar:** masajeador shiatsu de cuello ($43.690, +10.000; con título casi igual a $11.393, +10.000), fundas de asiento ecocuero ($52.990, +1.000; otras a $17.990), set de mancuernas (pesado), ollas 15 piezas (pesado).
+
+**Lo que enseña:** el mismo diseño se vende a más del doble. Lo que cambia es la marca, la tienda oficial y las opiniones, no solo las fotos. Las ventas de MercadoLibre son acumuladas: no dicen cuánto vende cada uno hoy.
+
 ## Tiendas especialistas para estudiar
 Un solo tema y precios de $45.000–75.000: **Bizoni** (baño), **AutoPanel** (auto), **MENNT** y **Xclusive** (mochilas), **Cocina Inoxidable** (tablas de acero), **Olimantech** (focos solares), **Alternativas Tools** (herramientas).
 Qué mirar: qué prometen, garantía, forma de pago, fotos propias, reseñas, packs y cuánto llevan los anuncios.
