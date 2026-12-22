@@ -1,0 +1,55 @@
+{
+ "fecha": "2026-12-22",
+ "fuente": "Cotización oficial de Dropi (conector dropi, quote_shipping); 1 unidad a $49.990",
+ "dato": "real (cotización, no cobro)",
+ "contra_entrega_clp": {
+  "Santiago": {
+   "BLUE": 6247.5,
+   "VELOCES": 5712,
+   "STARKEN": 6697.2,
+   "WIILOG": 6426
+  },
+  "Antofagasta": {
+   "BLUE": 8917.86,
+   "STARKEN": 8660.7
+  },
+  "Concepción": {
+   "BLUE": 8001.56,
+   "STARKEN": 8208.5
+  },
+  "Puerto Montt": {
+   "BLUE": 8394.26,
+   "STARKEN": 8208.5
+  }
+ },
+ "sin_contra_entrega_clp": {
+  "Santiago": {
+   "BLUE": 4493.44,
+   "VELOCES": 4403,
+   "STARKEN": 4272.1,
+   "WIILOG": 4760
+  },
+  "Antofagasta": {
+   "BLUE": 7163.8,
+   "STARKEN": 6235.6
+  },
+  "Concepción": {
+   "BLUE": 6247.5,
+   "STARKEN": 5783.4
+  },
+  "Puerto Montt": {
+   "BLUE": 6640.2,
+   "STARKEN": 5783.4
+  }
+ },
+ "notas": [
+  "A $59.990 solo Starken cambia: +$119.",
+  "Tres productos distintos dieron el mismo precio: no se ve efecto del peso ni de la bodega en esta muestra.",
+  "Promedio país ~$7.300 ESTIMADO: 40% Región Metropolitana y 60% regiones, transportadora más barata de cada ciudad."
+ ],
+ "falta": [
+  "si hay comisión aparte del envío",
+  "cuánto se cobra por un rechazo",
+  "costo de retiro a banco"
+ ]
+}

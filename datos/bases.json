@@ -228,14 +228,14 @@
      "paso": "Leer en Dropi la calculadora de fletes, comisiones y costo de retiro (solo mirar)",
      "quien": "equipo",
      "estado": "pendiente",
-     "nota": "22-dic: leídas las reglas de las transportadoras (guía 4). Las tarifas en pesos no aparecieron en las secciones revisadas; se pueden cotizar con la conexión oficial de Dropi."
+     "nota": "22-dic: envíos ya cotizados (Santiago desde $5.712, regiones desde $8.000). Falta saber si hay comisión aparte, el cobro por rechazo y el costo de retiro."
     },
     {
      "paso": "Conectar Dropi con Claude (conexión oficial) para que el equipo cotice envíos reales; dejar bloqueado 'Crear orden'",
      "quien": "dueño",
-     "estado": "pendiente",
+     "estado": "hecho",
      "tiempo": "5 min",
-     "nota": "Pasos en la guía 4. La contraseña la escribes tú, solo en oauth.dropi.co."
+     "nota": "Hecho el 22-dic. \"Crear orden\" bloqueada en este computador."
     },
     {
      "paso": "Preguntar al soporte de Dropi cuánto cobran por un pedido rechazado (mensaje listo en la guía)",

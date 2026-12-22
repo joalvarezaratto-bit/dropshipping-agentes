@@ -34,18 +34,25 @@ De la planilla pública de Dropi ["Información transportadoras Chile"](https://
 - **Vuelta de un rechazo:** la planilla no dice a quién se le cobra ni cuánto. La calculadora sigue suponiendo que pagamos ida y vuelta.
 - **Entregas por comuna:** el [semáforo de Dropi](https://docs.google.com/spreadsheets/d/1WGw1FCKRcyDkIZamrxpm7KTib11hs9hBvJr2-0OBhos/htmlview) muestra con colores qué transportadora entrega mejor en cada comuna (sin porcentajes).
 
-## Conectar Dropi con Claude (lo haces tú, 5 min)
-Dropi tiene una conexión oficial para asistentes de IA ([manual](https://drive.google.com/file/d/1ttJZuAY87atMg5azosR8SezrEjyLcKta/view)). Permite **cotizar envíos** y buscar productos. Según Dropi, nunca puede ver tu billetera ni mover plata.
-1. En Claude: Configuración → Conectores → Agregar → Agregar conector personalizado.
-2. Nombre `dropi-mcp`, dirección `https://mcp.dropi.co/mcp` → Continuar → Agregar → Conectar.
-3. Elige Chile. Revisa que la página sea **oauth.dropi.co** y escribe ahí tu correo y contraseña. Nunca los pongas en el chat.
-4. Revisa los permisos y autoriza. **Ojo:** la lista incluye "Crear orden".
-5. De vuelta en Claude, en los permisos del conector, deja **bloqueada** la herramienta de crear orden. El equipo solo necesita cotizar y mirar.
+## Precio real del envío (cotizado en Dropi el 2026-12-22)
+Un producto de $49.990, pago contra entrega. Es una cotización, todavía no un cobro. Detalle en `datos/envios_dropi.json`.
 
-Dropi avisa que solo se puede tener una sesión abierta por cuenta: puede que se cierre la de Chrome.
+| Ciudad | Blue Express | Starken | Veloces | Wiilog |
+|---|---|---|---|---|
+| Santiago | $6.248 | $6.697 | **$5.712** | $6.426 |
+| Concepción | **$8.002** | $8.209 | no llega | no llega |
+| Puerto Montt | $8.394 | **$8.209** | no llega | no llega |
+| Antofagasta | $8.918 | **$8.661** | no llega | no llega |
+
+- El contra entrega ya sube el precio entre $1.300 y $2.425 frente a un envío pagado antes. **No sabemos** si además hay otra comisión.
+- Promedio para todo Chile: ~$7.300 (**estimado**: 40% Santiago, 60% regiones). La calculadora usa $5.000.
+- **Pregunta para el soporte de Dropi (la envías tú):** "Hola, soy dropshipper en Chile. 1) ¿El valor cotizado para contra entrega incluye todo o cobran otra comisión por recaudar? 2) Si el cliente rechaza el pedido, ¿me cobran la ida, la vuelta o ambas, y cuánto con cada transportadora? 3) ¿Cuánto cuesta retirar mi saldo al banco? 4) ¿Transportan productos con batería recargable adentro?"
+
+## Conexión con Dropi
+Conectada el 2026-12-22 en este computador (conector `dropi`). El equipo solo mira y cotiza; "Crear orden" está bloqueada.
 
 ## Cómo conseguir los datos reales (en orden)
-1. **Tarifas de envío y comisiones de Dropi** — en tu cuenta no aparecieron en las secciones revisadas el 22-dic. *Tú:* conectas Dropi con Claude (pasos arriba). *El equipo:* cotiza (sin crear pedidos) y anota envío Santiago / regiones, comisión de cobro, cobro de devolución y costo de retiro, con fecha.
+1. **Tarifas de envío y comisiones de Dropi** — en tu cuenta no aparecieron en las secciones revisadas el 22-dic. Los envíos ya se cotizaron (tabla de arriba); falta comisión, devolución y retiro.
 2. **Qué pasa con un rechazo** — preguntar al soporte de Dropi (chat): "¿En un pedido contra entrega rechazado, me cobran el flete de ida, el de vuelta o los dos? ¿Cuánto?". *Tú* lo envías (el equipo deja el mensaje listo).
 3. **Dropi Academy gratis** — el curso "Dropshipper desde cero" (32 lecciones, ~4 h) explica la plataforma desde adentro ([Dropi Academy](https://dropi.co/cl/dropi-academy)). Lo que diga de tarifas se anota aquí.
 4. **El costo del anuncio y los rechazos de verdad** solo se saben con una prueba real chica (~$60.000). Eso es para **después** de las bases, cuando tú decidas.
@@ -55,8 +62,8 @@ Cuando haya un dato real (con fecha y de dónde salió) se cambia en la calculad
 
 | Número | Dato real | Fecha | De dónde |
 |---|---|---|---|
-| Envío Santiago | — | | |
-| Envío regiones | — | | |
+| Envío Santiago (contra entrega) | $5.712–6.697 | 2026-12-22 | cotización Dropi |
+| Envío regiones (contra entrega) | $8.002–8.918 | 2026-12-22 | cotización Dropi, 3 ciudades |
 | Comisión de cobro | — | | |
 | Devolución (flete de vuelta) | — | | |
 | Costo de retiro a banco | — | | |
