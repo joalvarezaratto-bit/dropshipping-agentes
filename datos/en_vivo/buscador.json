@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "listo",
- "haciendo": "G-043: hay proveedor chileno desde 10 unidades, pero en Chile está mucho más barato.",
- "actualizado": "2026-12-22T14:09:33Z",
+ "estado": "trabajando",
+ "haciendo": "Reviso qué productos necesitan proveedor",
+ "actualizado": "2026-12-22T22:09:54Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -10,6 +10,17 @@
    "resumen": "G-043: hay proveedor chileno desde 10 unidades, pero en Chile está mucho más barato.",
    "pasos": [],
    "nota": "hora de inicio sacada del programador; la de término no quedó registrada"
+  },
+  {
+   "inicio": "2026-12-22T22:09:54Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-22T22:09:54Z",
+     "que": "Reviso qué productos necesitan proveedor"
+    }
+   ]
   }
  ]
 }
