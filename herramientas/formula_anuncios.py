@@ -5,7 +5,7 @@ Uso:  python3 herramientas/formula_anuncios.py PRECIO COSTO_DROPI [--flete 7300]
 
 Todo lo que no es precio/costo es ESTIMADO (2026-12-03) hasta tener datos propios:
 - flete Dropi contra entrega: cotizado en Dropi 2026-12-22 ($5.712-8.918); se usa $7.300 (promedio país estimado).
-- recaudo contra entrega: 3% del precio (rango 2-5%).
+- recaudo contra entrega: 0 (soporte de Dropi, 2026-12-22: no hay comisión aparte del envío cotizado).
 - rechazo contra entrega: 20% de los pedidos no se reciben; cada rechazo pierde flete de ida y vuelta (2 x flete).
 - CPA (costo de anuncio por pedido hecho): $6.000 (rango $5.000-7.000 Meta Chile).
 - IVA: se vende con boleta; se paga el 19% del precio y se descuenta el IVA de la factura del proveedor (con_factura) o no (sin_factura).
@@ -19,7 +19,7 @@ p.add_argument("costo", type=float)
 p.add_argument("--flete", type=float, default=7300)
 p.add_argument("--cpa", type=float, default=6000)
 p.add_argument("--rechazo", type=float, default=0.20)
-p.add_argument("--recaudo", type=float, default=0.03)
+p.add_argument("--recaudo", type=float, default=0.0)
 a = p.parse_args()
 
 def cuenta(con_factura):

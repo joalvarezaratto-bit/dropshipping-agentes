@@ -1,6 +1,6 @@
 # Bases 4 · Números reales
 
-> **Para qué:** la calculadora (`herramientas/ficha_decision.py`) usa el envío cotizado en Dropi ($7.300 promedio, desde el 2026-12-22) y todavía supone: rechazo 20%, comisión de cobro 3%, anuncio $6.000 por pedido. Si están mal, todas las fichas están mal. Aquí se cambian por datos de verdad.
+> **Para qué:** la calculadora (`herramientas/ficha_decision.py`) usa el envío cotizado en Dropi ($7.300 promedio, desde el 2026-12-22) y todavía supone: rechazo 20%, anuncio $6.000 por pedido. Si están mal, todas las fichas están mal. Aquí se cambian por datos de verdad.
 > Investigado el 2026-12-14. **Aviso:** Dropi no publica tarifas en su web, y casi todas las cifras de internet vienen de un mismo blog (andreybusiness.com) que gana comisión por registrar gente en Dropi. Por eso sirven para orientarse, **no** como dato.
 
 ## Lo que dice internet (orientación, no dato)
@@ -30,7 +30,7 @@ De la planilla pública de Dropi ["Información transportadoras Chile"](https://
 | ¿Cobra el despacho de vuelta (logística inversa)? | **no** | sí | sí | sí |
 
 - **Problemas de entrega ("novedades"):** hay 72 horas hábiles para responder; si no, el paquete se devuelve.
-- **Mercadería restringida:** la lista incluye "baterias, motores (sin identificacion)" y objetos cortopunzantes. No queda claro si alcanza a productos con batería recargable adentro: hay que preguntarlo antes de elegir uno.
+- **Mercadería restringida:** la lista incluye "baterias, motores (sin identificacion)" y objetos cortopunzantes. Soporte (22-dic): los recargables "generalmente se transportan", pero hay que confirmarlo con la transportadora para cada producto.
 - **Vuelta de un rechazo:** la planilla no dice a quién se le cobra ni cuánto. La calculadora sigue suponiendo que pagamos ida y vuelta.
 - **Entregas por comuna:** el [semáforo de Dropi](https://docs.google.com/spreadsheets/d/1WGw1FCKRcyDkIZamrxpm7KTib11hs9hBvJr2-0OBhos/htmlview) muestra con colores qué transportadora entrega mejor en cada comuna (sin porcentajes).
 
@@ -44,15 +44,15 @@ Un producto de $49.990, pago contra entrega. Es una cotización, todavía no un 
 | Puerto Montt | $8.394 | **$8.209** | no llega | no llega |
 | Antofagasta | $8.918 | **$8.661** | no llega | no llega |
 
-- El contra entrega ya sube el precio entre $1.300 y $2.425 frente a un envío pagado antes. **No sabemos** si además hay otra comisión.
-- Promedio para todo Chile: ~$7.300 (**estimado**: 40% Santiago, 60% regiones). **La calculadora ya lo usa** desde el 2026-12-22 (antes $5.000): optimista $5.700, medio $7.300, pesimista $8.900. La comisión se sigue contando aparte hasta que Dropi responda.
+- El contra entrega ya sube el precio entre $1.300 y $2.425 frente a un envío pagado antes. Dropi confirmó que no hay otra comisión.
+- Promedio para todo Chile: ~$7.300 (**estimado**: 40% Santiago, 60% regiones). **La calculadora ya lo usa** desde el 2026-12-22 (antes $5.000): optimista $5.700, medio $7.300, pesimista $8.900. Desde la respuesta de Dropi (22-dic) la comisión es 0 en optimista y medio; el pesimista conserva 5% como colchón hasta ver el primer pago real.
 - **Pregunta para el soporte de Dropi (la envías tú):** "Hola, soy dropshipper en Chile. 1) ¿El valor cotizado para contra entrega incluye todo o cobran otra comisión por recaudar? 2) Si el cliente rechaza el pedido, ¿me cobran la ida, la vuelta o ambas, y cuánto con cada transportadora? 3) ¿Cuánto cuesta retirar mi saldo al banco? 4) ¿Transportan productos con batería recargable adentro?"
 
 ## Conexión con Dropi
 Conectada el 2026-12-22 en este computador (conector `dropi`). El equipo solo mira y cotiza; "Crear orden" está bloqueada.
 
 ## Cómo conseguir los datos reales (en orden)
-1. **Tarifas de envío y comisiones de Dropi** — en tu cuenta no aparecieron en las secciones revisadas el 22-dic. Los envíos ya se cotizaron (tabla de arriba); falta comisión, devolución y retiro.
+1. **Tarifas de envío y comisiones de Dropi** — en tu cuenta no aparecieron en las secciones revisadas el 22-dic. Los envíos ya se cotizaron (tabla de arriba); la comisión ya se aclaró (no hay otra); falta el monto de la devolución y el costo de retiro.
 2. **Qué pasa con un rechazo** — preguntar al soporte de Dropi (chat): "¿En un pedido contra entrega rechazado, me cobran el flete de ida, el de vuelta o los dos? ¿Cuánto?". *Tú* lo envías (el equipo deja el mensaje listo).
 3. **Dropi Academy gratis** — el curso "Dropshipper desde cero" (32 lecciones, ~4 h) explica la plataforma desde adentro ([Dropi Academy](https://dropi.co/cl/dropi-academy)). Lo que diga de tarifas se anota aquí.
 4. **El costo del anuncio y los rechazos de verdad** solo se saben con una prueba real chica (~$60.000). Eso es para **después** de las bases, cuando tú decidas.
@@ -64,8 +64,8 @@ Cuando haya un dato real (con fecha y de dónde salió) se cambia en la calculad
 |---|---|---|---|
 | Envío Santiago (contra entrega) | $5.712–6.697 | 2026-12-22 | cotización Dropi |
 | Envío regiones (contra entrega) | $8.002–8.918 | 2026-12-22 | cotización Dropi, 3 ciudades |
-| Comisión de cobro | — | | |
-| Devolución (flete de vuelta) | — | | |
-| Costo de retiro a banco | — | | |
+| Comisión de cobro | $0 aparte: ya va en el valor cotizado | 2026-12-22 | soporte de Dropi, respondido al dueño |
+| Devolución (flete de vuelta) | "generalmente" cobran ida **y** vuelta; el monto depende de la transportadora | 2026-12-22 | soporte de Dropi (falta el monto) |
+| Costo de retiro a banco | no lo respondieron | 2026-12-22 | soporte de Dropi |
 | Anuncio por pedido | — | | (prueba real) |
 | Rechazos | — | | (prueba real) |

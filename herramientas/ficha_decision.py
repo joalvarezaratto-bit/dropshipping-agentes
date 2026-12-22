@@ -10,7 +10,7 @@ Vende con anuncios (Meta) y pago contra entrega en Chile. Dos formas de consegui
     python3 herramientas/ficha_decision.py --precio 39990 --usd 2.10 --envio_usd 18 --unidades 30 --dolar 950
 
 Opciones: --cpa 6000 (anuncio por pedido) --presupuesto 60000 (anuncios de la prueba)
-          --flete 7300 --rechazo 0.20 --recaudo 0.03 --muestra_clp (si no se da: 1 unidad + envío)
+          --flete 7300 --rechazo 0.20 --recaudo 0 --muestra_clp (si no se da: 1 unidad + envío)
           --agente_aduana 120000 (solo si la compra supera US$500)
 
 Reglas de impuestos (verificadas 2026-12-11, Aduana/SII):
@@ -19,7 +19,8 @@ Reglas de impuestos (verificadas 2026-12-11, Aduana/SII):
 - Sobre US$500: importación formal: arancel 6% (0% desde China con certificado de origen, TLC) + IVA 19% + agente de aduana (ESTIMADO).
 Flete: cotizado en Dropi el 2026-12-22 (Santiago desde $5.712; regiones $8.002–8.918); $7.300 = promedio país ESTIMADO. Antes $5.000.
   Si --flete es mayor que 7300 (producto pesado), la diferencia se suma también a los 3 escenarios.
-Todo lo demás (rechazo 20%, recaudo 3%, CPA $6.000) es ESTIMADO hasta tener datos propios. Falta que Dropi confirme si la comisión va aparte.
+Comisión por recaudar: 0. Soporte de Dropi respondió al dueño (2026-12-22): el valor cotizado para contra entrega no lleva otra comisión. El pesimista conserva 5% como colchón. También dijo que un rechazo "generalmente" cobra ida y vuelta (ya se contaba así).
+Todo lo demás (rechazo 20%, CPA $6.000) es ESTIMADO hasta tener datos propios.
 Oferta "llevas 2": el mismo anuncio y el mismo envío llevan 2 unidades, así que deja más por pedido.
   La ficha la calcula siempre (--precio2, --toman2). "pasa_con_oferta2" = el pack de 2 solo pasa la regla
   Y el pedido promedio (mezcla 1 y 2) deja >= $3.000 y >= 20% del ticket promedio.
@@ -45,7 +46,7 @@ p.add_argument("--cpa", type=float, default=6000)
 p.add_argument("--presupuesto", type=float, default=60000)
 p.add_argument("--flete", type=float, default=FLETE)
 p.add_argument("--rechazo", type=float, default=0.20)
-p.add_argument("--recaudo", type=float, default=0.03)
+p.add_argument("--recaudo", type=float, default=0.0)
 p.add_argument("--muestra_clp", type=float)
 p.add_argument("--precio2", type=float, help="precio de la oferta 'llevas 2' (si no se da: ~1,35x el precio, terminado en 990)")
 p.add_argument("--sin_factura", action="store_true", help="el proveedor NO da factura: no se descuenta el IVA de la compra")
@@ -126,9 +127,9 @@ oferta2 = {
 
 # Tres escenarios (2026-12-14): los supuestos de arriba son UN escenario; la realidad puede ser peor.
 # Flete real cotizado en Dropi 2026-12-22 (dueño lo aprobó): optimista = Santiago, medio = promedio país, pesimista = norte.
-# Rangos de la investigación de bases (manuales/bases/4_numeros.md): rechazo 10-40%, comisión 3-5%, CPA 5.000-20.000.
-ESC = {"optimista": dict(cpa=5000, rechazo=0.15, flete=5700, recaudo=0.03, factura=True),
-       "medio":     dict(cpa=8000, rechazo=0.20, flete=7300, recaudo=0.04, factura=True),
+# Rangos de la investigación de bases (manuales/bases/4_numeros.md): rechazo 10-40%, CPA 5.000-20.000.
+ESC = {"optimista": dict(cpa=5000, rechazo=0.15, flete=5700, recaudo=0.0, factura=True),
+       "medio":     dict(cpa=8000, rechazo=0.20, flete=7300, recaudo=0.0, factura=True),
        "pesimista": dict(cpa=12000, rechazo=0.30, flete=8900, recaudo=0.05, factura=False)}
 for _e in ESC.values():
     _e["flete"] += max(0, a.flete - FLETE)  # producto pesado: el envío más caro pesa en los 3 escenarios

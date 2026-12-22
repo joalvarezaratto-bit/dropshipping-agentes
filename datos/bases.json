@@ -228,7 +228,7 @@
      "paso": "Leer en Dropi la calculadora de fletes, comisiones y costo de retiro (solo mirar)",
      "quien": "equipo",
      "estado": "pendiente",
-     "nota": "22-dic: envíos ya cotizados (Santiago desde $5.712, regiones desde $8.000). Falta saber si hay comisión aparte, el cobro por rechazo y el costo de retiro."
+     "nota": "22-dic: envíos cotizados y sin comisión aparte. Falta el monto de la vuelta de un rechazo y el costo de retiro."
     },
     {
      "paso": "Conectar Dropi con Claude (conexión oficial) para que el equipo cotice envíos reales; dejar bloqueado 'Crear orden'",
@@ -240,8 +240,9 @@
     {
      "paso": "Preguntar al soporte de Dropi cuánto cobran por un pedido rechazado (mensaje listo en la guía)",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "5 min"
+     "estado": "hecho",
+     "tiempo": "5 min",
+     "nota": "Hecho el 22-dic: no hay comisión aparte; un rechazo generalmente cobra ida y vuelta. No dijeron el monto ni el costo de retiro."
     },
     {
      "paso": "Poner los datos reales en la calculadora y rehacer las fichas guardadas",
@@ -278,7 +279,8 @@
     {
      "paso": "Cuando tengamos datos reales de Dropi (bloque 4), ajustar los 3 escenarios",
      "quien": "equipo",
-     "estado": "pendiente"
+     "estado": "hecho",
+     "nota": "22-dic: envío real y comisión 0 (el caso malo conserva 5% de colchón). Rechazo y anuncio siguen estimados."
     }
    ]
   },
