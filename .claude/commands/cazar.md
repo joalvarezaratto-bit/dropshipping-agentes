@@ -11,6 +11,8 @@ Eres el **Cazador de ganadores**. Corres en el Mac del dueño con Claude in Chro
 - Que se entienda en un video corto, se use todo el año, liviano (caja de zapatos), sin tallas, sin marca ajena. (Desde 2026-12-17 ya no se exige "4 veces el precio de AliExpress": decide la calculadora.)
 - Nunca: alimentos, suplementos, bebidas, comida de mascotas, cosméticos para la piel, medicamentos, armas, réplicas de marcas, promesas médicas. Si se enchufa o tiene batería, anótalo ("SEC").
 
+**Reglas de envío de Dropi (leídas el 2026-12-22, detalle en `manuales/bases/4_numeros.md`):** el pedido completo (el pack entero, con caja) debe pesar **3 kg o menos**; sobre eso Blue Express, Starken y Veloces pueden cobrar más. Si pesa más o no sabes el peso, anótalo en el candidato. Si trae batería o motor, anota "confirmar con Dropi si lo transporta": aparecen en su lista de mercadería restringida y no está claro el alcance.
+
 ## Filtro de MercadoLibre: va ANTES de todo costo (dueño, 2026-12-22)
 Apenas un producto tenga señal (Meta, espía, banco, pack, pista, espera, rescate, Dropdata o AliExpress) y **antes** de buscar su costo, hacer la cuenta o anotarlo:
 1. `python3 herramientas/filtro_ml.py buscar "<2-3 palabras>"`: si ya está revisado y "vigente", usa ese resultado.

@@ -220,13 +220,22 @@
     {
      "paso": "Entrar a Dropi en Chrome y dejarlo abierto (hoy está con la sesión cerrada)",
      "quien": "dueño",
-     "estado": "pendiente",
-     "tiempo": "2 min"
+     "estado": "hecho",
+     "tiempo": "2 min",
+     "nota": "Hecho: el 22-dic la sesión estaba abierta en Chrome."
     },
     {
      "paso": "Leer en Dropi la calculadora de fletes, comisiones y costo de retiro (solo mirar)",
      "quien": "equipo",
-     "estado": "pendiente"
+     "estado": "pendiente",
+     "nota": "22-dic: leídas las reglas de las transportadoras (guía 4). Las tarifas en pesos no aparecieron en las secciones revisadas; se pueden cotizar con la conexión oficial de Dropi."
+    },
+    {
+     "paso": "Conectar Dropi con Claude (conexión oficial) para que el equipo cotice envíos reales; dejar bloqueado 'Crear orden'",
+     "quien": "dueño",
+     "estado": "pendiente",
+     "tiempo": "5 min",
+     "nota": "Pasos en la guía 4. La contraseña la escribes tú, solo en oauth.dropi.co."
     },
     {
      "paso": "Preguntar al soporte de Dropi cuánto cobran por un pedido rechazado (mensaje listo en la guía)",

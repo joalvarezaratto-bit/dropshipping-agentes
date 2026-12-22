@@ -17,8 +17,35 @@
 
 **Lo que más preocupa:** nuestro supuesto de anuncio ($6.000 por pedido) está en la parte **baja** de lo que dicen las fuentes. Si en la realidad cuesta $10.000, un producto de $39.990 deja ~$6.500 en vez de ~$11.500.
 
+## Lo que dice Dropi (dato real, leído el 2026-12-22)
+De la planilla pública de Dropi ["Información transportadoras Chile"](https://drive.google.com/file/d/1Jv4fudYVGXpxGTCiBI9zj0ZkrZyDVGM-/view). No trae precios.
+
+| Regla | Blue Express | Starken | Veloces | Wiilog |
+|---|---|---|---|---|
+| Comunas con cobertura | 350 | 329 | 34 (solo Región Metropolitana) | 38 (solo Región Metropolitana) |
+| Peso máximo del convenio (si se pasa, pueden cobrar más) | 3 kg | 3 kg | 3 kg | 10 kg |
+| Máximo a cobrar por pedido | $150.000 | $150.000 | $100.000 | $150.000 |
+| Intentos de entrega | 2 | 3 | 3 | 3 |
+| El cliente puede pagar con tarjeta | sí | sí | sí | no |
+| ¿Cobra el despacho de vuelta (logística inversa)? | **no** | sí | sí | sí |
+
+- **Problemas de entrega ("novedades"):** hay 72 horas hábiles para responder; si no, el paquete se devuelve.
+- **Mercadería restringida:** la lista incluye "baterias, motores (sin identificacion)" y objetos cortopunzantes. No queda claro si alcanza a productos con batería recargable adentro: hay que preguntarlo antes de elegir uno.
+- **Vuelta de un rechazo:** la planilla no dice a quién se le cobra ni cuánto. La calculadora sigue suponiendo que pagamos ida y vuelta.
+- **Entregas por comuna:** el [semáforo de Dropi](https://docs.google.com/spreadsheets/d/1WGw1FCKRcyDkIZamrxpm7KTib11hs9hBvJr2-0OBhos/htmlview) muestra con colores qué transportadora entrega mejor en cada comuna (sin porcentajes).
+
+## Conectar Dropi con Claude (lo haces tú, 5 min)
+Dropi tiene una conexión oficial para asistentes de IA ([manual](https://drive.google.com/file/d/1ttJZuAY87atMg5azosR8SezrEjyLcKta/view)). Permite **cotizar envíos** y buscar productos. Según Dropi, nunca puede ver tu billetera ni mover plata.
+1. En Claude: Configuración → Conectores → Agregar → Agregar conector personalizado.
+2. Nombre `dropi-mcp`, dirección `https://mcp.dropi.co/mcp` → Continuar → Agregar → Conectar.
+3. Elige Chile. Revisa que la página sea **oauth.dropi.co** y escribe ahí tu correo y contraseña. Nunca los pongas en el chat.
+4. Revisa los permisos y autoriza. **Ojo:** la lista incluye "Crear orden".
+5. De vuelta en Claude, en los permisos del conector, deja **bloqueada** la herramienta de crear orden. El equipo solo necesita cotizar y mirar.
+
+Dropi avisa que solo se puede tener una sesión abierta por cuenta: puede que se cierre la de Chrome.
+
 ## Cómo conseguir los datos reales (en orden)
-1. **Tarifas de envío y comisiones de Dropi** — dentro de tu cuenta de Dropi están la calculadora de fletes y la sección de comisiones/billetera. *Tú:* entras a Dropi en Chrome y lo dejas abierto. *El equipo:* lo lee (solo mirar) y anota envío Santiago / regiones, comisión de cobro, cobro de devolución y costo de retiro, con fecha.
+1. **Tarifas de envío y comisiones de Dropi** — en tu cuenta no aparecieron en las secciones revisadas el 22-dic. *Tú:* conectas Dropi con Claude (pasos arriba). *El equipo:* cotiza (sin crear pedidos) y anota envío Santiago / regiones, comisión de cobro, cobro de devolución y costo de retiro, con fecha.
 2. **Qué pasa con un rechazo** — preguntar al soporte de Dropi (chat): "¿En un pedido contra entrega rechazado, me cobran el flete de ida, el de vuelta o los dos? ¿Cuánto?". *Tú* lo envías (el equipo deja el mensaje listo).
 3. **Dropi Academy gratis** — el curso "Dropshipper desde cero" (32 lecciones, ~4 h) explica la plataforma desde adentro ([Dropi Academy](https://dropi.co/cl/dropi-academy)). Lo que diga de tarifas se anota aquí.
 4. **El costo del anuncio y los rechazos de verdad** solo se saben con una prueba real chica (~$60.000). Eso es para **después** de las bases, cuando tú decidas.
