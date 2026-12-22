@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fichas — Agencia</title>
+<title>Mi equipo — Agencia</title>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--muted:#6b6a65;--line:#e3e1da;--ok:#1f7a4d;--warn:#a86400;--bad:#a33;--accent:#2b59c3}
 @media (prefers-color-scheme:dark){:root{--bg:#161615;--card:#20201e;--ink:#ecebe6;--muted:#a3a29b;--line:#34332f;--ok:#5cc28f;--warn:#e0a63a;--bad:#e27a7a;--accent:#8fb0ff}}
@@ -25,41 +25,95 @@ pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);borde
 button{font:inherit;font-size:13px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 a{color:var(--accent)}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
 table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+
+:root{--serie:#257de0;--bien:#008a17;--pista:#ecebe5}
+@media (prefers-color-scheme:dark){:root{--serie:#338ced;--bien:#0aac23;--pista:#2b2a27}}
+main{max-width:1080px}[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:4px;overflow-x:auto;padding:10px 0;margin-bottom:6px;border-bottom:1px solid var(--line);scrollbar-width:none}
+nav a{flex:none;padding:8px 14px;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.hero{border-radius:14px;padding:16px 18px;margin:12px 0;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--bien)}.hero.activo{border-left-color:var(--serie)}.hero.tarde{border-left-color:var(--warn)}
+.hero b{display:block;font-size:22px;line-height:1.25}.hero span{color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;color:var(--ink)}.kpi b{display:block;font-size:28px;line-height:1.2}.kpi span{display:block;font-size:13px;color:var(--muted)}
+.ags{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ag{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column}.ag.activo{border-color:var(--serie);box-shadow:0 0 0 1px var(--serie)}
+.ag header{display:flex;gap:12px;align-items:center}.ag header b{display:block;font-size:17px;line-height:1.2}.ag header .sub{line-height:1.3;display:block}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--pista);display:grid;place-items:center;font-size:22px}.ic.s{width:34px;height:34px;font-size:17px;border-radius:10px}
+.est{align-self:flex-start;margin:12px 0 2px;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;background:var(--pista)}.est.listo{color:var(--ok)}.est.activo,.est.turno{color:var(--accent)}.est.tarde{color:var(--warn)}
+.ag dl{margin:0;flex:1}.ag dt{font-size:12px;color:var(--muted);margin-top:10px}.ag dd{margin:0;font-size:15px;line-height:1.4}.ag footer{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.ag footer b{color:var(--ink)}
+.lk{border:0;background:none;color:var(--accent);padding:0;font-size:14px;text-decoration:underline}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.dos .card{margin:0}.card h3,.col h3{margin:0 0 2px;font-size:16px}
+.hz{display:flex;align-items:center}.hn{flex:none;width:112px;font-size:14px}.hl{position:relative;flex:1;height:36px;border-bottom:1px solid var(--line);margin-right:8px}.eje{height:20px}.eje span{position:absolute;font-size:12px;color:var(--muted)}
+.ahora{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--muted)}
+.pt{position:absolute;top:6px;width:24px;height:24px;margin-left:-12px;padding:0;border:0;background:none}.pt:after{content:"";position:absolute;inset:6px;border-radius:50%;box-shadow:0 0 0 2px var(--card)}.pt.ok:after{background:var(--bien)}.pt.fut:after{border:2px solid var(--muted);background:var(--card)}
+.ley{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:10px}.ley i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}.ley .a{background:var(--bien)}.ley .b{border:2px solid var(--muted)}.ley .c{width:2px;border-radius:0;background:var(--muted)}
+.bars{display:flex;align-items:flex-end;border-bottom:0;margin-top:10px}.bc{flex:1;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:160px;min-width:0;border-radius:0}.bc i{width:min(24px,70%);background:var(--serie);border-radius:4px 4px 0 0}.bc:hover i{opacity:.75}.bv{font-size:12px;white-space:nowrap}.bd{font-size:12px;color:var(--muted);height:20px;border-top:1px solid var(--line);width:100%;text-align:center}
+.nov{list-style:none;padding:0;margin:0}.nov li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4;margin:0}.nov li:last-child{border:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.chips button{padding:7px 12px;border-radius:99px;font-size:14px}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.kan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:start}.col{background:var(--pista);border-radius:14px;padding:12px;min-width:0}.col h3 b{color:var(--muted);font-weight:600}.col>.sub{margin:0 0 8px;font-size:13px}
+.tk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}.tkq{font-size:12px;color:var(--muted);display:flex;gap:5px}.tkq em{margin-left:auto;font-style:normal;font-weight:700;color:var(--ink)}.tkt{font-size:15px;line-height:1.35;margin:3px 0}.col.hecho .tkt{font-size:14px}.tks{font-size:13px;color:var(--muted);line-height:1.35;display:block}a.tks{color:var(--accent);margin-top:4px}.vacio{padding:14px 4px;color:var(--muted);font-size:14px}
+.camino{display:flex;align-items:center;gap:8px}.paso{flex:1;text-align:center}.paso>span:first-child{font-size:22px}.paso b{display:block;font-size:26px;line-height:1.2}.fl{color:var(--muted);font-size:20px}
+.hb{display:grid;grid-template-columns:minmax(110px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:7px 0}.hb div{height:14px}.hb i{display:block;height:14px;max-width:100%;background:var(--serie);border-radius:0 4px 4px 0}.hb b{text-align:right}.hb.gana i{background:var(--bien)}.hb.gana{font-weight:700}
+.ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin:12px 0}.op{border:1px solid var(--line);border-radius:12px;padding:14px}.op img{width:100%;height:200px;object-fit:contain;background:#fff;border-radius:8px;display:block;margin-bottom:10px}.op .res{font-size:17px;font-weight:700;margin:6px 0}
+#tip{display:none;position:fixed;z-index:9;max-width:260px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;pointer-events:none}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.dos,.kan{grid-template-columns:minmax(0,1fr)}.camino{flex-direction:column;gap:2px}.fl{transform:rotate(90deg)}.hb{grid-template-columns:112px 1fr 58px}.hn{width:92px}nav{gap:2px}nav a{padding:8px 9px;font-size:14px}nav .em{display:none}.op .res{font-size:16px}}
 </style>
 </head>
 <body>
 <main>
-<h1>Fichas para decidir</h1>
-<div class="sub">El equipo busca productos que ya se venden, encuentra proveedores con su contacto y hace las cuentas. Tú solo decides si pones la plata. <a href="panel_viejo.html">Panel viejo</a></div>
+<div class="top"><h1>Mi equipo de dropshipping</h1><span class="sub" id="act"></span></div>
+<nav aria-label="Secciones"><a href="#hoy"><span class="em" aria-hidden="true">🏠 </span>Hoy</a><a href="#tareas"><span class="em" aria-hidden="true">📋 </span>Tareas</a><a href="#productos"><span class="em" aria-hidden="true">🛍️ </span>Productos</a><a href="#pasos"><span class="em" aria-hidden="true">🎯 </span>Tus pasos</a><a href="#detalle"><span class="em" aria-hidden="true">🔧 </span>Detalle</a></nav>
 
+<div id="t-hoy">
+<div class="hero" id="resumen"><b>Cargando…</b></div>
+<div class="kpis" id="kpis"></div>
+<h2>Qué hace cada agente</h2>
+<div class="ags" id="agentes"></div>
+<h2>Cómo va el trabajo</h2>
+<div class="dos"><div class="card"><h3>Horario de hoy</h3><div class="sub">Toca un punto para ver qué hizo</div><div id="horario"></div><div class="ley"><span><i class="a"></i>Hecho</span><span><i class="b"></i>Le toca más tarde</span><span><i class="c"></i>Ahora</span></div></div>
+<div class="card"><h3>Anuncios revisados por día</h3><div class="sub">Lo que el Cazador miró para encontrar productos</div><div id="barras"></div></div></div>
+<h2>Lo último que pasó</h2>
+<div class="card"><ul class="nov" id="novedades"></ul></div>
+</div>
+
+<div id="t-tareas" hidden>
+<h2>Tareas asignadas</h2>
+<div class="sub">Toca un nombre para ver solo sus tareas. El número es lo que tiene por hacer.</div>
+<div class="chips" id="chips"></div>
+<div class="kan" id="kanban"></div>
+</div>
+
+<div id="t-productos" hidden>
+<h2>El camino de un producto</h2>
+<div class="card camino" id="camino"></div>
+<h2>En la mira <span class="sub">(todavía sin aprobar)</span></h2>
+<div id="mira"></div>
+<h2>Listas para decidir <span id="pausa" class="sub"></span></h2>
+<div id="listas"></div>
+<h2>Les falta algo</h2>
+<div id="falta"></div>
+<h2>Por qué se descartaron los demás</h2>
+<div class="card"><div class="sub">Cantidad de productos por motivo</div><div id="porque"></div></div>
+<h2>Qué dicen los compradores y cómo lo venden otros</h2>
+<div id="analisis"></div>
+</div>
+
+<div id="t-pasos" hidden>
 <div id="bases"></div>
+<h2>Lo último que aprendió la Escuela</h2>
+<div id="escuela"></div>
+</div>
 
+<div id="t-detalle" hidden>
 <h2>¿Cómo vamos y qué hay que mejorar?</h2>
 <div class="row" id="resultado"></div>
 <div id="mejoras"></div>
-
-<h2>¿Está trabajando el equipo?</h2>
-<div class="row" id="equipo"></div>
-<div id="semana"></div>
+<h2>Salud y números del equipo</h2>
 <div id="salud"></div>
+<div id="semana"></div>
 <div id="causas"></div>
-
-<h2>Listas para decidir <span id="pausa" class="sub"></span></h2>
-<div id="listas"></div>
-
-<h2>En la mira <span class="sub">(productos concretos, todavía sin aprobar)</span></h2>
-<div id="mira"></div>
-<h2>Les falta algo</h2>
-<div id="falta"></div>
-
-<h2>Qué dicen los compradores y cómo lo venden otros <span class="sub">(Analista de producto)</span></h2>
-<div id="analisis"></div>
-
-<h2>En camino</h2>
-<div class="row" id="embudo"></div>
-
-<h2>Lo último que aprendió la Escuela</h2>
-<div id="escuela"></div>
+<p class="sub"><a href="panel_viejo.html">Abrir el panel viejo</a></p>
+</div>
 </main>
 <script>
 const $=id=>document.getElementById(id);
@@ -67,10 +121,10 @@ const clp=n=>n==null||isNaN(n)?"—":"$"+Math.round(n).toLocaleString("es-CL");
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const link=u=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").slice(0,45))}</a>`:"";
 async function j(f,def){try{const r=await fetch("datos/"+f+"?t="+Date.now());return r.ok?await r.json():def}catch(e){return def}}
-function hace(fecha){if(!fecha)return null;const d=new Date(fecha.length<=10?fecha+"T12:00:00":fecha);return (Date.now()-d)/36e5}
-function estado(nombre,fecha,maxHoras,detalle){const h=hace(fecha);let cls="bad",txt="sin datos aún";
- if(h!=null){txt=h<1?"hace menos de 1 h":h<48?`hace ${Math.round(h)} h`:`hace ${Math.round(h/24)} días`;cls=h<=maxHoras?"ok":"warn"}
- return `<div class="stat"><span>${nombre}</span><b class="${cls}">${txt}</b><span>${esc(detalle||"")}</span></div>`}
+// ¿A dónde se va la plata de una venta? (caso normal: anuncio 8.000, 20% de rechazo, despacho 7.300, con factura)
+window.plata=(precio,costo,gana)=>{const L=[["Pagas al proveedor",costo],["Anuncio en redes",8000/.8],["Despacho",7300],["Impuesto (IVA)",(precio-costo)*19/119],["Pedidos que rechazan",7300*2*.2/.8]],g=precio-L.reduce((s,x)=>s+x[1],0);
+ if(gana==null||Math.abs(g-gana)>10)return"";
+ return `<div class="plata"><p class="sub">De cada venta de ${clp(precio)}, caso normal (despacho estimado):</p>${[...L,["Te queda a ti",g,1]].map(([n,v,b])=>`<div class="hb ${b?"gana":""}"><span>${n}</span><div><i style="width:${Math.max(v,0)/precio*200}%"></i></div><b>${clp(v)}</b></div>`).join("")}</div>`};
 function contactoTxt(c){if(!c)return"";if(typeof c=="string")return esc(c);return ["correo","whatsapp","telefono","instagram","web"].filter(k=>c[k]).map(k=>`${k}: ${k=="web"?link(c[k]):esc(c[k])}`).join(" · ")||esc(c.como||"")}
 function ficha(f){
  const op=(f.opciones||{})[f.opcion_recomendada]||Object.values(f.opciones||{})[0]||{};
@@ -98,7 +152,6 @@ function ficha(f){
  const [fi,ga,ca,pr,es,re]=await Promise.all([j("fichas.json",{fichas:[]}),j("ganadores.json",{productos:[]}),j("caza.json",{rondas:[],candidatos:[]}),j("proveedores_global.json",{lecturas:[]}),j("escuela.json",{clases:[]}),j("registro.json",{})]);
  const turnos=(re.turnos||[]).slice().sort((a,b)=>String(a.fin||a.inicio).localeCompare(String(b.fin||b.inicio)));const ut=turnos[turnos.length-1]||{};
  const ur=(ca.rondas||[]).slice(-1)[0]||{};const ul=(pr.lecturas||[]).slice(-1)[0]||{};const uc=(es.clases||[]).slice(-1)[0]||{};
- $("equipo").innerHTML=estado("Escuela (1 vez al día)",es.ultima_fecha,36,uc.tema)+estado("Cazador (cada 3 h)",ur.fecha&&ur.hora?ur.fecha+"T"+ur.hora:ur.fecha,8,ur.resumen?`${(ur.candidatos||[]).length} candidatos en la última ronda`:"")+estado("Proveedores (11:00 y 19:00)",ul.fecha,30,ul.resumen||"")+estado("Turno Juez (cada 4 h)",ut.fin||ut.inicio||ut.fecha,8,ut.resumen||"");
  {const hace=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
   const R=(ca.rondas||[]).filter(r=>String(r.fecha)>=hace),C=(ca.candidatos||[]).filter(x=>String(x.fecha)>=hace);
   const leid=R.reduce((s,r)=>s+(+r.leidos||0),0),G=(ga.productos||[]).filter(p=>String(p.creado||"")>=hace);
@@ -126,8 +179,6 @@ function ficha(f){
  const L=fs.filter(f=>f.veredicto=="LISTO"),F=fs.filter(f=>f.veredicto=="FALTA");
  $("listas").innerHTML=L.length?L.map(ficha).join(""):`<div class="card sub">Todavía ninguna. Cuando una esté lista aparece aquí con la plata, la ganancia y lo máximo que puedes perder.</div>`;
  $("falta").innerHTML=F.length?F.map(ficha).join(""):`<div class="card sub">Nada por ahora.</div>`;
- const P=ga.productos||[];const c=e=>P.filter(p=>p.estado==e).length;
- $("embudo").innerHTML=[["Candidatos cazados",(ca.candidatos||[]).length],["Buscando proveedor",c("busca_proveedor")],["Les falta algo",c("falta")],["Listas",c("lista")],["Descartados",c("descartado")]].map(([a,b])=>`<div class="stat"><span>${a}</span><b>${b}</b></div>`).join("");
  const cl=(es.clases||[]).slice(-2).reverse();
  $("escuela").innerHTML=cl.length?cl.map(k=>`<div class="card"><b>${esc(k.tema)}</b> <span class="sub">${esc(k.fecha)}</span><ul>${(k.lecciones||[]).slice(0,6).map(l=>`<li>${esc(l.leccion)} <span class="sub">(${esc(l.tipo)}${l.fuente?", ":""}${link(l.fuente)})</span></li>`).join("")}</ul></div>`).join(""):`<div class="card sub">La primera clase llega en el próximo turno.</div>`;
 })();
@@ -145,7 +196,7 @@ function ficha(f){
  <p class="sub">Es solo la cuenta: no mira si otra tienda vende más barato ni lo legal. Causas clasificadas por palabras, como guía.</p></div>`})();
 (async()=>{const M=await j("en_la_mira.json",{productos:[]});const ps=M.productos||[],ul=(t,a)=>(a||[]).length?`<p><b>${t}</b></p><ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
  $("mira").innerHTML=(ps.length?ps.map(p=>{const q=p.calidad||{};return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(p.nombre)}</b><span class="sub">${esc(p.id)} · ${esc(p.fecha)} · se vendería a ${clp(p.precio_venta_clp)}</span></div><p>${esc(p.por_que)}</p>
- ${(p.opciones||[]).map(o=>`<div class="row"><div class="stat"><span>${esc(o.nombre)}</span><b class="${o.pasa?"ok":"warn"}">${o.pasa?"Pasa la cuenta":"No pasa todavía"}</b><span>cuesta ${clp(o.costo_clp)} (${esc(o.detalle||"")}) ${link(o.url)}</span></div><div class="stat"><span>Ganas por venta (caso normal)</span><b>${clp(o.ganancia_medio)}</b><span>si todo sale mal: ${o.pesimista<0?"pierdes "+clp(-o.pesimista):clp(o.pesimista)}</span></div><div class="stat"><span>Compra mínima</span><b>${clp(o.minimo_clp)}</b></div></div>`).join("")}
+ <div class="ops">${(p.opciones||[]).map(o=>`<div class="op">${o.foto?`<img loading="lazy" alt="Foto del proveedor: ${esc(o.nombre)}" src="${esc(/wixstatic/.test(o.foto)?o.foto+"/v1/fill/w_500,h_500,al_c,q_80/f.jpg":o.foto)}" onerror="this.remove()">`:""}<b>${esc(o.nombre)}</b><div class="res ${o.pasa?"ok":"warn"}">${o.pasa?"✓ Pasa la cuenta":"✕ No pasa todavía"}</div>${plata(p.precio_venta_clp,o.costo_clp,o.ganancia_medio)||`<p>Cuesta ${clp(o.costo_clp)} y te quedan ${clp(o.ganancia_medio)}</p>`}<p class="sub">Si todo sale mal: <b>${o.pesimista<0?"pierdes "+clp(-o.pesimista):"ganas "+clp(o.pesimista)}</b><br>Compra mínima: <b>${clp(o.minimo_clp)}</b><br>${link(o.url)}</p></div>`).join("")}</div>
  <p><b>Calidad:</b> ¿igual que el caro? <b>${esc(q.igual_que_el_caro||"sin confirmar")}</b>. ${esc(q.nuestro||"")}</p>
  ${ul("Qué falta",p.falta)}<details><summary>Riesgos, cómo ser mejores y de dónde salen los datos</summary>${ul("Riesgos",p.riesgos)}${ul("Cómo ser mejores",q.como_ser_mejores)}<p><b>El que se vende caro:</b> ${esc(q.caro||"")}</p><ul>${(p.referencias||[]).map(r=>`<li>${esc(r.que)} ${link(r.url)} <span class="sub">${esc(r.fecha)}</span></li>`).join("")}</ul></details></div>`}).join(""):`<div class="card sub">Nada en la mira por ahora.</div>`)+
  ((M.revisados_y_fuera||[]).length?`<details class="card"><summary>Revisados y fuera (${M.revisados_y_fuera.length})</summary><ul>${M.revisados_y_fuera.map(x=>`<li><b>${esc(x.nombre)}:</b> ${esc(x.por_que)}</li>`).join("")}</ul></details>`:"")})();
@@ -164,5 +215,6 @@ function ficha(f){
  ${(a.ganadores||[]).length?`<p><b>Anuncios que llevan más tiempo:</b></p><ul>${a.ganadores.map(g=>`<li>${esc(g.tienda)} desde ${esc(g.desde)} · ${esc(g.formato)} · “${esc(g.gancho)}” · ${esc(g.oferta)} ${link(g.url)}</li>`).join("")}</ul>`:""}
  </details></div>`}).join("")})();
 </script>
+<script src="tablero.js?v=2"></script>
 </body>
 </html>

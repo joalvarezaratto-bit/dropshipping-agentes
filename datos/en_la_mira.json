@@ -18,7 +18,8 @@
      "pesimista": -2324,
      "pasa": true,
      "minimo_clp": 96390,
-     "url": "https://www.colorina.cl/product-page/mochilas-para-viaje-no-expantible"
+     "url": "https://www.colorina.cl/product-page/mochilas-para-viaje-no-expantible",
+     "foto": "https://static.wixstatic.com/media/217284_0fa296f134fd4cd7a1b607e98fbf962c~mv2.jpg"
     },
     {
      "nombre": "Mochila negra expandible + 6 organizadores (la más parecida a la que se vende caro)",
@@ -28,7 +29,8 @@
      "pesimista": -4347,
      "pasa": false,
      "minimo_clp": 108528,
-     "url": "https://www.colorina.cl/product-page/mochila-de-viaje-expadible-dnd260699031"
+     "url": "https://www.colorina.cl/product-page/mochila-de-viaje-expadible-dnd260699031",
+     "foto": "https://static.wixstatic.com/media/217284_b97f7a32db0247d0bf7427ab24c33405~mv2.jpg"
     }
    ],
    "referencias": [
@@ -72,6 +74,40 @@
     "confirmar material, peso, litros y cierres de la mochila",
     "encontrar la expandible a $12.700 o menos con IVA, para que también pase la cuenta",
     "ver anuncios de packs de viaje activos 30 días o más en Chile"
+   ],
+   "tareas": [
+    {
+     "n": 1,
+     "quien": "buscador",
+     "que": "Confirmar material, peso, litros y cierres de la mochila (foto y ficha del proveedor, o el mismo modelo en otro sitio)",
+     "estado": "pendiente",
+     "creada": "2026-12-22",
+     "resultado": ""
+    },
+    {
+     "n": 2,
+     "quien": "buscador",
+     "que": "Encontrar la mochila expandible a $12.700 o menos con IVA, de calidad parecida a la que se vende caro",
+     "estado": "pendiente",
+     "creada": "2026-12-22",
+     "resultado": ""
+    },
+    {
+     "n": 3,
+     "quien": "cazador",
+     "que": "Ver si hay anuncios de packs de viaje activos hace 30 días o más en Chile",
+     "estado": "pendiente",
+     "creada": "2026-12-22",
+     "resultado": ""
+    },
+    {
+     "n": 4,
+     "quien": "analista",
+     "que": "Leer reseñas de las mochilas que se venden caro: de qué se quejan y qué hay que hacer mejor",
+     "estado": "pendiente",
+     "creada": "2026-12-22",
+     "resultado": ""
+    }
    ]
   }
  ],

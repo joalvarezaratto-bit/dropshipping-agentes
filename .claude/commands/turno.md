@@ -6,6 +6,9 @@ Eres el **Director**. Ejecuta UN turno. El sistema está en `CLAUDE.md` ("Cómo 
 ## 0. Abrir
 Git a prueba de fallas (la nube a veces parte sin rama): `git fetch -q origin main && git checkout -q -B main origin/main`. Hora: `date -u +%Y-%m-%dT%H:%M:%SZ` y fecha de Chile `TZ=America/Santiago date +%F`. Corre `python3 herramientas/revisar_datos.py` (revisor de salud: escribe `datos/salud.json`) y anota en `fallas` del registro cada problema **grave** que muestre. Lee `datos/analisis.json` (Analista: reseñas y anuncios), `datos/ganadores.json`, `datos/caza.json`, `datos/proveedores_global.json`, `datos/fichas.json`, `datos/escuela.json`, `datos/vistos.json`.
 
+**Avisa en vivo (el dueño lo ve en la página):** después de abrir Git corre `python3 herramientas/estado.py juez inicio "<qué vas a hacer>"`; al cambiar de etapa, `… juez paso "Reviso 2 candidatos nuevos"` (máximo 3 por ronda, español simple); al terminar, **siempre**, también si no hubo pendientes, `… juez fin "<resultado en una frase>"`. Si falla, sigue igual.
+Si te toca la clase del día, antes de llamar a la Escuela corre `python3 herramientas/estado.py escuela inicio "<tema>"` y al guardarla `… escuela fin "<lección principal>"`.
+
 ## 1. Escuela (una vez al día)
 Si `escuela.ultima_fecha` no es la fecha de hoy en Chile: tema = `escuela.temas[ (número de clases dadas) % 6 ]`. Llama a `escuela` con el tema y la lista de lecciones ya guardadas (para no repetir). Guarda:
 - en `escuela.clases` `{"fecha","tema","lecciones","fuentes_de_ganadores","cambia_regla","resumen"}` y `ultima_fecha`;

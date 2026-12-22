@@ -39,8 +39,10 @@ Camino de un producto en `datos/ganadores.json`: `busca_proveedor` → (`falta`)
 - Nube (Director del turno): `ganadores.json`, `fichas.json`, `escuela.json`, `registro.json`, `vistos.json`, `manuales/lo_aprendido.md`.
 - Dueño: `entradas_dueno.json` y `caja.json`.
 
+- Todos: `datos/en_vivo/<agente>.json` con `herramientas/estado.py` (inicio, paso, fin) y sus propias `tareas` dentro de `en_la_mira.json`.
+
 ## Página para el dueño
-`fichas.html` (GitHub Pages): las fichas listas para decidir, lo que falta, qué aprendió la Escuela y si el equipo está funcionando. `index.html` solo redirige a `fichas.html`; el panel viejo está en `panel_viejo.html` (sus alarmas son del sistema anterior).
+`fichas.html` (GitHub Pages), con 5 pestañas: **Hoy** (qué hace cada agente, su tarea, próxima vez, horario del día), **Tareas** (por hacer, esperando fecha, hecho), **Productos**, **Tus pasos** y **Detalle**. Todo sale de `datos/`: no escribir textos a mano en la página. `index.html` solo redirige a `fichas.html`; el panel viejo está en `panel_viejo.html` (sus alarmas son del sistema anterior).
 
 ## Lo que quedó de antes
 - Prueba **PA-01** (set collar "Te amo en 100 idiomas" + caja rosa eterna LED; antes P-222, ahora **G-001**): `ensayos/prueba_anuncios_2026-12.md`, material en `ensayos/prueba_anuncios_set_material.md`.
