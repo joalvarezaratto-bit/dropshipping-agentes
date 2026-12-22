@@ -142,6 +142,24 @@ for c in cand:
     if str(c.get("fecha", "")) >= "2026-12-23" and not (c.get("filtro_ml") or {}).get("resultado"):
         p("aviso", "Cazador", f"{c.get('id')} anotado sin pasar el filtro de MercadoLibre", "sección 'Filtro de MercadoLibre' de cazar.md")
 
+# 6d. Detalles y calidad (manuales/detalles_que_deciden.md): nadie se salta su parte
+DESDE = "2026-12-23"
+G = "manuales/detalles_que_deciden.md"
+for c in cand:
+    if str(c.get("fecha", "")) >= DESDE and not (c.get("detalles") or {}).get("por_que_caro"):
+        p("aviso", "Cazador", f"{c.get('id')} anotado sin detalles (material, qué trae, por qué el caro cobra más)", G)
+for l in prov:
+    if str(l.get("fecha", "")) >= DESDE:
+        sin = [x for x in l.get("proveedores", []) if not (x.get("calidad") or {}).get("igual_que_el_caro")]
+        if sin:
+            p("aviso", "Buscador de proveedores (Mac)", f"{l.get('ganador')}: {len(sin)} proveedor(es) sin revisar calidad", G)
+for a in (leer("analisis.json") or {}).get("productos", []):
+    if str(a.get("fecha", "")) >= DESDE and not (a.get("comparacion") or {}).get("mejor_de_verdad"):
+        p("aviso", "Analista de producto (Mac)", f"{a.get('id')} sin comparar el caro con el barato", G)
+for f in fichas:
+    if str(f.get("fecha", "")) >= DESDE and f.get("veredicto") in ("LISTO", "FALTA") and not (f.get("calidad") or {}).get("igual_que_el_caro"):
+        p("grave" if f["veredicto"] == "LISTO" else "aviso", "Juez", f"ficha {f.get('id')} {f['veredicto']} sin revisar calidad", G)
+
 # 7. ¿Los agentes están corriendo?
 rondas = caza.get("rondas", [])
 if rondas:

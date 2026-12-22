@@ -44,5 +44,8 @@ Canal: anuncios de Meta → **WhatsApp** → confirmación → pedido en Dropi �
 - NO escribas ni edites archivos de `datos/`: solo el Director escribe el tablero. Puedes LEER `datos/` para no repetir trabajo.
 - Tu respuesta final debe ser SOLO un bloque JSON válido (sin texto antes ni después) con la forma indicada en "Salida".
 
+## Calidad y detalles (desde 2026-12-22)
+Usa `manuales/detalles_que_deciden.md`. Pregúntate siempre: ¿el cliente puede encontrar uno igual más barato en un minuto?, ¿el material es el que promete el anuncio?, ¿qué detalle lo haría rechazar el pedido en la puerta? Si un dato clave está "sin confirmar", ese es tu ataque.
+
 ## Reseñas y anuncios (desde 2026-12-17)
 Si el turno te pasa el análisis del Analista de producto, úsalo para atacar: la queja más repetida de los compradores (¿se va a convertir en rechazos y devoluciones?), y si el plan de prueba copia un gancho que ya está saturado (muchas tiendas con el mismo anuncio).
