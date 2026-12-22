@@ -2,6 +2,8 @@
 
 > Mirado el 2026-12-22 en MercadoLibre, la Biblioteca de anuncios de Meta (Chile), páginas de tiendas y el catálogo de Dropi. **Es una primera mirada**: ningún tema está aprobado y no hay nada que gastar.
 
+> **Guardada:** el 22-dic decidiste buscar productos rentables y no un tema. Queda solo como referencia.
+
 ## Cómo los elegimos
 Un buen tema tiene un problema claro, se vende todo el año, permite cobrar $45.000–60.000, tiene productos que se acompañan y proveedor de pocas unidades.
 
@@ -20,7 +22,7 @@ Un buen tema tiene un problema claro, se vende todo el año, permite cobrar $45.
 - En MercadoLibre su rampa está a $44.794 con +1.000 vendidos, y hay otra a $17.200, también con +1.000 vendidos.
 - **También hay quien vende barato:** Petnova ofrece la funda de auto a $20.990 y el cepillo a vapor a $5.990.
 - **Mercado:** 52% de los hogares tendría al menos un perro (INE 2023, citado en prensa; no abrimos la fuente original).
-- **En Dropi:** funda de sofá de 3 cuerpos $12.990, asiento de auto $5.990–10.000, cinturón doble $3.990, cortaúñas con lima $6.990. No encontramos rampa ni nido grande.
+- **En Dropi:** funda de sofá de 3 cuerpos $12.990, asiento de auto $5.990, cinturón doble $3.990, lima eléctrica de uñas $8.000. No encontramos rampa ni nido grande.
 - **La cuenta:** la funda de sofá de $12.990 alcanza desde **$56.990** (ahí el costo máximo es $14.300).
 - **Lo que falta:** un producto principal que no se vea igual al barato. Una funda común de Dropi no se vuelve premium por cambiarle el nombre.
 

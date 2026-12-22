@@ -32,6 +32,22 @@ Con esos precios ninguno pasa la cuenta.
 
 **Estudio hecho el 2026-12-22:** `manuales/bases/14_tiendas_tema.md`. Bizoni vende su bidé a $69.990 también dentro de MercadoLibre (+100 vendidos).
 
+## Búsqueda de productos del 2026-12-22 (tarde)
+**12 productos de Dropi que parecían de $50.000** (costo $10.900–16.490). En MercadoLibre los 12 aparecen iguales o parecidos bajo $45.000: bastón con asiento $9.990, espejo con cámara $12.792, secadora de ropa $9.490, compresímetro diésel $25.990, colchón para auto $15.790, bomba 12V $7.990, máquina de pasta $14.290, pistola de pintar $26.246, tina plegable $15.749, ollas 14 piezas $15.500, cubiertos 24 piezas $6.959, intercomunicador de moto $9.348. Ninguno sigue.
+
+**Dos que se venden caros en MercadoLibre aunque haya baratos** (marca The Dogs, +1.000 vendidos cada publicación):
+| Producto | Precio en ML | Parecidos baratos en ML | Estado |
+|---|---|---|---|
+| Limador eléctrico de uñas para perro, doble luz y pantalla | $39.593 (nota 4,6 con 220 opiniones); en su web $47.990 con 3 repuestos y $59.990 | $6.450–15.714, varios con +500 y +1.000 vendidos | **a investigar** |
+| Rampa para perro | $44.794 y $62.990 (4 escalones) | $17.200, +1.000 vendidos | falta proveedor y costo de envío (es grande) |
+
+### Limador de uñas: la cuenta
+- **Dropi 36054** (blanco, chico, 12,7 cm): $8.000, stock 90. A $49.990 pasa: medio +$14.336, pesimista −$2.163. A $47.990 no pasa. **Pero no es el mismo:** se ve igual a los genéricos baratos.
+- **Alibaba, doble luz + pantalla:** $5.843–9.780 por unidad con mínimo 2 a 10 (leído en la búsqueda; ej. https://www.alibaba.com/product-detail/Pet-Dog-Nail-Trimmer-with-LED_1601782788959.html). Puesto en Chile ~$11.500–12.500 en 10 unidades (**estimado**, flete supuesto US$35). Así pasa desde **$54.990**: medio +$14.715, pesimista −$2.759.
+- Anuncios de The Dogs sobre las uñas activos desde 2026-08-22.
+- Reseñas: gusta la luz, porque deja ver hasta dónde limar. Queja: no es silencioso y no quita el miedo. **No prometer "silencioso" ni "sin estrés".**
+- **Falta:** flete real, ver si alguien vende ese mismo modelo barato en ML, SEC (batería recargable) y si un vendedor sin marca puede cobrar $54.990. The Dogs ya tiene la marca y lo vende a $39.593 en ML.
+
 ## Tiendas especialistas para estudiar
 Un solo tema y precios de $45.000–75.000: **Bizoni** (baño), **AutoPanel** (auto), **MENNT** y **Xclusive** (mochilas), **Cocina Inoxidable** (tablas de acero), **Olimantech** (focos solares), **Alternativas Tools** (herramientas).
 Qué mirar: qué prometen, garantía, forma de pago, fotos propias, reseñas, packs y cuánto llevan los anuncios.
