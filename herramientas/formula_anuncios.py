@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Cuenta de ganancia del carril ANUNCIOS (Meta/TikTok + Dropi contra entrega).
 
-Uso:  python3 herramientas/formula_anuncios.py PRECIO COSTO_DROPI [--flete 5000] [--cpa 6000] [--rechazo 0.20]
+Uso:  python3 herramientas/formula_anuncios.py PRECIO COSTO_DROPI [--flete 7300] [--cpa 6000] [--rechazo 0.20]
 
 Todo lo que no es precio/costo es ESTIMADO (2026-12-03) hasta tener datos propios:
-- flete Dropi contra entrega: $3.500-7.000 por envío (blogs Dropi Chile); se usa $5.000.
+- flete Dropi contra entrega: cotizado en Dropi 2026-12-22 ($5.712-8.918); se usa $7.300 (promedio país estimado).
 - recaudo contra entrega: 3% del precio (rango 2-5%).
 - rechazo contra entrega: 20% de los pedidos no se reciben; cada rechazo pierde flete de ida y vuelta (2 x flete).
 - CPA (costo de anuncio por pedido hecho): $6.000 (rango $5.000-7.000 Meta Chile).
@@ -16,7 +16,7 @@ import argparse, json
 p = argparse.ArgumentParser()
 p.add_argument("precio", type=float)
 p.add_argument("costo", type=float)
-p.add_argument("--flete", type=float, default=5000)
+p.add_argument("--flete", type=float, default=7300)
 p.add_argument("--cpa", type=float, default=6000)
 p.add_argument("--rechazo", type=float, default=0.20)
 p.add_argument("--recaudo", type=float, default=0.03)

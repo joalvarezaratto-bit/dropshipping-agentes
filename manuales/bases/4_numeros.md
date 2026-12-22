@@ -1,6 +1,6 @@
 # Bases 4 · Números reales
 
-> **Para qué:** la calculadora (`herramientas/ficha_decision.py`) usa hoy supuestos: envío $5.000, rechazo 20%, comisión de cobro 3%, anuncio $6.000 por pedido. Si están mal, todas las fichas están mal. Aquí se cambian por datos de verdad.
+> **Para qué:** la calculadora (`herramientas/ficha_decision.py`) usa el envío cotizado en Dropi ($7.300 promedio, desde el 2026-12-22) y todavía supone: rechazo 20%, comisión de cobro 3%, anuncio $6.000 por pedido. Si están mal, todas las fichas están mal. Aquí se cambian por datos de verdad.
 > Investigado el 2026-12-14. **Aviso:** Dropi no publica tarifas en su web, y casi todas las cifras de internet vienen de un mismo blog (andreybusiness.com) que gana comisión por registrar gente en Dropi. Por eso sirven para orientarse, **no** como dato.
 
 ## Lo que dice internet (orientación, no dato)
@@ -45,7 +45,7 @@ Un producto de $49.990, pago contra entrega. Es una cotización, todavía no un 
 | Antofagasta | $8.918 | **$8.661** | no llega | no llega |
 
 - El contra entrega ya sube el precio entre $1.300 y $2.425 frente a un envío pagado antes. **No sabemos** si además hay otra comisión.
-- Promedio para todo Chile: ~$7.300 (**estimado**: 40% Santiago, 60% regiones). La calculadora usa $5.000.
+- Promedio para todo Chile: ~$7.300 (**estimado**: 40% Santiago, 60% regiones). **La calculadora ya lo usa** desde el 2026-12-22 (antes $5.000): optimista $5.700, medio $7.300, pesimista $8.900. La comisión se sigue contando aparte hasta que Dropi responda.
 - **Pregunta para el soporte de Dropi (la envías tú):** "Hola, soy dropshipper en Chile. 1) ¿El valor cotizado para contra entrega incluye todo o cobran otra comisión por recaudar? 2) Si el cliente rechaza el pedido, ¿me cobran la ida, la vuelta o ambas, y cuánto con cada transportadora? 3) ¿Cuánto cuesta retirar mi saldo al banco? 4) ¿Transportan productos con batería recargable adentro?"
 
 ## Conexión con Dropi

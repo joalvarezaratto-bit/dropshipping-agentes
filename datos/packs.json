@@ -17,9 +17,9 @@
     "unidades": 2,
     "por_unidad": 24995,
     "pasa": false,
-    "margen_medio_pct": 3.0,
-    "gana_medio_clp": 1521,
-    "pesimista_clp": -14681
+    "margen_medio_pct": -3.9,
+    "gana_medio_clp": -1929,
+    "pesimista_clp": -19139
    },
    "probados": [
     {
@@ -27,57 +27,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -5.5,
-     "gana_medio_clp": -2481,
-     "pesimista_clp": -18633
+     "margen_medio_pct": -13.2,
+     "gana_medio_clp": -5931,
+     "pesimista_clp": -23090
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": 3.0,
-     "gana_medio_clp": 1521,
-     "pesimista_clp": -14681
+     "margen_medio_pct": -3.9,
+     "gana_medio_clp": -1929,
+     "pesimista_clp": -19139
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -28.8,
-     "gana_medio_clp": -12975,
-     "pesimista_clp": -31121
+     "margen_medio_pct": -36.5,
+     "gana_medio_clp": -16425,
+     "pesimista_clp": -35578
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -18.0,
-     "gana_medio_clp": -8974,
-     "pesimista_clp": -27169
+     "margen_medio_pct": -24.9,
+     "gana_medio_clp": -12424,
+     "pesimista_clp": -31627
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -9.0,
-     "gana_medio_clp": -4972,
-     "pesimista_clp": -23218
+     "margen_medio_pct": -15.3,
+     "gana_medio_clp": -8422,
+     "pesimista_clp": -27675
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -1.6,
-     "gana_medio_clp": -970,
-     "pesimista_clp": -19266
+     "margen_medio_pct": -7.4,
+     "gana_medio_clp": -4420,
+     "pesimista_clp": -23723
     }
    ],
-   "motivo": "el mejor pack deja 3.0% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -3.9% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-18",
@@ -95,9 +96,9 @@
     "unidades": 2,
     "por_unidad": 27495,
     "pasa": false,
-    "margen_medio_pct": 6.0,
-    "gana_medio_clp": 3317,
-    "pesimista_clp": -13354
+    "margen_medio_pct": -0.2,
+    "gana_medio_clp": -133,
+    "pesimista_clp": -17811
    },
    "probados": [
     {
@@ -105,66 +106,67 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -10.4,
-     "gana_medio_clp": -4686,
-     "pesimista_clp": -21257
+     "margen_medio_pct": -18.1,
+     "gana_medio_clp": -8136,
+     "pesimista_clp": -25714
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -1.4,
-     "gana_medio_clp": -684,
-     "pesimista_clp": -17305
+     "margen_medio_pct": -8.3,
+     "gana_medio_clp": -4134,
+     "pesimista_clp": -21763
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": 6.0,
-     "gana_medio_clp": 3317,
-     "pesimista_clp": -13354
+     "margen_medio_pct": -0.2,
+     "gana_medio_clp": -133,
+     "pesimista_clp": -17811
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -36.2,
-     "gana_medio_clp": -16283,
-     "pesimista_clp": -35057
+     "margen_medio_pct": -43.9,
+     "gana_medio_clp": -19733,
+     "pesimista_clp": -39514
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -24.6,
-     "gana_medio_clp": -12281,
-     "pesimista_clp": -31105
+     "margen_medio_pct": -31.5,
+     "gana_medio_clp": -15731,
+     "pesimista_clp": -35563
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -15.1,
-     "gana_medio_clp": -8279,
-     "pesimista_clp": -27154
+     "margen_medio_pct": -21.3,
+     "gana_medio_clp": -11729,
+     "pesimista_clp": -31611
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -7.1,
-     "gana_medio_clp": -4278,
-     "pesimista_clp": -23202
+     "margen_medio_pct": -12.9,
+     "gana_medio_clp": -7728,
+     "pesimista_clp": -27659
     }
    ],
-   "motivo": "el mejor pack deja 6.0% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -0.2% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-18",
@@ -192,9 +194,9 @@
     "unidades": 2,
     "por_unidad": 24995,
     "pasa": false,
-    "margen_medio_pct": -23.2,
-    "gana_medio_clp": -11609,
-    "pesimista_clp": -30305
+    "margen_medio_pct": -30.1,
+    "gana_medio_clp": -15059,
+    "pesimista_clp": -34763
    },
    "probados": [
     {
@@ -202,57 +204,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -34.7,
-     "gana_medio_clp": -15611,
-     "pesimista_clp": -34257
+     "margen_medio_pct": -42.4,
+     "gana_medio_clp": -19061,
+     "pesimista_clp": -38714
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -23.2,
-     "gana_medio_clp": -11609,
-     "pesimista_clp": -30305
+     "margen_medio_pct": -30.1,
+     "gana_medio_clp": -15059,
+     "pesimista_clp": -34763
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -72.6,
-     "gana_medio_clp": -32669,
-     "pesimista_clp": -54557
+     "margen_medio_pct": -80.3,
+     "gana_medio_clp": -36119,
+     "pesimista_clp": -59014
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -57.3,
-     "gana_medio_clp": -28668,
-     "pesimista_clp": -50605
+     "margen_medio_pct": -64.2,
+     "gana_medio_clp": -32118,
+     "pesimista_clp": -55063
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -44.9,
-     "gana_medio_clp": -24666,
-     "pesimista_clp": -46654
+     "margen_medio_pct": -51.1,
+     "gana_medio_clp": -28116,
+     "pesimista_clp": -51111
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -34.4,
-     "gana_medio_clp": -20664,
-     "pesimista_clp": -42702
+     "margen_medio_pct": -40.2,
+     "gana_medio_clp": -24114,
+     "pesimista_clp": -47159
     }
    ],
-   "motivo": "el mejor pack deja -23.2% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -30.1% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-18",
@@ -270,9 +273,9 @@
     "unidades": 2,
     "por_unidad": 24995,
     "pasa": false,
-    "margen_medio_pct": 4.0,
-    "gana_medio_clp": 2005,
-    "pesimista_clp": -14105
+    "margen_medio_pct": -2.9,
+    "gana_medio_clp": -1445,
+    "pesimista_clp": -18563
    },
    "probados": [
     {
@@ -280,57 +283,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -4.4,
-     "gana_medio_clp": -1997,
-     "pesimista_clp": -18057
+     "margen_medio_pct": -12.1,
+     "gana_medio_clp": -5447,
+     "pesimista_clp": -22514
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": 4.0,
-     "gana_medio_clp": 2005,
-     "pesimista_clp": -14105
+     "margen_medio_pct": -2.9,
+     "gana_medio_clp": -1445,
+     "pesimista_clp": -18563
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -27.2,
-     "gana_medio_clp": -12249,
-     "pesimista_clp": -30257
+     "margen_medio_pct": -34.9,
+     "gana_medio_clp": -15699,
+     "pesimista_clp": -34714
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -16.5,
-     "gana_medio_clp": -8247,
-     "pesimista_clp": -26305
+     "margen_medio_pct": -23.4,
+     "gana_medio_clp": -11697,
+     "pesimista_clp": -30763
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -7.7,
-     "gana_medio_clp": -4246,
-     "pesimista_clp": -22354
+     "margen_medio_pct": -14.0,
+     "gana_medio_clp": -7696,
+     "pesimista_clp": -26811
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -0.4,
-     "gana_medio_clp": -244,
-     "pesimista_clp": -18402
+     "margen_medio_pct": -6.2,
+     "gana_medio_clp": -3694,
+     "pesimista_clp": -22859
     }
    ],
-   "motivo": "el mejor pack deja 4.0% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -2.9% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-18",
@@ -344,13 +348,13 @@
    "costo_es": "real (link)",
    "pasa": false,
    "mejor": {
-    "precio_pack": 49990,
-    "unidades": 2,
-    "por_unidad": 24995,
+    "precio_pack": 59990,
+    "unidades": 3,
+    "por_unidad": 19997,
     "pasa": false,
-    "margen_medio_pct": 20.8,
-    "gana_medio_clp": 10408,
-    "pesimista_clp": -4105
+    "margen_medio_pct": 14.9,
+    "gana_medio_clp": 8911,
+    "pesimista_clp": -7859
    },
    "probados": [
     {
@@ -358,57 +362,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": 14.2,
-     "gana_medio_clp": 6406,
-     "pesimista_clp": -8057
+     "margen_medio_pct": 6.6,
+     "gana_medio_clp": 2956,
+     "pesimista_clp": -12514
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": 20.8,
-     "gana_medio_clp": 10408,
-     "pesimista_clp": -4105
+     "margen_medio_pct": 13.9,
+     "gana_medio_clp": 6958,
+     "pesimista_clp": -8563
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": 0.8,
-     "gana_medio_clp": 356,
-     "pesimista_clp": -15257
+     "margen_medio_pct": -6.9,
+     "gana_medio_clp": -3094,
+     "pesimista_clp": -19714
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 8.7,
-     "gana_medio_clp": 4358,
-     "pesimista_clp": -11305
+     "margen_medio_pct": 1.8,
+     "gana_medio_clp": 908,
+     "pesimista_clp": -15763
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": 15.2,
-     "gana_medio_clp": 8359,
-     "pesimista_clp": -7354
+     "margen_medio_pct": 8.9,
+     "gana_medio_clp": 4909,
+     "pesimista_clp": -11811
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": 20.6,
-     "gana_medio_clp": 12361,
-     "pesimista_clp": -3402
+     "margen_medio_pct": 14.9,
+     "gana_medio_clp": 8911,
+     "pesimista_clp": -7859
     }
    ],
-   "motivo": "el mejor pack deja 20.8% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 14.9% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-18",
@@ -466,9 +471,9 @@
     "unidades": 2,
     "por_unidad": 27495,
     "pasa": false,
-    "margen_medio_pct": -58.7,
-    "gana_medio_clp": -32283,
-    "pesimista_clp": -55718
+    "margen_medio_pct": -65.0,
+    "gana_medio_clp": -35733,
+    "pesimista_clp": -60175
    },
    "probados": [
     {
@@ -476,66 +481,67 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -89.5,
-     "gana_medio_clp": -40286,
-     "pesimista_clp": -63621
+     "margen_medio_pct": -97.2,
+     "gana_medio_clp": -43736,
+     "pesimista_clp": -68078
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -72.6,
-     "gana_medio_clp": -36284,
-     "pesimista_clp": -59669
+     "margen_medio_pct": -79.5,
+     "gana_medio_clp": -39734,
+     "pesimista_clp": -64127
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": -58.7,
-     "gana_medio_clp": -32283,
-     "pesimista_clp": -55718
+     "margen_medio_pct": -65.0,
+     "gana_medio_clp": -35733,
+     "pesimista_clp": -60175
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -154.9,
-     "gana_medio_clp": -69683,
-     "pesimista_clp": -98603
+     "margen_medio_pct": -162.6,
+     "gana_medio_clp": -73133,
+     "pesimista_clp": -103060
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -131.4,
-     "gana_medio_clp": -65681,
-     "pesimista_clp": -94651
+     "margen_medio_pct": -138.3,
+     "gana_medio_clp": -69131,
+     "pesimista_clp": -99109
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -112.2,
-     "gana_medio_clp": -61679,
-     "pesimista_clp": -90700
+     "margen_medio_pct": -118.4,
+     "gana_medio_clp": -65129,
+     "pesimista_clp": -95157
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -96.1,
-     "gana_medio_clp": -57678,
-     "pesimista_clp": -86748
+     "margen_medio_pct": -101.9,
+     "gana_medio_clp": -61128,
+     "pesimista_clp": -91205
     }
    ],
-   "motivo": "el mejor pack deja -58.7% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -65.0% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-19",
@@ -553,9 +559,9 @@
     "unidades": 2,
     "por_unidad": 24995,
     "pasa": false,
-    "margen_medio_pct": -32.2,
-    "gana_medio_clp": -16093,
-    "pesimista_clp": -35641
+    "margen_medio_pct": -39.1,
+    "gana_medio_clp": -19543,
+    "pesimista_clp": -40099
    },
    "probados": [
     {
@@ -563,57 +569,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -44.7,
-     "gana_medio_clp": -20095,
-     "pesimista_clp": -39593
+     "margen_medio_pct": -52.3,
+     "gana_medio_clp": -23545,
+     "pesimista_clp": -44050
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -32.2,
-     "gana_medio_clp": -16093,
-     "pesimista_clp": -35641
+     "margen_medio_pct": -39.1,
+     "gana_medio_clp": -19543,
+     "pesimista_clp": -40099
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -87.6,
-     "gana_medio_clp": -39395,
-     "pesimista_clp": -62561
+     "margen_medio_pct": -95.2,
+     "gana_medio_clp": -42845,
+     "pesimista_clp": -67018
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -70.8,
-     "gana_medio_clp": -35394,
-     "pesimista_clp": -58609
+     "margen_medio_pct": -77.7,
+     "gana_medio_clp": -38844,
+     "pesimista_clp": -63067
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -57.1,
-     "gana_medio_clp": -31392,
-     "pesimista_clp": -54658
+     "margen_medio_pct": -63.4,
+     "gana_medio_clp": -34842,
+     "pesimista_clp": -59115
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -45.7,
-     "gana_medio_clp": -27390,
-     "pesimista_clp": -50706
+     "margen_medio_pct": -51.4,
+     "gana_medio_clp": -30840,
+     "pesimista_clp": -55163
     }
    ],
-   "motivo": "el mejor pack deja -32.2% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -39.1% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-19",
@@ -632,9 +639,9 @@
     "unidades": 3,
     "por_unidad": 16663,
     "pasa": false,
-    "margen_medio_pct": 16.5,
-    "gana_medio_clp": 8259,
-    "pesimista_clp": -6663
+    "margen_medio_pct": 9.6,
+    "gana_medio_clp": 4809,
+    "pesimista_clp": -11120
    },
    "probados": [
     {
@@ -642,21 +649,22 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": 9.5,
-     "gana_medio_clp": 4257,
-     "pesimista_clp": -10615
+     "margen_medio_pct": 1.8,
+     "gana_medio_clp": 807,
+     "pesimista_clp": -15072
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 16.5,
-     "gana_medio_clp": 8259,
-     "pesimista_clp": -6663
+     "margen_medio_pct": 9.6,
+     "gana_medio_clp": 4809,
+     "pesimista_clp": -11120
     }
    ],
-   "motivo": "el mejor pack deja 16.5% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 9.6% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-19",
@@ -695,9 +703,9 @@
     "unidades": 3,
     "por_unidad": 18330,
     "pasa": false,
-    "margen_medio_pct": 9.3,
-    "gana_medio_clp": 5135,
-    "pesimista_clp": -11190
+    "margen_medio_pct": 3.1,
+    "gana_medio_clp": 1685,
+    "pesimista_clp": -15647
    },
    "probados": [
     {
@@ -705,30 +713,31 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -6.4,
-     "gana_medio_clp": -2868,
-     "pesimista_clp": -19093
+     "margen_medio_pct": -14.0,
+     "gana_medio_clp": -6318,
+     "pesimista_clp": -23550
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 2.3,
-     "gana_medio_clp": 1134,
-     "pesimista_clp": -15142
+     "margen_medio_pct": -4.6,
+     "gana_medio_clp": -2316,
+     "pesimista_clp": -19599
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": 9.3,
-     "gana_medio_clp": 5135,
-     "pesimista_clp": -11190
+     "margen_medio_pct": 3.1,
+     "gana_medio_clp": 1685,
+     "pesimista_clp": -15647
     }
    ],
-   "motivo": "el mejor pack deja 9.3% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 3.1% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-19",
@@ -771,15 +780,15 @@
    },
    "costo_url": "https://es.aliexpress.com/item/1005006864838218.html",
    "costo_es": "real (link)",
-   "pasa": true,
+   "pasa": false,
    "mejor": {
     "precio_pack": 54990,
     "unidades": 3,
     "por_unidad": 18330,
-    "pasa": true,
-    "margen_medio_pct": 25.6,
-    "gana_medio_clp": 14084,
-    "pesimista_clp": -541
+    "pasa": false,
+    "margen_medio_pct": 19.3,
+    "gana_medio_clp": 10634,
+    "pesimista_clp": -4998
    },
    "probados": [
     {
@@ -787,29 +796,31 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": 13.5,
-     "gana_medio_clp": 6081,
-     "pesimista_clp": -8444
+     "margen_medio_pct": 5.8,
+     "gana_medio_clp": 2631,
+     "pesimista_clp": -12901
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 20.2,
-     "gana_medio_clp": 10083,
-     "pesimista_clp": -4492
+     "margen_medio_pct": 13.3,
+     "gana_medio_clp": 6633,
+     "pesimista_clp": -8949
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
-     "pasa": true,
-     "margen_medio_pct": 25.6,
-     "gana_medio_clp": 14084,
-     "pesimista_clp": -541
+     "pasa": false,
+     "margen_medio_pct": 19.3,
+     "gana_medio_clp": 10634,
+     "pesimista_clp": -4998
     }
-   ]
+   ],
+   "recalculado": "2026-12-22",
+   "motivo": "el mejor pack deja 19.3% en el escenario medio: no pasa la regla"
   },
   {
    "fecha": "2026-12-19",
@@ -888,9 +899,9 @@
     "unidades": 3,
     "por_unidad": 16663,
     "pasa": false,
-    "margen_medio_pct": 5.1,
-    "gana_medio_clp": 2559,
-    "pesimista_clp": -13446
+    "margen_medio_pct": -1.8,
+    "gana_medio_clp": -891,
+    "pesimista_clp": -17903
    },
    "probados": [
     {
@@ -898,21 +909,22 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -3.2,
-     "gana_medio_clp": -1443,
-     "pesimista_clp": -17398
+     "margen_medio_pct": -10.9,
+     "gana_medio_clp": -4893,
+     "pesimista_clp": -21855
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 5.1,
-     "gana_medio_clp": 2559,
-     "pesimista_clp": -13446
+     "margen_medio_pct": -1.8,
+     "gana_medio_clp": -891,
+     "pesimista_clp": -17903
     }
    ],
-   "motivo": "el mejor pack deja 5.1% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -1.8% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-20",
@@ -940,9 +952,9 @@
     "unidades": 3,
     "por_unidad": 19997,
     "pasa": true,
-    "margen_medio_pct": 42.5,
-    "gana_medio_clp": 25470,
-    "pesimista_clp": 12198
+    "margen_medio_pct": 36.7,
+    "gana_medio_clp": 22020,
+    "pesimista_clp": 7741
    },
    "probados": [
     {
@@ -950,38 +962,39 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": 29.9,
-     "gana_medio_clp": 13465,
-     "pesimista_clp": 343
+     "margen_medio_pct": 22.3,
+     "gana_medio_clp": 10015,
+     "pesimista_clp": -4114
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": true,
-     "margen_medio_pct": 34.9,
-     "gana_medio_clp": 17467,
-     "pesimista_clp": 4295
+     "margen_medio_pct": 28.0,
+     "gana_medio_clp": 14017,
+     "pesimista_clp": -163
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": true,
-     "margen_medio_pct": 39.0,
-     "gana_medio_clp": 21468,
-     "pesimista_clp": 8246
+     "margen_medio_pct": 32.8,
+     "gana_medio_clp": 18018,
+     "pesimista_clp": 3789
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": true,
-     "margen_medio_pct": 42.5,
-     "gana_medio_clp": 25470,
-     "pesimista_clp": 12198
+     "margen_medio_pct": 36.7,
+     "gana_medio_clp": 22020,
+     "pesimista_clp": 7741
     }
-   ]
+   ],
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-20",
@@ -1079,9 +1092,9 @@
     "unidades": 2,
     "por_unidad": 27495,
     "pasa": false,
-    "margen_medio_pct": 3.9,
-    "gana_medio_clp": 2141,
-    "pesimista_clp": -14754
+    "margen_medio_pct": -2.4,
+    "gana_medio_clp": -1309,
+    "pesimista_clp": -19211
    },
    "probados": [
     {
@@ -1089,66 +1102,67 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -13.0,
-     "gana_medio_clp": -5863,
-     "pesimista_clp": -22657
+     "margen_medio_pct": -20.7,
+     "gana_medio_clp": -9313,
+     "pesimista_clp": -27114
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -3.7,
-     "gana_medio_clp": -1861,
-     "pesimista_clp": -18705
+     "margen_medio_pct": -10.6,
+     "gana_medio_clp": -5311,
+     "pesimista_clp": -23163
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": 3.9,
-     "gana_medio_clp": 2141,
-     "pesimista_clp": -14754
+     "margen_medio_pct": -2.4,
+     "gana_medio_clp": -1309,
+     "pesimista_clp": -19211
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -40.1,
-     "gana_medio_clp": -18047,
-     "pesimista_clp": -37157
+     "margen_medio_pct": -47.8,
+     "gana_medio_clp": -21497,
+     "pesimista_clp": -41614
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -28.1,
-     "gana_medio_clp": -14046,
-     "pesimista_clp": -33205
+     "margen_medio_pct": -35.0,
+     "gana_medio_clp": -17496,
+     "pesimista_clp": -37663
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -18.3,
-     "gana_medio_clp": -10044,
-     "pesimista_clp": -29254
+     "margen_medio_pct": -24.5,
+     "gana_medio_clp": -13494,
+     "pesimista_clp": -33711
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -10.1,
-     "gana_medio_clp": -6042,
-     "pesimista_clp": -25302
+     "margen_medio_pct": -15.8,
+     "gana_medio_clp": -9492,
+     "pesimista_clp": -29759
     }
    ],
-   "motivo": "el mejor pack deja 3.9% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -2.4% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-20",
@@ -1256,9 +1270,9 @@
     "unidades": 2,
     "por_unidad": 27495,
     "pasa": false,
-    "margen_medio_pct": -18.8,
-    "gana_medio_clp": -10311,
-    "pesimista_clp": -29572
+    "margen_medio_pct": -25.0,
+    "gana_medio_clp": -13761,
+    "pesimista_clp": -34029
    },
    "probados": [
     {
@@ -1266,66 +1280,67 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -40.7,
-     "gana_medio_clp": -18315,
-     "pesimista_clp": -37475
+     "margen_medio_pct": -48.4,
+     "gana_medio_clp": -21765,
+     "pesimista_clp": -41932
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -28.6,
-     "gana_medio_clp": -14313,
-     "pesimista_clp": -33523
+     "margen_medio_pct": -35.5,
+     "gana_medio_clp": -17763,
+     "pesimista_clp": -37981
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": -18.8,
-     "gana_medio_clp": -10311,
-     "pesimista_clp": -29572
+     "margen_medio_pct": -25.0,
+     "gana_medio_clp": -13761,
+     "pesimista_clp": -34029
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -81.6,
-     "gana_medio_clp": -36726,
-     "pesimista_clp": -59384
+     "margen_medio_pct": -89.3,
+     "gana_medio_clp": -40176,
+     "pesimista_clp": -63841
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -65.5,
-     "gana_medio_clp": -32724,
-     "pesimista_clp": -55432
+     "margen_medio_pct": -72.4,
+     "gana_medio_clp": -36174,
+     "pesimista_clp": -59890
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -52.2,
-     "gana_medio_clp": -28722,
-     "pesimista_clp": -51481
+     "margen_medio_pct": -58.5,
+     "gana_medio_clp": -32172,
+     "pesimista_clp": -55938
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -41.2,
-     "gana_medio_clp": -24721,
-     "pesimista_clp": -47529
+     "margen_medio_pct": -47.0,
+     "gana_medio_clp": -28171,
+     "pesimista_clp": -51986
     }
    ],
-   "motivo": "el mejor pack deja -18.8% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -25.0% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-21",
@@ -1363,9 +1378,9 @@
     "unidades": 3,
     "por_unidad": 19997,
     "pasa": false,
-    "margen_medio_pct": 7.1,
-    "gana_medio_clp": 4281,
-    "pesimista_clp": -13017
+    "margen_medio_pct": 1.4,
+    "gana_medio_clp": 831,
+    "pesimista_clp": -17474
    },
    "probados": [
     {
@@ -1373,39 +1388,40 @@
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -17.2,
-     "gana_medio_clp": -7724,
-     "pesimista_clp": -24872
+     "margen_medio_pct": -24.8,
+     "gana_medio_clp": -11174,
+     "pesimista_clp": -29329
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -7.4,
-     "gana_medio_clp": -3722,
-     "pesimista_clp": -20920
+     "margen_medio_pct": -14.3,
+     "gana_medio_clp": -7172,
+     "pesimista_clp": -25378
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": 0.5,
-     "gana_medio_clp": 279,
-     "pesimista_clp": -16969
+     "margen_medio_pct": -5.8,
+     "gana_medio_clp": -3171,
+     "pesimista_clp": -21426
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": 7.1,
-     "gana_medio_clp": 4281,
-     "pesimista_clp": -13017
+     "margen_medio_pct": 1.4,
+     "gana_medio_clp": 831,
+     "pesimista_clp": -17474
     }
    ],
-   "motivo": "el mejor pack deja 7.1% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 1.4% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-21",
@@ -1474,9 +1490,9 @@
     "unidades": 2,
     "por_unidad": 27495,
     "pasa": false,
-    "margen_medio_pct": -41.1,
-    "gana_medio_clp": -22575,
-    "pesimista_clp": -42646
+    "margen_medio_pct": -47.3,
+    "gana_medio_clp": -26025,
+    "pesimista_clp": -47103
    },
    "probados": [
     {
@@ -1484,66 +1500,67 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -68.0,
-     "gana_medio_clp": -30578,
-     "pesimista_clp": -50549
+     "margen_medio_pct": -75.6,
+     "gana_medio_clp": -34028,
+     "pesimista_clp": -55006
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -53.2,
-     "gana_medio_clp": -26577,
-     "pesimista_clp": -46597
+     "margen_medio_pct": -60.1,
+     "gana_medio_clp": -30027,
+     "pesimista_clp": -51054
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": -41.1,
-     "gana_medio_clp": -22575,
-     "pesimista_clp": -42646
+     "margen_medio_pct": -47.3,
+     "gana_medio_clp": -26025,
+     "pesimista_clp": -47103
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -113.6,
-     "gana_medio_clp": -51121,
-     "pesimista_clp": -74995
+     "margen_medio_pct": -121.3,
+     "gana_medio_clp": -54571,
+     "pesimista_clp": -79452
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -94.3,
-     "gana_medio_clp": -47120,
-     "pesimista_clp": -71043
+     "margen_medio_pct": -101.2,
+     "gana_medio_clp": -50570,
+     "pesimista_clp": -75500
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -78.4,
-     "gana_medio_clp": -43118,
-     "pesimista_clp": -67091
+     "margen_medio_pct": -84.7,
+     "gana_medio_clp": -46568,
+     "pesimista_clp": -71549
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -65.2,
-     "gana_medio_clp": -39116,
-     "pesimista_clp": -63140
+     "margen_medio_pct": -71.0,
+     "gana_medio_clp": -42566,
+     "pesimista_clp": -67597
     }
    ],
-   "motivo": "el mejor pack deja -41.1% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -47.3% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-21",
@@ -1661,9 +1678,9 @@
     "unidades": 2,
     "por_unidad": 24995,
     "pasa": false,
-    "margen_medio_pct": 1.4,
-    "gana_medio_clp": 709,
-    "pesimista_clp": -15647
+    "margen_medio_pct": -5.5,
+    "gana_medio_clp": -2741,
+    "pesimista_clp": -20105
    },
    "probados": [
     {
@@ -1671,57 +1688,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -7.3,
-     "gana_medio_clp": -3293,
-     "pesimista_clp": -19599
+     "margen_medio_pct": -15.0,
+     "gana_medio_clp": -6743,
+     "pesimista_clp": -24056
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": 1.4,
-     "gana_medio_clp": 709,
-     "pesimista_clp": -15647
+     "margen_medio_pct": -5.5,
+     "gana_medio_clp": -2741,
+     "pesimista_clp": -20105
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -31.5,
-     "gana_medio_clp": -14193,
-     "pesimista_clp": -32570
+     "margen_medio_pct": -39.2,
+     "gana_medio_clp": -17643,
+     "pesimista_clp": -37027
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -20.4,
-     "gana_medio_clp": -10191,
-     "pesimista_clp": -28618
+     "margen_medio_pct": -27.3,
+     "gana_medio_clp": -13641,
+     "pesimista_clp": -33076
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -11.3,
-     "gana_medio_clp": -6190,
-     "pesimista_clp": -24667
+     "margen_medio_pct": -17.5,
+     "gana_medio_clp": -9640,
+     "pesimista_clp": -29124
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -3.6,
-     "gana_medio_clp": -2188,
-     "pesimista_clp": -20715
+     "margen_medio_pct": -9.4,
+     "gana_medio_clp": -5638,
+     "pesimista_clp": -25172
     }
    ],
-   "motivo": "el mejor pack deja 1.4% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja -5.5% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-22",
@@ -1735,13 +1753,13 @@
    "costo_es": "real (link)",
    "pasa": false,
    "mejor": {
-    "precio_pack": 49990,
-    "unidades": 2,
-    "por_unidad": 24995,
+    "precio_pack": 59990,
+    "unidades": 3,
+    "por_unidad": 19997,
     "pasa": false,
-    "margen_medio_pct": 17.8,
-    "gana_medio_clp": 8909,
-    "pesimista_clp": -5889
+    "margen_medio_pct": 11.1,
+    "gana_medio_clp": 6662,
+    "pesimista_clp": -10535
    },
    "probados": [
     {
@@ -1749,57 +1767,58 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": 10.9,
-     "gana_medio_clp": 4907,
-     "pesimista_clp": -9841
+     "margen_medio_pct": 3.2,
+     "gana_medio_clp": 1457,
+     "pesimista_clp": -14298
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": 17.8,
-     "gana_medio_clp": 8909,
-     "pesimista_clp": -5889
+     "margen_medio_pct": 10.9,
+     "gana_medio_clp": 5459,
+     "pesimista_clp": -10347
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -4.2,
-     "gana_medio_clp": -1893,
-     "pesimista_clp": -17933
+     "margen_medio_pct": -11.9,
+     "gana_medio_clp": -5343,
+     "pesimista_clp": -22390
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": 4.2,
-     "gana_medio_clp": 2109,
-     "pesimista_clp": -13981
+     "margen_medio_pct": -2.7,
+     "gana_medio_clp": -1341,
+     "pesimista_clp": -18439
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": 11.1,
-     "gana_medio_clp": 6110,
-     "pesimista_clp": -10030
+     "margen_medio_pct": 4.8,
+     "gana_medio_clp": 2660,
+     "pesimista_clp": -14487
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": 16.9,
-     "gana_medio_clp": 10112,
-     "pesimista_clp": -6078
+     "margen_medio_pct": 11.1,
+     "gana_medio_clp": 6662,
+     "pesimista_clp": -10535
     }
    ],
-   "motivo": "el mejor pack deja 17.8% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 11.1% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-22",
@@ -1817,9 +1836,9 @@
     "unidades": 2,
     "por_unidad": 29995,
     "pasa": false,
-    "margen_medio_pct": 8.9,
-    "gana_medio_clp": 5319,
-    "pesimista_clp": -11782
+    "margen_medio_pct": 3.1,
+    "gana_medio_clp": 1869,
+    "pesimista_clp": -16239
    },
    "probados": [
     {
@@ -1827,75 +1846,76 @@
      "unidades": 2,
      "por_unidad": 22495,
      "pasa": false,
-     "margen_medio_pct": -14.9,
-     "gana_medio_clp": -6686,
-     "pesimista_clp": -23637
+     "margen_medio_pct": -22.5,
+     "gana_medio_clp": -10136,
+     "pesimista_clp": -28094
     },
     {
      "precio_pack": 49990,
      "unidades": 2,
      "por_unidad": 24995,
      "pasa": false,
-     "margen_medio_pct": -5.4,
-     "gana_medio_clp": -2684,
-     "pesimista_clp": -19685
+     "margen_medio_pct": -12.3,
+     "gana_medio_clp": -6134,
+     "pesimista_clp": -24143
     },
     {
      "precio_pack": 54990,
      "unidades": 2,
      "por_unidad": 27495,
      "pasa": false,
-     "margen_medio_pct": 2.4,
-     "gana_medio_clp": 1317,
-     "pesimista_clp": -15734
+     "margen_medio_pct": -3.9,
+     "gana_medio_clp": -2133,
+     "pesimista_clp": -20191
     },
     {
      "precio_pack": 59990,
      "unidades": 2,
      "por_unidad": 29995,
      "pasa": false,
-     "margen_medio_pct": 8.9,
-     "gana_medio_clp": 5319,
-     "pesimista_clp": -11782
+     "margen_medio_pct": 3.1,
+     "gana_medio_clp": 1869,
+     "pesimista_clp": -16239
     },
     {
      "precio_pack": 44990,
      "unidades": 3,
      "por_unidad": 14997,
      "pasa": false,
-     "margen_medio_pct": -42.9,
-     "gana_medio_clp": -19283,
-     "pesimista_clp": -38627
+     "margen_medio_pct": -50.5,
+     "gana_medio_clp": -22733,
+     "pesimista_clp": -43084
     },
     {
      "precio_pack": 49990,
      "unidades": 3,
      "por_unidad": 16663,
      "pasa": false,
-     "margen_medio_pct": -30.6,
-     "gana_medio_clp": -15281,
-     "pesimista_clp": -34675
+     "margen_medio_pct": -37.5,
+     "gana_medio_clp": -18731,
+     "pesimista_clp": -39133
     },
     {
      "precio_pack": 54990,
      "unidades": 3,
      "por_unidad": 18330,
      "pasa": false,
-     "margen_medio_pct": -20.5,
-     "gana_medio_clp": -11279,
-     "pesimista_clp": -30724
+     "margen_medio_pct": -26.8,
+     "gana_medio_clp": -14729,
+     "pesimista_clp": -35181
     },
     {
      "precio_pack": 59990,
      "unidades": 3,
      "por_unidad": 19997,
      "pasa": false,
-     "margen_medio_pct": -12.1,
-     "gana_medio_clp": -7278,
-     "pesimista_clp": -26772
+     "margen_medio_pct": -17.9,
+     "gana_medio_clp": -10728,
+     "pesimista_clp": -31229
     }
    ],
-   "motivo": "el mejor pack deja 8.9% en el escenario medio: no pasa la regla"
+   "motivo": "el mejor pack deja 3.1% en el escenario medio: no pasa la regla",
+   "recalculado": "2026-12-22"
   },
   {
    "fecha": "2026-12-22",

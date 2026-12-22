@@ -38,21 +38,23 @@ Se elige el de **más puntaje**, no el más barato. Siempre se deja **uno de res
 Desde el 14-dic la calculadora muestra tres escenarios (los rangos salen de la guía 4):
 | Escenario | Anuncio por pedido | Rechazos | Envío | Comisión | Factura |
 |---|---|---|---|---|---|
-| Optimista | $5.000 | 15% | $4.000 | 3% | sí |
-| **Medio** | **$8.000** | **20%** | **$5.000** | **4%** | sí |
-| Pesimista | $12.000 | 30% | $6.500 | 5% | no |
+| Optimista | $5.000 | 15% | $5.700 | 3% | sí |
+| **Medio** | **$8.000** | **20%** | **$7.300** | **4%** | sí |
+| Pesimista | $12.000 | 30% | $8.900 | 5% | no |
 
 **Lo que muestran (Dropi, costo ≈ 15–20% del precio, 1 unidad por pedido):**
 | Precio de venta | Optimista | Medio | Pesimista |
 |---|---|---|---|
-| $29.990 (costo $3.950) | +$9.689 | +$3.183 (10,6%) | **−$9.462** |
-| $39.990 (costo $7.000) | +$15.229 | +$8.623 (21,6%) | **−$4.609** |
-| $49.990 (costo $9.000) | +$21.652 | +$14.946 (29,9%) | +$1.295 |
-| $59.990 (costo $12.000) | +$27.234 | +$20.428 (34,1%) | +$6.198 |
+| $29.990 (costo $3.950) | +$7.389 | **−$267** | **−$13.919** |
+| $39.990 (costo $7.000) | +$12.929 | +$5.173 (12,9%) | **−$9.066** |
+| $49.990 (costo $9.000) | +$19.352 | +$11.496 (23,0%) | **−$3.163** |
+| $59.990 (costo $12.000) | +$24.934 | +$16.978 (28,3%) | +$1.741 |
 
 **Ojo con el pesimista:** usa 30% de rechazo, pero operadores reales reportan hasta 36–50% de pedidos no entregados cuando no revisan bien cada pedido (guía 7). La lista de chequeo de la guía 6 es lo que nos mantiene en el escenario medio.
 
-**Conclusión:** los productos de **$45.000 a $60.000** son los únicos que aguantan aunque todo salga mal (desde 2026-12-17 se acepta perder hasta $3.000 por venta en el pesimista: la regla de corte y el tope de $130.000 protegen el resto). Uno de $29.990 solo sirve si todo sale bien.
+*Recalculado el 2026-12-22 con el envío cotizado en Dropi.* **Costo máximo del producto para aprobar:** $45.990 → $5.600; $49.990 → $8.800; $54.990 → $12.700; $59.990 → $16.700.
+
+**Conclusión:** los productos de **$45.000 a $60.000** son los que mejor aguantan cuando todo sale mal, sobre todo cerca de $60.000 (desde 2026-12-17 se acepta perder hasta $3.000 por venta en el pesimista: la regla de corte y el tope de $130.000 protegen el resto). Uno de $29.990 ya pierde un poco en el caso medio.
 
 ## 5. El mensaje (plantilla)
 **A un proveedor de Dropi o de Chile (español):**

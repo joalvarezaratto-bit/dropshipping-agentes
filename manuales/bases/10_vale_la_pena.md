@@ -35,7 +35,7 @@ La regla de corte funciona: en la simulación, un ganador se detecta 85% de las 
 | Pago a la billetera | El día de la entrega (en otras páginas, 24 h). Retiro al banco: sin dato. | [dato] |
 | % de entrega en contra entrega en Chile | **Sin dato confiable.** Blogs dicen 70–85% con confirmación. | [opinión] |
 La empresa en Chile es DROPISHOP SpA (Providencia). Hay un reclamo público (sep-2026) por "producto distinto al ofrecido": uno solo.
-**Nuestros escenarios** (medio: flete $5.000, rechazo 20%, cobro 4%; pesimista: flete $6.500, rechazo 30%, cobro 5%) quedan dentro de lo que se sabe. El investigador sugiere un pesimista más duro (**40% de rechazo**). Lo dejamos anotado y lo decidimos con los datos reales del panel.
+**Nuestros escenarios** (medio: flete $7.300, rechazo 20%, cobro 4%; pesimista: flete $8.900, rechazo 30%, cobro 5%) quedan dentro de lo que se sabe. El investigador sugiere un pesimista más duro (**40% de rechazo**). Lo dejamos anotado y lo decidimos con los datos reales del panel.
 
 ## 3. Otras formas de vender con la misma plata y tiempo
 | | Contra entrega con Dropi (plan actual) | Pago anticipado (tienda + Flow o Mercado Pago) | MercadoLibre con stock propio chico |

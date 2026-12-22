@@ -28,7 +28,7 @@ Ejemplo: un producto que vendes a **$39.990** y que en Dropi cuesta **$7.000** (
 |---|---|---|
 | Lo que paga el cliente | $39.990 | |
 | Producto (proveedor) | −$7.000 | el costo en Dropi |
-| Envío | −$5.000 | (estimado) |
+| Envío | −$5.000 | (ejemplo antiguo: el 2026-12-22 Dropi cotizó ~$7.300 promedio, así que quedaría menos) |
 | Comisión por cobrar | −$1.200 | ~3% (estimado) |
 | Rechazos | −$2.500 | los envíos de ida y vuelta de los pedidos que no se pagan, repartidos entre los que sí (estimado, 20% de rechazo) |
 | Anuncio | −$7.500 | $6.000 por pedido, repartido entre los que sí se entregan (estimado) |
