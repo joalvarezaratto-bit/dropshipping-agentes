@@ -1,0 +1,308 @@
+{
+ "tienda": "1clickstore.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-22",
+   "productos": 93,
+   "mas_vendidos": [
+    "plantilla-ortopedica",
+    "sellador-adhesivo-transparente-everqueen",
+    "shampoo-cubre-canas",
+    "led-solar-camara",
+    "antena-amplificadora-de-senal",
+    "picadora-de-alimentos",
+    "vinil-espejado-uv",
+    "destapador-de-drenage",
+    "molinillo-de-especias-y-cafe",
+    "petstyle-maquina-corta-pelo",
+    "sixpackpro-super-rueda-abdominal",
+    "mini-sierra-electrica",
+    "tensiometro-oximetro",
+    "organizador-de-10-niveles",
+    "papel-marmol-de-alta-calidad",
+    "silicona-air-fryer"
+   ],
+   "senales": 6,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "destapador-de-drenage": {
+   "t": "Pack 3 Destapador De Drenage",
+   "creado": "2026-05-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 19990.0
+   },
+   "puestos": {
+    "2026-12-22": 8
+   },
+   "estado": "activo",
+   "tachado": 42990.0
+  },
+  "antena-amplificadora-de-senal": {
+   "t": "Antena Amplificadora De Señal 2x1",
+   "creado": "2026-01-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 22990.0
+   },
+   "puestos": {
+    "2026-12-22": 5
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "mini-sierra-electrica": {
+   "t": "Mini Sierra Electrica",
+   "creado": "2025-11-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 12
+   },
+   "estado": "activo",
+   "tachado": 64990.0
+  },
+  "vinil-espejado-uv": {
+   "t": "Vinil Espejado UV Premium",
+   "creado": "2025-11-15",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 7
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "silicona-air-fryer": {
+   "t": "Silicona Air Fryer 6 Tamaños",
+   "creado": "2025-11-10",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 19990.0
+   },
+   "puestos": {
+    "2026-12-22": 16
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  },
+  "shampoo-cubre-canas": {
+   "t": "Shampoo cubre canas",
+   "creado": "2025-08-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 3
+   },
+   "estado": "activo",
+   "tachado": 52990.0
+  },
+  "tensiometro-oximetro": {
+   "t": "Tensiometro+Oximetro",
+   "creado": "2025-10-12",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 13
+   },
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "led-solar-camara": {
+   "t": "Pack Led Solar Camara 3X1",
+   "creado": "2025-10-11",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 4
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "picadora-de-alimentos": {
+   "t": "Picadora De Alimentos",
+   "creado": "2025-07-13",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 6
+   },
+   "estado": "activo",
+   "tachado": 46990.0
+  },
+  "plantilla-ortopedica": {
+   "t": "Plantilla Ortopédica 2X1",
+   "creado": "2025-06-22",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 1
+   },
+   "estado": "activo",
+   "tachado": 39990.0
+  },
+  "sellador-adhesivo-transparente-everqueen": {
+   "t": "Sellador Adhesivo Transparente Everqueen",
+   "creado": "2025-06-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 19990.0
+   },
+   "puestos": {
+    "2026-12-22": 2
+   },
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "organizador-de-10-niveles": {
+   "t": "Organizador de 10 Niveles",
+   "creado": "2025-05-17",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 28990.0
+   },
+   "puestos": {
+    "2026-12-22": 14
+   },
+   "estado": "activo",
+   "tachado": 44990.0
+  },
+  "sixpackpro-super-rueda-abdominal": {
+   "t": "SixPackPro \"Súper Rueda Abdominal\"",
+   "creado": "2024-11-03",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 29990.0
+   },
+   "puestos": {
+    "2026-12-22": 11
+   },
+   "estado": "activo",
+   "tachado": 54990.0
+  },
+  "molinillo-de-especias-y-cafe": {
+   "t": "Molinillo De Granos",
+   "creado": "2025-03-01",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 9
+   },
+   "estado": "activo",
+   "tachado": 48990.0
+  },
+  "petstyle-maquina-corta-pelo": {
+   "t": "PetStyle Maquina corta pelo para mascota + kit",
+   "creado": "2024-09-09",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 26990.0
+   },
+   "puestos": {
+    "2026-12-22": 10
+   },
+   "estado": "activo",
+   "tachado": 49990.0
+  },
+  "papel-marmol-de-alta-calidad": {
+   "t": "Papel Mármol De Alta Calidad 10mts",
+   "creado": "2024-11-16",
+   "visto_desde": "2026-12-22",
+   "precios": {
+    "2026-12-22": 24990.0
+   },
+   "puestos": {
+    "2026-12-22": 15
+   },
+   "estado": "activo",
+   "tachado": 34990.0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "Pack 3 Destapador De Drenage",
+   "url": "https://1clickstore.cl/products/destapador-de-drenage",
+   "precio": 19990.0,
+   "creado": "2026-05-15",
+   "dias": 221,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "Antena Amplificadora De Señal 2x1",
+   "url": "https://1clickstore.cl/products/antena-amplificadora-de-senal",
+   "precio": 22990.0,
+   "creado": "2026-01-12",
+   "dias": 344,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "Pack Led Solar Camara 3X1",
+   "url": "https://1clickstore.cl/products/led-solar-camara",
+   "precio": 29990.0,
+   "creado": "2025-10-11",
+   "dias": 437,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "Picadora De Alimentos",
+   "url": "https://1clickstore.cl/products/picadora-de-alimentos",
+   "precio": 26990.0,
+   "creado": "2025-07-13",
+   "dias": 527,
+   "puesto": 6,
+   "prohibido": "Alimento",
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "Sellador Adhesivo Transparente Everqueen",
+   "url": "https://1clickstore.cl/products/sellador-adhesivo-transparente-everqueen",
+   "precio": 19990.0,
+   "creado": "2025-06-03",
+   "dias": 567,
+   "puesto": 2,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  },
+  {
+   "tienda": "1clickstore.cl",
+   "producto": "PetStyle Maquina corta pelo para mascota + kit",
+   "url": "https://1clickstore.cl/products/petstyle-maquina-corta-pelo",
+   "precio": 26990.0,
+   "creado": "2024-09-09",
+   "dias": 834,
+   "puesto": 10,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  }
+ ]
+}

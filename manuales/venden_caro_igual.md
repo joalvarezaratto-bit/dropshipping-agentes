@@ -24,6 +24,7 @@ Con esos precios ninguno pasa la cuenta.
 | Bidé sin electricidad (C-042) | Bizoni $69.990 | $14.790 parecido | 26 anuncios, desde 2026-08-17; n.º 1 de su tienda |
 | CarPlay 4 en 1 (C-036) | AutoPanel $59.990 | $13.876 parecido | anuncios desde 2026-03-10; n.º 7 de su tienda |
 | Inflador portátil (C-037) | AutoPanel $49.990 | $14.990 mismo modelo | en la tienda desde 2026-02-12; n.º 4 |
+| 2 taladros inalámbricos | Shop On Line Express $49.990 ([tienda](https://shoponlinexpress.com/products/taladro-inalambrico-2-bat-con-accs)) | $16.370 cada uno, mismo tipo, marca no comparada ([ML](https://listado.mercadolibre.cl/taladro-inalambrico-2-baterias)) | anuncios desde 2026-10-15 ([Meta](https://www.facebook.com/ads/library/?id=1885265582637588)); n.º 5 de su tienda |
 
 ## Qué puede significar
 - **Hipótesis:** quien compra desde un anuncio no siempre compara, y estas tiendas venden una marca, un tema y una solución, no un aparato suelto.
@@ -40,6 +41,8 @@ Con esos precios ninguno pasa la cuenta.
 |---|---|---|---|
 | Limador eléctrico de uñas para perro, doble luz y pantalla | $39.593 (nota 4,6 con 220 opiniones); en su web $47.990 con 3 repuestos y $59.990 | $6.450–15.714, varios con +500 y +1.000 vendidos | **a investigar** |
 | Rampa para perro | $44.794 y $62.990 (4 escalones) | $17.200, +1.000 vendidos | falta proveedor y costo de envío (es grande) |
+| Rasuradora corporal My Cocos 4.0 (visto 22-dic, [ML](https://listado.mercadolibre.cl/rasuradora-corporal-masculina)) | $53.990 (+10.000 vendidos, nota 4,7) | genéricas $13.255–17.142 | la distingue la marca con tienda oficial; sin estudiar |
+| Afeitadora de bolsillo My Cocos Daily Shaver (visto 22-dic, mismo listado) | $49.990 (+5.000 vendidos, nota 4,7); $59.990 en sus [anuncios](https://www.facebook.com/ads/library/?id=1607176200546910) desde 2026-11-10 | mini afeitadoras desde $5.357 | marca; sin estudiar |
 
 ### Limador de uñas: la cuenta
 - **Dropi 36054** (blanco, chico, 12,7 cm): $8.000, stock 90. A $49.990 pasa: medio +$14.336, pesimista −$2.163. A $47.990 no pasa. **Pero no es el mismo:** se ve igual a los genéricos baratos.

@@ -3770,6 +3770,101 @@
     "Bancos de pesas: MercadoLibre no baja de $59.990, pero +500 vendidos, sin anuncios de tiendas y pesados"
    ],
    "resumen": "Ronda sin candidatos: lo que tiene venta probada (desbrozadora, llave de impacto, focos solares) está más barato en MercadoLibre o bajo el rango. Lo que más se mueve es el partidor de batería con inflador a $49.990, que sigue en espera hasta el 15 de enero."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "15:53",
+   "fuentes": [
+    "meta CL precio ('$49.990 envío gratis', 'pagas al recibir 49.990', 'paga al recibir 54.990', '2 x $49.990', 'a solo $49.990/$54.990/$59.990', '48.990', '46.990', '59.990 garantía', '2 unidades $49.990', 'llevas 2 por 49.990', 'pack 59.990')",
+    "meta CL frases (pagas en casa recargable, paga al recibir herramienta, cocina, auto, perro)",
+    "meta ES (contra reembolso 49,99 / 59,99 / hogar / coche + banco)",
+    "meta CO (pago contra entrega 179.900 y 199.900 + banco) y EC (49.99 + banco)",
+    "meta producto (pedalera CL/ES/MX, luces solares StellarDrive CL/CO/MX/PE, masajeador de cuello CL, zapatero giratorio CL/CO, escalera para perro CL)",
+    "mercadolibre al revés (freidora de aire, proyector portátil, afeitadora eléctrica)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 6 tiendas nuevas guardadas y 8 más miradas",
+    "aliexpress más vendidos (organizador cocina): sin nada en rango",
+    "dropi (foto del 22-dic)"
+   ],
+   "paises": [
+    "CL",
+    "ES",
+    "CO",
+    "EC",
+    "MX",
+    "PE"
+   ],
+   "leidos": 900,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 1,
+   "fuera_por_precio_nota": "luces solares de techo StellarDrive, pack x2 a $34.988",
+   "tiendas_espiadas": [
+    "vitalo.cl",
+    "andeshopping.com",
+    "auroclara.cl",
+    "1clickstore.cl",
+    "shoponlinexpress.com",
+    "comprayatienda.com"
+   ],
+   "tiendas_nota": "las tiendas seguidas con url ya se habían espiado hoy; por eso se buscaron nuevas",
+   "senales": {
+    "ESTABLE": 41,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "cámara de seguridad wifi CL",
+    "estabilizador para celular CL",
+    "aspiradora para auto CL",
+    "taladro inalámbrico CL",
+    "compresor de aire portátil ES",
+    "molinillo eléctrico ES",
+    "combo tabla push up + rueda abdominal ES/EC",
+    "soldadora inverter ES",
+    "chupón sacar abolladuras EC",
+    "organizador de especias EC",
+    "nivel láser EC",
+    "plancha coreana CO",
+    "motosierra inalámbrica CO",
+    "organizador de zapatos CO",
+    "cama para perro CO"
+   ],
+   "banco_nota": "tiendas contadas solo entre los anuncios leídos; donde la búsqueda trajo cosas ajenas (estabilizador, nivel láser, cama para perro, ES) se contaron a ojo las que sí correspondían",
+   "packs": [
+    "6 Fundas para Sillas de Comedor",
+    "SofaShield funda sofá",
+    "NailPro torno de uñas"
+   ],
+   "espera": [],
+   "pistas": [
+    "G-042",
+    "G-043"
+   ],
+   "filtro_ml": {
+    "revisados": 12,
+    "NO": 5
+   },
+   "ml_piso": [
+    "freidora de aire",
+    "proyector portátil",
+    "afeitadora eléctrica"
+   ],
+   "dropi": [
+    "205507",
+    "99434"
+   ],
+   "dropdata": "ya leída hoy a las 9:32",
+   "candidatos": [],
+   "debiles": [
+    "Luces solares de techo para auto StellarDrive (Shopytic/Chiletrend): 5 páginas de Meta, probablemente de la misma red, con anuncios desde 2026-06-25; $34.988 el pack x2. MercadoLibre tiene 4 por $17.663 y 2 por $6.867. Falta revisar si las luces de colores en el techo son legales para circular",
+    "2 taladros inalámbricos por $49.990 (Shop On Line Express, anuncios desde 2026-10-15): en MercadoLibre un taladro con 2 baterías cuesta desde $16.370 (+1.000 vendidos); marca Luckyhouse no comparada",
+    "Pedaleadora de escritorio (ya vista): Jupplies en España a 49,99 €, anuncios desde 2026-08-25; MercadoLibre parecidas desde $16.193 (+10.000 vendidos)",
+    "Organizador de zapatos: 28 páginas con 30+ días en Colombia, varios modelos distintos; en Chile $17.990 y MercadoLibre desde $7.990",
+    "Zapatero giratorio 360°: Xoxo Store en Colombia (uno de 7 niveles desde 2026-04-13); en MercadoLibre $71.379 pero es un mueble, muy probable sobre 3 kg (peso no leído)",
+    "Escalera para perro: The Dogs anuncia desde 2026-10-27; MercadoLibre parecidas desde $24.742; voluminosa",
+    "Rasuradoras My Cocos: +10.000 vendidos a $53.990, pero es la marca; genéricas desde $13.255"
+   ],
+   "resumen": "Sin candidatos: lo que tenía anuncios de 30+ días estaba mucho más barato en MercadoLibre o bajo $45.000. Se agregaron 6 tiendas chilenas nuevas para seguir y se cerraron las 2 pistas pendientes."
   }
  ],
  "candidatos": [
@@ -7123,6 +7218,48 @@
    "desde": "2026-09-09",
    "revisada": "2026-12-22",
    "nota": "agregada 2026-12-22 desde Meta CL: ~100 anuncios leídos de luces RGB para auto (Auralux y LumiLed, $29.990) con muchas páginas de recomendadoras; chiletrend.org, shopytica.com y comprahoychile.net son la misma tienda. products.json del catálogo no respondió como JSON: leer producto por producto · 2026-12-22 12:32: primera lectura guardada; la tienda no muestra orden de más vendidos"
+  },
+  {
+   "nombre": "Vitalo Chile",
+   "url": "https://vitalo.cl",
+   "desde": "2026-09-13",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: masajeadores y calor; masajeador de cuello $34.990-36.990 (anuncio id 1394096789359126)"
+  },
+  {
+   "nombre": "Andeshop",
+   "url": "https://andeshopping.com",
+   "desde": "2026-11-06",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: vapor semi profesional $39.990; resto bajo $30.000 (anuncio id 1580317497183975)"
+  },
+  {
+   "nombre": "AuroClara",
+   "url": "https://auroclara.cl",
+   "desde": "2026-10-10",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: casa y mascotas $21-41 mil (anuncio id 1116788350931687)"
+  },
+  {
+   "nombre": "1Click Store",
+   "url": "https://1clickstore.cl",
+   "desde": "2026-09-03",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: casa y jardín $20-30 mil (anuncio id 1005233349213710)"
+  },
+  {
+   "nombre": "Shop On Line Express",
+   "url": "https://shoponlinexpress.com",
+   "desde": "2026-10-15",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: casi todo suplementos y cosmética (prohibidos); 2 taladros por $49.990, puesto 5 (anuncio id 1885265582637588)"
+  },
+  {
+   "nombre": "Compra Ya",
+   "url": "https://comprayatienda.com",
+   "desde": "2026-07-14",
+   "revisada": "2026-12-22",
+   "nota": "agregada y espiada por primera vez 2026-12-22: casa y jardín $18-37 mil (anuncio id 27446066538418267)"
   }
  ]
 }
