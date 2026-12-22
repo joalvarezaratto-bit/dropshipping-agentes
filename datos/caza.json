@@ -3865,6 +3865,90 @@
     "Rasuradoras My Cocos: +10.000 vendidos a $53.990, pero es la marca; genéricas desde $13.255"
    ],
    "resumen": "Sin candidatos: lo que tenía anuncios de 30+ días estaba mucho más barato en MercadoLibre o bajo $45.000. Se agregaron 6 tiendas chilenas nuevas para seguir y se cerraron las 2 pistas pendientes."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "18:32",
+   "fuentes": [
+    "tarea M-001: meta CL 'mochila de viaje' (~1.300; 79 leídos, 24 páginas con 30+ días) y 'organizadores de maleta' (~20; 7 con 30+ días)",
+    "mercadolibre al revés, barrido rápido de 12 categorías",
+    "meta banco MX (luces interior auto, dispensador de agua, soldadora inverter, cortina antimosquitos) y PE (cinta selladora puertas, organizador de especias, soplador inalámbrico, cortina antimosquitos)",
+    "meta CL precio ('\"59.990\" pagas al recibir' ~17, '\"54.990\" envío gratis paga al recibir' ~2): solo suplementos y colchón inflable de auto ya descartado",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 3 tiendas",
+    "packs: 4 revisados",
+    "dropi (cruce con foto del 22-dic): 2 revisados",
+    "aliexpress más vendidos (mascota accesorio): nada en rango, todo bajo $5.000",
+    "amazon movers & shakers: bloqueado para Claude en Chrome, se saltó"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "PE"
+   ],
+   "leidos": 1300,
+   "leidos_nota": "aproximado: ~770 publicaciones de MercadoLibre, ~260 anuncios de Meta, 212 productos de tiendas, 19 de AliExpress",
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "buenacompraonline.com",
+    "eldecoro.com",
+    "tiendafaroexpress.com"
+   ],
+   "senales": {
+    "ESTABLE": 6,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "luces interior auto inalámbricas MX",
+    "dispensador de agua eléctrico MX",
+    "soldadora inverter MX",
+    "cortina antimosquitos MX",
+    "cinta selladora puertas auto PE",
+    "organizador de especias PE",
+    "soplador inalámbrico PE",
+    "cortina antimosquitos PE"
+   ],
+   "packs": [
+    "Tabla de acero inoxidable (NO por MercadoLibre)",
+    "Malla colgante exterior 3x3 m (NO por MercadoLibre)",
+    "Linterna recargable de cabeza (NO por MercadoLibre)",
+    "Mopa giratoria con balde (pack sin sentido)"
+   ],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 6,
+    "NO": 6
+   },
+   "ml_piso": [
+    "bebedero para mascotas",
+    "cortapelo para mascotas",
+    "set de regalo hombre",
+    "caja de regalo rosa eterna",
+    "aspiradora para auto",
+    "cámara de retroceso",
+    "atornillador eléctrico",
+    "máscara de soldar automática",
+    "cortina antimosquitos",
+    "clóset armable",
+    "olla acero inoxidable",
+    "picadora eléctrica"
+   ],
+   "ml_piso_nota": "14 abiertos nuevos (casi todos de marca: Bosch, Oster, Tefal, Kärcher, Indura); revisados 3 (taladro 21V, picadora bowl de vidrio, micrófono doble): los 3 NO",
+   "dropi": [
+    "34353",
+    "37688"
+   ],
+   "dropi_nota": "los 2 cruces eran por nombre y no eran el mismo producto (parche TENS; bolso plegable)",
+   "tareas": [
+    "M-001 n3 hecha"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "soplador y aspirador inalámbrico (Perú, HomeTech 10 anuncios desde 2026-09-27): es el soplador ya visto (C-030)",
+    "soldadora inverter (México, 4 páginas con 30+ días): pesada y de marca, fuera de regla"
+   ],
+   "resumen": "Ronda sin candidatos. Lo caro que se vende mucho en MercadoLibre es de marca conocida, y los 6 productos sin marca que se miraron (3 del barrido y 3 packs) tienen el mismo modelo ahí a menos de un tercio del precio. La tarea de packs de viaje quedó respondida: sí hay anuncios de 30+ días en Chile, pero de marcas con modelo propio."
   }
  ],
  "candidatos": [
@@ -6972,7 +7056,7 @@
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
   },
   {
    "nombre": "Detodo",
@@ -7007,14 +7091,14 @@
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
   },
   {
    "nombre": "Mega Mercado",

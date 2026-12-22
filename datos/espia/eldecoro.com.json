@@ -98,11 +98,11 @@
     "bolsa-para-lavar-zapatos-en-lavadora-lleva-2-paga-1-lavix™",
     "3x1-cinta-adhesiva-de-butilo-sellafix",
     "1-1-cera-para-autos-pano-de-microfibra-lumicar",
-    "tabla-multifuncion-para-entrenar-en-casa-gympro",
     "caja-de-arena-interactiva-imagix",
+    "tabla-multifuncion-para-entrenar-en-casa-gympro",
     "2x1-soporte-magnetico-para-celular-magnix",
-    "3x1-plantillas-de-soporte-y-alivio-ergonomicas-comfy",
     "cepillo-9-en-1-para-limpieza-profunda-vortex",
+    "3x1-plantillas-de-soporte-y-alivio-ergonomicas-comfy",
     "2-cabezales-de-ducha-alta-potencia-4-filtros-hidropress",
     "2x1-cuchillo-multifuncional-cortimix",
     "rack-organizador-de-microondas-2-niveles-nivela™",
@@ -110,7 +110,7 @@
     "maquina-recortador-de-pelos-para-mascotas-petmy",
     "vaso-batidor-multifuncional-inteligente-vitalfit"
    ],
-   "senales": 10,
+   "senales": 8,
    "error": ""
   }
  ],
@@ -213,7 +213,7 @@
     "2026-12-18": 14,
     "2026-12-19": 14,
     "2026-12-21": 11,
-    "2026-12-22": 11
+    "2026-12-22": 10
    },
    "estado": "activo",
    "tachado": 39990.0,
@@ -264,7 +264,7 @@
     "2026-12-22": 32
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "cepillo-9-en-1-para-limpieza-profunda-vortex": {
    "t": "CEPILLO 9 EN 1 PARA LIMPIEZA PROFUNDA VORTEX™",
@@ -280,7 +280,7 @@
     "2026-12-18": 15,
     "2026-12-19": 15,
     "2026-12-21": 14,
-    "2026-12-22": 14
+    "2026-12-22": 13
    },
    "estado": "activo",
    "tachado": 45990.0,
@@ -303,7 +303,7 @@
     "2026-12-22": 3
    },
    "estado": "activo",
-   "tachado": 0.0,
+   "tachado": 0,
    "resenas": 94
   },
   "cabezal-de-ducha-que-aumenta-la-presion-del-agua-paga-1-lleva-2-hidra": {
@@ -418,10 +418,10 @@
     "2026-12-18": 40,
     "2026-12-19": 40,
     "2026-12-21": 40,
-    "2026-12-22": 40
+    "2026-12-22": 39
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "pelota-vibrante-que-se-mueve-sola-saltico™": {
    "t": "PELOTA VIBRANTE QUE SE MUEVE SOLA | SALTICO™",
@@ -435,7 +435,7 @@
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "viejo-pascuero-que-escala-y-baila-pascuin": {
    "t": "VIEJO PASCUERO QUE ESCALA Y BAILA | PASCUÍN™",
@@ -463,7 +463,7 @@
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "vitalfit-vaso-para-batidos-rapidos-con-ebook-recetario-de-regalo": {
    "t": "VITALFIT™: VASO PARA BATIDOS RÁPIDOS CON EBOOK RECETARIO DE REGALO🎁",
@@ -571,7 +571,7 @@
     "2026-12-18": 10,
     "2026-12-19": 10,
     "2026-12-21": 10,
-    "2026-12-22": 10
+    "2026-12-22": 11
    },
    "estado": "activo",
    "tachado": 39990.0,
@@ -711,7 +711,7 @@
     "2026-12-18": 39,
     "2026-12-19": 39,
     "2026-12-21": 39,
-    "2026-12-22": 39
+    "2026-12-22": 40
    },
    "estado": "activo",
    "tachado": 49990.0,
@@ -851,7 +851,7 @@
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-21": 13,
-    "2026-12-22": 13
+    "2026-12-22": 14
    },
    "estado": "activo",
    "tachado": 29990.0,
@@ -1228,20 +1228,10 @@
    },
    "puestos": {},
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   }
  },
  "ultimas_senales": [
-  {
-   "tienda": "eldecoro.com",
-   "producto": "12 MARCADORES PARA DECORAR UÑAS | NAILA™",
-   "url": "https://eldecoro.com/products/12-marcadores-para-decorar-unas-naila™",
-   "precio": 17990.0,
-   "creado": "2026-12-21",
-   "dias": 1,
-   "puesto": null,
-   "senal": "NUEVO"
-  },
   {
    "tienda": "eldecoro.com",
    "producto": "CUCHILLO DOBLE FILO (PAGA 1, LLEVA 2) | CORTIX™",
@@ -1251,17 +1241,6 @@
    "dias": 33,
    "puesto": 3,
    "prohibido": "CUCHILL",
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x3"
-  },
-  {
-   "tienda": "eldecoro.com",
-   "producto": "TABLA MULTIFUNCIÓN PARA ENTRENAR EN CASA | GYMPRO™",
-   "url": "https://eldecoro.com/products/tabla-multifuncion-para-entrenar-en-casa-gympro",
-   "precio": 19990.0,
-   "creado": "2026-10-07",
-   "dias": 76,
-   "puesto": 10,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
   },

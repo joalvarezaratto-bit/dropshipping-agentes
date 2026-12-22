@@ -325,6 +325,102 @@
    "barato": 0,
    "abierto": 0,
    "rapido": true
+  },
+  "bebedero para mascotas": {
+   "fecha": "2026-12-22",
+   "leidos_A": 64,
+   "leidos_B": 66,
+   "barato": 2,
+   "abierto": 0,
+   "rapido": true
+  },
+  "cortapelo para mascotas": {
+   "fecha": "2026-12-22",
+   "leidos_A": 50,
+   "leidos_B": 63,
+   "barato": 0,
+   "abierto": 1,
+   "rapido": true
+  },
+  "set de regalo hombre": {
+   "fecha": "2026-12-22",
+   "leidos_A": 48,
+   "leidos_B": 62,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "caja de regalo rosa eterna": {
+   "fecha": "2026-12-22",
+   "leidos_A": 45,
+   "leidos_B": 58,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "aspiradora para auto": {
+   "fecha": "2026-12-22",
+   "leidos_A": 62,
+   "leidos_B": 64,
+   "barato": 1,
+   "abierto": 0,
+   "rapido": true
+  },
+  "camara de retroceso": {
+   "fecha": "2026-12-22",
+   "leidos_A": 68,
+   "leidos_B": 60,
+   "barato": 0,
+   "abierto": 1,
+   "rapido": true
+  },
+  "atornillador electrico": {
+   "fecha": "2026-12-22",
+   "leidos_A": 63,
+   "leidos_B": 62,
+   "barato": 0,
+   "abierto": 4,
+   "rapido": true
+  },
+  "mascara de soldar automatica": {
+   "fecha": "2026-12-22",
+   "leidos_A": 51,
+   "leidos_B": 60,
+   "barato": 1,
+   "abierto": 2,
+   "rapido": true
+  },
+  "cortina antimosquitos": {
+   "fecha": "2026-12-22",
+   "leidos_A": 48,
+   "leidos_B": 62,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "closet armable": {
+   "fecha": "2026-12-22",
+   "leidos_A": 49,
+   "leidos_B": 62,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "olla acero inoxidable": {
+   "fecha": "2026-12-22",
+   "leidos_A": 65,
+   "leidos_B": 63,
+   "barato": 9,
+   "abierto": 2,
+   "rapido": true
+  },
+  "picadora electrica": {
+   "fecha": "2026-12-22",
+   "leidos_A": 64,
+   "leidos_B": 67,
+   "barato": 3,
+   "abierto": 4,
+   "rapido": true
   }
  },
  "productos": [
@@ -580,7 +676,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 54990,
    "costo_max": 12700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: kit de 2 micrófonos inalámbricos de karaoke desde $14.704 en MercadoLibre (+1000 vendidos)",
+   "cerrado": "2026-12-22"
   },
   {
    "vendidos": 5000,
@@ -686,6 +784,178 @@
    "fecha": "2026-12-22",
    "venderlo_a": 45898,
    "costo_max": 5600,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.6,
+   "precio": 59910,
+   "id": "MLC56671810",
+   "titulo": "Maquina Esquiladora Electrica De Lana Ovejas Esquiladora",
+   "busqueda": "cortapelo para mascotas",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59910,
+   "costo_max": 16600,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.3,
+   "precio": 60990,
+   "id": "MLC27594850",
+   "titulo": "Radio Auto Doble Din CAR HDP5 7'' Táctil MP5 + Cámara Retroceso Bluetooth",
+   "busqueda": "camara de retroceso",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 10000,
+   "nota": 4.7,
+   "precio": 50990,
+   "id": "MLC28534668",
+   "titulo": "Taladro Percutor Destornillador Inalámbrico 21v y 2 Baterías Color Rojo Frecuencia 50",
+   "busqueda": "atornillador electrico",
+   "fecha": "2026-12-22",
+   "venderlo_a": 50990,
+   "costo_max": 9600,
+   "estado": "cerrado",
+   "resultado": "nada: MercadoLibre tiene el mismo kit 21V con 2 baterías desde $18.490 (+500 vendidos)",
+   "cerrado": "2026-12-22"
+  },
+  {
+   "vendidos": 5000,
+   "nota": 4.8,
+   "precio": 69000,
+   "id": "MLC59511216",
+   "titulo": "Taladro Inalámbrico Punta Metálica + 2 Baterías + Estuche Resistente",
+   "busqueda": "atornillador electrico",
+   "fecha": "2026-12-22",
+   "venderlo_a": 58690,
+   "costo_max": 15700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 5000,
+   "nota": 4.6,
+   "precio": 66501,
+   "id": "MLC67484294",
+   "titulo": "Taladro Atornillador Inalámbrico De Impacto 2 Batería Naranja",
+   "busqueda": "atornillador electrico",
+   "fecha": "2026-12-22",
+   "venderlo_a": 53091,
+   "costo_max": 11200,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 71000,
+   "id": "MLC3903952334",
+   "titulo": "Hecelo Llave De Impacto Alto Torque 2 Batteries 1/2 Great Capacity   ¡incluye Kit De",
+   "busqueda": "atornillador electrico",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.9,
+   "precio": 79090,
+   "id": "MLC27617480",
+   "titulo": "Mascara Soldar Fotosensible Welder Indura Verde Green",
+   "busqueda": "mascara de soldar automatica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 51349,
+   "costo_max": 9900,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.8,
+   "precio": 74030,
+   "id": "MLC28081228",
+   "titulo": "Mascara De Soldar Steelpro Optech Fotosensible Color Negro Liso",
+   "busqueda": "mascara de soldar automatica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 51349,
+   "costo_max": 9900,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.7,
+   "precio": 57390,
+   "id": "MLC32810648",
+   "titulo": "Batería De Cocina Fantuzzi Pavia Acero Set 6 Piezas",
+   "busqueda": "olla acero inoxidable",
+   "fecha": "2026-12-22",
+   "venderlo_a": 54990,
+   "costo_max": 12700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.9,
+   "precio": 68990,
+   "id": "MLC32953446",
+   "titulo": "Bateria De Cocina 11 Pzs Acero Inoxidable Prime Ilko",
+   "busqueda": "olla acero inoxidable",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 59990,
+   "id": "MLC30132980",
+   "titulo": "Batidora de inmersión Inox Quickchef 1000W 3 en 1 + Vaso Moulinex",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 51990,
+   "costo_max": 10400,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.9,
+   "precio": 54990,
+   "id": "MLC41504365",
+   "titulo": "Picadora Bowl De Vidrio Xxl 2l Color Negro",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 54990,
+   "costo_max": 12700,
+   "estado": "cerrado",
+   "resultado": "nada: procesadoras de 2-3 L con bowl de vidrio desde $11.390 en MercadoLibre",
+   "cerrado": "2026-12-22"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.4,
+   "precio": 73999,
+   "id": "MLC26694646",
+   "titulo": "Rebanadora/ Cortadora Eléctrico 200w",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.9,
+   "precio": 69990,
+   "id": "MLC42819271",
+   "titulo": "Minnipimer 1300w Th-8740i Color Gris",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-22",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
    "estado": "abierto"
   }
  ]

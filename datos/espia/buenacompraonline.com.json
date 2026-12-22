@@ -89,6 +89,15 @@
    "fecha": "2026-12-22",
    "productos": 320,
    "mas_vendidos": [
+    "58424",
+    "9525",
+    "102645",
+    "100167",
+    "24955",
+    "56188",
+    "78753",
+    "69747",
+    "153530",
     "producto102",
     "producto75",
     "producto83",
@@ -99,18 +108,9 @@
     "producto285",
     "producto57",
     "producto174",
-    "pedalfit",
-    "producto252",
-    "producto195",
-    "producto120",
-    "producto181",
-    "producto139",
-    "producto97",
-    "producto119",
-    "producto137",
-    "producto162"
+    "pedalfit"
    ],
-   "senales": 46,
+   "senales": 0,
    "error": ""
   }
  ],
@@ -418,7 +418,7 @@
     "2026-12-18": 14,
     "2026-12-19": 14,
     "2026-12-21": 14,
-    "2026-12-22": 5
+    "2026-12-22": 14
    },
    "estado": "activo",
    "tachado": 91990.0
@@ -437,7 +437,7 @@
     "2026-12-18": 17,
     "2026-12-19": 17,
     "2026-12-21": 17,
-    "2026-12-22": 8
+    "2026-12-22": 17
    },
    "estado": "activo",
    "tachado": 71990.0
@@ -456,7 +456,7 @@
     "2026-12-18": 35,
     "2026-12-19": 35,
     "2026-12-21": 35,
-    "2026-12-22": 26
+    "2026-12-22": 35
    },
    "estado": "activo",
    "tachado": 56990.0
@@ -475,7 +475,7 @@
     "2026-12-18": 21,
     "2026-12-19": 21,
     "2026-12-21": 21,
-    "2026-12-22": 12
+    "2026-12-22": 21
    },
    "estado": "activo",
    "tachado": 39990.0
@@ -494,7 +494,7 @@
     "2026-12-18": 30,
     "2026-12-19": 30,
     "2026-12-21": 30,
-    "2026-12-22": 21
+    "2026-12-22": 30
    },
    "estado": "activo",
    "tachado": 125990.0
@@ -513,7 +513,7 @@
     "2026-12-18": 40,
     "2026-12-19": 40,
     "2026-12-21": 40,
-    "2026-12-22": 31
+    "2026-12-22": 40
    },
    "estado": "agotado",
    "tachado": 69990.0
@@ -532,7 +532,7 @@
     "2026-12-18": 22,
     "2026-12-19": 22,
     "2026-12-21": 22,
-    "2026-12-22": 13
+    "2026-12-22": 22
    },
    "estado": "activo",
    "tachado": 45990.0
@@ -551,7 +551,7 @@
     "2026-12-18": 36,
     "2026-12-19": 36,
     "2026-12-21": 36,
-    "2026-12-22": 27
+    "2026-12-22": 36
    },
    "estado": "activo",
    "tachado": 45000.0
@@ -570,7 +570,7 @@
     "2026-12-18": 24,
     "2026-12-19": 24,
     "2026-12-21": 24,
-    "2026-12-22": 15
+    "2026-12-22": 24
    },
    "estado": "activo",
    "tachado": 50990.0
@@ -589,10 +589,10 @@
     "2026-12-18": 19,
     "2026-12-19": 19,
     "2026-12-21": 19,
-    "2026-12-22": 10
+    "2026-12-22": 19
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "producto162": {
    "t": "PostureFlex Pro - Ayuda a Mantener una Postura Más Cómoda Cada Día",
@@ -608,7 +608,7 @@
     "2026-12-18": 29,
     "2026-12-19": 29,
     "2026-12-21": 29,
-    "2026-12-22": 20
+    "2026-12-22": 29
    },
    "estado": "activo",
    "tachado": 38990.0
@@ -627,7 +627,7 @@
     "2026-12-18": 31,
     "2026-12-19": 31,
     "2026-12-21": 31,
-    "2026-12-22": 22
+    "2026-12-22": 31
    },
    "estado": "activo",
    "tachado": 48990.0
@@ -646,7 +646,7 @@
     "2026-12-18": 37,
     "2026-12-19": 37,
     "2026-12-21": 37,
-    "2026-12-22": 28
+    "2026-12-22": 37
    },
    "estado": "activo",
    "tachado": 35700.0
@@ -665,7 +665,7 @@
     "2026-12-18": 25,
     "2026-12-19": 25,
     "2026-12-21": 25,
-    "2026-12-22": 16
+    "2026-12-22": 25
    },
    "estado": "activo",
    "tachado": 41700.0
@@ -684,7 +684,7 @@
     "2026-12-18": 28,
     "2026-12-19": 28,
     "2026-12-21": 28,
-    "2026-12-22": 19
+    "2026-12-22": 28
    },
    "estado": "activo",
    "tachado": 62000.0
@@ -703,7 +703,7 @@
     "2026-12-18": 15,
     "2026-12-19": 15,
     "2026-12-21": 15,
-    "2026-12-22": 6
+    "2026-12-22": 15
    },
    "estado": "activo",
    "tachado": 53990.0
@@ -722,7 +722,7 @@
     "2026-12-18": 23,
     "2026-12-19": 23,
     "2026-12-21": 23,
-    "2026-12-22": 14
+    "2026-12-22": 23
    },
    "estado": "activo",
    "tachado": 49000.0
@@ -741,7 +741,7 @@
     "2026-12-18": 27,
     "2026-12-19": 27,
     "2026-12-21": 27,
-    "2026-12-22": 18
+    "2026-12-22": 27
    },
    "estado": "activo",
    "tachado": 56990.0
@@ -760,7 +760,7 @@
     "2026-12-18": 10,
     "2026-12-19": 10,
     "2026-12-21": 10,
-    "2026-12-22": 1
+    "2026-12-22": 10
    },
    "estado": "activo",
    "tachado": 83980.0
@@ -779,7 +779,7 @@
     "2026-12-18": 16,
     "2026-12-19": 16,
     "2026-12-21": 16,
-    "2026-12-22": 7
+    "2026-12-22": 16
    },
    "estado": "activo",
    "tachado": 49990.0
@@ -798,7 +798,7 @@
     "2026-12-18": 26,
     "2026-12-19": 26,
     "2026-12-21": 26,
-    "2026-12-22": 17
+    "2026-12-22": 26
    },
    "estado": "activo",
    "tachado": 72000.0
@@ -817,7 +817,7 @@
     "2026-12-18": 12,
     "2026-12-19": 12,
     "2026-12-21": 12,
-    "2026-12-22": 3
+    "2026-12-22": 12
    },
    "estado": "activo",
    "tachado": 61990.0
@@ -836,7 +836,7 @@
     "2026-12-18": 11,
     "2026-12-19": 11,
     "2026-12-21": 11,
-    "2026-12-22": 2
+    "2026-12-22": 11
    },
    "estado": "activo",
    "tachado": 69990.0
@@ -855,7 +855,7 @@
     "2026-12-18": 33,
     "2026-12-19": 33,
     "2026-12-21": 33,
-    "2026-12-22": 24
+    "2026-12-22": 33
    },
    "estado": "activo",
    "tachado": 41990.0
@@ -874,7 +874,7 @@
     "2026-12-18": 13,
     "2026-12-19": 13,
     "2026-12-21": 13,
-    "2026-12-22": 4
+    "2026-12-22": 13
    },
    "estado": "activo",
    "tachado": 45000.0
@@ -893,7 +893,7 @@
     "2026-12-18": 34,
     "2026-12-19": 34,
     "2026-12-21": 34,
-    "2026-12-22": 25
+    "2026-12-22": 34
    },
    "estado": "activo",
    "tachado": 38000.0
@@ -912,7 +912,7 @@
     "2026-12-18": 18,
     "2026-12-19": 18,
     "2026-12-21": 18,
-    "2026-12-22": 9
+    "2026-12-22": 18
    },
    "estado": "agotado",
    "tachado": 58990.0
@@ -931,7 +931,7 @@
     "2026-12-18": 38,
     "2026-12-19": 38,
     "2026-12-21": 38,
-    "2026-12-22": 29
+    "2026-12-22": 38
    },
    "estado": "activo",
    "tachado": 70000.0
@@ -950,7 +950,7 @@
     "2026-12-18": 32,
     "2026-12-19": 32,
     "2026-12-21": 32,
-    "2026-12-22": 23
+    "2026-12-22": 32
    },
    "estado": "activo",
    "tachado": 70000.0
@@ -969,7 +969,7 @@
     "2026-12-18": 39,
     "2026-12-19": 39,
     "2026-12-21": 39,
-    "2026-12-22": 30
+    "2026-12-22": 39
    },
    "estado": "activo",
    "tachado": 50000.0
@@ -988,10 +988,10 @@
     "2026-12-18": 20,
     "2026-12-19": 20,
     "2026-12-21": 20,
-    "2026-12-22": 11
+    "2026-12-22": 20
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "producto214": {
    "t": "Klimber Garden - Mantén tu jardín impecable usando una sola mano",
@@ -1111,506 +1111,5 @@
    "tachado": 40000.0
   }
  },
- "ultimas_senales": [
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PowerBlade™ - Podadora Inalámbrica Césped + Ruedas - Incluye 2 Batería",
-   "url": "https://buenacompraonline.com/products/producto288",
-   "precio": 54990.0,
-   "creado": "2026-10-01",
-   "dias": 82,
-   "puesto": 5,
-   "senal": "ESTABLE",
-   "como_venderlo": "solo"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PowerBlade™ - Podadora Inalámbrica Césped + Ruedas - Incluye 2 Batería",
-   "url": "https://buenacompraonline.com/products/producto288",
-   "precio": 54990.0,
-   "creado": "2026-10-01",
-   "dias": 82,
-   "puesto": 5,
-   "senal": "SUBE",
-   "antes": 14
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "MasterRack™ – Escurridor sobre lavaplatos 2 niveles",
-   "url": "https://buenacompraonline.com/products/producto285",
-   "precio": 49990.0,
-   "creado": "2026-09-29",
-   "dias": 84,
-   "puesto": 8,
-   "senal": "ESTABLE",
-   "como_venderlo": "solo"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "MasterRack™ – Escurridor sobre lavaplatos 2 niveles",
-   "url": "https://buenacompraonline.com/products/producto285",
-   "precio": 49990.0,
-   "creado": "2026-09-29",
-   "dias": 84,
-   "puesto": 8,
-   "senal": "SUBE",
-   "antes": 17
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PosturFlex™ - Faja Cinturón de Soporte Lumbo Pélvico - OFERTA 2x1",
-   "url": "https://buenacompraonline.com/products/producto280",
-   "precio": 36990.0,
-   "creado": "2026-09-28",
-   "dias": 85,
-   "puesto": 26,
-   "senal": "SUBE",
-   "antes": 35
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Corta Steel® (20x30cm) - Superficie quirúrgica para picar, muy fácil d",
-   "url": "https://buenacompraonline.com/products/producto252",
-   "precio": 29990.0,
-   "creado": "2026-08-27",
-   "dias": 117,
-   "puesto": 12,
-   "senal": "SUBE",
-   "antes": 21
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Klimber Garden - Mantén tu jardín impecable usando una sola mano",
-   "url": "https://buenacompraonline.com/products/producto214",
-   "precio": 39990.0,
-   "creado": "2026-08-10",
-   "dias": 134,
-   "puesto": 35,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "SecurHome Pro - Autonomía solar y grabación local, Sin subscripciones",
-   "url": "https://buenacompraonline.com/products/producto209",
-   "precio": 68990.0,
-   "creado": "2026-08-06",
-   "dias": 138,
-   "puesto": 21,
-   "senal": "SUBE",
-   "antes": 30
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "RetroPlay Pro - Revive tu infancia en alta definición",
-   "url": "https://buenacompraonline.com/products/producto203",
-   "precio": 44990.0,
-   "creado": "2026-08-04",
-   "dias": 140,
-   "puesto": 31,
-   "senal": "SUBE",
-   "antes": 40
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "VoltiPower - Carga segura y múltiple, estés donde estés",
-   "url": "https://buenacompraonline.com/products/producto201",
-   "precio": 29990.0,
-   "creado": "2026-08-04",
-   "dias": 140,
-   "puesto": 40,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "SomniPro -Duerme en silencio y protege tus dientes del bruxismo.",
-   "url": "https://buenacompraonline.com/products/producto198",
-   "precio": 28990.0,
-   "creado": "2026-07-30",
-   "dias": 145,
-   "puesto": 36,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "DermaV Pro - Masaje sónico que redefine tu mandíbula sin cirugía - 30%",
-   "url": "https://buenacompraonline.com/products/producto195",
-   "precio": 31990.0,
-   "creado": "2026-07-29",
-   "dias": 146,
-   "puesto": 13,
-   "senal": "SUBE",
-   "antes": 22
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "VitaBlend Pro - Batidos y Jugos naturales sin esfuerzo en tu rutina",
-   "url": "https://buenacompraonline.com/products/producto189",
-   "precio": 36990.0,
-   "creado": "2026-07-24",
-   "dias": 151,
-   "puesto": 27,
-   "senal": "SUBE",
-   "antes": 36
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Aquasense™ - Confort y temperatura exacta muy fácilmente",
-   "url": "https://buenacompraonline.com/products/producto182",
-   "precio": 43990.0,
-   "creado": "2026-07-20",
-   "dias": 155,
-   "puesto": 33,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "CosmoLed™ - Transforma tu pieza en un refugio de paz",
-   "url": "https://buenacompraonline.com/products/producto181",
-   "precio": 32990.0,
-   "creado": "2026-07-17",
-   "dias": 158,
-   "puesto": 15,
-   "senal": "SUBE",
-   "antes": 24
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "ClosetFlex® | Armario Modular Portátil™ desarmable",
-   "url": "https://buenacompraonline.com/products/producto179",
-   "precio": 37990.0,
-   "creado": "2026-07-14",
-   "dias": 161,
-   "puesto": 32,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "GlucoDaily™ – Apoya tu Bienestar Sin Complicar tu Rutina - Pack X3",
-   "url": "https://buenacompraonline.com/products/producto174",
-   "precio": 28990.0,
-   "creado": "2026-07-03",
-   "dias": 172,
-   "puesto": 10,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "GlucoDaily™ – Apoya tu Bienestar Sin Complicar tu Rutina - Pack X3",
-   "url": "https://buenacompraonline.com/products/producto174",
-   "precio": 28990.0,
-   "creado": "2026-07-03",
-   "dias": 172,
-   "puesto": 10,
-   "senal": "SUBE",
-   "antes": 19
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PostureFlex Pro - Ayuda a Mantener una Postura Más Cómoda Cada Día",
-   "url": "https://buenacompraonline.com/products/producto162",
-   "precio": 26990.0,
-   "creado": "2026-05-23",
-   "dias": 213,
-   "puesto": 20,
-   "senal": "SUBE",
-   "antes": 29
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "SonidoVital Plus - Escucha Mejor Cada Día con un Dispositivo Discreto ",
-   "url": "https://buenacompraonline.com/products/producto150",
-   "precio": 28990.0,
-   "creado": "2026-04-29",
-   "dias": 237,
-   "puesto": 22,
-   "senal": "SUBE",
-   "antes": 31
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "FaceReady Pro - Depiladora Facial, Cejas y Nariz - Retoca tu aparienci",
-   "url": "https://buenacompraonline.com/products/producto144",
-   "precio": 24990.0,
-   "creado": "2026-04-24",
-   "dias": 242,
-   "puesto": 28,
-   "senal": "SUBE",
-   "antes": 37
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "AutoClean Pro – Limpia tu Auto y Rincones Difíciles de Forma Práctica",
-   "url": "https://buenacompraonline.com/products/producto139",
-   "precio": 24990.0,
-   "creado": "2026-04-15",
-   "dias": 251,
-   "puesto": 16,
-   "senal": "SUBE",
-   "antes": 25
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "CompactLift Pro - Sube, Trabaja y Guarda tu Escalera sin Ocupar Espaci",
-   "url": "https://buenacompraonline.com/products/producto137",
-   "precio": 42990.0,
-   "creado": "2026-04-13",
-   "dias": 253,
-   "puesto": 19,
-   "senal": "SUBE",
-   "antes": 28
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "ActiveTone Plus - Electro estimulador 3 en 1 - Apoya la tonificación m",
-   "url": "https://buenacompraonline.com/products/producto124",
-   "precio": 31990.0,
-   "creado": "2026-03-26",
-   "dias": 271,
-   "puesto": 6,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "ActiveTone Plus - Electro estimulador 3 en 1 - Apoya la tonificación m",
-   "url": "https://buenacompraonline.com/products/producto124",
-   "precio": 31990.0,
-   "creado": "2026-03-26",
-   "dias": 271,
-   "puesto": 6,
-   "senal": "SUBE",
-   "antes": 15
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PulmoSafe Go - Nebulizador de Mano USB- Lleva tu tratamiento respirato",
-   "url": "https://buenacompraonline.com/products/producto120",
-   "precio": 24990.0,
-   "creado": "2026-03-21",
-   "dias": 276,
-   "puesto": 14,
-   "senal": "SUBE",
-   "antes": 23
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "UrbanSafe™ – Bolso antirrobo + Poncho de regalo 🎁",
-   "url": "https://buenacompraonline.com/products/producto119",
-   "precio": 33990.0,
-   "creado": "2026-03-21",
-   "dias": 276,
-   "puesto": 18,
-   "senal": "SUBE",
-   "antes": 27
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "PostureGel Pro - Siéntate cómodo por horas en casa, oficina o viajes",
-   "url": "https://buenacompraonline.com/products/producto117",
-   "precio": 32990.0,
-   "creado": "2026-03-18",
-   "dias": 279,
-   "puesto": 34,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "MarmoFlex – Vinil Adhesivo Marmoleado Blanco 60 cm x 10 mts – Renueva ",
-   "url": "https://buenacompraonline.com/products/producto111",
-   "precio": 24990.0,
-   "creado": "2026-03-08",
-   "dias": 289,
-   "puesto": 37,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "NeckZen Pro - Masajeador de cuello con Electroestimulación - Relaja tu",
-   "url": "https://buenacompraonline.com/products/producto105",
-   "precio": 27990.0,
-   "creado": "2026-02-24",
-   "dias": 301,
-   "puesto": 38,
-   "prohibido": "Electroest",
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "FixMaster Pro - Taladro inalámbrico con 2 baterías 21V- Haz tus propio",
-   "url": "https://buenacompraonline.com/products/producto102",
-   "precio": 41990.0,
-   "creado": "2026-02-12",
-   "dias": 313,
-   "puesto": 1,
-   "senal": "SUBE",
-   "antes": 10
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "SafeTrap Home™ - Pack x3 trampas para ratones sin contacto - Oferta 40",
-   "url": "https://buenacompraonline.com/products/producto101",
-   "precio": 29990.0,
-   "creado": "2026-02-09",
-   "dias": 316,
-   "puesto": 7,
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "SafeTrap Home™ - Pack x3 trampas para ratones sin contacto - Oferta 40",
-   "url": "https://buenacompraonline.com/products/producto101",
-   "precio": 29990.0,
-   "creado": "2026-02-09",
-   "dias": 316,
-   "puesto": 7,
-   "senal": "SUBE",
-   "antes": 16
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "CleanPink – Mantén tu Baño Limpio y Sin Malos Olores Cada Día",
-   "url": "https://buenacompraonline.com/products/producto97",
-   "precio": 23990.0,
-   "creado": "2026-02-02",
-   "dias": 323,
-   "puesto": 17,
-   "senal": "SUBE",
-   "antes": 26
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "CampFresh – Vive tus viajes con la comodidad de una ducha portátil Rec",
-   "url": "https://buenacompraonline.com/products/producto83",
-   "precio": 36990.0,
-   "creado": "2025-12-29",
-   "dias": 358,
-   "puesto": 3,
-   "senal": "SUBE",
-   "antes": 12
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "GrillEase™ – Plancha coreana 34 cm 2x1 + regalo 🎁",
-   "url": "https://buenacompraonline.com/products/producto75",
-   "precio": 37990.0,
-   "creado": "2025-11-28",
-   "dias": 389,
-   "puesto": 2,
-   "senal": "SUBE",
-   "antes": 11
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "HydroFix Pro – Sellador Impermeable 1Kg - Repara Filtraciones Fácil y ",
-   "url": "https://buenacompraonline.com/products/producto74",
-   "precio": 24990.0,
-   "creado": "2025-11-27",
-   "dias": 390,
-   "puesto": 24,
-   "senal": "SUBE",
-   "antes": 33
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "HotLunch – Lonchera Eléctrica Portátil – Disfruta Comidas Calientes en",
-   "url": "https://buenacompraonline.com/products/producto62",
-   "precio": 26990.0,
-   "creado": "2025-10-13",
-   "dias": 435,
-   "puesto": 4,
-   "prohibido": "Comida",
-   "senal": "ESTABLE",
-   "como_venderlo": "pack x2"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "HotLunch – Lonchera Eléctrica Portátil – Disfruta Comidas Calientes en",
-   "url": "https://buenacompraonline.com/products/producto62",
-   "precio": 26990.0,
-   "creado": "2025-10-13",
-   "dias": 435,
-   "puesto": 4,
-   "prohibido": "Comida",
-   "senal": "SUBE",
-   "antes": 13
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Easylift® - Kit de Transporte de Muebles - Cambia de Lugar tus Muebles",
-   "url": "https://buenacompraonline.com/products/producto58",
-   "precio": 26990.0,
-   "creado": "2025-09-20",
-   "dias": 458,
-   "puesto": 25,
-   "senal": "SUBE",
-   "antes": 34
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "EcoMolino - Moledora Manual Multifuncional - Controla lo que Comes y C",
-   "url": "https://buenacompraonline.com/products/producto57",
-   "precio": 31990.0,
-   "creado": "2025-09-14",
-   "dias": 464,
-   "puesto": 9,
-   "senal": "SUBE",
-   "antes": 18
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Guantes Mágicos LED \"PACK X2\" – Juguete Luminoso Interactivo – Sorpren",
-   "url": "https://buenacompraonline.com/products/🔥-guantes-magicos-luces-led-colores",
-   "precio": 26990.0,
-   "creado": "2025-07-09",
-   "dias": 531,
-   "puesto": 39,
-   "senal": "NUEVO"
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "DualComfort – Control de Clima Compacto – Regula tu Espacio en Minutos",
-   "url": "https://buenacompraonline.com/products/producto16",
-   "precio": 26990.0,
-   "creado": "2025-05-28",
-   "dias": 573,
-   "puesto": 29,
-   "senal": "SUBE",
-   "antes": 38
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Alarmax ¡OFERTA CYBER!- Candado Anti Robo con Alarma COMBO X2 - Seguri",
-   "url": "https://buenacompraonline.com/products/producto15",
-   "precio": 34990.0,
-   "creado": "2025-05-20",
-   "dias": 581,
-   "puesto": 23,
-   "senal": "SUBE",
-   "antes": 32
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Derma Suction: EXTRACTOR PUNTOS NEGROS / Elimina los puntos negros des",
-   "url": "https://buenacompraonline.com/products/derma-suction-extractor-punto-negro",
-   "precio": 24990.0,
-   "creado": "2025-02-01",
-   "dias": 689,
-   "puesto": 30,
-   "senal": "SUBE",
-   "antes": 39
-  },
-  {
-   "tienda": "buenacompraonline.com",
-   "producto": "Banda Elástica PEDALFIT",
-   "url": "https://buenacompraonline.com/products/pedalfit",
-   "precio": 25990.0,
-   "creado": "2025-01-02",
-   "dias": 719,
-   "puesto": 11,
-   "senal": "SUBE",
-   "antes": 20
-  }
- ]
+ "ultimas_senales": []
 }

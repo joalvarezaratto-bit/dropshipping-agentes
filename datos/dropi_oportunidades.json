@@ -1,8 +1,38 @@
 {
  "fecha": "2026-12-22",
  "nota": "Lista corta: lo vende una tienda chilena espiada y está en Dropi con stock 30+ y un costo que pasa la calculadora. El cruce es por NOMBRE: mirar las fotos, ver si el pack tiene sentido y pasar el filtro de MercadoLibre antes de anotar nada.",
- "total": 447,
+ "total": 462,
  "oportunidades": [
+  {
+   "producto": "Máquina de Coser Portátil de Mano",
+   "tienda": "laprochile.com",
+   "url": "https://laprochile.com/products/maquina-de-coser-portatil-de-mano",
+   "precio_tienda": 24900,
+   "puesto_en_tienda": 18,
+   "creado": "2026-08-05",
+   "unidades": 3,
+   "vender_a": 59990,
+   "costo_max_unidad": 5500,
+   "dropi": {
+    "id": 7567,
+    "nombre": "Mini Maquina De Coser",
+    "costo": 5000,
+    "stock": 100,
+    "proveedor_id": 1098,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/7567/1701046121maquina%20de%20cocer.png",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.91,
+   "otros_en_dropi": 13,
+   "tiendas": [
+    "comprayatienda.com",
+    "gygcostore.com",
+    "laprochile.com",
+    "pulperiaurbana.cl",
+    "tendflux.store"
+   ],
+   "puntos": 21
+  },
   {
    "producto": "LeakShield™ ☔ - Cinta selladora impermeable 5mt 🛠️",
    "tienda": "buypepo.com",
@@ -32,65 +62,6 @@
     "trendochile.cl"
    ],
    "puntos": 19
-  },
-  {
-   "producto": "Mini Masajeador Eléctrico",
-   "tienda": "gygcostore.com",
-   "url": "https://gygcostore.com/products/mini-masajeador-electrico",
-   "precio_tienda": 27990,
-   "puesto_en_tienda": null,
-   "creado": "2026-11-22",
-   "unidades": 2,
-   "vender_a": 49990,
-   "costo_max_unidad": 4400,
-   "dropi": {
-    "id": 34353,
-    "nombre": "Mini masajeador eléctrico para cuello",
-    "costo": 2990,
-    "stock": 997,
-    "proveedor_id": 60890,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/34353/17281031923.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 29,
-   "tiendas": [
-    "buypepo.com",
-    "gygcostore.com",
-    "innovartesantiago.com",
-    "tendflux.store",
-    "trendochile.cl"
-   ],
-   "puntos": 19
-  },
-  {
-   "producto": "Máquina de Coser Portátil de Mano",
-   "tienda": "laprochile.com",
-   "url": "https://laprochile.com/products/maquina-de-coser-portatil-de-mano",
-   "precio_tienda": 24900,
-   "puesto_en_tienda": 18,
-   "creado": "2026-08-05",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 7567,
-    "nombre": "Mini Maquina De Coser",
-    "costo": 5000,
-    "stock": 100,
-    "proveedor_id": 1098,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/7567/1701046121maquina%20de%20cocer.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 0.91,
-   "otros_en_dropi": 13,
-   "tiendas": [
-    "gygcostore.com",
-    "laprochile.com",
-    "pulperiaurbana.cl",
-    "tendflux.store"
-   ],
-   "puntos": 18
   },
   {
    "producto": "Calcetines Térmicos para Invierno❄️ | Pack x12 Pares colores Surtidos",
@@ -147,6 +118,92 @@
     "pulperiaurbana.cl"
    ],
    "puntos": 16
+  },
+  {
+   "producto": "Pistola Agua Alta Presión Lavado",
+   "tienda": "gygcostore.com",
+   "url": "https://gygcostore.com/products/pistola-agua-alta-presion-lavado",
+   "precio_tienda": 28990,
+   "puesto_en_tienda": null,
+   "creado": "2026-11-25",
+   "unidades": 2,
+   "vender_a": 49990,
+   "costo_max_unidad": 4400,
+   "dropi": {
+    "id": 126140,
+    "nombre": "Pistola 3 en 1 alta presion",
+    "costo": 4000,
+    "stock": 272,
+    "proveedor_id": 18138,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/126140/17796849191000669415.webp",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 8,
+   "tiendas": [
+    "alinclusivechile.com",
+    "comprayatienda.com",
+    "gygcostore.com",
+    "trendochile.cl"
+   ],
+   "puntos": 16
+  },
+  {
+   "producto": "ALMOHADA CERVICAL NUEVA PRO",
+   "tienda": "tendflux.store",
+   "url": "https://tendflux.store/products/c-almohada-cervical-nueva-pro-gris",
+   "precio_tienda": 34990,
+   "puesto_en_tienda": null,
+   "creado": "2026-07-04",
+   "unidades": 2,
+   "vender_a": 59990,
+   "costo_max_unidad": 8300,
+   "dropi": {
+    "id": 112040,
+    "nombre": "ALMOHADA CERVICAL",
+    "costo": 5108,
+    "stock": 1015,
+    "proveedor_id": 372243,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/112040/1775652352WhatsApp%20Image%202026-04-08%20at%2008.44.26.jpeg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 16,
+   "tiendas": [
+    "innovartesantiago.com",
+    "pulperiaurbana.cl",
+    "shoponlinexpress.com",
+    "tendflux.store"
+   ],
+   "puntos": 16
+  },
+  {
+   "producto": "NestRack™ | Organizador 2 niveles p",
+   "tienda": "tiendafaroexpress.com",
+   "url": "https://tiendafaroexpress.com/products/lavaplatos-escurridor-2-niveles",
+   "precio_tienda": 46990,
+   "puesto_en_tienda": null,
+   "creado": "2026-10-19",
+   "unidades": 1,
+   "vender_a": 46990,
+   "costo_max_unidad": 6400,
+   "dropi": {
+    "id": 127692,
+    "nombre": "Organizador de Baño 3 Niveles",
+    "costo": 5490,
+    "stock": 334,
+    "proveedor_id": 239335,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/127692/1780197260Hbec743ea950740959b7afdc9cf2fd7d1t.png",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.87,
+   "otros_en_dropi": 1,
+   "tiendas": [
+    "1clickstore.cl",
+    "globalgoods.cl",
+    "tiendafaroexpress.com"
+   ],
+   "puntos": 15
   },
   {
    "producto": "Mallix 2x1 - Malla Mosquitera Magnetica Ventana 150 cm x 180 cm",
@@ -229,33 +286,6 @@
     "pagaentucasachile.com",
     "pulperiaurbana.cl",
     "tendflux.store"
-   ],
-   "puntos": 15
-  },
-  {
-   "producto": "PROMO 6x1 Moldes Antiadherentes de Silicona para Freidora de Aire",
-   "tienda": "laprochile.com",
-   "url": "https://laprochile.com/products/promo-6x1-moldes-antiadherentes-de-silicona-para-freidora-de-aire",
-   "precio_tienda": 22900,
-   "puesto_en_tienda": 2,
-   "creado": "2025-07-07",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 71099,
-    "nombre": "Pack Molde para Molde Freidora de Aire",
-    "costo": 4500,
-    "stock": 100,
-    "proveedor_id": 11394,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/71099/1759770054WhatsApp%20Image%202024-04-26%20at%2011.37.59%20(3).jpeg",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 0.95,
-   "otros_en_dropi": 0,
-   "tiendas": [
-    "laprochile.com",
-    "yoloquiero.cl"
    ],
    "puntos": 15
   },
@@ -343,32 +373,6 @@
    "puntos": 15
   },
   {
-   "producto": "MOCHILA DE VIAJE CARRY ON PRO 38L",
-   "tienda": "mennt.cl",
-   "url": "https://mennt.cl/products/mochila-maleta-expandible-all-in-one",
-   "precio_tienda": 59990,
-   "puesto_en_tienda": 1,
-   "creado": "2021-11-08",
-   "unidades": 1,
-   "vender_a": 59990.0,
-   "costo_max_unidad": 16700,
-   "dropi": {
-    "id": 37688,
-    "nombre": "Mochila de viaje 3 en 1",
-    "costo": 4800,
-    "stock": 163,
-    "proveedor_id": 2924,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/37688/17310630305dd89974a78a493e3e3d6753cbe5af15-b9420667c691cac77017102569736364-480-0.jpg",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 0,
-   "tiendas": [
-    "mennt.cl"
-   ],
-   "puntos": 15
-  },
-  {
    "producto": "PROMO 2x1 Amplificador de Pantalla de Celular",
    "tienda": "laprochile.com",
    "url": "https://laprochile.com/products/promo-2x1-amplificador-de-pantalla-de-celular",
@@ -423,6 +427,34 @@
    "puntos": 14
   },
   {
+   "producto": "Freidora de Aire LCD Pantalla Táctil 6 LITROS XL",
+   "tienda": "comprayatienda.com",
+   "url": "https://comprayatienda.com/products/freidora-de-aire-lcd-pantalla-tactil-6-litros-xl",
+   "precio_tienda": 35990,
+   "puesto_en_tienda": 23,
+   "creado": "2024-07-02",
+   "unidades": 2,
+   "vender_a": 59990,
+   "costo_max_unidad": 8300,
+   "dropi": {
+    "id": 71099,
+    "nombre": "Pack Molde para Molde Freidora de Aire",
+    "costo": 4500,
+    "stock": 100,
+    "proveedor_id": 11394,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/71099/1759770054WhatsApp%20Image%202024-04-26%20at%2011.37.59%20(3).jpeg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.69,
+   "otros_en_dropi": 0,
+   "tiendas": [
+    "comprayatienda.com",
+    "laprochile.com",
+    "yoloquiero.cl"
+   ],
+   "puntos": 14
+  },
+  {
    "producto": "🔥OFERTA Pack 2 Adaptadores: Cortador de placas + Sierra Caladora",
    "tienda": "tiendaaunclickchile.com",
    "url": "https://tiendaaunclickchile.com/products/accesorios-para-taladro-cortador-de-placas-sierra-caladora",
@@ -473,6 +505,60 @@
    "tiendas": [
     "gygcostore.com",
     "innovartesantiago.com"
+   ],
+   "puntos": 14
+  },
+  {
+   "producto": "Aire acondicionado CLIMASMART 2 en 1 Frío y Calor❄️🔥",
+   "tienda": "innovartesantiago.com",
+   "url": "https://innovartesantiago.com/products/aire-acondicionado-climasmart-2-en-1-frio-y-calor",
+   "precio_tienda": 24990,
+   "puesto_en_tienda": 4,
+   "creado": "2025-06-11",
+   "unidades": 3,
+   "vender_a": 59990,
+   "costo_max_unidad": 5500,
+   "dropi": {
+    "id": 103074,
+    "nombre": "Mini Aire Acondicionado Humidificador",
+    "costo": 4590,
+    "stock": 100,
+    "proveedor_id": 339841,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/103074/17724514401772300986FS-013-3.jpg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.65,
+   "otros_en_dropi": 2,
+   "tiendas": [
+    "comprayatienda.com",
+    "innovartesantiago.com"
+   ],
+   "puntos": 14
+  },
+  {
+   "producto": "Mini Aspiradora Inalámbrica 3 en 1 para Auto y Hogar",
+   "tienda": "andeshopping.com",
+   "url": "https://andeshopping.com/products/mini-aspiradora-de-auto-portatil",
+   "precio_tienda": 19990,
+   "puesto_en_tienda": 6,
+   "creado": "2026-11-22",
+   "unidades": 3,
+   "vender_a": 49990,
+   "costo_max_unidad": 2900,
+   "dropi": {
+    "id": 10383,
+    "nombre": "MINI ASPIRADORA",
+    "costo": 2500,
+    "stock": 840,
+    "proveedor_id": 1098,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/10383/1704680797116473920_1.jpeg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 9,
+   "tiendas": [
+    "andeshopping.com",
+    "pagaentucasachile.com"
    ],
    "puntos": 14
   },
@@ -587,6 +673,33 @@
    "puntos": 13
   },
   {
+   "producto": "SixPackPro \"Súper Rueda Abdominal\"",
+   "tienda": "1clickstore.cl",
+   "url": "https://1clickstore.cl/products/sixpackpro-super-rueda-abdominal",
+   "precio_tienda": 29990,
+   "puesto_en_tienda": 11,
+   "creado": "2024-11-03",
+   "unidades": 2,
+   "vender_a": 49990,
+   "costo_max_unidad": 4400,
+   "dropi": {
+    "id": 75491,
+    "nombre": "Rueda De Ejercicios Abdominales",
+    "costo": 3200,
+    "stock": 1000,
+    "proveedor_id": 133822,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/75491/176125513817297438252-1.png",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.65,
+   "otros_en_dropi": 3,
+   "tiendas": [
+    "1clickstore.cl",
+    "buypepo.com"
+   ],
+   "puntos": 13
+  },
+  {
    "producto": "MarbleWrap™ 🖤 - Papel adhesivo efecto mármol ✨",
    "tienda": "buypepo.com",
    "url": "https://buypepo.com/products/papel-adhesivo-efecto-marmol",
@@ -642,30 +755,30 @@
    "puntos": 13
   },
   {
-   "producto": "Pistola Agua Alta Presión Lavado",
+   "producto": "Cepillo Eléctrico para mascotas",
    "tienda": "gygcostore.com",
-   "url": "https://gygcostore.com/products/pistola-agua-alta-presion-lavado",
-   "precio_tienda": 28990,
+   "url": "https://gygcostore.com/products/cepillo-electrico-para-mascotas",
+   "precio_tienda": 27990,
    "puesto_en_tienda": null,
-   "creado": "2026-11-25",
+   "creado": "2026-11-30",
    "unidades": 2,
    "vender_a": 49990,
    "costo_max_unidad": 4400,
    "dropi": {
-    "id": 126140,
-    "nombre": "Pistola 3 en 1 alta presion",
-    "costo": 4000,
-    "stock": 272,
-    "proveedor_id": 18138,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/126140/17796849191000669415.webp",
+    "id": 24792,
+    "nombre": "🎁 Cepillo vapor para  mascota",
+    "costo": 2500,
+    "stock": 1594,
+    "proveedor_id": 2924,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/24792/1785498017images%20(1).png",
     "venta_estimada": null
    },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 8,
+   "parecido_nombre": 0.89,
+   "otros_en_dropi": 24,
    "tiendas": [
-    "alinclusivechile.com",
+    "andeshopping.com",
     "gygcostore.com",
-    "trendochile.cl"
+    "yoloquiero.cl"
    ],
    "puntos": 13
   },
@@ -752,34 +865,6 @@
    "puntos": 13
   },
   {
-   "producto": "ALMOHADA CERVICAL NUEVA PRO",
-   "tienda": "tendflux.store",
-   "url": "https://tendflux.store/products/c-almohada-cervical-nueva-pro-gris",
-   "precio_tienda": 34990,
-   "puesto_en_tienda": null,
-   "creado": "2026-07-04",
-   "unidades": 2,
-   "vender_a": 59990,
-   "costo_max_unidad": 8300,
-   "dropi": {
-    "id": 112040,
-    "nombre": "ALMOHADA CERVICAL",
-    "costo": 5108,
-    "stock": 1015,
-    "proveedor_id": 372243,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/112040/1775652352WhatsApp%20Image%202026-04-08%20at%2008.44.26.jpeg",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 16,
-   "tiendas": [
-    "innovartesantiago.com",
-    "pulperiaurbana.cl",
-    "tendflux.store"
-   ],
-   "puntos": 13
-  },
-  {
    "producto": "SolarClip Pro — Pack de 3 Lámparas Solares con Sensor de Movimiento | ",
    "tienda": "tendflux.store",
    "url": "https://tendflux.store/products/solarclip-pro",
@@ -808,6 +893,58 @@
    "puntos": 13
   },
   {
+   "producto": "Pack Led Solar Camara 3X1",
+   "tienda": "1clickstore.cl",
+   "url": "https://1clickstore.cl/products/led-solar-camara",
+   "precio_tienda": 29990,
+   "puesto_en_tienda": 4,
+   "creado": "2025-10-11",
+   "unidades": 2,
+   "vender_a": 49990,
+   "costo_max_unidad": 4400,
+   "dropi": {
+    "id": 61410,
+    "nombre": "Lampara Solar Led Modelo Camara",
+    "costo": 4000,
+    "stock": 188,
+    "proveedor_id": 133822,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/61410/175120854517059697481_8258376d-8ebd-44e2-8ba9-9ba0c5.jpg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.9,
+   "otros_en_dropi": 13,
+   "tiendas": [
+    "1clickstore.cl"
+   ],
+   "puntos": 13
+  },
+  {
+   "producto": "Pistola Masajeadora Pro con 6 velocidades + ENVÍO GRATIS",
+   "tienda": "vitalo.cl",
+   "url": "https://vitalo.cl/products/pistola-masajeadora-con-30-velocidades-1",
+   "precio_tienda": 34990,
+   "puesto_en_tienda": 4,
+   "creado": "2025-05-12",
+   "unidades": 2,
+   "vender_a": 59990,
+   "costo_max_unidad": 8300,
+   "dropi": {
+    "id": 26135,
+    "nombre": "Pistola Masajeadora",
+    "costo": 7800,
+    "stock": 72,
+    "proveedor_id": 40544,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/26135/171927583413-2.png",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 3,
+   "tiendas": [
+    "vitalo.cl"
+   ],
+   "puntos": 13
+  },
+  {
    "producto": "GlowCurtain™ ✨ - Cortina de luces decorativa 💡",
    "tienda": "buypepo.com",
    "url": "https://buypepo.com/products/luces-de-cortina-luz-amarillo-de-3x2-m",
@@ -832,33 +969,6 @@
     "buypepo.com",
     "coloresshop.com",
     "trendochile.cl"
-   ],
-   "puntos": 12
-  },
-  {
-   "producto": "NestRack™ | Organizador 2 niveles p",
-   "tienda": "tiendafaroexpress.com",
-   "url": "https://tiendafaroexpress.com/products/lavaplatos-escurridor-2-niveles",
-   "precio_tienda": 46990,
-   "puesto_en_tienda": null,
-   "creado": "2026-10-19",
-   "unidades": 1,
-   "vender_a": 46990,
-   "costo_max_unidad": 6400,
-   "dropi": {
-    "id": 127692,
-    "nombre": "Organizador de Baño 3 Niveles",
-    "costo": 5490,
-    "stock": 334,
-    "proveedor_id": 239335,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/127692/1780197260Hbec743ea950740959b7afdc9cf2fd7d1t.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 0.87,
-   "otros_en_dropi": 1,
-   "tiendas": [
-    "globalgoods.cl",
-    "tiendafaroexpress.com"
    ],
    "puntos": 12
   },
@@ -942,110 +1052,6 @@
     "laprochile.com"
    ],
    "puntos": 12
-  },
-  {
-   "producto": "Pack 60 pastillas limpia lavadora - Deja Tu Lavadora como Nueva",
-   "tienda": "tiendavalkyria.com",
-   "url": "https://tiendavalkyria.com/products/pack-36-pastillas-limpia-lavadora-elimina-bacterias-1",
-   "precio_tienda": 24990,
-   "puesto_en_tienda": 1,
-   "creado": "2025-02-13",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 55782,
-    "nombre": "Pack 60 Pastillas Limpia Lavadora",
-    "costo": 4500,
-    "stock": 866,
-    "proveedor_id": 133822,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/55782/17804168581770989718pastilla-dropicup.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 2,
-   "tiendas": [
-    "tiendavalkyria.com"
-   ],
-   "puntos": 12
-  },
-  {
-   "producto": "2x1 Lentes One Power ORIGINAL +  estuche protector de regalo🎁  – Visió",
-   "tienda": "pagaentucasachile.com",
-   "url": "https://pagaentucasachile.com/products/lentes-one-power-reader-winner",
-   "precio_tienda": 25990,
-   "puesto_en_tienda": 3,
-   "creado": "2026-04-07",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 172736,
-    "nombre": "Lentes One power",
-    "costo": 3980,
-    "stock": 600,
-    "proveedor_id": 373503,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/172736/c0ac3981-0c6b-48b7-967a-115729410d6d.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 3,
-   "tiendas": [
-    "pagaentucasachile.com"
-   ],
-   "puntos": 12
-  },
-  {
-   "producto": "ActiveTone Plus - Electro estimulador 3 en 1 - Apoya la tonificación m",
-   "tienda": "buenacompraonline.com",
-   "url": "https://buenacompraonline.com/products/producto124",
-   "precio_tienda": 31990,
-   "puesto_en_tienda": 6,
-   "creado": "2026-03-26",
-   "unidades": 2,
-   "vender_a": 54990,
-   "costo_max_unidad": 6300,
-   "dropi": {
-    "id": 10084,
-    "nombre": "ELECTRO ESTIMULADOR",
-    "costo": 5000,
-    "stock": 346,
-    "proveedor_id": 6013,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/10084/1704397800640.webp",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 1,
-   "tiendas": [
-    "buenacompraonline.com"
-   ],
-   "puntos": 12
-  },
-  {
-   "producto": "Linterna Táctica Multiuso 4 en 1 - Recargable y de Emergencia",
-   "tienda": "coloresshop.com",
-   "url": "https://coloresshop.com/products/linterna-tactica",
-   "precio_tienda": 21990,
-   "puesto_en_tienda": 2,
-   "creado": "2024-07-02",
-   "unidades": 3,
-   "vender_a": 54990,
-   "costo_max_unidad": 4200,
-   "dropi": {
-    "id": 45909,
-    "nombre": "Linterna Tactica Led Recargable",
-    "costo": 4000,
-    "stock": 800,
-    "proveedor_id": 113653,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/45909/1733678801Screenshot%202024-12-08%20at%2014-16-22%20Linterna%20Táctica%20Led%20Zoom%20Ajustable%20Cuotas%20sin%20interés.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 0.93,
-   "otros_en_dropi": 14,
-   "tiendas": [
-    "coloresshop.com"
-   ],
-   "puntos": 12
   }
  ],
  "revisados": {
@@ -1123,6 +1129,16 @@
    "fecha": "2026-12-22",
    "nombre": "Parasol Plegable Para Parabrisas",
    "resultado": "nada: parasol tipo paraguas en ML desde $4.645"
+  },
+  "34353": {
+   "fecha": "2026-12-22",
+   "nombre": "Mini masajeador eléctrico para cuello",
+   "resultado": "nada: no es el mismo: el de Dropi es un parche TENS (pulsos eléctricos, prohibido) y la tienda vende un masajeador de hombros shiatsu"
+  },
+  "37688": {
+   "fecha": "2026-12-22",
+   "nombre": "Mochila de viaje 3 en 1",
+   "resultado": "nada: no es el mismo: el de Dropi es un bolso plegable de tela y la tienda vende una mochila carry on rígida de 38 L"
   }
  }
 }
