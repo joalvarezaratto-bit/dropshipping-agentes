@@ -3546,6 +3546,76 @@
     "Taladro de impacto Tasbel con accesorios: 2 tiendas a $44.990-45.990 en su web, sin anuncios de 30 días encontrados"
    ],
    "resumen": "Se encontró el adaptador de bidé para WC sin enchufe: Bizoni lo anuncia hace 4 meses a $69.990 y es su más vendido. Pasa la cuenta a $54.990 con precio mayorista, pero MercadoLibre tiene parecidos desde $14.790: ese es el riesgo principal."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "06:32",
+   "fuentes": [
+    "meta CL precio ('\"49.990\" pagas al recibir' ~10, '\"54.990\" envío gratis' ~54, '\"47.990\"' ~310, '\"59.990\" envío gratis todo chile' ~71, '\"45.990\" pagas al recibir' ~14) y frases ('\"pagas al recibir\" batería' ~390, '\"paga al recibir\" masajeador' ~470, 'barre trapea pagas al recibir')",
+    "meta CL producto (set de herramientas, foco solar exterior, cerradura digital, timbre cámara, pistola masajeadora, aspiradora ácaros, robot limpiavidrios, plancha vapor portátil, audífonos traductor, gafas inteligentes, cámara ampolleta, cámara solar 4G)",
+    "meta banco CL, MX, CO, PE",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 7 tiendas; catálogo suelto de otras 7",
+    "aliexpress más vendidos (mini plancha a vapor, herramienta auto, cámara foco wifi E27, cámara solar 4G)",
+    "made-in-china (cámara ampolleta E27 US$4,99-15, MOQ 10-100)",
+    "mercadolibre CL (cámara ampolleta, cámara solar 4G)"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "CO",
+    "PE"
+   ],
+   "leidos": 1000,
+   "leidos_nota": "aproximado",
+   "fuera_por_precio": 3,
+   "tiendas_espiadas": [
+    "buenasofertas.shop",
+    "goldenfy.cl",
+    "bienbuenochile.com",
+    "coloresshop.com",
+    "tiendavalkyria.com",
+    "laprochile.com",
+    "olimantech.cl"
+   ],
+   "senales": {
+    "ESTABLE": 13,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "repisa sin perforar CL",
+    "masajeador de pies CL",
+    "audífonos conducción ósea CL",
+    "pistola masajeadora CL",
+    "timbre con cámara CL",
+    "compresor de aire portátil MX/PE",
+    "nivel láser MX",
+    "hidrolavadora inalámbrica CO",
+    "comedero automático CO",
+    "sopladora inalámbrica PE",
+    "cámara ampolleta wifi CL/CO/MX",
+    "plancha a vapor portátil CL",
+    "foco solar exterior CL"
+   ],
+   "banco_nota": "tiendas contadas solo entre los anuncios leídos (no todos); en las búsquedas grandes pueden ser más",
+   "packs": [
+    "Foco cámara 360 (ampolleta)",
+    "Secadora portátil Evana",
+    "Limpiador de vapor 2800w"
+   ],
+   "espera": [
+    "E-013"
+   ],
+   "candidatos": [],
+   "dropdata": "no tocaba: se lee en la primera ronda después de las 9:00",
+   "debiles": [
+    "Cámara wifi tipo ampolleta E27, pack x2: Nexora la vende 2x1 a $46.499 (anuncios desde 2026-11-22, https://www.facebook.com/ads/library/?id=29441669572183199), Vitrishop $30.990 una (desde 2026-11-22, id 1673885057475806), SpaceNova $39.990 (desde 19-dic); en Colombia Corono tienda desde 2026-08-11 (id 1027704993304828). No sirve: MercadoLibre vende el pack x2 a $14.987-16.191 y la suelta a $7.290 (+10 mil vendidas), y con AliExpress a $11.500 c/u el pack a $49.990 deja -1% en el escenario medio",
+    "Mini plancha a vapor (ya vista): ahora 6 tiendas en Chile, 3 con 30+ días (Lapro desde 2026-08-05, id 1749425806252476), pero a $19.990-29.999 y Control Tech da 2 por $41.990: el pack no llega a $45.000",
+    "Cámara solar 4G con chip: Hogar Seguro desde 2026-09-15 (id 2080093182647418); se vende homologada por Subtel, MercadoLibre desde $52.680 y AliExpress $48.500-62.300 las más vendidas: no da",
+    "Foco solar 2000W con pedestal: Olimantech $59.990, una tienda y anuncios desde 9-dic → E-013"
+   ],
+   "resumen": "Ronda sin candidatos. La mejor señal fue la cámara tipo ampolleta en pack de 2 (Nexora $46.499, 30 días de anuncios, y varias tiendas en Colombia), pero MercadoLibre vende el mismo tipo de pack a unos $15.000. Queda en espera el foco solar con pedestal de Olimantech (E-013, 8 de enero)."
   }
  ],
  "candidatos": [
@@ -6659,7 +6729,7 @@
    "nombre": "Detodo",
    "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {
@@ -6673,7 +6743,7 @@
    "nombre": "Goldenfy",
    "url": "https://goldenfy.cl",
    "desde": "2026-08-25",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta · 2026-12-20 21:40: primer espía (204 con detalle); todo el catálogo aparece creado el 2026-12-19 (recargado) y el top 25 es casi todo suplementos, cosmética y joyas (prohibidos o bajo $30 mil): nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
   },
   {
@@ -6701,7 +6771,7 @@
    "nombre": "Mega Mercado",
    "url": "https://bienbuenochile.com",
    "desde": "",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: sin url conocida; vende suplementos/EMS (prohibido): no seguir · 2026-12-21: mismo catálogo que Detodo (buenasofertas.shop), casi todo suplementos"
   },
   {
@@ -6722,7 +6792,7 @@
    "nombre": "Colores Shop",
    "url": "https://coloresshop.com",
    "desde": "2026-11-10",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:50: casi todo cosmética a $22–26 mil (proyector planetas $22.990); no se guardó historial (nada en rango) · 2026-12-21: 239 productos, top todo $20–26 mil (cosmética, plantillas, linterna); en rango solo dron $44.990 de 2024; no se guardó historial"
   },
   {
@@ -6820,14 +6890,14 @@
    "nombre": "Tienda Valkyria",
    "url": "https://tiendavalkyria.com",
    "desde": "2026-07-21",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "agregada 2026-12-20 desde Meta CL (máquina de boxeo / mini motosierra) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 53 productos; NUEVO pantalla flexible LED para auto $34.990 (vigilar)"
   },
   {
    "nombre": "Lapro Chile",
    "url": "https://laprochile.com",
    "desde": "2026-08-06",
-   "revisada": "2026-12-21",
+   "revisada": "2026-12-22",
    "nota": "agregada 2026-12-21 desde Meta CL 'máquina de coser portátil' (6 anuncios desde 6-ago); 49 productos; máquina de coser de mano $24.900 creada 2026-08-05"
   },
   {
@@ -6885,6 +6955,13 @@
    "desde": "2026-09-05",
    "revisada": "2026-12-22",
    "nota": "agregada 2026-12-22 desde Meta CL; 73 productos a $20-30 mil; malla de sombra 3x3 $29.990 puesto 5"
+  },
+  {
+   "nombre": "Olimantech",
+   "url": "https://www.olimantech.cl",
+   "desde": "2026-12-09",
+   "revisada": "2026-12-22",
+   "nota": "nueva 2026-12-22: focos y cámaras solares; en rango foco solar 2000W con pedestal $59.990 (puesto 4) y foco 300W $49.990 (puesto 6)"
   }
  ]
 }

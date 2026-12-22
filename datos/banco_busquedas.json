@@ -395,6 +395,16 @@
      "fecha": "2026-12-21",
      "tiendas": 24,
      "con_30_dias": 10
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 3
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 2
     }
    }
   },
@@ -735,6 +745,11 @@
      "fecha": "2026-12-21",
      "tiendas": 8,
      "con_30_dias": 6
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -772,6 +787,11 @@
      "fecha": "2026-12-21",
      "tiendas": 16,
      "con_30_dias": 11
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 16,
+     "con_30_dias": 16
     }
    }
   },
@@ -799,6 +819,11 @@
      "fecha": "2026-12-20",
      "tiendas": 2,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 3
     }
    }
   },
@@ -918,7 +943,13 @@
   {
    "t": "repisa sin perforar",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "lámpara solar exterior",
@@ -938,7 +969,13 @@
   {
    "t": "timbre con cámara",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "purificador de aire",
@@ -1260,7 +1297,13 @@
   {
    "t": "audífonos conducción ósea",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 1,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "reloj inteligente",
@@ -1355,12 +1398,24 @@
   {
    "t": "masajeador de pies",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 5,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "pistola masajeadora",
    "cat": "personal",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "cepillo eléctrico limpieza",
@@ -1422,6 +1477,11 @@
     "CL": {
      "fecha": "2026-12-21",
      "tiendas": 1,
+     "con_30_dias": 0
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
      "con_30_dias": 0
     }
    }
@@ -1943,6 +2003,49 @@
      "fecha": "2026-12-22",
      "tiendas": 0,
      "con_30_dias": 0
+    }
+   }
+  },
+  {
+   "t": "cámara ampolleta wifi",
+   "cat": "tecnologia",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 2
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 9,
+     "con_30_dias": 4
+    },
+    "MX": {
+     "fecha": "2026-12-22",
+     "tiendas": 3,
+     "con_30_dias": 1
+    }
+   }
+  },
+  {
+   "t": "plancha a vapor portátil",
+   "cat": "hogar",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 6,
+     "con_30_dias": 3
+    }
+   }
+  },
+  {
+   "t": "foco solar exterior",
+   "cat": "hogar",
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 5,
+     "con_30_dias": 4
     }
    }
   }
