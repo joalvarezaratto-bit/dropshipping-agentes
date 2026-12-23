@@ -4116,6 +4116,95 @@
     "Ventilador/calefactor 2 en 1 (E-005): en Dropdata aparece otro proveedor, Xiuju ID 93273 a $11.000 (96 ventas hoy), justo el costo que pedía la cuenta; falta confirmar que es el mismo modelo"
    ],
    "resumen": "Ronda sin candidatos. Lo único con venta fuerte y sin copia barata fue la aspiradora lava alfombras, pero pesa 4,2 kg y su costo mayorista no deja ganancia. Packs, cruce con Dropi y búsquedas de precio en Meta volvieron a caer por MercadoLibre o por estar bajo $45.000."
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "10:25",
+   "fuentes": [
+    "mercadolibre al revés, barrido rápido de 12 categorías (sin captcha)",
+    "meta banco PE (luces interior auto inalámbricas ~1, dispensador de agua eléctrico ~11, clóset armable ~3, bebedero para mascotas ~7) y CO (llave de impacto inalámbrica ~63, trapeador giratorio ~17, set de regalo hombre ~450; cortapelo inalámbrico no cargó)",
+    "meta CL precio ('\"50.990\" pagas al recibir' ~100, '\"52.990\" pagas al recibir' ~8, '\"47.990\" pagas al recibir' ~14, '\"54.990\" envío gratis garantía' ~16; '\"58.990\" pagas al recibir' no cargó)",
+    "meta CL producto ('te subes al auto y es un horno' ~17: ventilador 12V de Kikora; 'cosedora de sacos' 0; PrimeLab climatizador de pared)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 3 tiendas",
+    "packs: 3 revisados",
+    "dropi (foto del 23-dic): 2 revisados",
+    "made-in-china (cosedora de sacos GK9: US$65 FOB)",
+    "aliexpress más vendidos (auto): solo luces LED y ampolletas bajo $5.000; Amazon Movers & Shakers: sitio no permitido en este navegador, se saltó"
+   ],
+   "paises": [
+    "CL",
+    "PE",
+    "CO"
+   ],
+   "leidos": 1700,
+   "leidos_nota": "aproximado: ~1.400 publicaciones de MercadoLibre, ~210 anuncios de Meta, 224 productos de 3 tiendas, 12 de AliExpress, 8 de Made-in-China",
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tiendafaroexpress.com",
+    "buenasofertas.shop"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 1,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "luces interior auto inalámbricas PE",
+    "dispensador de agua eléctrico PE",
+    "clóset armable PE",
+    "bebedero para mascotas PE",
+    "llave de impacto inalámbrica CO",
+    "trapeador giratorio CO",
+    "set de regalo hombre CO"
+   ],
+   "packs": [
+    "Base de maquillaje (prohibido: cosmético)",
+    "Dr. Melaxin (prohibido: cosmético)",
+    "Cuchillo pelador 2x1 (pack sin sentido)"
+   ],
+   "espera": [
+    "E-005 (nota: tercera tienda con pack, PrimeLab)"
+   ],
+   "filtro_ml": {
+    "revisados": 4,
+    "NO": 3
+   },
+   "ml_piso": [
+    "bandas elásticas",
+    "máquina de abdominales",
+    "lámpara luna 3d",
+    "reloj táctico",
+    "clóset armable",
+    "aspiradora robot",
+    "atornillador eléctrico",
+    "máscara de soldar automática",
+    "cortapelo inalámbrico",
+    "depiladora eléctrica",
+    "cámara de retroceso",
+    "partidor de batería"
+   ],
+   "ml_piso_revisados": [
+    "MLC59511216",
+    "MLC38771295",
+    "MLC3903952334",
+    "MLC27617480",
+    "MLC2907610514",
+    "MLC21689124"
+   ],
+   "dropi": [
+    "126140",
+    "10364"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Máquina cosedora de sacos portátil GK9-2: +1.000 vendidos a $49.990 en MercadoLibre sin copia más barata (https://articulo.mercadolibre.cl/MLC-21689124), pero el mayorista parte en US$65 FOB (made-in-china.com) contra un tope de $8.800 y nadie la anuncia en Meta CL: se cae por costo",
+    "Ventilador 12V para auto (Kikora): 17 anuncios desde 27-nov-2026 (id 1523849429809878), una sola tienda, $19.990 y de verano: fuera por precio; el pack no tiene sentido",
+    "Climatizador de pared 2 en 1 (E-005): tercera tienda con pack, PrimeLab 2 por $49.990 desde 11-dic-2026 (id 1698624321674428); sigue en espera hasta el 16-ene",
+    "Llave de impacto inalámbrica: 12 tiendas en Colombia (3 con 30+ días, Titanio Herramientas desde 23-jul-2026), pero en Chile el filtro de MercadoLibre ya dio NO (rival equivalente $41.375)"
+   ],
+   "resumen": "Ronda sin candidatos. Lo que tiene venta probada y precio en rango se cae por MercadoLibre (taladros, llave de impacto, máscara de soldar desde $5.593) o por costo (cosedora de sacos, US$65 mayorista). Sin tareas, pistas ni esperas vencidas."
   }
  ],
  "candidatos": [
@@ -7117,21 +7206,21 @@
    "nombre": "Pulpería Urbana",
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
-   "revisada": "2026-12-22",
+   "revisada": "2026-12-23",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy) · 2026-12-22 03:45: espiada (URLs públicas en Python); 8 ESTABLE, nada nuevo en rango (Trituramax $49.990 puesto 14) · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango"
   },
   {
    "nombre": "Faro Express",
    "url": "https://tiendafaroexpress.com",
    "desde": "2026-07-29",
-   "revisada": "2026-12-22",
+   "revisada": "2026-12-23",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:40 (31 productos guardados, reducido; prueba un producto nuevo casi cada día a $26–40 mil; top: grifo 360, cortacésped con rueda $48.990 98 días, taladro 2 bat $39.990) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
   },
   {
    "nombre": "Detodo",
    "url": "https://buenasofertas.shop",
    "desde": "2026-06-04",
-   "revisada": "2026-12-22",
+   "revisada": "2026-12-23",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · 2026-12-18: detodo.cl está en construcción (\"vuelve pronto\"), products.json sin precios: no es la tienda de los anuncios; buscar la url real en Meta · 2026-12-18 21:50: url real encontrada en Meta CL (\"54.990 pagas al recibir\", anuncio desde 25-oct): buenasofertas.shop; catálogo = suplementos/tés (prohibidos), bisutería y ganchos baratos; su colección de más vendidos no ordena (1 producto): sin historial útil"
   },
   {

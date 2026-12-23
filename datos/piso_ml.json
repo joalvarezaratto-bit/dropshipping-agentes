@@ -368,7 +368,7 @@
   },
   "camara de retroceso": {
    "fecha": "2026-12-23",
-   "leidos_A": 66,
+   "leidos_A": 67,
    "leidos_B": 66,
    "barato": 0,
    "abierto": 0,
@@ -376,18 +376,18 @@
   },
   "atornillador electrico": {
    "fecha": "2026-12-23",
-   "leidos_A": 64,
-   "leidos_B": 64,
+   "leidos_A": 65,
+   "leidos_B": 65,
    "barato": 3,
-   "abierto": 1,
+   "abierto": 0,
    "rapido": true
   },
   "mascara de soldar automatica": {
    "fecha": "2026-12-23",
-   "leidos_A": 52,
+   "leidos_A": 50,
    "leidos_B": 58,
    "barato": 0,
-   "abierto": 1,
+   "abierto": 0,
    "rapido": true
   },
   "cortina antimosquitos": {
@@ -399,7 +399,7 @@
    "rapido": true
   },
   "closet armable": {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "leidos_A": 49,
    "leidos_B": 64,
    "barato": 0,
@@ -673,7 +673,7 @@
   "cortapelo inalambrico": {
    "fecha": "2026-12-23",
    "leidos_A": 63,
-   "leidos_B": 63,
+   "leidos_B": 65,
    "barato": 2,
    "abierto": 2,
    "rapido": true
@@ -682,8 +682,8 @@
    "fecha": "2026-12-23",
    "leidos_A": 52,
    "leidos_B": 65,
-   "barato": 2,
-   "abierto": 2,
+   "barato": 1,
+   "abierto": 0,
    "rapido": true
   },
   "rueda abdominal": {
@@ -695,19 +695,19 @@
    "rapido": true
   },
   "bandas elasticas": {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "leidos_A": 52,
-   "leidos_B": 63,
-   "barato": 0,
-   "abierto": 2,
+   "leidos_B": 61,
+   "barato": 2,
+   "abierto": 0,
    "rapido": true
   },
   "partidor de bateria": {
    "fecha": "2026-12-23",
-   "leidos_A": 56,
-   "leidos_B": 65,
+   "leidos_A": 58,
+   "leidos_B": 64,
    "barato": 8,
-   "abierto": 1,
+   "abierto": 0,
    "rapido": true
   },
   "organizador de zapatos": {
@@ -796,6 +796,38 @@
    "leidos_B": 55,
    "barato": 3,
    "abierto": 0,
+   "rapido": true
+  },
+  "maquina de abdominales": {
+   "fecha": "2026-12-23",
+   "leidos_A": 52,
+   "leidos_B": 59,
+   "barato": 1,
+   "abierto": 3,
+   "rapido": true
+  },
+  "lampara luna 3d": {
+   "fecha": "2026-12-23",
+   "leidos_A": 48,
+   "leidos_B": 62,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "reloj tactico": {
+   "fecha": "2026-12-23",
+   "leidos_A": 56,
+   "leidos_B": 65,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "aspiradora robot": {
+   "fecha": "2026-12-23",
+   "leidos_A": 56,
+   "leidos_B": 58,
+   "barato": 0,
+   "abierto": 2,
    "rapido": true
   }
  },
@@ -1082,7 +1114,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 49990,
    "costo_max": 8800,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: sin copia barata en MercadoLibre (la más barata es esta, $49.990, +1.000 vendidos) pero el costo no da: mayorista GK9 US$65 FOB en made-in-china.com (tope $8.800); sin anuncios en Meta CL",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 1000,
@@ -1212,7 +1246,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 58690,
    "costo_max": 15700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: filtro de MercadoLibre NO vigente (taladro inalámbrico 2 baterías: rival desde $18.490)",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 5000,
@@ -1238,7 +1274,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 59990,
    "costo_max": 16700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: filtro de MercadoLibre NO vigente (llave de impacto 2 baterías: rival equivalente $41.375)",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 1000,
@@ -1250,7 +1288,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 51349,
    "costo_max": 9900,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: máscara de soldar fotosensible sin marca desde $5.593 en MercadoLibre (+10.000 vendidos a $7.890, MLC24149887); la cara es marca Indura",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 500,
@@ -1668,7 +1708,9 @@
    "fecha": "2026-12-23",
    "venderlo_a": 59990,
    "costo_max": 16700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: filtro de MercadoLibre NO vigente (llave de impacto 2 baterías: rival equivalente $41.375)",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 1000,
@@ -1680,7 +1722,9 @@
    "fecha": "2026-12-23",
    "venderlo_a": 59990,
    "costo_max": 16700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: máscara de soldar fotosensible sin marca desde $5.593 en MercadoLibre (+10.000 vendidos a $7.890, MLC24149887); la cara es marca Indura",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 5000,
@@ -1802,6 +1846,90 @@
    "fecha": "2026-12-23",
    "venderlo_a": 59990,
    "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 59845,
+   "id": "MLC2631051036",
+   "titulo": "Máquina Abdominales De Ejercicios Banda Elasticos Izi Life",
+   "busqueda": "maquina de abdominales",
+   "fecha": "2026-12-23",
+   "venderlo_a": 58990,
+   "costo_max": 15900,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.7,
+   "precio": 59990,
+   "id": "MLC2425559778",
+   "titulo": "Banco de Pesas Reclinable Easy Fit Elite-1052 con Bandas y 7 Posiciones",
+   "busqueda": "maquina de abdominales",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.9,
+   "precio": 64990,
+   "id": "MLC38225144",
+   "titulo": "Barra Abdominales Muralla Brazos Dominada Fitness Metinca Color Negro",
+   "busqueda": "maquina de abdominales",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.5,
+   "precio": 69990,
+   "id": "MLC4682963098",
+   "titulo": "Aspiradora Robot D690 Blanco",
+   "busqueda": "aspiradora robot",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.4,
+   "precio": 75489,
+   "id": "MLC69126835",
+   "titulo": "Aspiradora De Agua Lava Alfombras Tapiz Pisos Hogar 750W",
+   "busqueda": "aspiradora robot",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 64000,
+   "id": "MLC44716244",
+   "titulo": "Kemei Metalica KM-2011 dorada",
+   "busqueda": "cortapelo inalambrico",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.5,
+   "precio": 52490,
+   "id": "MLC25586824",
+   "titulo": "Gama Afeitadora Inalámbrica Trimmer Gblade Bg W&d Usb Negro",
+   "busqueda": "cortapelo inalambrico",
+   "fecha": "2026-12-23",
+   "venderlo_a": 52490,
+   "costo_max": 10800,
    "estado": "abierto"
   }
  ]

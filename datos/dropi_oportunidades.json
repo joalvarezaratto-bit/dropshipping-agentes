@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-23",
  "nota": "Lista corta: lo vende una tienda chilena espiada y está en Dropi con stock 30+ y un costo que pasa la calculadora. El cruce es por NOMBRE: mirar las fotos, ver si el pack tiene sentido y pasar el filtro de MercadoLibre antes de anotar nada.",
- "total": 254,
+ "total": 253,
  "oportunidades": [
   {
    "producto": "Foco Solar 500W IP66 Sensor de Oscuridad",
@@ -66,70 +66,6 @@
     "tendflux.store"
    ],
    "puntos": 21
-  },
-  {
-   "producto": "Exprimidor Metálico de Jugo de Fruta Saludable",
-   "tienda": "laprochile.com",
-   "url": "https://laprochile.com/products/exprimidor-metalico-de-jugo-de-fruta-saludable",
-   "precio_tienda": 24900,
-   "puesto_en_tienda": 3,
-   "creado": "2025-04-23",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 10364,
-    "nombre": "Exprimidor de Frutas Metálico",
-    "costo": 5000,
-    "stock": 291,
-    "proveedor_id": 6013,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/10364/1704656690ExprimidorManual6_720x723.jpg",
-    "venta_estimada": [
-     7,
-     1
-    ]
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 2,
-   "tiendas": [
-    "buypepo.com",
-    "laprochile.com",
-    "pulperiaurbana.cl"
-   ],
-   "puntos": 19
-  },
-  {
-   "producto": "Pistola Agua Alta Presión Lavado",
-   "tienda": "gygcostore.com",
-   "url": "https://gygcostore.com/products/pistola-agua-alta-presion-lavado",
-   "precio_tienda": 28990,
-   "puesto_en_tienda": null,
-   "creado": "2026-11-25",
-   "unidades": 2,
-   "vender_a": 49990,
-   "costo_max_unidad": 4400,
-   "dropi": {
-    "id": 126140,
-    "nombre": "Pistola 3 en 1 alta presion",
-    "costo": 4000,
-    "stock": 272,
-    "proveedor_id": 18138,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/126140/17796849191000669415.webp",
-    "venta_estimada": [
-     0,
-     1
-    ]
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 6,
-   "tiendas": [
-    "alinclusivechile.com",
-    "comprayatienda.com",
-    "gygcostore.com",
-    "tendflux.store",
-    "trendochile.cl"
-   ],
-   "puntos": 19
   },
   {
    "producto": "6X1 TORNADO Destapa Cañerías Express (SOLO HOY )",
@@ -1159,6 +1095,33 @@
     "trendochile.cl"
    ],
    "puntos": 11
+  },
+  {
+   "producto": "Promo x4 Filtro Atrapa Pelusas para Lavadora",
+   "tienda": "laprochile.com",
+   "url": "https://laprochile.com/products/promo-x4-filtro-atrapa-pelusas-para-lavadora",
+   "precio_tienda": 24900,
+   "puesto_en_tienda": 19,
+   "creado": "2026-10-27",
+   "unidades": 3,
+   "vender_a": 59990,
+   "costo_max_unidad": 5500,
+   "dropi": {
+    "id": 94033,
+    "nombre": "PROMO: PASTILLA PASTILLAS LAVADORA X5",
+    "costo": 4000,
+    "stock": 3726,
+    "proveedor_id": 2924,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/94033/176806689217678865594f318cc3-3b8c-4ccd-aab.jpg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 0.65,
+   "otros_en_dropi": 0,
+   "tiendas": [
+    "goldenfy.cl",
+    "laprochile.com"
+   ],
+   "puntos": 11
   }
  ],
  "revisados": {
@@ -1261,6 +1224,16 @@
    "fecha": "2026-12-23",
    "nombre": "Masajeador de cuello cervical",
    "resultado": "nada: MercadoLibre tiene masajeadores de cuello con calor a $12.000 (+10 mil vendidos); el pack x2 a $59.990 no compite"
+  },
+  "126140": {
+   "fecha": "2026-12-23",
+   "nombre": "Pistola 3 en 1 alta presion",
+   "resultado": "nada: MercadoLibre tiene pistolas de alta presión para manguera desde $3.836 (pack x2 a $49.990 no compite)"
+  },
+  "10364": {
+   "fecha": "2026-12-23",
+   "nombre": "Exprimidor de Frutas Metálico",
+   "resultado": "nada: exprimidor manual metálico en MercadoLibre desde $2.119 (+1.000 vendidos a $4.490); pack x3 sin sentido"
   }
  }
 }
