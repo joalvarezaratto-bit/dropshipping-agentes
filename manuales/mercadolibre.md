@@ -69,6 +69,17 @@ Qué se comprobó ese día, en 4 búsquedas separando avisos de Chile y de afuer
 - **El aviso internacional no es un costo.** El pack de 4 barras LED de 30 cm vale $6.265 en el aviso internacional y **$12.100 + IVA** en AliExpress eligiendo la variante real "30 cm, 4 unidades" (`es.aliexpress.com/item/1005008283354535.html`, 2026-12-23; la portada muestra $2.871, que es 1 barra de 10 cm). Son $3.600 por barra puesta en Chile y en MercadoLibre un vendedor de Chile la vende a $4.490–5.660: no da.
 - **Conclusión para los agentes:** el piso se toma igual, sea de Chile o internacional. Saber de dónde despacha sirve para explicar el motivo, no para subir el precio de la cuenta. Cambiar eso (comparar solo con vendedores de Chile) sería cambiar una regla del dueño.
 
+## 2c. Por qué no pasa nada todavía: se midió el 2026-12-23
+El dueño preguntó si había que ajustar las reglas. Se probó con los datos guardados (`datos/ml_caza.json`, `datos/dropi_oportunidades.json`, `datos/packs.json`):
+- **Hasta cuánto puede costar la unidad** (sin factura, comisión 14%, hasta 0,3 kg): a $7.990 → $1.156 (14%) · $9.990 → $2.197 (22%) · $12.990 → $4.058 (31%) · $14.990 → $5.298 (35%) · $17.990 → $6.561 (36%) · **$19.990 → $5.352 (27%)** · $24.990 → $7.454 (30%) · $29.990 → $9.555 (32%) · $49.990 → $17.962 (36%).
+- **Dos zonas malas.** Bajo $10.000 manda el mínimo de $3.000 por venta: pide un costo de 22% del precio o menos. Entre $19.990 y $24.990 el envío gratis obligatorio se come el margen.
+- **El piso está al 60% del precio del más vendido** (mediana de 12 comparaciones confirmadas): lo que la lista muestra a $16.000 termina con piso cerca de $9.600.
+- **Proveedores de Chile contra el piso** (13 casos con los dos datos): cobran 42%–236% del piso, mediana 89%. No pasa ninguno, ni con 15% de ganancia, $2.000 por venta y sin publicidad; 9 de 13 pierden plata sin pedir ninguna ganancia. Ejemplos: ventilador de techo LED, Dropi $5.500 y piso $7.990; compresor a batería, Dropi $6.850 y piso $13.990; cortador de césped, Dropi $15.992 y piso $17.990.
+- **AliExpress al detalle** (5 casos): 4 costaban 94% o más del piso (cargador reparador $13.800 contra $8.110; luces RGB $12.971 contra $13.734; sellador $12.200 contra $10.980; 4 barras LED $12.100 + IVA contra un aviso de $6.265).
+- **Qué mueve cada regla** (109 productos vivos, con su piso o el piso típico): con la regla de hoy el costo máximo típico es 20% del precio y 36 tienen espacio para $3.000 o más de costo; con un mínimo de $2.000 por venta sería 29% y 52 productos; bajar el 20% a 15% no cambia nada por sí solo.
+- **Qué significa.** En lo más vendido, el que vende barato es el que importa en cantidad. Aflojar las reglas no hace pasar nada de lo medido; lo que cambia el resultado es **a quién se le compra** y **qué producto se elige** (versiones nuevas o con pocos vendedores, cosas chicas y livianas). Las reglas de ganancia son del dueño: solo él las cambia.
+- **Qué se cambió ese día.** El costo de afuera se mira sin esperar el piso (`ml_caza.py costo`), para que las 40 búsquedas diarias se gasten solo en lo que afuera sí da.
+
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
 

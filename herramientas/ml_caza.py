@@ -20,7 +20,11 @@ Parte de lo que YA se vende en MercadoLibre y busca quién lo vende más barato 
                                                          Con --igual si o mejor, si a ese precio ningún proveedor sirve, cierra sola o deja "para buscar afuera".
   python3 herramientas/ml_caza.py reabrir <id> "<por qué>" [--sin_piso | --duda]   → reabre un cerrado que se comparó mal
   python3 herramientas/ml_caza.py fuera [-n 8]          → lo que el filtro de palabras dejó fuera sin mirarlo, con la palabra que lo botó
-  python3 herramientas/ml_caza.py afuera [-n 5]        → lo que hay que mirar en AliExpress / Alibaba: se vende, tiene precio piso y ningún proveedor de Chile da
+  python3 herramientas/ml_caza.py afuera [-n 5]        → lo que hay que mirar en AliExpress / Alibaba: lo que tiene piso y ningún proveedor de Chile da,
+                                                         y lo muy vendido que todavía no tiene piso (mirar afuera no gasta páginas de MercadoLibre)
+  python3 herramientas/ml_caza.py costo <id> <pesos por unidad, puesto en Chile con IVA> "<link>" --nota "<piezas, medida y material del de afuera>"
+                                                       → anota lo que cuesta traer el mismo producto. Sirve con o sin piso: si ni al precio del más
+                                                         vendido da, lo cierra sin gastar una búsqueda; si da, lo deja primero en la fila del piso.
   python3 herramientas/ml_caza.py cerrar <id> "M-007" | "nada: <por qué>" [--costo <lo que cuesta afuera, puesto en Chile>]
   python3 herramientas/ml_caza.py resumen
   python3 herramientas/ml_caza.py cupo                 → cuántas páginas de MercadoLibre quedan hoy (tope diario entre todos los agentes)
@@ -58,6 +62,7 @@ MAX_PAGINAS = 10            # páginas de "más vendidos" por ronda
 TOPE_DIA = {"paginas": 20, "busquedas": 40}   # "paginas" = listas de más vendidos · "busquedas" = páginas de búsqueda o de un producto
 NICHO = (3000, 150000)      # avisos que tiene una categoría "nicho": con venta, pero sin los miles de vendedores de las grandes
 MIN_TECHO_AFUERA = 3000     # bajo esto ni AliExpress alcanza: el envío y el IVA se comen el margen
+PISO_TIPICO = 0.6           # el mismo producto más barato suele estar al 60% del precio del más vendido (mediana de 12 comparaciones confirmadas, 2026-12-23)
 # ¿El aviso barato sirve para poner nuestro precio? si = mismas piezas, medida y material · mejor = más grande o más completo y aun así más barato
 # (también manda el precio) · duda = no se pudo ver · no = es otra cosa (más chico, menos piezas, material más barato)
 IGUALES = ("si", "mejor", "duda", "no")
@@ -332,10 +337,29 @@ def uso(d, que=None, n=1, url=""):
     return {k: max(0, TOPE_DIA[k] - hoy.get(k, 0)) for k in TOPE_DIA}
 
 
+def piso_tipico(d):
+    """Cuánto baja el precio cuando aparece el mismo producto más barato: mediana de piso / precio del más vendido en las comparaciones
+    confirmadas (con menos de 10 se usa PISO_TIPICO)."""
+    r = sorted(p["piso"] / p["p"] for p in d["productos"] if p.get("piso") and p.get("igual") in ("si", "mejor") and p.get("p"))
+    return round((r[len(r) // 2] + r[(len(r) - 1) // 2]) / 2, 2) if len(r) >= 10 else PISO_TIPICO
+
+
+def topes_sin_piso(p, r):
+    """Sin piso todavía: hasta cuánto puede costar puesto en Chile (sin factura) vendiéndolo al precio del más vendido, y si el piso sale
+    como el típico. Con eso se puede mirar afuera ANTES de gastar una búsqueda de MercadoLibre."""
+    com = p.get("com", fm.COMISION)
+    return fm.techo(p["p"], False, comision=com), fm.techo(round(p["p"] * r), False, comision=com)
+
+
 def sin_piso(d):
-    """Muy vendidos que ningún proveedor guardado tiene y a los que les falta el precio piso; primero los livianos y los de buena nota."""
-    return sorted((p for p in d["productos"] if p["estado"] == "visto" and (p.get("v") or 0) >= 1000 and not p.get("piso")),
-                  key=lambda p: (len(peros(p["t"])) + ((p.get("nota") or 5) < 4.5), -(p.get("v") or 0)))
+    """Muy vendidos que ningún proveedor guardado tiene y a los que les falta el precio piso. Primero los que ya tienen anotado un costo de
+    afuera que da (solo les falta el piso); después los livianos y de buena nota, y entre esos los que dejan más espacio para el costo."""
+    r = piso_tipico(d)
+
+    def fila(p):
+        return (0 if (p.get("afuera_costo") or {}).get("c") else 1, p["p"] > fm.TOPE_PRECIO_DUENO, len(peros(p["t"])) + ((p.get("nota") or 5) < 4.5),
+                0 if topes_sin_piso(p, r)[1] >= MIN_TECHO_AFUERA else 1, -(p.get("v") or 0))
+    return sorted((p for p in d["productos"] if p["estado"] == "visto" and (p.get("v") or 0) >= 1000 and not p.get("piso")), key=fila)
 
 
 def contar(que, n=1, url=""):
@@ -353,8 +377,10 @@ def cupo():
     d = cargar()
     q = uso(d)
     afu = sum(1 for p in d["productos"] if p["estado"] == "afuera")
-    pend = sum(1 for p in d["productos"] if (p["estado"] == "pista" and not p.get("piso")) or p["estado"] == "duda") + len(sin_piso(d))
-    return dict(q, afuera=afu, sin_piso=pend, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0)
+    sin = sin_piso(d)
+    pend = sum(1 for p in d["productos"] if (p["estado"] == "pista" and not p.get("piso")) or p["estado"] == "duda") + len(sin)
+    mirar = sum(1 for p in sin if not p.get("afuera_costo"))      # se pueden mirar afuera sin abrir MercadoLibre
+    return dict(q, afuera=afu, sin_piso=pend, mirar_afuera=mirar, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0 or mirar > 0)
 
 
 def guardar(d):
@@ -906,6 +932,25 @@ def piso(a):
                 motivo += f"; ningún proveedor guardado lo tiene y vende poco (+{p.get('v') or 0}) para buscarlo afuera"
             cierra(p, antes, motivo)
             print(base + "CERRADO: " + p["resultado"])
+    c = (p.get("afuera_costo") or {}).get("c")
+    if c and igual in ("si", "mejor"):            # ya se sabía cuánto cuesta afuera: con el piso confirmado se decide solo
+        if c <= (p.get("techo_sin_factura") or 0):
+            if p["estado"] == "cerrado":          # la regla lo había cerrado (vende poco, sin pistas), pero afuera da: se sigue
+                for k in ("resultado", "cerrado", "costo_visto", "costo_pista"):
+                    p.pop(k, None)
+            if p["estado"] != "pista":
+                p["estado"] = "afuera"
+            print(f"   Con el costo de afuera ya anotado ({F(c)}) LA CUENTA DE UNA VENTA PASA a {F(p['venta'])}. Falta la compra completa: "
+                  f"python3 herramientas/formula_ml.py {p['venta']} {c} --comision {p.get('com', fm.COMISION)} --peso <kg con caja> --unidades <n>; "
+                  "si `pasa_todo` es true (o le falta poco), a la mira (paso 8).")
+        elif p["estado"] == "afuera":
+            cierra(p, [], f"nada: {'ya se vende uno más grande o más completo a' if igual == 'mejor' else 'el mismo producto ya se vende a'} {aviso}; "
+                          f"a ese precio puede costar hasta {F(p['techo_sin_factura'])} y traerlo de afuera cuesta {F(c)}")
+            p["costo_visto"] = c
+            print("   CERRADO con el costo de afuera que ya estaba anotado: " + p["resultado"])
+        elif p["estado"] == "cerrado":            # lo cerró la regla por su precio: se deja dicho también cuánto cuesta afuera
+            p["costo_visto"] = c
+            p["resultado"] += f"; traerlo de afuera cuesta {F(c)}"
     guardar(d)
     if q["busquedas"] <= 0:
         print(f"Tope diario de búsquedas en MercadoLibre alcanzado ({TOPE_DIA['busquedas']}): no abras más búsquedas hoy.")
@@ -972,12 +1017,68 @@ def afuera(a):
               + "".join("\n   OJO: " + x for x in avisos(p))
               + (f"\n   en Chile: {p['local']}" if p.get("local") else "") + ojo(p))
     sin = sin_piso(d)
-    print(len(ab), "para buscar afuera ·", len(sin), "muy vendidos sin proveedor guardado y sin piso todavía · búsquedas que quedan hoy:", uso(d)["busquedas"], "· Primero los livianos:")
-    for p in sin[:a.n]:
-        print(f"   {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]}" + "".join(" · OJO: " + x for x in avisos(p)) + f" · piso: {busqueda(p['t'])}" + ojo(p)
+    r = piso_tipico(d)
+    con = [p for p in sin if p.get("afuera_costo")]
+    mirar = [p for p in sin if not p.get("afuera_costo")]
+    print(len(ab), "para buscar afuera con el piso confirmado ·", len(mirar), "muy vendidos sin piso que también se miran afuera YA (no gasta MercadoLibre) ·",
+          len(con), "con costo de afuera anotado, esperando su piso · búsquedas de MercadoLibre que quedan hoy:", uso(d)["busquedas"])
+    for p in con[:a.n]:
+        print(f"   FALTA SOLO EL PISO (primero estos): {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]} · afuera cuesta {F(p['afuera_costo']['c'])} · piso: {busqueda(p['t'])}")
+    if mirar:
+        print(f"Sin piso todavía, para mirar afuera (el mismo producto más barato suele estar al {round(r * 100)}% del precio del más vendido). Primero los livianos:")
+    for p in mirar[:a.n]:
+        t1, t2 = topes_sin_piso(p, r)
+        print(f"   {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]} · puesto en Chile puede costar hasta {F(t1)} al precio del más vendido y {F(t2)} con el piso típico"
+              + (" · OJO: sobre $60.000, el tope del dueño" if p["p"] > fm.TOPE_PRECIO_DUENO else "")
+              + "".join(" · OJO: " + x for x in avisos(p)) + f" · {link(p['id'])} · piso: {busqueda(p['t'])}" + ojo(p)
               + "".join(f"\n      (no entró por medida o piezas: {x})" for x in p.get("no_calzan") or []))
     print("Cuenta de importar: python3 herramientas/formula_ml.py <piso> --clp <precio en pesos> --envio_clp <envío de todo el pedido> --unidades <n> --comision <%>"
-          "   (si el precio está en dólares: --usd, --envio_usd y --dolar)")
+          "   (si el precio está en dólares: --usd, --envio_usd y --dolar)\n"
+          "Anota lo que cuesta afuera, con o sin piso: python3 herramientas/ml_caza.py costo <id> <pesos por unidad, puesto en Chile con IVA> \"<link>\" "
+          "--nota \"<piezas, medida y material del de afuera>\"")
+
+
+def costo(a):
+    """Lo que cuesta traer el MISMO producto de afuera, por unidad, puesto en Chile con IVA. Se anota con o sin piso: las búsquedas de
+    MercadoLibre son pocas (40 al día) y mirar afuera no gasta ninguna, así que el piso se busca solo para lo que afuera sí da."""
+    nota = (a.nota or "").strip()
+    if a.clp < 100:
+        sys.exit("costo: van los pesos por unidad, puesto en Chile con IVA (el `costo_clp` que imprime formula_ml.py con --clp o --usd)")
+    if not re.match(r"https?://", a.url) or re.search(r"mercadoli[bv]re\.", a.url):
+        sys.exit("costo: falta el link del proveedor de afuera (AliExpress, Alibaba u otro). Un aviso de MercadoLibre no sirve como costo.")
+    if len(nota) < 15:
+        sys.exit('costo: en --nota va qué trae el de afuera, para saber que es el mismo producto: piezas, medida y material '
+                 '("12 bolsas 50×60 de PA+PE con bomba manual; precio para 20 unidades con envío")')
+    d = cargar()
+    p = busca(d, a.id)
+    if p["estado"] == "cerrado":
+        sys.exit(f"{a.id} está cerrado ({str(p.get('resultado', ''))[:90]}). Si hay que mirarlo de nuevo: reabrir {a.id} \"<por qué>\".")
+    com = p.get("com", fm.COMISION)
+    p["afuera_costo"] = dict({"c": a.clp, "url": a.url, "nota": nota[:200], "f": HOY}, **({"unidades": a.unidades} if a.unidades else {}))
+    de = f"traerlo de afuera cuesta {F(a.clp)} por unidad puesto en Chile ({nota[:90]})"
+    if p.get("piso") and p.get("igual") in ("si", "mejor"):
+        techos(p)
+        tope = p.get("techo_sin_factura") or 0
+        if a.clp <= tope:
+            print(f"{a.id}: {de}. A {F(p['venta'])}, que es a lo que ya se vende, puede costar hasta {F(tope)}: LA CUENTA DE UNA VENTA PASA.\n"
+                  f"   Falta la compra completa: python3 herramientas/formula_ml.py {p['venta']} {a.clp} --comision {com} --peso <kg con caja> --unidades <n>. "
+                  "Si `pasa_todo` es true (o le falta poco), anótalo a la mira (paso 8).")
+        else:
+            cierra(p, [], f"nada: {de} y a {F(p['venta'])}, que es a lo que ya se vende, podría costar hasta {F(tope)}")
+            p["costo_visto"] = a.clp
+            print(f"{a.id}: CERRADO: {p['resultado']}")
+    else:
+        tope = fm.techo(p["p"], False, comision=com)
+        tip = fm.techo(round(p["p"] * piso_tipico(d)), False, comision=com)
+        if a.clp > tope:
+            cierra(p, [], f"nada: {de} y ni vendiéndolo al precio del más vendido ({F(p['p'])}) da: podría costar hasta {F(tope)}")
+            p["costo_visto"] = a.clp
+            print(f"{a.id}: CERRADO sin gastar una búsqueda de MercadoLibre: {p['resultado']}")
+        else:
+            print(f"{a.id}: {de}. Al precio del más vendido ({F(p['p'])}) da: puede costar hasta {F(tope)}"
+                  + (f"; con el piso típico solo hasta {F(tip)}, así que depende de su piso" if a.clp > tip else "; y da también con el piso típico") + ".\n"
+                  + ("   Su piso está EN DUDA: abre las dos fichas y confírmalo (`ml_caza.py abiertos`)." if p.get("piso") else f"   Falta su piso y queda PRIMERO en la fila: {busqueda(p['t'])}"))
+    guardar(d)
 
 
 def cerrar(a):
@@ -1032,6 +1133,8 @@ if __name__ == "__main__":
     b = sp.add_parser("reabrir"); b.add_argument("id"); b.add_argument("motivo"); b.add_argument("--sin_piso", action="store_true"); b.add_argument("--duda", action="store_true")
     b.set_defaults(f=reabrir)
     b = sp.add_parser("afuera"); b.add_argument("-n", type=int, default=5); b.set_defaults(f=afuera)
+    b = sp.add_parser("costo"); b.add_argument("id"); b.add_argument("clp", type=int); b.add_argument("url"); b.add_argument("--nota", default="")
+    b.add_argument("--unidades", type=int); b.set_defaults(f=costo)
     b = sp.add_parser("cerrar"); b.add_argument("id"); b.add_argument("resultado"); b.add_argument("--costo", type=int); b.set_defaults(f=cerrar)
     sp.add_parser("resumen").set_defaults(f=resumen)
     sp.add_parser("cupo").set_defaults(f=lambda a: print(json.dumps(cupo(), ensure_ascii=False)))
