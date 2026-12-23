@@ -1,68 +1,8 @@
 {
  "fecha": "2026-12-22",
  "nota": "Lista corta: lo vende una tienda chilena espiada y está en Dropi con stock 30+ y un costo que pasa la calculadora. El cruce es por NOMBRE: mirar las fotos, ver si el pack tiene sentido y pasar el filtro de MercadoLibre antes de anotar nada.",
- "total": 462,
+ "total": 460,
  "oportunidades": [
-  {
-   "producto": "Máquina de Coser Portátil de Mano",
-   "tienda": "laprochile.com",
-   "url": "https://laprochile.com/products/maquina-de-coser-portatil-de-mano",
-   "precio_tienda": 24900,
-   "puesto_en_tienda": 18,
-   "creado": "2026-08-05",
-   "unidades": 3,
-   "vender_a": 59990,
-   "costo_max_unidad": 5500,
-   "dropi": {
-    "id": 7567,
-    "nombre": "Mini Maquina De Coser",
-    "costo": 5000,
-    "stock": 100,
-    "proveedor_id": 1098,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/7567/1701046121maquina%20de%20cocer.png",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 0.91,
-   "otros_en_dropi": 13,
-   "tiendas": [
-    "comprayatienda.com",
-    "gygcostore.com",
-    "laprochile.com",
-    "pulperiaurbana.cl",
-    "tendflux.store"
-   ],
-   "puntos": 21
-  },
-  {
-   "producto": "LeakShield™ ☔ - Cinta selladora impermeable 5mt 🛠️",
-   "tienda": "buypepo.com",
-   "url": "https://buypepo.com/products/cinta-tapagoteras-para-techo-adhesiva",
-   "precio_tienda": 27990,
-   "puesto_en_tienda": null,
-   "creado": "2026-11-19",
-   "unidades": 2,
-   "vender_a": 49990,
-   "costo_max_unidad": 4400,
-   "dropi": {
-    "id": 13760,
-    "nombre": "CINTA IMPERMEABLE  SELLADORA",
-    "costo": 2500,
-    "stock": 283,
-    "proveedor_id": 3199,
-    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/13760/17495716991715448276cinta%20doble.jpg",
-    "venta_estimada": null
-   },
-   "parecido_nombre": 1.0,
-   "otros_en_dropi": 3,
-   "tiendas": [
-    "buypepo.com",
-    "coloresshop.com",
-    "gygcostore.com",
-    "laprochile.com",
-    "trendochile.cl"
-   ],
-   "puntos": 19
-  },
   {
    "producto": "Calcetines Térmicos para Invierno❄️ | Pack x12 Pares colores Surtidos",
    "tienda": "tiendavalkyria.com",
@@ -1052,6 +992,58 @@
     "laprochile.com"
    ],
    "puntos": 12
+  },
+  {
+   "producto": "2x1 Aurelys Drenaje Linfático",
+   "tienda": "shoponlinexpress.com",
+   "url": "https://shoponlinexpress.com/products/aurelys-drenaje-linfatico",
+   "precio_tienda": 27990,
+   "puesto_en_tienda": 2,
+   "creado": "2026-09-21",
+   "unidades": 3,
+   "vender_a": 59990,
+   "costo_max_unidad": 5500,
+   "dropi": {
+    "id": 158579,
+    "nombre": "Aurelys Drenaje Linfático",
+    "costo": 4500,
+    "stock": 2539,
+    "proveedor_id": 52743,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/158579/a33db1d2-e288-4274-ac37-a6e595d34775.jpeg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 3,
+   "tiendas": [
+    "shoponlinexpress.com"
+   ],
+   "puntos": 12
+  },
+  {
+   "producto": "Dental Cavity Healing",
+   "tienda": "shoponlinexpress.com",
+   "url": "https://shoponlinexpress.com/products/dental-cavity-healing",
+   "precio_tienda": 29990,
+   "puesto_en_tienda": 3,
+   "creado": "2026-07-02",
+   "unidades": 3,
+   "vender_a": 59990,
+   "costo_max_unidad": 5500,
+   "dropi": {
+    "id": 126342,
+    "nombre": "Dental Cavity Healing",
+    "costo": 5000,
+    "stock": 1592,
+    "proveedor_id": 52743,
+    "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/126342/17797443273.jpeg",
+    "venta_estimada": null
+   },
+   "parecido_nombre": 1.0,
+   "otros_en_dropi": 0,
+   "tiendas": [
+    "shoponlinexpress.com"
+   ],
+   "puntos": 12
   }
  ],
  "revisados": {
@@ -1139,6 +1131,16 @@
    "fecha": "2026-12-22",
    "nombre": "Mochila de viaje 3 en 1",
    "resultado": "nada: no es el mismo: el de Dropi es un bolso plegable de tela y la tienda vende una mochila carry on rígida de 38 L"
+  },
+  "13760": {
+   "fecha": "2026-12-22",
+   "nombre": "CINTA IMPERMEABLE  SELLADORA",
+   "resultado": "nada: NO por MercadoLibre, cinta butilo 10 cm x 10 m a $8.985 (+500 vendidos) contra pack x2 a $49.990"
+  },
+  "7567": {
+   "fecha": "2026-12-22",
+   "nombre": "Mini Maquina De Coser",
+   "resultado": "nada: pack sin sentido, nadie compra 3 máquinas de coser de mano; suelta vale $24.900 (bajo $45.000)"
   }
  }
 }

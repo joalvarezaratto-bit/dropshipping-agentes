@@ -78,9 +78,9 @@
    "cat": "auto",
    "paises": {
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 38,
-     "con_30_dias": 29
+     "fecha": "2026-12-22",
+     "tiendas": 5,
+     "con_30_dias": 4
     },
     "MX": {
      "fecha": "2026-12-18",
@@ -469,9 +469,9 @@
    "cat": "herramientas",
    "paises": {
     "CL": {
-     "fecha": "2026-12-17",
-     "tiendas": 5,
-     "con_30_dias": 2
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 1
     },
     "PE": {
      "fecha": "2026-12-18",
@@ -874,6 +874,11 @@
      "fecha": "2026-12-22",
      "tiendas": 3,
      "con_30_dias": 3
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
@@ -969,6 +974,11 @@
      "fecha": "2026-12-21",
      "tiendas": 14,
      "con_30_dias": 5
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 6,
+     "con_30_dias": 1
     }
    }
   },
@@ -1063,7 +1073,13 @@
   {
    "t": "purificador de aire",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 7,
+     "con_30_dias": 2
+    }
+   }
   },
   {
    "t": "deshumidificador",
@@ -1459,7 +1475,13 @@
   {
    "t": "anillo de luz",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-22",
+     "tiendas": 0,
+     "con_30_dias": 0
+    }
+   }
   },
   {
    "t": "micrófono inalámbrico",
@@ -1484,6 +1506,11 @@
      "fecha": "2026-12-21",
      "tiendas": 5,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 10,
+     "con_30_dias": 6
     }
    }
   },
@@ -1651,6 +1678,11 @@
     "CL": {
      "fecha": "2026-12-22",
      "tiendas": 1,
+     "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-22",
+     "tiendas": 2,
      "con_30_dias": 1
     }
    }

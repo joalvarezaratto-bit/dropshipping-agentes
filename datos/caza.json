@@ -3949,6 +3949,87 @@
     "soldadora inverter (México, 4 páginas con 30+ días): pesada y de marca, fuera de regla"
    ],
    "resumen": "Ronda sin candidatos. Lo caro que se vende mucho en MercadoLibre es de marca conocida, y los 6 productos sin marca que se miraron (3 del barrido y 3 packs) tienen el mismo modelo ahí a menos de un tercio del precio. La tarea de packs de viaje quedó respondida: sí hay anuncios de 30+ días en Chile, pero de marcas con modelo propio."
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "21:32",
+   "fuentes": [
+    "mercadolibre al revés, barrido rápido de 12 categorías",
+    "meta banco CL (purificador de aire ~110, anillo de luz ~4.300 sin tiendas del producto, atornillador eléctrico ~13, cámara de retroceso ~1.000) y CO (sopladora inalámbrica ~14, aspiradora robot ~48, rastreador gps mascota ~3, afeitadora eléctrica ~90)",
+    "meta CL precio ('\"45.990\" pagas al recibir' ~11, '\"55.990\" pagas al recibir' ~75, '\"52.990\" envío gratis paga al recibir' 0, '\"47.990\" envío gratis paga al recibir' ~10)",
+    "meta CL producto ('se te rebalsó el estanque' ~70: válvula flotante de shopytic.org)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 3 tiendas",
+    "packs: 3 revisados",
+    "dropi (cruce con foto del 22-dic): 2 revisados",
+    "aliexpress más vendidos (celular accesorio): solo micas y accesorios bajo $5.000"
+   ],
+   "paises": [
+    "CL",
+    "CO"
+   ],
+   "leidos": 1650,
+   "leidos_nota": "aproximado: ~1.360 publicaciones de MercadoLibre, ~270 anuncios de Meta, 224 productos de tiendas, 19 de AliExpress",
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "pulperiaurbana.cl",
+    "tendflux.store",
+    "topicks.cl"
+   ],
+   "senales": {
+    "ESTABLE": 18,
+    "SUBE": 0,
+    "NUEVO": 1,
+    "SACADO": 0
+   },
+   "banco": [
+    "purificador de aire CL",
+    "anillo de luz CL",
+    "atornillador eléctrico CL",
+    "cámara de retroceso CL",
+    "sopladora inalámbrica CO",
+    "aspiradora robot CO",
+    "rastreador gps mascota CO",
+    "afeitadora eléctrica CO"
+   ],
+   "packs": [
+    "Sellador adhesivo transparente (NO por MercadoLibre)",
+    "Rack zapatero 9 niveles (NO por MercadoLibre)",
+    "Moldes de silicona para freidora 6x1 (pack sin sentido)"
+   ],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 5,
+    "NO": 4
+   },
+   "filtro_ml_nota": "NO: válvula flotante x3, sellador x3, zapatero x3, cinta selladora x2. El quinto (pack 10 cajas vitrina para zapatos) no se anotó por venta baja (+500)",
+   "ml_piso": [
+    "atornillador eléctrico",
+    "máscara de soldar automática",
+    "parlante bluetooth",
+    "audífonos conducción ósea",
+    "cortapelo inalámbrico",
+    "depiladora eléctrica",
+    "rueda abdominal",
+    "bandas elásticas",
+    "cámara de retroceso",
+    "partidor de batería",
+    "clóset armable",
+    "organizador de zapatos"
+   ],
+   "ml_piso_nota": "18 abiertos nuevos, casi todos de marca (Gama, Braun, JBL, Xiaomi, Mycocos, Einhell); revisados y cerrados 3: pack 10 cajas vitrina para zapatos, kit taladro + llave de impacto, rasuradora Mycocos",
+   "dropi": [
+    "13760",
+    "7567"
+   ],
+   "dropi_nota": "cinta selladora: NO por MercadoLibre; máquina de coser de mano x3: pack sin sentido",
+   "candidatos": [],
+   "debiles": [
+    "Válvula flotante automática para estanque (shopytic.org, $19.990; ~70 anuncios, Vale Recomienda desde 2026-09-01, https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=se%20te%20rebals%C3%B3%20el%20estanque&search_type=keyword_unordered&media_type=all): una sola tienda y MercadoLibre la tiene desde $4.990 (+1.000 vendidos); pack x3 da NO",
+    "Mini afeitadora eléctrica USB (Colombia, ~10 tiendas, 6 con 30+ días: InnovaTech desde 2026-09-02, Anturio 26-sept, Corono 4-oct): se vende en 2 por ~$11.000 chilenos, muy bajo el rango",
+    "Aspiradora robot chica (Colombia, 6 tiendas, 1 con 30+ días): en Chile Topicks la vende a $29.990; pack sin sentido",
+    "Atornillador inalámbrico (Chile: AuroClara $32.990 desde 2026-10-13 y Faro Express AtorniMax desde 12-dic): bajo $45.000 y nadie compra 2"
+   ],
+   "resumen": "Ronda sin candidatos. La única señal nueva (válvula flotante para estanque, ~70 anuncios en Chile desde septiembre) se vende a $19.990 y en MercadoLibre cuesta desde $4.990, así que el pack no pasa. El barrido de MercadoLibre volvió a mostrar que lo caro que se vende mucho es de marca."
   }
  ],
  "candidatos": [
@@ -7049,7 +7130,7 @@
    "url": "https://pulperiaurbana.cl",
    "desde": "2026-09-08",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy) · 2026-12-22 03:45: espiada (URLs públicas en Python); 8 ESTABLE, nada nuevo en rango (Trituramax $49.990 puesto 14)"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 18:40: releída (98 productos, top igual: cargador $31.990, ClosetPro $34.990, sierra circular $79.990; AutoVolt navideño $45.990 #13, Trituramax $49.990 #14); historial no se volvió a guardar (ya leída hoy) · 2026-12-22 03:45: espiada (URLs públicas en Python); 8 ESTABLE, nada nuevo en rango (Trituramax $49.990 puesto 14) · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango"
   },
   {
    "nombre": "Faro Express",
@@ -7070,7 +7151,7 @@
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango"
   },
   {
    "nombre": "Goldenfy",
@@ -7119,7 +7200,7 @@
    "url": "https://topicks.cl",
    "desde": "2026-10-23",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); sin cambios"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 15:45 (todo a $29.990 en 2x1; top: antena TV digital, sellador impermeable, gafas multifocales; mucho cosmético/salud prohibido) · espiada 2026-12-18 16:30: top sigue igual (antena, sellador, gafas, carillas, soporte magnético, todo $28–30 mil); agregó ~20 productos nov-dic a $30–40 mil (cosmética, joyería de fe, hidrolavadora 48V $36.990, cargador reparador $34.990), en prueba · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); sin cambios · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango"
   },
   {
    "nombre": "Colores Shop",
