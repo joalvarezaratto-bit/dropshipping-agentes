@@ -114,8 +114,8 @@
    "cat": "auto",
    "paises": {
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 9,
+     "fecha": "2026-12-23",
+     "tiendas": 2,
      "con_30_dias": 0
     },
     "ES": {
@@ -837,6 +837,11 @@
      "fecha": "2026-12-22",
      "tiendas": 16,
      "con_30_dias": 16
+    },
+    "ES": {
+     "fecha": "2026-12-23",
+     "tiendas": 6,
+     "con_30_dias": 5
     }
    }
   },
@@ -1084,7 +1089,13 @@
   {
    "t": "deshumidificador",
    "cat": "hogar",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-23",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "freidora de aire",
@@ -1132,9 +1143,9 @@
      "con_30_dias": 14
     },
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 16,
-     "con_30_dias": 6
+     "fecha": "2026-12-23",
+     "tiendas": 1,
+     "con_30_dias": 0
     },
     "MX": {
      "fecha": "2026-12-19",
@@ -1486,7 +1497,13 @@
   {
    "t": "micrófono inalámbrico",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-23",
+     "tiendas": 4,
+     "con_30_dias": 3
+    }
+   }
   },
   {
    "t": "power bank",
@@ -2054,6 +2071,11 @@
      "fecha": "2026-12-22",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "ES": {
+     "fecha": "2026-12-23",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -2101,6 +2123,11 @@
      "fecha": "2026-12-22",
      "tiendas": 0,
      "con_30_dias": 0
+    },
+    "ES": {
+     "fecha": "2026-12-23",
+     "tiendas": 7,
+     "con_30_dias": 3
     }
    }
   },
@@ -2339,5 +2366,5 @@
    }
   }
  ],
- "actualizado": "2026-12-22"
+ "actualizado": "2026-12-23"
 }

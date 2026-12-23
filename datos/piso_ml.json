@@ -367,27 +367,27 @@
    "rapido": true
   },
   "camara de retroceso": {
-   "fecha": "2026-12-22",
-   "leidos_A": 68,
-   "leidos_B": 59,
+   "fecha": "2026-12-23",
+   "leidos_A": 66,
+   "leidos_B": 66,
    "barato": 0,
    "abierto": 0,
    "rapido": true
   },
   "atornillador electrico": {
-   "fecha": "2026-12-22",
-   "leidos_A": 66,
-   "leidos_B": 67,
-   "barato": 1,
+   "fecha": "2026-12-23",
+   "leidos_A": 64,
+   "leidos_B": 64,
+   "barato": 3,
    "abierto": 1,
    "rapido": true
   },
   "mascara de soldar automatica": {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-23",
    "leidos_A": 52,
    "leidos_B": 58,
    "barato": 0,
-   "abierto": 0,
+   "abierto": 1,
    "rapido": true
   },
   "cortina antimosquitos": {
@@ -415,11 +415,11 @@
    "rapido": true
   },
   "picadora electrica": {
-   "fecha": "2026-12-22",
-   "leidos_A": 64,
-   "leidos_B": 67,
+   "fecha": "2026-12-23",
+   "leidos_A": 61,
+   "leidos_B": 63,
    "barato": 3,
-   "abierto": 4,
+   "abierto": 3,
    "rapido": true
   },
   "mochila maternal": {
@@ -663,27 +663,27 @@
    "rapido": true
   },
   "audifonos conduccion osea": {
-   "fecha": "2026-12-22",
-   "leidos_A": 50,
-   "leidos_B": 65,
+   "fecha": "2026-12-23",
+   "leidos_A": 51,
+   "leidos_B": 60,
    "barato": 0,
    "abierto": 0,
    "rapido": true
   },
   "cortapelo inalambrico": {
-   "fecha": "2026-12-22",
-   "leidos_A": 64,
-   "leidos_B": 65,
+   "fecha": "2026-12-23",
+   "leidos_A": 63,
+   "leidos_B": 63,
    "barato": 2,
-   "abierto": 4,
+   "abierto": 2,
    "rapido": true
   },
   "depiladora electrica": {
-   "fecha": "2026-12-22",
-   "leidos_A": 48,
-   "leidos_B": 62,
-   "barato": 0,
-   "abierto": 4,
+   "fecha": "2026-12-23",
+   "leidos_A": 52,
+   "leidos_B": 65,
+   "barato": 2,
+   "abierto": 2,
    "rapido": true
   },
   "rueda abdominal": {
@@ -703,11 +703,11 @@
    "rapido": true
   },
   "partidor de bateria": {
-   "fecha": "2026-12-22",
-   "leidos_A": 53,
-   "leidos_B": 62,
-   "barato": 6,
-   "abierto": 0,
+   "fecha": "2026-12-23",
+   "leidos_A": 56,
+   "leidos_B": 65,
+   "barato": 8,
+   "abierto": 1,
    "rapido": true
   },
   "organizador de zapatos": {
@@ -763,6 +763,38 @@
    "leidos_A": 52,
    "leidos_B": 66,
    "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "mini procesador": {
+   "fecha": "2026-12-23",
+   "leidos_A": 60,
+   "leidos_B": 65,
+   "barato": 0,
+   "abierto": 1,
+   "rapido": true
+  },
+  "reloj inteligente": {
+   "fecha": "2026-12-23",
+   "leidos_A": 63,
+   "leidos_B": 65,
+   "barato": 1,
+   "abierto": 1,
+   "rapido": true
+  },
+  "cepillo quitapelo": {
+   "fecha": "2026-12-23",
+   "leidos_A": 47,
+   "leidos_B": 63,
+   "barato": 0,
+   "abierto": 0,
+   "rapido": true
+  },
+  "comedero automatico": {
+   "fecha": "2026-12-23",
+   "leidos_A": 54,
+   "leidos_B": 55,
+   "barato": 3,
    "abierto": 0,
    "rapido": true
   }
@@ -946,7 +978,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 59990,
    "costo_max": 16700,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: pesa 4,2 kg (sobre los 3 kg de Dropi) y el mayorista parecido cuesta US$27-47 (Made-in-China); con envío aéreo estimado la cuenta pierde plata a $57.918",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 500,
@@ -1190,7 +1224,9 @@
    "fecha": "2026-12-22",
    "venderlo_a": 53091,
    "costo_max": 11200,
-   "estado": "abierto"
+   "estado": "cerrado",
+   "resultado": "nada: el mismo taladro naranja se vende suelto a $27.000 en MercadoLibre (bajo $45.000)",
+   "cerrado": "2026-12-23"
   },
   {
    "vendidos": 1000,
@@ -1620,6 +1656,152 @@
    "fecha": "2026-12-22",
    "venderlo_a": 58800,
    "costo_max": 15700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 5000,
+   "nota": 4.7,
+   "precio": 59990,
+   "id": "MLC38771295",
+   "titulo": "Llave De Impacto + 2 Baterías/Maletín/Accesorios Rojo Lernen",
+   "busqueda": "atornillador electrico",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.9,
+   "precio": 79090,
+   "id": "MLC2907610514",
+   "titulo": "Mascara Soldar Fotosensible Welder Indura Verde Green",
+   "busqueda": "mascara de soldar automatica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 5000,
+   "nota": 4.8,
+   "precio": 67992,
+   "id": "MLC2134044829",
+   "titulo": "Cortadora de pelo Wahl Professional Super Taper blanca",
+   "busqueda": "cortapelo inalambrico",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 51850,
+   "id": "MLC3298274852",
+   "titulo": "Maquina de corte de pelo inalámbrica VGR 003 negro y dorado",
+   "busqueda": "cortapelo inalambrico",
+   "fecha": "2026-12-23",
+   "venderlo_a": 51850,
+   "costo_max": 10300,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.6,
+   "precio": 52287,
+   "id": "MLC19730464",
+   "titulo": "Gama Depiladora Oasis Sensation Usb Azul",
+   "busqueda": "depiladora electrica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 52287,
+   "costo_max": 10600,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.5,
+   "precio": 65990,
+   "id": "MLC1337687261",
+   "titulo": "Depiladora Laser Freeskin + Depiladora Crystal Freeskin",
+   "busqueda": "depiladora electrica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.6,
+   "precio": 59999,
+   "id": "MLC3834232660",
+   "titulo": "Arrancador De Batería 8000mah 12 V Con Adaptador Y Inflator",
+   "busqueda": "partidor de bateria",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.9,
+   "precio": 52990,
+   "id": "MLC53266258",
+   "titulo": "Batidora De Inmersión Minipimer Pro 1000w 5 En 1 Color Negro",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 51990,
+   "costo_max": 10400,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.8,
+   "precio": 59980,
+   "id": "MLC19929671",
+   "titulo": "Picadora 123 Sindelen P-123tvin 1,8lts 420w Color Plateado",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59980,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.7,
+   "precio": 53391,
+   "id": "MLC29277627",
+   "titulo": "Moledor Hielo Eléctrico Picador Triturador En Forma Granizad Color Plateado",
+   "busqueda": "picadora electrica",
+   "fecha": "2026-12-23",
+   "venderlo_a": 53391,
+   "costo_max": 11500,
+   "estado": "cerrado",
+   "resultado": "nada: hoy está a $39.384 y hay iguales desde $39.990 (bajo $45.000)",
+   "cerrado": "2026-12-23"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.6,
+   "precio": 64990,
+   "id": "MLC28056774",
+   "titulo": "Moledora Picadora De Carne Nappo 1400w 2kg/min + Accesorios",
+   "busqueda": "mini procesador",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
+   "estado": "abierto"
+  },
+  {
+   "vendidos": 500,
+   "nota": 4.5,
+   "precio": 67086,
+   "id": "MLC78279279",
+   "titulo": "Reloj Inteligente Honor Choice Infowear Watch 2 Epic Black Negro",
+   "busqueda": "reloj inteligente",
+   "fecha": "2026-12-23",
+   "venderlo_a": 59990,
+   "costo_max": 16700,
    "estado": "abierto"
   }
  ]

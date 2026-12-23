@@ -4030,6 +4030,92 @@
     "Atornillador inalámbrico (Chile: AuroClara $32.990 desde 2026-10-13 y Faro Express AtorniMax desde 12-dic): bajo $45.000 y nadie compra 2"
    ],
    "resumen": "Ronda sin candidatos. La única señal nueva (válvula flotante para estanque, ~70 anuncios en Chile desde septiembre) se vende a $19.990 y en MercadoLibre cuesta desde $4.990, así que el pack no pasa. El barrido de MercadoLibre volvió a mostrar que lo caro que se vende mucho es de marca."
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "09:23",
+   "fuentes": [
+    "mercadolibre al revés, barrido rápido de 12 categorías (al primer intento salió captcha; después cargó normal)",
+    "meta banco CL (deshumidificador ~14, micrófono inalámbrico ~74, partidor de batería ~24, olla acero inoxidable ~44) y ES (dashcam ~36, sartén doble ~2, hidrolimpiadora inalámbrica ~11; mosquitera magnética no cargó)",
+    "meta CL precio ('\"49.990\" envío gratis pagas al recibir' ~5, '\"56.990\" pagas al recibir' ~24, '\"53.990\" pagas al recibir' ~5, '\"57.990\" envío gratis' ~17, '\"51.990\" envío gratis' ~16, '\"49.990\" contraentrega' ~8, '\"59.990\" pago contra entrega' 0, '\"44.990\" pagas al recibir envío gratis' ~2), ES ('\"59,99\" contra reembolso envío gratis' ~71) y MX ('\"$1,299\" pago contra entrega envío gratis' ~14)",
+    "meta CL producto (cortina de luces led ~76, lava alfombras ~2, masajeador de cuello cervical ~52)",
+    "espía (mismas URLs públicas de espia_tienda.js en Python): 3 tiendas",
+    "packs: 4 revisados",
+    "dropi (foto del 23-dic, 5.746 productos): 1 revisado",
+    "mayoristas de Chile: catálogo bajado (4.363 productos)",
+    "dropdata (vista gratis)",
+    "made-in-china (limpiador de alfombras portátil); alibaba: captcha, se saltó",
+    "aliexpress más vendidos (regalo): solo peluches de marca, llaveros y pulseras bajo $5.000"
+   ],
+   "paises": [
+    "CL",
+    "ES",
+    "MX"
+   ],
+   "leidos": 2150,
+   "leidos_nota": "aproximado: ~1.650 publicaciones de MercadoLibre, ~340 anuncios de Meta, 72 productos de tiendas, ~40 filas de Dropdata, 24 de AliExpress, 9 de Made-in-China",
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "homeready.cl",
+    "autopanel.cl",
+    "bizoni.cl"
+   ],
+   "senales": {
+    "ESTABLE": 8,
+    "SUBE": 1,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "deshumidificador CL",
+    "micrófono inalámbrico CL",
+    "partidor de batería CL",
+    "olla acero inoxidable CL",
+    "cámara para auto (dashcam) ES",
+    "sartén doble para tortillas ES",
+    "hidrolavadora inalámbrica ES"
+   ],
+   "packs": [
+    "Cortina de luces LED 3x2 m (NO por MercadoLibre)",
+    "Rollo reparador de cuero (NO por MercadoLibre)",
+    "Caja organizadora Clotzy (MercadoLibre más barato)",
+    "Mini sierra inalámbrica (pack sin sentido)"
+   ],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 4,
+    "NO": 3
+   },
+   "ml_piso": [
+    "atornillador eléctrico",
+    "máscara de soldar automática",
+    "cortapelo inalámbrico",
+    "depiladora eléctrica",
+    "cámara de retroceso",
+    "partidor de batería",
+    "picadora eléctrica",
+    "mini procesador",
+    "audífonos conducción ósea",
+    "reloj inteligente",
+    "cepillo quitapelo",
+    "comedero automático"
+   ],
+   "ml_piso_revisados": [
+    "MLC78259564",
+    "MLC67484294",
+    "MLC29277627"
+   ],
+   "dropi": [
+    "61842"
+   ],
+   "dropdata": "leída 09:55 (vista gratis)",
+   "candidatos": [],
+   "debiles": [
+    "Aspiradora lava alfombras 550 W: +1.000 vendidos a $75.999 en MercadoLibre (nota 4,7, https://articulo.mercadolibre.cl/MLC-3542044662) y Haussen la anuncia desde 24-abr-2026 (id 955560594033738), sin copia barata; se cae por costo y peso (4,2 kg; mayorista parecido US$27–47 en made-in-china.com; a $57.918 la cuenta pierde y pide comprar 30 unidades, ~$2,7 millones)",
+    "Partidor de batería con inflador: 2 tiendas nuevas a $49.990 (Miranda Ecommerce 19-dic, Sun&Moon 21-dic); sigue en espera E-001 hasta el 15-ene",
+    "Ventilador/calefactor 2 en 1 (E-005): en Dropdata aparece otro proveedor, Xiuju ID 93273 a $11.000 (96 ventas hoy), justo el costo que pedía la cuenta; falta confirmar que es el mismo modelo"
+   ],
+   "resumen": "Ronda sin candidatos. Lo único con venta fuerte y sin copia barata fue la aspiradora lava alfombras, pero pesa 4,2 kg y su costo mayorista no deja ganancia. Packs, cruce con Dropi y búsquedas de precio en Meta volvieron a caer por MercadoLibre o por estar bajo $45.000."
   }
  ],
  "candidatos": [
@@ -6943,183 +7029,85 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-22",
-  "fuente": "https://www.dropdata.app/dashboard-preview (vista gratis, solo lectura; no se abrieron llaves nuevas)",
-  "nota": "22-dic: 13.256 u. (▼22,6% vs 7 días), 954 productos, 79 proveedores, ticket $6.317. Abiertos hoy en ventas del día: depiladora facial (Meibo, 144), lentes One Power (Meibo, 118), gafas inteligentes táctiles (Rvg $7.300, 105), lonchera eléctrica (Vida y Hogar $3.990, 67; ya C-014), mini fuente de agua solar (Nelson $6.500, 66 ▲161; verano), calentador ventilador (Tao ID 120997, ahora $12.500, 54; ver E-005), mini plancha vapor (Tendenza $3.990, 53; ya vista), malla mosquitera de puerta (Meibo $2.500, 51), guirnalda solar (Vida y Hogar $4.500, 50); el resto cosmética y suplementos (vetados).",
+  "fecha": "2026-12-23",
+  "fuente": "https://www.dropdata.app/dashboard-preview y https://www.dropdata.app/productos-ganadores-dropi/chile (vista gratis, solo lectura; no se abrió ninguna llave)",
+  "nota": "23-dic: 903 productos con ventas, 81 proveedores, ticket $5.387 (▼21,4% vs 7 días). Con nombre en ventas del día: cadena dorada Fígaro (Jose $4.500, 147), lentes One Power (Meibo $999, 135; Vida y Hogar $950, 107), convertidor de óxido 300 g (Meibo $2.500, 118 ▲46), pack 30 bolsas herméticas (Vida y Hogar $3.800, 118 ▲68), 'VERANO 2 en 1 (aire caliente y frío)' (Xiuju ID 93273 a $11.000, 96; mismo tipo que E-005 y más barato que Tao), aire acondicionado frío y calor Pro (63), pizarra con luz Magik (54), lonchera eléctrica (77; ya C-014), antena TV digital (80; ya vista), tripack destapa caño (72); el resto suplementos y cosmética (vetados). Nada en $45–60 mil.",
   "top": [
    {
     "puesto": 1,
     "nombre": "oculto",
-    "ventas_14d": 2128,
+    "ventas_14d": 2041,
     "precio_proveedor": 3500,
     "proveedor": ""
    },
    {
     "puesto": 2,
     "nombre": "oculto",
-    "ventas_14d": 2098,
-    "precio_proveedor": 4571,
+    "ventas_14d": 1962,
+    "precio_proveedor": 5754,
     "proveedor": ""
    },
    {
     "puesto": 3,
     "nombre": "oculto",
-    "ventas_14d": 2060,
-    "precio_proveedor": 5800,
+    "ventas_14d": 1958,
+    "precio_proveedor": 4536,
     "proveedor": ""
    },
    {
     "puesto": 4,
     "nombre": "oculto",
-    "ventas_14d": 1800,
-    "precio_proveedor": 6500,
+    "ventas_14d": 1842,
+    "precio_proveedor": 1600,
     "proveedor": ""
    },
    {
     "puesto": 5,
     "nombre": "oculto",
-    "ventas_14d": 1769,
-    "precio_proveedor": 1600,
+    "ventas_14d": 1836,
+    "precio_proveedor": 11385,
     "proveedor": ""
    },
    {
     "puesto": 6,
     "nombre": "oculto",
-    "ventas_14d": 1760,
+    "ventas_14d": 1792,
     "precio_proveedor": 2500,
     "proveedor": ""
    },
    {
     "puesto": 7,
     "nombre": "oculto",
-    "ventas_14d": 1740,
-    "precio_proveedor": 11417,
+    "ventas_14d": 1754,
+    "precio_proveedor": 6500,
     "proveedor": ""
    },
    {
     "puesto": 8,
     "nombre": "oculto",
-    "ventas_14d": 1502,
-    "precio_proveedor": 6200,
+    "ventas_14d": 1621,
+    "precio_proveedor": 2000,
     "proveedor": ""
    },
    {
     "puesto": 9,
-    "nombre": "oculto",
-    "ventas_14d": 1435,
-    "precio_proveedor": 3500,
+    "nombre": "MILK THISTLE X 90 CAPS (suplemento: vetado)",
+    "ventas_14d": 1512,
+    "precio_proveedor": 6200,
     "proveedor": ""
    },
    {
     "puesto": 10,
     "nombre": "oculto",
-    "ventas_14d": 1393,
-    "precio_proveedor": 1720,
-    "proveedor": ""
-   },
-   {
-    "puesto": 11,
-    "nombre": "oculto",
-    "ventas_14d": 1271,
+    "ventas_14d": 1390,
     "precio_proveedor": 3500,
     "proveedor": ""
-   },
-   {
-    "puesto": 12,
-    "nombre": "oculto",
-    "ventas_14d": 1234,
-    "precio_proveedor": 5500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 13,
-    "nombre": "oculto",
-    "ventas_14d": 1232,
-    "precio_proveedor": 11500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 14,
-    "nombre": "oculto",
-    "ventas_14d": 1179,
-    "precio_proveedor": 2000,
-    "proveedor": ""
-   },
-   {
-    "puesto": 15,
-    "nombre": "CUCHILLO DE CHEF FINO",
-    "ventas_14d": 1169,
-    "precio_proveedor": 2228,
-    "proveedor": "Valentina"
-   },
-   {
-    "puesto": 16,
-    "nombre": "oculto",
-    "ventas_14d": 1109,
-    "precio_proveedor": 700,
-    "proveedor": ""
-   },
-   {
-    "puesto": 17,
-    "nombre": "oculto",
-    "ventas_14d": 1108,
-    "precio_proveedor": 5200,
-    "proveedor": ""
-   },
-   {
-    "puesto": 18,
-    "nombre": "oculto",
-    "ventas_14d": 1093,
-    "precio_proveedor": 3500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 19,
-    "nombre": "oculto",
-    "ventas_14d": 1006,
-    "precio_proveedor": 5990,
-    "proveedor": ""
-   },
-   {
-    "puesto": 20,
-    "nombre": "oculto",
-    "ventas_14d": 1003,
-    "precio_proveedor": 2000,
-    "proveedor": ""
-   },
-   {
-    "puesto": 21,
-    "nombre": "oculto",
-    "ventas_14d": 998,
-    "precio_proveedor": 5500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 22,
-    "nombre": "MÁSCARA PESTAÑAS FLAMENCO (pack de 2) (vetado: cosmético)",
-    "ventas_14d": 996,
-    "precio_proveedor": 3500,
-    "proveedor": "Mario"
    },
    {
     "puesto": 23,
-    "nombre": "Antena HD de televisión digital (ya C-015)",
-    "ventas_14d": 963,
-    "precio_proveedor": 2000,
-    "proveedor": "Importadora Oferfly"
-   },
-   {
-    "puesto": 24,
-    "nombre": "oculto",
-    "ventas_14d": 957,
-    "precio_proveedor": 1350,
-    "proveedor": ""
-   },
-   {
-    "puesto": 25,
-    "nombre": "oculto",
-    "ventas_14d": 907,
-    "precio_proveedor": 1500,
+    "nombre": "Lente One Power",
+    "ventas_14d": 993,
+    "precio_proveedor": 0,
     "proveedor": ""
    }
   ]
@@ -7213,8 +7201,8 @@
    "nombre": "AutoPanel",
    "url": "https://autopanel.cl",
    "desde": "2025-04-14",
-   "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 8 productos; ESTABLE inflador $49.990 (=C-037) y CarPlay $59.990 (=C-036): nada nuevo · 2026-12-22 03:45: espiada (URLs públicas en Python); inflador y CarPlay ESTABLE (= C-037 y C-036)"
+   "revisada": "2026-12-23",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-21 03:45: espiada (Chrome + mismas URLs públicas en Python); 8 productos; ESTABLE inflador $49.990 (=C-037) y CarPlay $59.990 (=C-036): nada nuevo · 2026-12-22 03:45: espiada (URLs públicas en Python); inflador y CarPlay ESTABLE (= C-037 y C-036) · 2026-12-23 09:40: espiada (URLs públicas en Python); inflador $49.990 y CarPlay $59.990 siguen ESTABLE (= C-037 y C-036)"
   },
   {
    "nombre": "Trendo Chile",
@@ -7339,15 +7327,15 @@
    "nombre": "Home Ready",
    "url": "https://homeready.cl",
    "desde": "2026-06-01",
-   "revisada": "2026-12-22",
-   "nota": "agregada 2026-12-22 desde Meta CL (~1.500 resultados al buscar homeready.cl; también anuncia con páginas Camila Tips, Cami Recomienda, Javiera Tips, Pauli Hogar y Maestro Ferretero); 59 productos, todo a $15-33 mil, ofertas por 2 y 3 unidades"
+   "revisada": "2026-12-23",
+   "nota": "agregada 2026-12-22 desde Meta CL (~1.500 resultados al buscar homeready.cl; también anuncia con páginas Camila Tips, Cami Recomienda, Javiera Tips, Pauli Hogar y Maestro Ferretero); 59 productos, todo a $15-33 mil, ofertas por 2 y 3 unidades · 2026-12-23 09:40: espiada (URLs públicas en Python); 6 ESTABLE, todas a $19.990–21.990 (plancha coreana, soporte de bidón, brocas, bloques magnéticos): nada en rango"
   },
   {
    "nombre": "Bizoni",
    "url": "https://bizoni.cl",
    "desde": "2026-08-17",
-   "revisada": "2026-12-22",
-   "nota": "agregada 2026-12-22 desde Meta CL; bidé para WC $69.990 puesto 1 (C-042); marca propia, 6 productos"
+   "revisada": "2026-12-23",
+   "nota": "agregada 2026-12-22 desde Meta CL; bidé para WC $69.990 puesto 1 (C-042); marca propia, 6 productos · 2026-12-23 09:40: espiada (URLs públicas en Python); 6 productos, sin señales"
   },
   {
    "nombre": "G & G Co.",

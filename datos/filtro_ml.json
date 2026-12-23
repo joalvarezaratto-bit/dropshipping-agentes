@@ -932,6 +932,112 @@
     }
    ],
    "excepcion": "tienda comprobada: Bizoni"
+  },
+  {
+   "nombre": "Cortina de luces LED 3x2 m (pack x3)",
+   "fecha": "2026-12-23",
+   "nuestro_precio": 54990,
+   "unidades": 3,
+   "resultado": "NO",
+   "rival_equivalente_clp": 17940,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 5980,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC28833062"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 5980,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC28833062"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 4683,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-2450565937"
+    }
+   ]
+  },
+  {
+   "nombre": "Masajeador de cuello y hombros con calor (pack x2)",
+   "fecha": "2026-12-23",
+   "nuestro_precio": 59990,
+   "unidades": 2,
+   "resultado": "NO",
+   "rival_equivalente_clp": 24000,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 12000,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-65730797"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 12000,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-65730797"
+    }
+   ]
+  },
+  {
+   "nombre": "Caja organizadora de ropa con marco (pack x3 de 4 cajas)",
+   "fecha": "2026-12-23",
+   "nuestro_precio": 49990,
+   "unidades": 3,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 16776,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 5592,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-70230075"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 5592,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-70230075"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 14990,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-4272027456"
+    }
+   ]
+  },
+  {
+   "nombre": "Rollo reparador de cuero adhesivo (pack x3)",
+   "fecha": "2026-12-23",
+   "nuestro_precio": 49990,
+   "unidades": 3,
+   "resultado": "NO",
+   "rival_equivalente_clp": 9481,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 9481,
+    "unidades": 3,
+    "url": "https://articulo.mercadolibre.cl/MLC-2986724906"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 9481,
+     "unidades": 3,
+     "url": "https://articulo.mercadolibre.cl/MLC-2986724906"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 5781,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-36097625"
+    }
+   ]
   }
  ]
 }

@@ -28,6 +28,34 @@
    ],
    "senales": 6,
    "error": ""
+  },
+  {
+   "fecha": "2026-12-23",
+   "productos": 102,
+   "mas_vendidos": [
+    "sellaplus™-compacta-tu-ropa-y-libera-espacio-en-segundos-💨",
+    "parasol-plegable-para-auto-despidete-del-calor-sofocante-en-tu-auto-☀️-1",
+    "plancha-coreana™-34cm-cocina-sin-aceite-y-limpia-con-un-pano",
+    "soporte-para-bidon-de-agua-20-litros-con-boquilla-antigoteo",
+    "el-unico-limpiador-de-drenaje-que-realmente-funciona",
+    "ecoluz-ilumina-tu-navidad-con-energia-solar-pack-4-guirnaldas-de-10-m",
+    "perforapro-kit-6-brocas-escalonadas-titanio-4mm-a-32mm-estuche",
+    "cortaflex-12-brocas-que-perforan-cortan-y-tallan-madera-y-plastico",
+    "guirnaldas-solares-para-fiestas-patrias-2x1-envio-gratis",
+    "armakids-bloques-magneticos-64-piezas-que-alejan-a-tu-hijo-de-la-pantalla-y-despiertan-su-imaginacion",
+    "sellador-transparente-tapa-goteras-lleva-1kg-1kg-gratis",
+    "brillomaxx-devuelve-el-brillo-original-a-tus-ollas-en-minutos-sin-rayar",
+    "dadoflex-dado-universal-autoajustable-7-a-19mm-apriete-y-afloje-tuercas-sin-rosca",
+    "tablero-led-magico-para-dibujar-7-colores-el-regalo-que-aleja-a-tu-hijo-de-las-pantallas",
+    "eliminador-de-callos-para-pies-y-manos-recargable-usb",
+    "papel-desechable-antiadherente-para-hornos-200-unidades",
+    "roscador-pro-para-taladro-rosca-interna-y-externa-1-2-y-3-4-envio-gratis-chile",
+    "chao-moscas-el-secreto-para-comer-sin-moscas",
+    "parches-hidrogel-para-hongos-en-unas",
+    "bisafix-kit-30-placas-de-acero-para-reparar-bisagras-tornillos-y-destornillador"
+   ],
+   "senales": 7,
+   "error": ""
   }
  ],
  "productos": {
@@ -36,7 +64,8 @@
    "creado": "2026-12-14",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -47,10 +76,12 @@
    "creado": "2026-12-14",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {
-    "2026-12-22": 36
+    "2026-12-22": 36,
+    "2026-12-23": 32
    },
    "estado": "activo",
    "tachado": 33980.0
@@ -60,7 +91,8 @@
    "creado": "2026-12-13",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -71,7 +103,8 @@
    "creado": "2026-12-09",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -82,7 +115,8 @@
    "creado": "2026-12-09",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -93,7 +127,8 @@
    "creado": "2026-12-05",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -104,7 +139,8 @@
    "creado": "2026-12-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 22990.0
+    "2026-12-22": 22990.0,
+    "2026-12-23": 22990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -115,7 +151,8 @@
    "creado": "2026-12-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -126,20 +163,23 @@
    "creado": "2026-12-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 20990.0
+    "2026-12-22": 20990.0,
+    "2026-12-23": 20990.0
    },
    "puestos": {
-    "2026-12-22": 38
+    "2026-12-22": 38,
+    "2026-12-23": 37
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "radio-solar-emergencia-linterna": {
    "t": "Radio Solar de Emergencia con Linterna | AM, FM y Onda Corta",
    "creado": "2026-12-02",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 22990.0
+    "2026-12-22": 22990.0,
+    "2026-12-23": 22990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -150,10 +190,12 @@
    "creado": "2024-11-13",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {
-    "2026-12-22": 2
+    "2026-12-22": 2,
+    "2026-12-23": 2
    },
    "estado": "activo",
    "tachado": 28990.0
@@ -163,10 +205,12 @@
    "creado": "2026-12-01",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 39
+    "2026-12-22": 39,
+    "2026-12-23": 38
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -176,7 +220,8 @@
    "creado": "2026-12-01",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 21990.0
+    "2026-12-22": 21990.0,
+    "2026-12-23": 21990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -187,9 +232,12 @@
    "creado": "2026-12-01",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
-   "puestos": {},
+   "puestos": {
+    "2026-12-23": 40
+   },
    "estado": "activo",
    "tachado": 39980.0
   },
@@ -211,7 +259,8 @@
    "creado": "2026-11-11",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 20990.0
+    "2026-12-22": 20990.0,
+    "2026-12-23": 20990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -222,7 +271,8 @@
    "creado": "2026-11-06",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 22990.0
+    "2026-12-22": 22990.0,
+    "2026-12-23": 22990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -233,7 +283,8 @@
    "creado": "2026-11-05",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -244,7 +295,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -255,7 +307,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -266,7 +319,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 21990.0
+    "2026-12-22": 21990.0,
+    "2026-12-23": 21990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -277,7 +331,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -288,7 +343,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 15990.0
+    "2026-12-22": 15990.0,
+    "2026-12-23": 15990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -299,7 +355,8 @@
    "creado": "2026-11-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {},
    "estado": "activo",
@@ -310,10 +367,12 @@
    "creado": "2026-11-02",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 24990.0
+    "2026-12-22": 24990.0,
+    "2026-12-23": 24990.0
    },
    "puestos": {
-    "2026-12-22": 35
+    "2026-12-22": 35,
+    "2026-12-23": 36
    },
    "estado": "activo",
    "tachado": 49980.0
@@ -323,10 +382,12 @@
    "creado": "2026-10-05",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 26
+    "2026-12-22": 26,
+    "2026-12-23": 26
    },
    "estado": "activo",
    "tachado": 33980.0
@@ -336,10 +397,12 @@
    "creado": "2026-10-02",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 6
+    "2026-12-22": 6,
+    "2026-12-23": 6
    },
    "estado": "activo",
    "tachado": 45980.0
@@ -349,10 +412,12 @@
    "creado": "2025-11-07",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 18
+    "2026-12-22": 18,
+    "2026-12-23": 18
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -362,10 +427,12 @@
    "creado": "2026-08-30",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 15990.0
+    "2026-12-22": 15990.0,
+    "2026-12-23": 15990.0
    },
    "puestos": {
-    "2026-12-22": 37
+    "2026-12-22": 37,
+    "2026-12-23": 39
    },
    "estado": "agotado",
    "tachado": 31980.0
@@ -375,10 +442,12 @@
    "creado": "2026-08-26",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 22
+    "2026-12-22": 22,
+    "2026-12-23": 22
    },
    "estado": "activo",
    "tachado": 33980.0
@@ -388,10 +457,12 @@
    "creado": "2026-08-20",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 7
+    "2026-12-22": 7,
+    "2026-12-23": 7
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -401,10 +472,12 @@
    "creado": "2026-08-17",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 20
+    "2026-12-22": 20,
+    "2026-12-23": 20
    },
    "estado": "activo",
    "tachado": 41980.0
@@ -414,10 +487,12 @@
    "creado": "2026-08-17",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 22990.0
+    "2026-12-22": 22990.0,
+    "2026-12-23": 22990.0
    },
    "puestos": {
-    "2026-12-22": 31
+    "2026-12-22": 31,
+    "2026-12-23": 31
    },
    "estado": "activo",
    "tachado": 45980.0
@@ -427,10 +502,12 @@
    "creado": "2026-08-03",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 9
+    "2026-12-22": 9,
+    "2026-12-23": 9
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -440,10 +517,12 @@
    "creado": "2026-07-25",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 29
+    "2026-12-22": 29,
+    "2026-12-23": 29
    },
    "estado": "activo",
    "tachado": 42990.0
@@ -453,10 +532,12 @@
    "creado": "2026-07-21",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 33
+    "2026-12-22": 33,
+    "2026-12-23": 34
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -466,10 +547,12 @@
    "creado": "2026-07-17",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 8
+    "2026-12-22": 8,
+    "2026-12-23": 8
    },
    "estado": "activo",
    "tachado": 45980.0
@@ -479,10 +562,12 @@
    "creado": "2026-07-10",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 27
+    "2026-12-22": 27,
+    "2026-12-23": 27
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -492,10 +577,12 @@
    "creado": "2026-07-09",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 13
+    "2026-12-22": 13,
+    "2026-12-23": 13
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -505,10 +592,12 @@
    "creado": "2026-07-08",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 14
+    "2026-12-22": 14,
+    "2026-12-23": 14
    },
    "estado": "activo",
    "tachado": 33980.0
@@ -518,10 +607,12 @@
    "creado": "2026-07-02",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 10
+    "2026-12-22": 10,
+    "2026-12-23": 10
    },
    "estado": "activo",
    "tachado": 43980.0
@@ -531,10 +622,12 @@
    "creado": "2026-06-29",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 32
+    "2026-12-22": 32,
+    "2026-12-23": 33
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -544,23 +637,27 @@
    "creado": "2026-04-05",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 21238.0
+    "2026-12-22": 21238.0,
+    "2026-12-23": 21238.0
    },
    "puestos": {
-    "2026-12-22": 17
+    "2026-12-22": 17,
+    "2026-12-23": 17
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "calefactor-2-en-1-de-pared-frio-y-calor-con-control-remoto": {
    "t": "Calefactor 2 en 1 de Pared — Frío y Calor con Control Remoto",
    "creado": "2026-06-18",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 23990.0
+    "2026-12-22": 23990.0,
+    "2026-12-23": 23990.0
    },
    "puestos": {
-    "2026-12-22": 28
+    "2026-12-22": 28,
+    "2026-12-23": 28
    },
    "estado": "activo",
    "tachado": 47980.0
@@ -570,10 +667,12 @@
    "creado": "2026-06-08",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 25
+    "2026-12-22": 25,
+    "2026-12-23": 25
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -583,10 +682,12 @@
    "creado": "2026-05-28",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 32990.0
+    "2026-12-22": 32990.0,
+    "2026-12-23": 32990.0
    },
    "puestos": {
-    "2026-12-22": 23
+    "2026-12-22": 23,
+    "2026-12-23": 23
    },
    "estado": "activo",
    "tachado": 65980.0
@@ -596,10 +697,12 @@
    "creado": "2026-05-21",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 21990.0
+    "2026-12-22": 21990.0,
+    "2026-12-23": 21990.0
    },
    "puestos": {
-    "2026-12-22": 3
+    "2026-12-22": 3,
+    "2026-12-23": 3
    },
    "estado": "activo",
    "tachado": 41980.0
@@ -609,10 +712,12 @@
    "creado": "2026-05-19",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19990.0
+    "2026-12-22": 19990.0,
+    "2026-12-23": 19990.0
    },
    "puestos": {
-    "2026-12-22": 24
+    "2026-12-22": 24,
+    "2026-12-23": 24
    },
    "estado": "activo",
    "tachado": 39980.0
@@ -622,10 +727,12 @@
    "creado": "2026-05-19",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 22990.0
+    "2026-12-22": 22990.0,
+    "2026-12-23": 22990.0
    },
    "puestos": {
-    "2026-12-22": 11
+    "2026-12-22": 11,
+    "2026-12-23": 11
    },
    "estado": "agotado",
    "tachado": 45980.0
@@ -635,10 +742,12 @@
    "creado": "2026-05-18",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 20990.0
+    "2026-12-22": 20990.0,
+    "2026-12-23": 20990.0
    },
    "puestos": {
-    "2026-12-22": 30
+    "2026-12-22": 30,
+    "2026-12-23": 30
    },
    "estado": "activo",
    "tachado": 41980.0
@@ -648,10 +757,12 @@
    "creado": "2026-05-16",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 15990.0
+    "2026-12-22": 15990.0,
+    "2026-12-23": 15990.0
    },
    "puestos": {
-    "2026-12-22": 34
+    "2026-12-22": 34,
+    "2026-12-23": 35
    },
    "estado": "activo",
    "tachado": 31980.0
@@ -661,10 +772,12 @@
    "creado": "2025-06-05",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 16990.0
+    "2026-12-22": 16990.0,
+    "2026-12-23": 16990.0
    },
    "puestos": {
-    "2026-12-22": 21
+    "2026-12-22": 21,
+    "2026-12-23": 21
    },
    "estado": "activo",
    "tachado": 33980.0
@@ -674,62 +787,72 @@
    "creado": "2026-04-13",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19988.0
+    "2026-12-22": 19988.0,
+    "2026-12-23": 19988.0
    },
    "puestos": {
-    "2026-12-22": 19
+    "2026-12-22": 19,
+    "2026-12-23": 19
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "eliminador-de-callos-para-pies-y-manos-recargable-usb": {
    "t": "Eliminador de Callos para Pies y Manos Recargable USB",
    "creado": "2026-03-04",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 18738.0
+    "2026-12-22": 18738.0,
+    "2026-12-23": 18738.0
    },
    "puestos": {
-    "2026-12-22": 15
+    "2026-12-22": 15,
+    "2026-12-23": 15
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "soporte-para-bidon-de-agua-20-litros-con-boquilla-antigoteo": {
    "t": "Soporte para Bidón de Agua 20 Litros con Boquilla Antigoteo",
    "creado": "2026-03-02",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 19988.0
+    "2026-12-22": 19988.0,
+    "2026-12-23": 19988.0
    },
    "puestos": {
-    "2026-12-22": 4
+    "2026-12-22": 4,
+    "2026-12-23": 4
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "brillomaxx-devuelve-el-brillo-original-a-tus-ollas-en-minutos-sin-rayar": {
    "t": "BrilloMaxx – Devuelve el brillo original a tus ollas en minutos, sin r",
    "creado": "2026-02-13",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {
-    "2026-12-22": 12
+    "2026-12-22": 12,
+    "2026-12-23": 12
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "papel-desechable-antiadherente-para-hornos-200-unidades": {
    "t": "¡Olvídate de lavar tu freidora! 🍗✨ Usa nuestros Moldes Antiadherentes ",
    "creado": "2024-04-15",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {
-    "2026-12-22": 16
+    "2026-12-22": 16,
+    "2026-12-23": 16
    },
    "estado": "activo",
    "tachado": 29990.0
@@ -739,36 +862,51 @@
    "creado": "2025-10-17",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 14990.0
+    "2026-12-22": 14990.0,
+    "2026-12-23": 14990.0
    },
    "puestos": {
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-23": 1
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   },
   "el-unico-limpiador-de-drenaje-que-realmente-funciona": {
    "t": "Pack 4 Limpiador de Drenaje",
    "creado": "2025-10-11",
    "visto_desde": "2026-12-22",
    "precios": {
-    "2026-12-22": 15990.0
+    "2026-12-22": 15990.0,
+    "2026-12-23": 15990.0
    },
    "puestos": {
-    "2026-12-22": 5
+    "2026-12-22": 5,
+    "2026-12-23": 5
    },
    "estado": "activo",
-   "tachado": 0.0
+   "tachado": 0
   }
  },
  "ultimas_senales": [
+  {
+   "tienda": "homeready.cl",
+   "producto": "Bolsas al Vacío SellaPlus | Pack de 5 con bomba incluida",
+   "url": "https://homeready.cl/products/bolsas-al-vacio-sellaplus",
+   "precio": 14990.0,
+   "creado": "2026-12-14",
+   "dias": 9,
+   "puesto": 32,
+   "senal": "SUBE",
+   "antes": 36
+  },
   {
    "tienda": "homeready.cl",
    "producto": "EcoLuz — Ilumina tu Navidad con Energía Solar | Pack 4 Guirnaldas de 1",
    "url": "https://homeready.cl/products/ecoluz-ilumina-tu-navidad-con-energia-solar-pack-4-guirnaldas-de-10-m",
    "precio": 19990.0,
    "creado": "2026-10-02",
-   "dias": 81,
+   "dias": 82,
    "puesto": 6,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -779,7 +917,7 @@
    "url": "https://homeready.cl/products/perforapro-kit-6-brocas-escalonadas-titanio-4mm-a-32mm-estuche",
    "precio": 19990.0,
    "creado": "2026-08-20",
-   "dias": 124,
+   "dias": 125,
    "puesto": 7,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -790,7 +928,7 @@
    "url": "https://homeready.cl/products/guirnaldas-solares-para-fiestas-patrias-2x1-envio-gratis",
    "precio": 19990.0,
    "creado": "2026-08-03",
-   "dias": 141,
+   "dias": 142,
    "puesto": 9,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -801,7 +939,7 @@
    "url": "https://homeready.cl/products/armakids-bloques-magneticos-64-piezas-que-alejan-a-tu-hijo-de-la-pantalla-y-despiertan-su-imaginacion",
    "precio": 19990.0,
    "creado": "2026-07-02",
-   "dias": 173,
+   "dias": 174,
    "puesto": 10,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -812,7 +950,7 @@
    "url": "https://homeready.cl/products/plancha-coreana™-34cm-cocina-sin-aceite-y-limpia-con-un-pano",
    "precio": 21990.0,
    "creado": "2026-05-21",
-   "dias": 215,
+   "dias": 216,
    "puesto": 3,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
@@ -823,7 +961,7 @@
    "url": "https://homeready.cl/products/soporte-para-bidon-de-agua-20-litros-con-boquilla-antigoteo",
    "precio": 19988.0,
    "creado": "2026-03-02",
-   "dias": 295,
+   "dias": 296,
    "puesto": 4,
    "senal": "ESTABLE",
    "como_venderlo": "pack x3"
