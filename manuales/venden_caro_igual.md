@@ -129,5 +129,5 @@ Precios de tienda y anuncios vueltos a leer hoy; los de MercadoLibre son de la r
 
 - Uno de sus anuncios parte con "Antes de comprar un adaptador CarPlay en AliExpress, mira esto": enfrentan la comparación de precio en vez de esconderla.
 - **Qué prueba:** alguien paga anuncios por meses a ese precio. **Qué no prueba:** que ganen plata, cuántos pedidos les rechazan ni que nosotros logremos lo mismo sin marca ni opiniones.
-- El filtro de MercadoLibre es regla del dueño: **sigue igual** mientras él no la cambie. Propuesta que espera su respuesta: si una tienda chilena vende el mismo tipo de producto a nuestro precio o más, con 60+ días de anuncios y 5 o más activos, el resultado pasa de NO a RIESGO.
+- **El dueño aprobó la excepción "tienda comprobada" (2026-12-22):** si una tienda chilena vende lo mismo o parecido a nuestro precio o más, con 60+ días de anuncios y 5+ activos de ese producto, el resultado pasa de NO a RIESGO. Se usa con `filtro_ml.py revisar … --tienda`.
 - Con esa excepción, el primero en volver a revisión sería el bidé (sin SEC, todo el año, a $54.990: caso normal +$13.746, malo −$944, costo estimado $15.190). Falta confirmar materiales y fugas.

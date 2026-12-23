@@ -22,8 +22,9 @@ Apenas un producto tenga señal (Meta, espía, banco, pack, pista, espera, resca
    - **NO:** no busques costo ni proveedor y no lo anotes. Va a `vistos.json` con el precio, la fecha y "MercadoLibre", y si era un pack, `packs.py descartar`.
    - **AJUSTAR:** nuestro precio pasa a ser, como máximo, `rival_equivalente_clp`; la cuenta se hace con ese precio.
    - **RIESGO:** sigue, pero con la alerta "parecido más barato en ML: $X" y diciendo en `por_que_ganador` qué tiene el nuestro que ese no. Si no hay ninguna diferencia que el cliente note, es el mismo modelo para él: vuelve a correrlo con "si".
+   - **Excepción "tienda comprobada" (dueño, 2026-12-22):** antes de botar un NO, mira si una tienda chilena ya vende lo mismo o algo parecido caro: precio igual o mayor al nuestro, 60+ días de anuncios y 5+ anuncios activos **de ese producto** (no de la tienda entera). Agrega `--tienda "<tienda>|<precio>|<unidades>|<anuncio activo más antiguo AAAA-MM-DD>|<anuncios activos>|<link>"`; si cumple, el resultado sale RIESGO con `excepcion`. Anótalo como candidato con esa alerta y escribe qué hace esa tienda para cobrar más (marca, garantía, videos, opiniones) y qué tendría el nuestro. No sirve contar los anuncios sin fecha ni precio leídos. Un NO antiguo del mismo producto se puede volver a revisar así.
    - **OK:** sigue. **SIN_REVISAR:** sigue con la alerta "MercadoLibre sin revisar".
-Todo candidato nuevo lleva `"filtro_ml": {"resultado","rival_equivalente_clp","url","fecha"}`. En la ronda anota `"filtro_ml": {"revisados": n, "NO": n}`.
+Todo candidato nuevo lleva `"filtro_ml": {"resultado","rival_equivalente_clp","url","fecha","excepcion" (si hubo),"tiendas" (si hubo)}`. En la ronda anota `"filtro_ml": {"revisados": n, "NO": n}`.
 
 ## Pasos
 **Avisa en vivo (el dueño lo ve en la página):** apenas hagas el `git pull` corre `python3 herramientas/estado.py cazador inicio "<qué vas a hacer>"`; al cambiar de etapa, `… cazador paso "Barrido de 12 categorías en MercadoLibre"` (máximo 3 por ronda, español simple); al terminar, **siempre**, también si no hubo pendientes, `… cazador fin "<resultado en una frase>"`. Si falla, sigue igual.

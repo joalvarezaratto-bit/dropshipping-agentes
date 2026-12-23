@@ -2943,8 +2943,8 @@
     "con_llevas_2_pedido_promedio": 14478,
     "nota": "estimado"
    },
-   "estado": "descartado",
-   "motivo": "Bizoni lo vende a $69.990 con 26 anuncios desde agosto, pero con un equipo genérico no podemos sostener $54.990: el mismo equipo se ve en MercadoLibre a $14.790 (+1.000 vendidos) y en Falabella a $18.990. La cuenta pasa solo comprando 10 unidades (pé",
+   "estado": "busca_proveedor",
+   "motivo": "",
    "creado": "2026-12-22",
    "historial": [
     {
@@ -2954,8 +2954,30 @@
     {
      "fecha": "2026-12-22",
      "nota": "Juez: DESCARTAR. Se revive con un modelo claramente distinto (ej. agua tibia sin electricidad) que no esté bajo $45.000 en MercadoLibre, y proveedor de pocas unidades con factura."
+    },
+    {
+     "fecha": "2026-12-22",
+     "nota": "Vuelve a revisión: el dueño aprobó la excepción 'tienda comprobada' (Bizoni $69.990, ~28 anuncios activos desde 2026-08-17). Lo demás no cambia. Buscador: (1) proveedor que venda 1 a 3 unidades a $15.200 o menos con IVA, porque comprar 10 pasa el tope de $75.000 por prueba; (2) si da factura; (3) material de la boquilla y de la conexión, y qué trae la caja (T, flexible, adaptador para llaves chilenas); (4) quejas de fugas en reseñas de 1 a 3 estrellas; (5) qué ofrece Bizoni para cobrar $69.990. Juez: no descartar solo por MercadoLibre o Falabella."
     }
-   ]
+   ],
+   "filtro_ml": {
+    "resultado": "RIESGO",
+    "rival_equivalente_clp": 14790,
+    "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+    "fecha": "2026-12-22",
+    "excepcion": "tienda comprobada: Bizoni",
+    "tiendas": [
+     {
+      "tienda": "Bizoni",
+      "precio": 69990,
+      "unidades": 1,
+      "desde": "2026-08-17",
+      "anuncios": 28,
+      "url": "https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet",
+      "falta": []
+     }
+    ]
+   }
   }
  ]
 }

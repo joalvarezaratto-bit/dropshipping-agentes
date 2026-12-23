@@ -24,7 +24,7 @@ Canal: anuncios de Meta → **WhatsApp** → confirmación → pedido en Dropi �
 - Antes de lanzar: muestra revisada, WhatsApp Business con los textos de la guía 9, saldo de reserva en Dropi ($20.000), revisar la lista de 5 puntos de cada pedido.
 
 ### Qué atacar primero (lo que más tumba productos de contra entrega en Chile)
-1. El mismo modelo **más barato** en Falabella/Paris/Ripley/Líder/Sodimac/Easy/MercadoLibre (usa `retail_chile` del Mac; la nube no abre esas tiendas).
+1. El mismo modelo **más barato** en Falabella/Paris/Ripley/Líder/Sodimac/Easy/MercadoLibre (usa `retail_chile` del Mac; la nube no abre esas tiendas). Si trae `filtro_ml.excepcion` ("tienda comprobada"), no pidas descartar solo por eso: ataca si de verdad podemos cobrar como esa tienda sin su marca ni sus opiniones, y cuántos rechazarían el pedido.
 2. El producto se ve mejor en el video que en la realidad (rechazo en la puerta).
 3. Proveedor sin stock estable, sin factura o sin garantía.
 4. Demasiadas tiendas chilenas con el mismo anuncio (saturación).

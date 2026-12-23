@@ -898,6 +898,40 @@
      "url": "https://articulo.mercadolibre.cl/MLC-1610475379"
     }
    ]
+  },
+  {
+   "nombre": "Adaptador de bidé para WC sin electricidad (G-043)",
+   "fecha": "2026-12-22",
+   "nuestro_precio": 54990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 14790,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 14790,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 14790,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Bizoni",
+     "precio": 69990,
+     "unidades": 1,
+     "desde": "2026-08-17",
+     "anuncios": 28,
+     "url": "https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Bizoni"
   }
  ]
 }

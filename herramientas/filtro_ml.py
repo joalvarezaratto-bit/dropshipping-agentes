@@ -11,6 +11,12 @@ productos se caían al final porque el mismo modelo estaba mucho más barato ah�
   python3 herramientas/filtro_ml.py revisar "<nombre>" --nuestro 54990 --no_hay "https://listado.mercadolibre.cl/..."
   python3 herramientas/filtro_ml.py revisar "<nombre>" --nuestro 54990 --bloqueado "captcha"
 
+Excepción "tienda comprobada" (dueño, 2026-12-22): agrega
+        --tienda "Bizoni|69990|1|2026-08-17|28|https://..."
+        (nombre | precio | unidades que trae | anuncio activo más antiguo DE ESE PRODUCTO | anuncios activos DE ESE PRODUCTO | link)
+  Si esa tienda chilena vende lo mismo o algo parecido a nuestro precio o más, con 60+ días de anuncios y 5+ activos,
+  un NO pasa a RIESGO con "excepcion". No aprueba nada: solo deja que el producto se estudie.
+
 Compara por unidad. Resultado:
   NO            el MISMO modelo está más barato y a ese precio quedamos bajo $45.000 → no se anota
   AJUSTAR       el mismo modelo está más barato, pero igualándolo seguimos en rango → rehacer la cuenta a ese precio
@@ -23,6 +29,7 @@ import argparse, datetime as dt, json, os, sys
 
 ARCH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "datos", "filtro_ml.json")
 MIN = 45000
+TIENDA_DIAS, TIENDA_ANUNCIOS = 60, 5
 HOY = dt.date.today()
 
 
@@ -55,6 +62,29 @@ def evaluar(nuestro, unidades, ml):
     return "OK", None, None
 
 
+def leer_tienda(s):
+    x = s.split("|", 5)
+    try:
+        t = {"tienda": x[0].strip(), "precio": int(x[1]), "unidades": int(x[2]), "desde": dt.date.fromisoformat(x[3]).isoformat(),
+             "anuncios": int(x[4]), "url": x[5]}
+        assert t["tienda"] and t["precio"] > 0 and t["unidades"] > 0 and t["url"].startswith("http")
+    except (IndexError, ValueError, AssertionError):
+        sys.exit(f'--tienda mal escrito: "{s}". Va "Bizoni|69990|1|2026-08-17|28|https://..."')
+    return t
+
+
+def comprobada(t, nuestro, unidades, hoy=None):
+    """Lista de lo que le falta a la tienda para valer como excepción (vacía = vale)."""
+    falta = []
+    if t["precio"] / t["unidades"] * unidades < nuestro:
+        falta.append("vende más barato que nosotros")
+    if ((hoy or HOY) - dt.date.fromisoformat(t["desde"])).days < TIENDA_DIAS:
+        falta.append(f"menos de {TIENDA_DIAS} días de anuncios")
+    if t["anuncios"] < TIENDA_ANUNCIOS:
+        falta.append(f"menos de {TIENDA_ANUNCIOS} anuncios activos")
+    return falta
+
+
 def revisar(a):
     if bool(a.ml) + bool(a.no_hay) + bool(a.bloqueado) != 1:
         sys.exit("usa --ml (uno o más), --no_hay o --bloqueado")
@@ -62,6 +92,14 @@ def revisar(a):
     res, tope, rival = ("SIN_REVISAR", None, None) if a.bloqueado else evaluar(a.nuestro, a.unidades, ml)
     r = {"nombre": a.nombre, "fecha": HOY.isoformat(), "nuestro_precio": a.nuestro, "unidades": a.unidades,
          "resultado": res, "rival_equivalente_clp": tope, "rival": rival, "ml": ml}
+    tiendas = [leer_tienda(s) for s in a.tienda or []]
+    for t in tiendas:
+        t["falta"] = comprobada(t, a.nuestro, a.unidades)
+    if tiendas:
+        r["tiendas"] = tiendas
+    vale = [t for t in tiendas if not t["falta"]]
+    if res == "NO" and vale:
+        r["resultado"], r["excepcion"] = "RIESGO", f"tienda comprobada: {vale[0]['tienda']}"
     if a.no_hay:
         r["no_hay"] = a.no_hay
     if a.bloqueado:
@@ -81,6 +119,8 @@ def buscar(a):
         if all(p in x["nombre"].lower() for p in palabras):
             dias = (HOY - dt.date.fromisoformat(x["fecha"])).days
             vale = "vigente" if dias <= 30 and x["resultado"] != "SIN_REVISAR" else "revisar de nuevo"
+            if x["resultado"] == "NO" and not x.get("tiendas"):
+                vale += "; sin tienda comprobada: si encontraste una, vuelve a revisarlo con --tienda"
             print(f"{x['resultado']} ({vale}, {x['fecha']}) {x['nombre']}: nosotros ${x['nuestro_precio']} x{x['unidades']}, rival equivalente ${x['rival_equivalente_clp']}")
             n += 1
     if not n:
@@ -95,6 +135,7 @@ if __name__ == "__main__":
     r.add_argument("--nuestro", type=int, required=True, help="nuestro precio de venta total")
     r.add_argument("--unidades", type=int, default=1, help="unidades que lleva nuestro pack")
     r.add_argument("--ml", action="append")
+    r.add_argument("--tienda", action="append", help="tienda chilena que ya lo vende caro (excepción del dueño)")
     r.add_argument("--no_hay", help="link de la búsqueda donde no salió nada parecido")
     r.add_argument("--bloqueado", help="por qué no se pudo leer")
     b = sp.add_parser("buscar")
