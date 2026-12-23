@@ -126,6 +126,7 @@ Precios de tienda y anuncios vueltos a leer hoy; los de MercadoLibre son de la r
 | Bidé para WC (G-043) | Bizoni, $69.990 | ~28 activos; el más viejo del 2026-08-17 y el más nuevo del 2026-12-21 | $14.790 | 4,7 |
 | Inflador portátil (G-038) | AutoPanel, $49.990 | no se midió cuántos son del inflador | $14.990 | 3,3 |
 | Adaptador CarPlay (G-037) | AutoPanel, $59.990 (precio leído el 2026-12-17) | anuncios de la tienda desde 2025-08-13 (~52 en la búsqueda, no todos de este producto) | $13.876–16.133 | 3,7 a 4,3 |
+| Rasuradora facial de bolsillo (Daily Shaver) | [My cocos](https://mycocos.cl/products/rasuradora-facial-daily-shaver), $51.990 (leído 2026-12-23) | 39+ activos de este producto; el más viejo del 2026-03-14 ([búsqueda](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=mycocos.cl&search_type=keyword_unordered&media_type=all)) | [$2.625–10.967](https://listado.mercadolibre.cl/afeitadora-facial-mini-portatil) (parecidas, no se confirmó el mismo modelo) | 4,7 a 19,8 |
 
 - Uno de sus anuncios parte con "Antes de comprar un adaptador CarPlay en AliExpress, mira esto": enfrentan la comparación de precio en vez de esconderla.
 - **Qué prueba:** alguien paga anuncios por meses a ese precio. **Qué no prueba:** que ganen plata, cuántos pedidos les rechazan ni que nosotros logremos lo mismo sin marca ni opiniones.

@@ -4205,6 +4205,57 @@
     "Llave de impacto inalámbrica: 12 tiendas en Colombia (3 con 30+ días, Titanio Herramientas desde 23-jul-2026), pero en Chile el filtro de MercadoLibre ya dio NO (rival equivalente $41.375)"
    ],
    "resumen": "Ronda sin candidatos. Lo que tiene venta probada y precio en rango se cae por MercadoLibre (taladros, llave de impacto, máscara de soldar desde $5.593) o por costo (cosedora de sacos, US$65 mayorista). Sin tareas, pistas ni esperas vencidas."
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "12:55",
+   "tipo": "anunciantes",
+   "anunciantes": [
+    57,
+    58,
+    60,
+    61,
+    65,
+    68
+   ],
+   "fuentes": [
+    "meta CL por anunciantes: 5 frases de problema ('cansado de', 'deja de', 'sin instalación', 'nunca más auto', 'harto de limpiar') y 5 dominios (tendflux.store, goldenfy.cl, buenacompraonline.com, eldecoro.com sin resultados, bienbuenochile.com); además bizoni.cl, mycocos.cl y 'bidet' CL/MX",
+    "mercadolibre rápido: 9 búsquedas",
+    "aliexpress y alibaba (bidé)",
+    "google lens (foto del bidé de Bizoni)"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 800,
+   "leidos_nota": "aproximado: ~800 anuncios de Meta en 14 búsquedas (106 grupos tienda+producto), ~80 publicaciones de MercadoLibre, 24 de AliExpress, 12 de Alibaba",
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [
+    "Líquido reparador de parabrisas x2"
+   ],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 3,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [
+    "Bidet eléctrico portátil (Bidet PRO): 12 anuncios pero todos desde 2026-12-20; falta tiempo",
+    "Fuente solar flotante para piscina (Mcsell): 12 anuncios desde 2026-12-18, de verano y en MercadoLibre desde $3.775",
+    "Amplificador de pantalla para celular (Trendo Chile, 11 anuncios desde 2026-11-18): producto barato, no se revisó"
+   ],
+   "resumen": "Ronda de anunciantes sin candidatos nuevos: 16 productos con señal, 6 revisados y cerrados (EMS prohibido, marca propia, o lo mismo a un quinto del precio en MercadoLibre). Lo único que sigue vivo es el adaptador de bidé, que ya era C-042: se actualizó con costo (solo cierra comprándolo en Chile a $14.790 y vendiéndolo a $59.990). Quedan 10 abiertos para la próxima ronda."
   }
  ],
  "candidatos": [
@@ -7114,7 +7165,14 @@
    ],
    "puntaje": 71,
    "nivel": "fuerte",
-   "puntaje_nota": "la herramienta cuenta 5 tiendas porque suma MercadoLibre y a Bizoni dos veces; anunciantes reales en Meta: 2 (con 2 daría cerca de 63)"
+   "puntaje_nota": "la herramienta cuenta 5 tiendas porque suma MercadoLibre y a Bizoni dos veces; anunciantes reales en Meta: 2 (con 2 daría cerca de 63)",
+   "actualizacion_2026-12-23": {
+    "anuncios": "Bizoni sigue anunciando: 6 anuncios activos del InstantBidet (el más antiguo visible hoy, 2026-10-01) + 1 del pack doble; https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bizoni.cl&search_type=keyword_unordered&media_type=all",
+    "tienda": "bizoni.cl dice '+1200 vendidos' y 52 reseñas 4,9 (dato de la tienda, no verificable)",
+    "foto": "Búsqueda por foto (Google Lens): Bizoni también lo vende en MercadoLibre a ~$70.000; el modelo de Bizoni (blanco, perilla negra) no es el de GDPLUS ($14.790, panel negro con perilla plateada): parecido, no igual",
+    "costo": "AliExpress mismo tipo $26.900-38.400 (SAMODRA 1.000+ vendidos, 4,9): no sirve. Alibaba Xiamen Lowo CLP 6.964-9.667, mínimo 60 unidades, caja 48x19x9 cm y 2,5 kg bruto según la ficha (https://www.alibaba.com/product-detail/OEM-ODM-Ultra-Slim-Dual-Nozzle_1602001867447.html): con envío aéreo ESTIMADO (US$8/kg, 1 kg) queda en ~$23.570 puesto y no pasa; además exige ~$1,5 millones. Comprado en Chile a $14.790 (MercadoLibre, GDPLUS) pasa solo a $59.990 (medio +$17.033, pesimista -$1.049); a $54.990 no pasa (pesimista -$5.001)",
+    "filtro_ml": "RIESGO con excepción tienda comprobada (Bizoni $69.990, 83 días, 7 anuncios)"
+   }
   }
  ],
  "dropdata": {
@@ -7502,6 +7560,20 @@
    "desde": "2026-07-14",
    "revisada": "2026-12-22",
    "nota": "agregada y espiada por primera vez 2026-12-22: casa y jardín $18-37 mil (anuncio id 27446066538418267)"
+  },
+  {
+   "nombre": "My cocos",
+   "url": "https://mycocos.cl",
+   "desde": "2026-03-14",
+   "revisada": "",
+   "nota": "agregada 2026-12-23: marca propia de cuidado masculino; rasuradora facial Daily Shaver $51.990 con 39+ anuncios"
+  },
+  {
+   "nombre": "DTH Chile",
+   "url": "https://dtodohogar.cl",
+   "desde": "2026-06-26",
+   "revisada": "",
+   "nota": "agregada 2026-12-23: limpiadora a vapor SteamForce $42.990, 65+ anuncios"
   }
  ]
 }
