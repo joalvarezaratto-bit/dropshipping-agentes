@@ -1,11 +1,58 @@
 {
  "nota": "Productos concretos que el equipo tiene en la mira: se venden caro de verdad y hay proveedor con precio público. No están aprobados. Solo cuando la calidad quede confirmada pasan al Juez.",
  "actualizado": "2026-12-22",
- "productos": [
+ "productos": [],
+ "revisados_y_fuera": [
+  {
+   "nombre": "Mochila de viaje negra de Colorina (M-001)",
+   "por_que": "la misma foto se vende en MercadoLibre a $18.990. Una fábrica con esa mochila publica 40×25×20 cm, 0,85 kg y nailon 1680D: es firme, pero chica (unos 20 litros). No se puede cobrar $59.990."
+  },
+  {
+   "nombre": "Mochila viral de TikTok 40 L (gris, rosada, negra)",
+   "por_que": "buenos datos (poliéster, 1,1 kg, 46×31×20 cm) y $15.280 al por mayor, pero el mismo tipo está en MercadoLibre a $12.667–22.990."
+  },
+  {
+   "nombre": "Mochila no expandible verde + organizadores",
+   "por_que": "la cuenta pasaba, pero se parece mucho a la viral barata."
+  },
+  {
+   "nombre": "Set de 15 cuchillos de acero alemán",
+   "por_que": "se vende a $67.890 y nadie lo copia barato, pero la fábrica cobra US$27,7–36 antes del envío: no da la cuenta."
+  },
+  {
+   "nombre": "Manta de peso 8 kg",
+   "por_que": "$59.990 y +1.000 vendidas, pero no hay proveedor en Chile y el envío de 8 kg es caro."
+  },
+  {
+   "nombre": "Limpiador a vapor de mano amarillo",
+   "por_que": "uno lo vende a $49.990 (+1.000), pero el mismo está a $17.596. En Dropi cuesta $15.500."
+  },
+  {
+   "nombre": "Tijera podadora eléctrica con 2 baterías",
+   "por_que": "parecía de $59.900 (+5.000), pero está a $17.391."
+  },
+  {
+   "nombre": "Mini motosierra a batería",
+   "por_que": "$43.606–59.998 las buenas, pero hay parecidas desde $14.014."
+  },
+  {
+   "nombre": "Kit solar de emergencia",
+   "por_que": "$47.990 contra $19.093 el mismo (+10.000 vendidos)."
+  },
+  {
+   "nombre": "Alfombra 200×240 diseño 3D",
+   "por_que": "mayorista a $13.685, pero en MercadoLibre está desde $19.980."
+  },
+  {
+   "nombre": "Soporte para 2 monitores",
+   "por_que": "Dropi $15.990, pero en MercadoLibre hay desde $12.920."
+  }
+ ],
+ "historial": [
   {
    "id": "M-001",
    "nombre": "Mochila de viaje negra de cabina (sola o con banano para documentos)",
-   "estado": "en la mira",
+   "estado": "fuera",
    "fecha": "2026-12-22",
    "precio_venta_clp": 59990,
    "por_que": "Las mochilas de viaje son de lo poco que se vende caro y sostiene el precio: Xclusive $62.990 (+1.000 vendidas, nota 4,9), Vancropak $50.724, Kippi $57.990, y MENNT la anuncia desde agosto a $59.990. Colorina vende por mayor una negra de buen aspecto a $14.161 con IVA. No apareció este mismo modelo entre las 64 publicaciones de MercadoLibre comparadas por foto.",
@@ -136,9 +183,10 @@
      "n": 4,
      "quien": "analista",
      "que": "Leer reseñas de las mochilas que se venden caro: de qué se quejan y qué hay que hacer mejor",
-     "estado": "pendiente",
+     "estado": "cancelada",
      "creada": "2026-12-22",
-     "resultado": ""
+     "resultado": "M-001 salió de la mira",
+     "fecha": "2026-12-22"
     },
     {
      "n": 5,
@@ -153,9 +201,10 @@
      "n": 6,
      "quien": "juez",
      "que": "Revisar si M-001 sigue en la mira: la misma foto de la mochila se vende en MercadoLibre a $18.990 y la ficha de fábrica dice 20 litros y no expandible, lejos de las que se venden a $59.990",
-     "estado": "pendiente",
+     "estado": "cancelada",
      "creada": "2026-12-22",
-     "resultado": ""
+     "resultado": "M-001 salió de la mira",
+     "fecha": "2026-12-22"
     }
    ],
    "actualizado": "2026-12-22",
@@ -207,49 +256,8 @@
      "idioma": "en",
      "texto": "Hello, I am interested in your travel backpack WGX-1922 (black). Please quote the unit price for 20, 30 and 50 pieces, shipping cost to Santiago, Chile by courier, and delivery time. Is there an expandable version? What brand are the zippers? Can you send real photos of the product and the price of one sample? Thank you."
     }
-   ]
-  }
- ],
- "revisados_y_fuera": [
-  {
-   "nombre": "Mochila viral de TikTok 40 L (gris, rosada, negra)",
-   "por_que": "buenos datos (poliéster, 1,1 kg, 46×31×20 cm) y $15.280 al por mayor, pero el mismo tipo está en MercadoLibre a $12.667–22.990."
-  },
-  {
-   "nombre": "Mochila no expandible verde + organizadores",
-   "por_que": "la cuenta pasaba, pero se parece mucho a la viral barata."
-  },
-  {
-   "nombre": "Set de 15 cuchillos de acero alemán",
-   "por_que": "se vende a $67.890 y nadie lo copia barato, pero la fábrica cobra US$27,7–36 antes del envío: no da la cuenta."
-  },
-  {
-   "nombre": "Manta de peso 8 kg",
-   "por_que": "$59.990 y +1.000 vendidas, pero no hay proveedor en Chile y el envío de 8 kg es caro."
-  },
-  {
-   "nombre": "Limpiador a vapor de mano amarillo",
-   "por_que": "uno lo vende a $49.990 (+1.000), pero el mismo está a $17.596. En Dropi cuesta $15.500."
-  },
-  {
-   "nombre": "Tijera podadora eléctrica con 2 baterías",
-   "por_que": "parecía de $59.900 (+5.000), pero está a $17.391."
-  },
-  {
-   "nombre": "Mini motosierra a batería",
-   "por_que": "$43.606–59.998 las buenas, pero hay parecidas desde $14.014."
-  },
-  {
-   "nombre": "Kit solar de emergencia",
-   "por_que": "$47.990 contra $19.093 el mismo (+10.000 vendidos)."
-  },
-  {
-   "nombre": "Alfombra 200×240 diseño 3D",
-   "por_que": "mayorista a $13.685, pero en MercadoLibre está desde $19.980."
-  },
-  {
-   "nombre": "Soporte para 2 monitores",
-   "por_que": "Dropi $15.990, pero en MercadoLibre hay desde $12.920."
+   ],
+   "motivo": "Misma foto en MercadoLibre a $18.990; ficha de fábrica con esa foto: 40×25×20 cm (unos 20 L)"
   }
  ]
 }

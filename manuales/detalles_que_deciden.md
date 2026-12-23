@@ -47,3 +47,9 @@ Pedido del dueño (2026-12-22): los agentes revisan los detalles **solos**, sin 
 
 ## Ejemplo real (2026-12-22): mochila de viaje
 MENNT a $59.990 y otra sin marca a $27.599, con la misma foto. Un cliente comparó las dos lado a lado y dijo que son iguales. Entonces lo que se paga es la marca: no podemos cobrar $59.990 solo porque MENNT lo cobra. El mayorista chileno no publica tela, peso ni cierres: queda sin confirmar. Detalle en `venden_caro_igual.md`.
+
+## Caso: la mochila negra que "no estaba" en MercadoLibre (2026-12-22)
+Se compararon unas 60 publicaciones a ojo y no apareció. Buscando **por foto** salió al tiro: la misma imagen a $18.990. Y una fábrica con esa mochila publica 40×25×20 cm (unos 20 litros), 0,85 kg y nailon 1680D, sin decir que se agrande, aunque el mayorista la llama "expandible".
+- **Buscar por foto va primero**, antes de hacer la cuenta y antes de mostrarle algo al dueño.
+- El nombre del mayorista no es un dato: "expandible" se confirma con la ficha o con una foto.
+- Qué se ve en fotos: forma, bolsillos, tipo de cierre, costuras visibles. Qué no: grosor de la tela, peso, si aguanta agua, cuánto dura. Eso sale de la ficha, de las reseñas o de la muestra.
