@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -20,8 +20,19 @@
      "que": "Biblioteca de anuncios de Meta: tarea de packs de viaje y búsquedas en México y Perú"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T00:32:38Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T00:32:38Z",
+     "que": "Buscar productos que ya se venden: tareas, espera, pistas, espía, MercadoLibre y Meta"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos: 12 categorías de MercadoLibre, México y Perú en Meta, 3 tiendas y 4 packs revisados; tarea de packs de viaje respondida",
- "actualizado": "2026-12-22T21:41:52Z"
+ "haciendo": "Buscar productos que ya se venden: tareas, espera, pistas, espía, MercadoLibre y Meta",
+ "actualizado": "2026-12-23T00:32:38Z"
 }
