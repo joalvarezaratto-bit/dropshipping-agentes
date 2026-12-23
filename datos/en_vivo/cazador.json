@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -23,8 +23,8 @@
   },
   {
    "inicio": "2026-12-23T00:32:38Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T00:41:52Z",
+   "resumen": "Sin candidatos: la válvula flotante para estanque tiene anuncios desde septiembre, pero MercadoLibre la vende desde $4.990",
    "pasos": [
     {
      "hora": "2026-12-23T00:32:38Z",
@@ -41,6 +41,6 @@
    ]
   }
  ],
- "haciendo": "Biblioteca de anuncios de Meta: Chile y Colombia",
- "actualizado": "2026-12-23T00:37:20Z"
+ "haciendo": "Sin candidatos: la válvula flotante para estanque tiene anuncios desde septiembre, pero MercadoLibre la vende desde $4.990",
+ "actualizado": "2026-12-23T00:41:52Z"
 }
