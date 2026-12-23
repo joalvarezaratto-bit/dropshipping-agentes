@@ -24,9 +24,14 @@ PMIN, PMAX = 45000, 60000
 TOP = 10
 # Palabras que dejan fuera un producto por las reglas del dueño (CLAUDE.md): se marca, no se borra
 import re
-PROHIBIDO = re.compile(r"suplement|c[áa]psula|adelgaz|slim|crema|s[ée]rum|col[áa]geno|vitamina|\bt[ée]\b|\bcaf[ée]\b|comida|alimento|snack|"
+# 2026-12-23: "te", "café", "comida", "alimento" y "cuchill" botaban cosas que sí se pueden vender (el pronombre "te", el color café, una taza,
+# una lonchera, un procesador de alimentos, un afilador). Ahora botan solo el producto mismo, no su accesorio.
+PROHIBIDO = re.compile(r"suplement|c[áa]psula|adelgaz|slim|crema|s[ée]rum|col[áa]geno|vitamina|lipoico|melatonina|magnesi|probi[óo]tic|creatin|prote[ií]na|omega ?3|feromon|\boler\b|"
+                       r"\bté\b|\bte (?:verde|negro|rojo|matcha|chai|blanco|chino|reductor|detox|adelgaz\w*|quemador|laxante|herbal)\b|"
+                       r"\bcaf[ée] (?:molido|en grano|instant[áa]neo|soluble|tostado|org[áa]nico|verde|descafeinado)\b|\bcaf[ée]\b[^|]{0,20}\b\d+ ?(?:g|gr|kg)\b|"
+                       r"(?<!de )(?<!para )(?<!porta )comida(?! de juguete)|(?<!de )(?<!para )(?<!porta )(?<!los )alimentos?|(?:saco|bolsa|\bkg|kilos?) de alimento|snack|"
                        r"\bems\b|tens\b|electroest|ortop[ée]dic|m[ée]dic|terap[ée]ut|crece|cabello|pesta[ñn]|perfume|"
-                       r"\barmas\b|arma blanca|cuchill|vape|cigarr|sexual|er[óo]tic", re.I)
+                       r"\barmas\b|arma blanca|(?<!afilador de )(?<!afilador para )(?<!porta )(?<!soporte de )(?<!soporte para )(?<!bloque de )(?<!bloque para )(?<!organizador de )cuchill|vape|cigarr|sexual|er[óo]tic", re.I)
 F = lambda x: "$" + f"{x:,.0f}".replace(",", ".")
 
 
