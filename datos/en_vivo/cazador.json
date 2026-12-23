@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -106,8 +106,8 @@
   },
   {
    "inicio": "2026-12-23T21:32:41Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T21:35:45Z",
+   "resumen": "Sin productos nuevos: 6 mirados en AliExpress, todos cuestan mucho más de lo que aguanta la cuenta",
    "pasos": [
     {
      "hora": "2026-12-23T21:32:41Z",
@@ -120,6 +120,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin cupo hoy: mirando costos afuera (AliExpress y Alibaba)",
- "actualizado": "2026-12-23T21:32:50Z"
+ "haciendo": "Sin productos nuevos: 6 mirados en AliExpress, todos cuestan mucho más de lo que aguanta la cuenta",
+ "actualizado": "2026-12-23T21:35:45Z"
 }
