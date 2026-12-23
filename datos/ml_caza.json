@@ -7732,10 +7732,13 @@
    "cat": "MLC1621",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 16820,
    "techo": 6728,
-   "techo_sin_factura": 5901
+   "techo_sin_factura": 5901,
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
   },
   {
    "id": "MLC75940718",
@@ -9395,7 +9398,7 @@
   "con_piso": 28,
   "pistas_abiertas": 0,
   "para_buscar_afuera": 0,
-  "cerrados": 52,
+  "cerrados": 53,
   "a_la_mira": 0
  },
  "uso": {

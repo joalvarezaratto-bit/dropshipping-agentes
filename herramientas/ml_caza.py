@@ -70,7 +70,8 @@ PROHIBIDO = re.compile(r"suplement|c[áa]psula|adelgaz|crema|s[ée]rum|col[áa]g
                        r"antiparasit|pipeta|pastilla|gomitas|prote[ií]na|creatina|zapatilla|polera|pantal[óo]n|calcet|chaqueta|vestido|"
                        r"tinta|toner|filamento|cartucho|licencia|recarga|arena (sanitaria|aglutinante|para gato)|insecticid|plaguicid|veneno|raticida|"
                        r"sabanilla|churu|antipulga|comprimido|bicicleta|trotadora|s[áa]banas|cubrecama|colch[óo]n|jengibre|helio|"
-                       r"freidora|licuadora|hervidor|sandwichera|cafetera|microondas|refrigerador|lavadora", re.I)
+                       r"freidora|licuadora|hervidor|sandwichera|cafetera|microondas|refrigerador|lavadora|mosquito|repelente|ahuyenta|"
+                       r"cloro|desinfectante|pegamento|adhesivo instant|encendedor|fuegos artificiales|bengala", re.I)
 # Pesado o voluminoso: no se bota, pero va al final de la lista "afuera" (traerlo o despacharlo cuesta más de lo que deja).
 PESADO = re.compile(r"mancuerna|\bpesas?\b|kettlebell|\d+ ?kg\b|secaplato|escurridor|zapater|perchero|toldo|carpa|manguera|caballete|\bgata\b|"
                     r"tornillo de banco|malet[ií]n|llaves punta|estructura|\barco\b|silla|\bmesa\b|estante|repisa|\brack\b|mueble|colchoneta|"
