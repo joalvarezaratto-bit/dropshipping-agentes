@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -15,8 +15,8 @@
   },
   {
    "inicio": "2026-12-23T04:28:31Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T04:30:06Z",
+   "resumen": "Sin candidatos nuevos; G-043 espera al Buscador",
    "pasos": [
     {
      "hora": "2026-12-23T04:28:31Z",
@@ -29,6 +29,6 @@
    ]
   }
  ],
- "haciendo": "G-043 espera al Buscador (Mac); sin candidatos nuevos",
- "actualizado": "2026-12-23T04:28:48Z"
+ "haciendo": "Sin candidatos nuevos; G-043 espera al Buscador",
+ "actualizado": "2026-12-23T04:30:06Z"
 }
