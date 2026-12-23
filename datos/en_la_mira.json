@@ -58,15 +58,19 @@
     "nuestro": "Ficha de Alibaba: 17 litros (40×29×15 cm), nailon, bomba integrada con carga USB-C, ventana transparente, 0,3 kg. Sin reseñas del producto. Sin confirmar: grosor de la tela, si el cierre sella bien, cuántas veces comprime por carga y si es TPU por dentro.",
     "igual_que_el_caro": "sin confirmar",
     "quejas": [
-     "en una bolsa parecida de AliExpress (503 opiniones, nota 4,7) 14 dicen que es más chica de lo esperado",
-     "la bomba hace algo de ruido"
+     "AliExpress (499 calificaciones, nota 4,7; leídas las 22 de 1 a 3 estrellas con texto, 2026-12-23): 13 dicen que es más chica de lo esperado",
+     "4 dicen que llegó sin la bomba o incompleta",
+     "1 dice que no sella y se vuelve a inflar; 1 que la bomba no tiene fuerza; 1 que se ve débil",
+     "la bomba hace algo de ruido",
+     "MENNT (37 reseñas en su tienda, 36 de 5 estrellas): en las 5 leídas no hay quejas"
     ],
     "como_ser_mejores": [
-     "mostrar cuánta ropa cabe de verdad: la queja es el tamaño",
+     "mostrar cuánta ropa cabe de verdad, con medidas y al lado de una maleta de cabina: 13 de 22 quejas son por el tamaño",
+     "revisar que cada kit salga con su bomba y decir en la primera foto qué trae: 4 de 22 quejas son por bomba faltante",
      "bomba integrada: no se pierde y 2PackBag la cobra aparte",
-     "video comprimiendo la ropa en una maleta de cabina"
+     "video comprimiendo la ropa y mostrando la bolsa una hora después, para que se vea que no pierde aire"
     ],
-    "prueba": "Solo ficha y fotos del vendedor; no hay reseñas de este modelo."
+    "prueba": "Ficha y fotos del vendedor de Alibaba (sin reseñas de ese modelo) más las reseñas de una bolsa parecida en AliExpress, leídas el 2026-12-23: https://es.aliexpress.com/item/1005009606117437.html"
    },
    "riesgos": [
     "en MercadoLibre 2 bolsas con bomba están desde $38.744, aunque llegan desde China",
@@ -77,7 +81,8 @@
    ],
    "falta": [
     "que las 2 bolsas cuesten $16.700 o menos puestas en Chile con IVA (hoy $28.683)",
-    "confirmar calidad del cierre"
+    "confirmar calidad del cierre",
+    "saber cuántas veces comprime la bomba por carga"
    ],
    "tareas": [
     {
@@ -91,6 +96,15 @@
      "n": 2,
      "quien": "analista",
      "que": "Leer reseñas de 1 a 3 estrellas de la bolsa de viaje al vacío de 17 litros con bomba (AliExpress 1005009606117437 y Amazon): si pierde aire, cuánto dura la bomba y qué tamaño esperaban",
+     "estado": "hecha",
+     "creada": "2026-12-23",
+     "fecha": "2026-12-23",
+     "resultado": "En AliExpress (https://es.aliexpress.com/item/1005009606117437.html) la queja es el tamaño (13 de 22 opiniones de 1 a 3 estrellas) y que llegó sin bomba (4); solo 1 dice que pierde aire. Cuánto dura la bomba no aparece en ninguna reseña, y Amazon no se pudo abrir desde este navegador."
+    },
+    {
+     "n": 3,
+     "quien": "buscador",
+     "que": "Preguntar al proveedor de la bolsa al vacío: cuántos mAh tiene la bomba, cuántas bolsas comprime con una carga y las medidas reales de la bolsa llena (las reseñas se quejan del tamaño y no dicen cuánto dura la bomba)",
      "estado": "pendiente",
      "creada": "2026-12-23"
     }
