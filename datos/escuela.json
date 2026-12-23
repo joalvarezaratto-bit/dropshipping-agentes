@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-22",
+ "ultima_fecha": "2026-12-23",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -280,6 +280,24 @@
     }
    ],
    "resumen": "Tres casos nuevos de castigo a tiendas de importados (Bohemea, Arcoíris, fiscalización a malls chinos): fotos engañosas, no entregar, sin rotulado ni SEC."
+  },
+  {
+   "fecha": "2026-12-23",
+   "tema": "Productos ganadores: cómo los encuentran",
+   "lecciones": [
+    "Biblioteca de Meta: señal extra de ganador = 5+ creativos distintos del mismo anunciante (regla de una herramienta, complementa el corte de 30 días)",
+    "Las fuentes se contradicen sobre si la Biblioteca de Meta muestra gasto/alcance de anuncios comerciales; para Chile asumir que no hay cifra de impresiones y no decidir por ella",
+    "AliExpress: 1.000+ pedidos, nota 4,6+ y reseñas recientes con foto sirven como demanda; un número muy alto (~50.000) suele ser saturación; no estimar ventas ajenas con reseñas",
+    "Google Trends con geografía Chile y 5 años sirve para validar estacionalidad (no mide ventas)",
+    "Tendencias de MercadoLibre (MLC) se renuevan semanal: termómetro, no conteo de ventas (solo Mac)",
+    "Un producto que funciona en EE.UU. no necesariamente vende en Chile: filtrar anuncios por Chile (blog afiliado, sin cifras)"
+   ],
+   "fuentes_de_ganadores": [
+    "Google Trends Chile",
+    "Tendencias MercadoLibre MLC"
+   ],
+   "cambia_regla": [],
+   "resumen": "Sin cifras nuevas de Chile; útil: 5+ creativos por anunciante, Google Trends Chile para estacionalidad, desconfiar de cifras de impresiones."
   }
  ],
  "fuentes_de_ganadores": [
@@ -349,6 +367,11 @@
    "url": "https://www.storecensus.com/stores/country/chile/category/electronics-and-gadgets",
    "nombre": "StoreCensus: tiendas Shopify de Chile por categoría",
    "como_usarla": "Sacar nombres de tiendas chilenas para el espía; ignorar sus cifras de ventas."
+  },
+  {
+   "nombre": "Tendencias MercadoLibre MLC",
+   "url": "https://global-selling.mercadolibre.com/devsite/trends-gs",
+   "para_que": "estacionalidad / termómetro semanal; no mide ventas"
   }
  ],
  "propuestas": [

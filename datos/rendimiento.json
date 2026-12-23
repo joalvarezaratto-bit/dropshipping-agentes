@@ -2,6 +2,15 @@
  "nota": "Embudo por fuente del Cazador. 'valor' = (listas×10 + con ficha×3 + sobreviven×2) ÷ (candidatos+3) × 10 + puntaje promedio ÷ 10: rinde por candidato, no por volumen. Las fuentes nuevas sin datos se prueban igual.",
  "fuentes": [
   {
+   "fuente": "espia",
+   "candidatos": 2,
+   "sobreviven_turno": 1,
+   "con_ficha": 2,
+   "listas": 0,
+   "puntaje_promedio": 80,
+   "valor": 24.0
+  },
+  {
    "fuente": "dropdata",
    "candidatos": 3,
    "sobreviven_turno": 0,
@@ -9,15 +18,6 @@
    "listas": 0,
    "puntaje_promedio": 58,
    "valor": 20.8
-  },
-  {
-   "fuente": "espia",
-   "candidatos": 2,
-   "sobreviven_turno": 0,
-   "con_ficha": 2,
-   "listas": 0,
-   "puntaje_promedio": 80,
-   "valor": 20.0
   },
   {
    "fuente": "pack",
@@ -70,5 +70,5 @@
   "ml_piso",
   "dropi"
  ],
- "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): pista, ml_piso, dropi."
+ "consejo": "Más tiempo a: espia, dropdata. Probar sí o sí (nuevas): pista, ml_piso, dropi."
 }
