@@ -7995,10 +7995,14 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 10990,
    "techo": 3222,
-   "techo_sin_factura": 2707
+   "techo_sin_factura": 2707,
+   "resultado": "nada: una lámpara de sal se vende desde $6.789 (+50.000 vendidos, visto hoy); a ese precio no aguanta ningún costo y en Dropi cuesta $7.500; además pesa 2 a 3 kg",
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "costo_visto": 7500
   },
   {
    "id": "MLC79126436",
@@ -9110,10 +9114,14 @@
    "cat": "MLC440146",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11990,
    "techo": 4376,
-   "techo_sin_factura": 3677
+   "techo_sin_factura": 3677,
+   "resultado": "nada: es la máscara de soldar más barata que ya vende ($11.990, +5.000); tendría que costar $4.376 o menos y en Dropi cuesta $7.900",
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "costo_visto": 7900
   },
   {
    "id": "MLC23477950",
@@ -9398,7 +9406,7 @@
   "con_piso": 28,
   "pistas_abiertas": 0,
   "para_buscar_afuera": 0,
-  "cerrados": 53,
+  "cerrados": 55,
   "a_la_mira": 0
  },
  "uso": {
