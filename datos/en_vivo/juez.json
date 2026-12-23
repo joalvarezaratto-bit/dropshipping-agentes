@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -12,8 +12,19 @@
      "que": "Reviso candidatos nuevos y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T04:28:31Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T04:28:31Z",
+     "que": "Reviso candidatos nuevos y fichas pendientes"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes: no hay candidatos nuevos ni fichas por cerrar",
- "actualizado": "2026-12-23T00:28:46Z"
+ "haciendo": "Reviso candidatos nuevos y fichas pendientes",
+ "actualizado": "2026-12-23T04:28:31Z"
 }
