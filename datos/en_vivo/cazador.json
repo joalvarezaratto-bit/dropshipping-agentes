@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -91,8 +91,8 @@
   },
   {
    "inicio": "2026-12-23T18:32:41Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T18:39:04Z",
+   "resumen": "Sin candidatos nuevos: 7 revisados y cerrados; la cinta antimoho quedó en espera hasta mañana (falta MercadoLibre)",
    "pasos": [
     {
      "hora": "2026-12-23T18:32:41Z",
@@ -105,6 +105,6 @@
    ]
   }
  ],
- "haciendo": "Revisando a fondo los 5 productos con más anuncios",
- "actualizado": "2026-12-23T18:36:50Z"
+ "haciendo": "Sin candidatos nuevos: 7 revisados y cerrados; la cinta antimoho quedó en espera hasta mañana (falta MercadoLibre)",
+ "actualizado": "2026-12-23T18:39:04Z"
 }
