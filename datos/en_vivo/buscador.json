@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Comparo fábricas y tiendas chilenas del bidé",
- "actualizado": "2026-12-23T14:11:11Z",
+ "estado": "listo",
+ "haciendo": "Bidé G-043: fábrica desde 2 unidades a $10.914, pero con la cuenta nueva no pasa (costo máximo $12.500)",
+ "actualizado": "2026-12-23T14:14:56Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -28,8 +28,8 @@
   },
   {
    "inicio": "2026-12-23T14:09:59Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T14:14:56Z",
+   "resumen": "Bidé G-043: fábrica desde 2 unidades a $10.914, pero con la cuenta nueva no pasa (costo máximo $12.500)",
    "pasos": [
     {
      "hora": "2026-12-23T14:09:59Z",
