@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -42,8 +42,8 @@
   },
   {
    "inicio": "2026-12-23T12:24:05Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T12:40:12Z",
+   "resumen": "Ronda sin candidatos: lo único fuerte (aspiradora lava alfombras) se cae por peso y costo; lo demás está más barato en MercadoLibre",
    "pasos": [
     {
      "hora": "2026-12-23T12:24:05Z",
@@ -56,6 +56,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre pidió verificación (captcha): se salta. Sigo con tiendas espiadas y anuncios de Meta",
- "actualizado": "2026-12-23T12:24:54Z"
+ "haciendo": "Ronda sin candidatos: lo único fuerte (aspiradora lava alfombras) se cae por peso y costo; lo demás está más barato en MercadoLibre",
+ "actualizado": "2026-12-23T12:40:12Z"
 }
