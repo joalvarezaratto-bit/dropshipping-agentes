@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -76,8 +76,8 @@
   },
   {
    "inicio": "2026-12-23T15:32:37Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T15:48:09Z",
+   "resumen": "Sin candidatos nuevos: 6 productos revisados y cerrados; el bidé (C-042) quedó con el costo al día",
    "pasos": [
     {
      "hora": "2026-12-23T15:32:37Z",
@@ -90,6 +90,6 @@
    ]
   }
  ],
- "haciendo": "Estudiando a fondo el adaptador de bidet y la rasuradora facial",
- "actualizado": "2026-12-23T15:42:24Z"
+ "haciendo": "Sin candidatos nuevos: 6 productos revisados y cerrados; el bidé (C-042) quedó con el costo al día",
+ "actualizado": "2026-12-23T15:48:09Z"
 }
