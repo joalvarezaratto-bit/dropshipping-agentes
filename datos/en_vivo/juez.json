@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -30,8 +30,8 @@
   },
   {
    "inicio": "2026-12-23T08:28:35Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T08:28:45Z",
+   "resumen": "Sin candidatos nuevos; G-043 espera al Buscador",
    "pasos": [
     {
      "hora": "2026-12-23T08:28:35Z",
@@ -40,6 +40,6 @@
    ]
   }
  ],
- "haciendo": "Reviso candidatos nuevos y fichas pendientes",
- "actualizado": "2026-12-23T08:28:35Z"
+ "haciendo": "Sin candidatos nuevos; G-043 espera al Buscador",
+ "actualizado": "2026-12-23T08:28:45Z"
 }
