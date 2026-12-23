@@ -47,7 +47,7 @@ Ganancia/unidad   = P − IVA a pagar − P×comisión del rubro − envío − 
 Con la herramienta: `python3 herramientas/formula_ml.py <P> <C> --comision <%> --peso <kg> --unidades <cuántas se compran>`. Además muestra el **escenario malo** (hay que bajar el precio 10%, la publicidad sube a 10%, las devoluciones a 4% y no hay factura; son supuestos nuestros, no datos) y cuánta plata hay que poner.
 **Se aprueba solo si:**
 - ganancia/unidad ≥ **20% de P**;
-- ganancia/unidad ≥ **$3.000** (regla del Juez);
+- ganancia/unidad ≥ **$2.000** (el dueño la bajó de $3.000 el 2026-12-23, solo para MercadoLibre: "Sí, bájalo a $2.000"; en anuncios sigue $3.000);
 - **C ≤ 40% de P**;
 - en el escenario malo pierde **como máximo $3.000** por venta (misma tolerancia que el dueño fijó para anuncios);
 - la compra completa de unidades cabe en **$75.000** (con `--unidades`, la herramienta lo resume en `pasa_todo`).
@@ -71,12 +71,12 @@ Qué se comprobó ese día, en 4 búsquedas separando avisos de Chile y de afuer
 
 ## 2c. Por qué no pasa nada todavía: se midió el 2026-12-23
 El dueño preguntó si había que ajustar las reglas. Se probó con los datos guardados (`datos/ml_caza.json`, `datos/dropi_oportunidades.json`, `datos/packs.json`):
-- **Hasta cuánto puede costar la unidad** (sin factura, comisión 14%, hasta 0,3 kg): a $7.990 → $1.156 (14%) · $9.990 → $2.197 (22%) · $12.990 → $4.058 (31%) · $14.990 → $5.298 (35%) · $17.990 → $6.561 (36%) · **$19.990 → $5.352 (27%)** · $24.990 → $7.454 (30%) · $29.990 → $9.555 (32%) · $49.990 → $17.962 (36%).
-- **Dos zonas malas.** Bajo $10.000 manda el mínimo de $3.000 por venta: pide un costo de 22% del precio o menos. Entre $19.990 y $24.990 el envío gratis obligatorio se come el margen.
+- **Hasta cuánto puede costar la unidad** (sin factura, comisión 14%, hasta 0,3 kg; con el mínimo de $2.000 por venta que rige desde ese día): a $7.990 → $2.156 (27%) · $9.990 → $3.197 (32%) · $12.990 → $4.460 (34%) · $14.990 → $5.300 (35%) · $17.990 → $6.561 (36%) · **$19.990 → $5.352 (27%)** · $24.990 → $7.454 (30%) · $29.990 → $9.555 (32%) · $49.990 → $17.962 (36%). Con el mínimo de $3.000 de antes eran $1.156 a $7.990, $2.197 a $9.990 y $4.058 a $12.990; desde $14.990 no cambia nada, porque ahí manda el 20%.
+- **Dos zonas malas.** Bajo $8.000 manda el mínimo por venta: con $2.000 pide un costo de 27% del precio o menos (con los $3.000 de antes la zona mala llegaba hasta $10.000 y pedía 22%). Entre $19.990 y $24.990 el envío gratis obligatorio se come el margen.
 - **El piso está al 60% del precio del más vendido** (mediana de 12 comparaciones confirmadas): lo que la lista muestra a $16.000 termina con piso cerca de $9.600.
 - **Proveedores de Chile contra el piso** (13 casos con los dos datos): cobran 42%–236% del piso, mediana 89%. No pasa ninguno, ni con 15% de ganancia, $2.000 por venta y sin publicidad; 9 de 13 pierden plata sin pedir ninguna ganancia. Ejemplos: ventilador de techo LED, Dropi $5.500 y piso $7.990; compresor a batería, Dropi $6.850 y piso $13.990; cortador de césped, Dropi $15.992 y piso $17.990.
 - **AliExpress al detalle** (5 casos): 4 costaban 94% o más del piso (cargador reparador $13.800 contra $8.110; luces RGB $12.971 contra $13.734; sellador $12.200 contra $10.980; 4 barras LED $12.100 + IVA contra un aviso de $6.265).
-- **Qué mueve cada regla** (109 productos vivos, con su piso o el piso típico): con la regla de hoy el costo máximo típico es 20% del precio y 36 tienen espacio para $3.000 o más de costo; con un mínimo de $2.000 por venta sería 29% y 52 productos; bajar el 20% a 15% no cambia nada por sí solo.
+- **Qué mueve cada regla** (109 productos vivos, con su piso o el piso típico): con el mínimo de $3.000 el costo máximo típico era 20% del precio y 36 tenían espacio para $3.000 o más de costo; con el mínimo de $2.000 es 29% y son 52 productos; bajar el 20% a 15% no cambia nada por sí solo. **Con esos números a la vista, el dueño bajó el mínimo a $2.000 ese mismo día** (solo MercadoLibre). No hace pasar ninguno de los 13 casos medidos: abre más productos donde vale la pena buscar afuera.
 - **Qué significa.** En lo más vendido, el que vende barato es el que importa en cantidad. Aflojar las reglas no hace pasar nada de lo medido; lo que cambia el resultado es **a quién se le compra** y **qué producto se elige** (versiones nuevas o con pocos vendedores, cosas chicas y livianas). Las reglas de ganancia son del dueño: solo él las cambia.
 - **Qué se cambió ese día.** El costo de afuera se mira sin esperar el piso (`ml_caza.py costo`), para que las 40 búsquedas diarias se gasten solo en lo que afuera sí da.
 

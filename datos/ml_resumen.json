@@ -5,10 +5,10 @@
  "productos_guardados": 131,
  "con_piso": 24,
  "piso_confirmado": 12,
- "en_duda": 10,
- "pistas_abiertas": 3,
+ "en_duda": 11,
+ "pistas_abiertas": 8,
  "para_buscar_afuera": 4,
- "cerrados": 32,
+ "cerrados": 31,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
@@ -19,7 +19,7 @@
   "paginas": 20,
   "busquedas": 40
  },
- "nota": "De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta, cuesta 40% del precio o menos y la compra de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
+ "nota": "De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $2.000 por venta, cuesta 40% del precio o menos y la compra de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
  "pendientes": [
   {
    "id": "MLC26226231",
@@ -29,6 +29,15 @@
    "v": 1000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/p/MLC26226231"
+  },
+  {
+   "id": "MLC63469258",
+   "t": "Estante Repisa Extensible Horno Microondas Organizador Rack",
+   "p": 9990,
+   "piso": null,
+   "v": 1000,
+   "estado": "pista",
+   "url": "https://www.mercadolibre.cl/p/MLC63469258"
   },
   {
    "id": "MLC-1493463917",
@@ -58,6 +67,15 @@
    "url": "https://www.mercadolibre.cl/p/MLC53265618"
   },
   {
+   "id": "MLC47291875",
+   "t": "X6 Luces De Navidad Y Decorativas Generac Guirnalda 100 Led 10 M Con Cable Verde",
+   "p": 12708,
+   "piso": null,
+   "v": 1000,
+   "estado": "pista",
+   "url": "https://www.mercadolibre.cl/p/MLC47291875"
+  },
+  {
    "id": "MLC45499727",
    "t": "Foco LED Solar 400 W EOLAND Exterior con Sensor Movimiento y Control Remoto",
    "p": 12590,
@@ -67,31 +85,13 @@
    "url": "https://www.mercadolibre.cl/p/MLC45499727"
   },
   {
-   "id": "MLC49385987",
-   "t": "Pack 2 Lámparas de Sal del Himalaya con Luz Cálida y Base de Madera",
-   "p": 18990,
-   "piso": 13578,
-   "v": 5000,
-   "estado": "afuera",
-   "url": "https://www.mercadolibre.cl/p/MLC49385987"
-  },
-  {
-   "id": "MLCU3375800103",
-   "t": "Foco Led Solas Exterior 2 Unidade Movimiento+soporte Y Mando",
-   "p": 18265,
-   "piso": 9980,
-   "v": 1000,
-   "estado": "duda",
-   "url": "https://www.mercadolibre.cl/up/MLCU3375800103"
-  },
-  {
-   "id": "MLCU3280452240",
-   "t": "Foco Solar Exterior 800w Sensor Movimiento+soporte Con Mando",
-   "p": 15015,
-   "piso": 4990,
+   "id": "MLC27346344",
+   "t": "Lámpara De Sal Himalaya Roca Intensidad Regulable Dormitorio Blanco",
+   "p": 10990,
+   "piso": 6789,
    "v": 5000,
    "estado": "duda",
-   "url": "https://www.mercadolibre.cl/up/MLCU3280452240"
+   "url": "https://www.mercadolibre.cl/p/MLC27346344"
   }
  ],
  "ultimos": [
@@ -101,7 +101,7 @@
    "lista": 15588,
    "piso": 13880,
    "v": 10000,
-   "techo": 5486,
+   "techo": 5552,
    "costo": null,
    "pista": {
     "c": 7990,
@@ -113,7 +113,7 @@
    "por": null,
    "rival_p": null,
    "distinto": null,
-   "por_que": "el zapatero plegable de 6 niveles se vende desde $13.880 (+100) y $14.098 (+1.000); tendría que costar $5.486 o menos. En Dropi, con stock, cuesta $7.990 (pack de 6 cajas) y $8.450 (6 niveles plegable); el de $6.000 tiene solo 6 unidades. Afuera cuesta $20.000 o más (AliExpress, precio de portada, 2026-12-23). Además es voluminoso",
+   "por_que": "el zapatero plegable de 6 niveles se vende desde $13.880 (+100) y $14.098 (+1.000); tendría que costar $5.552 o menos. En Dropi, con stock, cuesta $7.990 (pack de 6 cajas) y $8.450 (6 niveles plegable); el de $6.000 tiene solo 6 unidades. Afuera cuesta $20.000 o más (AliExpress, precio de portada, 2026-12-23). Además es voluminoso",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC40866292"
   },
@@ -123,7 +123,7 @@
    "lista": 14010,
    "piso": 6239,
    "v": 5000,
-   "techo": 9,
+   "techo": 1199,
    "costo": 4500,
    "pista": null,
    "rival": "Luces Guirnalda Solar LED 10m + 10 Ampolletas Vintage Luz Cálida Exterior",
@@ -131,7 +131,7 @@
    "por": null,
    "rival_p": null,
    "distinto": null,
-   "por_que": "la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio no queda margen. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
+   "por_que": "la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio tendría que costar $1.199 o menos. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/up/MLCU4551858779"
   },
@@ -141,7 +141,7 @@
    "lista": 12619,
    "piso": 6239,
    "v": 5000,
-   "techo": 9,
+   "techo": 1199,
    "costo": 4500,
    "pista": null,
    "rival": "Luces Guirnalda Solar LED 10m + 10 Ampolletas Vintage Luz Cálida Exterior",
@@ -149,7 +149,7 @@
    "por": null,
    "rival_p": null,
    "distinto": null,
-   "por_que": "la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio no queda margen. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
+   "por_que": "la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio tendría que costar $1.199 o menos. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC37016793"
   },
@@ -159,7 +159,7 @@
    "lista": 11990,
    "piso": 7101,
    "v": 5000,
-   "techo": 888,
+   "techo": 2078,
    "costo": null,
    "pista": {
     "c": 7900,
@@ -171,7 +171,7 @@
    "por": null,
    "rival_p": null,
    "distinto": null,
-   "por_que": "la máscara fotosensible con guantes se vende desde $7.101 (+100) y sola desde $6.683 (+1.000); a ese precio tendría que costar $888 o menos. En Dropi cuesta $7.900 (quedan 5) y $9.000; el mayorista la tiene con guantes a $13.020",
+   "por_que": "la máscara fotosensible con guantes se vende desde $7.101 (+100) y sola desde $6.683 (+1.000); a ese precio tendría que costar $2.078 o menos. En Dropi cuesta $7.900 (quedan 5) y $9.000; el mayorista la tiene con guantes a $13.020",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC36276766"
   },
@@ -264,30 +264,12 @@
    "url": "https://www.mercadolibre.cl/p/MLC26042770"
   },
   {
-   "id": "MLC27346344",
-   "t": "Lámpara De Sal Himalaya Roca Intensidad Regulable Dormitorio Blanco",
-   "lista": 10990,
-   "piso": 6789,
-   "v": 5000,
-   "techo": 408,
-   "costo": null,
-   "pista": null,
-   "rival": "Lampara De Sal Del Himalaya Piedra De 2 A 3 Kg",
-   "igual": "duda",
-   "por": null,
-   "rival_p": null,
-   "distinto": null,
-   "por_que": "al precio del más vendido ($10.990) podría costar hasta $3.222; el parecido más barato está a $6.789, sin confirmar que sea el mismo; ningún proveedor guardado lo tiene",
-   "f": "2026-12-23",
-   "url": "https://www.mercadolibre.cl/p/MLC27346344"
-  },
-  {
    "id": "MLC52634158",
    "t": "Pelota Balon 75 Cm Pilates Yoga + Inflador Pelotas Color Morado",
    "lista": 15990,
    "piso": 5990,
    "v": 5000,
-   "techo": 0,
+   "techo": 1018,
    "costo": null,
    "pista": null,
    "rival": "Pelota Balón Yoga Pilates 75 Cm Fitnes Terapia Con Inflador",
@@ -295,7 +277,7 @@
    "por": null,
    "rival_p": null,
    "distinto": null,
-   "por_que": "la pelota de 75 cm con inflador se vende desde $5.990 (+100) y $6.590 (+1.000): a ese precio no queda margen para ningún costo. Las del mayorista son de 45 y 55 cm; la de $1.812 no dice medida",
+   "por_que": "la pelota de 75 cm con inflador se vende desde $5.990 (+100) y $6.590 (+1.000): a ese precio tendría que costar $1.018 o menos. Las del mayorista son de 45 y 55 cm; la de $1.812 no dice medida",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC52634158"
   },
@@ -305,7 +287,7 @@
    "lista": 12987,
    "piso": 7980,
    "v": 5000,
-   "techo": 1558,
+   "techo": 2748,
    "costo": null,
    "pista": null,
    "rival": "Pack 4 Prensas Esquinera Escuadra Sargento Para Unir Madera",
@@ -313,7 +295,7 @@
    "por": 2,
    "rival_p": 3990,
    "distinto": null,
-   "por_que": "las mismas prensas se venden en pack de 4 a $3.990 (+1.000): dos packs salen $7.980. A ese precio tendría que costar $1.558 o menos el pack de 8 y ningún proveedor guardado lo tiene",
+   "por_que": "las mismas prensas se venden en pack de 4 a $3.990 (+1.000): dos packs salen $7.980. A ese precio tendría que costar $2.748 o menos el pack de 8 y ningún proveedor guardado lo tiene",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC52295971"
   },

@@ -407,7 +407,7 @@ def guardar(d):
     pen = [p for p in P if p["estado"] in ("duda", "pista", "afuera")] + sin_piso(d)
     chico = dict(d["resumen"], uso_hoy=d["uso"][HOY], tope_dia=TOPE_DIA,
                  nota="De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) "
-                      "y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta, cuesta 40% del precio o menos y la compra "
+                      f"y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos {F(fm.MIN_GANANCIA)} por venta, cuesta 40% del precio o menos y la compra "
                       "de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
                  pendientes=[{"id": p["id"], "t": p["t"][:80], "p": p["p"], "piso": p.get("piso"), "v": p.get("v"), "estado": p["estado"], "url": link(p["id"])} for p in pen[:8]],
                  # los que quedaron más cerca de pasar van primero. "costo" solo si alguien revisó que el proveedor tiene el MISMO producto;

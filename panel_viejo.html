@@ -330,7 +330,7 @@ const GLOS={
  "HOLD":"En pausa: le falta un dato (por ejemplo, el costo real) o hay que esperar una fecha.",
  "KILL":"Descartado por el Juez: no conviene.",
  "Juez":"El agente que decide si un producto pasa a TEST, queda en HOLD o se descarta (KILL), con reglas escritas.",
- "Costo máximo":"Lo más que podemos pagar por unidad para que el negocio deje plata al precio que vamos a vender: ganancia de al menos 20% y $3.000, y costo de no más del 40% del precio. Es distinto con factura y sin factura. También le decimos 'techo'.",
+ "Costo máximo":"Lo más que podemos pagar por unidad para que el negocio deje plata al precio que vamos a vender: ganancia de al menos 20% y $2.000, y costo de no más del 40% del precio. Es distinto con factura y sin factura. También le decimos 'techo'.",
  "Techo":"Lo mismo que costo máximo: 40% del precio de venta.",
  "Costo real":"Un precio que vimos de verdad en un proveedor (Dropi, Meiggs, AliExpress o un mayorista), no una estimación.",
  "Costo puesto":"Lo que cuesta tener una unidad en tu casa: precio del proveedor + envío + IVA.",
@@ -387,12 +387,12 @@ function cuenta(P,C,factura=true,pesado=false){
  const ivaV=P*0.19/1.19,ivaC=factura?C*0.19/1.19:0,iva=ivaV-ivaC;
  const com=P*.17,env=envioML(P,pesado),ads=P*.06,dev=P*.02;
  const g=P-iva-com-env-ads-dev-C;
- return {P,C,iva,com,env,ads,dev,g,pct:P?g/P*100:0,ok:g>=P*.2&&g>=3000&&C<=P*.4,techo:P*.4}}
+ return {P,C,iva,com,env,ads,dev,g,pct:P?g/P*100:0,ok:g>=P*.2&&g>=2000&&C<=P*.4,techo:P*.4}}
 function seg(id){const el=document.getElementById(id);el.onclick=e=>{const b=e.target.closest("button");if(!b)return;el.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));calc()}}
 function segVal(id){return document.querySelector("#"+id+" button.on").dataset.v==="1"}
 function calc(){const P=+document.getElementById("cP").value||0,C=+document.getElementById("cC").value||0;
  const r=cuenta(P,C,segVal("cF"),segVal("cW"));
- const why=[];if(r.g<P*.2)why.push("deja menos de 20% del precio");if(r.g<3000)why.push("deja menos de $3.000 por unidad");if(C>P*.4)why.push(`el costo pasa del máximo (${clp(r.techo)})`);
+ const why=[];if(r.g<P*.2)why.push("deja menos de 20% del precio");if(r.g<2000)why.push("deja menos de $2.000 por unidad");if(C>P*.4)why.push(`el costo pasa del máximo (${clp(r.techo)})`);
  const pMin=(()=>{for(let p=Math.max(1000,Math.round(C)) ;p<=200000;p+=10){if(cuenta(p,C,segVal("cF"),segVal("cW")).ok)return p}return null})();
  document.getElementById("cOut").innerHTML=`
   <div class="verdict ${P&&C?(r.ok?"ok":"bad"):"wait"}" style="margin-bottom:12px">${!P||!C?"Escribe precio y costo":r.ok?"✅ Sirve: cumple las 3 reglas":"❌ No sirve: "+why.join(", ")}</div>
@@ -408,7 +408,7 @@ function calc(){const P=+document.getElementById("cP").value||0,C=+document.getE
    <div><span>− Costo del producto</span><span>${clp(C)}</span></div>
    <div class="tot"><span>Ganancia</span><span>${clp(r.g)}</span></div>
   </div>
-  <p class="small muted" style="margin:8px 0 0">Para que sirva: ganancia ≥ 20% del precio, ≥ $3.000, y costo ≤ ${clp(r.techo)} (40% del precio).${!r.ok&&pMin&&C?` Con este costo, tendrías que vender a <b>${clp(pMin)}</b> o más.`:""}${P>=19990?` <br>⚠️ Desde $19.990 el envío gratis es obligatorio y te cuesta ~${clp(envioML(P,segVal("cW")))}. Prueba con $19.890.`:""}</p>`}
+  <p class="small muted" style="margin:8px 0 0">Para que sirva: ganancia ≥ 20% del precio, ≥ $2.000, y costo ≤ ${clp(r.techo)} (40% del precio).${!r.ok&&pMin&&C?` Con este costo, tendrías que vender a <b>${clp(pMin)}</b> o más.`:""}${P>=19990?` <br>⚠️ Desde $19.990 el envío gratis es obligatorio y te cuesta ~${clp(envioML(P,segVal("cW")))}. Prueba con $19.890.`:""}</p>`}
 ["cP","cC"].forEach(id=>document.getElementById(id).addEventListener("input",calc));seg("cF");seg("cW");calc();
 function abrirCalc(P,C){irA("candidatos");document.getElementById("cP").value=P||0;document.getElementById("cC").value=C||0;calc();cerrar();
  setTimeout(()=>document.getElementById("calc").scrollIntoView({behavior:"smooth",block:"start"}),60)}

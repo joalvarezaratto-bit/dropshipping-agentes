@@ -24,8 +24,11 @@ Escenario MALO (ESTIMADO): un rival baja y hay que vender 10% más barato, publi
 IVA: se paga el de la venta; el de la compra se descuenta solo si el proveedor da factura chilena (--factura o "con_factura").
   Comprando afuera en plataformas (hasta US$500) se cuenta SIN descuento: es lo prudente, falta confirmarlo con contador.
 
-REGLA para "pasa": gana >= 20% del precio y >= $3.000 por venta en el escenario normal, el costo es <= 40% del precio,
-  y en el escenario malo pierde como máximo $3.000 por venta. Son los mismos números del dueño (2026-12-14 y 2026-12-17).
+REGLA para "pasa": gana >= 20% del precio y >= $2.000 por venta en el escenario normal (MIN_GANANCIA), el costo es <= 40% del precio,
+  y en el escenario malo pierde como máximo $3.000 por venta. El mínimo por venta era $3.000 (dueño, 2026-12-14); el 2026-12-23 el dueño
+  lo bajó a $2.000 SOLO para MercadoLibre ("Sí, bájalo a $2.000"): casi todo lo que se vende ahí cuesta menos de $15.000 y con $3.000 un
+  producto de $9.990 tenía que costar $2.197 o menos. En el camino de anuncios (ficha_decision.py) sigue en $3.000. El 20%, el 40% y la
+  pérdida máxima del escenario malo no cambiaron.
   "pasa_cuenta" es eso (la cuenta de UNA venta). "pasa_todo" suma lo que falta de la regla: que la compra de unidades quepa en
   $75.000 (por eso pide --unidades; sin ese dato queda en null y lo dice). "no_pasa_por" dice en palabras qué falló.
   Precio: el dueño quitó el mínimo de $45.000 para MercadoLibre el 2026-12-23 ("Sí, quítalo"); ese mínimo sigue en el camino de
@@ -44,6 +47,7 @@ COMISION, ADS, DEV = 17.0, 0.06, 0.02
 MALO = dict(baja_precio=0.10, ads=0.10, dev=0.04)
 TOPE_PRUEBA = 75000      # pérdida máxima por prueba (dueño, 2026-12-14): la compra de unidades no debe pasar de esto
 TOPE_PRECIO_DUENO = 60000   # el mínimo de $45.000 no corre en MercadoLibre (dueño, 2026-12-23); el tope sí, hasta que él diga otra cosa
+MIN_GANANCIA = 2000         # ganancia mínima por venta en MercadoLibre (dueño, 2026-12-23: "Sí, bájalo a $2.000"; antes $3.000). Solo él la cambia
 
 
 def envio_ml(P, pesado=False, peso=None):
@@ -67,7 +71,7 @@ def cuenta(P, C, factura=True, pesado=False, comision=COMISION, peso=None, ads=A
         "costo_clp": C,
         "ganancia_clp": round(g),
         "margen_pct": round(g / P * 100, 1) if P else 0,
-        "pasa": g >= P * 0.2 and g >= 3000 and C <= P * 0.4,
+        "pasa": g >= P * 0.2 and g >= MIN_GANANCIA and C <= P * 0.4,
         "detalle": {"iva_neto": round(iva_v - iva_c), "comision": round(com), "envio": env, "publicidad": round(P * ads), "devoluciones": round(P * dev)},
     }
 
@@ -228,10 +232,10 @@ def main(argv):
     pesos = lambda x: "$" + f"{x:,.0f}".replace(",", ".")
     m, por = base["malo"]["ganancia_clp"], []
     if base["ganancia_clp"] < 0:
-        por.append(f"pierde {pesos(-base['ganancia_clp'])} por venta (tiene que ganar $3.000 o más y 20% del precio)")
+        por.append(f"pierde {pesos(-base['ganancia_clp'])} por venta (tiene que ganar {pesos(MIN_GANANCIA)} o más y 20% del precio)")
     else:
-        if base["ganancia_clp"] < 3000:
-            por.append(f"gana {pesos(base['ganancia_clp'])} por venta (mínimo $3.000)")
+        if base["ganancia_clp"] < MIN_GANANCIA:
+            por.append(f"gana {pesos(base['ganancia_clp'])} por venta (mínimo {pesos(MIN_GANANCIA)})")
         if base["ganancia_clp"] < P * 0.2:
             por.append(f"gana {str(base['margen_pct']).replace('.', ',')}% del precio (mínimo 20%)")
     if C > P * 0.4:
