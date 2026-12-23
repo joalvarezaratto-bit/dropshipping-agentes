@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -73,8 +73,19 @@
      "que": "AliExpress más vendidos y cierre de la ronda"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T15:32:37Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T15:32:37Z",
+     "que": "Buscando productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda sin candidatos: lo que se vende en rango se cae por MercadoLibre o por costo; 7 búsquedas nuevas en el mapa y 6 abiertos cerrados",
- "actualizado": "2026-12-23T12:53:13Z"
+ "haciendo": "Buscando productos que ya se venden",
+ "actualizado": "2026-12-23T15:32:37Z"
 }
