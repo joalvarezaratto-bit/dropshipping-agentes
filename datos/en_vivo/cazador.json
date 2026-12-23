@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -88,8 +88,19 @@
      "que": "Estudiando a fondo el adaptador de bidet y la rasuradora facial"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T18:32:41Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T18:32:41Z",
+     "que": "Ronda de anunciantes: 5 productos a fondo"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos: 6 productos revisados y cerrados; el bidé (C-042) quedó con el costo al día",
- "actualizado": "2026-12-23T15:48:09Z"
+ "haciendo": "Ronda de anunciantes: 5 productos a fondo",
+ "actualizado": "2026-12-23T18:32:41Z"
 }
