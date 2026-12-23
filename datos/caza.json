@@ -4301,6 +4301,56 @@
    "leidos": 0,
    "candidatos": [],
    "resumen": "Primera cacería desde MercadoLibre (canal principal desde hoy): 22 categorías, 122 más vendidos guardados, 28 con el precio real revisado y ninguno pasa la cuenta. Lo común se vende casi al costo del mayorista; lo más cerca fue la pizarra LED de 40×30 ($24.991), pero traerla cuesta más del doble de lo que aguanta."
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "15:32",
+   "tipo": "anunciantes",
+   "anunciantes": [
+    79,
+    80,
+    81,
+    74,
+    73,
+    83,
+    70
+   ],
+   "fuentes": [
+    "meta CL por anunciantes: 5 frases de problema ('deja de', 'sin instalación', 'sin cables', 'tu gato problema', 'te pasa que') y 5 dominios (coloresshop.com, globalgoods.cl, yoloquiero.cl, pagaentucasachile.com sin resultados, tiendaaunclickchile.com)",
+    "catálogos guardados de Dropi y mayoristas de Chile",
+    "fichas de las tiendas (Colores Shop, Pulpería Urbana, Global Goods)"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 640,
+   "leidos_nota": "640 anuncios de Meta en 10 búsquedas (102 grupos tienda+producto)",
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-014"
+   ],
+   "filtro_ml": {
+    "revisados": 1,
+    "NO": 0,
+    "sin_revisar": 1
+   },
+   "mercadolibre": "sin cupo del día (no se abrió)",
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [
+    "Cinta PVC antimoho para baño y cocina (Colores Shop, 19+ anuncios, 100 días, $20.990): con Dropi a $4.500 el rollo de 9 m el pack de 3 a $56.990 da la cuenta, pero falta el precio de MercadoLibre y saber cuántos metros entrega la tienda; quedó en espera E-014 para el 2026-12-24"
+   ],
+   "resumen": "Ronda de anunciantes sin candidatos nuevos: 21 productos nuevos con señal, 7 revisados y cerrados (3 prohibidos, 1 pack sin sentido, 2 por costo o peso). Lo único vivo es la cinta antimoho de Colores Shop, que quedó en espera porque MercadoLibre ya no tenía cupo hoy; quedan 24 abiertos."
   }
  ],
  "candidatos": [
