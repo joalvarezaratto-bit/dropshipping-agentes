@@ -25,8 +25,8 @@ IVA: se paga el de la venta; el de la compra se descuenta solo si el proveedor d
 
 REGLA para "pasa": gana >= 20% del precio y >= $3.000 por venta en el escenario normal, el costo es <= 40% del precio,
   y en el escenario malo pierde como máximo $3.000 por venta. Son los mismos números del dueño (2026-12-14 y 2026-12-17).
-  Su regla de precio $45.000–60.000 nació para los anuncios con pago contra entrega; para MercadoLibre la cuenta se informa
-  igual bajo ese precio ("pasa_cuenta") y "en_rango_dueno" dice si además está en su rango. Solo él cambia esa regla.
+  Precio: el dueño quitó el mínimo de $45.000 para MercadoLibre el 2026-12-23 ("Sí, quítalo"); ese mínimo sigue en el camino de
+  anuncios. Su tope de $60.000 no se le preguntó y sigue: "en_rango_dueno" es false sobre ese precio. Solo él cambia esa regla.
 Con los valores por defecto da lo mismo que cuenta() y envioML() de panel_viejo.html.
 """
 import argparse, json, math, os, re, sys, unicodedata
@@ -40,7 +40,7 @@ ENVIO = [(0.3, 800, 1000, 3050), (0.5, 810, 1020, 3150), (1, 830, 1040, 3250), (
 COMISION, ADS, DEV = 17.0, 0.06, 0.02
 MALO = dict(baja_precio=0.10, ads=0.10, dev=0.04)
 TOPE_PRUEBA = 75000      # pérdida máxima por prueba (dueño, 2026-12-14): la compra de unidades no debe pasar de esto
-RANGO_DUENO = (45000, 60000)
+TOPE_PRECIO_DUENO = 60000   # el mínimo de $45.000 no corre en MercadoLibre (dueño, 2026-12-23); el tope sí, hasta que él diga otra cosa
 
 
 def envio_ml(P, pesado=False, peso=None):
@@ -80,7 +80,7 @@ def evalua(P, C, factura=True, pesado=False, comision=COMISION, peso=None):
     n, m = cuenta(P, C, factura, pesado, comision, peso), malo(P, C, comision, peso, pesado)
     aguanta = m["ganancia_clp"] >= -3000
     return {**n, "malo": m, "aguanta_malo": aguanta, "pasa_cuenta": n["pasa"] and aguanta,
-            "en_rango_dueno": RANGO_DUENO[0] <= P <= RANGO_DUENO[1]}
+            "en_rango_dueno": P <= TOPE_PRECIO_DUENO}
 
 
 def techo(P, factura=True, pesado=False, comision=COMISION, peso=None, con_malo=False):
@@ -200,7 +200,7 @@ def main(argv):
     if notas:
         out["notas"] = notas
     if not out["en_rango_dueno"]:
-        out.setdefault("notas", []).append("Precio fuera del rango $45.000–60.000 del dueño (regla hecha para anuncios). Para MercadoLibre decide él si se mantiene.")
+        out.setdefault("notas", []).append("Precio sobre $60.000: el dueño quitó el mínimo de $45.000 para MercadoLibre, pero no su tope de $60.000. Preguntarle antes de aprobar.")
     print(json.dumps(out, ensure_ascii=False, indent=1))
 
 

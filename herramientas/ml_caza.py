@@ -41,6 +41,7 @@ HOY = dt.date.today().isoformat()
 MAX_PAGINAS = 10            # páginas de "más vendidos" por ronda
 # Tope por día entre TODOS los agentes y herramientas que abren MercadoLibre (esta, piso_ml.py, filtro_ml.py): se mira como una persona, no como un robot.
 TOPE_DIA = {"paginas": 20, "busquedas": 40}   # "paginas" = listas de más vendidos · "busquedas" = páginas de búsqueda o de un producto
+NICHO = (3000, 150000)      # avisos que tiene una categoría "nicho": con venta, pero sin los miles de vendedores de las grandes
 MIN_TECHO_AFUERA = 3000     # bajo esto ni AliExpress alcanza: el envío y el IVA se comen el margen
 RAICES = {"MLC1574": "Hogar y Muebles", "MLC178483": "Herramientas", "MLC1747": "Accesorios para Vehículos", "MLC1276": "Deportes y Fitness",
           "MLC1071": "Mascotas", "MLC1384": "Bebés", "MLC1132": "Juegos y Juguetes", "MLC1000": "Electrónica, Audio y Video",
@@ -54,7 +55,15 @@ NO_CAT = re.compile(r"aliment|comida|bebida|golosina|snack|suplement|farmacia|m[
                     r"tiro deportivo|paintball|animales|caballos|peces|aves|reptiles|insectos|roedores|conejos|motos$|refrigeraci|lavado|climatizaci|"
                     r"hornos y cocinas|camas, colchones|muebles para|aberturas|materiales de obra|maquinaria|gnc|n[áa]utic|l[ií]nea pesada|"
                     r"tratamientos de belleza|depilaci|esoterismo|tatuaje|disfraces|instalaciones|suscripci|coberturas|componentes de pc|"
-                    r"impresi[óo]n|monitores|proyectores|drones|instrumentos de|teclados y pianos|bater[ií]as y percusi", re.I)
+                    r"impresi[óo]n|monitores|proyectores|drones|instrumentos de|teclados y pianos|bater[ií]as y percusi|"
+                    # nichos que no sirven (2026-12-23): tallas, químicos, pirotecnia, seguridad de bebés, bultos grandes, marcas
+                    r"indumentaria|trajes de ba|productos de limpieza|productos de lavander|control de plagas|esmaltes|u[ñn]as acr|tratamientos|"
+                    r"shampoo|\bceras\b|desengrasantes|anticorrosivos|limpia radiadores|limpiadores de cuero|selladores|post afeitar|bengalas|"
+                    r"cervecer|tratamiento de la carne|cartas coleccionables|merchandising|> pinturas$|anilinas|generadores|motobombas|"
+                    r"motosierras|cortadoras de pasto|desbrozadoras|muebles de terraza|camas el[áa]sticas|kayaks|> bicicletas$|tablas de stand|"
+                    r"m[áa]quinas cardiovasculares|m[áa]quinas de musculaci|sanitarios|tanques|escaleras|carretillas|mesas, sillas|"
+                    r"contra incendios|ganz[úu]as|protecci[óo]n y defensa|chupetes|mordedores|sillas y alzadores|coches de beb|cunas y mois|"
+                    r"andadores|purificadores de agua|cocci[óo]n|mesa de dulces", re.I)
 MARCAS = re.compile(r"\b(dewalt|ingco|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|total|philips|oster|xiaomi|redmi|samsung|apple|sony|"
                     r"jbl|logitech|catit|nike|adidas|lego|tefal|tramontina|braun|oral-b|gamma|ninja|karcher|k[aä]rcher|siegen|thomas|ursus|mademsa|sindelen|"
                     r"somela|anker|soundcore|master-?g|blik|redragon|onikuma|baofeng|starlink|motorola|huawei|lenovo|hp|epson|canon|nikon|gopro|"
@@ -179,7 +188,8 @@ def guardar(d):
     pen = [p for p in P if p["estado"] in ("pista", "afuera")] + sin_piso(d)
     chico = dict(d["resumen"], uso_hoy=d["uso"][HOY], tope_dia=TOPE_DIA,
                  nota="De cada producto muy vendido se busca el más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta "
-                      "conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta.",
+                      "conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta, a cualquier precio: en MercadoLibre ya no corre el mínimo "
+                      "de $45.000 (lo decidiste el 23 de diciembre).",
                  pendientes=[{"id": p["id"], "t": p["t"][:80], "p": p["p"], "piso": p.get("piso"), "v": p.get("v"), "estado": p["estado"], "url": link(p["id"])} for p in pen[:8]],
                  ultimos=[{"id": p["id"], "t": p["t"][:80], "lista": p["p"], "piso": p["piso"], "v": p.get("v"), "techo": p.get("techo"),
                            "costo": p.get("costo_visto"), "por_que": p["resultado"][5:].strip(), "f": p.get("cerrado"), "url": link(p["id"])} for p in cer[:15]])
@@ -254,22 +264,38 @@ def siguiente(a):
               "sigue con `ml_caza.py afuera` y `ml_caza.py abiertos`.")
         return
     hace30 = (dt.date.today() - dt.timedelta(days=30)).isoformat()
-    cand = [(i, c) for i, c in d["categorias"].items() if c.get("leida", "") < hace30 and not NO_CAT.search(c["n"])]
-    # primero lo nunca leído; nivel 2 antes que 3; y se reparte entre rubros para no quedarse pegado en uno
-    cand.sort(key=lambda x: (x[1].get("leida", ""), x[1]["nivel"], -x[1].get("total", 0)))
+    # Una categoría entregada en 2 días distintos sin que nadie la anotara no tiene lista de más vendidos (o manda a otra página): no se ofrece más.
+    cand = [(i, c) for i, c in d["categorias"].items()
+            if c.get("leida", "") < hace30 and not NO_CAT.search(c["n"]) and c.get("ofrecidas", 0) < 2]
+    # Desde 2026-12-23: primero los NICHOS (nivel 3 con NICHO[0] a NICHO[1] avisos, del más grande al más chico). El primer día se
+    # leyeron las 22 categorías más grandes (hasta 9 millones de avisos) y de 122 más vendidos no pasó ninguno: ahí está lo que
+    # más vendedores copian. 1 de cada 4 páginas sigue siendo de las grandes, para no dejar de mirar lo masivo.
+    es_nicho = lambda c: c["nivel"] >= 3 and NICHO[0] <= c.get("total", 0) <= NICHO[1]
+    nichos = sorted((x for x in cand if es_nicho(x[1])), key=lambda x: (x[1].get("leida", ""), -x[1].get("total", 0)))
+    resto = sorted((x for x in cand if not es_nicho(x[1])), key=lambda x: (x[1].get("leida", ""), x[1]["nivel"], -x[1].get("total", 0)))
     por_rubro, sal = {}, []
-    for i, c in cand:
-        r = c["n"].split(" > ")[0]
-        if por_rubro.get(r, 0) >= max(1, n // 4):
-            continue
-        por_rubro[r] = por_rubro.get(r, 0) + 1
-        sal.append((i, c))
-        if len(sal) == n:
+
+    def saca(lista):
+        for k, (i, c) in enumerate(lista):
+            r = c["n"].split(" > ")[0]
+            if por_rubro.get(r, 0) < max(1, n // 4):
+                por_rubro[r] = por_rubro.get(r, 0) + 1
+                return lista.pop(k)
+
+    while len(sal) < n:
+        x = saca(resto if len(sal) % 4 == 3 else nichos) or saca(nichos) or saca(resto)
+        if not x:
             break
+        sal.append(x)
     for i, c in sal:
-        print(f"{c['n']}\n  https://www.mercadolibre.cl/mas-vendidos/{i}")
+        if c.get("ofrecida") != HOY:
+            c["ofrecida"], c["ofrecidas"] = HOY, c.get("ofrecidas", 0) + 1
+        avisos = f"{c.get('total', 0):,}".replace(",", ".")
+        print(f"{c['n']}  ({'nicho' if es_nicho(c) else 'grande'}, {avisos} avisos)\n  https://www.mercadolibre.cl/mas-vendidos/{i}")
     if not sal:
         print("todas las categorías se leyeron hace menos de 30 días")
+    else:
+        guardar(d)
 
 
 def anotar(a):
@@ -288,6 +314,7 @@ def anotar(a):
             c = d["categorias"].setdefault(cid, {"n": cat, "nivel": 0, "total": 0}) if cid else None
             if c is not None:
                 c.update(leida=HOY, leidos=int(x[3] or 0), fuera_por_precio=int(x[4]) if len(x) > 4 and x[4].isdigit() else 0)
+                c.pop("ofrecidas", None)
             continue
         if x[0] == "SUB" or len(x) < 6 or not x[1].isdigit() or cid is None:
             continue

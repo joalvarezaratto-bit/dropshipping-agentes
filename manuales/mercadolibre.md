@@ -60,6 +60,14 @@ Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por
 - Comisión $2.548 + Ads $899 + devoluciones $300
 - Ganancia ≈ 14.990 − 1.515 − 2.548 − 1.000 − 899 − 300 − 5.500 = **$3.228 (21,5%)**: aprueba justo.
 
+## 2b. Avisos internacionales: quién pone el precio más bajo (revisado el 2026-12-23)
+En MercadoLibre Chile hay avisos que despachan **desde afuera** (dicen "internacional" y llegan en semanas). Con el filtro "Internacional" de Hogar y Muebles se ven productos con miles de ventas a $2.500–6.500: paños de microfibra x20 a $3.446 (+10.000 vendidos), set de 3 cajas organizadoras a $5.843 (+1.000), proyector astronauta a $6.100 (+1.000), pack de 4 barras LED con sensor a $6.265 (+5.000). Fuente: `listado.mercadolibre.cl/hogar-muebles/_NoIndex_True_SHIPPING*ORIGIN_10215069`, 2026-12-23.
+
+Qué se comprobó ese día, en 4 búsquedas separando avisos de Chile y de afuera (`herramientas/ml_rapido.js`, última columna):
+- **El precio bajo no es culpa de esos avisos.** Los vendedores **de Chile** con 100 o más ventas ya están ahí: pelota de pilates 75 cm con inflador $5.990 (`/pelota-pilates-75-cm`, sin ningún aviso internacional entre los que venden), cortina de baño waffle 180×180 $3.990 (`/cortina-bano-waffle`), proyector astronauta $5.862 con +10.000 vendidos (`/proyector-galaxia-astronauta`; el internacional vale $6.100).
+- **El aviso internacional no es un costo.** El pack de 4 barras LED de 30 cm vale $6.265 en el aviso internacional y **$12.100 + IVA** en AliExpress eligiendo la variante real "30 cm, 4 unidades" (`es.aliexpress.com/item/1005008283354535.html`, 2026-12-23; la portada muestra $2.871, que es 1 barra de 10 cm). Son $3.600 por barra puesta en Chile y en MercadoLibre un vendedor de Chile la vende a $4.490–5.660: no da.
+- **Conclusión para los agentes:** el piso se toma igual, sea de Chile o internacional. Saber de dónde despacha sirve para explicar el motivo, no para subir el precio de la cuenta. Cambiar eso (comparar solo con vendedores de Chile) sería cambiar una regla del dueño.
+
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
 
