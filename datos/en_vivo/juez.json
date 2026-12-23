@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -49,8 +49,19 @@
      "que": "Reviso candidatos nuevos y fichas pendientes"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T16:28:42Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T16:28:42Z",
+     "que": "Reviso candidatos y fichas del turno"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos; Cazador sin correr hace 12 h",
- "actualizado": "2026-12-23T12:28:58Z"
+ "haciendo": "Reviso candidatos y fichas del turno",
+ "actualizado": "2026-12-23T16:28:42Z"
 }
