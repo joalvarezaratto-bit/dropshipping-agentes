@@ -30,7 +30,8 @@
 52 búsquedas (31 de frases, precios o productos y 21 de tiendas). Salieron **55 productos con señal, 37 de ellos fuertes**. Ojo: señal no es candidato; candidatos nuevos, todavía 0.
 - **Limpiadora a vapor de DTH Chile: 110+ anuncios activos desde el 26-jun-2026**, a $42.990, aunque MercadoLibre tiene parecidas desde $22.545. El método viejo la vio como una más.
 - Las frases de problema mostraron más productos que las de precio ("49.990", "59.990" casi no trajeron nada).
-- **Ninguno pasó todavía.** Revisamos 13 y se cayeron: casi todos por costo o por MercadoLibre. El método encuentra mejor **lo que se vende**; no arregla el **costo**.
+- **Ninguno pasó todavía.** Revisamos los 55: ninguno aprobado, uno quedó en la mira (M-002, kit de viaje con 2 bolsas al vacío). La mayoría se cayó porque lo mismo o algo muy parecido está mucho más barato en MercadoLibre; el resto, por costo. El método encuentra mejor **lo que se vende**; no arregla el **costo**.
+- **Qué aprendimos:** lo que las tiendas venden a $20.000–30.000 casi siempre está a menos de $10.000 en MercadoLibre, y hacer pack no lo arregla. Conviene mirar primero lo que ya se vende a $45.000 o más, como los productos de viaje con marca.
 
 **Error que casi cometemos:** el estuche de maquillaje con espejo (23+ anuncios) parecía pasar en pack con un proveedor de $6.200. Al abrir la foto era otro modelo, más chico. El igual cuesta $11.500 y no pasa. Siempre se mira la foto.
 

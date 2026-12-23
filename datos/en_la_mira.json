@@ -1,7 +1,102 @@
 {
  "nota": "Productos concretos que el equipo tiene en la mira: se venden caro de verdad y hay proveedor con precio público. No están aprobados. Solo cuando la calidad quede confirmada pasan al Juez.",
- "actualizado": "2026-12-22",
- "productos": [],
+ "actualizado": "2026-12-23",
+ "productos": [
+  {
+   "id": "M-002",
+   "nombre": "Kit de viaje: 2 bolsas al vacío de 17 litros con bomba integrada",
+   "estado": "en la mira",
+   "fecha": "2026-12-23",
+   "precio_venta_clp": 59990,
+   "por_que": "Dos tiendas la venden en Chile hace meses al precio que buscamos: 2PackBag cobra $59.990 por 2 bolsas más $14.990 por la bomba, y MENNT $71.982 por 2 bolsas de 20 litros con bomba integrada. Todavía no pasa la cuenta: el costo está alto por el envío desde China.",
+   "opciones": [
+    {
+     "nombre": "10 kits (20 bolsas)",
+     "costo_clp": 28683,
+     "detalle": "bolsa $4.802 + envío $7.250 + IVA, por 2",
+     "ganancia_medio": 5358,
+     "pesimista": -14943,
+     "pasa": false,
+     "minimo_clp": 286830,
+     "url": "https://www.alibaba.com/product-detail/Portable-Vacuum-Compression-Storage-Bag-Built_1601960187140.html"
+    },
+    {
+     "nombre": "25 kits (50 bolsas), envío estimado",
+     "costo_clp": 21522,
+     "detalle": "envío ESTIMADO por peso; hay que ver el real",
+     "ganancia_medio": 11376,
+     "pesimista": -7781,
+     "pasa": false,
+     "minimo_clp": 538050,
+     "url": "https://www.alibaba.com/product-detail/Portable-Vacuum-Compression-Storage-Bag-Built_1601960187140.html"
+    }
+   ],
+   "referencias": [
+    {
+     "que": "2PackBag: 2 bolsas $59.990 + bomba $14.990; 7+ anuncios, 95 días (despacha desde Estados Unidos)",
+     "url": "https://the2packbag.com/products/twopackbag",
+     "fecha": "2026-12-23"
+    },
+    {
+     "que": "MENNT (Chile): 1 bolsa de 20 L con motor integrado $39.990, 2 por $71.982; 5+ anuncios, 138 días, 37 reseñas",
+     "url": "https://mennt.cl/products/bolsa-al-vacio-para-maletas",
+     "fecha": "2026-12-23"
+    },
+    {
+     "que": "MercadoLibre: 1 bolsa Gaccoa de 16 L + bomba $28.791 (+100 vendidos); 2 bolsas de 17 L + bomba desde China $38.744 (+50 vendidos)",
+     "url": "https://listado.mercadolibre.cl/bolsa-vacio-viaje-bomba-electrica-17l-20l",
+     "fecha": "2026-12-23"
+    },
+    {
+     "que": "AliExpress: el kit real de 2 bolsas de 17 L + bomba cuesta $43.000 ($38.900 desde 3) más IVA; los $9.090 de la portada son la bolsa sola o gancho",
+     "url": "https://es.aliexpress.com/item/1005009606117437.html",
+     "fecha": "2026-12-23"
+    }
+   ],
+   "calidad": {
+    "caro": "MENNT: 20 litros, material impermeable, cierre hermético, motor integrado, garantía de 1 año.",
+    "nuestro": "Ficha de Alibaba: 17 litros (40×29×15 cm), nailon, bomba integrada con carga USB-C, ventana transparente, 0,3 kg. Sin reseñas del producto. Sin confirmar: grosor de la tela, si el cierre sella bien, cuántas veces comprime por carga y si es TPU por dentro.",
+    "igual_que_el_caro": "sin confirmar",
+    "quejas": [
+     "en una bolsa parecida de AliExpress (503 opiniones, nota 4,7) 14 dicen que es más chica de lo esperado",
+     "la bomba hace algo de ruido"
+    ],
+    "como_ser_mejores": [
+     "mostrar cuánta ropa cabe de verdad: la queja es el tamaño",
+     "bomba integrada: no se pierde y 2PackBag la cobra aparte",
+     "video comprimiendo la ropa en una maleta de cabina"
+    ],
+    "prueba": "Solo ficha y fotos del vendedor; no hay reseñas de este modelo."
+   },
+   "riesgos": [
+    "en MercadoLibre 2 bolsas con bomba están desde $38.744, aunque llegan desde China",
+    "comprime el volumen, no el peso: no prometer que evita pagar equipaje",
+    "lleva batería: confirmar envío y transporte",
+    "50 bolsas cuestan más que toda la plata disponible ($250.000)",
+    "se vende más en vacaciones"
+   ],
+   "falta": [
+    "que las 2 bolsas cuesten $16.700 o menos puestas en Chile con IVA (hoy $28.683)",
+    "confirmar calidad del cierre"
+   ],
+   "tareas": [
+    {
+     "n": 1,
+     "quien": "buscador",
+     "que": "Buscar el kit de 2 bolsas de viaje al vacío de 17–20 litros con bomba a $16.700 o menos puesto en Chile con IVA: mayoristas e importadores de Chile (viaje, outdoor, maletas) y Alibaba con envío económico, mínimo 10 kits o menos",
+     "estado": "pendiente",
+     "creada": "2026-12-23"
+    },
+    {
+     "n": 2,
+     "quien": "analista",
+     "que": "Leer reseñas de 1 a 3 estrellas de la bolsa de viaje al vacío de 17 litros con bomba (AliExpress 1005009606117437 y Amazon): si pierde aire, cuánto dura la bomba y qué tamaño esperaban",
+     "estado": "pendiente",
+     "creada": "2026-12-23"
+    }
+   ]
+  }
+ ],
  "revisados_y_fuera": [
   {
    "nombre": "Juego de 6 cachos con 30 dados (Imblasco)",
