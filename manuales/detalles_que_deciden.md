@@ -53,3 +53,17 @@ Se compararon unas 60 publicaciones a ojo y no apareció. Buscando **por foto** 
 - **Buscar por foto va primero**, antes de hacer la cuenta y antes de mostrarle algo al dueño.
 - El nombre del mayorista no es un dato: "expandible" se confirma con la ficha o con una foto.
 - Qué se ve en fotos: forma, bolsillos, tipo de cierre, costuras visibles. Qué no: grosor de la tela, peso, si aguanta agua, cuánto dura. Eso sale de la ficha, de las reseñas o de la muestra.
+
+## Antes de decir que es el mismo (2026-12-23)
+Vale para el proveedor (¿tiene lo que se vende?) y para el precio (¿el aviso más barato es el mismo producto?). Tres cosas, una por una, leídas en los dos lados:
+1. **Piezas:** cuántas trae y cuáles. "15 bolsas y bomba" no es "8 bolsas y bomba"; "3 matrices" no es "1 matriz"; un pack de 3 se compara con 3 veces el de a 1.
+2. **Medida:** largo, ancho, capacidad, peso, potencia. Pelota de 75 cm contra 55 cm; pizarra de 40×30 contra 20×30; toalla de 140×70 contra 75×35.
+3. **Material:** ecocuero contra poliéster, algodón contra microfibra, metal contra plástico, tubo contra banda plana.
+
+Qué hacer con lo que se ve:
+- **Igual en las tres:** vale. Se escribe qué se comparó ("6 niveles y plegable los dos").
+- **Más grande o más completo y más barato:** también manda el precio (nadie paga más por menos), y se escribe así.
+- **Más chico, con menos piezas o de material más barato:** no vale. Se anota como "otro producto" y se sigue buscando.
+- **El título no alcanza** (sale cortado, no dice material): es **duda** hasta abrir las dos fichas. Una duda no cierra ni aprueba nada.
+
+Errores reales de ese día, todos por anotar el más barato sin mirar: bolsas al vacío (15 contra 8), fundas de asiento (ecocuero contra poliéster), bandas (set de tubos contra 5 bandas chicas), máquina de chapitas (3 matrices contra 1), zapatero ($14.098 anotado habiendo uno igual a $13.880). Y proveedores que solo se parecían en el nombre: "vela rectangular" por un toldo, "cepillo de pelo" por un quita pelos, "cargador de batería" de 9 cm por uno de auto.

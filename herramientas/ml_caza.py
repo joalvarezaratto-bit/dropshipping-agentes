@@ -9,8 +9,17 @@ Parte de lo que YA se vende en MercadoLibre y busca quién lo vende más barato 
   python3 herramientas/ml_caza.py anotar <<'FIN'       → pega lo que devolvió ml_top.js en esas páginas
   python3 herramientas/ml_caza.py cruzar               → busca cada más vendido en los catálogos guardados de mayoristas y Dropi
   python3 herramientas/ml_caza.py abiertos [-n 15]     → pistas por revisar: producto, hasta cuánto puede costar y quién lo tendría
-  python3 herramientas/ml_caza.py piso <id> <precio> "<link de la búsqueda>"   → el parecido más barato que ya vende 100+ (lo da ml_rapido.js): ese es nuestro precio.
-                                                         Si a ese precio ningún proveedor guardado sirve, lo cierra sola o lo deja "para buscar afuera".
+  python3 herramientas/ml_caza.py pista <id> <n|todas> igual|distinto "<qué se vio>"   → después de abrir la foto y la ficha del proveedor n.
+                                                         "distinto" bota la PISTA, no el producto: el producto sigue su camino.
+  python3 herramientas/ml_caza.py piso <id> "<línea de ml_rapido.js>" "<link de la búsqueda>" --igual si|mejor|duda|no --nota "<qué se comparó>"
+                                                       → el MISMO producto más barato que ya vende 100+ (mismas piezas, medida y material): ese es
+                                                         nuestro precio. Queda anotado con cuál aviso se comparó. --igual mejor: no es el mismo pero
+                                                         es más grande o trae más y cuesta menos (nadie paga más por menos): también manda el precio.
+                                                         --igual no: ese aviso era otra cosa, más chica o más simple (se anota y no cambia el precio).
+                                                         Sin --igual es "duda": no cierra nada hasta abrir las fichas.
+                                                         Con --igual si o mejor, si a ese precio ningún proveedor sirve, cierra sola o deja "para buscar afuera".
+  python3 herramientas/ml_caza.py reabrir <id> "<por qué>" [--sin_piso | --duda]   → reabre un cerrado que se comparó mal
+  python3 herramientas/ml_caza.py fuera [-n 8]          → lo que el filtro de palabras dejó fuera sin mirarlo, con la palabra que lo botó
   python3 herramientas/ml_caza.py afuera [-n 5]        → lo que hay que mirar en AliExpress / Alibaba: se vende, tiene precio piso y ningún proveedor de Chile da
   python3 herramientas/ml_caza.py cerrar <id> "M-007" | "nada: <por qué>" [--costo <lo que cuesta afuera, puesto en Chile>]
   python3 herramientas/ml_caza.py resumen
@@ -18,14 +27,20 @@ Parte de lo que YA se vende en MercadoLibre y busca quién lo vende más barato 
   python3 herramientas/ml_caza.py conto busquedas 6    → anota páginas de MercadoLibre abiertas sin pasar por una herramienta (reseñas, precios sueltos)
 
 Estados: visto (guardado) → pista (hay proveedor guardado bajo el costo máximo) → afuera (falta mirar AliExpress/Alibaba) → cerrado ("M-00N" o "nada: …").
+         duda = tiene piso pero no se sabe si ese aviso es el mismo producto: hay que abrir las dos fichas antes de cerrar.
 OJO con el precio de la lista de más vendidos: es el del vendedor que hoy gana la ficha, no el más barato. Nuestro precio es el PISO:
-el parecido más barato que ya vendió 100 o más. Sin piso no se hace ninguna cuenta.
+el MISMO producto más barato que ya vendió 100 o más. Sin piso no se hace ninguna cuenta.
+Mismo producto = mismas piezas, misma medida y mismo material. El 2026-12-23 se revisaron los 28 pisos del primer día y 5 estaban
+comparados con otra cosa (8 bolsas contra 15, poliéster contra ecocuero, bandas planas contra un set de tubos, 1 matriz contra 3,
+una máscara con guantes contra la máscara sola). Por eso el piso se guarda con el aviso rival y con lo que se comparó.
 
 La cuenta es la de formula_ml.py (comisión de la categoría, envío por peso, publicidad, devoluciones, IVA).
 El cruce con proveedores es por palabras del nombre: da PISTAS, no pruebas. Antes de anotar nada se abre la foto del proveedor
 y la ficha de MercadoLibre, y se comparan material, medidas y qué trae (manuales/detalles_que_deciden.md).
 MercadoLibre se mira como una persona: pocas páginas por ronda, sin descargas masivas, y si pide captcha o verificación se deja.
 La herramienta lleva la cuenta de las páginas abiertas cada día (TOPE_DIA) y deja de entregar categorías cuando se llega al tope.
+Esa cuenta vive en datos/local/ml_uso.json (solo en este computador): así el Analista y el Buscador pueden sumar sus páginas con
+`conto` sin tocar los archivos que van a GitHub (antes ensuciaban ml_caza.json y a los demás agentes les fallaba el `git pull`).
 Datos: datos/ml_caza.json (todo) y datos/ml_resumen.json (lo que muestra la página del dueño).
 """
 import argparse, datetime as dt, json, os, re, sys, time, unicodedata, urllib.request
@@ -43,58 +58,148 @@ MAX_PAGINAS = 10            # páginas de "más vendidos" por ronda
 TOPE_DIA = {"paginas": 20, "busquedas": 40}   # "paginas" = listas de más vendidos · "busquedas" = páginas de búsqueda o de un producto
 NICHO = (3000, 150000)      # avisos que tiene una categoría "nicho": con venta, pero sin los miles de vendedores de las grandes
 MIN_TECHO_AFUERA = 3000     # bajo esto ni AliExpress alcanza: el envío y el IVA se comen el margen
+# ¿El aviso barato sirve para poner nuestro precio? si = mismas piezas, medida y material · mejor = más grande o más completo y aun así más barato
+# (también manda el precio) · duda = no se pudo ver · no = es otra cosa (más chico, menos piezas, material más barato)
+IGUALES = ("si", "mejor", "duda", "no")
+BOTADAS = {"medida": 0}     # pistas de proveedor que no entraron porque su nombre o su descripción dicen otra medida
+USO = os.path.join(RAIZ, "datos", "local", "ml_uso.json")   # contador de páginas del día: solo en este computador, no va a GitHub
 RAICES = {"MLC1574": "Hogar y Muebles", "MLC178483": "Herramientas", "MLC1747": "Accesorios para Vehículos", "MLC1276": "Deportes y Fitness",
           "MLC1071": "Mascotas", "MLC1384": "Bebés", "MLC1132": "Juegos y Juguetes", "MLC1000": "Electrónica, Audio y Video",
           "MLC1648": "Computación", "MLC1051": "Celulares y Telefonía", "MLC1039": "Cámaras y Accesorios", "MLC5726": "Electrodomésticos",
           "MLC1500": "Construcción", "MLC1499": "Industrias y Oficinas", "MLC1368": "Arte, Librería y Cordonería",
           "MLC1246": "Belleza y Cuidado Personal", "MLC435280": "Souvenirs, Cotillón y Fiestas", "MLC1182": "Instrumentos Musicales"}
 # Categorías que no se miran: prohibidas por regla del dueño, con tallas, de marca o que no caben en una caja chica.
-NO_CAT = re.compile(r"aliment|comida|bebida|golosina|snack|suplement|farmacia|m[ée]dic|salud|cuidado de la piel|cuidado del cabello|perfume|maquillaje|"
-                    r"higiene|vestuario|ropa|calzado|zapatilla|lubricante|aceite|neum[áa]tico|llanta|repuesto|servicio|gift card|software|videojuego|"
-                    r"consola|celulares y smartphones|notebook|televisor|tablet|pc de escritorio|criptomoneda|adultos|fumador|armas|caza y pesca|"
-                    r"tiro deportivo|paintball|animales|caballos|peces|aves|reptiles|insectos|roedores|conejos|motos$|refrigeraci|lavado|climatizaci|"
+NO_CAT = re.compile(r"(?<!contenedores de )aliment|comida|bebida|golosina|snack|suplement|farmacia|\bm[ée]dic[oa]s?\b|medicament|salud|"
+                    r"cuidado de la piel|cuidado del cabello|perfume|maquillaje|"
+                    r"higiene|vestuario|\bropa\b(?<!de ropa)(?<!para ropa)|calzado|zapatilla|lubricante|\baceites?\b|neum[áa]ticos\b|llanta|repuesto|"
+                    r"servicio|gift card|software|videojuego|"
+                    r"consola|celulares y smartphones|notebook|televisor|tablet|pc de escritorio|criptomoneda|adultos|fumador|\barmas\b|\bcaza$|"
+                    r"cuchillos|navajas|rifles|ballestas|motos y cuatrimotos > cascos|ox[ií]geno|"
+                    r"mascotas > (?:perros|gatos)$|"      # esas dos listas generales son casi pura comida, arena y remedios; sus subrubros se leen aparte
+
+                    r"tiro deportivo|paintball|animales|caballos|\bpeces\b|\baves\b|reptiles|insectos|roedores|conejos|\bmotos$|refrigeraci|lavado|climatizaci|"
                     r"hornos y cocinas|camas, colchones|muebles para|aberturas|materiales de obra|maquinaria|gnc|n[áa]utic|l[ií]nea pesada|"
                     r"tratamientos de belleza|depilaci|esoterismo|tatuaje|disfraces|instalaciones|suscripci|coberturas|componentes de pc|"
-                    r"impresi[óo]n|monitores|proyectores|drones|instrumentos de|teclados y pianos|bater[ií]as y percusi|"
+                    r"impresi[óo]n|monitores|drones|instrumentos de (?:cuerda|viento|percusi)|teclados y pianos|bater[ií]as y percusi|"
                     # nichos que no sirven (2026-12-23): tallas, químicos, pirotecnia, seguridad de bebés, bultos grandes, marcas
-                    r"indumentaria|trajes de ba|productos de limpieza|productos de lavander|control de plagas|esmaltes|u[ñn]as acr|tratamientos|"
+                    r"indumentaria|trajes de ba|productos de limpieza|productos de lavander|control de plagas|(?<!porta )esmaltes|u[ñn]as acr|tratamientos|"
                     r"shampoo|\bceras\b|desengrasantes|anticorrosivos|limpia radiadores|limpiadores de cuero|selladores|post afeitar|bengalas|"
                     r"cervecer|tratamiento de la carne|cartas coleccionables|merchandising|> pinturas$|anilinas|generadores|motobombas|"
                     r"motosierras|cortadoras de pasto|desbrozadoras|muebles de terraza|camas el[áa]sticas|kayaks|> bicicletas$|tablas de stand|"
                     r"m[áa]quinas cardiovasculares|m[áa]quinas de musculaci|sanitarios|tanques|escaleras|carretillas|mesas, sillas|"
                     r"contra incendios|ganz[úu]as|protecci[óo]n y defensa|chupetes|mordedores|sillas y alzadores|coches de beb|cunas y mois|"
-                    r"andadores|purificadores de agua|cocci[óo]n|mesa de dulces", re.I)
-MARCAS = re.compile(r"\b(dewalt|ingco|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|total|philips|oster|xiaomi|redmi|samsung|apple|sony|"
-                    r"jbl|logitech|catit|nike|adidas|lego|tefal|tramontina|braun|oral-b|gamma|ninja|karcher|k[aä]rcher|siegen|thomas|ursus|mademsa|sindelen|"
-                    r"somela|anker|soundcore|master-?g|blik|redragon|onikuma|baofeng|starlink|motorola|huawei|lenovo|hp|epson|canon|nikon|gopro|"
+                    r"\bandadores|purificadores de agua|mesa de dulces", re.I)
+# Corregido el 2026-12-23: iban sin borde de palabra y dejaban fuera categorías buenas ("Herramientas de Medición" por "médic",
+# "Controles Remotos" por "motos", "Llaves" por "aves", "Alarmas" por "armas", "Camping, Caza y Pesca" entero, "Cocción y Horneado").
+MARCAS = re.compile(r"\b(dewalt|ingco|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|philips|oster|xiaomi|redmi|samsung|apple|sony|"
+                    r"jbl|logitech|catit|nike|adidas|lego|tefal|tramontina|braun|oral-b|ninja|karcher|k[aä]rcher|siegen|thomas|ursus|mademsa|sindelen|"
+                    r"somela|anker|soundcore|master-?g|blik|redragon|onikuma|baofeng|starlink|motorola|huawei|lenovo|(?<!\d )hp|epson|canon|nikon|gopro|"
                     r"mattel|hasbro|barbie|hot wheels|fisher|playmobil|nerf|funko|disney|marvel|pokemon|stitch|labubu|bubba|infanti|chicco|"
-                    r"raid|ariel|omo|elite|nova|abolengo|favorita|confort|virginia|clorox|cif|lysoform|poett|glade|"
-                    r"bic|faber|pilot|artel|torre|3m|truper|bauker|ubermann|redline|wurth|karson|irwin|skil|dremel|uyustools|tolsen|"
-                    r"wahl|babyliss|remington|gama|revlon|conair|imusa|oxo|pyrex|rosen|cic|flex|drimkip|spring|shimano|trek|oxford|bianchi|"
+                    r"raid|ariel|omo|abolengo|favorita|virginia|clorox|cif|lysoform|poett|glade|"
+                    r"bic|faber|pilot|artel|truper|bauker|ubermann|redline|wurth|karson|irwin|skil|dremel|uyustools|tolsen|"
+                    r"wahl|babyliss|remington|revlon|conair|imusa|oxo|pyrex|rosen|cic|drimkip|shimano|trek|bianchi|"
                     r"wilson|spalding|molten|penalty|puma|under armour|reebok|columbia|lippi|doite|north face|coleman|intex|bestway|halux|vivion|"
-                    r"house safe|enel|schneider|bticino|legrand|osram|ledvance)\b", re.I)
-PROHIBIDO = re.compile(r"suplement|c[áa]psula|adelgaz|crema|s[ée]rum|col[áa]geno|vitamina|\bt[ée]\b|\bcaf[ée]\b|comida|alimento|snack|\bems\b|\btens\b|"
-                       r"electroest|ortop[ée]dic|m[ée]dic|terap[ée]ut|pesta[ñn]|perfume|shampoo|champ[úu]|\barmas?\b|cuchill|navaja|vape|cigarr|sexual|"
-                       r"er[óo]tic|vibrador|aceite|detergente|papel higi|toalla de papel|pañal|pa[ñn]ales|mascarilla|jab[óo]n|desodorante|"
-                       r"antiparasit|pipeta|pastilla|gomitas|prote[ií]na|creatina|zapatilla|polera|pantal[óo]n|calcet|chaqueta|vestido|"
-                       r"tinta|toner|filamento|cartucho|licencia|recarga|arena (sanitaria|aglutinante|para gato)|insecticid|plaguicid|veneno|raticida|"
-                       r"sabanilla|churu|antipulga|comprimido|bicicleta|trotadora|s[áa]banas|cubrecama|colch[óo]n|jengibre|helio|"
-                       r"freidora|licuadora|hervidor|sandwichera|cafetera|microondas|refrigerador|lavadora|mosquito|repelente|ahuyenta|"
-                       r"cloro|desinfectante|pegamento|adhesivo instant|encendedor|fuegos artificiales|bengala", re.I)
+                    r"house safe|enel|schneider|bticino|legrand|osram|ledvance|cannon|indura|redbo|grand prix|gooloo|"
+                    # electrónica de marca que no dice la marca grande en el título, y comida de mascotas que no dice "alimento" (2026-12-23)
+                    r"1hora|maxell|wh-ch\d+\w*|wf-c\d+\w*|philco|aiwa|lhotse|mlab|microlab|fiddler|tecnolab|ugreen|baseus|tp-?link|kingston|sandisk|"
+                    r"skullcandy|haylou|qcy|bose|hyperx|razer|panasonic|pioneer|klip ?xtreme|belkin|"
+                    r"bravery|fit formula|cremi|n[óo]made|champion (?:dog|cat)|master (?:dog|cat)|pro ?plan|royal canin|cannes|doko|pedigree|whiskas|"
+                    r"purina|(?:dog|cat) chow|acana|orijen|taste of the wild|eukanuba|belcando|brit care|naturalistic|easy clean|nexgard|simparica|"
+                    r"bravecto|revolution plus)\b", re.I)
+# Marcas que también son una palabra corriente o una medida ("cable de 3m", "tela oxford", "alta gama", "ventilador torre", "asiento confort"):
+# NO botan el producto; solo avisan, para que quien abra la ficha mire si es de marca.
+MARCA_DUDA = re.compile(r"\b(total|gamma|gama|elite|nova|confort|torre|3m|flex|spring|oxford)\b", re.I)
+# Lo que queda fuera sin mirarlo. Tres clases: reglas del dueño (comida, suplementos, cosméticos para la piel, remedios, EMS/TENS), cosas que
+# MercadoLibre o el despacho restringen (armas, cuchillos, vapeadores, venenos, gas) y cosas que no caben en una prueba chica (ropa y cama
+# con tallas, electrodomésticos, bicicletas, consumibles de marca). Las palabras van con borde (\b): el 2026-12-23 "recarga" botó un compresor
+# recargable, "comprimido" unas bolsas al vacío y "café" unas cortinas color café. Lo que se bota queda anotado: `ml_caza.py fuera`.
+PROHIBIDO = re.compile(
+    r"suplement|c[áa]psula|adelgaz|s[ée]rum|col[áa]geno|vitamina|"
+    # crema de cosmética (al inicio, con apellido o con contenido en ml/g); "color crema" o "cortina crema" no
+    r"^\W*cremas?\b|(?<!color )\bcremas? (?:hidratante|facial|corporal|humectante|reductora|depilatoria|dental|solar|aclarante|blanqueadora|"
+    r"exfoliante|antiarrugas|anti ?edad|para|de)\b|\bcremas?\b(?=.*\b\d+ ?(?:ml|g|gr|grs|oz)\b)|"
+    r"(?<! de )(?<! para )\bté\b|\bt[eé] (?:verde|negro|rojo|blanco|matcha|chai|helado|en hojas|de hierbas?)\b|bolsitas de t[eé]\b|"
+    r"\bcaf[ée] (?:en granos?|de grano|molido|instant[áa]neo|soluble|tostado|descafeinado|liofilizado)|granos? de caf[ée]|"
+    r"\bcaf[ée]\b(?=.*\b\d+ ?(?:g|gr|grs|kg|gramos)\b)|"
+    r"\bcomidas?\b|\balimentos?\b|\bsnacks?\b|\bems\b|\btens\b|"
+    r"electroest|ortop[ée]dic|\bm[ée]dic[oa]s?\b|medicament|medicinal|terap[ée]ut|pesta[ñn]|perfume|shampoo|champ[úu]|\barmas?\b|cuchill|navaja|"
+    r"vape|cigarr|sexual|er[óo]tic|vibrador|\baceites?\b|detergente|papel higi|toalla de papel|"
+    r"\bpa[ñn]al(?:es)?\b|sabanilla|mascarilla|\bjab[óo]n(?:es)?\b|desodorante|"
+    r"antiparasit|pipeta|pastilla|gomitas|prote[ií]na|creatina|zapatillas?\b(?! el[ée]ctric)|polera|pantal[óo]n|calcet|chaqueta|\bvestidos?\b|"
+    r"\btintas?\b|\bt[óo]ner\b|filamento|cartucho|licencia|\brecargas?\b|arena (?:sanitaria|aglutinante|para gato)|insecticid|plaguicid|veneno|"
+    r"raticida|churu|antipulga|\bcomprimidos\b|\d ?comprimidos?\b|bicicleta|trotadora|s[áa]banas|cubrecama|\bcolch[óo]n(?:es)?\b|jengibre|\bhelio\b|"
+    r"freidora|licuadora|hervidor|sandwichera|cafeteras?\b(?!.*\b(?:italiana|moka|francesa|prensa|manual|[ée]mbolo)\b)|microondas|refrigerador|"
+    r"\blavadoras?\b|mosquito|repelente|ahuyenta|"
+    r"\bcloro\b|desinfectante|pegamento|adhesivo instant|encendedor|fuegos artificiales|bengala", re.I)
+# Estas palabras nombran una cosa o un contenido. Si ANTES viene un accesorio o un mueble ("funda de lavadora", "dispensador de jabón",
+# "casco de bicicleta", "selladora de alimentos", "estante para el microondas"), lo que se vende es el accesorio y no se bota.
+# Las de cosméticos, suplementos y remedios no están aquí: esas botan siempre.
+COSA = r"bicicleta|trotadora|colch[óo]n|freidora|licuadora|hervidor|sandwichera|cafetera|microondas|refrigerador|lavadora|zapatilla"
+EXIMIBLE = re.compile(r"comida|alimento|aceite|jab[óo]n|shampoo|champ[úu]|detergente|cloro|perfume|c[áa]psula|pa[ñn]al|tinta|cuchill|caf[ée]|pastilla|" + COSA, re.I)
+ACCESORIO = re.compile(r"\b(?:dispensador|dosificador|contenedor|comedero|alimentador|bebedero|plato|lonchera|termo|porta\w*|organizador|estante|"
+                       r"repisa|mueble|mesa|carro|soporte|funda|cobertor|cubre\w*|protector|tapa|filtro|molinillo|moledor|colador|infusor|tetera|taza|"
+                       r"jabonera|aceitera|atomizador|rociador|pulverizador|cambiador|basurero|mochila|bolso|casco|candado|luz|luces|bomb[ií]n|"
+                       r"inflador|sill[ií]n|asiento|guardabarro|timbre|rack|afilador|taco|estuche|selladora|envasadora|balanza|term[óo]metro|"
+                       r"rallador|cortador|molde|bandeja|espejo|canasto|parrilla|base|botella|frasco|envase|spray|pastillero)(?:a|as|es|s)?\b", re.I)
+# "... para freidora", "... de bicicleta", "... para la lavadora": también es un accesorio de la cosa, no la cosa. No vale si lo de antes
+# es solo un pack ("par de zapatillas", "set de 2 bicicletas").
+PARA_LA_COSA = re.compile(r"(\w+)\s+(?:de|del|para|pa)(?:\s+(?:el|la|los|las|tu|su))?\s+$", re.I)
+SOLO_PACK = {"pack", "par", "pares", "set", "kit", "juego", "caja", "lote", "combo", "tipo", "estilo", "modelo"}
+
+
+def prohibido(t):
+    """La palabra por la que un título queda fuera sin mirarlo ("" si sigue). Un accesorio antes de la palabra lo salva (ver EXIMIBLE)."""
+    t = t or ""
+    for m in PROHIBIDO.finditer(t):
+        w, antes = m.group(0), t[:m.start()]
+        if EXIMIBLE.search(w) and ACCESORIO.search(antes):
+            continue
+        para = PARA_LA_COSA.search(antes)
+        if para and re.match(COSA, w, re.I) and para.group(1).lower() not in SOLO_PACK and not para.group(1).isdigit():
+            continue
+        return w.strip().lower()
+    return ""
+
+
+def fuera_por(t):
+    """Motivo para dejar un título fuera sin mirarlo, con la palabra exacta (para poder revisar el filtro), o "" si sigue."""
+    w = prohibido(t)
+    if w:
+        return f"no permitido o no sirve para una prueba chica (por la palabra «{w}» del título)"
+    m = MARCAS.search(t or "")
+    return f"marca conocida («{m.group(0)}»)" if m else ""
+
+
 # Pesado o voluminoso: no se bota, pero va al final de la lista "afuera" (traerlo o despacharlo cuesta más de lo que deja).
 PESADO = re.compile(r"mancuerna|\bpesas?\b|kettlebell|\d+ ?kg\b|secaplato|escurridor|zapater|perchero|toldo|carpa|manguera|caballete|\bgata\b|"
                     r"tornillo de banco|malet[ií]n|llaves punta|estructura|\barco\b|silla|\bmesa\b|estante|repisa|\brack\b|mueble|colchoneta|"
-                    r"alfombra|piso de goma|ollas|bater[ií]a (de )?cocina|roller|cortina|canasto|caja organizadora|\d{2,3} ?litros", re.I)
+                    r"alfombra|piso de goma|ollas|bater[ií]a (de )?cocina|roller|cortina|canasto|caja organizadora|\d{2,3} ?litros|l[áa]mparas? de sal|"
+                    r"porta ?bicicletas?", re.I)
 # De temporada (el dueño prefiere lo que se vende todo el año) y eléctricos de 220 V (para venderlos hace falta el certificado SEC): también al final.
 TEMPORADA = re.compile(r"navidad|navide[ñn]|pascua|halloween|a[ñn]o nuevo|fiestas patrias|18 de septiembre|piscina|inflable|bronceador|quitasol|"
                        r"calefactor|estufa|guatero|ventilador|enfriador", re.I)
 ELECTRICO = re.compile(r"220 ?v|alargador|zapatilla el[ée]ctrica|enchufe|temporizador|limpiadora a vapor|taladro|esmeril|soldadora|hidrolavadora|"
                        r"secador de pelo|plancha|aspiradora", re.I)
+TALLAS = re.compile(r"\b(?:\d(?:[.,]5)? ?plazas?|king|queen|tallas?|xl|xxl)\b", re.I)   # viene en varias medidas: más unidades distintas que comprar
 
 
 def peros(t):
     """Motivos para dejar un producto al final de la lista de 'buscar afuera' (no se bota: se mira después de los fáciles)."""
     return [n for r, n in ((PESADO, "pesado o voluminoso"), (TEMPORADA, "de temporada"), (ELECTRICO, "eléctrico de 220 V: pide certificado SEC")) if r.search(t)]
+
+
+def avisos(p):
+    """Todo lo que tiene que saber quien abra la ficha: pesado, temporada, eléctrico, una palabra que puede ser marca y la nota baja.
+    CLAUDE.md pide nota 4,5 o más para llamar ganador a un producto: bajo eso no se bota, pero hay que leer de qué se quejan."""
+    a = peros(p["t"])
+    m = MARCA_DUDA.search(p["t"])
+    if m:
+        a.append(f"«{m.group(0)}» puede ser una marca: mirar la ficha")
+    if TALLAS.search(p["t"]):
+        a.append("viene en varias medidas o tallas: se parte con una sola")
+    if p.get("nota") and p["nota"] < 4.5:
+        a.append(f"nota {str(p['nota']).replace('.', ',')} (bajo 4,5): leer las quejas antes de seguir")
+    return a
 
 
 VACIAS = set("para con sin por los las del una uno que color negro negra blanco blanca rojo roja verde azul gris rosado rosa amarillo cafe beige "
@@ -114,8 +219,11 @@ def orden(s):
     return out
 
 
-CUANTOS = re.compile(r"(?:pack|set|kit|juego|caja)\s*(?:de\s*|x\s*)?(\d{1,3})\b|(?<![\dx])x\s?(\d{1,3})\b(?!\s?(?:cm|mm|mt|m\b|kg|w\b|v\b|l\b|ml))|"
-                     r"\b(\d{1,3})\s?(?:unidades|unidad|unid|und|uds|un\b|pcs|pzas?|piezas?|pares|rollos|bolsas|ampolletas|focos|toallas)", re.I)
+# Cuántas UNIDADES IGUALES trae la publicación. No cuenta medidas ("70 x 140"), modelos ("X9", "Ipx7"), "5 en 1" ni las piezas de un juego
+# ("9 piezas", "150 pcs", "10 ampolletas"): eso es de qué está hecho UN producto y lo compara medidas() / choque().
+CUANTOS = re.compile(r"(?:pack|set|kit|juego|caja)\s*(?:de\s*|x\s*)?(\d{1,3})\b(?!\s*(?:en\s*1\b|piezas?|pzas?|pcs|plazas?|cm|mm|mts?\b|m\b|kg|w\b|v\b|l\b|ml|x\s*\d))|"
+                     r"^\W*x\s?(\d{1,3})\b(?!\s?(?:cm|mm|mts?\b|m\b|kg|w\b|v\b|l\b|ml))|"
+                     r"(?<![\dxX])\b(\d{1,3})\s?(?:unidades|unidad|unid|und|uds|un\b|pares|rollos|bolsas|focos|toallas)", re.I)
 
 
 def unidades(t):
@@ -123,6 +231,57 @@ def unidades(t):
     m = CUANTOS.search(t or "")
     n = int(next(g for g in m.groups() if g)) if m else 1
     return n if 2 <= n <= 200 else 1
+
+
+MEDIDA = re.compile(r"(?<![\d.,])(\d{1,5}(?:[.,]\d+)?)\s?(cm|mm|mts?\b|metros?\b|m\b|kg\b|kilos?\b|gramos\b|gr?\b|litros?\b|lts?\b|l\b|ml\b|"
+                    r"watts?\b|w\b|leds?\b|pulgadas?\b|pulg\b|\"|piezas?\b|pzas?\b|pcs\b|niveles\b|nivel\b|colores\b|puntadas\b|ampolletas\b|"
+                    r"tomas\b|plazas?\b|mah\b|psi\b|hilos\b|cajones\b|repisas\b|ganchos\b|compartimentos\b|personas\b|velocidades\b|programas\b)", re.I)
+UNIDAD = {"mt": "m", "mts": "m", "metro": "m", "metros": "m", "kilo": "kg", "kilos": "kg", "gr": "g", "gramos": "g", "litro": "l", "litros": "l",
+          "lt": "l", "lts": "l", "watt": "w", "watts": "w", "leds": "led", "pulgada": "pulg", "pulgadas": "pulg", '"': "pulg",
+          "pieza": "piezas", "pza": "piezas", "pzas": "piezas", "pcs": "piezas", "nivel": "niveles", "plaza": "plazas"}
+# Materiales que se nombran en los títulos. Sirve solo para AVISAR cuando dos textos nombran materiales distintos; no bota nada.
+MATERIALES = (("cuero o ecocuero", r"eco ?cuero|\bcuero|cuerina|polipiel|\bpu\b"), ("poliéster", r"poli[ée]ster"), ("algodón", r"algod[óo]n"),
+              ("microfibra", r"microfibra"), ("acero", r"\bacero|inox"), ("aluminio", r"aluminio"), ("plástico", r"pl[áa]stic|\bpvc\b|\babs\b|polipropileno"),
+              ("acrílico", r"acr[íi]lic"), ("vidrio", r"\bvidrio|cristal"), ("madera", r"\bmadera|bamb[úu]|\bmdf\b"), ("silicona", r"silicona"),
+              ("tela waffle", r"waffle"), ("peva", r"\bpeva\b"), ("felpa", r"felpa"), ("metal", r"\bmetal|met[áa]lic|\bfierro|\bhierro"))
+LADOS = re.compile(r"(?<![\w.,])\d{1,4}(?:[.,]\d+)?(?:\s?[x×*]\s?\d{1,4}(?:[.,]\d+)?){1,2}", re.I)   # 40x30, 2 x 3, 63*28*110
+
+
+def medidas(t):
+    """Lo que un texto dice de medidas y piezas: "Pelota 75 cm" → {"cm": {75.0}}; "Pizarra 40x30cm" → {"lados": {(30.0, 40.0)}};
+    "Set 9 piezas" → {"piezas": {9.0}}; "Pack x12" → {"unidades": {12.0}}. Los números sueltos sin unidad no cuentan."""
+    out = {}
+
+    def lados(m):
+        out.setdefault("lados", set()).add(tuple(sorted(float(n.replace(",", ".")) for n in re.findall(r"\d+(?:[.,]\d+)?", m[0]))))
+        return " "
+    for n, u in MEDIDA.findall(LADOS.sub(lados, t or "")):
+        out.setdefault(UNIDAD.get(u.lower(), u.lower()), set()).add(float(n.replace(",", ".")))
+    n = unidades(t)
+    if n > 1:
+        out["unidades"] = {float(n)}
+    return out
+
+
+def choque(a, b, u=True):
+    """Lo que NO calza entre dos textos (misma unidad y ningún número en común): ["75 cm ≠ 55 cm"], ["40x30 ≠ 30x20"], ["15 piezas ≠ 8 piezas"].
+    Vacío si calzan o si no se puede saber. Con u=False no mira las unidades del pack (eso lo resuelve la cuenta de unidades).
+    Sirve para botar pistas de proveedor de otro tamaño y para avisar al anotar un piso; no prueba que dos productos sean iguales."""
+    A, B = medidas(a), medidas(b)
+    uno = lambda x: "x".join(f"{y:g}" for y in sorted(x, reverse=True)) if isinstance(x, tuple) else f"{x:g}"
+    lista = lambda s, k: "/".join(uno(x) for x in sorted(s)) + ("" if k == "lados" else " " + k)
+    return [f"{lista(A[k], k)} ≠ {lista(B[k], k)}" for k in A if k in B and not (A[k] & B[k]) and (u or k != "unidades")]
+
+
+def materiales(t):
+    m = {n for n, r in MATERIALES if re.search(r, t or "", re.I)}
+    return m | {"metal"} if m & {"acero", "aluminio"} else m
+
+
+def ojo_material(a, b):
+    """Aviso si dos textos nombran materiales y ninguno coincide ("ecocuero" contra "poliéster"). "" si no hay nada que avisar."""
+    A, B = materiales(a), materiales(b)
+    return f"material: {'/'.join(sorted(A))} ≠ {'/'.join(sorted(B))}" if A and B and not (A & B) else ""
 
 
 def cargar():
@@ -133,41 +292,69 @@ def cargar():
             "categorias": {}, "productos": []}
 
 
-def uso(d, que=None, n=1):
-    """Suma páginas de MercadoLibre abiertas hoy ("paginas" de más vendidos, "busquedas") y devuelve cuántas quedan para hoy."""
-    u = d.setdefault("uso", {})
+def _uso_leer(d):
+    """El contador del día. La primera vez (archivo local todavía sin crear) parte de lo que traía ml_caza.json."""
+    try:
+        with open(USO, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        base = (d or {}).get("uso")
+        if base is None:
+            try:
+                with open(ARCH, encoding="utf-8") as f:
+                    base = json.load(f).get("uso")
+            except (OSError, ValueError):
+                base = None
+        return json.loads(json.dumps(base or {}))
+
+
+def uso(d, que=None, n=1, url=""):
+    """Suma páginas de MercadoLibre abiertas hoy ("paginas" de más vendidos, "busquedas") y devuelve cuántas quedan para hoy.
+    Una misma dirección de búsqueda se cuenta una sola vez al día, aunque sirva para anotar el piso de varios productos.
+    Deja en d["uso"] una copia para el resumen de la página; el archivo que manda es el local (USO)."""
+    u = _uso_leer(d)
     hoy = u.setdefault(HOY, {"paginas": 0, "busquedas": 0})
-    if que:
+    if que and n > 0 and not (url and url in hoy.get("urls", [])):
         hoy[que] = hoy.get(que, 0) + n
-    for k in sorted(u)[:-14]:
-        del u[k]
+        if url:
+            hoy.setdefault("urls", []).append(url)
+        for k in sorted(u)[:-14]:
+            del u[k]
+        try:
+            os.makedirs(os.path.dirname(USO), exist_ok=True)
+            with open(USO + ".tmp", "w", encoding="utf-8") as f:
+                json.dump(u, f, ensure_ascii=False, indent=1)
+            os.replace(USO + ".tmp", USO)
+        except OSError:
+            pass
+    if isinstance(d, dict):
+        d["uso"] = {k: {"paginas": v.get("paginas", 0), "busquedas": v.get("busquedas", 0)} for k, v in sorted(u.items())[-14:]}
     return {k: max(0, TOPE_DIA[k] - hoy.get(k, 0)) for k in TOPE_DIA}
 
 
 def sin_piso(d):
-    """Muy vendidos que ningún proveedor guardado tiene y a los que les falta el precio piso; primero los livianos."""
+    """Muy vendidos que ningún proveedor guardado tiene y a los que les falta el precio piso; primero los livianos y los de buena nota."""
     return sorted((p for p in d["productos"] if p["estado"] == "visto" and (p.get("v") or 0) >= 1000 and not p.get("piso")),
-                  key=lambda p: (len(peros(p["t"])), -(p.get("v") or 0)))
+                  key=lambda p: (len(peros(p["t"])) + ((p.get("nota") or 5) < 4.5), -(p.get("v") or 0)))
 
 
-def contar(que, n=1):
-    """Para las otras herramientas que abren MercadoLibre: suma n páginas al contador del día. Nunca hace fallar a quien la llama."""
+def contar(que, n=1, url=""):
+    """Para las otras herramientas y agentes que abren MercadoLibre: suma n páginas al contador del día. Escribe solo el archivo local
+    (no toca ml_caza.json ni ml_resumen.json, que son del Cazador). Nunca hace fallar a quien la llama."""
     try:
-        d = cargar()
-        q = uso(d, que, n)
-        guardar(d)
-        return q
+        return uso({}, que, n, url)
     except Exception:
         return None
 
 
 def cupo():
-    """Para anunciantes.py ronda y piso_ml.py: ¿queda trabajo de MercadoLibre para hoy sin pasarse del tope diario?"""
+    """Para anunciantes.py ronda y piso_ml.py: ¿queda trabajo de MercadoLibre para hoy sin pasarse del tope diario?
+    Una ronda de MercadoLibre necesita búsquedas: leer más listas sin poder ponerles precio solo junta productos sin revisar."""
     d = cargar()
     q = uso(d)
     afu = sum(1 for p in d["productos"] if p["estado"] == "afuera")
-    pend = sum(1 for p in d["productos"] if p["estado"] == "pista" and not p.get("piso")) + len(sin_piso(d))
-    return dict(q, afuera=afu, sin_piso=pend, alcanza=q["paginas"] >= 4 or (q["busquedas"] >= 5 and pend > 0) or afu > 0)
+    pend = sum(1 for p in d["productos"] if (p["estado"] == "pista" and not p.get("piso")) or p["estado"] == "duda") + len(sin_piso(d))
+    return dict(q, afuera=afu, sin_piso=pend, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0)
 
 
 def guardar(d):
@@ -175,24 +362,35 @@ def guardar(d):
     uso(d)
     d["resumen"] = {"fecha": HOY, "categorias": len(d["categorias"]), "categorias_leidas": sum(1 for c in d["categorias"].values() if c.get("leida")),
                     "productos_guardados": len(P), "con_piso": sum(1 for p in P if p.get("piso")),
+                    "piso_confirmado": sum(1 for p in P if p.get("piso") and p.get("igual") in ("si", "mejor")),
+                    "en_duda": sum(1 for p in P if p["estado"] == "duda"),
                     "pistas_abiertas": sum(1 for p in P if p["estado"] == "pista"),
                     "para_buscar_afuera": sum(1 for p in P if p["estado"] == "afuera"),
                     "cerrados": sum(1 for p in P if p["estado"] == "cerrado"),
-                    "a_la_mira": sum(1 for p in P if str(p.get("resultado", "")).startswith("M-"))}
+                    "a_la_mira": sum(1 for p in P if str(p.get("resultado", "")).startswith("M-")),
+                    "fuera_por_palabra": len(d.get("fuera", []))}
     with open(ARCH, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
         f.write("\n")
     # Resumen chico para la página del dueño (fichas.html → Productos → MercadoLibre)
-    cer = sorted((p for p in P if p["estado"] == "cerrado" and p.get("piso") and str(p.get("resultado", "")).startswith("nada:")),
-                 key=lambda p: (p.get("cerrado", ""), bool(p.get("costo_visto")), p.get("v") or 0), reverse=True)
-    pen = [p for p in P if p["estado"] in ("pista", "afuera")] + sin_piso(d)
+    def lejos(p):               # cuántos pesos le faltaron: el costo que se tiene (revisado o pista) menos lo que podría costar; sin costo, al final
+        c = p.get("costo_visto") or (p.get("costo_pista") or {}).get("c")
+        return c - (p.get("techo") or 0) if c else 9e9
+    cer = sorted((p for p in P if p["estado"] == "cerrado" and (p.get("piso") or p.get("distinto")) and str(p.get("resultado", "")).startswith("nada:")),
+                 key=lambda p: (lejos(p), -(p.get("v") or 0)))
+    pen = [p for p in P if p["estado"] in ("duda", "pista", "afuera")] + sin_piso(d)
     chico = dict(d["resumen"], uso_hoy=d["uso"][HOY], tope_dia=TOPE_DIA,
-                 nota="De cada producto muy vendido se busca el más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta "
-                      "conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta, a cualquier precio: en MercadoLibre ya no corre el mínimo "
-                      "de $45.000 (lo decidiste el 23 de diciembre).",
+                 nota="De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) "
+                      "y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $3.000 por venta, cuesta 40% del precio o menos y la compra "
+                      "de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
                  pendientes=[{"id": p["id"], "t": p["t"][:80], "p": p["p"], "piso": p.get("piso"), "v": p.get("v"), "estado": p["estado"], "url": link(p["id"])} for p in pen[:8]],
-                 ultimos=[{"id": p["id"], "t": p["t"][:80], "lista": p["p"], "piso": p["piso"], "v": p.get("v"), "techo": p.get("techo"),
-                           "costo": p.get("costo_visto"), "por_que": p["resultado"][5:].strip(), "f": p.get("cerrado"), "url": link(p["id"])} for p in cer[:15]])
+                 # los que quedaron más cerca de pasar van primero. "costo" solo si alguien revisó que el proveedor tiene el MISMO producto;
+                 # "pista" es un proveedor sin revisar; "rival" es el aviso con que se comparó el precio; "distinto", uno más barato que era otra cosa.
+                 ultimos=[{"id": p["id"], "t": p["t"][:80], "lista": p["p"], "piso": p.get("piso"), "v": p.get("v"), "techo": p.get("techo"),
+                           "costo": p.get("costo_visto"), "pista": p.get("costo_pista"), "rival": (p.get("rival") or {}).get("t"), "igual": p.get("igual"),
+                           "por": (p.get("rival") or {}).get("por"), "rival_p": (p.get("rival") or {}).get("p"),
+                           "distinto": {k: p["distinto"].get(k) for k in ("p", "t", "nota")} if p.get("distinto") else None,
+                           "por_que": p["resultado"][5:].strip(), "f": p.get("cerrado"), "url": link(p["id"])} for p in cer[:15]])
     with open(RESUMEN, "w", encoding="utf-8") as f:
         json.dump(chico, f, ensure_ascii=False, indent=1)
         f.write("\n")
@@ -236,7 +434,7 @@ def arbol(a):
             continue
         for h in hijos:
             n2 = f"{nombre} > {h['name']}"
-            if NO_CAT.search(h["name"]) or h["name"].lower().startswith("otr"):
+            if NO_CAT.search(n2) or h["name"].lower().startswith("otr"):
                 continue
             C.setdefault(h["id"], {}).update(n=n2, nivel=2, total=h.get("total_items_in_this_category", 0))
             time.sleep(0.25)
@@ -245,7 +443,7 @@ def arbol(a):
             except Exception:
                 continue
             for g in nietos:
-                if NO_CAT.search(g["name"]) or g["name"].lower().startswith("otr"):
+                if NO_CAT.search(f"{n2} > {g['name']}") or g["name"].lower().startswith("otr"):
                     continue
                 C.setdefault(g["id"], {}).update(n=f"{n2} > {g['name']}", nivel=3, total=g.get("total_items_in_this_category", 0))
                 n += 1
@@ -263,8 +461,18 @@ def siguiente(a):
         print(f"Hoy ya se abrieron {d['uso'][HOY]['paginas']} páginas de más vendidos (tope diario {TOPE_DIA['paginas']}). No abras más hoy: "
               "sigue con `ml_caza.py afuera` y `ml_caza.py abiertos`.")
         return
+    falta = len(sin_piso(d)) + sum(1 for p in d["productos"] if p["estado"] in ("duda", "pista"))
+    if falta >= 30 and n > 4:
+        print(f"Hay {falta} productos guardados sin precio confirmado: esta ronda van solo 4 páginas nuevas. Las búsquedas son para ellos "
+              "(`ml_caza.py abiertos` y `ml_caza.py afuera`).")
+        n = 4
     hace30 = (dt.date.today() - dt.timedelta(days=30)).isoformat()
-    # Una categoría entregada en 2 días distintos sin que nadie la anotara no tiene lista de más vendidos (o manda a otra página): no se ofrece más.
+    hace14 = (dt.date.today() - dt.timedelta(days=14)).isoformat()
+    # Una categoría entregada en 2 días distintos sin que nadie la anotara no tiene lista de más vendidos (o manda a otra página): descansa
+    # 14 días y se vuelve a ofrecer. Antes se perdía para siempre, también cuando la ronda se había cortado o alguien corría esto para mirar.
+    for c in d["categorias"].values():
+        if c.get("ofrecidas", 0) >= 2 and c.get("ofrecida", "") < hace14:
+            c.pop("ofrecidas", None)
     cand = [(i, c) for i, c in d["categorias"].items()
             if c.get("leida", "") < hace30 and not NO_CAT.search(c["n"]) and c.get("ofrecidas", 0) < 2]
     # Desde 2026-12-23: primero los NICHOS (nivel 3 con NICHO[0] a NICHO[1] avisos, del más grande al más chico). El primer día se
@@ -290,8 +498,8 @@ def siguiente(a):
     for i, c in sal:
         if c.get("ofrecida") != HOY:
             c["ofrecida"], c["ofrecidas"] = HOY, c.get("ofrecidas", 0) + 1
-        avisos = f"{c.get('total', 0):,}".replace(",", ".")
-        print(f"{c['n']}  ({'nicho' if es_nicho(c) else 'grande'}, {avisos} avisos)\n  https://www.mercadolibre.cl/mas-vendidos/{i}")
+        cuantos = f"{c.get('total', 0):,}".replace(",", ".")
+        print(f"{c['n']}  ({'nicho' if es_nicho(c) else 'grande'}, {cuantos} avisos)\n  https://www.mercadolibre.cl/mas-vendidos/{i}")
     if not sal:
         print("todas las categorías se leyeron hace menos de 30 días")
     else:
@@ -303,28 +511,31 @@ def anotar(a):
     porid = {p["id"]: p for p in d["productos"]}
     cat = cid = None
     tot = {"paginas": 0, "nuevos": 0, "ya_estaban": 0, "marca": 0, "prohibido": 0, "poca_venta": 0}
-    utiles = 0
+    utiles, botados = 0, []
     for l in sys.stdin.read().splitlines():
         x = l.strip().strip('",').replace('\\"', '"').split("|")
         if x[0] == "TOP" and len(x) >= 4:
             if cid and cid in d["categorias"]:
                 d["categorias"][cid]["utiles"] = utiles
-            cat, cid, utiles = x[1].strip(), x[2].strip(), 0
-            tot["paginas"] += 1
+            cat, cid, utiles = x[1].strip(), x[2].strip() or None, 0
             c = d["categorias"].setdefault(cid, {"n": cat, "nivel": 0, "total": 0}) if cid else None
+            if c is None or c.get("leida") != HOY:      # pegar dos veces la misma página no la cuenta dos veces
+                tot["paginas"] += 1
             if c is not None:
                 c.update(leida=HOY, leidos=int(x[3] or 0), fuera_por_precio=int(x[4]) if len(x) > 4 and x[4].isdigit() else 0)
                 c.pop("ofrecidas", None)
             continue
+        # sin categoría (la página mandó a otra parte) no se guarda nada: no se sabría su comisión
         if x[0] == "SUB" or len(x) < 6 or not x[1].isdigit() or cid is None:
             continue
-        pos, precio, vend, nota, i, t = x[0], int(x[1]), int(x[2] or 0), x[3], x[4], "|".join(x[5:]).strip()
+        pos, precio, vend, nota, i = x[0], int(x[1]), int(x[2]) if x[2].isdigit() else 0, x[3], x[4]
+        t = "|".join(x[5:]).strip().rstrip("\\").strip()
         if not i or precio < 9990:
             continue
-        if PROHIBIDO.search(t):
-            tot["prohibido"] += 1
-        elif MARCAS.search(t):
-            tot["marca"] += 1
+        por = fuera_por(t)
+        if por:
+            tot["marca" if por.startswith("marca") else "prohibido"] += 1
+            botados.append({"id": i, "t": t[:80], "p": precio, "v": vend, "por": por, "f": HOY})
         elif 0 < vend < 100:
             tot["poca_venta"] += 1
         elif i in porid:
@@ -333,7 +544,8 @@ def anotar(a):
             utiles += 1
         else:
             ruta = d["categorias"].get(cid, {}).get("n") or cat
-            p = {"id": i, "t": t, "p": precio, "v": vend, "nota": float(nota) if nota else None, "pos": int(pos) if pos.isdigit() else None,
+            p = {"id": i, "t": t, "p": precio, "v": vend, "nota": float(nota) if re.fullmatch(r"\d(?:\.\d+)?", nota.strip()) else None,
+                 "pos": int(pos) if pos.isdigit() else None,
                  "cat": cid, "com": comision(ruta), "f": HOY, "estado": "visto"}
             d["productos"].append(p)
             porid[i] = p
@@ -341,9 +553,20 @@ def anotar(a):
             utiles += 1
     if cid and cid in d["categorias"]:
         d["categorias"][cid]["utiles"] = utiles
+    # Lo que el filtro de palabras dejó fuera queda anotado (los últimos 300) para poder revisarlo: `ml_caza.py fuera`
+    botados = list({b["id"]: b for b in botados}.values())        # el mismo producto sale en varias listas: se anota una sola vez
+    ya = {b["id"] for b in botados}
+    d["fuera"] = ([b for b in d.get("fuera", []) if b["id"] not in ya] + botados)[-300:]
     q = uso(d, "paginas", tot["paginas"])
     guardar(d)
     print(tot, "· páginas de más vendidos que quedan para hoy:", q["paginas"])
+    if d["uso"][HOY]["paginas"] > TOPE_DIA["paginas"]:
+        print(f"OJO: hoy van {d['uso'][HOY]['paginas']} páginas de más vendidos y el tope es {TOPE_DIA['paginas']}. No abras más hoy.")
+    gordos = sorted((b for b in botados if b["v"] >= 1000), key=lambda b: -b["v"])
+    if gordos:
+        print("Quedaron fuera sin mirar (revisa que la palabra no esté botando algo que sí se puede vender; todos: `ml_caza.py fuera`):")
+        for b in gordos[:12]:
+            print(f"   +{b['v']} · {F(b['p'])} · {b['t'][:60]} → {b['por']}")
 
 
 def catalogos():
@@ -352,7 +575,7 @@ def catalogos():
     try:
         import mayoristas
         for x in mayoristas.todos():
-            out.append({"de": x["m"], "n": x["n"], "c": x["c"], "min": x.get("min") or 1, "url": x["url"], "img": x.get("img", "")})
+            out.append({"de": x["m"], "n": x["n"], "c": x["c"], "min": x.get("min") or 1, "url": x["url"], "img": x.get("img", ""), "x": x.get("x", "")})
     except Exception as e:
         print("mayoristas: sin catálogo (", type(e).__name__, ")")
     try:
@@ -366,12 +589,13 @@ def catalogos():
 
 
 def parecidos(p, indice, techo):
-    """Proveedores cuyo nombre calza con el título de MercadoLibre y cuestan bajo el techo. Solo pistas."""
+    """Proveedores cuyo nombre calza con el título de MercadoLibre y cuestan bajo el techo. Solo pistas: falta abrir su foto y su ficha.
+    No trae los que ya se miraron y eran otra cosa (prov_no) ni los que dicen otra medida (pelota de 75 cm contra una de 55 cm)."""
     T = orden(p["t"])
-    S, numsT, out, nml = set(T), {w for w in T if w[0].isdigit()}, [], unidades(p["t"])
+    S, numsT, out, nml, no = set(T), {w for w in T if w[0].isdigit()}, [], unidades(p["t"]), p.get("prov_no") or {}
     for k, w in enumerate(T[:3]):                # el nombre del proveedor tiene que partir con una de las 3 primeras palabras del título
         for s in indice.get(w, ()):
-            if PROHIBIDO.search(s["n"]):
+            if prohibido(s["n"]) or s["url"] in no:
                 continue
             N = s["tok"]
             com = [x for x in N if x in S]
@@ -384,6 +608,11 @@ def parecidos(p, indice, techo):
             costo = round(s["c"] * x)
             if not (p["venta"] * 0.10 <= costo <= techo) or s["c"] * max(s["min"], x) > fm.TOPE_PRUEBA:
                 continue
+            no_calza = choque(p["t"], s["n"] + " " + s.get("x", ""), u=False)
+            if no_calza:
+                BOTADAS["medida"] += 1
+                BOTADAS.setdefault("lista", []).append(f"{s['n'][:50]} ({s['de']}, {F(costo)}): {'; '.join(no_calza)[:60]}")
+                continue
             numsN = {y for y in N if y[0].isdigit()}
             pts = len(com) / len(N) + 0.1 * len(com) - 0.1 * k - (0.3 if numsN and numsT and not (numsN & numsT) else 0)
             out.append((pts, costo, x, s))
@@ -392,8 +621,70 @@ def parecidos(p, indice, techo):
     for pts, costo, x, s in out:
         if s["url"] not in vistos:
             vistos.add(s["url"])
-            sal.append({"de": s["de"], "n": s["n"][:80], "c": costo, "unitario": s["c"], "por": round(x, 1), "min": s["min"], "url": s["url"], "img": s["img"], "pts": round(pts, 2)})
+            una = {"de": s["de"], "n": s["n"][:80], "c": costo, "unitario": s["c"], "por": round(x, 1), "min": s["min"], "url": s["url"], "img": s["img"], "pts": round(pts, 2)}
+            if s.get("x"):
+                una["x"] = s["x"][:140]          # lo que dice el mayorista del producto: ahí suelen estar la medida y las piezas
+            if s.get("stock"):
+                una["stock"] = s["stock"]
+            sal.append(una)
     return sal[:4]
+
+
+def va_afuera(p):
+    """¿Queda para buscar en AliExpress / Alibaba? Precio confirmado, se vende harto (1.000 o más) y el costo máximo SIN factura
+    (importar es sin factura) da para traerlo."""
+    return bool(p.get("piso")) and p.get("igual", "si") != "duda" and (p.get("v") or 0) >= 1000 and (p.get("techo_sin_factura") or 0) >= MIN_TECHO_AFUERA
+
+
+def techos(p):
+    """Rehace a cuánto se vendería y hasta cuánto puede costar. Devuelve el tope para mirar pistas de proveedor: con el piso EN DUDA
+    es el del precio del más vendido (lo más favorable), porque todavía no se sabe si el aviso barato es el mismo producto."""
+    com = p.get("com", fm.COMISION)
+    p["venta"] = min(p["p"], p.get("piso") or p["p"])
+    p["techo"] = fm.techo(p["venta"], True, comision=com)
+    p["techo_sin_factura"] = fm.techo(p["venta"], False, comision=com)
+    return fm.techo(p["p"], True, comision=com) if p.get("igual") == "duda" else p["techo"]
+
+
+def cierra(p, antes, motivo):
+    """Cierra con su motivo. El costo queda como VISTO solo si alguien abrió la foto y la ficha del proveedor y era el mismo producto;
+    si no, queda como pista sin revisar (la página no la muestra como "cuesta conseguirlo")."""
+    ok = [s for s in antes if s.get("visto") == "igual"]
+    p.pop("costo_visto", None)
+    p.pop("costo_pista", None)
+    if ok:
+        p["costo_visto"] = min(s["c"] for s in ok)
+        motivo += f"; el proveedor revisado más barato cuesta {F(p['costo_visto'])}"
+    elif antes:
+        b = min(antes, key=lambda s: s["c"])
+        p["costo_pista"] = {"c": b["c"], "de": b["de"], "n": b["n"][:60]}
+        motivo += f"; la pista de proveedor más barata cuesta {F(b['c'])} ({b['de']}) y nadie revisó si es el mismo producto"
+    p.update(estado="cerrado", cerrado=HOY, prov=[], resultado=motivo)
+
+
+def sin_pistas(p):
+    """Un producto que se quedó sin pistas de proveedor vuelve a la fila que le toca. Botar pistas nunca lo cierra, salvo que ya tenga
+    precio y ese precio no dé para traerlo de afuera. Devuelve en una frase qué pasó."""
+    mucho = (p.get("v") or 0) >= 1000
+    otra = "; ".join(list((p.get("prov_no") or {}).values())[:2])
+    if not p.get("piso"):
+        p.update(estado="visto", prov=[])
+        return "sin pistas y sin piso: " + ("vuelve a los muy vendidos sin piso (`ml_caza.py afuera`)" if mucho else "queda guardado (vende poco)")
+    tope = techos(p)
+    if p.get("igual") == "duda" and mucho and fm.techo(p["p"], False, comision=p.get("com", fm.COMISION)) >= MIN_TECHO_AFUERA:
+        p.update(estado="duda", prov=[])
+        return "sin pistas: sigue EN DUDA hasta comparar las fichas"
+    if va_afuera(p):
+        p.update(estado="afuera", prov=[])
+        return "sin pistas: queda PARA BUSCAR AFUERA (AliExpress / Alibaba)"
+    poco = "" if mucho else f"; además vende poco (+{p.get('v') or 0}) para buscarlo afuera"
+    if p.get("igual") == "duda":
+        donde = f"al precio del más vendido ({F(p['p'])}) podría costar hasta {F(tope)}; el parecido más barato está a {F(p['piso'])}, sin confirmar que sea el mismo"
+    else:
+        donde = f"a {F(p['venta'])}, que es a lo que ya se vende, puede costar hasta {F(p['techo'])}"
+    quien = f"ningún proveedor guardado tiene el mismo producto (los que se miraron eran otra cosa: {otra})" if otra else "ningún proveedor guardado lo tiene"
+    cierra(p, [], f"nada: {donde}; {quien}{poco}")
+    return "CERRADO: " + p["resultado"]
 
 
 def cruzar(a):
@@ -408,111 +699,314 @@ def cruzar(a):
     for p in d["productos"]:
         if p["estado"] == "cerrado":
             continue
-        if PROHIBIDO.search(p["t"]) or MARCAS.search(p["t"]):
-            p.update(estado="cerrado", cerrado=HOY, prov=[], resultado="nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa")
+        por = fuera_por(p["t"])
+        if por:
+            p.update(estado="cerrado", cerrado=HOY, prov=[], resultado="nada: " + por)
             continue
-        p["venta"] = min(p["p"], p.get("piso") or p["p"])
-        p["techo"] = fm.techo(p["venta"], True, comision=p.get("com", fm.COMISION))
-        p["techo_sin_factura"] = fm.techo(p["venta"], False, comision=p.get("com", fm.COMISION))
-        m = parecidos(p, indice, p["techo"]) if p["techo"] else []
+        tope = techos(p)
+        BOTADAS.pop("lista", None)
+        m = parecidos(p, indice, tope) if tope else []
+        p.pop("no_calzan", None)
+        if BOTADAS.get("lista"):                 # pistas que no entraron por medida o piezas: a la vista, por si la herramienta leyó mal
+            p["no_calzan"] = BOTADAS["lista"][:3]
+        ya = {s["url"]: s for s in p.get("prov") or [] if s.get("visto")}
+        for s in m:                              # lo que ya se miró (foto y ficha) no se pierde al volver a cruzar
+            if s["url"] in ya:
+                s.update({k: ya[s["url"]][k] for k in ("visto", "visto_nota") if k in ya[s["url"]]})
         if m:
-            p.update(estado="pista", prov=m, cruzado=HOY)
+            p.update(estado="duda" if p.get("igual") == "duda" else "pista", prov=m, cruzado=HOY)
             n += 1
-        elif p["estado"] == "pista":
-            p.update(estado="afuera" if p.get("piso") and p["techo"] >= MIN_TECHO_AFUERA else "visto", prov=[])
+        elif p["estado"] in ("pista", "duda") or p.get("piso"):
+            sin_pistas(p)                        # vuelve a su fila (sin piso, en duda, afuera) o se cierra con su motivo si su precio ya no da
     guardar(d)
-    print(f"{len(cat)} productos de proveedores revisados · {n} más vendidos con algún proveedor bajo el costo máximo (pistas)")
+    print(f"{len(cat)} productos de proveedores revisados · {n} más vendidos con algún proveedor bajo el costo máximo (pistas)"
+          + (f" · {BOTADAS['medida']} pistas no entraron porque dicen otra medida" if BOTADAS["medida"] else ""))
 
 
 def F(x):
     return "$" + f"{x:,.0f}".replace(",", ".")
 
 
+_VOCAB = None
+
+
+def _vocabulario():
+    """Palabras que usan los proveedores guardados en sus nombres. Una palabra del título que ninguno usa suele ser la marca o el modelo."""
+    global _VOCAB
+    if _VOCAB is None:
+        _VOCAB = set()
+        try:
+            import contextlib, io
+            with contextlib.redirect_stdout(io.StringIO()):
+                cat = catalogos()
+            for s in cat:
+                _VOCAB.update(orden(s["n"]))
+        except Exception:
+            pass
+    return _VOCAB
+
+
 def busqueda(t):
-    return "https://listado.mercadolibre.cl/" + "-".join(orden(t)[:4])
+    """Dirección para empezar a buscar el piso: las primeras palabras del título, enteras (no "apliqu", "lapic"), sin colores y sin la
+    marca del vendedor. Es un punto de partida: la búsqueda buena lleva lo que DEFINE al producto (tipo + piezas + medida + material)."""
+    voc = _vocabulario()
+    plano = unicodedata.normalize("NFKD", (t or "").lower()).encode("ascii", "ignore").decode()
+    out = []
+    for w in re.findall(r"[a-z]{3,}|\d+[a-z]*", plano):
+        raiz = orden(w)
+        if not raiz or w in out or MARCAS.search(w) or MARCA_DUDA.fullmatch(w):
+            continue
+        if w[0].isdigit():
+            if len(re.match(r"\d+", w).group(0)) > 4:      # códigos de modelo ("492226")
+                continue
+        elif out and len(voc) > 500 and raiz[0] not in voc:   # la primera palabra es el nombre del producto: va siempre
+            continue
+        out.append(w)
+    return "https://listado.mercadolibre.cl/" + "-".join(out[:4] or orden(t)[:4])
+
+
+def ojo(p):
+    """Recordatorio de una comparación que ya se hizo mal o que se descartó: se imprime cada vez que el producto aparece en una lista."""
+    x = p.get("distinto")
+    return f"\n   OJO, ya se vio: el de {F(x['p'])} ({x.get('t', '')[:50]}) NO es el mismo producto: {x.get('nota', '')}" if x else ""
 
 
 def abiertos(a):
     d = cargar()
-    ab = [p for p in d["productos"] if p["estado"] == "pista"]
-    # primero los que tienen más holgura (el proveedor más barato frente al costo máximo) y ya vendieron harto
-    hol = lambda p: min(s["c"] for s in p["prov"]) / max(1, p["techo"])
-    ab.sort(key=lambda p: (bool(p.get("piso")) is False, hol(p) > 0.7, -(p.get("v") or 0), hol(p)))
+    ab = [p for p in d["productos"] if p["estado"] in ("pista", "duda")]
+    # primero los que tienen más holgura (el proveedor más barato frente al costo máximo) y ya vendieron harto; las dudas van al final
+    hol = lambda p: min((s["c"] for s in p.get("prov") or []), default=0) / max(1, p["techo"])
+    ab.sort(key=lambda p: (p["estado"] == "duda", bool(p.get("piso")) is False, hol(p) > 0.7, -(p.get("v") or 0), hol(p)))
     for p in ab[:a.n]:
         ruta = d["categorias"].get(p["cat"], {}).get("n", "")
+        com = p.get("com", fm.COMISION)
+        hasta = (f"si el piso vale puede costar hasta {F(p['techo'])}; si no vale (precio del más vendido), hasta {F(fm.techo(p['p'], True, comision=com))}"
+                 if p["estado"] == "duda" else f"puede costar hasta {F(p['techo'])} con factura / {F(p['techo_sin_factura'])} sin")
         print(f"{p['id']} · {F(p['p'])}" + (f" (piso {F(p['piso'])})" if p.get("piso") else " (FALTA EL PISO)") + f" · +{p.get('v') or '?'} vendidos · {p['t'][:70]}\n"
-              f"   {ruta} · comisión {p.get('com')}% · puede costar hasta {F(p['techo'])} con factura / {F(p['techo_sin_factura'])} sin · {link(p['id'])}")
-        if not p.get("piso"):
+              f"   {ruta} · comisión {p.get('com')}% · {hasta} · {link(p['id'])}" + "".join("\n   OJO: " + x for x in avisos(p)) + ojo(p))
+        if p["estado"] == "duda":
+            riv = p.get("rival") or {}
+            print(f"   EN DUDA: el piso de {F(p['piso'])} salió de «{riv.get('t') or 'un aviso que no quedó anotado'}»" + (f" ({link(riv['id'])})" if riv.get("id") else "")
+                  + f" y no se sabe si es el mismo producto{': ' + p['igual_nota'] if p.get('igual_nota') else ''}. Abre esa ficha y la del más vendido"
+                  f" (piezas, medidas, material); después: piso {p['id']} \"<línea>\" \"<link>\" --igual si|no --nota \"<qué viste>\"")
+        elif not p.get("piso"):
             print(f"   piso: {busqueda(p['t'])}")
-        for s in p.get("prov", []):
+        for x in p.get("no_calzan") or []:
+            print(f"   (no entró por medida o piezas: {x})")
+        for k, s in enumerate(p.get("prov", []), 1):
             pack = f" (son {s['por']:g} × {F(s['unitario'])})" if s.get("por", 1) != 1 else ""
-            print(f"   → {F(s['c'])}{pack} · compra mínima {max(s['min'], round(s.get('por', 1) + 0.49))} ({F(s.get('unitario', s['c']) * max(s['min'], s.get('por', 1)))}) · {s['de']} · {s['n'][:60]} · {s['url']}")
-    print(len(ab), "pistas abiertas ·", sum(1 for p in ab if not p.get("piso")), "sin piso")
+            print(f"   {k}. {'✔ igual' if s.get('visto') == 'igual' else 'sin revisar'} · {F(s['c'])}{pack} · compra mínima {max(s['min'], round(s.get('por', 1) + 0.49))} ({F(s.get('unitario', s['c']) * max(s['min'], s.get('por', 1)))}) · {s['de']} · {s['n'][:60]}"
+                  + (f" — «{s['x'][:90]}»" if s.get("x") else "") + (f" · stock {s['stock']}" if s.get("stock") else "") + f" · {s['url']}"
+                  + (f"\n      foto: {s['img']}" if s.get("img") else "") + (f"\n      visto: {s['visto_nota']}" if s.get("visto_nota") else "")
+                  + (f"\n      OJO {ojo_material(p['t'], s['n'] + ' ' + s.get('x', ''))}" if ojo_material(p["t"], s["n"] + " " + s.get("x", "")) else ""))
+    print(len(ab), "abiertos ·", sum(1 for p in ab if p["estado"] == "duda"), "en duda ·", sum(1 for p in ab if not p.get("piso")), "sin piso")
+    print("ORDEN: 1º lo gratis: abre la foto y la ficha de cada proveedor y márcala con `ml_caza.py pista <id> <n> igual|distinto \"<qué viste>\"` "
+          "(no gasta páginas de MercadoLibre). 2º el piso, solo de lo que quedó con una pista igual o sin pistas.")
     print("Los precios de Dropi son por unidad SIN el envío hasta la casa del dueño; los mayoristas piden compra mínima (va entre paréntesis).")
+
+
+def rival_de(texto, rival=""):
+    """El aviso con que se compara. `texto` es el precio solo ("6590") o la línea entera de ml_rapido.js ("6590|1000|título|MLC123|CHILE")."""
+    x = [y.strip() for y in str(texto).strip().strip('",').split("|")]
+    if len(x) == 1 and re.match(r"\s*\$?[\d.]+\s*\|.*\|", rival or ""):       # pegaron la línea entera en --rival: se lee igual
+        x, rival = [x[0]] + [y.strip() for y in rival.strip().strip('",').split("|")][1:], ""
+    r = {"p": int(re.sub(r"\D", "", x[0]) or 0), "t": rival.strip()}
+    if len(x) > 1:
+        r["v"] = int(re.sub(r"\D", "", x[1]) or 0)
+        resto = x[2:]
+        if resto and resto[-1] in ("CHILE", "INT"):
+            r["origen"] = resto.pop()
+        if resto and re.fullmatch(r"ML[A-Z]{1,3}-?\d{5,}", resto[-1]):
+            r["id"] = resto.pop()
+        r["t"] = "|".join(resto).strip() or r["t"]
+    return r
+
+
+def busca(d, i):
+    for p in d["productos"]:
+        if p["id"] == i:
+            return p
+    sys.exit("no existe " + i)
 
 
 def piso(a):
     d = cargar()
-    for p in d["productos"]:
-        if p["id"] == a.id:
-            q = uso(d, "busquedas")
-            p.update(piso=a.precio, piso_url=a.url, piso_fecha=HOY)
-            p["venta"] = min(p["p"], a.precio)
-            p["techo"] = fm.techo(p["venta"], True, comision=p.get("com", fm.COMISION))
-            p["techo_sin_factura"] = fm.techo(p["venta"], False, comision=p.get("com", fm.COMISION))
-            antes = p.get("prov", [])
-            quedan = [s for s in antes if s["c"] <= p["techo"]]
-            base = f"{a.id}: se vendería a {F(p['venta'])} → puede costar hasta {F(p['techo'])} con factura / {F(p['techo_sin_factura'])} sin. "
-            if quedan:
-                p.update(estado="pista", prov=quedan)
-                print(base + f"Siguen sirviendo {len(quedan)} proveedores: abre su foto y compara material, medidas y qué trae.")
-            elif p["techo"] >= MIN_TECHO_AFUERA and (p.get("v") or 0) >= 1000:
-                p.update(estado="afuera", prov=[])
-                if antes:
-                    p["local"] = f"el proveedor guardado más barato cuesta {F(min(s['c'] for s in antes))}"
-                print(base + "Ningún proveedor guardado sirve: queda PARA BUSCAR AFUERA (AliExpress / Alibaba).")
-            else:
-                mas = f" y el proveedor guardado más barato cuesta {F(min(s['c'] for s in antes))}" if antes else ""
-                if antes:
-                    p["costo_visto"] = min(s["c"] for s in antes)
-                p.update(estado="cerrado", cerrado=HOY, prov=[],
-                         resultado=f"nada: en MercadoLibre el parecido más barato que ya vende está a {F(a.precio)}; a ese precio puede costar hasta {F(p['techo'])}{mas}")
-                print(base + "CERRADO: " + p["resultado"])
-            guardar(d)
-            if q["busquedas"] <= 0:
-                print(f"Tope diario de búsquedas en MercadoLibre alcanzado ({TOPE_DIA['busquedas']}): no abras más búsquedas hoy.")
-            return
-    sys.exit("no existe " + a.id)
+    p = busca(d, a.id)
+    if str(p.get("resultado", "")).startswith("M-"):
+        sys.exit(f"{a.id} ya está a la mira ({p['resultado']}): su precio no se cambia aquí. Si la comparación estaba mala: reabrir {a.id} \"<por qué>\".")
+    r = rival_de(a.precio, a.rival)
+    igual, nota, por = a.igual or "duda", (a.nota or "").strip(), max(1, a.por or 1)
+    if r["p"] < 500 or str(a.precio).strip().startswith("-"):
+        sys.exit('falta el precio (en pesos, sin signo): piso <id> "<línea de ml_rapido.js o precio>" "<link de la búsqueda>" --igual si|mejor|duda|no --nota "<qué se comparó>"')
+    if igual != "duda" and not nota:
+        sys.exit('con --igual si, mejor o no hay que decir qué se comparó: --nota "15 bolsas y bomba eléctrica los dos", '
+                 '--nota "es de 40×60, más grande, y cuesta menos" o --nota "trae 8 bolsas, no 15"')
+    q = uso(d, "busquedas", 1, a.url)        # una misma búsqueda se cuenta una sola vez al día, aunque sirva para varios productos
+    precio = r["p"] * por
+    aviso = (f"{por} × " if por > 1 else "") + F(r["p"]) + (f" ({r['t'][:50]})" if r.get("t") else "")
+    # lo que la herramienta ve sola en los dos títulos: medidas, piezas o material que no calzan
+    falla = (choque(p["t"], r.get("t", ""), u=(por == 1)) + [ojo_material(p["t"], r.get("t", ""))]) if r.get("t") else []
+    falla = [x for x in falla if x]
+    if falla and igual == "mejor":
+        falla = []                                # con "mejor" ya se sabe que no calzan: la nota dice en qué es más grande o más completo
+    if falla and igual != "no":
+        print(f"OJO: los dos títulos no calzan en: {'; '.join(falla)}. Quedó anotado; si de verdad es el mismo producto, la nota tiene que decir por qué"
+              + (" (si el aviso trae menos unidades, usa --por N para multiplicar su precio)." if any("unidades" in x for x in falla) else "."))
+    if igual == "no":
+        p["distinto"] = {"p": r["p"], "t": r.get("t", "")[:110], "id": r.get("id", ""), "nota": nota, "url": a.url, "f": HOY}
+        print(f"{a.id}: anotado que el de {aviso} NO es el mismo producto: {nota}. El precio no cambia.\n"
+              "   Sigue en la misma lista: el más barato con 100+ vendidos que tenga las MISMAS piezas, medida y material → piso … --igual si "
+              "(o uno más grande o más completo que cueste menos → --igual mejor). "
+              "Si no hay ninguno, el piso es el precio del propio más vendido (--igual si --nota \"no hay otro igual con 100+ vendidos\").")
+    else:
+        riv = {k: (r[k][:110] if k == "t" else r[k]) for k in ("id", "t", "v", "origen") if r.get(k)}
+        if por > 1:
+            riv.update(p=r["p"], por=por)
+        if falla:
+            riv["ojo"] = "; ".join(falla)[:160]
+        if precio > p["p"]:                       # el igual más barato es más caro que el más vendido: el piso es el más vendido
+            riv["p"] = r["p"]
+        p.update(piso=min(precio, p["p"]), piso_url=a.url, piso_fecha=HOY, igual=igual, igual_nota=nota, rival=riv)
+        for k in ("resultado", "cerrado"):       # si estaba cerrado, este precio lo vuelve a evaluar desde cero
+            p.pop(k, None)
+        tope = techos(p)
+        antes = p.get("prov") or []
+        quedan = [s for s in antes if s["c"] <= tope]
+        mucho = (p.get("v") or 0) >= 1000
+        tope_sf = fm.techo(p["p"], False, comision=p.get("com", fm.COMISION))     # lo más que podría costar trayéndolo, al precio del más vendido
+        base = f"{a.id}: se vendería a {F(p['venta'])} → puede costar hasta {F(p['techo'])} con factura / {F(p['techo_sin_factura'])} sin. "
+        if precio > p["p"]:
+            base += f"(El aviso anotado, {F(precio)}, es más caro que el más vendido: el precio que vale es el del más vendido, {F(p['p'])}.) "
+        if igual == "duda" and (quedan or (mucho and tope_sf >= MIN_TECHO_AFUERA)):
+            p.update(estado="duda", prov=quedan)
+            print(base + f"PERO no está confirmado que el de {aviso} sea el mismo producto: queda EN DUDA y no se cierra.\n"
+                  f"   Abre su ficha{' (' + link(r['id']) + ')' if r.get('id') else ''} y la del más vendido ({link(a.id)}): piezas, medidas y material "
+                  "(son 2 páginas: `ml_caza.py conto busquedas 2`). Después: piso … --igual si|no --nota \"<qué viste>\".")
+        elif igual == "duda":
+            por_que = (f"ni vendiéndolo al precio del más vendido ({F(p['p'])}) da: podría costar hasta {F(tope)}, y con envío e IVA eso no alcanza ni trayéndolo de afuera"
+                       if tope_sf < MIN_TECHO_AFUERA else
+                       f"vende poco (+{p.get('v') or 0}) y ningún proveedor guardado lo tiene bajo {F(tope)}, que es lo que podría costar vendiéndolo al precio del más vendido")
+            cierra(p, antes, f"nada: {por_que}. El parecido más barato está a {aviso}, sin confirmar que sea el mismo")
+            print(base + "CERRADO: " + p["resultado"])
+        elif quedan:
+            p.update(estado="pista", prov=quedan)
+            falta = sum(1 for s in quedan if s.get("visto") != "igual")
+            print(base + f"Siguen sirviendo {len(quedan)} pistas de proveedor" + (f"; {falta} sin revisar: abre su foto y su ficha y márcalas con `ml_caza.py pista`." if falta else ", ya revisadas: haz la cuenta con formula_ml.py."))
+        elif va_afuera(p):
+            p.update(estado="afuera", prov=[])
+            if antes:
+                p["local"] = f"la pista de proveedor más barata cuesta {F(min(s['c'] for s in antes))}"
+            print(base + "Ningún proveedor guardado sirve: queda PARA BUSCAR AFUERA (AliExpress / Alibaba).")
+        else:
+            motivo = (f"nada: en MercadoLibre {'ya se vende uno más grande o más completo a' if igual == 'mejor' else 'el mismo producto más barato que ya vende está a'} "
+                      f"{aviso}; a ese precio puede costar hasta {F(p['techo'])}")
+            if precio > p["p"]:
+                motivo = f"nada: no hay un aviso igual más barato que el más vendido ({F(p['p'])}); a ese precio puede costar hasta {F(p['techo'])}"
+            if (p.get("techo_sin_factura") or 0) >= MIN_TECHO_AFUERA and not mucho:
+                motivo += f"; ningún proveedor guardado lo tiene y vende poco (+{p.get('v') or 0}) para buscarlo afuera"
+            cierra(p, antes, motivo)
+            print(base + "CERRADO: " + p["resultado"])
+    guardar(d)
+    if q["busquedas"] <= 0:
+        print(f"Tope diario de búsquedas en MercadoLibre alcanzado ({TOPE_DIA['busquedas']}): no abras más búsquedas hoy.")
+
+
+def pista(a):
+    """Lo que se vio al abrir la foto y la ficha de una pista de proveedor: igual o distinto. Botar una pista nunca cierra el producto por sí
+    solo: si no queda ninguna, el producto vuelve a su fila (falta el piso, buscar afuera) y solo se cierra si su precio ya no da."""
+    d = cargar()
+    p = busca(d, a.id)
+    prov = p.get("prov") or []
+    cuales = list(range(len(prov))) if a.n == "todas" else [int(a.n) - 1] if a.n.isdigit() else []
+    if not cuales or any(not 0 <= i < len(prov) for i in cuales):
+        sys.exit(f"{a.id} tiene {len(prov)} pistas: di cuál (1 a {len(prov)}) o 'todas'. Se ven con `ml_caza.py abiertos`.")
+    nota = a.nota.strip()
+    if a.que == "igual":
+        for i in cuales:
+            prov[i].update(visto="igual", visto_nota=nota)
+        print(f"{a.id}: {len(cuales)} pista(s) marcadas como el MISMO producto ({nota}). Lo que no se pudo ver (material, peso) se escribe 'sin confirmar' en la nota.")
+    else:
+        no = p.setdefault("prov_no", {})
+        for i in sorted(cuales, reverse=True):
+            s = prov.pop(i)
+            no[s["url"]] = f"{s['n'][:50]}: {nota}"[:160]
+        p["prov"] = prov
+        print(f"{a.id}: {len(cuales)} pista(s) botadas (eran otra cosa: {nota}). " + (sin_pistas(p) if not prov else f"Quedan {len(prov)}."))
+    guardar(d)
+
+
+def reabrir(a):
+    """Reabre un producto cerrado con una comparación mala. --sin_piso: el aviso barato era otro producto (queda anotado como 'distinto' y el
+    piso se saca de nuevo). --duda: no se sabe si era el mismo. Sin ninguna: el piso estaba bien y se cerró por una pista de proveedor falsa."""
+    d = cargar()
+    p = busca(d, a.id)
+    motivo = a.motivo.strip()
+    if a.sin_piso and p.get("piso"):
+        riv = p.get("rival") or {}
+        p["distinto"] = {"p": p["piso"], "t": riv.get("t", ""), "id": riv.get("id", ""), "nota": motivo, "url": p.get("piso_url", ""), "f": HOY}
+        for k in ("piso", "piso_url", "piso_fecha", "igual", "igual_nota", "rival"):
+            p.pop(k, None)
+    elif a.duda and p.get("piso"):
+        p.update(igual="duda", igual_nota=motivo)
+    for k in ("resultado", "cerrado", "costo_visto", "costo_pista", "local"):
+        p.pop(k, None)
+    p.update(reabierto={"f": HOY, "por": motivo}, prov=[])
+    techos(p)
+    p["estado"] = "visto" if not p.get("piso") else "duda" if p.get("igual") == "duda" else "afuera" if va_afuera(p) else "visto"
+    guardar(d)
+    print(f"{a.id} reabierto → {p['estado']}. Corre `ml_caza.py cruzar` para volver a traer sus pistas de proveedor."
+          + ("" if p["estado"] != "visto" or not p.get("piso") else " OJO: con ese piso no da para buscar afuera; si no aparece una pista, ciérralo de nuevo."))
 
 
 def afuera(a):
     """Lo que falta mirar en AliExpress / Alibaba: tiene precio piso, se vende harto y ningún proveedor de Chile guardado da la cuenta."""
     d = cargar()
-    ab = sorted((p for p in d["productos"] if p["estado"] == "afuera"), key=lambda p: -(p.get("v") or 0))
+    # primero los livianos y de todo el año; dentro de eso, lo que más vende
+    ab = sorted((p for p in d["productos"] if p["estado"] == "afuera"), key=lambda p: (len(peros(p["t"])), -(p.get("v") or 0)))
     for p in ab[:a.n]:
         ruta = d["categorias"].get(p["cat"], {}).get("n", "")
+        riv = p.get("rival") or {}
         print(f"{p['id']} · piso {F(p['piso'])} · +{p.get('v') or '?'} vendidos · {p['t'][:70]}\n"
               f"   {ruta} · comisión {p.get('com')}% · puesto en Chile con IVA puede costar hasta {F(p['techo_sin_factura'])} (sin factura) · {link(p['id'])}"
-              + (f"\n   en Chile: {p['local']}" if p.get("local") else ""))
+              + (f"\n   el piso salió de: {str(riv.get('por')) + ' × ' if riv.get('por') else ''}«{riv['t']}»" + (f" — {p['igual_nota']}" if p.get("igual_nota") else "") if riv.get("t") else "")
+              + "".join("\n   OJO: " + x for x in avisos(p))
+              + (f"\n   en Chile: {p['local']}" if p.get("local") else "") + ojo(p))
     sin = sin_piso(d)
     print(len(ab), "para buscar afuera ·", len(sin), "muy vendidos sin proveedor guardado y sin piso todavía · búsquedas que quedan hoy:", uso(d)["busquedas"], "· Primero los livianos:")
     for p in sin[:a.n]:
-        print(f"   {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]}" + "".join(" · OJO: " + x for x in peros(p["t"])) + f" · piso: {busqueda(p['t'])}")
+        print(f"   {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]}" + "".join(" · OJO: " + x for x in avisos(p)) + f" · piso: {busqueda(p['t'])}" + ojo(p)
+              + "".join(f"\n      (no entró por medida o piezas: {x})" for x in p.get("no_calzan") or []))
     print("Cuenta de importar: python3 herramientas/formula_ml.py <piso> --clp <precio en pesos> --envio_clp <envío de todo el pedido> --unidades <n> --comision <%>"
           "   (si el precio está en dólares: --usd, --envio_usd y --dolar)")
 
 
 def cerrar(a):
+    """Dos formas de terminar: "M-00N" (quedó a la mira con ese número) o "nada: <por qué, con precios>"."""
+    if not re.match(r"M-\d{3}\b|nada: \S", a.resultado):
+        sys.exit('el resultado tiene que ser "M-00N" (quedó a la mira) o empezar con "nada: " y decir por qué, con precios. Ejemplo: '
+                 'cerrar MLC123 "nada: el mismo se vende a $6.590 y en Dropi cuesta $7.500" --costo 7500')
     d = cargar()
-    for p in d["productos"]:
-        if p["id"] == a.id:
-            p.update(estado="cerrado", resultado=a.resultado, cerrado=HOY, prov=[])
-            if a.costo:
-                p["costo_visto"] = a.costo
-            guardar(d)
-            print(a.id, "cerrado")
-            return
-    sys.exit("no existe " + a.id)
+    p = busca(d, a.id)
+    p.update(estado="cerrado", resultado=a.resultado, cerrado=HOY, prov=[])
+    if a.costo:                              # solo si se abrió la foto y la ficha de ese proveedor y es el mismo producto
+        p["costo_visto"] = a.costo
+        p.pop("costo_pista", None)
+    guardar(d)
+    print(a.id, "cerrado")
+
+
+def fuera(a):
+    """Lo que el filtro de palabras dejó fuera sin mirarlo, agrupado por el motivo. Es para revisar el filtro, no para trabajar productos."""
+    d = cargar()
+    g = {}
+    for b in d.get("fuera", []):
+        g.setdefault(b["por"], []).append(b)
+    for por, bs in sorted(g.items(), key=lambda kv: -sum(b["v"] for b in kv[1])):
+        print(f"{len(bs)} × {por}")
+        for b in sorted(bs, key=lambda b: -b["v"])[:a.n]:
+            print(f"   +{b['v']} · {F(b['p'])} · {b['t'][:70]} · {link(b['id'])}")
+    print(len(d.get("fuera", [])), "títulos fuera sin mirar. Si una palabra botó algo que sí se puede vender: corrige PROHIBIDO o MARCAS en ml_caza.py "
+          "(con borde \\b) y vuelve a leer esa categoría.")
 
 
 def resumen(a):
@@ -529,12 +1023,19 @@ if __name__ == "__main__":
     sp.add_parser("anotar").set_defaults(f=anotar)
     sp.add_parser("cruzar").set_defaults(f=cruzar)
     b = sp.add_parser("abiertos"); b.add_argument("-n", type=int, default=15); b.set_defaults(f=abiertos)
-    b = sp.add_parser("piso"); b.add_argument("id"); b.add_argument("precio", type=int); b.add_argument("url", nargs="?", default=""); b.set_defaults(f=piso)
+    b = sp.add_parser("piso"); b.add_argument("id"); b.add_argument("precio"); b.add_argument("url", nargs="?", default="")
+    b.add_argument("--igual", choices=IGUALES); b.add_argument("--nota", default=""); b.add_argument("--rival", default="")
+    b.add_argument("--por", type=int, default=1, help="el aviso trae 1 y este producto trae N: el precio del aviso se multiplica por N")
+    b.set_defaults(f=piso)
+    b = sp.add_parser("fuera"); b.add_argument("-n", type=int, default=8); b.set_defaults(f=fuera)
+    b = sp.add_parser("pista"); b.add_argument("id"); b.add_argument("n"); b.add_argument("que", choices=("igual", "distinto")); b.add_argument("nota"); b.set_defaults(f=pista)
+    b = sp.add_parser("reabrir"); b.add_argument("id"); b.add_argument("motivo"); b.add_argument("--sin_piso", action="store_true"); b.add_argument("--duda", action="store_true")
+    b.set_defaults(f=reabrir)
     b = sp.add_parser("afuera"); b.add_argument("-n", type=int, default=5); b.set_defaults(f=afuera)
     b = sp.add_parser("cerrar"); b.add_argument("id"); b.add_argument("resultado"); b.add_argument("--costo", type=int); b.set_defaults(f=cerrar)
     sp.add_parser("resumen").set_defaults(f=resumen)
     sp.add_parser("cupo").set_defaults(f=lambda a: print(json.dumps(cupo(), ensure_ascii=False)))
     b = sp.add_parser("conto"); b.add_argument("que", choices=list(TOPE_DIA)); b.add_argument("n", type=int)
-    b.set_defaults(f=lambda a: print("quedan hoy:", contar(a.que, a.n)))
+    b.set_defaults(f=lambda a: print("quedan hoy:", contar(a.que, a.n)) if a.n > 0 else sys.exit("conto: el número de páginas tiene que ser 1 o más"))
     a = ap.parse_args()
     a.f(a)

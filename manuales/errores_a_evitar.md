@@ -43,6 +43,9 @@
 | N1 | Vender sin margen real: "ventas no es ganancia" (Biaheza); costo sin actualizar (Fogarty) | **Calcular la ganancia por unidad con la fórmula del manual de ML**, recalcular cuando cambie el costo y fijar el precio **antes** de comprar (Cannobbio). |
 | N2 | Precio bajo para competir hasta vender a pérdida (advertencia de Biaheza, Ben, Mark) | **Nunca bajo el margen mínimo.** Si el mercado no lo paga, se cambia de producto, no se baja el precio. |
 | N3 | Descuento que no se nota: un 5% decepcionaba (Koenig/Pecka) | **Pack o descuento de 10–15% o más, o no hay descuento.** |
+| N4 | Nuestro (2026-12-23): anotar como precio el aviso más barato sin comparar. 4 de 28 precios salieron de un producto más chico o más simple: 15 bolsas contra 8, ecocuero contra poliéster, 3 matrices contra 1, set de tubos contra 5 bandas | **El precio se compara contra el mismo producto: piezas, medida y material, una por una.** Queda escrito con cuál aviso se comparó; si no se sabe, es "duda" y no decide nada. |
+| N5 | Nuestro (2026-12-23): cerrar un producto porque el proveedor guardado era otra cosa (una vela por un toldo, un cepillo de pelo por un quita pelos). 7 productos muy vendidos se cerraron sin que nadie los mirara | **Se bota la pista, no el producto.** Lo que vende 1.000 o más y tiene precio confirmado se busca afuera antes de cerrarlo. |
+| N6 | Nuestro (2026-12-23): un filtro de palabras que botaba sin avisar ("recarga" botaba todo lo recargable): 109 de 234 fuera, 9 eran productos buenos | **Todo filtro automático deja escrito qué botó y por cuál palabra**, y alguien lo lee (`ml_caza.py fuera`). |
 
 ## 5. Publicación y confianza
 | # | Error | Regla |
@@ -78,7 +81,7 @@
 | O6 | Agotarse durmiendo 4 horas (Coleman) | **Que los agentes hagan la búsqueda.** El dueño solo decide la plata y hace lo que solo él puede. |
 
 ## 8. Lo que NO copiamos de ellos
-> Nota 2026-12-07: si algo de esta sección dice "MercadoLibre primero", aplica al carril MercadoLibre (en pausa). El camino vigente es `manuales/hoja_de_ruta.md` (anuncios + contra entrega).
+> Nota 2026-12-23: MercadoLibre volvió a ser el canal principal (dueño). El camino de anuncios + contra entrega (`manuales/hoja_de_ruta.md`) sigue, en segundo lugar.
 
 - Presupuestos de EE.UU.: US$30–100 al día, US$500 por producto, Advantage+ con US$100 al día o más.
 - Métodos viejos: intereses y lookalikes de 2019–2021, Oberlo, Snapchat, ePacket.

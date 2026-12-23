@@ -10,7 +10,7 @@ imprime un resumen.
 Uso:  python3 herramientas/revisar_datos.py          (desde la carpeta del proyecto)
       python3 herramientas/revisar_datos.py --no-guardar
 """
-import json, os, sys, glob, datetime as dt
+import collections, json, os, sys, glob, datetime as dt
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda *p: os.path.join(RAIZ, "datos", *p)
@@ -183,9 +183,25 @@ if rondas:
           "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
     ml = leer("ml_caza.json") or {}
     hoy_ml = (ml.get("uso") or {}).get(dt.date.today().isoformat(), {})
-    if hoy_ml.get("paginas", 0) + hoy_ml.get("busquedas", 0) > 75:
-        p("aviso", "Cazador", f"hoy se abrieron {hoy_ml.get('paginas', 0) + hoy_ml.get('busquedas', 0)} páginas de MercadoLibre (tope 60)",
-          "respetar `ml_caza.py cupo` antes de abrir MercadoLibre")
+    try:                                   # el contador que manda vive solo en este computador (ml_caza.py: USO); en la nube no existe
+        with open(D("local", "ml_uso.json"), encoding="utf-8") as f:
+            hoy_ml = json.load(f).get(dt.date.today().isoformat(), hoy_ml)
+    except (OSError, ValueError):
+        pass
+    pasado = [f"{hoy_ml.get(k, 0)} {n} (tope {t})" for k, n, t in (("paginas", "listas de más vendidos", 20), ("busquedas", "búsquedas", 40))
+              if hoy_ml.get(k, 0) > t]
+    if pasado:
+        p("aviso", "Cazador", "hoy se pasó el tope diario de páginas de MercadoLibre: " + " y ".join(pasado),
+          "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta")
+    fuera = collections.Counter(x.get("por", "") for x in ml.get("fuera", []) if (x.get("v") or 0) >= 1000)
+    for por, n in fuera.items():           # una palabra del filtro que bota muchos muy vendidos puede estar botando productos buenos
+        if n >= 8 and "marca" not in por:
+            p("aviso", "Cazador", f"el filtro de palabras dejó fuera {n} muy vendidos de MercadoLibre: {por}",
+              "mirarlos con `ml_caza.py fuera`; si alguno sí se puede vender, corregir la palabra en ml_caza.py")
+    viejas = [x for x in ml.get("productos", []) if x.get("estado") == "duda" and (fecha(x.get("piso_fecha")) or AHORA) < AHORA - dt.timedelta(days=3)]
+    if viejas:
+        p("aviso", "Cazador", f"{len(viejas)} productos de MercadoLibre llevan más de 3 días con el precio en duda",
+          "abrir las dos fichas y anotar `ml_caza.py piso … --igual si|no` (son 2 páginas por producto)")
     if vacias >= 6:
         p("aviso", "Cazador", f"{vacias} búsquedas seguidas sin candidatos", "cambiar de método (tiendas seguidas, pistas, otra categoría)")
 if reg:

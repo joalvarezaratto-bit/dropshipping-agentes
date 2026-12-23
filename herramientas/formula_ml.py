@@ -10,6 +10,7 @@ P = precio de venta con IVA, C = costo de cada unidad puesta en Chile, con IVA.
   python3 herramientas/formula_ml.py 24990 --usd 3.2 --envio_usd 25 --unidades 10 --dolar 1039  → comprando afuera (suma envío e IVA)
   python3 herramientas/formula_ml.py 24990 --clp 6341 --envio_clp 40000 --unidades 5           → lo mismo cuando AliExpress o Alibaba muestran pesos
   python3 herramientas/formula_ml.py 14990 3800 --unidades 6            → además: plata que hay que poner y cuántas ventas la recuperan
+  python3 herramientas/formula_ml.py 14990 3800 --unidades 6 --envio_clp 4500   → proveedor de Chile que cobra despacho: lo reparte entre las unidades
   python3 herramientas/formula_ml.py --techo 24990 [--comision 15] [--peso 0.4]   → hasta cuánto puede costar la unidad
   python3 herramientas/formula_ml.py --tabla [--comision 15]            → costo máximo para cada precio típico
   python3 herramientas/formula_ml.py --comision_de "organizadores"      → comisión leída en la página oficial para esa categoría
@@ -25,6 +26,8 @@ IVA: se paga el de la venta; el de la compra se descuenta solo si el proveedor d
 
 REGLA para "pasa": gana >= 20% del precio y >= $3.000 por venta en el escenario normal, el costo es <= 40% del precio,
   y en el escenario malo pierde como máximo $3.000 por venta. Son los mismos números del dueño (2026-12-14 y 2026-12-17).
+  "pasa_cuenta" es eso (la cuenta de UNA venta). "pasa_todo" suma lo que falta de la regla: que la compra de unidades quepa en
+  $75.000 (por eso pide --unidades; sin ese dato queda en null y lo dice). "no_pasa_por" dice en palabras qué falló.
   Precio: el dueño quitó el mínimo de $45.000 para MercadoLibre el 2026-12-23 ("Sí, quítalo"); ese mínimo sigue en el camino de
   anuncios. Su tope de $60.000 no se le preguntó y sigue: "en_rango_dueno" es false sobre ese precio. Solo él cambia esa regla.
 Con los valores por defecto da lo mismo que cuenta() y envioML() de panel_viejo.html.
@@ -145,8 +148,24 @@ def main(argv):
     ap.add_argument("--dolar", type=float, default=950)
     ap.add_argument("--unidades", type=int, default=0, help="cuántas unidades se comprarían")
     a = ap.parse_args(argv)
+    # Nada se ignora en silencio: lo que no se puede usar, se dice.
+    if a.unidades < 0:
+        ap.error("--unidades tiene que ser 1 o más")
+    if a.peso is not None and a.peso <= 0:
+        ap.error("--peso tiene que ser mayor que 0 (kg del paquete embalado)")
+    if a.usd is not None and a.clp is not None:
+        ap.error("da el precio de afuera de una sola forma: --usd o --clp")
+    afuera = a.usd is not None or a.clp is not None
+    if afuera and a.costo is not None:
+        ap.error("da el costo de una sola forma: el número suelto es para un proveedor de Chile; --usd / --clp son para comprar afuera")
+    if a.envio_usd and not afuera:
+        ap.error("--envio_usd va con --usd o --clp. Para un proveedor de Chile que cobra despacho: --envio_clp y --unidades")
+    if a.envio_clp and not afuera and not a.unidades:
+        ap.error("con --envio_clp hay que decir --unidades: el envío se reparte entre las unidades compradas")
     if a.clp is not None:                      # precios de afuera mostrados en pesos: se pasan a dólares solo para saber si supera US$500
-        a.usd, a.envio_usd = a.clp / a.dolar, a.envio_usd + a.envio_clp / a.dolar
+        a.usd = a.clp / a.dolar
+    if afuera:
+        a.envio_usd += a.envio_clp / a.dolar
     k = dict(pesado=a.pesado, comision=a.comision, peso=a.peso)
 
     if a.comision_de:
@@ -167,6 +186,8 @@ def main(argv):
         return
     if a.precio is None:
         ap.error("falta el precio")
+    if a.precio <= 0 or (a.costo is not None and a.costo < 0):
+        ap.error("el precio y el costo van en pesos, sin signo")
     P, notas, compra = a.precio, [], None
     if a.usd is not None:
         if not a.unidades:
@@ -179,6 +200,12 @@ def main(argv):
     else:
         C = a.costo
         compra = C * a.unidades if a.unidades else None
+        if a.envio_clp:                        # proveedor de Chile que cobra el despacho hasta la casa: se reparte entre las unidades
+            compra = round(C * a.unidades + a.envio_clp)
+            notas.append(f"Costo por unidad con el envío repartido: ${round(compra / a.unidades):,.0f} (= ${C:,.0f} + ${a.envio_clp:,.0f} de envío entre {a.unidades}).".replace(",", "."))
+            C = round(compra / a.unidades)
+    if a.peso and a.peso > ENVIO[-1][0]:
+        notas.append(f"Peso sobre {ENVIO[-1][0]} kg: se usó el envío de {ENVIO[-1][0]} kg; el real es más caro (ESTIMADO bajo). Un bulto así no sirve para una prueba chica.")
     cf, sf = evalua(P, C, True, **k), evalua(P, C, False, **k)
     corto = lambda r: {x: r[x] for x in ("ganancia_clp", "margen_pct", "pasa")}
     out = {"precio_venta_clp": P, "costo_clp": C, "comision_pct": a.comision, "envio_ml_clp": envio_ml(P, a.pesado, a.peso)}
@@ -197,6 +224,26 @@ def main(argv):
                          "ventas_para_recuperar_la_plata": math.ceil(compra / queda) if queda > 0 else None,
                          "ganancia_si_se_venden_todas_clp": g * a.unidades,
                          "si_no_se_vende_ninguna": f"quedan {a.unidades} unidades compradas por ${compra:,.0f}".replace(",", ".")}
+    # Veredicto completo: la cuenta de una venta + que la compra de unidades quepa en una prueba. Y en palabras, qué falló.
+    pesos = lambda x: "$" + f"{x:,.0f}".replace(",", ".")
+    m, por = base["malo"]["ganancia_clp"], []
+    if base["ganancia_clp"] < 0:
+        por.append(f"pierde {pesos(-base['ganancia_clp'])} por venta (tiene que ganar $3.000 o más y 20% del precio)")
+    else:
+        if base["ganancia_clp"] < 3000:
+            por.append(f"gana {pesos(base['ganancia_clp'])} por venta (mínimo $3.000)")
+        if base["ganancia_clp"] < P * 0.2:
+            por.append(f"gana {str(base['margen_pct']).replace('.', ',')}% del precio (mínimo 20%)")
+    if C > P * 0.4:
+        por.append(f"el costo es {round(C / P * 100)}% del precio (máximo 40%)")
+    if m < -3000:
+        por.append(f"en el escenario malo pierde {pesos(-m)} por venta (máximo $3.000)")
+    if compra and compra > TOPE_PRUEBA:
+        por.append(f"la compra de {a.unidades} unidades cuesta {pesos(compra)} (tope por prueba {pesos(TOPE_PRUEBA)})")
+    out["pasa_todo"] = (out["pasa_cuenta"] and compra <= TOPE_PRUEBA) if compra else (False if not out["pasa_cuenta"] else None)
+    out["no_pasa_por"] = por
+    if not compra and out["pasa_cuenta"]:
+        out["falta_dato"] = "Falta --unidades (la compra mínima del proveedor): sin eso no se sabe si la compra cabe en los $75.000 de una prueba."
     if notas:
         out["notas"] = notas
     if not out["en_rango_dueno"]:

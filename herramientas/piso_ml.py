@@ -168,7 +168,10 @@ def barrido():
         c = l.split("|")
         if len(c) == 4 and all(x.isdigit() for x in c[1:]):
             termino = c[0]
+            ya = d["busquedas"].get(termino) or {}
             d["busquedas"][termino] = {"fecha": HOY, "leidos_A": int(c[1]), "leidos_B": int(c[2]), "barato": int(c[3]), "abierto": 0, "rapido": True}
+            if ya.get("fecha") == HOY and ya.get("contada"):      # la misma búsqueda pegada dos veces el mismo día se cuenta una sola vez
+                d["busquedas"][termino]["contada"] = True
         elif l.startswith("ERROR"):
             print(" ", l)
         elif termino and len(c) >= 6 and c[0].isdigit() and c[2].isdigit() and c[4].isdigit():

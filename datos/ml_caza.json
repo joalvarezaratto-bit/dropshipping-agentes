@@ -8,7 +8,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 11,
-   "utiles": 7
+   "utiles": 8
   },
   "MLC174591": {
    "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Alcancías",
@@ -157,7 +157,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 14,
-   "utiles": 6
+   "utiles": 4
   },
   "MLC1616": {
    "n": "Hogar y Muebles > Baños > Accesorios para Baño",
@@ -236,7 +236,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 9,
-   "utiles": 8
+   "utiles": 9
   },
   "MLC436298": {
    "n": "Hogar y Muebles > Cocina y Menaje > Almacenamiento y Organización",
@@ -388,7 +388,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 10,
-   "utiles": 7
+   "utiles": 5
   },
   "MLC436376": {
    "n": "Hogar y Muebles > Jardín y Aire Libre > Cercos y Tranqueras",
@@ -591,7 +591,7 @@
    "leida": "2026-12-23",
    "leidos": 19,
    "fuera_por_precio": 7,
-   "utiles": 3
+   "utiles": 5
   },
   "MLC440162": {
    "n": "Hogar y Muebles > Textiles de Hogar y Decoración > Aguayos",
@@ -655,7 +655,7 @@
    "leida": "2026-12-23",
    "leidos": 19,
    "fuera_por_precio": 11,
-   "utiles": 4
+   "utiles": 2
   },
   "MLC455572": {
    "n": "Herramientas > Accesorios para Herramientas > Accesorios para Compresores",
@@ -1208,7 +1208,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 11,
-   "utiles": 9
+   "utiles": 8
   },
   "MLC176935": {
    "n": "Accesorios para Vehículos > Accesorios de Auto y Camioneta > Accesorios de Exterior",
@@ -1307,7 +1307,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 2,
-   "utiles": 17
+   "utiles": 15
   },
   "MLC416712": {
    "n": "Accesorios para Vehículos > Herramientas para Vehículos > Cabinas de Pintura",
@@ -1841,7 +1841,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 5,
-   "utiles": 1
+   "utiles": 3
   },
   "MLC6790": {
    "n": "Deportes y Fitness > Ciclismo > Accesorios",
@@ -2649,7 +2649,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 1,
-   "utiles": 1
+   "utiles": 0
   },
   "MLC1088": {
    "n": "Mascotas > Gatos > Accesorios",
@@ -2758,7 +2758,7 @@
    "leida": "2026-12-23",
    "leidos": 20,
    "fuera_por_precio": 2,
-   "utiles": 1
+   "utiles": 0
   },
   "MLC32261": {
    "n": "Mascotas > Perros > Adiestramiento",
@@ -5395,7 +5395,7 @@
    "leida": "2026-12-23",
    "leidos": 19,
    "fuera_por_precio": 15,
-   "utiles": 4
+   "utiles": 2
   },
   "MLC424834": {
    "n": "Construcción > Electricidad > Ahorradores de Energía",
@@ -7218,6 +7218,495 @@
    "n": "Instrumentos Musicales > Pedales y Accesorios > Pedales y Pedaleras de Efectos",
    "nivel": 3,
    "total": 29745
+  },
+  "MLC378180": {
+   "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Porta Llaves",
+   "nivel": 3,
+   "total": 38927
+  },
+  "MLC174438": {
+   "n": "Hogar y Muebles > Organización para el Hogar > Organizadores de Ropa",
+   "nivel": 3,
+   "total": 247902
+  },
+  "MLC457298": {
+   "n": "Herramientas > Herramientas Eléctricas > Llaves de Impacto",
+   "nivel": 3,
+   "total": 14595
+  },
+  "MLC417050": {
+   "n": "Herramientas > Herramientas Industriales > Máquinas Copiadoras de Llaves",
+   "nivel": 3,
+   "total": 722
+  },
+  "MLC431292": {
+   "n": "Herramientas > Herramientas Manuales > Aceiteras Manuales",
+   "nivel": 3,
+   "total": 10383
+  },
+  "MLC162497": {
+   "n": "Herramientas > Herramientas de Medición",
+   "nivel": 2,
+   "total": 688103
+  },
+  "MLC380663": {
+   "n": "Herramientas > Herramientas de Medición > Caudalímetro",
+   "nivel": 3,
+   "total": 20496
+  },
+  "MLC372008": {
+   "n": "Herramientas > Herramientas de Medición > Cuenta Ganado",
+   "nivel": 3,
+   "total": 9886
+  },
+  "MLC413475": {
+   "n": "Herramientas > Herramientas de Medición > Durómetros",
+   "nivel": 3,
+   "total": 7572
+  },
+  "MLC175491": {
+   "n": "Herramientas > Herramientas de Medición > Escuadras",
+   "nivel": 3,
+   "total": 25211
+  },
+  "MLC413584": {
+   "n": "Herramientas > Herramientas de Medición > Hidrómetros y Densímetros",
+   "nivel": 3,
+   "total": 2760
+  },
+  "MLC455201": {
+   "n": "Herramientas > Herramientas de Medición > Medidores Ambientales",
+   "nivel": 3,
+   "total": 111440
+  },
+  "MLC455212": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Distancia",
+   "nivel": 3,
+   "total": 11201
+  },
+  "MLC455200": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Electricidad",
+   "nivel": 3,
+   "total": 148463
+  },
+  "MLC413321": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Espesores",
+   "nivel": 3,
+   "total": 18357
+  },
+  "MLC455207": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Fuerza",
+   "nivel": 3,
+   "total": 25732
+  },
+  "MLC455198": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Longitud",
+   "nivel": 3,
+   "total": 138195
+  },
+  "MLC455204": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Presión",
+   "nivel": 3,
+   "total": 62412
+  },
+  "MLC455210": {
+   "n": "Herramientas > Herramientas de Medición > Medidores de Ángulos",
+   "nivel": 3,
+   "total": 27969
+  },
+  "MLC455206": {
+   "n": "Herramientas > Herramientas de Medición > Niveles",
+   "nivel": 3,
+   "total": 35595
+  },
+  "MLC431206": {
+   "n": "Herramientas > Herramientas de Medición > Pistolas Infrarrojas",
+   "nivel": 3,
+   "total": 3746
+  },
+  "MLC372009": {
+   "n": "Herramientas > Herramientas de Medición > Refractómetros",
+   "nivel": 3,
+   "total": 8448
+  },
+  "MLC414017": {
+   "n": "Herramientas > Herramientas de Medición > Reguladores de Oxígeno",
+   "nivel": 3,
+   "total": 3693
+  },
+  "MLC434737": {
+   "n": "Herramientas > Herramientas de Medición > Tacómetros Portátiles",
+   "nivel": 3,
+   "total": 2692
+  },
+  "MLC431209": {
+   "n": "Herramientas > Herramientas de Medición > Termostatos Digitales",
+   "nivel": 3,
+   "total": 30455
+  },
+  "MLC1772": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos",
+   "nivel": 2,
+   "total": 716972
+  },
+  "MLC434708": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Alforjas",
+   "nivel": 3,
+   "total": 20714
+  },
+  "MLC437263": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Caballetes",
+   "nivel": 3,
+   "total": 7762
+  },
+  "MLC458058": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cargadores Portátiles",
+   "nivel": 3,
+   "total": 1341
+  },
+  "MLC458059": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cargadores de Pared",
+   "nivel": 3,
+   "total": 338
+  },
+  "MLC11090": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cascos",
+   "nivel": 3,
+   "total": 31704
+  },
+  "MLC414018": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cubre Amortiguadores",
+   "nivel": 3,
+   "total": 5160
+  },
+  "MLC183102": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cubre Puños",
+   "nivel": 3,
+   "total": 21516
+  },
+  "MLC429403": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Cubre Rayos",
+   "nivel": 3,
+   "total": 2153
+  },
+  "MLC440902": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Defensas",
+   "nivel": 3,
+   "total": 10470
+  },
+  "MLC429624": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Emblemas",
+   "nivel": 3,
+   "total": 11179
+  },
+  "MLC22297": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Fundas",
+   "nivel": 3,
+   "total": 28195
+  },
+  "MLC430629": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Fundas para Asientos",
+   "nivel": 3,
+   "total": 18651
+  },
+  "MLC179993": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Intercomunicadores",
+   "nivel": 3,
+   "total": 14144
+  },
+  "MLC437256": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Lingas de Equipaje",
+   "nivel": 3,
+   "total": 1611
+  },
+  "MLC436005": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Lingas y Trabas",
+   "nivel": 3,
+   "total": 19437
+  },
+  "MLC436801": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Maletas y Anclajes",
+   "nivel": 3,
+   "total": 25066
+  },
+  "MLC437375": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Mochilas y Bolsos",
+   "nivel": 3,
+   "total": 21798
+  },
+  "MLC440900": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Parabrisas",
+   "nivel": 3,
+   "total": 28314
+  },
+  "MLC445725": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Parlantes",
+   "nivel": 3,
+   "total": 1990
+  },
+  "MLC429028": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Pisaderas",
+   "nivel": 3,
+   "total": 4822
+  },
+  "MLC415256": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Protectores de Radiadores",
+   "nivel": 3,
+   "total": 24832
+  },
+  "MLC417571": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Protectores para Manubrios",
+   "nivel": 3,
+   "total": 21233
+  },
+  "MLC413538": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Rampas",
+   "nivel": 3,
+   "total": 2009
+  },
+  "MLC413539": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Redes de Pulpo",
+   "nivel": 3,
+   "total": 4098
+  },
+  "MLC434743": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Simil Turbo",
+   "nivel": 3,
+   "total": 1261
+  },
+  "MLC443874": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Sliders",
+   "nivel": 3,
+   "total": 21870
+  },
+  "MLC437254": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Soportes de Parabrisas",
+   "nivel": 3,
+   "total": 5837
+  },
+  "MLC437255": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Straps",
+   "nivel": 3,
+   "total": 1996
+  },
+  "MLC457975": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Traba Volantes",
+   "nivel": 3,
+   "total": 660
+  },
+  "MLC412452": {
+   "n": "Accesorios para Vehículos > Acc. para Motos y Cuatrimotos > Visores para Cascos",
+   "nivel": 3,
+   "total": 52343
+  },
+  "MLC11883": {
+   "n": "Accesorios para Vehículos > Audio para Vehículos > Controles Remotos",
+   "nivel": 3,
+   "total": 6659
+  },
+  "MLC437782": {
+   "n": "Accesorios para Vehículos > Herramientas para Vehículos > Bocallaves y Accesorios",
+   "nivel": 3,
+   "total": 26729
+  },
+  "MLC179895": {
+   "n": "Accesorios para Vehículos > Herramientas para Vehículos > Llaves",
+   "nivel": 3,
+   "total": 69392
+  },
+  "MLC455307": {
+   "n": "Accesorios para Vehículos > Herramientas para Vehículos > Medición",
+   "nivel": 3,
+   "total": 64990
+  },
+  "MLC440872": {
+   "n": "Accesorios para Vehículos > Seguridad Vehicular > Alarmas y Accesorios",
+   "nivel": 3,
+   "total": 212729
+  },
+  "MLC1362": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca",
+   "nivel": 2,
+   "total": 1032900
+  },
+  "MLC440417": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca > Accesorios de Camping",
+   "nivel": 3,
+   "total": 231769
+  },
+  "MLC12199": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca > Artículos para Caza",
+   "nivel": 3,
+   "total": 34016
+  },
+  "MLC438203": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca > Equipamiento para Camping",
+   "nivel": 3,
+   "total": 148813
+  },
+  "MLC1979": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca > Equipamiento para Pescar",
+   "nivel": 3,
+   "total": 436231
+  },
+  "MLC6040": {
+   "n": "Deportes y Fitness > Camping, Caza y Pesca > Linternas y Faroles",
+   "nivel": 3,
+   "total": 139855
+  },
+  "MLC458045": {
+   "n": "Mascotas > Contenedores de Alimento",
+   "nivel": 2,
+   "total": 3173
+  },
+  "MLC457542": {
+   "n": "Mascotas > Gatos > Contenedores de Alimento",
+   "nivel": 3,
+   "total": 1876
+  },
+  "MLC4632": {
+   "n": "Electrónica, Audio y Video > Controles Remotos",
+   "nivel": 2,
+   "total": 34478
+  },
+  "MLC430186": {
+   "n": "Electrónica, Audio y Video > Controles Remotos > Para Media Streaming Players",
+   "nivel": 3,
+   "total": 3026
+  },
+  "MLC49335": {
+   "n": "Electrónica, Audio y Video > Controles Remotos > Para Reproductores de Video",
+   "nivel": 3,
+   "total": 2997
+  },
+  "MLC49334": {
+   "n": "Electrónica, Audio y Video > Controles Remotos > Para TV",
+   "nivel": 3,
+   "total": 28022
+  },
+  "MLC440911": {
+   "n": "Electrónica, Audio y Video > Fundas y Bolsos > Para Proyectores",
+   "nivel": 3,
+   "total": 2463
+  },
+  "MLC9239": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones",
+   "nivel": 2,
+   "total": 35505
+  },
+  "MLC431418": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Fundas y Estuches",
+   "nivel": 3,
+   "total": 994
+  },
+  "MLC455833": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Módulos Led",
+   "nivel": 3,
+   "total": 3204
+  },
+  "MLC179496": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Piezas de Reposición",
+   "nivel": 3,
+   "total": 5995
+  },
+  "MLC40697": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Proyectores",
+   "nivel": 3,
+   "total": 17990
+  },
+  "MLC395949": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Retroproyectores",
+   "nivel": 3,
+   "total": 78
+  },
+  "MLC49668": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Soportes",
+   "nivel": 3,
+   "total": 5140
+  },
+  "MLC457956": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Telones Eléctricos",
+   "nivel": 3,
+   "total": 258
+  },
+  "MLC40698": {
+   "n": "Electrónica, Audio y Video > Proyectores y Telones > Telones Manuales",
+   "nivel": 3,
+   "total": 2088
+  },
+  "MLC1657": {
+   "n": "Computación > Proyectores y Telones",
+   "nivel": 2,
+   "total": 9165
+  },
+  "MLC435572": {
+   "n": "Computación > Proyectores y Telones > Fundas y Estuches",
+   "nivel": 3,
+   "total": 245
+  },
+  "MLC455835": {
+   "n": "Computación > Proyectores y Telones > Módulos Led",
+   "nivel": 3,
+   "total": 747
+  },
+  "MLC435574": {
+   "n": "Computación > Proyectores y Telones > Piezas de Reposición",
+   "nivel": 3,
+   "total": 4673
+  },
+  "MLC11901": {
+   "n": "Computación > Proyectores y Telones > Proyectores",
+   "nivel": 3,
+   "total": 1809
+  },
+  "MLC395948": {
+   "n": "Computación > Proyectores y Telones > Retroproyectores",
+   "nivel": 3,
+   "total": 63
+  },
+  "MLC435573": {
+   "n": "Computación > Proyectores y Telones > Soportes",
+   "nivel": 3,
+   "total": 624
+  },
+  "MLC457951": {
+   "n": "Computación > Proyectores y Telones > Telones Eléctricos",
+   "nivel": 3,
+   "total": 17
+  },
+  "MLC11609": {
+   "n": "Computación > Proyectores y Telones > Telones Manuales",
+   "nivel": 3,
+   "total": 909
+  },
+  "MLC70326": {
+   "n": "Cámaras y Accesorios > Accesorios para Cámaras > Controles Remotos",
+   "nivel": 3,
+   "total": 4892
+  },
+  "MLC455001": {
+   "n": "Industrias y Oficinas > Herramientas Industriales > Máquinas Copiadoras de Llaves",
+   "nivel": 3,
+   "total": 808
+  },
+  "MLC417183": {
+   "n": "Arte, Librería y Cordonería > Artículos de Cordonería > Fundas para Ropa",
+   "nivel": 3,
+   "total": 11379
+  },
+  "MLC457502": {
+   "n": "Souvenirs, Cotillón y Fiestas > Equipamiento para Fiestas > Proyectores a Láser",
+   "nivel": 3,
+   "total": 6183
+  },
+  "MLC1574": {
+   "n": "Hogar y Muebles",
+   "nivel": 0,
+   "total": 0,
+   "leida": "2026-12-23",
+   "leidos": 20,
+   "fuera_por_precio": 15,
+   "utiles": 2
   }
  },
  "productos": [
@@ -7232,16 +7721,22 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 10449,
-   "techo": 2953,
-   "techo_sin_factura": 2481,
+   "venta": 15487,
+   "techo": 6194,
+   "techo_sin_factura": 5509,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 10449,
-   "piso_url": "https://listado.mercadolibre.cl/bolsas-vacio-ropa-bomba-electrica",
-   "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $10.449; a ese precio puede costar hasta $2.953"
+   "resultado": "nada: se había comparado con un set de 8 bolsas ($10.449) y este trae 15: esa comparación no valía. Igual no da: aun vendiéndolo al precio del más vendido ($15.487) tendría que costar $6.194 o menos, y solo la bomba eléctrica cuesta $7.500 en Dropi y $7.300 o más en AliExpress (precio de portada, 2026-12-23); en Dropi la bomba con 5 bolsas cuesta $9.000",
+   "distinto": {
+    "p": 10449,
+    "t": "8 Bolsas Al Vacio Para Ropa Viaje 100 X 80 Y Bomba Eléctrica",
+    "id": "MLC1694990633",
+    "nota": "trae 8 bolsas, no 15",
+    "url": "https://listado.mercadolibre.cl/bolsas-vacio-ropa-bomba-electrica",
+    "f": "2026-12-23"
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC25707665",
@@ -7303,17 +7798,29 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 14098,
-   "techo": 5639,
-   "techo_sin_factura": 4745,
+   "venta": 13880,
+   "techo": 5486,
+   "techo_sin_factura": 4610,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 14098,
+   "piso": 13880,
    "piso_url": "https://listado.mercadolibre.cl/organizador-zapatos-6-niveles-plegable",
    "piso_fecha": "2026-12-23",
-   "resultado": "nada: el zapatero de 6 cajas se vende desde $14.098 (+1.000); tendría que costar $5.639 o menos, en Dropi cuesta $6.000 y es voluminoso",
+   "resultado": "nada: el zapatero plegable de 6 niveles se vende desde $13.880 (+100) y $14.098 (+1.000); tendría que costar $5.486 o menos. En Dropi, con stock, cuesta $7.990 (pack de 6 cajas) y $8.450 (6 niveles plegable); el de $6.000 tiene solo 6 unidades. Afuera cuesta $20.000 o más (AliExpress, precio de portada, 2026-12-23). Además es voluminoso",
    "cerrado": "2026-12-23",
-   "costo_visto": 6000
+   "igual": "si",
+   "igual_nota": "6 niveles y plegable los dos",
+   "rival": {
+    "id": "MLCU3144873589",
+    "t": "Zapatera Plegable Organizador 6 Niveles Una Pieza Firme",
+    "v": 100
+   },
+   "revisado": "2026-12-23",
+   "costo_pista": {
+    "c": 7990,
+    "de": "Dropi",
+    "n": "Pack de 6 Cajas de Zapatos Organizadoras"
+   }
   },
   {
    "id": "MLC26226231",
@@ -7325,18 +7832,66 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 4033,
    "techo": 0,
    "techo_sin_factura": 0,
-   "prov": [],
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Espejo maquillaje aumento",
+     "c": 868,
+     "unitario": 868,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA209515",
+     "img": "",
+     "pts": 1.3,
+     "x": "Espejo maquillaje aumento"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Espejo maquillaje aumento",
+     "c": 1042,
+     "unitario": 1042,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA209514",
+     "img": "",
+     "pts": 1.3,
+     "x": "Espejo maquillaje aumento"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Espejo maquillaje aumento",
+     "c": 1389,
+     "unitario": 1389,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA209516",
+     "img": "",
+     "pts": 1.3,
+     "x": "Espejo maquillaje aumento"
+    }
+   ],
    "cruzado": "2026-12-23",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $4.033; a ese precio puede costar hasta $0 y el proveedor guardado más barato cuesta $2.084",
-   "costo_visto": 2084
+   "igual": "duda",
+   "igual_nota": "el barato es un espejo redondo plegable; falta ver en la ficha si el 'tocador profesional' es ese mismo, el rectangular con base o el de 3 cuerpos",
+   "rival": {
+    "id": "MLC28316711",
+    "t": "Espejo Plegable Para Maquillaje Doble Cara Con Luz Led Color Del Marco Blan",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el barato es un espejo redondo plegable; falta ver en la ficha si el 'tocador profesional' es ese mismo, el rectangular con base o el de 3 cuerpos"
+   },
+   "prov_no": {
+    "https://comprasaqui.cl/espejo-plegable-portatil-138952": "ESPEJO PLEGABLE PORTATIL: mide 13 × 9 cm: es de bolsillo, no de tocador"
+   }
   },
   {
    "id": "MLC34239867",
@@ -7414,14 +7969,16 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 9990,
    "techo": 2614,
    "techo_sin_factura": 2197,
    "prov": [],
    "cruzado": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
+   }
   },
   {
    "id": "MLC59455450",
@@ -7527,13 +8084,15 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 9990,
    "techo": 2614,
    "techo_sin_factura": 2197,
-   "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
+   }
   },
   {
    "id": "MLC-1493463917",
@@ -7545,11 +8104,24 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 55280,
    "techo": 22112,
    "techo_sin_factura": 20186,
-   "prov": [],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Bateria Antiadherente Juego De Ollas",
+     "c": 9990,
+     "unitario": 9990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:50079",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50079/173885731929facfe%20%20t11.jpg",
+     "pts": 1.3,
+     "stock": 527
+    }
+   ],
    "cruzado": "2026-12-23"
   },
   {
@@ -7568,8 +8140,9 @@
    "techo_sin_factura": 6334,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: marca conocida (Cannon); las toallas del mayorista son de microfibra, no de algodón de 400 g",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Cannon»): no se venden marcas ajenas",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC80267144",
@@ -7587,8 +8160,9 @@
    "techo_sin_factura": 6977,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: marca conocida (Cannon); las toallas del mayorista son de microfibra, no de algodón de 400 g",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Cannon»): no se venden marcas ajenas",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC64982593",
@@ -7600,7 +8174,7 @@
    "cat": "MLC1613",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "afuera",
    "venta": 11370,
    "techo": 3633,
    "techo_sin_factura": 3053,
@@ -7609,8 +8183,19 @@
    "piso": 11370,
    "piso_url": "https://listado.mercadolibre.cl/esquinero-organizador-ducha",
    "piso_fecha": "2026-12-23",
-   "resultado": "nada: el esquinero de ducha suelto se vende desde $3.790; el de Dropi ($5.400) es 1 organizador de 3 niveles, no 3 esquineros",
-   "cerrado": "2026-12-23"
+   "igual": "si",
+   "igual_nota": "el mismo esquinero, de a 1",
+   "rival": {
+    "id": "MLC50490276",
+    "t": "Organizador de Ducha BathLand Esquinero Negro con Adhesivos de Metal",
+    "v": 100,
+    "p": 3790,
+    "por": 3
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque el de Dropi ($5.400) es 1 organizador de 3 niveles y no 3 esquineros; afuera nunca se miró"
+   }
   },
   {
    "id": "MLCU4172147071",
@@ -7639,14 +8224,34 @@
    "cat": "MLC1613",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "pista",
    "venta": 27990,
    "techo": 10371,
    "techo_sin_factura": 8715,
-   "prov": [],
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Toalla de baño",
+     "c": 9660,
+     "unitario": 4830,
+     "por": 2.0,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA281412",
+     "img": "",
+     "pts": 1.1,
+     "x": "Toalla de baño gris claro de 70x140cm"
+    }
+   ],
    "cruzado": "2026-12-23",
-   "resultado": "nada: las toallas del mayorista son de microfibra y más chicas; las de la publicación son de algodón de 500 g",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque unas toallas del mayorista eran de microfibra y más chicas; las de algodón de 500 g nunca se revisaron (la de 70×140 que queda como pista no dice material ni gramaje)"
+   },
+   "no_calzan": [
+    "Toalla de baño (chilemayoristas.cl, $4.830): 140x70 ≠ 90x50",
+    "Toalla de baño (chilemayoristas.cl, $2.898): 140x70 ≠ 75x35",
+    "Toalla de baño (chilemayoristas.cl, $3.542): 140x70 ≠ 75x35"
+   ]
   },
   {
    "id": "MLC52201090",
@@ -7668,8 +8273,15 @@
    "piso_url": "https://listado.mercadolibre.cl/cortina-bano-tela-waffle",
    "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $3.990; a ese precio puede costar hasta $0 y el proveedor guardado más barato cuesta $2.534",
-   "costo_visto": 2534
+   "resultado": "nada: la misma cortina (tela waffle, 180×180, 12 ganchos) ya se vende a $3.990 (+100) desde Chile; las demás parten en $8.160. A $3.990 no queda margen. La de $2.534 del mayorista es un set común con ganchos de plástico: no dice tela waffle",
+   "igual": "si",
+   "igual_nota": "mismo título: tela waffle, 180×180 y 12 ganchos; el gramaje de la tela no se pudo ver",
+   "rival": {
+    "id": "MLCU5617227691",
+    "t": "Cortina De Baño Tela Waffle Impermeable 180x180 Cm Mas 12 Ga",
+    "v": 100
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC26042770",
@@ -7689,8 +8301,16 @@
    "piso_url": "https://listado.mercadolibre.cl/ionizador-solar-piscina",
    "piso_fecha": "2026-12-23",
    "prov": [],
-   "resultado": "nada: marca propia de importador (Lernen); se vende entre $37.990 y $46.693, es de temporada (piscina) y ningún proveedor guardado lo tiene; puesto en Chile tendría que costar $14.000 o menos",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: es de temporada (piscina) y tú prefieres productos de todo el año. Se vende entre $37.990 y $46.693; al precio más bajo tendría que costar $14.921 o menos puesto en Chile y ningún proveedor guardado lo tiene. Afuera no se buscó",
+   "cerrado": "2026-12-23",
+   "igual": "duda",
+   "igual_nota": "el barato no dice para cuántos litros sirve",
+   "rival": {
+    "id": "MLC2092192399",
+    "t": "Ionizador Solar Boya Purificador Para Piscinas Ecologico",
+    "v": 100
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC52058164",
@@ -7738,7 +8358,7 @@
    "techo_sin_factura": 5901,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: no permitido o no sirve para una prueba chica (por la palabra «ahuyenta» del título)"
   },
   {
    "id": "MLC75940718",
@@ -7767,14 +8387,19 @@
    "cat": "MLC1621",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 11241,
    "techo": 3404,
    "techo_sin_factura": 2860,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: el proveedor guardado es una vela aromática, no un toldo",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque el proveedor guardado era una vela aromática; el toldo de 2×3 nunca se revisó"
+   },
+   "no_calzan": [
+    "VELA RECTANGULAR (chilemayoristas.cl, $1.133): 3x2 ≠ 6x5"
+   ]
   },
   {
    "id": "MLC59030451",
@@ -7792,7 +8417,7 @@
    "techo_sin_factura": 2097,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: no permitido o no sirve para una prueba chica (por la palabra «insecticid» del título)"
   },
   {
    "id": "MLC41990441",
@@ -7925,7 +8550,15 @@
    "piso_url": "https://listado.mercadolibre.cl/guirnalda-solar-10-ampolletas-10-metros",
    "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $6.239; a ese precio puede costar hasta $9 y el proveedor guardado más barato cuesta $4.500",
+   "resultado": "nada: la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio no queda margen. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
+   "igual": "si",
+   "igual_nota": "10 metros, 10 ampolletas y panel solar los dos",
+   "rival": {
+    "id": "MLC4537994960",
+    "t": "Luces Guirnalda Solar LED 10m + 10 Ampolletas Vintage Luz Cálida Exterior",
+    "v": 1000
+   },
+   "revisado": "2026-12-23",
    "costo_visto": 4500
   },
   {
@@ -7938,7 +8571,7 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 4990,
    "techo": 0,
    "techo_sin_factura": 0,
@@ -7947,9 +8580,23 @@
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $4.990; a ese precio puede costar hasta $0 y el proveedor guardado más barato cuesta $2.760",
-   "costo_visto": 2760
+   "igual": "duda",
+   "igual_nota": "mismo tipo (foco solar con soporte y control), pero el barato no dice tamaño: falta comparar medidas, cantidad de LED y batería con el de 400 W",
+   "rival": {
+    "id": "MLC66591214",
+    "t": "Foco Luz Led Solar Sensor Movimiento + Soporte + Control",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "mismo tipo (foco solar con soporte y control), pero el barato no dice tamaño: falta comparar medidas, cantidad de LED y batería con el de 400 W"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco solar",
+    "https://chilemayoristas.cl/#CMA194196": "Foco Led Solar: es el foco chico de 20 LED; su nombre no dice control remoto ni soporte, que el de 400 W sí trae",
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: es el foco chico de 20 LED; su nombre no dice control remoto ni soporte, que el de 400 W sí trae",
+    "https://solomayorista.cl/catalogo/6002115": "Foco Led Solar 20 Led Con Sensor Movimiento Exteri: es el foco chico de 20 LED; su nombre no dice control remoto ni soporte, que el de 400 W sí trae"
+   }
   },
   {
    "id": "MLC37515930",
@@ -7976,14 +8623,19 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 10440,
    "techo": 2822,
    "techo_sin_factura": 2371,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: el proveedor guardado es otra cosa (luces de 30 LED), no la cinta RGB con wifi de 10 metros",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque el proveedor guardado eran luces de 30 LED; la cinta RGB con wifi de 10 metros nunca se revisó"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA227107": "Luces De 30 LED T-10: son luces de 30 LED, no una cinta RGB de 10 metros con wifi"
+   }
   },
   {
    "id": "MLC27346344",
@@ -7996,13 +8648,26 @@
    "com": 15.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 10990,
-   "techo": 3222,
-   "techo_sin_factura": 2707,
-   "resultado": "nada: una lámpara de sal se vende desde $6.789 (+50.000 vendidos, visto hoy); a ese precio no aguanta ningún costo y en Dropi cuesta $7.500; además pesa 2 a 3 kg",
-   "cerrado": "2026-12-23",
+   "venta": 6789,
+   "techo": 408,
+   "techo_sin_factura": 343,
    "prov": [],
-   "costo_visto": 7500
+   "piso_url": "https://listado.mercadolibre.cl/lampara-de-sal-himalaya",
+   "igual": "duda",
+   "igual_nota": "el título de este no dice el peso de la piedra y trae regulador de intensidad; la de 2 a 3 kg se vende a $6.789 (+50.000)",
+   "rival": {
+    "id": "MLC33391340",
+    "t": "Lampara De Sal Del Himalaya Piedra De 2 A 3 Kg",
+    "v": 50000
+   },
+   "piso": 6789,
+   "piso_fecha": "2026-12-23",
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el título de este no dice el peso de la piedra y trae regulador de intensidad; la de 2 a 3 kg se vende a $6.789 (+50.000)"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: al precio del más vendido ($10.990) podría costar hasta $3.222; el parecido más barato está a $6.789, sin confirmar que sea el mismo; ningún proveedor guardado lo tiene"
   },
   {
    "id": "MLC79126436",
@@ -8041,7 +8706,16 @@
    "piso_url": "https://listado.mercadolibre.cl/guirnalda-solar-10-ampolletas-10-metros",
    "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $6.239; a ese precio puede costar hasta $9"
+   "resultado": "nada: la misma guirnalda solar (10 metros, 10 ampolletas) se vende desde $6.239 (+1.000): a ese precio no queda margen. En Dropi cuesta $4.500 (mismo largo y ampolletas según nombre y foto; material sin confirmar)",
+   "igual": "si",
+   "igual_nota": "10 metros, 10 ampolletas y panel solar los dos",
+   "rival": {
+    "id": "MLC4537994960",
+    "t": "Luces Guirnalda Solar LED 10m + 10 Ampolletas Vintage Luz Cálida Exterior",
+    "v": 1000
+   },
+   "revisado": "2026-12-23",
+   "costo_visto": 4500
   },
   {
    "id": "MLC49385987",
@@ -8053,7 +8727,7 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "afuera",
    "venta": 13578,
    "techo": 5101,
    "techo_sin_factura": 4287,
@@ -8062,9 +8736,19 @@
    "piso": 13578,
    "piso_url": "https://listado.mercadolibre.cl/lampara-de-sal-himalaya",
    "piso_fecha": "2026-12-23",
-   "resultado": "nada: una lámpara de sal se vende a $6.789 (+50.000 vendidos) y en Dropi cuesta $7.500; además pesa 2 a 3 kg",
-   "cerrado": "2026-12-23",
-   "costo_visto": 15000
+   "igual": "si",
+   "igual_nota": "lámpara de sal de 2 a 3 kg, de a 1",
+   "rival": {
+    "id": "MLC33391340",
+    "t": "Lampara De Sal Del Himalaya Piedra De 2 A 3 Kg",
+    "v": 50000,
+    "p": 6789,
+    "por": 2
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró con el costo de Dropi ($7.500 cada una, el nombre no dice el peso); afuera nunca se miró. Ojo: son piedras de 2 a 3 kg cada una"
+   }
   },
   {
    "id": "MLCU3375800103",
@@ -8076,7 +8760,7 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 9980,
    "techo": 2726,
    "techo_sin_factura": 2291,
@@ -8085,9 +8769,23 @@
    "piso": 9980,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $9.980; a ese precio puede costar hasta $2.726 y el proveedor guardado más barato cuesta $6.040",
-   "costo_visto": 6040
+   "igual": "duda",
+   "igual_nota": "mismo tipo (foco solar con soporte y control) de a 1: dos sueltos salen $9.980; falta comparar medidas, cantidad de LED y batería",
+   "rival": {
+    "id": "MLC66591214",
+    "t": "Foco Luz Led Solar Sensor Movimiento + Soporte + Control",
+    "v": 1000,
+    "p": 4990,
+    "por": 2
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "mismo tipo (foco solar con soporte y control) de a 1: dos sueltos salen $9.980; falta comparar medidas, cantidad de LED y batería"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco solar",
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: es el foco chico de 20 LED; su nombre no dice control remoto ni soporte"
+   }
   },
   {
    "id": "MLC19944072",
@@ -8116,18 +8814,51 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 4990,
    "techo": 0,
    "techo_sin_factura": 0,
-   "prov": [],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Foco Solar con sensor De Movimiento",
+     "c": 4990,
+     "unitario": 4990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:29588",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/29588/1723508449WhatsApp%20Image%202024-08-12%20at%208.15.36%20PM%20(1).jpeg",
+     "pts": 1.4,
+     "stock": 587
+    },
+    {
+     "de": "Dropi",
+     "n": "Foco Solar Premium Con Sensor Movimiento",
+     "c": 5990,
+     "unitario": 5990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:18878",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18878/17119748237b771cc604366e68e366be86042c377d_480x480_4efb868a-d895-4673-acab-5b84fad235e3_720x720.webp",
+     "pts": 1.4,
+     "stock": 292
+    }
+   ],
    "cruzado": "2026-12-23",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $4.990; a ese precio puede costar hasta $0 y el proveedor guardado más barato cuesta $4.990",
-   "costo_visto": 4990
+   "igual": "duda",
+   "igual_nota": "mismo tipo (foco solar con soporte y control), pero el barato no dice tamaño: falta comparar medidas, cantidad de LED y batería con el de 800 W",
+   "rival": {
+    "id": "MLC66591214",
+    "t": "Foco Luz Led Solar Sensor Movimiento + Soporte + Control",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "mismo tipo (foco solar con soporte y control), pero el barato no dice tamaño: falta comparar medidas, cantidad de LED y batería con el de 800 W"
+   }
   },
   {
    "id": "MLC-3347268808",
@@ -8171,7 +8902,7 @@
    "cat": "MLC22867",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "afuera",
    "venta": 15630,
    "techo": 6252,
    "techo_sin_factura": 5569,
@@ -8180,10 +8911,17 @@
    "piso": 15630,
    "piso_url": "https://listado.mercadolibre.cl/carpa-cubre-auto-felpa",
    "piso_fecha": "2026-12-23",
-   "local": "el proveedor guardado más barato cuesta $8.000",
-   "resultado": "nada: el parecido más barato que vende 5.000+ está a $15.630; tendría que costar $5.569 o menos puesto en Chile, el de Dropi cuesta $8.000 y pesa 2 kg o más",
-   "cerrado": "2026-12-23",
-   "costo_visto": 8000
+   "igual": "si",
+   "igual_nota": "gruesa y con felpa por dentro los dos; la talla no se comparó",
+   "rival": {
+    "id": "MLC-1743631048",
+    "t": "Carpas Para Autos / Funda Gruesa Impermeable Interior Felpa",
+    "v": 5000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró con el costo de una carpa de Dropi que no dice si trae felpa; afuera (AliExpress / Alibaba) nunca se miró. Ojo: pesa 2 kg o más"
+   }
   },
   {
    "id": "MLC23576889",
@@ -8210,18 +8948,39 @@
    "cat": "MLC22867",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 15630,
    "techo": 6252,
    "techo_sin_factura": 5569,
-   "prov": [],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "x - CARPA FUNDA PROTECTOR AUTO",
+     "c": 7000,
+     "unitario": 7000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:55244",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/55244/1742521891gsc_115485434_1135681_1.jpg",
+     "pts": 1.05,
+     "stock": 1395
+    }
+   ],
    "cruzado": "2026-12-23",
    "piso": 15630,
    "piso_url": "https://listado.mercadolibre.cl/carpa-cubre-auto-felpa",
    "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $15.630; a ese precio puede costar hasta $6.252 y el proveedor guardado más barato cuesta $7.000",
-   "costo_visto": 7000
+   "igual": "duda",
+   "igual_nota": "gruesa y con felpa los dos, pero este es talla XXXL y no se comparó la talla del barato",
+   "rival": {
+    "id": "MLC-1743631048",
+    "t": "Carpas Para Autos / Funda Gruesa Impermeable Interior Felpa",
+    "v": 5000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "gruesa y con felpa los dos, pero este es talla XXXL y no se comparó la talla del barato"
+   }
   },
   {
    "id": "MLC-3347293866",
@@ -8234,16 +8993,22 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 15390,
-   "techo": 6156,
-   "techo_sin_factura": 5468,
+   "venta": 29490,
+   "techo": 11121,
+   "techo_sin_factura": 9345,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 15390,
-   "piso_url": "https://listado.mercadolibre.cl/fundas-cubre-asiento-auto-9-piezas",
-   "piso_fecha": "2026-12-23",
-   "resultado": "nada: el juego de 9 fundas se vende desde $15.390 (+1.000) y tendría que costar $5.468 o menos; los proveedores guardados son otra cosa (funda de capó, cubre asiento para mascota de 144×144 cm)",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: se había comparado con el juego de poliéster ($15.390) y este es de ecocuero: esa comparación no valía. Igual no da: aun al precio del más vendido ($29.490) tendría que costar $11.121 o menos, y afuera el juego de 9 piezas en cuero sintético cuesta $39.200 o más (AliExpress, precio de portada, 2026-12-23); ningún mayorista guardado lo tiene",
+   "cerrado": "2026-12-23",
+   "distinto": {
+    "p": 15390,
+    "t": "Fundas Cubreasiento Auto Universal Poliester 9 Piezas",
+    "id": "MLC-3347268808",
+    "nota": "es de poliéster; este es de ecocuero",
+    "url": "https://listado.mercadolibre.cl/fundas-cubre-asiento-auto-9-piezas",
+    "f": "2026-12-23"
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLCU2978194101",
@@ -8271,16 +9036,14 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 15390,
-   "techo": 6156,
-   "techo_sin_factura": 5468,
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 7398,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 15390,
-   "piso_url": "https://listado.mercadolibre.cl/fundas-cubre-asiento-auto-9-piezas",
-   "piso_fecha": "2026-12-23",
-   "resultado": "nada: el juego de 9 fundas se vende desde $15.390 (+1.000) y tendría que costar $5.468 o menos; los proveedores guardados son otra cosa (funda de capó, cubre asiento para mascota de 144×144 cm)",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Grand Prix»): no se venden marcas ajenas. Dato: el juego de 9 fundas de poliéster sin marca se vende a $15.390 (+1.000)",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC-1719316499",
@@ -8292,7 +9055,7 @@
    "cat": "MLC22867",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 15390,
    "techo": 6156,
    "techo_sin_factura": 5468,
@@ -8301,8 +9064,17 @@
    "piso": 15390,
    "piso_url": "https://listado.mercadolibre.cl/fundas-cubre-asiento-auto-9-piezas",
    "piso_fecha": "2026-12-23",
-   "resultado": "nada: el juego de 9 fundas se vende desde $15.390 (+1.000) y tendría que costar $5.468 o menos; los proveedores guardados son otra cosa (funda de capó, cubre asiento para mascota de 144×144 cm)",
-   "cerrado": "2026-12-23"
+   "igual": "duda",
+   "igual_nota": "9 piezas los dos; el título de este no dice de qué material es (si es ecocuero, el de poliéster no vale como precio)",
+   "rival": {
+    "id": "MLC-3347268808",
+    "t": "Fundas Cubreasiento Auto Universal Poliester 9 Piezas",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "9 piezas los dos; el título de este no dice de qué material es (si es ecocuero, el de poliéster no vale como precio)"
+   }
   },
   {
    "id": "MLC52356673",
@@ -8344,14 +9116,22 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 24565,
    "techo": 8657,
    "techo_sin_factura": 7275,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: el proveedor guardado es un cargador chico de 9 cm, no un cargador de batería de auto",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA133253": "CARGADOR DE BATERÍA: por las medidas del catálogo (menos de 10 cm) es un cargador chico, no uno para batería de auto de 12/24 V",
+    "https://chilemayoristas.cl/#CMA133256": "CARGADOR DE BATERÍA: por las medidas del catálogo (menos de 10 cm) es un cargador chico, no uno para batería de auto de 12/24 V",
+    "https://chilemayoristas.cl/#CMA133252": "CARGADOR DE BATERÍA: por las medidas del catálogo (menos de 10 cm) es un cargador chico, no uno para batería de auto de 12/24 V",
+    "https://chilemayoristas.cl/#CMA133255": "CARGADOR DE BATERÍA: por las medidas del catálogo (menos de 10 cm) es un cargador chico, no uno para batería de auto de 12/24 V"
+   }
   },
   {
    "id": "MLC46418020",
@@ -8363,19 +9143,39 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 13990,
    "techo": 5567,
    "techo_sin_factura": 4678,
-   "prov": [],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "COMPRESOR INFLADOR DE AIRE",
+     "c": 6990,
+     "unitario": 6990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:50687",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
+     "pts": 1.3,
+     "stock": 1
+    }
+   ],
    "cruzado": "2026-12-23",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
-   "local": "el proveedor guardado más barato cuesta $6.990",
-   "resultado": "nada: el compresor inalámbrico se vende desde $13.990 (+1.000 vendidos); tendría que costar $4.678 o menos y en Dropi el más barato cuesta $6.850",
-   "cerrado": "2026-12-23",
-   "costo_visto": 6850
+   "igual": "duda",
+   "igual_nota": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos",
+   "rival": {
+    "id": "MLCU1155711341",
+    "t": "Compresor De Aire Portátil Inalámbrico Recargable 120w",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos"
+   }
   },
   {
    "id": "MLC52034100",
@@ -8393,8 +9193,9 @@
    "techo_sin_factura": 19903,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: marca conocida (Gooloo) y el de Dropi es una batería portátil común",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Gooloo»): no se venden marcas ajenas",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC38694470",
@@ -8454,17 +9255,14 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 10500,
-   "techo": 2991,
-   "techo_sin_factura": 2513,
+   "venta": 29990,
+   "techo": 11371,
+   "techo_sin_factura": 9555,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 10500,
-   "piso_url": "https://listado.mercadolibre.cl/compresor-aire-portatil-auto",
-   "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $10.500; a ese precio puede costar hasta $2.991 y el proveedor guardado más barato cuesta $6.990",
-   "costo_visto": 6990
+   "resultado": "nada: marca conocida («Grand Prix»): no se venden marcas ajenas. Dato: el compresor de 12 V sin marca se vende desde $10.500 (+5.000)",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC52107901",
@@ -8507,17 +9305,14 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 10500,
-   "techo": 2991,
-   "techo_sin_factura": 2513,
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 7398,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 10500,
-   "piso_url": "https://listado.mercadolibre.cl/compresor-aire-portatil-auto",
-   "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $10.500; a ese precio puede costar hasta $2.991 y el proveedor guardado más barato cuesta $6.990",
-   "costo_visto": 6990
+   "resultado": "nada: marca conocida («Grand Prix»): no se venden marcas ajenas. Dato: el compresor de 12 V sin marca se vende desde $10.500 (+5.000)",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC46012535",
@@ -8544,7 +9339,7 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 13990,
    "techo": 5567,
    "techo_sin_factura": 4678,
@@ -8553,9 +9348,17 @@
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
-   "resultado": "nada: el compresor inalámbrico se vende desde $13.990 (+1.000 vendidos); tendría que costar $4.678 o menos y en Dropi el más barato cuesta $6.850",
-   "cerrado": "2026-12-23",
-   "costo_visto": 6850
+   "igual": "duda",
+   "igual_nota": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos",
+   "rival": {
+    "id": "MLCU1155711341",
+    "t": "Compresor De Aire Portátil Inalámbrico Recargable 120w",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos"
+   }
   },
   {
    "id": "MLCU55824416",
@@ -8582,19 +9385,75 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "duda",
    "venta": 13990,
    "techo": 5567,
    "techo_sin_factura": 4678,
-   "prov": [],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Mini Compresor Aire Inflador Auto",
+     "c": 8000,
+     "unitario": 8000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:100283",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/100283/1771520128Screenshot%202026-02-19%20134904.png",
+     "pts": 1.4,
+     "stock": 90
+    },
+    {
+     "de": "Dropi",
+     "n": "Mini compresor Inflador Portatil Auto",
+     "c": 6850,
+     "unitario": 6850,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:99796",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/99796/1771277587612P09mJzjL._AC_SL1500_.jpg",
+     "pts": 1.3,
+     "stock": 93
+    },
+    {
+     "de": "Dropi",
+     "n": "COMPRESOR INFLADOR DE AIRE",
+     "c": 6990,
+     "unitario": 6990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:50687",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
+     "pts": 1.3,
+     "stock": 1
+    },
+    {
+     "de": "Dropi",
+     "n": "Compresor De Aire Para Autos",
+     "c": 8000,
+     "unitario": 8000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:37040",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/37040/1730574553021524.png",
+     "pts": 1.3,
+     "stock": 777
+    }
+   ],
    "cruzado": "2026-12-23",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
-   "local": "el proveedor guardado más barato cuesta $6.850",
-   "resultado": "nada: el compresor inalámbrico se vende desde $13.990 (+1.000 vendidos); tendría que costar $4.678 o menos y en Dropi el más barato cuesta $6.850",
-   "cerrado": "2026-12-23",
-   "costo_visto": 6850
+   "igual": "duda",
+   "igual_nota": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos",
+   "rival": {
+    "id": "MLCU1155711341",
+    "t": "Compresor De Aire Portátil Inalámbrico Recargable 120w",
+    "v": 1000
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el de $13.990 salió de la lista de más vendidos (compresor inalámbrico recargable de 120 W), sin abrir su ficha: falta comparar batería (mAh), presión y pantalla, y buscar si hay otro a batería más barato con 100+ vendidos"
+   }
   },
   {
    "id": "MLCU4333961498",
@@ -8629,7 +9488,7 @@
    "techo_sin_factura": 7614,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: no permitido o no sirve para una prueba chica (por la palabra «sabanilla» del título)"
   },
   {
    "id": "MLC64183515",
@@ -8647,8 +9506,9 @@
    "techo_sin_factura": 4758,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: arena de 20 kg, consumible pesado: el envío por ese peso ($8.500) se come todo",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: no permitido o no sirve para una prueba chica (por la palabra «arena sanitaria» del título). Además es un saco de 20 kg",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC29180743",
@@ -8676,17 +9536,24 @@
    "com": 15.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 6590,
-   "techo": 264,
-   "techo_sin_factura": 222,
+   "venta": 5990,
+   "techo": 0,
+   "techo_sin_factura": 0,
    "prov": [],
    "cruzado": "2026-12-23",
-   "piso": 6590,
+   "piso": 5990,
    "piso_url": "https://listado.mercadolibre.cl/pelota-pilates-75-cm-inflador",
    "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $6.590; a ese precio puede costar hasta $264 y el proveedor guardado más barato cuesta $1.812",
-   "costo_visto": 1812
+   "resultado": "nada: la pelota de 75 cm con inflador se vende desde $5.990 (+100) y $6.590 (+1.000): a ese precio no queda margen para ningún costo. Las del mayorista son de 45 y 55 cm; la de $1.812 no dice medida",
+   "igual": "si",
+   "igual_nota": "75 cm y con inflador los dos (la ficha del más vendido dice 75 cm, PVC, con inflador)",
+   "rival": {
+    "id": "MLC-1562192537",
+    "t": "Pelota Balón Yoga Pilates 75 Cm Fitnes Terapia Con Inflador",
+    "v": 100
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC53001683",
@@ -8715,18 +9582,43 @@
    "cat": "MLC1338",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
-   "venta": 2264,
-   "techo": 0,
-   "techo_sin_factura": 0,
-   "prov": [],
+   "estado": "pista",
+   "venta": 19175,
+   "techo": 7670,
+   "techo_sin_factura": 6868,
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Bandas Elásticas de Resistencia Fitness",
+     "c": 7500,
+     "unitario": 7500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:2182",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2182/17266230581-6.png",
+     "pts": 1.4,
+     "stock": 899,
+     "visto": "igual",
+     "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
+    }
+   ],
    "cruzado": "2026-12-23",
-   "piso": 2264,
-   "piso_url": "https://listado.mercadolibre.cl/bandas-elasticas-resistencia-set",
-   "piso_fecha": "2026-12-23",
-   "cerrado": "2026-12-23",
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $2.264; a ese precio puede costar hasta $0 y el proveedor guardado más barato cuesta $2.775",
-   "costo_visto": 2775
+   "distinto": {
+    "p": 2264,
+    "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
+    "id": "MLC27428173",
+    "nota": "son 5 bandas planas chicas; este es un set de tubos con manillas, tobilleras y ancla de puerta",
+    "url": "https://listado.mercadolibre.cl/bandas-elasticas-resistencia-set",
+    "f": "2026-12-23"
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "son 5 bandas planas chicas; este es un set de tubos con manillas, tobilleras y ancla de puerta"
+   },
+   "prov_no": {
+    "https://comprasaqui.cl/bandas-de-resistencia-97605": "BANDAS DE RESISTENCIA: son bandas sueltas (5 piezas o 1 pieza), no el set de tubos con manillas",
+    "https://comprasaqui.cl/banda-de-resistencia-71827": "BANDA DE RESISTENCIA: son bandas sueltas (5 piezas o 1 pieza), no el set de tubos con manillas"
+   }
   },
   {
    "id": "MLC53544555",
@@ -8744,7 +9636,7 @@
    "techo_sin_factura": 44134,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: no permitido o no sirve para una prueba chica (por la palabra «trotadora» del título)"
   },
   {
    "id": "MLC26961316",
@@ -8809,8 +9701,9 @@
    "techo_sin_factura": 7198,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: pesa 16 kg: el envío por ese peso ($8.500) no deja margen",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: pesa 16 kg (bulto pesado para despachar desde la casa) y vende poco (+500). A $19.980 tendría que costar $6.674 o menos puesta en Chile y ningún proveedor guardado la tiene. Afuera no se buscó",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC64585035",
@@ -8822,14 +9715,22 @@
    "cat": "MLC1338",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 10943,
    "techo": 3187,
    "techo_sin_factura": 2678,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: las bandas del mayorista son las chicas de 5 piezas, que en MercadoLibre se venden a $2.264; las largas tipo power band no las tiene ningún proveedor guardado",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró porque los mayoristas solo tienen las bandas planas chicas; el set de 4 bandas largas nunca se buscó afuera"
+   },
+   "prov_no": {
+    "https://comprasaqui.cl/banda-elastica-96380": "BANDA ELASTICA: mide 8,5 pulgadas (unos 21 cm): no es la banda larga de ejercicio",
+    "https://comprasaqui.cl/banda-elastica-96494": "BANDA ELASTICA: es elástico de 15 mm en rollo de 5 metros (costura), no una banda de ejercicio",
+    "https://chilemayoristas.cl/#CMA301785": "Banda elástica negra: es una banda elástica para el pelo",
+    "https://chilemayoristas.cl/#CMA301786": "Banda elástica: es una banda elástica para el pelo"
+   }
   },
   {
    "id": "MLC61898438",
@@ -8901,14 +9802,27 @@
    "cat": "MLC440031",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 18905,
    "techo": 7562,
    "techo_sin_factura": 6757,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: los de 80 colores se venden a $8.889 (+1.000); los de Dropi ($4.800) son plumones de agua de doble punta, no acrílicos, y no dice de cuántos colores es ese precio",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró comparándolo con el set de 80 colores y con unos plumones al agua de Dropi; el set de 120 acrílicos nunca se revisó"
+   },
+   "distinto": {
+    "p": 8889,
+    "t": "Lápices Acrílicos Marcadores 80 Colores Punta Pincel",
+    "id": "MLC1738658303",
+    "nota": "trae 80 colores, no 120",
+    "url": "https://listado.mercadolibre.cl/marcadores-acrilicos-120-colores",
+    "f": "2026-12-23"
+   },
+   "prov_no": {
+    "dropi:72350": "Marcadores Doble Punta Pincel: son plumones al agua de doble punta, no acrílicos, y no dice cuántos colores trae"
+   }
   },
   {
    "id": "MLC-1521351703",
@@ -8938,7 +9852,12 @@
    "estado": "visto",
    "venta": 10590,
    "techo": 2931,
-   "techo_sin_factura": 2463
+   "techo_sin_factura": 2463,
+   "prov": [],
+   "cruzado": "2026-12-23",
+   "prov_no": {
+    "https://comprasaqui.cl/estuche-para-lapices-95558": "ESTUCHE PARA LAPICES: es un estuche vacío de 19 cm, no un set de 96 piezas de dibujo"
+   }
   },
   {
    "id": "MLC80131943",
@@ -9034,7 +9953,17 @@
    "piso_fecha": "2026-12-23",
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: en MercadoLibre el parecido más barato que ya vende está a $7.980; a ese precio puede costar hasta $1.558"
+   "resultado": "nada: las mismas prensas se venden en pack de 4 a $3.990 (+1.000): dos packs salen $7.980. A ese precio tendría que costar $1.558 o menos el pack de 8 y ningún proveedor guardado lo tiene",
+   "igual": "si",
+   "igual_nota": "mismas prensas en pack de 4",
+   "rival": {
+    "id": "MLC2064838079",
+    "t": "Pack 4 Prensas Esquinera Escuadra Sargento Para Unir Madera",
+    "v": 1000,
+    "p": 3990,
+    "por": 2
+   },
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC19461778",
@@ -9046,14 +9975,31 @@
    "cat": "MLC1581",
    "com": 16.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
-   "venta": 41980,
-   "techo": 16369,
-   "techo_sin_factura": 13756,
+   "estado": "duda",
+   "venta": 26400,
+   "techo": 8947,
+   "techo_sin_factura": 7518,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: la máquina de 12 puntadas (505A) se vende desde $26.400 (+5.000) y tendría que costar $7.876 o menos; las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que en MercadoLibre se vende a $7.827–8.990",
-   "cerrado": "2026-12-23"
+   "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
+   "igual": "duda",
+   "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
+   "rival": {
+    "id": "MLC44712096",
+    "t": "Mini máquina de coser portátil Genérica color blanco/violeta",
+    "v": 5000
+   },
+   "piso": 26400,
+   "piso_fecha": "2026-12-23",
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina"
+   },
+   "prov_no": {
+    "dropi:58554": "Maquina De Coser Portatil Hogar: es la mini máquina de 2 velocidades, no la 505A de 12 puntadas",
+    "dropi:22709": "Mini Máquina de Coser Portátil: es la mini máquina de 2 velocidades, no la 505A de 12 puntadas",
+    "https://chilemayoristas.cl/#CMA252734": "Maquina de coser.: es la mini máquina de 2 velocidades, no la 505A de 12 puntadas"
+   }
   },
   {
    "id": "MLC63239036",
@@ -9086,8 +10032,9 @@
    "techo_sin_factura": 7407,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: la máscara de soldar sin marca se vende a $11.990 (+5.000 vendidos) y en Dropi cuesta $7.900",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Redbo»): no se venden marcas ajenas. Dato: la máscara fotosensible sin marca se vende desde $6.683 (+1.000)",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLCU2964039813",
@@ -9115,13 +10062,28 @@
    "com": 12.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 11990,
-   "techo": 4376,
-   "techo_sin_factura": 3677,
-   "resultado": "nada: es la máscara de soldar más barata que ya vende ($11.990, +5.000); tendría que costar $4.376 o menos y en Dropi cuesta $7.900",
+   "venta": 7101,
+   "techo": 888,
+   "techo_sin_factura": 747,
+   "resultado": "nada: la máscara fotosensible con guantes se vende desde $7.101 (+100) y sola desde $6.683 (+1.000); a ese precio tendría que costar $888 o menos. En Dropi cuesta $7.900 (quedan 5) y $9.000; el mayorista la tiene con guantes a $13.020",
    "cerrado": "2026-12-23",
    "prov": [],
-   "costo_visto": 7900
+   "piso_url": "https://listado.mercadolibre.cl/mascara-soldar-fotosensible",
+   "igual": "si",
+   "igual_nota": "máscara fotosensible con guantes los dos",
+   "rival": {
+    "id": "MLC47411051",
+    "t": "Máscara De Soldar Fotosensible Antirreflejo + Guantes",
+    "v": 100
+   },
+   "piso": 7101,
+   "piso_fecha": "2026-12-23",
+   "revisado": "2026-12-23",
+   "costo_pista": {
+    "c": 7900,
+    "de": "Dropi",
+    "n": "mascara de soldar (quedan 5)"
+   }
   },
   {
    "id": "MLC23477950",
@@ -9139,8 +10101,9 @@
    "techo_sin_factura": 12123,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: marca conocida (Indura); la máscara de soldar sin marca se vende a $11.990 (+5.000 vendidos) y en Dropi cuesta $7.900",
-   "cerrado": "2026-12-23"
+   "resultado": "nada: marca conocida («Indura»): no se venden marcas ajenas. Dato: la máscara fotosensible sin marca se vende desde $6.683 (+1.000)",
+   "cerrado": "2026-12-23",
+   "revisado": "2026-12-23"
   },
   {
    "id": "MLC65187267",
@@ -9168,16 +10131,26 @@
    "com": 14.0,
    "f": "2026-12-23",
    "estado": "cerrado",
-   "venta": 44990,
-   "techo": 17996,
-   "techo_sin_factura": 15860,
-   "piso": 44990,
-   "piso_url": "https://listado.mercadolibre.cl/maquina-chapitas",
-   "piso_fecha": "2026-12-23",
+   "venta": 61999,
+   "techo": 24799,
+   "techo_sin_factura": 23010,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: la máquina de chapitas se vende desde $44.990 (+1.000) pero pesa 4 kg o más; el mayorista chileno (Imblasco) la tiene a $53.550 sin matrices",
-   "costo_visto": 53550
+   "resultado": "nada: se había comparado con una máquina de 1 matriz ($44.990) y esta trae 3 matrices: esa comparación no valía. Las parecidas con varias matrices se venden entre $58.410 y $69.990, y esta a $61.999: sobre tu tope de $60.000. Además pesa 4 kg o más y el mayorista chileno (Imblasco) cobra $53.550 por la máquina sola, sin matrices",
+   "distinto": {
+    "p": 44990,
+    "t": "Maquina de Chapitas Prensa matriz De 58mm color rojo Xlandia",
+    "id": "MLC46150904",
+    "nota": "trae 1 matriz de 58 mm; esta trae 3 (25, 32 y 44 mm) y 100 chapitas",
+    "url": "https://listado.mercadolibre.cl/maquina-chapitas",
+    "f": "2026-12-23"
+   },
+   "revisado": "2026-12-23",
+   "costo_pista": {
+    "c": 53550,
+    "de": "imblasco.cl",
+    "n": "máquina sola, sin matrices"
+   }
   },
   {
    "id": "MLC19992486",
@@ -9189,14 +10162,22 @@
    "cat": "MLC179312",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "visto",
    "venta": 10990,
    "techo": 3352,
    "techo_sin_factura": 2817,
    "prov": [],
    "cruzado": "2026-12-23",
-   "resultado": "nada: marca propia (ZeroPelo) y el proveedor guardado es un cepillo para el pelo, no un quita pelusas",
-   "cerrado": "2026-12-23"
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró por el nombre propio del vendedor (ZeroPelo) y porque la pista era un cepillo de pelo; el quita pelos reutilizable sin marca nunca se revisó"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA277137": "CEPILLO DE PELO: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa",
+    "https://chilemayoristas.cl/#CMA277132": "CEPILLO DE PELO: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa",
+    "https://chilemayoristas.cl/#CMA277133": "CEPILLO DE PELO: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa",
+    "https://chilemayoristas.cl/#CMA282605": "Cepillo de pelo: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa"
+   }
   },
   {
    "id": "MLC73683790",
@@ -9238,7 +10219,7 @@
    "cat": "MLC403648",
    "com": 17.0,
    "f": "2026-12-23",
-   "estado": "cerrado",
+   "estado": "afuera",
    "venta": 14590,
    "techo": 5489,
    "techo_sin_factura": 4613,
@@ -9246,8 +10227,17 @@
    "piso_url": "https://listado.mercadolibre.cl/base-arco-globos-aro-2-metros",
    "piso_fecha": "2026-12-23",
    "prov": [],
-   "resultado": "nada: el aro de 2 metros se vende desde $14.590; son tubos de metal de 3 kg, ningún proveedor guardado lo tiene y traerlo de afuera cuesta más que eso",
-   "cerrado": "2026-12-23"
+   "igual": "si",
+   "igual_nota": "aro circular de 2 metros los dos",
+   "rival": {
+    "id": "MLC2090029576",
+    "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2m",
+    "v": 100
+   },
+   "reabierto": {
+    "f": "2026-12-23",
+    "por": "se cerró diciendo que traerlo de afuera cuesta más, pero nadie lo miró. Ojo: son tubos de metal de unos 3 kg"
+   }
   },
   {
    "id": "MLCU1632731014",
@@ -9295,7 +10285,7 @@
    "techo_sin_factura": 3934,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: marca conocida («Halux»)"
   },
   {
    "id": "MLC23820033",
@@ -9328,7 +10318,7 @@
    "techo_sin_factura": 2383,
    "cerrado": "2026-12-23",
    "prov": [],
-   "resultado": "nada: no permitido, de marca conocida, con tallas o demasiado grande para despachar desde la casa"
+   "resultado": "nada: marca conocida («House Safe»)"
   },
   {
    "id": "MLCU366407922",
@@ -9374,13 +10364,24 @@
    "venta": 17790,
    "techo": 7116,
    "techo_sin_factura": 6299,
-   "resultado": "nada: la pizarra LED de 40×30 se vende a $24.991 (+1.000), pero ya hay una de 40×60 a $17.790 (+500) y vendedores nuevos a $16–19 mil; puesta en Chile tendría que costar $6.259 o menos. La de Dropi ($7.000) es la chica de 20×30. Traerla: en Alibaba la de 35×26 cuesta $6.341 en fábrica sin el envío (5 unidades con envío e IVA salen a unos $17.000 cada una, envío estimado) y en AliExpress la de 35×23 cuesta $21.900 más IVA",
+   "resultado": "nada: la pizarra LED de 40×30 se vende a $24.991 (+1.000), pero ya hay una más grande (40×60) a $17.790 (+500): ese precio manda y tendría que costar $7.116 o menos. No da: la de Dropi ($7.000) es la chica de 20×30, y traer una parecida sale a unos $17.000 cada una (Alibaba, 35×26, envío estimado) o $21.900 más IVA (AliExpress, 35×23)",
    "cerrado": "2026-12-23",
    "prov": [],
    "piso": 17790,
-   "piso_url": "https://listado.mercadolibre.cl/pizarra-magica-led-gigante",
+   "piso_url": "https://listado.mercadolibre.cl/pizarra-led-acrilica",
    "piso_fecha": "2026-12-23",
-   "costo_visto": 17066
+   "igual": "mejor",
+   "igual_nota": "es de 40×60: más grande, y aun así más barata",
+   "rival": {
+    "t": "Pizarra LED de 40×60 (no quedó anotado cuál aviso)",
+    "v": 500
+   },
+   "revisado": "2026-12-23",
+   "costo_pista": {
+    "c": 17066,
+    "de": "Alibaba",
+    "n": "pizarra de 35×26, con envío estimado"
+   }
   },
   {
    "id": "MLC67524603",
@@ -9396,23 +10397,990 @@
    "venta": 26990,
    "techo": 9228,
    "techo_sin_factura": 7755
+  },
+  {
+   "id": "MLC40834537",
+   "t": "Cortina Roller Duo Zebra Día Y Noche 150 X 200 Cm Cafe Guiza",
+   "p": 28290,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 11,
+   "cat": "MLC1574",
+   "com": 17.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 28290,
+   "techo": 9511,
+   "techo_sin_factura": 7992
+  },
+  {
+   "id": "MLC25823931",
+   "t": "Estante Rack Metalico 180x90x40cm 5 Repisas Galvanizado Plateado",
+   "p": 16480,
+   "v": 10000,
+   "nota": 4.7,
+   "pos": 20,
+   "cat": "MLC1574",
+   "com": 17.0,
+   "f": "2026-12-23",
+   "estado": "cerrado",
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: estante metálico de 180×90×40 cm: demasiado grande y pesado para despachar desde la casa",
+   "venta": 16480,
+   "techo": 6464,
+   "techo_sin_factura": 5432
+  },
+  {
+   "id": "MLC-3538239356",
+   "t": "Máquina Selladora Al Vacío Para Sellar Alimentos + 20 Bolsas",
+   "p": 13969,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 20,
+   "cat": "MLC1592",
+   "com": 14.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 13969,
+   "techo": 5551,
+   "techo_sin_factura": 4665
+  },
+  {
+   "id": "MLCU1155711341",
+   "t": "Compresor De Aire Portátil Inalámbrico Recargable 120w",
+   "p": 13990,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 8,
+   "cat": "MLC176986",
+   "com": 14.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 13990,
+   "techo": 5567,
+   "techo_sin_factura": 4678
+  },
+  {
+   "id": "MLC-2440667962",
+   "t": "Colchoneta Deportiva Lona Oxford 100x50x5cm Pilates / Yoga",
+   "p": 12990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 19,
+   "cat": "MLC1338",
+   "com": 15.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 12990,
+   "techo": 4674,
+   "techo_sin_factura": 3928
+  },
+  {
+   "id": "MLC51700162",
+   "t": "Cubre Colchon Impermeable Super King Acolchado Funda Protect Color Blanco Super King",
+   "p": 18040,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC436246",
+   "com": 16.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 18040,
+   "techo": 7216,
+   "techo_sin_factura": 6222
+  },
+  {
+   "id": "MLC74959844",
+   "t": "Cubrecolchon Acolchado Impermeable 2 Plazas Funda Protector Transpirable Suave Hipoalergen",
+   "p": 18979,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 19,
+   "cat": "MLC436246",
+   "com": 16.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 18979,
+   "techo": 7591,
+   "techo_sin_factura": 6597
+  },
+  {
+   "id": "MLC28857299",
+   "t": "Porta Bicicleta Auto Soporte Con Capacidad Para 3 Bicicletas Negro, armado listo de usar",
+   "p": 32980,
+   "v": 500,
+   "nota": 4.5,
+   "pos": 13,
+   "cat": "MLC1292",
+   "com": 15.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 32980,
+   "techo": 12474,
+   "techo_sin_factura": 10482
+  },
+  {
+   "id": "MLCU3779921544",
+   "t": "Casco De Bicicleta Para Niños Y Niñas Mas Protectores",
+   "p": 12990,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 19,
+   "cat": "MLC1292",
+   "com": 15.0,
+   "f": "2026-12-23",
+   "estado": "visto",
+   "venta": 12990,
+   "techo": 4674,
+   "techo_sin_factura": 3928
   }
  ],
  "resumen": {
   "fecha": "2026-12-23",
-  "categorias": 1426,
-  "categorias_leidas": 22,
-  "productos_guardados": 122,
-  "con_piso": 28,
-  "pistas_abiertas": 0,
-  "para_buscar_afuera": 0,
-  "cerrados": 55,
-  "a_la_mira": 0
+  "categorias": 1523,
+  "categorias_leidas": 23,
+  "productos_guardados": 131,
+  "con_piso": 24,
+  "piso_confirmado": 12,
+  "en_duda": 10,
+  "pistas_abiertas": 3,
+  "para_buscar_afuera": 4,
+  "cerrados": 32,
+  "a_la_mira": 0,
+  "fuera_por_palabra": 103
  },
  "uso": {
   "2026-12-23": {
    "paginas": 23,
    "busquedas": 41
   }
- }
+ },
+ "fuera": [
+  {
+   "id": "MLCU22077711",
+   "t": "Detergente Ropa En Cápsulas Ariel Pods 3 En 1 - 57 Unidades",
+   "p": 16310,
+   "v": 100000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «detergente» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC27932163",
+   "t": "Samsung SmartTag2",
+   "p": 17498,
+   "v": 10000,
+   "por": "marca conocida («Samsung»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC21646870",
+   "t": "Detergente En Cápsulas Ariel Power Pods 3 En 1 - 57 Cápsulas",
+   "p": 17104,
+   "v": 250000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «detergente» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC24830746",
+   "t": "Molinillo Electrico De Café Sindelen 12 Tazas Color Negro",
+   "p": 13790,
+   "v": 10000,
+   "por": "marca conocida («Sindelen»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC75058402",
+   "t": "Vaso Térmico Stanley Transit Fliptop de 354 mL, Rose Quartz",
+   "p": 34990,
+   "v": 100,
+   "por": "marca conocida («Stanley»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC47992710",
+   "t": "Juego De 4 Toallas Af Cannon De 400gr 2 De Baño + 2 De Mano color aqua",
+   "p": 17450,
+   "v": 500,
+   "por": "marca conocida («Cannon»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC80267144",
+   "t": "Juego 4 Toallas De Bano De Algodon 400gr Grandes Cannon Af Rosado Lisa Regalo Na",
+   "p": 18979,
+   "v": 100,
+   "por": "marca conocida («Cannon»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC10355200",
+   "t": "Piscina estructural rectangular Intex de 300cm x 200cm - 3834 litros",
+   "p": 99990,
+   "v": 1000,
+   "por": "marca conocida («Intex»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC61969241",
+   "t": "Pack 4 Und Zecto Ahuyenta Mosquitos Aparato + Líquido",
+   "p": 16820,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ahuyenta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC9046294",
+   "t": "Piscina Mini Frame Pool Blue Intex",
+   "p": 26990,
+   "v": 1000,
+   "por": "marca conocida («Intex»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC59030451",
+   "t": "Insecticida Líquido Cyperkill 50cc Anasac para Control de Plagas",
+   "p": 9990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «insecticid» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC22654339",
+   "t": "Pileta estructural rectangular Bestway 10472 con capacidad de 500 litros 1.10x1.",
+   "p": 49990,
+   "v": 1000,
+   "por": "marca conocida («Bestway»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC-1997901460",
+   "t": "Funda Cubre Asiento Auto Camioneta Universal Grand Prix",
+   "p": 19980,
+   "v": 1000,
+   "por": "marca conocida («Grand Prix»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC52034100",
+   "t": "Arrancador de batería portátil Gooloo Ge1500 Power Bank Auto",
+   "p": 54608,
+   "v": 1000,
+   "por": "marca conocida («Gooloo»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC63890723",
+   "t": "Compresor De Aire Portatil Grand Prix Inflador De Neumaticos Gris Claro",
+   "p": 29990,
+   "v": 1000,
+   "por": "marca conocida («Grand Prix»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC63898766",
+   "t": "Compresor De Aire Portatil Grand Prix Inflador Neumaticos Negro",
+   "p": 19980,
+   "v": 1000,
+   "por": "marca conocida («Grand Prix»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC54722128",
+   "t": "Churu Atún Gato Variedades 50 Und",
+   "p": 21490,
+   "v": 50000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «churu» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC17481242",
+   "t": "Alimento Bravery cat salmon esterilizado 2kg",
+   "p": 23900,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC32339382",
+   "t": "Simparica 80 Mg Perros De 20,1 A 40 Kg De 3 Comprimidos",
+   "p": 25990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «3 comprimidos» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU4684069761",
+   "t": "Sabanillas Para Perros 120 Un Paños Higiénicos Training Pads",
+   "p": 25990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «sabanilla» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC20597181",
+   "t": "Alimento Nómade Gato 10 Kg",
+   "p": 27800,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC17513196",
+   "t": "BRAVERY SALMON ADULT L/M BREED 12 KG",
+   "p": 65000,
+   "v": 10000,
+   "por": "marca conocida («BRAVERY»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC20597334",
+   "t": "Fit Formula Gato Adulto 10kg",
+   "p": 30662,
+   "v": 50000,
+   "por": "marca conocida («Fit Formula»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC20600650",
+   "t": "Churu Gatos - Variedades Atun y Pollo -X50 Tubitos",
+   "p": 22499,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «churu» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC32012814",
+   "t": "Snack Gatos - Cremi Caja Mix Sabores Del Mar 60un Naturalistic",
+   "p": 15990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «snack» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC80121889",
+   "t": "Antiparasitario Simparica Perros de 2.5 a 5 kg con 3 Comprimidos Masticables",
+   "p": 15671,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «antiparasit» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC19882913",
+   "t": "Alimento Nómade Premium Perro Adulto Raza Mediana Y Grande 20kg",
+   "p": 41062,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC32669548",
+   "t": "Cremi Pollo Mix 60 Unidades",
+   "p": 16740,
+   "v": 10000,
+   "por": "marca conocida («Cremi»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC79686813",
+   "t": "Simparica Trio: Antiparasitario para Perros de 20 a 40 kg, Pack con 3 Comprimido",
+   "p": 28711,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «antiparasit» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC41630695",
+   "t": "Alimento Excellent Maintenance Formula Adult perro adulto sabor pollo bolsa 15 k",
+   "p": 28313,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC19569726",
+   "t": "Nómade Premium Perro Adulto Raza Pequeña Pollo 10 kg",
+   "p": 22200,
+   "v": 10000,
+   "por": "marca conocida («Nómade»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC61166243",
+   "t": "100 Pañales Sabanillas Absorbentes Para Mascotas 60x45cm S Desechables Alfombril",
+   "p": 13090,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «pañales» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC25882600",
+   "t": "Champion Dog Alimento Perro Adulto Carne Y Pollo 15 Kg",
+   "p": 32500,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC61338914",
+   "t": "100 Pañales Sabanillas Mascotas Perros 45x60 Cm Calidad Stantard Absorvente Home",
+   "p": 11990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «pañales» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC64183515",
+   "t": "Arena Sanitaria Aglutinante Para Gatos Easy Clean Lavanda 20 Kg",
+   "p": 14350,
+   "v": 50000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «arena sanitaria» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC29524806",
+   "t": "Easy Clean Arena Sanitaria Para Gatos Lavanda 20 Kg",
+   "p": 15671,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «arena sanitaria» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC68654295",
+   "t": "Balde Snack Para Gatos Cremoso 50 Unidades Cats Snack",
+   "p": 12700,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «snack» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC59441014",
+   "t": "Zoetis Revolution Plus Pipeta Antipulgas Gatos 2.6 a 5 Kg 1 Unidad",
+   "p": 10990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «pipeta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC20600648",
+   "t": "Churu Gato Sabor Pollo Variedades Pack X50 Tubos",
+   "p": 19340,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «churu» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC61970979",
+   "t": "Pipeta Antipulgas NexGard Combo Gato 2.5-7.5kg Resistente Agua",
+   "p": 12250,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «pipeta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC49766819",
+   "t": "Arena Aglutinante Turbo Clean Odor Control 20kg Aroma Lavanda",
+   "p": 15850,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «arena aglutinante» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC10962721",
+   "t": "Alimento Pro Plan OptiTract Urinary para gato adulto todos los tamaños sabor pol",
+   "p": 43900,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «alimento» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC47067241",
+   "t": "Arena Sanitaria de Bentonita Aglutinante The Duke Company para Gatos con Aroma a",
+   "p": 15990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «arena sanitaria» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC53544555",
+   "t": "Trotadora Tm40 Lite Ten Series",
+   "p": 114990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «trotadora» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC39962085",
+   "t": "Auriculares Redmi Buds 6 Play Inalámbricos Xiaomi Negro",
+   "p": 11990,
+   "v": 50000,
+   "por": "marca conocida («Redmi»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC38763208",
+   "t": "Batería Externa MasterG 20000 mAh 22.5W USB-C",
+   "p": 24890,
+   "v": 50000,
+   "por": "marca conocida («MasterG»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC54318632",
+   "t": "Audifonos Bluetooth Inalámbricos Blik Air500 Negro",
+   "p": 10990,
+   "v": 10000,
+   "por": "marca conocida («Blik»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC39329638",
+   "t": "Batería Externa Power Bank 10000 Mah 22.5w PowerDelivery Master-g Color Azul",
+   "p": 15990,
+   "v": 10000,
+   "por": "marca conocida («Master-g»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC24028629",
+   "t": "Anker Soundcore Audífonos P20i Inalámbricos True Wireless Bluetooth 5.3, 30h de ",
+   "p": 19990,
+   "v": 10000,
+   "por": "marca conocida («Anker»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC43195843",
+   "t": "Audífonos Bluetooth Blik Soul250 20 Hrs Color Negro",
+   "p": 10890,
+   "v": 10000,
+   "por": "marca conocida («Blik»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC66318680",
+   "t": "Auriculares Xiaomi Redmi Buds 8 Active Bluetooth Blanco",
+   "p": 18811,
+   "v": 1000,
+   "por": "marca conocida («Xiaomi»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC38763338",
+   "t": "Batería Externa Power Bank 30000 Mah 22.5w Pd Master-g Azul",
+   "p": 32450,
+   "v": 10000,
+   "por": "marca conocida («Master-g»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23449869",
+   "t": "Audífonos Inalámbricos Con Noise Cancelling Wh-ch720n Color Blanco",
+   "p": 49490,
+   "v": 1000,
+   "por": "marca conocida («Wh-ch720n»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC67497923",
+   "t": "Parlante bluetooth JBL GO 5 negro",
+   "p": 55990,
+   "v": 1000,
+   "por": "marca conocida («JBL»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23138483",
+   "t": "Audífonos Inalámbricos Wh-ch520",
+   "p": 27990,
+   "v": 10000,
+   "por": "marca conocida («Wh-ch520»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC21334121",
+   "t": "1Hora Batería Externa GAR148 Power Bank 10000mAh con 4 Cables (Tipo C + Micro US",
+   "p": 11490,
+   "v": 1000,
+   "por": "marca conocida («1Hora»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC52039200",
+   "t": "Samsung Galaxy Buds Core Blanco",
+   "p": 36990,
+   "v": 1000,
+   "por": "marca conocida («Samsung»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC40935289",
+   "t": "Audífonos True Wireless Bluetooth Wf-c510 Sony",
+   "p": 29990,
+   "v": 10000,
+   "por": "marca conocida («Wf-c510»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC65122176",
+   "t": "Audífonos inalámbricos Maxell Bluetooth FLY 30 Horas Negro",
+   "p": 9990,
+   "v": 1000,
+   "por": "marca conocida («Maxell»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC54500865",
+   "t": "Audifonos Bluetooth Blik Air950 Cancelación De Ruido 40 Hrs Negro",
+   "p": 17990,
+   "v": 10000,
+   "por": "marca conocida («Blik»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU3515284776",
+   "t": "Cargador Original 20w Para Apple iPhone 14 13 12 11 Rápido",
+   "p": 17945,
+   "v": 10000,
+   "por": "marca conocida («Apple»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC35506921",
+   "t": "BJ Hogar 200H 2P Juego de sábanas colchón queen color blanco",
+   "p": 10990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «sábanas» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5768644671",
+   "t": "Cubrecama Verano Quilt 2p Con 2 Fundas Para Almohadas",
+   "p": 10990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cubrecama» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC67292012",
+   "t": "Juego De Sábanas Cannon 180 Hilos Liso Blanco 1.5 Plazas",
+   "p": 24990,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «sábanas» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5695262593",
+   "t": "Cubrecama Verano Quilt 2 Plazas Varios Diseños",
+   "p": 10990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cubrecama» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC-1683640258",
+   "t": "Juego De Sábanas 2 Plazas 200 Hilos 4 Pieza - Varios Colores",
+   "p": 13490,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «sábanas» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5407176098",
+   "t": "Cubrecama Quilt De Verano 2 Plazas + 2 Fundas De Almohada",
+   "p": 17290,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cubrecama» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU3500537818",
+   "t": "Cubrecama Quilt De Verano 2 Plazas Lisos Color Varios",
+   "p": 11343,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cubrecama» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC27397349",
+   "t": "Kit de puntas y Dados para atornillar Bosch con 26 und",
+   "p": 16990,
+   "v": 1000,
+   "por": "marca conocida («Bosch»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC30395039",
+   "t": "Sandwichera Electrica Oster 750w Compacta Ckstsm400",
+   "p": 16000,
+   "v": 50000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «sandwichera» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC33590136",
+   "t": "Licuadora Portátil Mademsa con 2 velocidades 300W MBL30",
+   "p": 23990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «licuadora» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC24561520",
+   "t": "Hervidor Ut-manly17 1,7 Litros Negro Ursus Trotter",
+   "p": 19990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «hervidor» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC63293665",
+   "t": "Hervidor Thomas Th-4343n Negro",
+   "p": 15545,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «hervidor» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23953177",
+   "t": "Freidora De Aire Essential Mecánica 3,2l Color Negro",
+   "p": 24990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «freidora» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC45470311",
+   "t": "Freidora De Aire Oster, 4 L, 10 Programas, Ckstaf40wddf",
+   "p": 59990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «freidora» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC63068334",
+   "t": "Hervidor De Agua Sindelen 1,7lts Ha-2500ng Negro",
+   "p": 13990,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «hervidor» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC37697704",
+   "t": "Licuadora Mademsa 1,5L con 2 velocidades 400W MBL20",
+   "p": 19990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «licuadora» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23309835",
+   "t": "Plancha De Vapor Oster Compacta Gcstbs5001",
+   "p": 18900,
+   "v": 100,
+   "por": "marca conocida («Oster»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC61180752",
+   "t": "Cafetera Automática Espresso Oster, Primalatte, Bvstem6604bk",
+   "p": 132880,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cafetera» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC19893388",
+   "t": "Plancha Thomas Th-7300 Acero Inox - Vapor Color Rojo",
+   "p": 31390,
+   "v": 10000,
+   "por": "marca conocida («Thomas»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC15196856",
+   "t": "Aspiradora polvo/agua 10L 1200W BLACK+DECKER BDWD10-B2C",
+   "p": 52990,
+   "v": 10000,
+   "por": "marca conocida («BLACK+DECKER»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC65939728",
+   "t": "Hervidor De Huevos Fdv Master Egg Negro",
+   "p": 21990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «hervidor» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC36329210",
+   "t": "Kit De Brocas Y Puntas Bosch V-line 68 Unidades",
+   "p": 19990,
+   "v": 1000,
+   "por": "marca conocida («Bosch»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC62830669",
+   "t": "Kit De Brocas Y Puntas X-line De Acero X34 Unidades Bosch",
+   "p": 9990,
+   "v": 5000,
+   "por": "marca conocida («Bosch»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC34288006",
+   "t": "Broca Bosch X-Line 33",
+   "p": 12990,
+   "v": 1000,
+   "por": "marca conocida («Bosch»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC64177456",
+   "t": "Máscara Para Soldar Fotosensible Profesional Redbo Rblye95h Negro",
+   "p": 23750,
+   "v": 1000,
+   "por": "marca conocida («Redbo»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23477950",
+   "t": "Mascara Soldar Fotosensible Flame Indura Verde Green",
+   "p": 34460,
+   "v": 5000,
+   "por": "marca conocida («Indura»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC27749127",
+   "t": "Bicicleta Moto Cross Aro 16 Azul para Niños con Ruedas de Entrenamiento",
+   "p": 66247,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC53969423",
+   "t": "Bicicleta Mtb Oxford Everest Aro 29 Serie 2025 Color Rojo",
+   "p": 199990,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5044977795",
+   "t": "Bicicleta Aro 16 Con Ruedas De Aprendizaje Rosado Bike",
+   "p": 57662,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC44985876",
+   "t": "Bicicleta de Paseo BAZARU para Niñas de 12\" con Canasta Morada",
+   "p": 56990,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC62086129",
+   "t": "Bicicleta Infantil 12 Ruedas Auxiliares Portamuñecas Nube Color Rosa",
+   "p": 48700,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU4392824502",
+   "t": "Bicicleta De Montaña Oxford Himalaya Aro 27.5 21v Talla M",
+   "p": 199990,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC62733288",
+   "t": "Bicicleta Infantil 12 Ruedas Auxiliares Canasta Para Niñas Color Morado",
+   "p": 55371,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC54335242",
+   "t": "Bicicleta Bianchi Evolution 29 Sx Rojo Tamaño del Cuadro Talla Única",
+   "p": 199900,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU4368228529",
+   "t": "Bicicleta Totem Mtb Modelo Titan 1 Aro 29 Unisex 21 Cambios",
+   "p": 171041,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5531427480",
+   "t": "Bicicleta Spiegel Aro 29 Daytona 300 Lunar Silver",
+   "p": 155190,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC75188520",
+   "t": "Bicicleta Infantil 6-9 Años Aro 18 Nexa Lubabycas Negro",
+   "p": 99990,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5087883010",
+   "t": "Bicicleta De Montaña Oxygen Mist",
+   "p": 149990,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «bicicleta» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC75745332",
+   "t": "Bombona De Helio Para Globos Gas Verde Para Celebraciones Rosa 5l",
+   "p": 49989,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «helio» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5278241716",
+   "t": "Casa De Navidad Sabor Jengibre Para Armar Peso 590g",
+   "p": 18490,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «jengibre» del título)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23011893",
+   "t": "Alargador Halux 492226 6 Tomas Con 2 Puertos Usb E Interruptor On Off 3 M Color ",
+   "p": 12790,
+   "v": 10000,
+   "por": "marca conocida («Halux»)",
+   "f": "2026-12-23"
+  },
+  {
+   "id": "MLC23300409",
+   "t": "Temporizador Analógico House Safe MS-T24x2 24 Programas 220V Pack 2",
+   "p": 10290,
+   "v": 5000,
+   "por": "marca conocida («House Safe»)",
+   "f": "2026-12-23"
+  }
+ ]
 }

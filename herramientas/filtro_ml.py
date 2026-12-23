@@ -10,6 +10,7 @@ productos se caían al final porque el mismo modelo estaba mucho más barato ah�
         (cada --ml = mismo modelo si/parecido | precio total CON impuestos si los muestra | unidades que trae | link)
   python3 herramientas/filtro_ml.py revisar "<nombre>" --nuestro 54990 --no_hay "https://listado.mercadolibre.cl/..."
   python3 herramientas/filtro_ml.py revisar "<nombre>" --nuestro 54990 --bloqueado "captcha"
+  Cuenta 1 página de MercadoLibre por revisión (tope diario, ml_caza.py cupo). Si abriste más (la búsqueda y 2 fichas): --paginas 3.
 
 Excepción "tienda comprobada" (dueño, 2026-12-22): agrega
         --tienda "Bizoni|69990|1|2026-08-17|28|https://..."
@@ -109,7 +110,9 @@ def revisar(a):
     try:                               # tope diario de páginas de MercadoLibre, compartido (ml_caza.py cupo)
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import ml_caza
-        ml_caza.contar("busquedas", 1)
+        # sin cupo no se abrió nada (0); si se abrieron varias páginas (la búsqueda + fichas), se dice con --paginas
+        n = a.paginas if a.paginas is not None else 0 if a.bloqueado and "cupo" in a.bloqueado.lower() else 1
+        ml_caza.contar("busquedas", n)
     except Exception:
         pass
     with open(ARCH, "w", encoding="utf-8") as f:
@@ -144,6 +147,7 @@ if __name__ == "__main__":
     r.add_argument("--tienda", action="append", help="tienda chilena que ya lo vende caro (excepción del dueño)")
     r.add_argument("--no_hay", help="link de la búsqueda donde no salió nada parecido")
     r.add_argument("--bloqueado", help="por qué no se pudo leer")
+    r.add_argument("--paginas", type=int, help="páginas de MercadoLibre abiertas para esta revisión (si no se dice: 1; con --bloqueado \"sin cupo\": 0)")
     b = sp.add_parser("buscar")
     b.add_argument("texto")
     a = ap.parse_args()

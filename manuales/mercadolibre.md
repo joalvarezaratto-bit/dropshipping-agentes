@@ -25,7 +25,7 @@
 
 ## 2. Números: precio y ganancia por unidad
 **Reglas (Cannobbio):**
-- Precio de venta ≥ **2 a 2,5 veces el costo puesto en Chile**. Es lo mismo que nuestro techo: costo ≤ 40% del precio.
+- Precio de venta ≥ **2,5 veces el costo puesto en Chile** (los mentores dicen 2 a 2,5; usamos lo más exigente). Es nuestro techo: costo ≤ 40% del precio.
 - Margen bruto ≥ 50%.
 - Margen de contribución ≥ 20%, ojalá 25–30%.
 
@@ -49,9 +49,10 @@ Con la herramienta: `python3 herramientas/formula_ml.py <P> <C> --comision <%> -
 - ganancia/unidad ≥ **20% de P**;
 - ganancia/unidad ≥ **$3.000** (regla del Juez);
 - **C ≤ 40% de P**;
-- en el escenario malo pierde **como máximo $3.000** por venta (misma tolerancia que el dueño fijó para anuncios).
+- en el escenario malo pierde **como máximo $3.000** por venta (misma tolerancia que el dueño fijó para anuncios);
+- la compra completa de unidades cabe en **$75.000** (con `--unidades`, la herramienta lo resume en `pasa_todo`).
 
-**P es el piso, no el precio del más vendido** (2026-12-23): el parecido más barato que ya vendió 100 o más. En 22 categorías revisadas ese día, el más vendido costaba hasta 3 veces el piso (pelota de pilates: $15.990 el más vendido, $6.590 el piso).
+**P es el piso, no el precio del más vendido** (2026-12-23): el **mismo producto** (mismas piezas, medida y material) más barato que ya vendió 100 o más, anotado con cuál aviso se comparó. En 22 categorías revisadas ese día, el más vendido costaba hasta 3 veces el piso (pelota de pilates de 75 cm con inflador: $15.990 el más vendido; la misma desde $5.990 con +100 vendidos y $6.590 con +1.000). Ese día también se anotaron 4 pisos de productos más chicos o más simples: no valen (`manuales/detalles_que_deciden.md`, "Antes de decir que es el mismo").
 
 Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por eso no da.
 
