@@ -29,6 +29,15 @@
      "pasa": false,
      "minimo_clp": 538050,
      "url": "https://www.alibaba.com/product-detail/Portable-Vacuum-Compression-Storage-Bag-Built_1601960187140.html"
+    },
+    {
+     "nombre": "Xiamen Rigent: 2 bolsas de 28 L + 1 bomba aparte (desde 2 unidades)",
+     "costo_clp": 27832,
+     "detalle": "3 × $7.796 = $23.388, envío gratis hasta $20.788 de descuento; + IVA 19% ESTIMADO. La bomba no viene integrada.",
+     "pasa": false,
+     "minimo_clp": 27832,
+     "url": "https://www.alibaba.com/product-detail/28L-Black-Large-IPX8-Waterproof-Lightweight_1601607031321.html",
+     "fecha": "2026-12-23"
     }
    ],
    "referencias": [
@@ -90,7 +99,10 @@
      "quien": "buscador",
      "que": "Buscar el kit de 2 bolsas de viaje al vacío de 17–20 litros con bomba a $16.700 o menos puesto en Chile con IVA: mayoristas e importadores de Chile (viaje, outdoor, maletas) y Alibaba con envío económico, mínimo 10 kits o menos",
      "estado": "pendiente",
-     "creada": "2026-12-23"
+     "creada": "2026-12-23",
+     "intentos": 1,
+     "fecha": "2026-12-23",
+     "resultado": "No se encontró a $16.700 o menos (intento 1). Chile: ni los 7 mayoristas con precio público ni Dropi tienen la bolsa de viaje con bomba (solo bolsas de ropa de $1.000 a $5.000 y bombas sueltas); en Google solo salen tiendas al detalle ($31.990 a $45.891 por 1 bolsa: Gaccoa, limited.cl, Pilgrim). Alibaba: lo más cercano es Xiamen Rigent, bolsa de 28 L a $7.796 desde 2 unidades con envío gratis hasta $20.788 (https://www.alibaba.com/product-detail/28L-Black-Large-IPX8-Waterproof-Lightweight_1601607031321.html), pero la bomba va aparte a otros $7.796: 2 bolsas + 1 bomba = $23.388 más IVA, unos $27.800 (IVA estimado). Qingdao Sanyuan tiene la de 17 L con bomba a $6.445 desde 10 unidades, envío sin publicar (https://www.alibaba.com/product-detail/Q-L-17L-Black-Large-Waterproof_1601694210291.html): 2 bolsas con IVA serían $15.339 antes del envío, deja solo $1.361 para traerlas."
     },
     {
      "n": 2,
@@ -106,9 +118,19 @@
      "quien": "buscador",
      "que": "Preguntar al proveedor de la bolsa al vacío: cuántos mAh tiene la bomba, cuántas bolsas comprime con una carga y las medidas reales de la bolsa llena (las reseñas se quejan del tamaño y no dicen cuánto dura la bomba)",
      "estado": "pendiente",
-     "creada": "2026-12-23"
+     "creada": "2026-12-23",
+     "intentos": 1,
+     "fecha": "2026-12-23",
+     "resultado": "No se pudo saber sin escribirle al proveedor (intento 1): las fichas de Alibaba no publican los mAh ni cuántas bolsas comprime por carga (la descripción son solo fotos). Único dato publicado, de otro vendedor: un aviso de MercadoLibre del kit de 2 bolsas de 17 L dice bomba de 1.200 mAh y bolsa de 25×38 cm (visto en Google el 2026-12-23, sin abrir el aviso). El mensaje en inglés con las preguntas quedó escrito en 'mensaje_proveedor' para que el dueño lo envíe cuando corresponda."
     }
-   ]
+   ],
+   "mensaje_proveedor": {
+    "para": "Tianjin Jinmen Zhonghe Technology (Alibaba, botón 'Chatea ahora' en la ficha)",
+    "idioma": "en",
+    "texto": "Hello, I sell in Chile. I am interested in your 17L travel vacuum compression bag with built-in pump (https://www.alibaba.com/product-detail/Portable-Vacuum-Compression-Storage-Bag-Built_1601960187140.html). Please tell me: 1) battery capacity of the pump in mAh and how many bags it compresses with one full charge; 2) real size of the bag when it is full and after compression (cm), and the thickness of the fabric; 3) is the inside TPU? does the zipper keep the vacuum for 24 hours?; 4) price for 20 and 50 bags and the cheapest shipping to Santiago, Chile (economy line, not express) with delivery time; 5) can the battery be shipped by air to Chile?; 6) real photos and a video of the bag one hour after compression; 7) what do you do if a unit arrives without pump or does not seal? Thank you.",
+    "fecha": "2026-12-23",
+    "nota": "Queda escrito; los agentes no envían mensajes. Se guarda para cuando el dueño diga que terminaron las bases."
+   }
   }
  ],
  "revisados_y_fuera": [

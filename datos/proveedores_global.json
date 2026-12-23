@@ -6371,7 +6371,7 @@
   {
    "ganador": "G-043",
    "fecha": "2026-12-23",
-   "nota": "Segunda lectura. Alibaba: la búsqueda pidió captcha (no se resolvió); se abrió la ficha ya conocida de Xiamen Angel y su lista de productos, que sí cargaron. CJ: pide verificación humana, no se revisó. Dropi (conector oficial, solo lectura): 7 resultados con 'bidet', todos duchas de mano tipo árabe; el adaptador bajo el asiento NO está. mayoristas.py: sin resultados útiles. Reseñas de 1 a 3 estrellas de MercadoLibre: la página de opiniones dio error, solo se leyeron las destacadas.",
+   "nota": "Segunda lectura. Alibaba: la búsqueda pidió captcha (no se resolvió); se abrió la ficha ya conocida de Xiamen Angel y su lista de productos, que sí cargaron. CJ: pide verificación humana, no se revisó. Dropi (conector oficial, solo lectura): 7 resultados con 'bidet', todos duchas de mano tipo árabe; el adaptador bajo el asiento NO está. mayoristas.py: sin resultados útiles. Reseñas de 1 a 3 estrellas de MercadoLibre: la página de opiniones dio error, solo se leyeron las destacadas. || Tercera pasada (tarde): Alibaba volvió a pedir captcha en la búsqueda del bidé (no se resolvió); CJ pidió verificación humana otra vez; la página de opiniones de MercadoLibre dio el mismo error (REV01), así que las reseñas de 1 a 3 estrellas siguen sin leer. Sí se leyeron AliExpress (lista ordenada por vendidos y la ficha de SAMODRA) y Made-in-China.",
    "proveedores": [
     {
      "origen": "alibaba",
@@ -6465,6 +6465,99 @@
      },
      "puntaje": 0,
      "nota": "Subió de $32.500 a $33.000 (tachado $65.956; IVA se calcula al final). Al por menor no sirve como costo."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "SAMODRA (tienda no visible en la página)",
+     "url": "https://es.aliexpress.com/item/1005006863785712.html",
+     "precio": 38400,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "la lista muestra 'Envío gratis a partir de $9.000'; el IVA se calcula al final",
+     "dias": "entrega del 31 de diciembre al 8 de enero (leído 2026-12-23)",
+     "resenas": "4,9 con 208 valoraciones; +1.000 vendidos; etiquetas: entrega rápida (16), fácil de instalar (13), buena calidad (10), funciona bien (9); ninguna etiqueta de queja",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005006863785712.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress (desde la ficha del producto)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "sin confirmar",
+      "peso": "sin confirmar",
+      "medidas": "ultradelgado (título); medidas sin confirmar",
+      "cierres_o_piezas": "doble boquilla, presión regulable; variantes por región (hay una que nombra CL); qué trae la caja sin confirmar",
+      "quejas": "ninguna en las etiquetas; reseñas de 1 a 3 estrellas no leídas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo título y foto parecidos al de Bizoni"
+     },
+     "puntaje": 1,
+     "nota": "$38.400 es precio con cuenta regresiva (tachado $76.800): puede subir. Con IVA queda cerca de $45.700 (estimado: 19% sobre el precio). Al por menor no sirve como costo: la cuenta pierde. Factura chilena: no. Puntaje: entrega con fecha publicada 1."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "SAMODRA, otra ficha (tienda no visible en la lista)",
+     "url": "https://es.aliexpress.com/item/1005006904738305.html",
+     "precio": 42200,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído",
+     "dias": null,
+     "resenas": "4,9 con 230 valoraciones; +1.000 vendidos (lista de AliExpress, 2026-12-23)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/item/1005006904738305.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "sin confirmar",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "doble boquilla autolimpiante",
+      "quejas": "no leídas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo título de la lista"
+     },
+     "puntaje": 0,
+     "nota": "Solo leído en la lista. Los más baratos de la misma lista con ventas: FLOWYSPA $25.500 (153 vendidos, 4,8; https://es.aliexpress.com/item/1005012942151887.html) y SAMODRA con entrada de latón $26.100 (156 vendidos, 4,7; https://es.aliexpress.com/item/1005004890146174.html). Ninguno baja de $25.000."
+    },
+    {
+     "origen": "made_in_china",
+     "nombre": "Tianyun (tianyun.en.made-in-china.com)",
+     "url": "https://tianyun.en.made-in-china.com/product/ZGrUYdTLsapb/China-Manual-Ultra-Thin-Toilet-Seat-Bidet-Modern-Design-Floor-Mounted-Non-Electric-Two-Nozzle-Bidet-Attachment.html",
+     "precio": 10,
+     "moneda": "USD",
+     "minimo": 100,
+     "envio_chile": "no publicado",
+     "dias": null,
+     "resenas": "no publicadas en la lista",
+     "contacto": {
+      "web": "https://tianyun.en.made-in-china.com",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma (botón de consulta de Made-in-China)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "ABS (lista)",
+      "peso": "sin confirmar",
+      "medidas": "ultrafino (título)",
+      "cierres_o_piezas": "dos boquillas",
+      "quejas": "sin reseñas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo la lista de resultados"
+     },
+     "puntaje": 0,
+     "nota": "US$10 FOB con mínimo de 100 unidades (US$1.000): más que toda la plata disponible. Garantía de 1 año según la lista. En Made-in-China todos los vistos piden 100 a 300 unidades."
     }
    ],
    "retail_chile": [
@@ -6889,13 +6982,58 @@
       "Dólar $1,000 (verificar el día de la compra). Hay que comprar 3 unidades antes de vender.",
       "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
      ]
+    },
+    "aliexpress_por_menor": {
+     "base": "SAMODRA $38.400 + IVA 19% estimado = $45.696, sin factura, precio de venta $54.990",
+     "ganancia_por_venta_clp": -17936,
+     "pasa": false,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": -13080,
+       "margen_1_pct": -23.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -21999
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": -20436,
+       "margen_1_pct": -37.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": -29355
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -35907,
+       "margen_1_pct": -65.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": -45111
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false
     }
    },
    "supuestos_cuentas": "chile: $14.790 (MercadoLibre, 1 unidad). importar: Xiamen Angel a CLP 10.914 (pasado a la calculadora como US$10,914 con dólar a $1.000 para respetar el precio en pesos que muestra Alibaba) con envío ESTIMADO, no cotizado: US$60 por 10 unidades y US$30 por 3. Cambia cuando la fábrica cotice el envío.",
    "costo_maximo_para_pasar": "Probado con ficha_decision.py el 2026-12-23 a $54.990: pasa con costo de $12.500 o menos por unidad (a $12.800 el pesimista pierde $3.011). A $14.790 pasaría solo vendiendo a $59.990.",
    "pasa_escenario_medio": true,
    "no_pierde_en_pesimista": false,
-   "resumen": "Con la calculadora nueva (envío real de Dropi) ningún proveedor encontrado pasa a $54.990: comprando 1 unidad en Chile a $14.790 se ganan $12.832 por venta en el escenario medio, pero el pesimista pierde $5.001 (tope $3.000); para pasar el costo debe ser $12.500 o menos. La única vía a ese costo es la fábrica Xiamen Angel (desde 2 unidades a CLP 10.914), pero su envío no está publicado y con envío estimado tampoco pasa; además el modelo de una boquilla está a $14.790 en MercadoLibre y Bizoni mismo vende ahí."
+   "resumen": "Con la calculadora nueva (envío real de Dropi) ningún proveedor encontrado pasa a $54.990: comprando 1 unidad en Chile a $14.790 se ganan $12.832 por venta en el escenario medio, pero el pesimista pierde $5.001 (tope $3.000); para pasar el costo debe ser $12.500 o menos. La única vía a ese costo es la fábrica Xiamen Angel (desde 2 unidades a CLP 10.914), pero su envío no está publicado y con envío estimado tampoco pasa; además el modelo de una boquilla está a $14.790 en MercadoLibre y Bizoni mismo vende ahí. Tarde: AliExpress al por menor parte en $25.500 y el más vendido está en $38.400 más IVA (la cuenta pierde); Made-in-China pide 100 unidades a US$10. Sigue sin aparecer nadie a $12.500 o menos: la única puerta es que Xiamen Angel conteste cuánto cobra el envío de 2 a 10 unidades."
   }
  ]
 }
