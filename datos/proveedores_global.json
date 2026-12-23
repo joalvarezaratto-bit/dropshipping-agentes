@@ -6367,6 +6367,535 @@
     "supuestos": "chile usa el precio de 10+ unidades: hay que comprar 10 ($169.920), así que la pérdida máxima real sería ~$229.920 con $60.000 de anuncios, no la que muestra la calculadora en modo Dropi. importar: 30 u de Lscolo, envío ESTIMADO US$145. Fanghong: 50 u, envío ESTIMADO US$240. Dólar $1.010."
    },
    "resumen": "Hay proveedor chileno con contacto (Builder, $16.992 desde 10 unidades) y la cuenta pasa a $54.990 solo si da factura, dato que no publica. El problema es la competencia: el mismo equipo de Builder parece ser el que se vende en MercadoLibre a $14.790, y uno casi igual al de Bizoni está en Falabella a $18.990; por la regla de mismo modelo, el Juez debería descartarlo."
+  },
+  {
+   "ganador": "G-043",
+   "fecha": "2026-12-23",
+   "nota": "Segunda lectura. Alibaba: la búsqueda pidió captcha (no se resolvió); se abrió la ficha ya conocida de Xiamen Angel y su lista de productos, que sí cargaron. CJ: pide verificación humana, no se revisó. Dropi (conector oficial, solo lectura): 7 resultados con 'bidet', todos duchas de mano tipo árabe; el adaptador bajo el asiento NO está. mayoristas.py: sin resultados útiles. Reseñas de 1 a 3 estrellas de MercadoLibre: la página de opiniones dio error, solo se leyeron las destacadas.",
+   "proveedores": [
+    {
+     "origen": "alibaba",
+     "nombre": "Xiamen Angel Sanitary Ware Co., Ltd. (fabricante, 7 años, Verified)",
+     "url": "https://www.alibaba.com/product-detail/x_1602064556932.html",
+     "precio": 10914,
+     "moneda": "CLP",
+     "minimo": 2,
+     "envio_chile": "no publicado: 'por definir, chatea con el proveedor'",
+     "dias": "despacho promedio de la fábrica 16,4 días (dato de su perfil); tránsito a Chile no publicado",
+     "resenas": "tienda 5/5 (40); puesto 5 en ventas de bidés; 96,2% despacho a tiempo; responde en ≤2 h; disputas 1,0%; este producto sin reseñas",
+     "contacto": {
+      "web": "https://angelbidet.en.alibaba.com/contactinfo.html",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma (botón 'Chatea ahora' / Contact Supplier en Alibaba); no publica correo ni WhatsApp"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "ABS (ficha)",
+      "peso": "sin confirmar",
+      "medidas": "8,1 mm de grosor (título); largo y ancho sin confirmar",
+      "cierres_o_piezas": "doble boquilla retráctil con autolimpieza; qué trae la caja (T, flexible) sin confirmar",
+      "quejas": "sin reseñas en la ficha",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "foto: cuerpo blanco con una perilla cromada lateral, parecido al de Bizoni; no hay ficha de Bizoni con material ni peso para comparar"
+     },
+     "puntaje": 3,
+     "nota": "CLP 10.914 c/u de 2 a 10 unidades; CLP 8.835 de 11 a 999 (precios que Alibaba muestra en pesos, leídos 2026-12-23). Es la única fábrica vista que vende desde 2 unidades. La misma fábrica tiene la ficha 1601274538778 (mínimo 50, CLP 8.939) con cUPC, 4 certificados de producto y 2 reportes de prueba. Factura chilena: no (importación). Garantía y envío: no publicados. SEC no aplica (no es eléctrico). Puntaje: ganancia 1 (con envío estimado no pasa), respuesta rápida 1, reportes de prueba 1."
+    },
+    {
+     "origen": "chile",
+     "nombre": "EshopAngie / GDPLUS en MercadoLibre (compra de 1 unidad)",
+     "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+     "precio": 14790,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "MercadoLibre (envío según la compra)",
+     "dias": null,
+     "resenas": "4,8 con 361 opiniones; +1.000 vendidos; 4º en Sets de Baño",
+     "contacto": {
+      "web": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma (preguntas de MercadoLibre)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "plástico (ficha)",
+      "peso": "sin confirmar",
+      "medidas": "0,7 cm de grosor",
+      "cierres_o_piezas": "kit de 5 piezas: T de 3/4\", flexible de 1/2\", manual, goma y teflón; una boquilla retráctil con 3 modos (no dice doble boquilla)",
+      "quejas": "opinión destacada (4 estrellas, 8 útiles): la T de 3/4\" no calzó con su conexión y tuvo que comprar otro conector; el WC quedó días desarmado",
+      "igual_que_el_caro": "no",
+      "prueba": "Bizoni anuncia doble boquilla; este tiene una sola boquilla con 3 modos"
+     },
+     "puntaje": 3,
+     "nota": "Responde la pregunta del turno: sí hay 1 unidad a $14.790 con IVA (bajo los $15.200 pedidos). Con doble boquilla: Bienok $15.190 (https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263, 5,0 con 10 opiniones, +100 vendidos). Factura: no publicada (en MercadoLibre se pide al comprar con datos de empresa; sin confirmar). Pero con la calculadora de hoy (envío real de Dropi) a $14.790 NO pasa: el pesimista pierde $5.001 por venta. Puntaje: ganancia 2, stock 1."
+    },
+    {
+     "origen": "aliexpress",
+     "nombre": "Shop1104635874 Store",
+     "url": "https://es.aliexpress.com/item/1005009561867194.html",
+     "precio": 33000,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído hoy",
+     "dias": null,
+     "resenas": "4,8 (42); 202 vendidos",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1104635874",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "sin confirmar",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "doble boquilla retráctil con autolimpieza",
+      "quejas": "ayer: etiqueta 'llegó dañado' (2 de 42)",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo foto parecida"
+     },
+     "puntaje": 0,
+     "nota": "Subió de $32.500 a $33.000 (tachado $65.956; IVA se calcula al final). Al por menor no sirve como costo."
+    }
+   ],
+   "retail_chile": [
+    {
+     "tienda": "MercadoLibre",
+     "url": "https://www.mercadolibre.cl/bidet-wc-inodoro-ajustable-universal-facil-instalacion/p/MLC45648453",
+     "precio": 14790,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-23",
+     "nota": "Sin cambio desde ayer. Bienok doble boquilla $15.190; AquaBreeze Niza doble boquilla +1.000 vendidos, 4,7 (307 opiniones); Vida Buenas 3,6."
+    },
+    {
+     "tienda": "MercadoLibre (Bizoni oficial)",
+     "url": "https://www.mercadolibre.cl/bidet-wc-universal-doble-boquilla-facil-instalacion-bizoni/up/MLCU4003940299",
+     "precio": 69990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-23",
+     "nota": "Bizoni también vende en MercadoLibre: $69.990 (tachado $89.990; $59.491 con cupón por seguir la tienda), +50 vendidos, 5,0 con 2 opiniones. Al lado del de $14.790 vende mucho menos."
+    },
+    {
+     "tienda": "Falabella, Paris, Ripley, Líder, Sodimac, Easy",
+     "url": "https://www.falabella.com/falabella-cl/product/149146202",
+     "precio": 18990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-22",
+     "nota": "No se repitieron hoy: vale la lectura de ayer (Falabella $18.990 el más barato)."
+    }
+   ],
+   "que_ofrece_bizoni": "Leído en bizoni.cl el 2026-12-23: $69.990 (tachado $89.990), '+1200 vendidos', 4,9 con 52 reseñas verificadas, envío gratis el mismo día en la Región Metropolitana y 2 a 5 días en regiones, botones en plateado o negro, la caja trae la T y las mangueras, promete instalación en 10 minutos sin gásfiter, pide 8,5 cm libres al lado derecho y la llave de agua a menos de 60 cm. No cobra por un equipo distinto: cobra por marca, envío el mismo día, reseñas e instrucciones claras.",
+   "mejor_chile": "MercadoLibre GDPLUS/EshopAngie: $14.790 por 1 unidad (una boquilla; Bienok doble boquilla $15.190); solo por la plataforma. Con teléfono publicado sigue siendo Builder: $16.992 desde 10 unidades, +56 9 8365 2547 (lectura de ayer).",
+   "mejor_afuera": "Xiamen Angel (Alibaba): CLP 10.914 c/u desde 2 unidades, CLP 8.835 desde 11; envío sin publicar; solo por la plataforma (Chatea ahora)",
+   "mensajes": [
+    {
+     "para": "Xiamen Angel Sanitary Ware (Alibaba, botón 'Chatea ahora' en https://www.alibaba.com/product-detail/x_1602064556932.html)",
+     "idioma": "en",
+     "texto": "Hello, I sell in Chile (online ads, cash on delivery). I am interested in your non-electric dual nozzle bidet attachment, ultra-slim 8.1 mm, white with chrome knob, NO logo (https://www.alibaba.com/product-detail/x_1602064556932.html). Please tell me: 1) price for 3, 10, 30 and 50 units; 2) shipping cost and delivery time to Santiago, Chile by courier (door to door), for 3 and for 10 units; 3) exact material of the body, the nozzles and the T-adapter (ABS? brass? plastic?), and the weight and size of one unit; 4) what is in the box: T-adapter size (we need 1/2 inch for Chilean toilet valves; do you include a 1/2 inch adapter?), hose length, screws, manual; 5) real photos and a video of the product working, not catalog pictures; 6) your leak / water pressure test report; 7) is the design free of patents so I can sell it under my own brand?; 8) warranty if a unit arrives broken or leaks; 9) can you ship in a neutral box with a Spanish manual? Thank you."
+    },
+    {
+     "para": "Builder / BuilderShop (+56 9 8365 2547, WhatsApp o formulario de buildershop.com) — mismo mensaje de ayer, con una pregunta nueva",
+     "idioma": "es",
+     "texto": "Hola, soy [nombre de la tienda]. Vendo por anuncios con pago contra entrega en todo Chile y me interesa su Bidet WC Ajustable CoreAqua (https://buildershop.com/products/bidet-wc-inodoro-ajustable-universal-facil-instalar-coreaqua). Quiero confirmar: 1) precio por 1, 3, 10 y 30 unidades (¿pueden llegar a $12.500 + IVA o menos por unidad?); 2) ¿tiene doble boquilla (trasera y frontal) o una sola?, ¿me mandan un video real?; 3) si dan factura; 4) stock y cada cuánto reponen; 5) en cuántos días despachan a Santiago; 6) garantía y qué pasa si llega roto o filtra; 7) material del cuerpo, de la boquilla y de la T, y peso; 8) la T es de 3/4\": ¿traen adaptador para llaves de 1/2\"? (un comprador de MercadoLibre reclamó que no le calzó); 9) si puedo revenderlo con mi propia tienda y fotos propias. Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 14790,
+     "ganancia_por_venta_clp": 15332,
+     "margen_pct": 27.9,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 14790,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 6418
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 18869,
+      "margen_pack_2_pct": 25.5,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 16393,
+      "margen_pedido_promedio_pct": 27.0,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 20187,
+       "margen_1_pct": 36.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 21249
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 12832,
+       "margen_1_pct": 23.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": 13893
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -5001,
+       "margen_1_pct": -9.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": -4933
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": false,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 18265,
+     "cpa_maximo_para_20pct_clp": 9467,
+     "plata": {
+      "muestra_clp": 22090,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82090,
+      "perdida_maxima_clp": 82090
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 122652
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "chile_sin_factura": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 14790,
+     "ganancia_por_venta_clp": 12970,
+     "margen_pct": 23.6,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 14790,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 8780
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 14146,
+      "margen_pack_2_pct": 19.1,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 13323,
+      "margen_pedido_promedio_pct": 22.0,
+      "pasa_con_oferta2": false,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 17826,
+       "margen_1_pct": 32.4,
+       "ganancia_pedido_promedio_con_oferta2_clp": 18179
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 10470,
+       "margen_1_pct": 19.0,
+       "ganancia_pedido_promedio_con_oferta2_clp": 10823
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -5001,
+       "margen_1_pct": -9.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": -4933
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 16376,
+     "cpa_maximo_para_20pct_clp": 7578,
+     "plata": {
+      "muestra_clp": 22090,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82090,
+      "perdida_maxima_clp": 82090
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 103761
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Sin factura del proveedor: el IVA de la compra no se descuenta.",
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "importar": {
+     "modo": "importar",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 20128,
+     "ganancia_por_venta_clp": 10846,
+     "margen_pct": 19.7,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": false,
+     "detalle_por_venta": {
+      "costo_unitario": 20128,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 5566
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 9898,
+      "margen_pack_2_pct": 13.4,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 10562,
+      "margen_pedido_promedio_pct": 17.4,
+      "pasa_con_oferta2": false,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 15702,
+       "margen_1_pct": 28.6,
+       "ganancia_pedido_promedio_con_oferta2_clp": 15418
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 8346,
+       "margen_1_pct": 15.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 8062
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -10339,
+       "margen_1_pct": -18.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -11872
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 14677,
+     "cpa_maximo_para_20pct_clp": 5878,
+     "plata": {
+      "muestra_clp": 30838,
+      "stock_clp": 201277,
+      "unidades_stock": 10,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 292114,
+      "perdida_maxima_clp": 292114
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 86769
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$169 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $1,000 (verificar el día de la compra). Hay que comprar 10 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    },
+    "importar_3_unidades": {
+     "modo": "importar",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 24888,
+     "ganancia_por_venta_clp": 6846,
+     "margen_pct": 12.4,
+     "pasa": false,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": false,
+     "detalle_por_venta": {
+      "costo_unitario": 24888,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 4806
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 1898,
+      "margen_pack_2_pct": 2.6,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 5362,
+      "margen_pedido_promedio_pct": 8.8,
+      "pasa_con_oferta2": false,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 11702,
+       "margen_1_pct": 21.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": 10218
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 4346,
+       "margen_1_pct": 7.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 2862
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -15099,
+       "margen_1_pct": -27.5,
+       "ganancia_pedido_promedio_con_oferta2_clp": -18060
+      }
+     },
+     "pasa_escenario_medio": false,
+     "no_pierde_en_pesimista": false,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 11477,
+     "cpa_maximo_para_20pct_clp": 2678,
+     "plata": {
+      "muestra_clp": 30838,
+      "stock_clp": 74663,
+      "unidades_stock": 3,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 165501,
+      "perdida_maxima_clp": 165501
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 54769
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Compra de US$63 (≤ US$500): solo IVA 19%, sin arancel.",
+      "Dólar $1,000 (verificar el día de la compra). Hay que comprar 3 unidades antes de vender.",
+      "Contra entrega con stock propio: hay que guardar el stock y despachar con un servicio que cobre al recibir (verificar costo real)."
+     ]
+    }
+   },
+   "supuestos_cuentas": "chile: $14.790 (MercadoLibre, 1 unidad). importar: Xiamen Angel a CLP 10.914 (pasado a la calculadora como US$10,914 con dólar a $1.000 para respetar el precio en pesos que muestra Alibaba) con envío ESTIMADO, no cotizado: US$60 por 10 unidades y US$30 por 3. Cambia cuando la fábrica cotice el envío.",
+   "costo_maximo_para_pasar": "Probado con ficha_decision.py el 2026-12-23 a $54.990: pasa con costo de $12.500 o menos por unidad (a $12.800 el pesimista pierde $3.011). A $14.790 pasaría solo vendiendo a $59.990.",
+   "pasa_escenario_medio": true,
+   "no_pierde_en_pesimista": false,
+   "resumen": "Con la calculadora nueva (envío real de Dropi) ningún proveedor encontrado pasa a $54.990: comprando 1 unidad en Chile a $14.790 se ganan $12.832 por venta en el escenario medio, pero el pesimista pierde $5.001 (tope $3.000); para pasar el costo debe ser $12.500 o menos. La única vía a ese costo es la fábrica Xiamen Angel (desde 2 unidades a CLP 10.914), pero su envío no está publicado y con envío estimado tampoco pasa; además el modelo de una boquilla está a $14.790 en MercadoLibre y Bizoni mismo vende ahí."
   }
  ]
 }
