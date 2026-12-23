@@ -7932,12 +7932,21 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 16990,
    "techo": 6796,
    "techo_sin_factura": 6141,
    "prov": [],
-   "cruzado": "2026-12-23"
+   "cruzado": "2026-12-23",
+   "afuera_costo": {
+    "c": 120904,
+    "url": "https://es.aliexpress.com/item/1005012661839018.html",
+    "nota": "AliExpress 2026-12-23: único paquete de 100 perchas de terciopelo visto, $101.600 + IVA; hay otro aviso de 10/20/50/100 desde $14.000 sin abrir la opción de 100. 100 ganchos pesan varios kilos: volumi",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $120.904 por unidad puesto en Chile (AliExpress 2026-12-23: único paquete de 100 perchas de terciopelo visto, $101.600 + IVA; h) y ni vendiéndolo al precio del más vendido ($16.990) da: podría costar hasta $6.141",
+   "costo_visto": 120904
   },
   {
    "id": "MLC27966990",
@@ -8200,7 +8209,7 @@
    "cat": "MLC1613",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 11370,
    "techo": 4497,
    "techo_sin_factura": 3779,
@@ -8221,7 +8230,16 @@
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el de Dropi ($5.400) es 1 organizador de 3 niveles y no 3 esquineros; afuera nunca se miró"
-   }
+   },
+   "afuera_costo": {
+    "c": 7854,
+    "url": "https://es.aliexpress.com/item/1005009419050034.html",
+    "nota": "AliExpress 2026-12-23: opción de 3 esquineros triangulares adhesivos, plástico, $6.600 + IVA; nota 3,1 con 16 opiniones, 7 dicen material endeble y que el adhesivo se despega. Medidas sin confirmar",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $7.854 por unidad puesto en Chile (AliExpress 2026-12-23: opción de 3 esquineros triangulares adhesivos, plástico, $6.600 + I) y a $11.370, que es a lo que ya se vende, podría costar hasta $3.779",
+   "costo_visto": 7854
   },
   {
    "id": "MLCU4172147071",
@@ -9007,10 +9025,20 @@
    "cat": "MLC22867",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 16721,
    "techo": 6688,
-   "techo_sin_factura": 6028
+   "techo_sin_factura": 6028,
+   "afuera_costo": {
+    "c": 18683,
+    "url": "https://es.aliexpress.com/item/1005011525131126.html",
+    "nota": "AliExpress 2026-12-23: cámara de auto de 3 canales 1080p con WiFi, la más barata de la búsqueda, $15.700 + IVA (31 vendidos); la de 3K+ vendidos sale $19.100 + IVA. Pantalla de 2 pulgadas y material s",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $18.683 por unidad puesto en Chile (AliExpress 2026-12-23: cámara de auto de 3 canales 1080p con WiFi, la más barata de la bús) y ni vendiéndolo al precio del más vendido ($16.721) da: podría costar hasta $6.028",
+   "costo_visto": 18683
   },
   {
    "id": "MLCU3949275272",
@@ -9412,10 +9440,20 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 29315,
    "techo": 11033,
-   "techo_sin_factura": 9272
+   "techo_sin_factura": 9272,
+   "afuera_costo": {
+    "c": 46099,
+    "url": "https://es.aliexpress.com/item/1005011626307376.html",
+    "nota": "AliExpress 2026-12-23: partidor 12V con compresor de aire, el más barato de 12 vistos, $38.739 + IVA (862 vendidos); los demás $39.900 a $137.400. 24V sin confirmar",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $46.099 por unidad puesto en Chile (AliExpress 2026-12-23: partidor 12V con compresor de aire, el más barato de 12 vistos, $38) y ni vendiéndolo al precio del más vendido ($29.315) da: podría costar hasta $9.272",
+   "costo_visto": 46099
   },
   {
    "id": "MLC46012533",
@@ -9508,10 +9546,20 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 15990,
    "techo": 6396,
-   "techo_sin_factura": 5721
+   "techo_sin_factura": 5721,
+   "afuera_costo": {
+    "c": 17731,
+    "url": "https://es.aliexpress.com/item/1005012924175565.html",
+    "nota": "AliExpress 2026-12-23: inflador portátil inalámbrico con pantalla $14.900 + IVA (1K+ vendidos); con cable $15.500 + IVA (9K+ vendidos). No se sabe si el de MercadoLibre es con cable o batería",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $17.731 por unidad puesto en Chile (AliExpress 2026-12-23: inflador portátil inalámbrico con pantalla $14.900 + IVA (1K+ vendi) y ni vendiéndolo al precio del más vendido ($15.990) da: podría costar hasta $5.721",
+   "costo_visto": 17731
   },
   {
    "id": "MLC67320454",
@@ -10374,7 +10422,7 @@
    "cat": "MLC403648",
    "com": 17.0,
    "f": "2026-12-23",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 14590,
    "techo": 5587,
    "techo_sin_factura": 4695,
@@ -10392,7 +10440,16 @@
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró diciendo que traerlo de afuera cuesta más, pero nadie lo miró. Ojo: son tubos de metal de unos 3 kg"
-   }
+   },
+   "afuera_costo": {
+    "c": 14875,
+    "url": "https://es.aliexpress.com/item/1005005509473052.html",
+    "nota": "AliExpress 2026-12-23: aro de 2 m para arco de globos, de plástico, $12.500 + IVA (87 vendidos); otro de 2 m a $13.900; los de metal desde $22.400. Material del de MercadoLibre sin confirmar",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $14.875 por unidad puesto en Chile (AliExpress 2026-12-23: aro de 2 m para arco de globos, de plástico, $12.500 + IVA (87 vend) y a $14.590, que es a lo que ya se vende, podría costar hasta $4.695",
+   "costo_visto": 14875
   },
   {
    "id": "MLCU1632731014",
@@ -10701,8 +10758,8 @@
   "piso_confirmado": 12,
   "en_duda": 11,
   "pistas_abiertas": 8,
-  "para_buscar_afuera": 4,
-  "cerrados": 31,
+  "para_buscar_afuera": 2,
+  "cerrados": 37,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },

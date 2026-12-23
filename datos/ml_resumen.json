@@ -7,8 +7,8 @@
  "piso_confirmado": 12,
  "en_duda": 11,
  "pistas_abiertas": 8,
- "para_buscar_afuera": 4,
- "cerrados": 31,
+ "para_buscar_afuera": 2,
+ "cerrados": 37,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
@@ -49,15 +49,6 @@
    "url": "https://articulo.mercadolibre.cl/MLC-1493463917-_JM"
   },
   {
-   "id": "MLC64982593",
-   "t": "Pack X3 Esquinero Organizador Para Ducha Esquineros Ducha Marca Bathland Repisa ",
-   "p": 13980,
-   "piso": 11370,
-   "v": 1000,
-   "estado": "afuera",
-   "url": "https://www.mercadolibre.cl/p/MLC64982593"
-  },
-  {
    "id": "MLC53265618",
    "t": "Pack 2 Toallas de Baño Casa Nerola 140 x 70 cm 100% Algodón 500 GSM Gris Oscuro ",
    "p": 27990,
@@ -92,6 +83,15 @@
    "v": 5000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/p/MLC27346344"
+  },
+  {
+   "id": "MLC49385987",
+   "t": "Pack 2 Lámparas de Sal del Himalaya con Luz Cálida y Base de Madera",
+   "p": 18990,
+   "piso": 13578,
+   "v": 5000,
+   "estado": "afuera",
+   "url": "https://www.mercadolibre.cl/p/MLC49385987"
   }
  ],
  "ultimos": [
@@ -154,6 +154,24 @@
    "url": "https://www.mercadolibre.cl/p/MLC37016793"
   },
   {
+   "id": "MLC64982593",
+   "t": "Pack X3 Esquinero Organizador Para Ducha Esquineros Ducha Marca Bathland Repisa ",
+   "lista": 13980,
+   "piso": 11370,
+   "v": 1000,
+   "techo": 4497,
+   "costo": 7854,
+   "pista": null,
+   "rival": "Organizador de Ducha BathLand Esquinero Negro con Adhesivos de Metal",
+   "igual": "si",
+   "por": 3,
+   "rival_p": 3790,
+   "distinto": null,
+   "por_que": "traerlo de afuera cuesta $7.854 por unidad puesto en Chile (AliExpress 2026-12-23: opción de 3 esquineros triangulares adhesivos, plástico, $6.600 + I) y a $11.370, que es a lo que ya se vende, podría costar hasta $3.779",
+   "f": "2026-12-23",
+   "url": "https://www.mercadolibre.cl/p/MLC64982593"
+  },
+  {
    "id": "MLC36276766",
    "t": "Mascara Soldar Fotosensible Cintillo Acolchado Con Guantes",
    "lista": 11990,
@@ -174,6 +192,24 @@
    "por_que": "la máscara fotosensible con guantes se vende desde $7.101 (+100) y sola desde $6.683 (+1.000); a ese precio tendría que costar $2.078 o menos. En Dropi cuesta $7.900 (quedan 5) y $9.000; el mayorista la tiene con guantes a $13.020",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC36276766"
+  },
+  {
+   "id": "MLC64866273",
+   "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2 Metros Color Dorado T",
+   "lista": 14990,
+   "piso": 14590,
+   "v": 1000,
+   "techo": 5587,
+   "costo": 14875,
+   "pista": null,
+   "rival": "Base Estructura Circular Arco De Globos Decoraciones Aro 2m",
+   "igual": "si",
+   "por": null,
+   "rival_p": null,
+   "distinto": null,
+   "por_que": "traerlo de afuera cuesta $14.875 por unidad puesto en Chile (AliExpress 2026-12-23: aro de 2 m para arco de globos, de plástico, $12.500 + IVA (87 vend) y a $14.590, que es a lo que ya se vende, podría costar hasta $4.695",
+   "f": "2026-12-23",
+   "url": "https://www.mercadolibre.cl/p/MLC64866273"
   },
   {
    "id": "MLCU5355389025",
