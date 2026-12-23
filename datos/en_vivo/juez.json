@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -64,8 +64,19 @@
      "que": "Defiendo un descartado (G-037)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-23T20:28:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T20:28:35Z",
+     "que": "Reviso candidatos y fichas del turno"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos; defendí G-037 (sigue descartado)",
- "actualizado": "2026-12-23T16:30:20Z"
+ "haciendo": "Reviso candidatos y fichas del turno",
+ "actualizado": "2026-12-23T20:28:35Z"
 }
