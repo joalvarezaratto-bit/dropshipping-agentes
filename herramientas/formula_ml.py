@@ -1,69 +1,207 @@
 #!/usr/bin/env python3
-"""Fórmula de ganancia por unidad en MercadoLibre (manuales/mercadolibre.md, sección 2).
+"""Cuenta para vender en MercadoLibre (canal principal desde 2026-12-23; manuales/mercadolibre.md, sección 2).
 
-Es la MISMA cuenta que cuenta() y envioML() de panel_viejo.html: si cambia una, cambia la otra.
-P = precio de venta con IVA, C = costo puesto en Chile con IVA.
+En MercadoLibre no hay anuncio por pedido ni rechazo en la puerta: se paga comisión, envío, algo de publicidad y devoluciones.
+Pero el producto hay que TENERLO: se compran unidades antes de vender (o se despacha uno mismo en menos de 24 horas).
+P = precio de venta con IVA, C = costo de cada unidad puesta en Chile, con IVA.
 
-Uso:
-  python3 herramientas/formula_ml.py 14990 3800            # con y sin factura
-  python3 herramientas/formula_ml.py 14990 3800 --pesado   # envío de producto pesado
-  python3 herramientas/formula_ml.py --techo 24990         # costo máximo que pasa
-Responde en JSON para que los agentes lo copien tal cual.
+  python3 herramientas/formula_ml.py 14990 3800                         → ganancia con y sin factura (comisión 17%, hasta 0,3 kg)
+  python3 herramientas/formula_ml.py 14990 3800 --comision 15 --peso 0.4 → con la comisión de su categoría y su peso embalado
+  python3 herramientas/formula_ml.py 24990 --usd 3.2 --envio_usd 25 --unidades 10 --dolar 1039  → comprando afuera (suma envío e IVA)
+  python3 herramientas/formula_ml.py 24990 --clp 6341 --envio_clp 40000 --unidades 5           → lo mismo cuando AliExpress o Alibaba muestran pesos
+  python3 herramientas/formula_ml.py 14990 3800 --unidades 6            → además: plata que hay que poner y cuántas ventas la recuperan
+  python3 herramientas/formula_ml.py --techo 24990 [--comision 15] [--peso 0.4]   → hasta cuánto puede costar la unidad
+  python3 herramientas/formula_ml.py --tabla [--comision 15]            → costo máximo para cada precio típico
+  python3 herramientas/formula_ml.py --comision_de "organizadores"      → comisión leída en la página oficial para esa categoría
+
+Datos OFICIALES leídos el 2026-12-23 (mercadolibre.cl/ayuda/40538 y mercadolibre.cl/landing/costos-de-venta):
+- Envío que paga el vendedor (reputación verde o sin reputación, producto nuevo), según peso y precio: tabla ENVIO de abajo.
+  Desde $19.990 el envío gratis es obligatorio y cuesta mucho más que bajo ese precio.
+- Comisión de la publicación clásica: entre 8% y 17% según la categoría exacta (datos/ml_comisiones.json). Si no se sabe, 17%.
+ESTIMADOS de la agencia (manual, mentores): publicidad 6% del precio, devoluciones 2%.
+Escenario MALO (ESTIMADO): un rival baja y hay que vender 10% más barato, publicidad 10%, devoluciones 4%, sin factura.
+IVA: se paga el de la venta; el de la compra se descuenta solo si el proveedor da factura chilena (--factura o "con_factura").
+  Comprando afuera en plataformas (hasta US$500) se cuenta SIN descuento: es lo prudente, falta confirmarlo con contador.
+
+REGLA para "pasa": gana >= 20% del precio y >= $3.000 por venta en el escenario normal, el costo es <= 40% del precio,
+  y en el escenario malo pierde como máximo $3.000 por venta. Son los mismos números del dueño (2026-12-14 y 2026-12-17).
+  Su regla de precio $45.000–60.000 nació para los anuncios con pago contra entrega; para MercadoLibre la cuenta se informa
+  igual bajo ese precio ("pasa_cuenta") y "en_rango_dueno" dice si además está en su rango. Solo él cambia esa regla.
+Con los valores por defecto da lo mismo que cuenta() y envioML() de panel_viejo.html.
 """
-import json
-import sys
+import argparse, json, math, os, re, sys, unicodedata
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+COMISIONES = os.path.join(RAIZ, "datos", "ml_comisiones.json")
+# (peso máximo en kg, precio < $9.990, $9.990–19.989, desde $19.990). Leída el 2026-12-23 en mercadolibre.cl/ayuda/40538
+ENVIO = [(0.3, 800, 1000, 3050), (0.5, 810, 1020, 3150), (1, 830, 1040, 3250), (1.5, 850, 1060, 3400), (2, 870, 1080, 3600),
+         (3, 900, 1100, 3950), (4, 1040, 1280, 4550), (5, 1180, 1460, 4900), (6, 1330, 1640, 5200), (8, 1470, 1820, 5800),
+         (10, 1590, 1990, 6200), (15, 1740, 2290, 7200), (20, 1890, 2590, 8500), (25, 2040, 2890, 10000), (30, 2190, 3190, 13050)]
+COMISION, ADS, DEV = 17.0, 0.06, 0.02
+MALO = dict(baja_precio=0.10, ads=0.10, dev=0.04)
+TOPE_PRUEBA = 75000      # pérdida máxima por prueba (dueño, 2026-12-14): la compra de unidades no debe pasar de esto
+RANGO_DUENO = (45000, 60000)
 
 
-def envio_ml(P, pesado=False):
-    if P < 9990:
-        return 850 if pesado else 800
-    if P < 19990:
-        return 1060 if pesado else 1000
-    return 3400 if pesado else 3050
+def envio_ml(P, pesado=False, peso=None):
+    """Lo que descuenta MercadoLibre por el envío. `peso` = kg del paquete ya embalado (manda el mayor entre real y volumétrico)."""
+    if peso is None:
+        peso = 1.5 if pesado else 0.3
+    col = 1 if P < 9990 else 2 if P < 19990 else 3
+    for fila in ENVIO:
+        if peso <= fila[0]:
+            return fila[col]
+    return ENVIO[-1][col]
 
 
-def cuenta(P, C, factura=True, pesado=False):
+def cuenta(P, C, factura=True, pesado=False, comision=COMISION, peso=None, ads=ADS, dev=DEV):
     iva_v = P * 0.19 / 1.19
     iva_c = C * 0.19 / 1.19 if factura else 0
-    com, env, ads, dev = P * 0.17, envio_ml(P, pesado), P * 0.06, P * 0.02
-    g = P - (iva_v - iva_c) - com - env - ads - dev - C
+    com, env = P * comision / 100, envio_ml(P, pesado, peso)
+    g = P - (iva_v - iva_c) - com - env - P * ads - P * dev - C
     return {
         "precio_venta_clp": P,
         "costo_clp": C,
         "ganancia_clp": round(g),
         "margen_pct": round(g / P * 100, 1) if P else 0,
         "pasa": g >= P * 0.2 and g >= 3000 and C <= P * 0.4,
+        "detalle": {"iva_neto": round(iva_v - iva_c), "comision": round(com), "envio": env, "publicidad": round(P * ads), "devoluciones": round(P * dev)},
     }
 
 
-def techo(P, factura=True, pesado=False):
-    """Costo máximo (con IVA) con el que P todavía pasa la fórmula."""
+def malo(P, C, comision=COMISION, peso=None, pesado=False):
+    """Escenario malo (ESTIMADO): 10% más barato, publicidad 10%, devoluciones 4%, sin factura."""
+    P2 = round(P * (1 - MALO["baja_precio"]))
+    r = cuenta(P2, C, False, pesado, comision, peso, MALO["ads"], MALO["dev"])
+    return {"precio_venta_clp": P2, "ganancia_clp": r["ganancia_clp"], "margen_pct": r["margen_pct"]}
+
+
+def evalua(P, C, factura=True, pesado=False, comision=COMISION, peso=None):
+    n, m = cuenta(P, C, factura, pesado, comision, peso), malo(P, C, comision, peso, pesado)
+    aguanta = m["ganancia_clp"] >= -3000
+    return {**n, "malo": m, "aguanta_malo": aguanta, "pasa_cuenta": n["pasa"] and aguanta,
+            "en_rango_dueno": RANGO_DUENO[0] <= P <= RANGO_DUENO[1]}
+
+
+def techo(P, factura=True, pesado=False, comision=COMISION, peso=None, con_malo=False):
+    """Costo máximo (con IVA) con el que P todavía pasa. con_malo=True exige además aguantar el escenario malo."""
+    ok = (lambda c: evalua(P, c, factura, pesado, comision, peso)["pasa_cuenta"]) if con_malo else (lambda c: cuenta(P, c, factura, pesado, comision, peso)["pasa"])
     lo, hi = 0, int(P * 0.4)
-    if not cuenta(P, 0, factura, pesado)["pasa"]:
+    if not ok(0):
         return 0
     while lo < hi:
         mid = (lo + hi + 1) // 2
-        if cuenta(P, mid, factura, pesado)["pasa"]:
+        if ok(mid):
             lo = mid
         else:
             hi = mid - 1
     return lo
 
 
+def _plano(t):
+    t = unicodedata.normalize("NFD", t.lower())
+    return "".join(c for c in t if unicodedata.category(c) != "Mn")
+
+
+def comision_de(texto):
+    """Busca en datos/ml_comisiones.json (leído de la página oficial). Devuelve [(categoría, clásica %, premium %)]."""
+    if not os.path.exists(COMISIONES):
+        return []
+    with open(COMISIONES, encoding="utf-8") as f:
+        d = json.load(f)
+    pal = [w.rstrip("s") for w in re.findall(r"[a-z0-9]+", _plano(texto)) if len(w) > 2]
+    out = [(c["categoria"], c["clasica_pct"], c["premium_pct"]) for c in d["categorias"] if pal and all(w in _plano(c["categoria"]) for w in pal)]
+    return out
+
+
+def importar(usd, envio_usd, unidades, dolar):
+    """Costo por unidad puesta en Chile comprando afuera: (producto + envío) + IVA 19%. Hasta US$500 no hay arancel (Aduana, 2025-10)."""
+    total_usd = usd * unidades + envio_usd
+    cif = total_usd * dolar
+    formal = total_usd > 500
+    arancel, agente = (cif * 0.06, 120000) if formal else (0, 0)
+    clp = (cif + arancel) * 1.19 + agente
+    nota = []
+    if formal:
+        nota.append(f"Compra de US${total_usd:.0f} (> US$500): importación formal, se suma arancel 6% y agente de aduana ~$120.000 (ESTIMADO).")
+    nota.append(f"Dólar ${dolar:,.0f} (verificar el día de la compra). IVA 19% incluido; se cuenta sin descuento de IVA (prudente).".replace(",", "."))
+    return clp / unidades, round(clp), nota
+
+
 def main(argv):
-    pesado = "--pesado" in argv
-    args = [a for a in argv if not a.startswith("--")]
-    if "--techo" in argv:
-        P = int(args[0])
-        print(json.dumps({"precio_venta_clp": P, "techo_con_factura_clp": techo(P, True, pesado),
-                          "techo_sin_factura_clp": techo(P, False, pesado)}, ensure_ascii=False))
+    ap = argparse.ArgumentParser(description="Cuenta para vender en MercadoLibre")
+    ap.add_argument("precio", nargs="?", type=int)
+    ap.add_argument("costo", nargs="?", type=int, help="costo por unidad puesta en Chile, con IVA")
+    ap.add_argument("--techo", type=int, metavar="PRECIO")
+    ap.add_argument("--tabla", action="store_true")
+    ap.add_argument("--comision_de", metavar="TEXTO")
+    ap.add_argument("--comision", type=float, default=COMISION, help="%% de la publicación clásica en su categoría (si no se sabe: 17)")
+    ap.add_argument("--peso", type=float, help="kg del paquete embalado (si no se da: 0,3)")
+    ap.add_argument("--pesado", action="store_true", help="igual que --peso 1.5")
+    ap.add_argument("--usd", type=float, help="precio por unidad en dólares (comprando afuera)")
+    ap.add_argument("--envio_usd", type=float, default=0, help="envío de TODO el pedido en dólares")
+    ap.add_argument("--clp", type=float, help="lo mismo que --usd pero en pesos, como muestran los precios AliExpress y Alibaba en Chile")
+    ap.add_argument("--envio_clp", type=float, default=0, help="envío de TODO el pedido en pesos")
+    ap.add_argument("--dolar", type=float, default=950)
+    ap.add_argument("--unidades", type=int, default=0, help="cuántas unidades se comprarían")
+    a = ap.parse_args(argv)
+    if a.clp is not None:                      # precios de afuera mostrados en pesos: se pasan a dólares solo para saber si supera US$500
+        a.usd, a.envio_usd = a.clp / a.dolar, a.envio_usd + a.envio_clp / a.dolar
+    k = dict(pesado=a.pesado, comision=a.comision, peso=a.peso)
+
+    if a.comision_de:
+        r = comision_de(a.comision_de)
+        print(json.dumps({"busqueda": a.comision_de, "fuente": "mercadolibre.cl/landing/costos-de-venta, leído 2026-12-23 (una subcategoría por rubro: confirmar la exacta en esa página)",
+                          "categorias": [{"categoria": c, "clasica_pct": x, "premium_pct": y} for c, x, y in r[:25]]}, ensure_ascii=False, indent=1))
         return
-    P, C = int(args[0]), int(args[1])
-    cf, sf = cuenta(P, C, True, pesado), cuenta(P, C, False, pesado)
-    print(json.dumps({"precio_venta_clp": P, "costo_clp": C,
-                      "con_factura": {k: cf[k] for k in ("ganancia_clp", "margen_pct", "pasa")},
-                      "sin_factura": {k: sf[k] for k in ("ganancia_clp", "margen_pct", "pasa")},
-                      "techo_con_factura_clp": techo(P, True, pesado)}, ensure_ascii=False))
+    if a.tabla:
+        filas = [{"precio": P, "costo_max_sin_factura": techo(P, False, **k), "costo_max_con_factura": techo(P, True, **k),
+                  "costo_max_que_aguanta_el_malo": techo(P, False, con_malo=True, **k), "envio_ml": envio_ml(P, a.pesado, a.peso)}
+                 for P in (12990, 14990, 17990, 19990, 24990, 29990, 34990, 39990, 44990, 49990, 59990)]
+        print(json.dumps({"comision_pct": a.comision, "peso_kg": a.peso or (1.5 if a.pesado else 0.3), "tabla": filas}, ensure_ascii=False, indent=1))
+        return
+    if a.techo:
+        P = a.techo
+        print(json.dumps({"precio_venta_clp": P, "comision_pct": a.comision, "techo_con_factura_clp": techo(P, True, **k),
+                          "techo_sin_factura_clp": techo(P, False, **k), "techo_que_aguanta_el_malo_clp": techo(P, False, con_malo=True, **k)}, ensure_ascii=False))
+        return
+    if a.precio is None:
+        ap.error("falta el precio")
+    P, notas, compra = a.precio, [], None
+    if a.usd is not None:
+        if not a.unidades:
+            ap.error("comprando afuera hay que decir --unidades")
+        c_unit, total, notas = importar(a.usd, a.envio_usd, a.unidades, a.dolar)
+        C = round(c_unit)
+        compra = total
+    elif a.costo is None:
+        ap.error("falta el costo (o --usd)")
+    else:
+        C = a.costo
+        compra = C * a.unidades if a.unidades else None
+    cf, sf = evalua(P, C, True, **k), evalua(P, C, False, **k)
+    corto = lambda r: {x: r[x] for x in ("ganancia_clp", "margen_pct", "pasa")}
+    out = {"precio_venta_clp": P, "costo_clp": C, "comision_pct": a.comision, "envio_ml_clp": envio_ml(P, a.pesado, a.peso)}
+    if a.usd is None:
+        out["con_factura"] = corto(cf)
+    out["sin_factura"] = corto(sf)
+    out["malo"] = sf["malo"]
+    base = sf if a.usd is not None else cf
+    out.update(aguanta_malo=sf["aguanta_malo"], pasa_cuenta=(sf if a.usd is not None else cf)["pasa_cuenta"],
+               pasa_cuenta_sin_factura=sf["pasa_cuenta"], en_rango_dueno=base["en_rango_dueno"],
+               techo_con_factura_clp=techo(P, True, **k), techo_sin_factura_clp=techo(P, False, **k), detalle=sf["detalle"])
+    if compra:
+        g = sf["ganancia_clp"]
+        queda = P - sum(sf["detalle"].values())      # lo que entra por cada venta antes de descontar el costo del producto
+        out["compra"] = {"unidades": a.unidades, "plata_que_hay_que_poner_clp": compra, "cabe_en_una_prueba": compra <= TOPE_PRUEBA,
+                         "ventas_para_recuperar_la_plata": math.ceil(compra / queda) if queda > 0 else None,
+                         "ganancia_si_se_venden_todas_clp": g * a.unidades,
+                         "si_no_se_vende_ninguna": f"quedan {a.unidades} unidades compradas por ${compra:,.0f}".replace(",", ".")}
+    if notas:
+        out["notas"] = notas
+    if not out["en_rango_dueno"]:
+        out.setdefault("notas", []).append("Precio fuera del rango $45.000–60.000 del dueño (regla hecha para anuncios). Para MercadoLibre decide él si se mantiene.")
+    print(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

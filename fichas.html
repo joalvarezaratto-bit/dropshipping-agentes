@@ -53,10 +53,10 @@ nav a{flex:none;padding:8px 14px;border-radius:99px;text-decoration:none;color:v
 .kan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:start}.col{background:var(--pista);border-radius:14px;padding:12px;min-width:0}.col h3 b{color:var(--muted);font-weight:600}.col>.sub{margin:0 0 8px;font-size:13px}
 .tk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}.tkq{font-size:12px;color:var(--muted);display:flex;gap:5px}.tkq em{margin-left:auto;font-style:normal;font-weight:700;color:var(--ink)}.tkt{font-size:15px;line-height:1.35;margin:3px 0}.col.hecho .tkt{font-size:14px}.tks{font-size:13px;color:var(--muted);line-height:1.35;display:block}a.tks{color:var(--accent);margin-top:4px}.vacio{padding:14px 4px;color:var(--muted);font-size:14px}
 .camino{display:flex;align-items:center;gap:8px}.paso{flex:1;text-align:center}.paso>span:first-child{font-size:22px}.paso b{display:block;font-size:26px;line-height:1.2}.fl{color:var(--muted);font-size:20px}
-.hb{display:grid;grid-template-columns:minmax(110px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:7px 0}.hb div{height:14px}.hb i{display:block;height:14px;max-width:100%;background:var(--serie);border-radius:0 4px 4px 0}.hb b{text-align:right}.hb.gana i{background:var(--bien)}.hb.gana{font-weight:700}
+.hb{display:grid;grid-template-columns:minmax(110px,200px) 1fr 64px;gap:10px;align-items:center;font-size:14px;margin:7px 0}.hb div{height:14px}.hb i{display:block;height:14px;max-width:100%;background:var(--serie);border-radius:0 4px 4px 0}.hb b{text-align:right}.hb.gana i{background:var(--bien)}.hb.gana{font-weight:700}.hb.cuesta i{background:var(--muted)}.mlp{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.mlp .hb{grid-template-columns:minmax(110px,190px) 1fr 72px}
 .ops{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin:12px 0}.op{border:1px solid var(--line);border-radius:12px;padding:14px}.op img{width:100%;height:200px;object-fit:contain;background:#fff;border-radius:8px;display:block;margin-bottom:10px}.op .res{font-size:17px;font-weight:700;margin:6px 0}
 #tip{display:none;position:fixed;z-index:9;max-width:260px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;pointer-events:none}
-@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.dos,.kan{grid-template-columns:minmax(0,1fr)}.camino{flex-direction:column;gap:2px}.fl{transform:rotate(90deg)}.hb{grid-template-columns:112px 1fr 58px}.hn{width:92px}nav{gap:2px}nav a{padding:8px 9px;font-size:14px}nav .em{display:none}.op .res{font-size:16px}}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.dos,.kan{grid-template-columns:minmax(0,1fr)}.camino{flex-direction:column;gap:2px}.fl{transform:rotate(90deg)}.hb{grid-template-columns:112px 1fr 58px}.mlp .hb{grid-template-columns:104px 1fr 62px}.hn{width:92px}nav{gap:2px}nav a{padding:8px 9px;font-size:14px}nav .em{display:none}.op .res{font-size:16px}}
 .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}.fotos figure{margin:0}.fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block;background:#fff}.fotos figcaption{font-size:13px;color:var(--muted);margin-top:4px}
 </style>
 </head>
@@ -85,7 +85,10 @@ nav a{flex:none;padding:8px 14px;border-radius:99px;text-decoration:none;color:v
 </div>
 
 <div id="t-productos" hidden>
-<h2>El camino de un producto</h2>
+<h2>MercadoLibre <span class="sub">(lo más vendido, conseguido por fuera)</span></h2>
+<div class="card camino" id="mlcamino"></div>
+<div id="mlcaza"></div>
+<h2>El camino de un producto <span class="sub">(anuncios y pago al recibir)</span></h2>
 <div class="card camino" id="camino"></div>
 <h2>En la mira <span class="sub">(todavía sin aprobar)</span></h2>
 <div id="mira"></div>
@@ -196,7 +199,7 @@ function ficha(f){
  ${rv.length?`<p class="sub">Cayeron por una regla antigua y hoy pasarían la cuenta: ${rv.map(x=>esc(x.nombre)).join("; ")}. El Cazador los revisa de nuevo.</p>`:""}
  <p class="sub">Es solo la cuenta: no mira si otra tienda vende más barato ni lo legal. Causas clasificadas por palabras, como guía.</p></div>`})();
 (async()=>{const M=await j("en_la_mira.json",{productos:[]});const ps=M.productos||[],ul=(t,a)=>(a||[]).length?`<p><b>${t}</b></p><ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:"";
- $("mira").innerHTML=(ps.length?ps.map(p=>{const q=p.calidad||{};return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(p.nombre)}</b><span class="sub">${esc(p.id)} · ${esc(p.fecha)} · se vendería a ${clp(p.precio_venta_clp)}</span></div><p>${esc(p.por_que)}</p>
+ $("mira").innerHTML=(ps.length?ps.map(p=>{const q=p.calidad||{};return `<div class="card"><div class="row" style="justify-content:space-between"><b>${esc(p.nombre)}</b><span class="sub">${esc(p.id)} · ${esc(p.fecha)} · se vendería a ${clp(p.precio_venta_clp)}${p.canal=="mercadolibre"?" en MercadoLibre":""}</span></div><p>${esc(p.por_que)}</p>
  <div class="ops">${(p.opciones||[]).map(o=>`<div class="op">${o.foto?`<img loading="lazy" alt="Foto del proveedor: ${esc(o.nombre)}" src="${esc(/wixstatic/.test(o.foto)?o.foto+"/v1/fill/w_500,h_500,al_c,q_80/f.jpg":o.foto)}" onerror="this.remove()">`:""}<b>${esc(o.nombre)}</b><div class="res ${o.pasa?"ok":"warn"}">${o.pasa?"✓ Pasa la cuenta":"✕ No pasa todavía"}</div>${plata(p.precio_venta_clp,o.costo_clp,o.ganancia_medio)||`<p>Cuesta ${clp(o.costo_clp)} y te quedan ${clp(o.ganancia_medio)}</p>`}<p class="sub">Si todo sale mal: <b>${o.pesimista<0?"pierdes "+clp(-o.pesimista):"ganas "+clp(o.pesimista)}</b><br>Compra mínima: <b>${clp(o.minimo_clp)}</b><br>${link(o.url)}</p></div>`).join("")}</div>
  ${(p.fotos||[]).length?`<div class="fotos">${p.fotos.map(x=>`<figure><img loading="lazy" alt="${esc(x.que)}" src="${esc(/wixstatic/.test(x.url)?x.url+"/v1/fill/w_400,h_400,al_c,q_80/f.jpg":x.url)}" onerror="this.parentNode.remove()"><figcaption>${esc(x.que)}</figcaption></figure>`).join("")}</div>`:""}
  <p><b>Calidad:</b> ¿igual que el caro? <b>${esc(q.igual_que_el_caro||"sin confirmar")}</b>. ${esc(q.nuestro||"")}</p>
@@ -217,6 +220,6 @@ function ficha(f){
  ${(a.ganadores||[]).length?`<p><b>Anuncios que llevan más tiempo:</b></p><ul>${a.ganadores.map(g=>`<li>${esc(g.tienda)} desde ${esc(g.desde)} · ${esc(g.formato)} · “${esc(g.gancho)}” · ${esc(g.oferta)} ${link(g.url)}</li>`).join("")}</ul>`:""}
  </details></div>`}).join("")})();
 </script>
-<script src="tablero.js?v=2"></script>
+<script src="tablero.js?v=3"></script>
 </body>
 </html>

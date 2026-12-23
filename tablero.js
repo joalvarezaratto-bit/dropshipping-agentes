@@ -2,7 +2,7 @@
 (()=>{
 const DIA=864e5,HORA=36e5;
 const AG={
- cazador:{ic:"🔎",n:"Cazador",hace:"Busca productos que ya se venden",dias:[[0,30],[3,30],[6,30],[9,30],[12,30],[15,30],[18,30],[21,30]],cada:"cada 3 horas",mac:true},
+ cazador:{ic:"🔎",n:"Cazador",hace:"Busca lo más vendido de MercadoLibre y dónde conseguirlo más barato",dias:[[0,30],[3,30],[6,30],[9,30],[12,30],[15,30],[18,30],[21,30]],cada:"cada 3 horas",mac:true},
  buscador:{ic:"📦",n:"Buscador de proveedores",hace:"Encuentra quién lo vende barato y de buena calidad",dias:[[11,9],[19,9]],cada:"11:00 y 19:00",mac:true},
  analista:{ic:"⭐",n:"Analista",hace:"Lee reseñas y anuncios de la competencia",dias:[[14,12],[22,12]],cada:"14:00 y 22:00",mac:true},
  juez:{ic:"⚖️",n:"Juez",hace:"Hace la cuenta y aprueba o descarta",utc:[0,4,8,12,16,20].map(h=>[h,28]),cada:"cada 4 horas"},
@@ -22,7 +22,7 @@ const horarios=(a,d0)=>(a.dias?a.dias.map(([h,m])=>d0+h*HORA+m*6e4):a.utc.map(([
 
 let D={},filtro="todos";
 async function cargar(){
- const L=[["ca","caza.json",{rondas:[],candidatos:[]}],["pr","proveedores_global.json",{lecturas:[]}],["re","registro.json",{turnos:[]}],["es","escuela.json",{clases:[],temas:[]}],["an","analisis.json",{productos:[]}],["ga","ganadores.json",{productos:[]}],["fi","fichas.json",{fichas:[]}],["mi","en_la_mira.json",{productos:[]}],["ep","en_espera.json",{productos:[]}],["pi","pistas.json",{pistas:[]}],["pm","piso_ml.json",{productos:[]}],["ba","bases.json",{bloques:[]}],["sa","salud.json",null],["cs","causas.json",null]];
+ const L=[["ca","caza.json",{rondas:[],candidatos:[]}],["pr","proveedores_global.json",{lecturas:[]}],["re","registro.json",{turnos:[]}],["es","escuela.json",{clases:[],temas:[]}],["an","analisis.json",{productos:[]}],["ga","ganadores.json",{productos:[]}],["fi","fichas.json",{fichas:[]}],["mi","en_la_mira.json",{productos:[]}],["ep","en_espera.json",{productos:[]}],["pi","pistas.json",{pistas:[]}],["pm","piso_ml.json",{productos:[]}],["ba","bases.json",{bloques:[]}],["sa","salud.json",null],["cs","causas.json",null],["ml","ml_resumen.json",null]];
  const v=await Promise.all(L.map(x=>j(x[1],x[2])));L.forEach((x,i)=>D[x[0]]=v[i]);await vivos();
 }
 async function vivos(){const k=Object.keys(AG),v=await Promise.all(k.map(a=>j("en_vivo/"+a+".json",null)));D.vivo=Object.fromEntries(k.map((a,i)=>[a,v[i]]))}
@@ -49,6 +49,7 @@ function tareas(){
  (D.ga.productos||[]).forEach(p=>{if(p.estado=="busca_proveedor")add("hacer","buscador","Buscar proveedor de "+p.nombre,p.id,{pri:1});if(p.estado=="falta")add("hacer","juez","Cerrar la ficha de "+p.nombre,p.id,{pri:1})});
  (D.pi.pistas||[]).filter(p=>(p.estado||"pendiente")=="pendiente").forEach(p=>add("hacer","cazador","Buscar: "+p.buscar,"Pista que dejó otro agente",{pri:2}));
  (D.pm.productos||[]).filter(p=>p.estado=="abierto").forEach(p=>add("hacer","cazador","Buscar a quién comprarle: "+corto(p.titulo,60),`+${p.vendidos} vendidos a ${clp(p.precio)} · sirve si cuesta hasta ${clp(p.costo_max)}`,{pri:3,url:p.url||(p.id?"https://www.mercadolibre.cl/p/"+p.id:"")}));
+ ((D.ml||{}).pendientes||[]).forEach(p=>add("hacer","cazador",(p.estado=="afuera"?"Buscar en AliExpress y Alibaba: ":p.estado=="pista"?"Comparar con el proveedor: ":"Ver a cuánto se vende de verdad: ")+corto(p.t,60),`+${(p.v||0).toLocaleString("es-CL")} vendidos en MercadoLibre · en la lista a ${clp(p.p)}`,{pri:2,url:p.url}));
  (D.ep.productos||[]).filter(p=>p.estado=="esperando").forEach(p=>add(p.revisar<=hoy?"hacer":"espera","cazador","Revisar de nuevo: "+p.nombre,p.motivo,{pri:2,fecha:p.revisar}));
  const tm=D.es.temas||[];if(tm.length)add(D.es.ultima_fecha==hoy?"espera":"hacer","escuela","Próxima clase: "+tm[(D.es.clases||[]).length%tm.length],"",{pri:2,fecha:new Date(Date.parse(hoy)+DIA).toISOString().slice(0,10)});
  const desde=Date.now()-2*DIA;
@@ -72,8 +73,8 @@ function pintarHoy(){
  const P=D.mi.productos||[],L=(D.fi.fichas||[]).filter(f=>f.veredicto=="LISTO").length,sem=(D.ca.rondas||[]).filter(r=>chile(r.fecha,r.hora)>now-7*DIA);
  $("resumen").className="hero "+(tar.length?"tarde":act.length?"activo":"listo");
  $("resumen").innerHTML=`<b>${tar.length?`${tar.map(e=>e.a.n).join(" y ")}: atrasado${tar.length>1?"s":""}`:act.length?`${act.map(e=>e.a.n).join(" y ")} trabajando ahora`:"El equipo está al día"}</b><span>${tar.length?(tar.some(e=>e.a.mac)?"Suele pasar cuando el Mac está apagado o dormido. Al prenderlo sigue solo.":"El próximo turno lo recupera."):act.length?esc(act[0].v.haciendo):`El próximo en trabajar es ${px.a.n}, en ${dura(px.prox-now)}.`}</span>`;
- $("kpis").innerHTML=[["Anuncios revisados","esta semana",sem.reduce((s,r)=>s+(+r.leidos||0),0).toLocaleString("es-CL"),"productos"],["Productos en la mira","aún sin aprobar",P.length,"productos"],["Listos para decidir",L?"míralos en Productos":"ninguno todavía",L,"productos"],["Tareas del equipo","por hacer",T.filter(x=>x.col=="hacer"&&x.q!="tu").length,"tareas"]].map(([a,b,n,h])=>`<a class="kpi" href="#${h}"><span>${a}</span><b>${n}</b><span>${b}</span></a>`).join("");
- $("agentes").innerHTML=Object.entries(E).map(([k,e])=>{const m=T.filter(x=>x.q==k&&x.col=="hacer").sort((a,b)=>a.pri-b.pri),fijo={cazador:"Buscar productos nuevos",buscador:"Esperar el próximo producto aprobado",analista:"Esperar el próximo producto",juez:"Revisar lo que traiga el Cazador",escuela:"La clase de mañana"}[k],esp=T.find(x=>x.q==k&&x.col=="espera");
+ $("kpis").innerHTML=[D.ml?["Más vendidos de MercadoLibre","revisados",D.ml.productos_guardados,"productos"]:["Anuncios revisados","esta semana",sem.reduce((s,r)=>s+(+r.leidos||0),0).toLocaleString("es-CL"),"productos"],["Productos en la mira","aún sin aprobar",P.length,"productos"],["Listos para decidir",L?"míralos en Productos":"ninguno todavía",L,"productos"],["Tareas del equipo","por hacer",T.filter(x=>x.col=="hacer"&&x.q!="tu").length,"tareas"]].map(([a,b,n,h])=>`<a class="kpi" href="#${h}"><span>${a}</span><b>${n}</b><span>${b}</span></a>`).join("");
+ $("agentes").innerHTML=Object.entries(E).map(([k,e])=>{const m=T.filter(x=>x.q==k&&x.col=="hacer").sort((a,b)=>a.pri-b.pri),fijo={cazador:"Buscar lo más vendido en MercadoLibre",buscador:"Esperar el próximo producto aprobado",analista:"Esperar el próximo producto",juez:"Revisar lo que traiga el Cazador",escuela:"La clase de mañana"}[k],esp=T.find(x=>x.q==k&&x.col=="espera");
   return `<article class="ag ${e.cls}"><header><span class="ic" aria-hidden="true">${e.a.ic}</span><div><b>${e.a.n}</b><span class="sub">${e.a.hace}</span></div></header><div class="est ${e.cls}">${e.txt}</div>
   <dl>${e.trabaja?`<dt>Ahora</dt><dd>${esc(e.v.haciendo)}</dd>`:""}<dt>Tarea asignada</dt><dd>${esc(corto(m[0]?m[0].t:k=="escuela"&&esp?esp.t:fijo,120))}${m.length>1?` <button class="lk" data-ver="${k}">y ${m.length-1} más</button>`:""}</dd>
   <dt>Lo último${e.u?` · ${e.u.aprox?fdia(e.u.t):cuando(e.u.t)}`:""}</dt><dd>${esc(corto(e.u&&e.u.r||"Sin registro todavía",130))}</dd></dl>
@@ -92,6 +93,14 @@ function pintarHoy(){
 function pintarProductos(){
  const an=(D.ca.rondas||[]).reduce((s,r)=>s+(+r.leidos||0),0),F=D.fi.fichas||[];
  $("camino").innerHTML=[["🔎",an.toLocaleString("es-CL"),"anuncios mirados"],["🧐",(D.ga.productos||[]).length,"productos estudiados"],["🧮",F.length,"con todas las cuentas"],["✅",F.filter(f=>f.veredicto=="LISTO").length,"listos para decidir"]].map(([i,n,t])=>`<div class="paso"><span aria-hidden="true">${i}</span><b>${n}</b><span class="sub">${t}</span></div>`).join('<div class="fl" aria-hidden="true">→</div>');
+ // MercadoLibre (canal principal): embudo y los últimos revisados, con barras de precio contra costo
+ const M=D.ml;
+ if(M&&$("mlcamino")){
+  $("mlcamino").innerHTML=[["🗂️",M.categorias_leidas,"categorías leídas"],["🛒",M.productos_guardados,"más vendidos guardados"],["🔍",M.con_piso,"con el precio real revisado"],["✅",M.a_la_mira,"pasan la cuenta"]].map(([i,n,t])=>`<div class="paso"><span aria-hidden="true">${i}</span><b>${n}</b><span class="sub">${t}</span></div>`).join('<div class="fl" aria-hidden="true">→</div>');
+  const fila=(n,v,mx,c)=>v==null?"":`<div class="hb ${c||""}"><span>${n}</span><div><i style="width:${Math.min(100,Math.max(v,0)/mx*100)}%"></i></div><b>${clp(v)}</b></div>`;
+  const uno=p=>{const mx=Math.max(p.lista||0,p.piso||0,p.costo||0,1);return `<div class="mlp"><div class="row" style="justify-content:space-between"><b>${esc(corto(p.t,64))}</b><span class="sub">+${(p.v||0).toLocaleString("es-CL")} vendidos</span></div>${fila("Precio del más vendido",p.lista,mx)}${fila("El más barato que vende",p.piso,mx)}${fila("Podría costarnos hasta",p.techo,mx,"gana")}${fila("Cuesta conseguirlo",p.costo,mx,"cuesta")}<p class="sub">${esc(String(p.por_que||"").replace(/^./,c=>c.toUpperCase()))}. ${link(p.url)}</p></div>`};
+  const U=M.ultimos||[],u=M.uso_hoy||{},t=M.tope_dia||{};
+  $("mlcaza").innerHTML=`<div class="card"><p>${esc(M.nota||"")}</p>${U.slice(0,3).map(uno).join("")||`<p class="sub">Todavía sin productos revisados.</p>`}${U.length>3?`<details><summary>Ver ${U.length-3} más</summary>${U.slice(3).map(uno).join("")}</details>`:""}<p class="sub">Hoy el equipo abrió ${(u.paginas||0)+(u.busquedas||0)} páginas de MercadoLibre (se pone un tope de ${(t.paginas||0)+(t.busquedas||0)} al día para mirar como una persona). Datos del ${esc(M.fecha)}.</p></div>`}
  const c=((D.cs||{}).causas||[]).filter(x=>x.ganadores).sort((a,b)=>b.ganadores-a.ganadores),m=Math.max(...c.map(x=>x.ganadores),1);
  $("porque").innerHTML=c.map(x=>`<div class="hb"><span>${esc(x.causa)}</span><div><i style="width:${x.ganadores/m*100}%"></i></div><b>${x.ganadores}</b></div>`).join("")}
 // Globo de ayuda

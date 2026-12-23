@@ -80,8 +80,21 @@ def parecido_barato(p, lista, termino):
     return mejor
 
 
+def cupo_ml(usar=0):
+    """Tope diario de páginas de MercadoLibre, compartido con ml_caza.py (cada búsqueda de aquí abre 2 páginas). Si no se puede leer, no frena."""
+    try:
+        import ml_caza
+        return (ml_caza.contar("busquedas", usar) if usar else ml_caza.cupo())["busquedas"]
+    except Exception:
+        return 999
+
+
 def siguiente(n):
     from urllib.parse import quote
+    n = min(n, cupo_ml() // 2)
+    if n <= 0:
+        print("Hoy ya se llegó al tope diario de páginas de MercadoLibre (python3 herramientas/ml_caza.py cupo). No abras más búsquedas hoy.")
+        return
     d = cargar()
     banco = json.load(open(os.path.join(RAIZ, "datos", "banco_busquedas.json"), encoding="utf-8"))["terminos"]
     vistas = {}
@@ -111,6 +124,7 @@ def anotar(termino):
     if len(partes) != 2:
         sys.exit("faltan las dos listas separadas por una línea ---")
     A, B = leer(partes[0]), leer(partes[1])
+    cupo_ml(2)
     if not B:
         sys.exit("la lista B está vacía: sin ella no se sabe el precio más barato (no se anotó nada)")
     d = cargar()
@@ -172,7 +186,12 @@ def barrido():
             n += 1
             print(f"  ABIERTO {c[3]} ${int(c[2])} · +{c[0]} vendidos · {t[:62]} → si cuesta ≤ ${tope}")
     guardar(d)
-    print(n, "abiertos nuevos")
+    hechas = sum(1 for b in d["busquedas"].values() if b.get("fecha") == HOY and b.get("rapido") and not b.get("contada"))
+    for b in d["busquedas"].values():
+        if b.get("fecha") == HOY and b.get("rapido"):
+            b["contada"] = True
+    guardar(d)
+    print(n, "abiertos nuevos · páginas de MercadoLibre que quedan hoy:", cupo_ml(2 * hechas) if hechas else cupo_ml())
 
 
 def abiertos():

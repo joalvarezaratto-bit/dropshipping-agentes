@@ -3,6 +3,8 @@
 > Base: el método de **Raimundo Cannobbio** (ET Brands, `mentores/cannobbio.md`; sobre todo la entrevista Haciendola E78). Se completa con Mr. Click (reputación y postventa), Mark Builds Brands (orden de fotos y título), Koenig/Pecka (ortografía y descuentos), Biaheza (compra de prueba), Ben Heath (cuándo tocar los anuncios) y St-Germain (reglas de corte).
 > Las cifras de Cannobbio son autodeclaradas. Lo que dice "**[agencia]**" es una adaptación nuestra.
 > **Lo leen:** Cazador, Analista de marketplaces, Analista de margen, Fijador de precios, Curador de diseño, Publicador, Juez y Director.
+> **Desde el 2026-12-23 MercadoLibre es el canal principal (decisión del dueño).** Ese día se volvieron a leer los costos oficiales: la tabla de envío está igual y ahora tenemos la **comisión de cada rubro** en `datos/ml_comisiones.json` (335 rubros). La cuenta la hace `herramientas/formula_ml.py`; la búsqueda de productos, `herramientas/ml_caza.py`.
+>
 > **Actualizado el 2026-11-30** con las reglas oficiales de ML Chile (sección 8) y con tres vendedores chilenos reales: Cossio, Rodríguez y Saavedra (`mentores/vendedores-ml-chile.md`). Si una cifra oficial contradice a un mentor, **manda la oficial**.
 
 ## 1. Qué productos buscamos
@@ -28,7 +30,7 @@
 - Margen de contribución ≥ 20%, ojalá 25–30%.
 
 **Costos de vender en ML** (~30% del precio, Cannobbio). Verificar siempre en la calculadora oficial de ML.
-- Comisión: en publicación clásica, **8–17% según la categoría** (oficial). Usamos 17% para ser prudentes hasta ver el % exacto en la calculadora. **[agencia]**
+- Comisión: en publicación clásica, **8–17% según la categoría** (oficial). Desde el 2026-12-23 usamos la del rubro: `python3 herramientas/formula_ml.py --comision_de "<rubro>"` (ej.: organización y cocina 14%, mascotas e iluminación 15%, juguetes y textiles 16%, herramientas 12%). Dentro de un rubro puede cambiar 1 o 2 puntos: antes de publicar se confirma la categoría exacta en mercadolibre.cl/landing/costos-de-venta. Si el rubro no está, 17%. **[agencia]**
 - Envío (oficial, reputación verde o sin reputación, producto nuevo; tabla de la sección 8):
   - **Siempre pagamos un cargo**, aunque el comprador pague el despacho.
   - Precio de $9.990 a $19.989: **$1.000** hasta 0,3 kg y $1.060 entre 1 y 1,5 kg.
@@ -40,12 +42,16 @@
 **Fórmula de ganancia por unidad** (P = precio con IVA, C = costo con IVA) **[agencia]**:
 ```
 IVA a pagar       = P × 0,19/1,19  −  (C × 0,19/1,19 si el proveedor da factura; si no, 0)
-Ganancia/unidad   = P − IVA a pagar − P×17% (comisión) − envío − P×6% (Ads) − P×2% (devoluciones) − C
+Ganancia/unidad   = P − IVA a pagar − P×comisión del rubro − envío − P×6% (Ads) − P×2% (devoluciones) − C
 ```
+Con la herramienta: `python3 herramientas/formula_ml.py <P> <C> --comision <%> --peso <kg> --unidades <cuántas se compran>`. Además muestra el **escenario malo** (hay que bajar el precio 10%, la publicidad sube a 10%, las devoluciones a 4% y no hay factura; son supuestos nuestros, no datos) y cuánta plata hay que poner.
 **Se aprueba solo si:**
 - ganancia/unidad ≥ **20% de P**;
 - ganancia/unidad ≥ **$3.000** (regla del Juez);
-- **C ≤ 40% de P**.
+- **C ≤ 40% de P**;
+- en el escenario malo pierde **como máximo $3.000** por venta (misma tolerancia que el dueño fijó para anuncios).
+
+**P es el piso, no el precio del más vendido** (2026-12-23): el parecido más barato que ya vendió 100 o más. En 22 categorías revisadas ese día, el más vendido costaba hasta 3 veces el piso (pelota de pilates: $15.990 el más vendido, $6.590 el piso).
 
 Si el proveedor no da factura, recalcular sin descontar su IVA. Muchas veces por eso no da.
 
@@ -204,7 +210,7 @@ Español chileno, sin faltas de ortografía (Koenig/Pecka) y corta (Biaheza).
 - **Premium:** cobra 11–21% y da hasta 12 cuotas sin interés. La página oficial no dice que Premium dé más exposición **[no verificado]**.
 - **Gratuita:** exposición baja, dura 60 días y permite como máximo 5 ventas al año. No sirve.
 - Publicar no cuesta nada. El precio mínimo es $1.100.
-- El % exacto de nuestra categoría solo se ve en la calculadora con sesión iniciada. Mientras no se confirme, la fórmula usa 17%.
+- El % de cada rubro está en `datos/ml_comisiones.json` (leído el 2026-12-23 en el buscador "Cargos por venta" de la página oficial de costos, sin iniciar sesión). Si un rubro no está, la fórmula usa 17%.
 - **[agencia]** Partir con **Clásica**: es la más barata, y Premium solo agrega cuotas.
 
 **Cómo se ordena el buscador** ([posicionar](https://vendedores.mercadolibre.cl/nota/como-posicionar-tus-productos-en-los-listados)). ML no publica la fórmula, pero nombra estos factores:
@@ -336,7 +342,7 @@ Verificar de nuevo antes de publicar, porque ML las cambia.
 
 | Tema | Regla | Fuente |
 |---|---|---|
-| Comisión | Clásica 8–17% y Premium 11–21%, según la categoría. Publicar es gratis. El % exacto está en la calculadora. | mercadolibre.cl/ayuda/costos-de-vender-un-producto_870 · mercadolibre.cl/landing/costos-de-venta |
+| Comisión | Clásica 8–17% y Premium 11–21%, según la categoría (releído el 2026-12-23; por rubro en `datos/ml_comisiones.json`). Publicar es gratis. | mercadolibre.cl/ayuda/costos-de-vender-un-producto_870 · mercadolibre.cl/landing/costos-de-venta |
 | Envío que paga el vendedor (verde o sin reputación, hasta 0,3 kg) | $800 si el precio es menor a $9.990; $1.000 entre $9.990 y $19.989; **$3.050 desde $19.990** (ahí el envío gratis es obligatorio). Se cobra por el mayor entre el peso real y el volumétrico. | mercadolibre.cl/ayuda/40538 · /ayuda/16467 · /ayuda/costos-de-envios_3667 |
 | Flex | Exige reputación amarilla o verde y repartidor propio o externo. ML paga $2.890–3.090 por envío bajo $19.990. | vendedores.mercadolibre.cl/nota/envios-flex-tarifas |
 | Full | ML aprueba la entrada. Almacenamiento diario desde $0,83 por unidad chica. Cargo extra por stock con más de 4 meses. | envios.mercadolibre.cl/mercado-envios-full |

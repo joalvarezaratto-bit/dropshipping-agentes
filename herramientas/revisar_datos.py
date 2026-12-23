@@ -174,9 +174,18 @@ if rondas:
           "el Mac estaba apagado o la tarea dropi-equipo-grande falló")
     vacias = 0
     for r in reversed(rondas):
-        if r.get("candidatos"):
+        m = r.get("mercadolibre")          # ronda de MercadoLibre (desde 2026-12-23): encontrar = dejar algo "a la mira"
+        if r.get("candidatos") or (isinstance(m, dict) and m.get("a_la_mira")):
             break
         vacias += 1
+    if any(r.get("mercadolibre") == "bloqueado" for r in rondas[-3:]):
+        p("grave", "Cazador", "MercadoLibre pidió verificación o captcha: los agentes dejaron de abrirlo",
+          "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
+    ml = leer("ml_caza.json") or {}
+    hoy_ml = (ml.get("uso") or {}).get(dt.date.today().isoformat(), {})
+    if hoy_ml.get("paginas", 0) + hoy_ml.get("busquedas", 0) > 75:
+        p("aviso", "Cazador", f"hoy se abrieron {hoy_ml.get('paginas', 0) + hoy_ml.get('busquedas', 0)} páginas de MercadoLibre (tope 60)",
+          "respetar `ml_caza.py cupo` antes de abrir MercadoLibre")
     if vacias >= 6:
         p("aviso", "Cazador", f"{vacias} búsquedas seguidas sin candidatos", "cambiar de método (tiendas seguidas, pistas, otra categoría)")
 if reg:

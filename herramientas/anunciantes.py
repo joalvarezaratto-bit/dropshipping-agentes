@@ -4,7 +4,7 @@
 Parte de QUIÉN está pagando muchos anuncios de UN producto hace meses, no de una categoría. Dos tipos de búsqueda en la
 Biblioteca de anuncios de Meta: frases de PROBLEMA ("cansado de…") y el dominio de una TIENDA (muestra su producto estrella).
 
-  python3 herramientas/anunciantes.py ronda                      → qué tipo de ronda toca (2 de cada 3: anunciantes)
+  python3 herramientas/anunciantes.py ronda                      → qué tipo de ronda toca (2 de cada 3: mercadolibre, mientras quede cupo del día; la otra alterna anunciantes y barrido)
   python3 herramientas/anunciantes.py siguiente 10 [--pais CL]   → las direcciones que tocan (mitad frases, mitad tiendas)
   python3 herramientas/anunciantes.py leer <<'FIN'               → pega lo que devolvió herramientas/meta_anunciantes.js (varias páginas juntas)
   python3 herramientas/anunciantes.py abiertos                   → lo que falta revisar, el más fuerte primero
@@ -97,9 +97,22 @@ def siguiente(n, pais):
 
 
 def ronda():
+    """Qué tipo de ronda toca. Desde 2026-12-23 el canal principal es MercadoLibre (dueño): 2 de cada 3 rondas parten de lo más vendido ahí;
+    la tercera se alterna entre anunciantes y barrido (el camino de anuncios + contra entrega sigue, pero en segundo lugar)."""
     r = json.load(open(os.path.join(RAIZ, "datos", "caza.json"), encoding="utf-8"))["rondas"]
-    dos = [x.get("tipo") for x in r[-2:]]
-    print("barrido" if dos == ["anunciantes", "anunciantes"] else "anunciantes")
+    tipos = [x.get("tipo") for x in r]
+    try:                           # MercadoLibre tiene tope diario de páginas (ml_caza.TOPE_DIA): sin cupo, toca otra ronda
+        import ml_caza
+        cup = ml_caza.cupo()
+    except Exception:
+        cup = {"alcanza": True, "busquedas": 999}
+    if tipos[-2:] != ["mercadolibre", "mercadolibre"]:
+        if cup["alcanza"]:
+            print("mercadolibre")
+            return
+    otras = [t for t in tipos if t in ("anunciantes", "barrido")]
+    # el barrido abre 12 páginas de búsqueda de MercadoLibre: sin cupo, anunciantes
+    print("barrido" if otras and otras[-1] == "anunciantes" and cup["busquedas"] >= 12 else "anunciantes")
 
 
 def leer():

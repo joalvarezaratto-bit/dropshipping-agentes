@@ -1,0 +1,1693 @@
+{
+ "nota": "Comisión por venta en MercadoLibre Chile según la categoría. Se leyó UNA subcategoría de cada rubro: dentro de un mismo rubro puede cambiar 1 o 2 puntos (ej. visto: 'Herramientas para Vehículos' 14% en una y 12% en otra). Antes de decidir un producto, confirma su categoría exacta en la página oficial.",
+ "fuente": "https://www.mercadolibre.cl/landing/costos-de-venta (buscador 'Cargos por venta')",
+ "fecha": "2026-12-23",
+ "clasica": "6 cuotas sin interés, exposición alta",
+ "premium": "12 cuotas sin interés, exposición máxima",
+ "sin_leer": [
+  "Alimentos y Bebidas",
+  "Vestuario y Calzado",
+  "Salud y Equipamiento Médico",
+  "Libros, Revistas y Comics",
+  "Música y Películas",
+  "Entradas para Eventos",
+  "Antigüedades y Colecciones"
+ ],
+ "categorias": [
+  {
+   "categoria": "Accesorios para Vehículos - Acc. para Motos y Cuatrimotos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Accesorios Náuticos",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Accesorios de Auto y Camioneta",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Accesorios para Línea Pesada",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Audio para Vehículos",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Accesorios para Vehículos - GNC",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Herramientas para Vehículos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Limpieza de Vehículos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Llantas y Accesorios",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Lubricantes y Fluidos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Motos",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Navegadores GPS para Vehículos",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Neumáticos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Otros",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Performance",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Repuestos Autos y Camionetas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Repuestos Motos y Cuatrimotos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Repuestos Náuticos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Repuestos de Línea Pesada",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Seguridad Vehicular",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Servicio de Mantención",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Accesorios para Vehículos - Tuning",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Agro - Agricultura de Precisión",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Almacenaje",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Animales",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Agro - Apicultura",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Energia Renovable",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Agro - Fertilizantes",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Agro - Herramientas de Trabajo",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Infraestructura Rural",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Insumos Agrícolas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Agro - Insumos Ganaderos",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Agro - Lubricantes y Fluidos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Agro - Maquinaria Agrícola",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Agro - Maquinaria Forrajera",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Agro - Otros",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Agro - Producción Animal",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Agro - Protección de Cultivos",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Agro - Repuestos Maquinaria Agrícola",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Agro - Riego",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Agro - Semillas",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Arte, Librería y Cordonería - Arte y Manualidades",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Arte, Librería y Cordonería - Artículos de Cordonería",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Arte, Librería y Cordonería - Librería",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Arte, Librería y Cordonería - Otros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Bebés - Andadores y Vehículos de Bebés",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Bebés - Articulos de Maternidad",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Artículos de Bebé para Baños",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Chupetes y Mordedores",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Comida para Bebés",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Bebés - Corrales",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Dormitorio del Bebé",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Higiene y Cuidado del Bebé",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Bebés - Juegos y Juguetes para Bebés",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Lactancia y Alimentación",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Paseo del Bebé",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Bebés - Salud del Bebé",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Seguridad para Bebés",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Bebés - Vestuario para Bebés",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Artefactos para el Cabello",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Artículos de Peluquería",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Barbería",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Cuidado de la Piel",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Cuidado del Cabello",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Depilación",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Farmacia",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Higiene Personal",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Manicura y Pedicura",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Maquillaje",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Otros",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Perfumes",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Belleza y Cuidado Personal - Tratamientos de Belleza",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Celulares y Telefonía - Accesorios para Celulares",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Celulares y Telefonía - Celulares y Smartphones",
+   "clasica_pct": 10,
+   "premium_pct": 12
+  },
+  {
+   "categoria": "Celulares y Telefonía - Handies y Radiofrecuencia",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Celulares y Telefonía - Lentes",
+   "clasica_pct": 9,
+   "premium_pct": 13
+  },
+  {
+   "categoria": "Celulares y Telefonía - Otros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Celulares y Telefonía - Repuestos para Celulares",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Celulares y Telefonía - Smartwatches y Accesorios",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Celulares y Telefonía - Tarifadores y Cabinas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Celulares y Telefonía - Telefonía Fija e Inalámbrica",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Celulares y Telefonía - Telefonía IP",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Accesorios de Antiestática",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Computación - Accesorios para PC Gaming",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Almacenamiento",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Cables y Hubs USB",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Componentes de PC",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Conectividad y Redes",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Criptomonedas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Computación - Estabilizadores y UPS",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Gift Cards",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Computación - Impresión",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Computación - Lectores y Scanners",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Computación - Limpieza y Cuidado de PCs",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Monitores y Accesorios",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Notebooks y Accesorios",
+   "clasica_pct": 9,
+   "premium_pct": 11
+  },
+  {
+   "categoria": "Computación - Otros",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - PC de Escritorio",
+   "clasica_pct": 9,
+   "premium_pct": 11
+  },
+  {
+   "categoria": "Computación - Palms y PDA's",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Periféricos de PC",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Proyectores y Telones",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Software",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Computación - Tablets y Accesorios",
+   "clasica_pct": 9,
+   "premium_pct": 11
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Accesorios para Consolas",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Accesorios para PC Gaming",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Consolas",
+   "clasica_pct": 12,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Otros",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Pinballs y Arcade",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Repuestos para Consolas",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Consolas y Videojuegos - Videojuegos",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Construcción - Aberturas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Construcción - Accesorios de Construcción",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Electricidad",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Gasfitería",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Maquinarias para Construcción",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Materiales de Obra",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Construcción - Mobiliario para Baños",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Mobiliario para Cocinas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Otros",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Construcción - Pinturería",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Construcción - Pisos y Revestimientos",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Accesorios para Cámaras",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Cables",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Cámaras",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Drones y Accesorios",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Filmadoras y Cámaras de Acción",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Instrumentos Ópticos",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Lentes y Filtros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Otros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Repuestos para Cámaras",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Revelado y Laboratorio",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Cámaras y Accesorios - Álbumes y Portarretratos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Artes Marciales y Boxeo",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Deportes y Fitness - Buceo",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Bádminton",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Básquetbol",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Béisbol y Sóftbol",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Camping, Caza y Pesca",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Canoas, Kayaks e Inflables",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Ciclismo",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Coderas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Equitación y Polo",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Esgrima",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Fitness y Musculación",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Fútbol",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Fútbol Americano",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Golf",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Handball",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Hockey",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Juegos de Salón",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Kitesurf",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Monopatines y Scooters",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Natación",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Paintball",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Parapente",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Patín y Skateboard",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Pilates y Yoga",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Pulsómetros y Cronómetros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Ropa Deportiva",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Deportes y Fitness - Rugby",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Ski y Snowboard",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Slackline",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Suplementos y Shakers",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Surf y Bodyboard",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Tenis, Pádel y Squash",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Tiro Deportivo",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Trekking y Montañismo",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Vóleibol",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Wakeboard y Esqui Acuático",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Deportes y Fitness - Windsurf",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Deportes y Fitness - Zapatillas",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrodomésticos - Artefactos de Cuidado Personal",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrodomésticos - Climatización",
+   "clasica_pct": 12,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Electrodomésticos - Dispensadores y Purificadores",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Electrodomésticos - Hornos y Cocinas",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Electrodomésticos - Lavado",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Electrodomésticos - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrodomésticos - Pequeños Electrodomésticos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrodomésticos - Refrigeración",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Accesorios para Audio y Video",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Accesorios para TV",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Audio",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Cables",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Cajas de Sincronización HDMI",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Componentes Electrónicos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Controles Remotos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Drones y Accesorios",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Fundas y Bolsos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Media Streaming",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Pilas y Cargadores",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Proyectores y Telones",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Repuestos para TV",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Robots y Accesorios",
+   "clasica_pct": 13,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Televisores",
+   "clasica_pct": 8,
+   "premium_pct": 10
+  },
+  {
+   "categoria": "Electrónica, Audio y Video - Video",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Herramientas - Accesorios para Herramientas",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Herramientas - Cajas y Organizadores",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Herramientas - Herramientas Eléctricas",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Herramientas - Herramientas Industriales",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Herramientas - Herramientas Manuales",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Herramientas - Herramientas Neumáticas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Herramientas - Herramientas de Medición",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Herramientas - Herramientas para Jardín",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Herramientas - Otros",
+   "clasica_pct": 12,
+   "premium_pct": 16
+  },
+  {
+   "categoria": "Hogar y Muebles - Adornos y Decoración del Hogar",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Baños",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Camas, Colchones y Accesorios",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Hogar y Muebles - Cocina y Menaje",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Cuidado del Hogar y Lavandería",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Hogar y Muebles - Iluminación para el Hogar",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Hogar y Muebles - Instalaciones de Muebles",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Jardín y Aire Libre",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Hogar y Muebles - Muebles para el Hogar",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Organización para el Hogar",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Otros",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Hogar y Muebles - Seguridad para el Hogar",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Hogar y Muebles - Textiles de Hogar y Decoración",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Industrias y Oficinas - Arquitectura y Diseño",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Embalaje y Logística",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Industrias y Oficinas - Equipamiento Médico",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Equipamiento para Comercios",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Equipamiento para Oficinas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Gastronomía y Hotelería",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Gráfica e Impresión",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Herramientas Industriales",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Otros",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Publicidad y Promoción",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Industrias y Oficinas - Seguridad Laboral",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Industrias y Oficinas - Textil y Calzado",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Industrias y Oficinas - Uniformes y Ropa de Trabajo",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Instrumentos Musicales - Baterías y Percusión",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Equipos de DJ y Accesorios",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Instrumentos Musicales - Estudio de Grabación",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  },
+  {
+   "categoria": "Instrumentos Musicales - Instrumentos de Cuerda",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Instrumentos de Viento",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Metrónomos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Micrófonos y Amplificadores",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Parlantes y Bafles",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Instrumentos Musicales - Partituras y Letras",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Instrumentos Musicales - Pedales y Accesorios",
+   "clasica_pct": 13,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Instrumentos Musicales - Teclados y Pianos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Armas y Lanzadores de Juguete",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Arte y Manualidades",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Casas y Carpas para Niños",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Castillos y Piscina de Pelotas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Electrónicos para Niños",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Hobbies",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Juegos y Juguetes - Instrumentos Musicales",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos de Agua y Playa",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos de Construcción",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos de Mesa y Cartas",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos de Plaza y Aire Libre",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos de Salón",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juegos y Juguetes para Bebés",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juguetes Antiestrés e Ingenio",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juguetes de Bromas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Juguetes de Oficios",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Láminas, Álbumes y Cromos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Mesas y Sillas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Miniaturas",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Juegos y Juguetes - Muñecos y Muñecas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Patines y Patinetas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Juegos y Juguetes - Peluches",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Títeres y Marionetas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Juegos y Juguetes - Vehículos Montables para Niños",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Juegos y Juguetes - Vehículos de Juguete",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Mascotas - Abrigos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Ahuyentadores Ultrasónicos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Aves",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Mascotas - Botas y Zapatos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Caballos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Cepillos y Peines",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Cinturones de Seguridad",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Collares",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Conejos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Contenedores de Alimento",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Correas para Mascotas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Cortaúñas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Cuidado de Oídos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Gatos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Golosinas para Mascotas",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Mascotas - Insectos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Jabones",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Jaulas para Mascotas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Limpiadores Oculares",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Moños",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Otros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Pastas Dentales",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Pañales",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Peces",
+   "clasica_pct": 10,
+   "premium_pct": 14
+  },
+  {
+   "categoria": "Mascotas - Perros",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Pilotos",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Reptiles y Anfibios",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Mascotas - Roedores",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Otras Categorías - Adultos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Artículos para Fumadores",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Belongings",
+   "clasica_pct": 14,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Otras Categorías - Bundle",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Coberturas Extendidas",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Deflectores de Viento",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Otras Categorías - Esoterismo",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Hornos Crematorios",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Kits de Criminalística",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Otras Categorías - Licencias para Taxis",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Mangas de Viento",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Otras Categorías - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Otras Categorías - Suscripción a MELI Plus",
+   "clasica_pct": 14,
+   "premium_pct": 17
+  },
+  {
+   "categoria": "Otras Categorías - Tatuajes",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Accesorios para Relojes",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Relojes y Joyas - Exhibidores y Organizadores",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Relojes y Joyas - Insumos para Joyería",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Joyería",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Lápices y plumas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Relojes y Joyas - Otros",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Piedra Preciosa y Semipreciosa",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Piercings",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Relojes y Joyas - Relojes",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Botellas",
+   "clasica_pct": 15,
+   "premium_pct": 19
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Cotillón",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Decoración para Fiestas",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Desechables para Fiestas",
+   "clasica_pct": 14,
+   "premium_pct": 18
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Disfraces y Cosplay",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Equipamiento para Fiestas",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Espuma, Serpentina y Confeti",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Invitaciones",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Kits Imprimibles",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Otros",
+   "clasica_pct": 17,
+   "premium_pct": 21
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Props para Photo Booth",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Recuerdos",
+   "clasica_pct": 16,
+   "premium_pct": 20
+  },
+  {
+   "categoria": "Souvenirs, Cotillón y Fiestas - Souvenirs para Fiestas",
+   "clasica_pct": 11,
+   "premium_pct": 15
+  }
+ ]
+}

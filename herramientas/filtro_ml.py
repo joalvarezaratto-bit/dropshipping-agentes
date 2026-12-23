@@ -106,6 +106,12 @@ def revisar(a):
         r["bloqueado"] = a.bloqueado
     d = cargar()
     d["revisados"] = [x for x in d["revisados"] if x["nombre"].lower() != a.nombre.lower()] + [r]
+    try:                               # tope diario de páginas de MercadoLibre, compartido (ml_caza.py cupo)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ml_caza
+        ml_caza.contar("busquedas", 1)
+    except Exception:
+        pass
     with open(ARCH, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
         f.write("\n")
