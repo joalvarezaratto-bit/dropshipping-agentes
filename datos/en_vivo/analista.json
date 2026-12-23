@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Escribo el análisis del bidé y el resultado de la bolsa al vacío",
- "actualizado": "2026-12-23T17:20:56Z",
+ "estado": "listo",
+ "haciendo": "Bidé G-043: riesgo de devolución bajo; la queja es que la conexión no calza con la llave chilena. Bolsa al vacío: la queja es el tamaño",
+ "actualizado": "2026-12-23T17:21:09Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -24,8 +24,8 @@
   },
   {
    "inicio": "2026-12-23T17:13:19Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-23T17:21:09Z",
+   "resumen": "Bidé G-043: riesgo de devolución bajo; la queja es que la conexión no calza con la llave chilena. Bolsa al vacío: la queja es el tamaño",
    "pasos": [
     {
      "hora": "2026-12-23T17:13:19Z",
