@@ -117,3 +117,17 @@ Se comparó lo caro contra lo barato en 31 búsquedas de MercadoLibre. Lo que se
 - **Un regalo chico ayuda más que uno grande.** Con banano ($2.023) la mochila pasa la cuenta; con 6 organizadores ($3.927), no.
 - **Abrir la ficha completa del mayorista.** Colorina no escribe datos, pero tiene 13 fotos con cierres, tela y bolsillos.
 - Sin nada que sirviera: accesorios de moto, camping cooler, mascotas, bebé, escritorio, uñas, café, telescopio, caja fuerte, sábanas y cojines.
+
+## Tiendas chilenas que venden caro aunque MercadoLibre esté barato (2026-12-22)
+Precios de tienda y anuncios vueltos a leer hoy; los de MercadoLibre son de la revisión de cada producto.
+
+| Producto | Tienda y precio | Anuncios | MercadoLibre (parecido) | Veces |
+|---|---|---|---|---|
+| Bidé para WC (G-043) | Bizoni, $69.990 | ~28 activos; el más viejo del 2026-08-17 y el más nuevo del 2026-12-21 | $14.790 | 4,7 |
+| Inflador portátil (G-038) | AutoPanel, $49.990 | no se midió cuántos son del inflador | $14.990 | 3,3 |
+| Adaptador CarPlay (G-037) | AutoPanel, $59.990 (precio leído el 2026-12-17) | anuncios de la tienda desde 2025-08-13 (~52 en la búsqueda, no todos de este producto) | $13.876–16.133 | 3,7 a 4,3 |
+
+- Uno de sus anuncios parte con "Antes de comprar un adaptador CarPlay en AliExpress, mira esto": enfrentan la comparación de precio en vez de esconderla.
+- **Qué prueba:** alguien paga anuncios por meses a ese precio. **Qué no prueba:** que ganen plata, cuántos pedidos les rechazan ni que nosotros logremos lo mismo sin marca ni opiniones.
+- El filtro de MercadoLibre es regla del dueño: **sigue igual** mientras él no la cambie. Propuesta que espera su respuesta: si una tienda chilena vende el mismo tipo de producto a nuestro precio o más, con 60+ días de anuncios y 5 o más activos, el resultado pasa de NO a RIESGO.
+- Con esa excepción, el primero en volver a revisión sería el bidé (sin SEC, todo el año, a $54.990: caso normal +$13.746, malo −$944, costo estimado $15.190). Falta confirmar materiales y fugas.
