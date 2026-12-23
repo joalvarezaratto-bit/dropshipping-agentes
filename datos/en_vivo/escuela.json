@@ -1,5 +1,19 @@
 {
  "agente": "escuela",
- "estado": "listo",
- "corridas": []
+ "estado": "trabajando",
+ "corridas": [
+  {
+   "inicio": "2026-12-23T04:28:38Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-23T04:28:38Z",
+     "que": "Productos ganadores: cómo los encuentran"
+    }
+   ]
+  }
+ ],
+ "haciendo": "Productos ganadores: cómo los encuentran",
+ "actualizado": "2026-12-23T04:28:38Z"
 }
