@@ -170,7 +170,7 @@
   },
   {
    "que": "Mirar afuera",
-   "valor": "vistazo a 8 por ronda; a fondo solo los que quedan cerca",
+   "valor": "vistazo a 8 por ronda; a fondo solo los que el vistazo no descarta",
    "antes": "3 por ronda, todos a fondo",
    "por": "Si ni el parecido más barato de afuera da, se cierra sin revisar opción por opción."
   },

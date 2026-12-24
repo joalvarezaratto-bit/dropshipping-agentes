@@ -32,7 +32,7 @@ Parte de lo que YA se vende en MercadoLibre y busca quién lo vende más barato 
                                                          Con --estrellas 4.8 --resenas 159 --vendidos 1000 --quejas "<la queja que más se repite en 1 a 3
                                                          estrellas>" queda anotada la calidad del aviso de afuera (sin eso no va a la mira).
                                                          Con --parecido es un VISTAZO: el más barato del mismo tipo que trae lo mismo o menos. Si ni ese
-                                                         da (1,3 veces el costo máximo o más) lo cierra; si queda cerca, lo deja para mirarlo a fondo.
+                                                         da (1,3 veces el costo máximo o más) lo cierra; si no, lo deja para mirarlo a fondo.
   python3 herramientas/ml_caza.py cerrar <id> "M-007" | "nada: <por qué>" [--costo <lo que cuesta afuera, puesto en Chile>]
   python3 herramientas/ml_caza.py mapa                 → lo medido por categoría: calientes, tibias, con pocos datos y frías (las frías descansan 60 días)
   python3 herramientas/ml_caza.py criterios            → con qué eligen hoy los cazadores (precio y ventas mínimas, orden de la fila, calidad)
@@ -454,14 +454,15 @@ def medida_de(p):
 
 
 def estado_de(ms):
-    """Estado de una categoría o rama según sus productos medidos: caliente (uno pasa la cuenta de una venta con su piso confirmado),
-    tibia (el mejor quedó CERCA), fria (FRIA_CON o más medidos y el mejor LEJOS) o "pocos datos"."""
-    mejor = min(m["veces"] for m in ms)
+    """Estado de una categoría según sus productos medidos: caliente (uno pasa la cuenta de una venta con su piso confirmado),
+    tibia (el MISMO producto de uno quedó CERCA), fria (FRIA_CON o más medidos y todos LEJOS) o "pocos datos".
+    Un vistazo (clase "parecido") solo sirve para probar que algo está lejos: el parecido trae lo mismo o MENOS, así que el igual cuesta
+    eso o más. Que un parecido más chico salga barato no prueba nada (12 lápices cuestan menos que 96): nunca hace tibia a una categoría."""
     if any(m["veces"] <= 1 and m["piso"] and m["clase"] == "igual" for m in ms):
         return "caliente"
-    if mejor <= CERCA:
+    if any(m["veces"] <= CERCA and m["clase"] == "igual" for m in ms):
         return "tibia"
-    return "fria" if len(ms) >= FRIA_CON and mejor > LEJOS else "pocos datos"
+    return "fria" if len(ms) >= FRIA_CON and min(m["veces"] for m in ms) > LEJOS else "pocos datos"
 
 
 def mapa(d):
@@ -498,7 +499,7 @@ def fila_afuera(d):
     """La fila de "mirar afuera" con su grupo: [(grupo, producto)]. Son los vendidos (VENTAS_AFUERA o más) que ningún proveedor guardado
     tiene y a los que les falta el precio piso.
       0 = ya tienen anotado un costo de afuera que da: solo les falta el piso
-      1 = un vistazo los dejó cerca: toca mirarlos a fondo (mismas piezas, medida y material)
+      1 = el vistazo no los descartó: toca mirarlos a fondo (mismas piezas, medida y material)
       2 = EXPLORAR: uno por cada categoría que todavía no tiene nada medido (así se sabe pronto qué categorías sirven); tiene que ser
           un producto sin peros (liviano, de todo el año, nota 4,5 o más, bajo el tope del dueño y con espacio para un costo de afuera)
       3 = el resto
@@ -570,7 +571,7 @@ def criterios():
          "por": f"Con {FRIA_CON} productos medidos y todos a más de {LEJOS:g} veces el costo máximo, sus otros productos no gastan más búsquedas."},
         {"que": "Categoría vecina de una buena", "valor": "se lee antes que el resto", "antes": "orden fijo por tamaño",
          "por": f"Si un producto queda cerca de pasar (hasta {str(CERCA).replace('.', ',')} veces el costo máximo), lo más probable es que sus vecinas también."},
-        {"que": "Mirar afuera", "valor": f"vistazo a {VISTAZOS} por ronda; a fondo solo los que quedan cerca", "antes": "3 por ronda, todos a fondo",
+        {"que": "Mirar afuera", "valor": f"vistazo a {VISTAZOS} por ronda; a fondo solo los que el vistazo no descarta", "antes": "3 por ronda, todos a fondo",
          "por": "Si ni el parecido más barato de afuera da, se cierra sin revisar opción por opción."},
         {"que": "Calidad del proveedor de afuera", "antes": "una nota escrita a mano",
          "valor": f"nota {str(CALIDAD_AFUERA['estrellas']).replace('.', ',')} o más, {CALIDAD_AFUERA['resenas']}+ reseñas, {CALIDAD_AFUERA['vendidos']}+ vendidos y la queja más repetida leída",
@@ -1326,12 +1327,12 @@ def afuera(a):
     if mirar:
         print(f"Sin piso todavía, para mirar afuera (el mismo producto más barato suele estar al {round(r * 100)}% del precio del más vendido).\n"
               f"VISTAZO primero ({VISTAZOS} por ronda): una búsqueda afuera y el más barato del mismo tipo que traiga LO MISMO O MENOS → "
-              "`costo <id> <pesos> \"<link>\" --parecido --nota \"<qué trae ese>\"`. Si ni ese da, se cierra solo; si queda cerca, se mira a fondo.")
+              "`costo <id> <pesos> \"<link>\" --parecido --nota \"<qué trae ese>\"`. Si ni ese da, se cierra solo; si no queda descartado, se mira a fondo.")
     for p in mirar[:a.n]:
         t1, t2 = topes_sin_piso(p, r)
         par = p.get("afuera_parecido") or {}
         print(f"   {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]} · puesto en Chile puede costar hasta {F(t1)} al precio del más vendido y {F(t2)} con el piso típico"
-              + (f" · A FONDO: un vistazo lo dejó cerca (el parecido más barato cuesta {F(par['c'])}: {par.get('nota', '')[:60]})" if par.get("c") else "")
+              + (f" · A FONDO: el vistazo no lo descartó (el parecido más barato cuesta {F(par['c'])}: {par.get('nota', '')[:60]})" if par.get("c") else "")
               + (" · EXPLORAR: es el primero de una categoría sin nada medido" if grupo.get(p["id"]) == 2 else "")
               + (" · OJO: sobre $60.000, el tope del dueño" if p["p"] > fm.TOPE_PRECIO_DUENO else "")
               + "".join(" · OJO: " + x for x in avisos(p)) + f" · {link(p['id'])} · piso: {busqueda(p['t'], p.get('rep'))}" + ojo(p)
@@ -1371,8 +1372,8 @@ def costo(a):
                           f"podría costar hasta {F(tope)}; el mismo producto cuesta eso o más")
             print(f"{a.id}: CERRADO con un vistazo, sin gastar una búsqueda de MercadoLibre: {p['resultado']}")
         else:
-            print(f"{a.id}: el parecido más barato de afuera cuesta {F(a.clp)} y {donde} puede costar hasta {F(tope)}: queda CERCA. "
-                  "Ahora a fondo: encuentra el MISMO producto (mismas piezas, medida y material), lee sus reseñas de 1 a 3 estrellas y anótalo con "
+            print(f"{a.id}: el parecido más barato de afuera cuesta {F(a.clp)} y {donde} puede costar hasta {F(tope)}: NO QUEDA DESCARTADO "
+                  "(eso no prueba que dé: el parecido trae lo mismo o menos). Ahora a fondo: encuentra el MISMO producto (mismas piezas, medida y material), lee sus reseñas de 1 a 3 estrellas y anótalo con "
                   "`costo` sin --parecido, con --estrellas, --resenas, --vendidos y --quejas.")
         guardar(d)
         return
