@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -112,8 +112,19 @@
      "que": "Abro el turno: reviso candidatos y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T12:28:41Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T12:28:41Z",
+     "que": "Turno: reviso candidatos y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos; defendí G-038 (sigue descartado)",
- "actualizado": "2026-12-24T08:30:18Z"
+ "haciendo": "Turno: reviso candidatos y fichas",
+ "actualizado": "2026-12-24T12:28:41Z"
 }
