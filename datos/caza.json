@@ -4696,6 +4696,71 @@
     "Patas antivibración para lavadora (set de 4): 3 tiendas en Chile, pero solo una con 30+ días; falta MercadoLibre (E-020)"
    ],
    "resumen": "Ronda de anunciantes sin candidatos, con MercadoLibre y AliExpress en pausa (no se abrieron); Alibaba pidió verificación en la tercera búsqueda y se dejó. 10 búsquedas en la Biblioteca de Meta y 81 grupos leídos: se cerraron 9 y lo único nuevo con señal son las patas antivibración para lavadora (3 tiendas chilenas), que quedan en espera E-020."
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "15:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "en pausa",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 0,
+    "a_la_mira": []
+   },
+   "aliexpress": "en pausa",
+   "alibaba": "no se abrió (pidió verificación en la ronda de las 12:32)",
+   "anunciantes": [
+    134,
+    136,
+    138,
+    140,
+    141,
+    144,
+    145,
+    146,
+    147
+   ],
+   "fuentes": [
+    "meta CL por anunciantes: 5 frases de problema y 6 dominios (lindnerco.store, calmapetchile.com, the2packbag.com, venusiachile.com, oneclickchile.cl, tiendafaroexpress.com)",
+    "meta por producto: 'enfriador de vino' CL, MX y ES; 'varilla vino frío botella', 'ventilador de techo luz control', 'irrigador bucal', 'malla puerta mosquitos imanes', 'escurridor lavaplatos 2 niveles' y elvorashop.cl en CL",
+    "Google Lens (2 fotos)",
+    "Made-in-China (1 búsqueda, 1 ficha)",
+    "Dropi y mayoristas de Chile (fotos guardadas)",
+    "cacería al revés: Falabella (3 búsquedas), Ripley (1) y Paris (1)"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "ES"
+   ],
+   "leidos": 48,
+   "fuera_por_precio": 6,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-029"
+   ],
+   "filtro_ml": {
+    "revisados": 1,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [
+    "Varilla enfriadora de vino 3 en 1 (E-029): la prueba de anuncios cumple (Lindner 74+ anuncios en Chile y 79 días, también MX y ES; Elvora 18 días), pero falta el precio de MercadoLibre (Google muestra parecidas a $5.308 y $8.302) y un proveedor de pocas unidades"
+   ],
+   "resumen": "Ronda de anunciantes sin candidatos, con MercadoLibre y AliExpress en pausa (no se abrieron). Se cerraron 8 productos de Faro Express, casi todos porque la propia tienda vende el segundo a mitad de precio o 2x1; la varilla enfriadora de vino quedó en espera E-029. Al revés: correa retráctil, alfombra doble de cocina y bolsito de hombre no pasan."
   }
  ],
  "candidatos": [
@@ -8007,6 +8072,20 @@
    "desde": "2026-06-26",
    "revisada": "2026-12-24",
    "nota": "agregada 2026-12-23: limpiadora a vapor SteamForce $42.990, 65+ anuncios · 2026-12-24 00:50: catálogo leído pero sin guardar historial (el tema no entrega el orden de más vendidos); Meta CL ~360 anuncios: SteamForce 2500W $42.990 con 371+ anuncios desde 26-jun-2026 (ya vista, no pasa por costo), encendedor VoltFire 2x1 $25.990 (36, desde 21-nov), portabebés NidoFlex $26.990 (35, 12-nov), bases antivibración x4 $22.990 (30, 12-nov), CrashCam Dúo $49.990 (24, desde 2-dic: le faltan días)"
+  },
+  {
+   "nombre": "Lindner & Co",
+   "url": "https://lindnerco.store/es-cl",
+   "desde": "2026-10-06",
+   "revisada": "2026-12-24",
+   "nota": "2026-12-24: empresa sueca (Lindner Marketing AB) que anuncia igual en CL, MX y ES; varilla enfriadora de vino 2 por $54.990 y sacacorchos de aire $31.990"
+  },
+  {
+   "nombre": "Elvora",
+   "url": "https://elvorashop.cl",
+   "desde": "2026-12-06",
+   "revisada": "2026-12-24",
+   "nota": "2026-12-24: página DropChile77; varilla enfriadora de vino 1 por $29.990, 2 por $44.985, 3 por $59.980"
   }
  ]
 }
