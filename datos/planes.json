@@ -1,0 +1,490 @@
+{
+ "nota": "Planes completos por producto (plan.py). LISTO = el dueño puede decidir ponerle plata. Las ganancias son cálculos, no promesas: nadie sabe cuánto se venderá hasta probar.",
+ "planes": [
+  {
+   "id": "P-001",
+   "clave": "tarjetero emergente",
+   "nombre": "Tarjetero con broche que saca las tarjetas",
+   "foto": "https://static.wixstatic.com/media/217284_8e23cf68ea454653a03b4445d756c699~mv2.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.3,
+   "proveedor": {
+    "nombre": "Colorina",
+    "url": "https://www.colorina.cl/product-page/tarjetero-emergente-3",
+    "donde": "San Alfonso 299, Estación Central. Lunes a viernes de 10:00 a 19:00 y sábado de 10:00 a 15:00. Acepta cambios y devoluciones por fallas con boleta",
+    "contacto": "+56 9 7274 6401 (WhatsApp) · +56 2 2689 4453"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 2023,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 29276,
+    "cada_uno": 2440
+   },
+   "pasa_desde": 8890,
+   "pista": {
+    "precio": 11990,
+    "url": "https://www.falabella.com/falabella-cl/product/129850670/Billetera-Tarjetero-Cuero-Hombre-Minimalista-Con-Rfid/129850674",
+    "nota": "mismo tipo: ecocuero, broche y caja que saca las tarjetas (nota 4,8 con 15 opiniones). Sin broche hay desde $7.090 (nota 4,6): si el cliente los ve iguales, no pasa. En MercadoLibre, el 27-nov, los que vendían 1.000 o más estaban a $17.390-17.993. Uno parecido (nota 3,6) tuvo quejas: se le salió el botón y no sacaba las tarjetas",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 11990,
+    "ganancia": 3638,
+    "margen_pct": 30.3,
+    "malo": 2283,
+    "recupera_con": 5,
+    "si_vende_todo": 43656,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/tarjetero-hombre-automatico-broche",
+   "por_que": "Es chico, se vende todo el año, no tiene tallas y en otra tienda se vende a varias veces lo que cuesta.",
+   "publicacion": {
+    "titulo": "Tarjetero Hombre Automático Con Broche Billetera Compacta",
+    "descripcion": "Saca tus tarjetas con un solo dedo: mueves la palanca y aparecen ordenadas.\n\n• Caja interior que sube las tarjetas de una vez\n• Cierre con broche para que nada se salga\n• Tamaño de bolsillo: 9,7 x 6,5 cm\n• Exterior de ecocuero\n\nIncluye: 1 tarjetero.\n\nImportante: es de ecocuero, no de cuero natural. No está pensado para guardar muchas monedas.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Material exterior": "Ecocuero",
+     "Largo x alto": "9,7 x 6,5 cm",
+     "Tipo de cierre": "Broche",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el producto solo, fondo blanco, ocupando casi todo el cuadro y sin texto",
+     "Una mano moviendo la palanca y las tarjetas saliendo",
+     "3 beneficios cortos con íconos",
+     "Primer plano del broche y de la palanca: es la queja más repetida en productos parecidos",
+     "Medidas 9,7 x 6,5 cm al lado de una tarjeta",
+     "Para quién es, sin nombrar a otras marcas",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Es cuero? No, es ecocuero.",
+     "¿Cuántas tarjetas caben? (contarlas con la muestra antes de publicar)",
+     "¿Protege del robo de datos por cercanía? No lo prometemos: el proveedor no lo informa."
+    ]
+   },
+   "antes_de_pagar": [
+    "Abrir y cerrar el broche 20 veces: en uno parecido se salió el botón",
+    "Mover la palanca con las tarjetas puestas: en uno parecido no las sacaba",
+    "Contar cuántas tarjetas entran sin forzar",
+    "Mirar que no traiga una marca o un logo impreso",
+    "Preguntar si el paquete es de 6 o de 12: la foto dice 12 y el texto dice 6"
+   ],
+   "riesgos": [
+    "Hay muchos vendedores grandes con productos parecidos",
+    "En otra tienda hay modelos sin broche desde $7.090",
+    "Los colores llegan surtidos: hay que publicar los que realmente lleguen"
+   ],
+   "sin_confirmar": [
+    "Calidad real del broche y de la palanca",
+    "Cuántas tarjetas caben",
+    "Precio del despacho"
+   ]
+  },
+  {
+   "id": "P-002",
+   "clave": "billetera larga doble",
+   "nombre": "Billetera larga de mujer con doble cierre",
+   "foto": "https://static.wixstatic.com/media/217284_53e8b6146a194e5b9110291eb98abe55~mv2.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.3,
+   "proveedor": {
+    "nombre": "Colorina",
+    "url": "https://www.colorina.cl/product-page/billetera-larga-con-doble-cierre-qsc260420161",
+    "donde": "San Alfonso 299, Estación Central. Lunes a viernes de 10:00 a 19:00 y sábado de 10:00 a 15:00. Acepta cambios y devoluciones por fallas con boleta",
+    "contacto": "+56 9 7274 6401 (WhatsApp) · +56 2 2689 4453"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 2380,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 33560,
+    "cada_uno": 2797
+   },
+   "pasa_desde": 9490,
+   "pista": {
+    "precio": 9990,
+    "url": "https://www.falabella.com/falabella-cl/product/128678687/Billetera-Cartera-Larga-Tarjetero-Monedero-Para-Moda-Mujer",
+    "nota": "parecida, no igual: larga de mujer (9 opiniones); con doble cierre hay desde $9.990 (monedero Kilian) y $10.990 (Catriel, 7 opiniones). La nuestra: 19 x 9,5 x 4,5 cm, con correa de mano; material sin confirmar",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 9990,
+    "ganancia": 2100,
+    "margen_pct": 21.0,
+    "malo": 1171,
+    "recupera_con": 7,
+    "si_vende_todo": 25200,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/billetera-mujer-larga-doble-cierre",
+   "por_que": "Caben celular, tarjetas y monedas en una sola pieza, sin tallas y se vende todo el año, con más fuerza en el Día de la Madre.",
+   "publicacion": {
+    "titulo": "Billetera Mujer Larga Doble Cierre Con Correa De Mano",
+    "descripcion": "Todo en una sola billetera, con dos compartimentos separados con cierre.\n\n• Dos cierres: separa las tarjetas y billetes de lo demás\n• Correa de mano para llevarla sin cartera\n• Medidas: 19 x 9,5 x 4,5 cm\n\nIncluye: 1 billetera con su correa.\n\nAntes de comprar, revisa que tu celular mida menos que la billetera.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Medidas": "19 x 9,5 x 4,5 cm",
+     "Tipo de cierre": "Doble cierre",
+     "Material exterior": "Copiarlo de la etiqueta del producto",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el producto solo, fondo blanco, ocupando casi todo el cuadro y sin texto",
+     "En la mano, con la correa puesta",
+     "3 beneficios cortos con íconos",
+     "Abierta, con tarjetas y un celular adentro para ver qué cabe",
+     "Medidas 19 x 9,5 x 4,5 cm",
+     "Para quién es, sin nombrar a otras marcas",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Cabe mi celular? Mide 19 x 9,5 cm por fuera; compara con el tuyo.",
+     "¿De qué material es? (copiarlo de la etiqueta)",
+     "¿La correa se saca? (verlo con la muestra)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Abrir y cerrar los dos cierres 20 veces",
+    "Meter un celular grande y tarjetas",
+    "Leer la etiqueta y anotar el material",
+    "Mirar costuras y argolla de la correa",
+    "Confirmar que el diseño no imite a una marca de lujo"
+   ],
+   "riesgos": [
+    "El diseño manda: algunos colores se venden y otros se quedan",
+    "Los colores llegan surtidos",
+    "La ganancia es más justa que la del tarjetero"
+   ],
+   "sin_confirmar": [
+    "Material",
+    "Si la correa se saca",
+    "Precio del despacho"
+   ]
+  },
+  {
+   "id": "P-003",
+   "clave": "billetera hombre",
+   "nombre": "Billetera de hombre de ecocuero",
+   "foto": "https://static.wixstatic.com/media/217284_260233f37cc34b23934cd61e108b69ac~mv2.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.3,
+   "proveedor": {
+    "nombre": "Colorina",
+    "url": "https://www.colorina.cl/product-page/billetera-de-hombre-qmk26061082",
+    "donde": "San Alfonso 299, Estación Central. Lunes a viernes de 10:00 a 19:00 y sábado de 10:00 a 15:00. Acepta cambios y devoluciones por fallas con boleta",
+    "contacto": "+56 9 7274 6401 (WhatsApp) · +56 2 2689 4453"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 1309,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 20708,
+    "cada_uno": 1726
+   },
+   "pasa_desde": 7690,
+   "pista": {
+    "precio": 7990,
+    "url": "https://www.falabella.com/falabella-cl/search?Ntt=billetera+hombre+eco+cuero",
+    "nota": "Billetera Unisex Ecocuero $7.990 (8 opiniones); hay una a $6.990. Queda justo: gana poco si baja el precio",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 7990,
+    "ganancia": 2191,
+    "margen_pct": 27.4,
+    "malo": 1288,
+    "recupera_con": 6,
+    "si_vende_todo": 26292,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/billetera-hombre-ecocuero",
+   "por_que": "Es la compra más chica de las tres, pero también la que gana menos por venta.",
+   "publicacion": {
+    "titulo": "Billetera Hombre Ecocuero Clásica Porta Tarjetas Billetes",
+    "descripcion": "Billetera clásica de bolsillo para tarjetas y billetes.\n\n• Exterior de ecocuero\n• Espacio para tarjetas y billetes\n• Formato doblado, cabe en el bolsillo\n\nIncluye: 1 billetera.\n\nImportante: es de ecocuero, no de cuero natural.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Material exterior": "Ecocuero",
+     "Género": "Hombre",
+     "Medidas": "Medirlas con la muestra",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el producto solo, fondo blanco, ocupando casi todo el cuadro y sin texto",
+     "Saliendo del bolsillo de un pantalón",
+     "3 beneficios cortos con íconos",
+     "Abierta, mostrando cada espacio",
+     "Medidas tomadas con regla",
+     "Para quién es, sin nombrar a otras marcas",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Es cuero? No, es ecocuero.",
+     "¿Trae monedero? (verlo con la muestra)",
+     "¿Cuántas tarjetas caben? (contarlas con la muestra)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Medirla y contar los espacios",
+    "Doblar el ecocuero y ver si se marca o se pela",
+    "Mirar las costuras de las esquinas",
+    "Confirmar que no traiga marca"
+   ],
+   "riesgos": [
+    "En otra tienda hay una a $6.990: a ese precio no pasa",
+    "Hay demasiadas iguales y cuesta destacar"
+   ],
+   "sin_confirmar": [
+    "Medidas",
+    "Espacios para tarjetas",
+    "Precio del despacho"
+   ]
+  },
+  {
+   "id": "P-004",
+   "clave": "funda maleta",
+   "nombre": "Funda elástica para maleta mediana",
+   "foto": "https://comprasaqui.cl/assets/img/product/yollgo_82390-1_1.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.3,
+   "proveedor": {
+    "nombre": "Compras Aquí",
+    "url": "https://comprasaqui.cl/funda-para-maleta-142131",
+    "contacto": "contacto@comprasaqui.cl · +56 9 4029 5365",
+    "donde": "Compra por su página, precio con IVA incluido. Prepara pedidos de nuevo desde el lunes 4 de enero"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 1800,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 26600,
+    "cada_uno": 2217
+   },
+   "pasa_desde": 8590,
+   "pista": {
+    "precio": 10990,
+    "url": "https://www.falabella.com/falabella-cl/product/145741575",
+    "nota": "Mismo tipo: funda de tela elástica con cierre abajo. La de Compras Aquí es talla M y estampada; la de Falabella es negra y tiene 1 opinión (nota 5). Falta confirmar medida exacta",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 10990,
+    "ganancia": 3271,
+    "margen_pct": 29.8,
+    "malo": 2229,
+    "recupera_con": 5,
+    "si_vende_todo": 39252,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/funda-maleta-elastica-mediana",
+   "por_que": "Pesa poco, no se quiebra, cuesta $1.800 y llega justo para los viajes de verano.",
+   "publicacion": {
+    "titulo": "Funda Maleta Mediana Elástica Protectora Con Cierre Viaje",
+    "descripcion": "Protege tu maleta de rayas y suciedad y reconócela al tiro en la cinta del aeropuerto.\n\n• Tela elástica con estampado\n• Abertura para usar el asa de la maleta\n• Se cierra por abajo\n• Tamaño mediano (M)\n\nIncluye: 1 funda. No incluye la maleta.\n\nAntes de comprar, mide el alto de tu maleta sin las ruedas.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Tamaño": "M",
+     "Material": "Tela elástica (copiar la composición de la etiqueta)",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el producto solo, fondo blanco, ocupando casi todo el cuadro y sin texto",
+     "Puesta en una maleta mediana, antes y después",
+     "3 beneficios cortos con íconos",
+     "Cómo se pone en 3 pasos",
+     "Tabla con el alto de maleta que cubre, medido por nosotros",
+     "Para quién es, sin nombrar a otras marcas",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Para qué maleta sirve? Mediana; medir el alto sin ruedas (completar con la medida real).",
+     "¿Se lava? (seguir la etiqueta)",
+     "¿Puedo elegir el diseño? Solo entre los que mostramos."
+    ]
+   },
+   "antes_de_pagar": [
+    "Preguntar qué alto de maleta cubre la talla M en centímetros",
+    "Preguntar qué diseños llegan: son surtidos",
+    "Agregar otros productos para pasar de $49.990 y no pagar despacho"
+   ],
+   "riesgos": [
+    "Se vende más en verano y vacaciones que el resto del año",
+    "Es de talla: si no cubre la maleta, la devuelven",
+    "Los diseños llegan surtidos"
+   ],
+   "sin_confirmar": [
+    "Medida exacta de la talla M",
+    "Composición de la tela"
+   ]
+  },
+  {
+   "id": "P-005",
+   "clave": "billeteras corta cierre",
+   "nombre": "Billetera corta de mujer con cierre",
+   "foto": "https://static.wixstatic.com/media/217284_5f6d8eb8b9c84896898fe043b9ef2a84~mv2.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.3,
+   "proveedor": {
+    "nombre": "Colorina",
+    "url": "https://www.colorina.cl/product-page/billeteras-corta-de-un-cierre-qdd260420157",
+    "donde": "San Alfonso 299, Estación Central. Lunes a viernes de 10:00 a 19:00 y sábado de 10:00 a 15:00. Acepta cambios y devoluciones por fallas con boleta",
+    "contacto": "+56 9 7274 6401 (WhatsApp) · +56 2 2689 4453"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 1309,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 20708,
+    "cada_uno": 1726
+   },
+   "pasa_desde": 7690,
+   "pista": {
+    "precio": 8990,
+    "url": "https://www.falabella.com/falabella-cl/product/883817380",
+    "nota": "Mismo tipo: billetera corta con cierre, 12,5 x 9 cm. La de Falabella es marca Basement, de poliéster y está rebajada desde 12.990: sin marca hay que cobrar igual o menos",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 8990,
+    "ganancia": 2781,
+    "margen_pct": 30.9,
+    "malo": 1765,
+    "recupera_con": 5,
+    "si_vende_todo": 33372,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/billetera-mujer-corta-cierre",
+   "por_que": "Es la compra más barata de todas y cabe en cualquier cartera, sin tallas y todo el año.",
+   "publicacion": {
+    "titulo": "Billetera Mujer Corta Con Cierre Compacta Porta Tarjetas",
+    "descripcion": "Chica por fuera y ordenada por dentro.\n\n• Cierre alrededor para que no se salga nada\n• Tirita para abrirla fácil\n• Tamaño compacto: cabe en carteras pequeñas\n\nIncluye: 1 billetera.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Tipo de cierre": "Cierre",
+     "Género": "Mujer",
+     "Medidas": "Medirlas con la muestra",
+     "Material exterior": "Copiarlo de la etiqueta del producto",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el producto solo, fondo blanco, ocupando casi todo el cuadro y sin texto",
+     "En la mano, al lado de una cartera pequeña",
+     "3 beneficios cortos con íconos",
+     "Abierta, mostrando cada espacio",
+     "Medidas tomadas con regla",
+     "Para quién es, sin nombrar a otras marcas",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Cuántas tarjetas caben? (contarlas con la muestra)",
+     "¿De qué material es? (copiarlo de la etiqueta)",
+     "¿Tiene monedero? (verlo con la muestra)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Abrir y cerrar el cierre 20 veces",
+    "Medirla y contar los espacios",
+    "Leer la etiqueta y anotar el material",
+    "Confirmar que no traiga marca"
+   ],
+   "riesgos": [
+    "En Falabella hay una de marca Basement a $8.990: sin marca cuesta cobrar lo mismo",
+    "Los colores llegan surtidos"
+   ],
+   "sin_confirmar": [
+    "Medidas",
+    "Material",
+    "Precio del despacho"
+   ]
+  }
+ ],
+ "actualizado": "2026-12-24"
+}

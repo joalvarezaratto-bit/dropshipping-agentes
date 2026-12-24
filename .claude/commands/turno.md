@@ -29,6 +29,12 @@ El Cazador ahora parte de lo más vendido en MercadoLibre (`datos/ml_caza.json`;
 - **Regla de precio (dueño, 2026-12-23):** en MercadoLibre **no corre el mínimo de $45.000**; un producto puede quedar LISTO a cualquier precio hasta $60.000 si pasa la cuenta de `formula_ml.py` con `--unidades` (**`pasa_todo: true`**: la cuenta por venta y la compra completa dentro de $75.000; `pasa_cuenta` solo no basta) y lo demás del Juez. Sobre $60.000 (`en_rango_dueno: false`) va como FALTA con "preguntarle al dueño por el precio sobre $60.000". El mínimo de $45.000 sigue para los productos de anuncios.
 - Si no hay ninguno, anota en el registro cuántos más vendidos lleva revisados el Cazador (`ml_resumen.json` → `productos_guardados`, `con_piso`, `a_la_mira`) y sigue. La nube no abre MercadoLibre: no intentes confirmar precios ahí.
 
+## 2d. Planes completos (dueño, 2026-12-24): lo primero de cada turno
+`python3 herramientas/plan.py pendientes` lista los planes. Para cada uno en `en_revision` (ya tiene precio de MercadoLibre y pasa la cuenta), máximo 3 por turno:
+1. Llama **en paralelo** a `juez` y `abogado-del-diablo` (`"encargo":"atacar"`) con el plan entero de `datos/planes.json`. Preguntas: ¿el piso es del mismo producto? ¿la publicación promete algo que el proveedor no muestra? ¿hay marca ajena o algo prohibido? ¿`antes_de_pagar` cubre lo que está sin confirmar? Lo que solo se sabe con el producto en la mano (material, medida) **no bloquea** si está en `antes_de_pagar`.
+2. Si lo que falta se arregla escribiendo, arréglalo tú con `plan.py escribir` y sigue. Si pasa: `plan.py revisar P-NNN si "<por qué en 1 frase>"`. Si no: `plan.py revisar P-NNN no "<motivo>"`.
+3. No le preguntes nada al dueño. Un plan LISTO aparece solo en su página. Nunca escribas que se va a vender: la ganancia es un cálculo.
+
 ## 3. Ficha (productos con proveedores, camino de anuncios)
 Los productos de MercadoLibre van por 2c: no usan `ficha_decision.py` ni el mínimo de $45.000.
 Para cada ganador en `busca_proveedor` o `falta` que tenga una lectura en `proveedores_global.json` más nueva que su última ficha, **y además cada ficha FALTA con más de 48 h** (aunque no haya lectura nueva: el Juez debe cerrarla), máximo 3 por turno, primero las FALTA más viejas:

@@ -208,6 +208,7 @@ def buscar(a):
 
 REVES = os.path.join(RAIZ, "datos", "al_reves.json")
 DESPACHO = 5000          # ESTIMADO cuando el mayorista no lo publica (Solo Mayorista cobra $4.900 en la Región Metropolitana)
+GRATIS = {"comprasaqui.cl": 49990}   # despacho gratis sobre este monto, publicado en su ficha (leído el 2026-12-24)
 COMISION_REVES = 17      # la más alta: moda y accesorios no están en datos/ml_comisiones.json
 REPLICA = re.compile(r"labubu|stitch|hello kitty|disney|pokemon|marvel|kipling|capibara|kuromi|sanrio|nike|adidas|gucci|baofeng|d'addario|ernie|apple|samsung|zapat|sandalia|polera|gorro|pantal|calza|falda|chaleco|chala|crock|vestido|blusa|short|calcet|media|bikini|agua|inflable|playero|flotador|depil|masaj|medic|fetal|leche|pulso|"
                      r"trofeo|medalla|copa |galvano|llavero|anzuelo|jersey|equipo de f|navid|cepillo de dientes|cinta de embalaje", re.I)
@@ -217,10 +218,32 @@ def clave(n):
     return " ".join(w for w in re.sub(r"[^a-záéíóúñ ]", " ", re.sub(r"[A-Z]{2,4}\d+\S*|\b\d+\w*", " ", n).lower()).split() if len(w) > 2 and w not in ("para", "con", "carlo", "set", "los", "las", "por"))[:60].split(" ")[:3]
 
 
+def nombre(x):
+    """Chilemayoristas pone "LINTERNA" y el detalle va en la descripción: con una sola palabra se suma."""
+    return x["n"] if len(clave(x["n"])) > 1 else x["n"] + " " + x["x"]
+
+
+def cantidad(x):
+    """Unidades de la compra de prueba: el primer múltiplo del mínimo que llegue a 10, si cabe en el tope.
+    Con 3 o 4 unidades el despacho se come la cuenta y un producto barato parece caro. Si con hasta 24
+    unidades se alcanza el despacho gratis publicado del mayorista, se compra eso."""
+    from formula_ml import TOPE_PRUEBA
+    m = max(int(x["min"] or 1), 1)
+    q = m * max(1, -(-10 // m))
+    while q > m and x["c"] * q + DESPACHO > TOPE_PRUEBA:
+        q -= m
+    if x["m"] in GRATIS and x["c"] * q <= GRATIS[x["m"]]:
+        g = m * -(-(GRATIS[x["m"]] + 1) // (x["c"] * m))
+        if g <= 24 and x["c"] * g <= TOPE_PRUEBA:
+            q = g
+    return q
+
+
 def lote(x):
-    """Lo que hay que pagar de verdad por la compra mínima, con despacho, y a cuánto queda cada unidad."""
-    t = x["c"] * max(int(x["min"] or 1), 1) + DESPACHO
-    return t, round(t / max(int(x["min"] or 1), 1))
+    """Lo que hay que pagar de verdad por la compra de prueba, con despacho, y a cuánto queda cada unidad."""
+    q = cantidad(x)
+    t = x["c"] * q + (0 if x["c"] * q > GRATIS.get(x["m"], 1e9) else DESPACHO)
+    return t, round(t / q)
 
 
 def pasa_desde(costo, peso=0.3):
@@ -242,9 +265,9 @@ def al_reves(a):
     for x in todos():
         if x["m"] in ("imblasco.cl", "sumeximportadora.cl") and int(x["min"] or 1) == 1:
             continue                                   # su compra mínima no está publicada: no se puede calcular el lote
-        k = " ".join(clave(x["n"]))
+        k = " ".join(clave(nombre(x)))
         t, u = lote(x)
-        if not k or k in ya or int(x["min"] or 1) < 3 or t > fm.TOPE_PRUEBA or not 1200 <= u <= 6500 or not x["img"] or PROHIBIDO.search(x["n"]) or REPLICA.search(x["n"]):
+        if not k or k in ya or int(x["min"] or 1) < 3 or t > fm.TOPE_PRUEBA or not 1200 <= u <= 6500 or PROHIBIDO.search(x["n"] + " " + x["x"]) or REPLICA.search(x["n"] + " " + x["x"]):
             continue
         g = tipos.setdefault(k, dict(x, k=k, t=t, u=u, veces=0))
         g["veces"] += 1
@@ -256,12 +279,12 @@ def al_reves(a):
         porm.setdefault(x["m"], []).append(x)
     fila_ = [x for i in range(max(map(len, porm.values()), default=0)) for l in porm.values() for x in l[i:i + 1]]
     for x in fila_[:a.n]:
-        print(f"[{x['k']}] {x['n'][:60]} · {x['m']} · ${x['c']:,} × {x['min']} + despacho = ${x['t']:,} (${x['u']:,} c/u) · pasa desde ${pasa_desde(x['u']):,} · {x['url']}")
+        print(f"[{x['k']}] {nombre(x)[:75]}{'' if x['img'] else ' (foto: abrir el mayorista)'} · {x['m']} · ${x['c']:,} × {cantidad(x)} con despacho = ${x['t']:,} (${x['u']:,} c/u) · pasa desde ${pasa_desde(x['u']):,} · {x['url']}")
     print(f"{len(tipos)} tipos sin medir, {len(ya)} medidos. Mira primero foto, medida y marca en el mayorista; después el precio en otra tienda, y anótalo con `medido`.")
 
 
 def medido(a):
-    d, x = reves_cargar(), next((x for x in sorted(todos(), key=lambda x: lote(x)[1]) if " ".join(clave(x["n"])) == a.clave and int(x["min"] or 1) >= 3), None)
+    d, x = reves_cargar(), next((x for x in sorted(todos(), key=lambda x: lote(x)[1]) if " ".join(clave(nombre(x))) == a.clave and int(x["min"] or 1) >= 3), None)
     if not x:
         sys.exit("no hay un producto con esa clave: cópiala entre corchetes de `al_reves`")
     if a.costo_url:
@@ -270,7 +293,7 @@ def medido(a):
     p = pasa_desde(u)
     vive = bool(p and a.precio >= p)
     d["medidos"] = [m for m in d["medidos"] if m["clave"] != a.clave]
-    d["medidos"].append({"clave": a.clave, "n": x["n"], "mayorista": x["m"], "url": x["url"], "img": x["img"], "c": x["c"], "min": x["min"], "lote": t, "unidad": u, "pasa_desde": p,
+    d["medidos"].append({"clave": a.clave, "n": nombre(x)[:90], "mayorista": x["m"], "url": x["url"], "img": x["img"], "c": x["c"], "min": x["min"], "cant": cantidad(x), "lote": t, "unidad": u, "pasa_desde": p,
                          "tienda": a.precio, "tienda_url": a.url, "nota": a.nota, "vive": vive, "f": HOY})
     with open(REVES, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
