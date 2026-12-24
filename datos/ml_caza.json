@@ -8823,7 +8823,7 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 13578,
    "techo": 5431,
    "techo_sin_factura": 4571,
@@ -8844,7 +8844,9 @@
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró con el costo de Dropi ($7.500 cada una, el nombre no dice el peso); afuera nunca se miró. Ojo: son piedras de 2 a 3 kg cada una"
-   }
+   },
+   "resultado": "nada: mirado afuera el 2026-12-23. AliExpress no tiene la lámpara de piedra de sal de 2-3 kg con base de madera (https://es.aliexpress.com/w/wholesale-himalayan-salt-lamp-wood-base.html?sortType=total_tranpro_desc): solo luces de pared chicas de sal a $19.400 y $21.100 la unidad, que son otro producto y ya cuestan más que el piso del pack ($13.578; puede costar hasta $4.571). El pack de 2 pesa 4 a 6 kg: traerlo por avión no da. Alibaba no se miró",
+   "cerrado": "2026-12-23"
   },
   {
    "id": "MLCU3375800103",
@@ -8998,7 +9000,7 @@
    "cat": "MLC22867",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 15630,
    "techo": 6252,
    "techo_sin_factura": 5569,
@@ -9017,7 +9019,16 @@
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró con el costo de una carpa de Dropi que no dice si trae felpa; afuera (AliExpress / Alibaba) nunca se miró. Ojo: pesa 2 kg o más"
-   }
+   },
+   "afuera_costo": {
+    "c": 37128,
+    "url": "https://es.aliexpress.com/w/wholesale-car-cover-waterproof-thick-fleece-lining-full.html?sortType=total_tranpro_desc",
+    "nota": "AliExpress 2026-12-23: fundas de auto completas impermeables; la más barata de las muy vendidas parte en $31.200 + IVA (10.000+ vendidos, nota 4,9, aviso 1005013002640109); las demás $31.800 a $45.300",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $37.128 por unidad puesto en Chile (AliExpress 2026-12-23: fundas de auto completas impermeables; la más barata de las muy ven) y a $15.630, que es a lo que ya se vende, podría costar hasta $5.569",
+   "costo_visto": 37128
   },
   {
    "id": "MLC23576889",
@@ -9407,12 +9418,21 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 26793,
    "techo": 9772,
    "techo_sin_factura": 8212,
    "prov": [],
-   "cruzado": "2026-12-23"
+   "cruzado": "2026-12-23",
+   "afuera_costo": {
+    "c": 38199,
+    "url": "https://es.aliexpress.com/item/1005006467030765.html",
+    "nota": "AliExpress 2026-12-23: el partidor con powerbank sin marca más barato entre los muy vendidos: $32.100 + IVA (6.000+ vendidos, nota 4,7; dice 2000A/600A 12V); los de marca Baseus/UTRAI $50.600 a $168.3",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $38.199 por unidad puesto en Chile (AliExpress 2026-12-23: el partidor con powerbank sin marca más barato entre los muy vendid) y ni vendiéndolo al precio del más vendido ($26.793) da: podría costar hasta $8.212",
+   "costo_visto": 38199
   },
   {
    "id": "MLC63890723",
@@ -9996,7 +10016,7 @@
    "cat": "MLC440031",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18905,
    "techo": 7562,
    "techo_sin_factura": 6757,
@@ -10016,7 +10036,16 @@
    },
    "prov_no": {
     "dropi:72350": "Marcadores Doble Punta Pincel: son plumones al agua de doble punta, no acrílicos, y no dice cuántos colores trae"
-   }
+   },
+   "afuera_costo": {
+    "c": 16779,
+    "url": "https://es.aliexpress.com/item/1005009765881277.html",
+    "nota": "AliExpress 2026-12-23: variante '120 Colors' = 60 marcadores de doble punta (120 colores), acrílicos; $14.100 + IVA 19%; 5.000+ vendidos, nota 4,5; envío gratis sobre $9.000. No se confirmó si el de M",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $16.779 por unidad puesto en Chile (AliExpress 2026-12-23: variante '120 Colors' = 60 marcadores de doble punta (120 colores),) y ni vendiéndolo al precio del más vendido ($18.905) da: podría costar hasta $6.757",
+   "costo_visto": 16779
   },
   {
    "id": "MLC-1521351703",
@@ -10369,7 +10398,7 @@
    "cat": "MLC179312",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 10990,
    "techo": 4307,
    "techo_sin_factura": 3619,
@@ -10384,7 +10413,16 @@
     "https://chilemayoristas.cl/#CMA277132": "CEPILLO DE PELO: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa",
     "https://chilemayoristas.cl/#CMA277133": "CEPILLO DE PELO: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa",
     "https://chilemayoristas.cl/#CMA282605": "Cepillo de pelo: es un cepillo para peinarse (o de dientes), no un quita pelos de ropa"
-   }
+   },
+   "afuera_costo": {
+    "c": 7378,
+    "url": "https://es.aliexpress.com/item/1005005543370362.html",
+    "nota": "AliExpress 2026-12-23: rodillo quita pelos de plástico ABS con depósito, 1 unidad, sin marca; $6.200 + IVA; 5.000+ vendidos, nota 4,6. Los parecidos a $3.330 son precio gancho 'Combo Ahorro' (con IVA ",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "resultado": "nada: traerlo de afuera cuesta $7.378 por unidad puesto en Chile (AliExpress 2026-12-23: rodillo quita pelos de plástico ABS con depósito, 1 unidad, sin mar) y ni vendiéndolo al precio del más vendido ($10.990) da: podría costar hasta $3.619",
+   "costo_visto": 7378
   },
   {
    "id": "MLC73683790",
@@ -10702,10 +10740,20 @@
    "cat": "MLC436246",
    "com": 16.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18040,
    "techo": 7216,
-   "techo_sin_factura": 6222
+   "techo_sin_factura": 6222,
+   "afuera_costo": {
+    "c": 15946,
+    "url": "https://es.aliexpress.com/w/wholesale-waterproof-quilted-mattress-protector-king-fitted.html?sortType=total_tranpro_desc",
+    "nota": "AliExpress 2026-12-23: protector de colchón acolchado impermeable; el más barato de la lista parte en $13.400 + IVA (125 vendidos, aviso 1005008846032343) y el más vendido en $18.200 + IVA (1.000+ ven",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $15.946 por unidad puesto en Chile (AliExpress 2026-12-23: protector de colchón acolchado impermeable; el más barato de la lis) y ni vendiéndolo al precio del más vendido ($18.040) da: podría costar hasta $6.222",
+   "costo_visto": 15946
   },
   {
    "id": "MLC74959844",
@@ -10717,10 +10765,20 @@
    "cat": "MLC436246",
    "com": 16.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18979,
    "techo": 7591,
-   "techo_sin_factura": 6597
+   "techo_sin_factura": 6597,
+   "afuera_costo": {
+    "c": 15946,
+    "url": "https://es.aliexpress.com/w/wholesale-waterproof-quilted-mattress-protector-king-fitted.html?sortType=total_tranpro_desc",
+    "nota": "AliExpress 2026-12-23: protector de colchón acolchado impermeable; el más barato de la lista parte en $13.400 + IVA (125 vendidos, aviso 1005008846032343) y el más vendido en $18.200 + IVA (1.000+ ven",
+    "f": "2026-12-23"
+   },
+   "cerrado": "2026-12-23",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $15.946 por unidad puesto en Chile (AliExpress 2026-12-23: protector de colchón acolchado impermeable; el más barato de la lis) y ni vendiéndolo al precio del más vendido ($18.979) da: podría costar hasta $6.597",
+   "costo_visto": 15946
   },
   {
    "id": "MLC28857299",
@@ -10762,15 +10820,15 @@
   "piso_confirmado": 12,
   "en_duda": 11,
   "pistas_abiertas": 8,
-  "para_buscar_afuera": 2,
-  "cerrados": 37,
+  "para_buscar_afuera": 0,
+  "cerrados": 44,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },
  "uso": {
   "2026-12-23": {
    "paginas": 23,
-   "busquedas": 41
+   "busquedas": 42
   }
  },
  "fuera": [

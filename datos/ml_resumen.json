@@ -7,13 +7,13 @@
  "piso_confirmado": 12,
  "en_duda": 11,
  "pistas_abiertas": 8,
- "para_buscar_afuera": 2,
- "cerrados": 37,
+ "para_buscar_afuera": 0,
+ "cerrados": 44,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
   "paginas": 23,
-  "busquedas": 41
+  "busquedas": 42
  },
  "tope_dia": {
   "paginas": 20,
@@ -85,13 +85,13 @@
    "url": "https://www.mercadolibre.cl/p/MLC27346344"
   },
   {
-   "id": "MLC49385987",
-   "t": "Pack 2 Lámparas de Sal del Himalaya con Luz Cálida y Base de Madera",
-   "p": 18990,
-   "piso": 13578,
-   "v": 5000,
-   "estado": "afuera",
-   "url": "https://www.mercadolibre.cl/p/MLC49385987"
+   "id": "MLCU3375800103",
+   "t": "Foco Led Solas Exterior 2 Unidade Movimiento+soporte Y Mando",
+   "p": 18265,
+   "piso": 9980,
+   "v": 1000,
+   "estado": "duda",
+   "url": "https://www.mercadolibre.cl/up/MLCU3375800103"
   }
  ],
  "ultimos": [
@@ -194,6 +194,28 @@
    "url": "https://www.mercadolibre.cl/p/MLC36276766"
   },
   {
+   "id": "MLCU5566901140",
+   "t": "Lápices Acrílicos Marcadores 120 Colores Punta Pincel",
+   "lista": 18905,
+   "piso": null,
+   "v": 1000,
+   "techo": 7562,
+   "costo": 16779,
+   "pista": null,
+   "rival": null,
+   "igual": null,
+   "por": null,
+   "rival_p": null,
+   "distinto": {
+    "p": 8889,
+    "t": "Lápices Acrílicos Marcadores 80 Colores Punta Pincel",
+    "nota": "trae 80 colores, no 120"
+   },
+   "por_que": "traerlo de afuera cuesta $16.779 por unidad puesto en Chile (AliExpress 2026-12-23: variante '120 Colors' = 60 marcadores de doble punta (120 colores),) y ni vendiéndolo al precio del más vendido ($18.905) da: podría costar hasta $6.757",
+   "f": "2026-12-23",
+   "url": "https://www.mercadolibre.cl/up/MLCU5566901140"
+  },
+  {
    "id": "MLC64866273",
    "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2 Metros Color Dorado T",
    "lista": 14990,
@@ -260,6 +282,24 @@
    "url": "https://www.mercadolibre.cl/up/MLCU4602728480"
   },
   {
+   "id": "MLC-1416144208",
+   "t": "Carpa Funda Cubre Auto Premium Extra Gruesa Con Felpa",
+   "lista": 38790,
+   "piso": 15630,
+   "v": 5000,
+   "techo": 6252,
+   "costo": 37128,
+   "pista": null,
+   "rival": "Carpas Para Autos / Funda Gruesa Impermeable Interior Felpa",
+   "igual": "si",
+   "por": null,
+   "rival_p": null,
+   "distinto": null,
+   "por_que": "traerlo de afuera cuesta $37.128 por unidad puesto en Chile (AliExpress 2026-12-23: fundas de auto completas impermeables; la más barata de las muy ven) y a $15.630, que es a lo que ya se vende, podría costar hasta $5.569",
+   "f": "2026-12-23",
+   "url": "https://articulo.mercadolibre.cl/MLC-1416144208-_JM"
+  },
+  {
    "id": "MLC62168202",
    "t": "Tovendor 15pcs Bolsas Almacenamiento Al Vacío Ropa Y Bomba Eléctrica",
    "lista": 15487,
@@ -300,6 +340,24 @@
    "url": "https://www.mercadolibre.cl/p/MLC26042770"
   },
   {
+   "id": "MLC49385987",
+   "t": "Pack 2 Lámparas de Sal del Himalaya con Luz Cálida y Base de Madera",
+   "lista": 18990,
+   "piso": 13578,
+   "v": 5000,
+   "techo": 5431,
+   "costo": null,
+   "pista": null,
+   "rival": "Lampara De Sal Del Himalaya Piedra De 2 A 3 Kg",
+   "igual": "si",
+   "por": 2,
+   "rival_p": 6789,
+   "distinto": null,
+   "por_que": "mirado afuera el 2026-12-23. AliExpress no tiene la lámpara de piedra de sal de 2-3 kg con base de madera (https://es.aliexpress.com/w/wholesale-himalayan-salt-lamp-wood-base.html?sortType=total_tranpro_desc): solo luces de pared chicas de sal a $19.400 y $21.100 la unidad, que son otro producto y ya cuestan más que el piso del pack ($13.578; puede costar hasta $4.571). El pack de 2 pesa 4 a 6 kg: traerlo por avión no da. Alibaba no se miró",
+   "f": "2026-12-23",
+   "url": "https://www.mercadolibre.cl/p/MLC49385987"
+  },
+  {
    "id": "MLC52634158",
    "t": "Pelota Balon 75 Cm Pilates Yoga + Inflador Pelotas Color Morado",
    "lista": 15990,
@@ -334,46 +392,6 @@
    "por_que": "las mismas prensas se venden en pack de 4 a $3.990 (+1.000): dos packs salen $7.980. A ese precio tendría que costar $2.748 o menos el pack de 8 y ningún proveedor guardado lo tiene",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC52295971"
-  },
-  {
-   "id": "MLC52201090",
-   "t": "Cortina De Baño Tela Waffle Impermeable 180x180 cm Mas 12 Ganchos Acero Resisten",
-   "lista": 13490,
-   "piso": 3990,
-   "v": 1000,
-   "techo": 0,
-   "costo": null,
-   "pista": null,
-   "rival": "Cortina De Baño Tela Waffle Impermeable 180x180 Cm Mas 12 Ga",
-   "igual": "si",
-   "por": null,
-   "rival_p": null,
-   "distinto": null,
-   "por_que": "la misma cortina (tela waffle, 180×180, 12 ganchos) ya se vende a $3.990 (+100) desde Chile; las demás parten en $8.160. A $3.990 no queda margen. La de $2.534 del mayorista es un set común con ganchos de plástico: no dice tela waffle",
-   "f": "2026-12-23",
-   "url": "https://www.mercadolibre.cl/p/MLC52201090"
-  },
-  {
-   "id": "MLC-3347293866",
-   "t": "Fundas Cubreasiento Ecocuero Automovil Universales 9 Piezas",
-   "lista": 29490,
-   "piso": null,
-   "v": 1000,
-   "techo": 11121,
-   "costo": null,
-   "pista": null,
-   "rival": null,
-   "igual": null,
-   "por": null,
-   "rival_p": null,
-   "distinto": {
-    "p": 15390,
-    "t": "Fundas Cubreasiento Auto Universal Poliester 9 Piezas",
-    "nota": "es de poliéster; este es de ecocuero"
-   },
-   "por_que": "se había comparado con el juego de poliéster ($15.390) y este es de ecocuero: esa comparación no valía. Igual no da: aun al precio del más vendido ($29.490) tendría que costar $11.121 o menos, y afuera el juego de 9 piezas en cuero sintético cuesta $39.200 o más (AliExpress, precio de portada, 2026-12-23); ningún mayorista guardado lo tiene",
-   "f": "2026-12-23",
-   "url": "https://articulo.mercadolibre.cl/MLC-3347293866-_JM"
   }
  ]
 }
