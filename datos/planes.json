@@ -484,6 +484,296 @@
     "Material",
     "Precio del despacho"
    ]
+  },
+  {
+   "id": "P-006",
+   "clave": "funda lavadora",
+   "nombre": "Funda para lavadora",
+   "foto": "",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.4,
+   "proveedor": {
+    "nombre": "Compras Aquí",
+    "url": "https://comprasaqui.cl/funda-para-lavadora-125761",
+    "contacto": "contacto@comprasaqui.cl · +56 9 4029 5365",
+    "donde": "Compra por su página, precio con IVA incluido. Prepara pedidos de nuevo desde el lunes 4 de enero"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 1935,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 28220,
+    "cada_uno": 2352
+   },
+   "pasa_desde": 8790,
+   "pista": {
+    "precio": 10490,
+    "url": "https://simple.ripley.cl/funda-cobertor-impermeable-lavadora-vertical-secadora-gris-tamano-s-s-mpm10002880311",
+    "nota": "La más barata de Ripley, gris lisa; las de carga frontal valen 11.990",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 10490,
+    "ganancia": 2821,
+    "margen_pct": 26.9,
+    "malo": 1845,
+    "recupera_con": 6,
+    "si_vende_todo": 33852,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/funda-lavadora",
+   "por_que": "Se compra todo el año, pesa poco, no se rompe en el camino y trae diseños cuando casi todas son grises.",
+   "publicacion": {
+    "titulo": "Funda Para Lavadora Carga Frontal Con Diseño 58x62x85 Cm",
+    "descripcion": "Cubre tu lavadora del polvo y las salpicaduras.\n\n• Medida: 58 x 62 x 85 cm. Mide la tuya antes de comprar\n• Dibujos de colores surtidos\n\nIncluye: 1 funda. No incluye la lavadora.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Medidas": "58 x 62 x 85 cm",
+     "Tipo de carga": "Frontal (según el dibujo del envase; confirmar con la muestra)",
+     "Material": "Copiarlo del envase",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: la funda puesta en una lavadora, fondo blanco y sin texto",
+     "En un lavadero real",
+     "Las medidas dibujadas sobre la foto",
+     "Cómo se abre la puerta con la funda puesta",
+     "Detalle de la tela y del cierre",
+     "Los diseños disponibles",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Le sirve a mi lavadora? (comparar con 58 x 62 x 85 cm)",
+     "¿Se puede lavar con la funda puesta? (verlo con la muestra)",
+     "¿Puedo elegir el diseño? (solo entre los que llegaron)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Ponerla en una lavadora de carga frontal y abrir la puerta",
+    "Echarle agua para ver si pasa",
+    "Revisar costuras y cierre",
+    "Confirmar que las medidas son las del envase"
+   ],
+   "riesgos": [
+    "Las medidas son la causa más probable de devolución",
+    "Los diseños llegan surtidos y no se eligen",
+    "Las que se comparan son grises y lisas: puede que se prefiera ese estilo"
+   ],
+   "sin_confirmar": [
+    "Si es impermeable",
+    "Material",
+    "Si sirve también para carga superior"
+   ]
+  },
+  {
+   "id": "P-007",
+   "clave": "album fotos",
+   "nombre": "Álbum de fotos con diseño",
+   "foto": "",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.6,
+   "proveedor": {
+    "nombre": "Compras Aquí",
+    "url": "https://comprasaqui.cl/album-para-fotos-125701",
+    "contacto": "contacto@comprasaqui.cl · +56 9 4029 5365",
+    "donde": "Compra por su página, precio con IVA incluido. Prepara pedidos de nuevo desde el lunes 4 de enero"
+   },
+   "compra": {
+    "unidades": 12,
+    "precio_unidad": 1696,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 25352,
+    "cada_uno": 2113
+   },
+   "pasa_desde": 8390,
+   "pista": {
+    "precio": 9990,
+    "url": "https://www.paris.cl/search/?q=album+de+fotos",
+    "nota": "Álbum tapa dura de 100 fotos 10x15, el más barato de Paris. Falta saber cuántas fotos caben en el nuestro",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 9990,
+    "ganancia": 2744,
+    "margen_pct": 27.5,
+    "malo": 1825,
+    "recupera_con": 6,
+    "si_vende_todo": 32928,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/album-fotos-10x15-100-fotos",
+   "por_que": "Es un regalo de todo el año, sin tallas y sin partes eléctricas.",
+   "publicacion": {
+    "titulo": "Álbum De Fotos Con Diseño De Colores Para Regalo",
+    "descripcion": "Un lugar bonito para guardar tus fotos impresas.\n\n• Tapa con diseño de colores\n• Buen regalo para cumpleaños y aniversarios\n\nIncluye: 1 álbum. No incluye fotos.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Cantidad de fotos": "Contarla con la muestra",
+     "Tamaño de foto": "Medirlo con la muestra",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: el álbum solo, fondo blanco y sin texto",
+     "Abierto con fotos puestas",
+     "En la mano, para ver el tamaño",
+     "Medidas tomadas con regla",
+     "Detalle de la tapa",
+     "Los diseños disponibles",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Cuántas fotos caben? (contarlas con la muestra)",
+     "¿De qué tamaño son las fotos? (medirlo)",
+     "¿Puedo elegir el diseño? (solo entre los que llegaron)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Preguntar cuántas fotos caben: si son menos de 100, no se puede cobrar lo mismo",
+    "Preguntar el tamaño de foto: tiene que ser 10 x 15 cm",
+    "Meter y sacar una foto de varios bolsillos",
+    "Revisar que la tapa no venga hundida",
+    "Confirmar que los diseños no traigan personajes de marca"
+   ],
+   "riesgos": [
+    "No sabemos cuántas fotos caben: el que se comparó es de 100",
+    "Los diseños llegan surtidos"
+   ],
+   "sin_confirmar": [
+    "Cantidad de fotos",
+    "Tamaño de foto",
+    "Medidas y peso",
+    "Si la tapa es dura"
+   ]
+  },
+  {
+   "id": "P-008",
+   "clave": "matutero",
+   "nombre": "Pack de 3 bolsas matuteras de 80 cm",
+   "foto": "https://static.wixstatic.com/media/217284_ee06d9c075c04b37ab31dcf6ebaf106e~mv2.jpg",
+   "estado": "falta_precio",
+   "creado": "2026-12-24",
+   "comision": 17,
+   "peso": 0.9,
+   "proveedor": {
+    "nombre": "Colorina",
+    "url": "https://www.colorina.cl/product-page/matutero-80-cm-1",
+    "donde": "San Alfonso 299, Estación Central. Lunes a viernes de 10:00 a 19:00 y sábado de 10:00 a 15:00. Acepta cambios y devoluciones por fallas con boleta",
+    "contacto": "+56 9 7274 6401 (WhatsApp) · +56 2 2689 4453"
+   },
+   "compra": {
+    "unidades": 8,
+    "precio_unidad": 1606,
+    "despacho": 5000,
+    "despacho_estimado": true,
+    "total": 43544,
+    "cada_uno": 5443,
+    "piezas": 24,
+    "pack": 3
+   },
+   "pasa_desde": 16690,
+   "pista": {
+    "precio": 29990,
+    "url": "https://simple.ripley.cl/search/bolsa%20matutera",
+    "nota": "Ripley la vende solo en pack de 3 a 29.990: 9.997 cada una. Va como pack de 3",
+    "f": "2026-12-24"
+   },
+   "piso": null,
+   "cuenta": {
+    "precio": 29990,
+    "ganancia": 9011,
+    "margen_pct": 30.0,
+    "malo": 5621,
+    "recupera_con": 4,
+    "si_vende_todo": 72088,
+    "pasa": true
+   },
+   "historial": [
+    {
+     "f": "2026-12-24",
+     "t": "Creado desde la cacería al revés"
+    },
+    {
+     "f": "2026-12-24",
+     "t": "Publicación y revisión de compra escritas"
+    }
+   ],
+   "buscar_ml": "https://listado.mercadolibre.cl/pack-3-bolsas-matuteras",
+   "por_que": "Sirve para mudanzas, viajes y guardar ropa todo el año, y en pack de 3 el envío se reparte mejor.",
+   "publicacion": {
+    "titulo": "Pack 3 Bolsas Matuteras 80 Cm Con Cierre Y Diseño",
+    "descripcion": "Para mudanzas, viajes y para guardar ropa o frazadas.\n\n• 3 bolsas de 80 cm\n• Con cierre y manillas\n• Vacías ocupan muy poco espacio\n• Colores surtidos\n\nIncluye: 3 bolsas matuteras.\n\nGarantía legal de 6 meses. Si llega con una falla, escríbenos por la compra y lo solucionamos.",
+    "ficha": {
+     "Marca": "Genérica",
+     "Unidades por pack": "3",
+     "Largo": "80 cm",
+     "Alto y ancho": "Medirlos con la muestra",
+     "Material": "Copiarlo de la etiqueta",
+     "Código universal": "El producto no tiene código registrado"
+    },
+    "fotos": [
+     "Portada: las 3 bolsas llenas, fondo blanco y sin texto",
+     "Una llena de frazadas",
+     "Las medidas dibujadas sobre la foto",
+     "Detalle de las manillas y del cierre",
+     "Vacía, para ver cuánto ocupa",
+     "En una mudanza",
+     "Garantía de 6 meses y despacho rápido"
+    ],
+    "preguntas": [
+     "¿Cuánto peso aguanta? (probarlo con la muestra antes de responder)",
+     "¿Qué medidas tiene? (tomarlas)",
+     "¿Puedo elegir los colores? (solo entre los que llegaron)"
+    ]
+   },
+   "antes_de_pagar": [
+    "Llenar una con 15 kilos y levantarla 10 veces",
+    "Abrir y cerrar el cierre con la bolsa llena",
+    "Medir alto, largo y ancho",
+    "Preguntar si el precio ya incluye el IVA",
+    "Pesar el pack de 3 doblado: el envío se calculó con 900 gramos"
+   ],
+   "riesgos": [
+    "En Ripley el pack vale $29.990, pero en MercadoLibre estas bolsas suelen verse mucho más baratas",
+    "Un pack pesado o grande sube el envío"
+   ],
+   "sin_confirmar": [
+    "Cuánto peso aguanta",
+    "Material",
+    "Alto y ancho",
+    "Peso del pack"
+   ]
   }
  ],
  "actualizado": "2026-12-24"

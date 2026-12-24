@@ -5,6 +5,7 @@ Un plan dice qué comprar, a quién, cuánta plata poner, a qué precio vender, 
 Camino:  falta_precio → en_revision → LISTO   (o caido, con el motivo)
 
   python3 herramientas/plan.py nuevo "<clave de al_reves>"        → lo crea con el proveedor y la compra ya medidos
+        --pack 3 --precio_pack 29990   cuando conviene vender varios juntos (el piso también tiene que ser del pack)
   python3 herramientas/plan.py escribir P-001 archivo.json        → publicación, antes_de_pagar, riesgos, sin_confirmar, peso
   python3 herramientas/plan.py precio P-001 10990 "<link>" --vendidos 500 --igual si --nota "qué se comparó"
         piso de MercadoLibre: el mismo producto más barato que ya vendió 100 o más. Rehace la cuenta y lo pasa a revisión o lo cae.
@@ -83,12 +84,20 @@ def nuevo(a):
     x = next((y for y in my.todos() if y["url"] == m["url"]), None) or sys.exit("el producto ya no está en el catálogo del mayorista")
     total, uno = my.lote(x)
     q = my.cantidad(x)
+    pista, compra = m["tienda"], None
+    if a.pack > 1:                                      # se vende en packs: se compra lo justo para 8 packs o más
+        base = int(x["min"] or 1)
+        q = next(k for k in range(base, base * 200, base) if k >= a.pack * 8 and k % a.pack == 0)
+        gratis = x["c"] * q >= my.GRATIS.get(x["m"], float("inf"))
+        total = x["c"] * q + (0 if gratis else my.lote(x)[0] - x["c"] * my.cantidad(x) or 5000)
+        uno, pista = -(-total * a.pack // q), a.precio_pack or sys.exit("falta --precio_pack: lo que vale el pack en la otra tienda")
+        compra = {"unidades": q // a.pack, "piezas": q, "pack": a.pack}
     p = {"id": f"P-{1 + max([int(p['id'][2:]) for p in d['planes']], default=0):03d}", "clave": a.clave, "nombre": a.nombre or m["n"], "foto": m["img"],
          "estado": "falta_precio", "creado": HOY, "comision": my.COMISION_REVES, "peso": 0.3,
          "proveedor": {"nombre": m["mayorista"], "url": m["url"]},
-         "compra": {"unidades": q, "precio_unidad": x["c"], "despacho": total - x["c"] * q, "despacho_estimado": total > x["c"] * q, "total": total, "cada_uno": uno},
-         "pasa_desde": my.pasa_desde(uno), "pista": {"precio": m["tienda"], "url": m["tienda_url"], "nota": m["nota"], "f": m["f"]}, "piso": None}
-    p["cuenta"] = numeros(p, m["tienda"])
+         "compra": {"unidades": q, "precio_unidad": x["c"], "despacho": total - x["c"] * q, "despacho_estimado": total > x["c"] * q, "total": total, "cada_uno": uno, **(compra or {})},
+         "pasa_desde": my.pasa_desde(uno), "pista": {"precio": pista, "url": m["tienda_url"], "nota": m["nota"], "f": m["f"]}, "piso": None}
+    p["cuenta"] = numeros(p, pista)
     hist(p, "Creado desde la cacería al revés")
     d["planes"].append(p)
     guardar(d)
@@ -169,7 +178,7 @@ def lista(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
-    b = sp.add_parser("nuevo"); b.add_argument("clave"); b.add_argument("--nombre"); b.set_defaults(f=nuevo)
+    b = sp.add_parser("nuevo"); b.add_argument("clave"); b.add_argument("--nombre"); b.add_argument("--pack", type=int, default=1, help="se vende en packs de N"); b.add_argument("--precio_pack", type=int); b.set_defaults(f=nuevo)
     b = sp.add_parser("escribir"); b.add_argument("id"); b.add_argument("archivo"); b.set_defaults(f=escribir)
     b = sp.add_parser("precio"); b.add_argument("id"); b.add_argument("precio", type=int); b.add_argument("url"); b.add_argument("--vendidos", type=int, required=True); b.add_argument("--igual", choices=["si", "no"], required=True); b.add_argument("--nota", required=True); b.set_defaults(f=precio)
     b = sp.add_parser("revisar"); b.add_argument("id"); b.add_argument("si", choices=["si", "no"]); b.add_argument("por_que"); b.set_defaults(f=revisar)
