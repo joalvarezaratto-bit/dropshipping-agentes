@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -147,8 +147,8 @@
   },
   {
    "inicio": "2026-12-24T06:32:46Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T06:36:30Z",
+   "resumen": "MercadoLibre en pausa: 11 productos mirados en AliExpress, 7 cerrados, 4 siguen, ninguno a la mira",
    "pasos": [
     {
      "hora": "2026-12-24T06:32:46Z",
@@ -161,6 +161,6 @@
    ]
   }
  ],
- "haciendo": "Anotando los costos de AliExpress de 11 productos",
- "actualizado": "2026-12-24T06:36:12Z"
+ "haciendo": "MercadoLibre en pausa: 11 productos mirados en AliExpress, 7 cerrados, 4 siguen, ninguno a la mira",
+ "actualizado": "2026-12-24T06:36:30Z"
 }
