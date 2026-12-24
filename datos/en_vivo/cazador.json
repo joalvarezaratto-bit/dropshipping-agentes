@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -192,8 +192,8 @@
   },
   {
    "inicio": "2026-12-24T15:32:50Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T15:38:54Z",
+   "resumen": "Sin candidatos: 9 cerrados y las patas antivibración para lavadora quedan en espera (E-020). Alibaba también pidió verificación",
    "pasos": [
     {
      "hora": "2026-12-24T15:32:50Z",
@@ -210,6 +210,6 @@
    ]
   }
  ],
- "haciendo": "Cerrando revisados y guardando la ronda",
- "actualizado": "2026-12-24T15:38:40Z"
+ "haciendo": "Sin candidatos: 9 cerrados y las patas antivibración para lavadora quedan en espera (E-020). Alibaba también pidió verificación",
+ "actualizado": "2026-12-24T15:38:54Z"
 }
