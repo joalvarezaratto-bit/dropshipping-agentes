@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -75,8 +75,19 @@
      "que": "Reviso candidatos y fichas del turno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T00:28:49Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T00:28:49Z",
+     "que": "Reviso candidatos, fichas y clase del día"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos; defendí G-033 (sigue descartado)",
- "actualizado": "2026-12-23T20:30:10Z"
+ "haciendo": "Reviso candidatos, fichas y clase del día",
+ "actualizado": "2026-12-24T00:28:49Z"
 }
