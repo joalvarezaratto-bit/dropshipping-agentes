@@ -171,7 +171,9 @@ Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 
 
 **Qué no se sabe.** Por qué la pidió justo ahí (puede ser la cantidad del día anterior, la velocidad con que se abren las páginas o las dos) y si deja algo anotado en la cuenta del dueño. Una sola verificación no es un bloqueo de cuenta, pero es un aviso. Los números de la regla (24 horas, una semana a la mitad, 3 días) son una decisión prudente, no una medida.
 
-**Lo que solo puede decidir el dueño.** Si el equipo sigue abriendo MercadoLibre en el Chrome donde está abierta su cuenta, o si él cierra esa sesión ahí (las listas de más vendidos y las búsquedas se ven igual sin cuenta). Los agentes no inician ni cierran sesiones.
+**Lo que solo puede decidir el dueño.** Si el equipo sigue abriendo MercadoLibre en el Chrome donde está abierta su cuenta, o si él cierra esa sesión ahí (las listas de más vendidos y las búsquedas son páginas públicas; no se ha probado todavía que los lectores funcionen igual sin sesión). Los agentes no inician ni cierran sesiones.
+
+**Si se sigue repitiendo.** La pausa es para molestar menos, no para pasar desapercibidos: no se agregan esperas al azar, ni otro navegador, ni nada pensado para que MercadoLibre no note la lectura. Si después de la pausa de 3 días vuelve a pedirla, los agentes dejan de leer MercadoLibre y se le propone al dueño otra forma (por ejemplo, que él mire las listas, o la vía oficial para desarrolladores de MercadoLibre, que habría que estudiar).
 
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
