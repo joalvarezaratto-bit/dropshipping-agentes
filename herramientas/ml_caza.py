@@ -53,6 +53,9 @@ El cruce con proveedores es por palabras del nombre: da PISTAS, no pruebas. Ante
 y la ficha de MercadoLibre, y se comparan material, medidas y qué trae (manuales/detalles_que_deciden.md).
 MercadoLibre se mira como una persona: pocas páginas por ronda, sin descargas masivas, y si pide captcha o verificación se deja.
 La herramienta lleva la cuenta de las páginas abiertas cada día (TOPE_DIA) y deja de entregar categorías cuando se llega al tope.
+Pausa (2026-12-24): si MercadoLibre pide verificación, captcha o dice "actividad inusual", nadie la resuelve: se corre
+`bloqueo "<qué salió>"` y desde ese momento ninguna herramienta entrega MercadoLibre a ningún agente por 24 horas (72 si se repite
+dentro de la semana siguiente). Terminada la pausa, por 7 días el tope es la mitad. `cupo` dice si hay pausa.
 Esa cuenta vive en datos/local/ml_uso.json (solo en este computador): así el Analista y el Buscador pueden sumar sus páginas con
 `conto` sin tocar los archivos que van a GitHub (antes ensuciaban ml_caza.json y a los demás agentes les fallaba el `git pull`).
 Repuestos (2026-12-23): las ramas "Repuestos y Accesorios" de electrodomésticos chicos sí se leen (SI_CAT); el resto de los repuestos
@@ -78,6 +81,12 @@ HOY = dt.date.today().isoformat()
 MAX_PAGINAS = 10            # páginas de "más vendidos" por ronda
 # Tope por día entre TODOS los agentes y herramientas que abren MercadoLibre (esta, piso_ml.py, filtro_ml.py): se mira como una persona, no como un robot.
 TOPE_DIA = {"paginas": 20, "busquedas": 40}   # "paginas" = listas de más vendidos · "busquedas" = páginas de búsqueda o de un producto
+# Pausa de MercadoLibre. El 2026-12-24 a las 00:34 pidió verificación en la primera búsqueda del día, después de un día con 23 páginas y
+# 42 búsquedas. Los agentes no resuelven verificaciones; "dejarlo por hoy" dependía de que cada agente se acordara y las herramientas
+# seguían entregando direcciones. Ahora la pausa vive en el contador local y la respetan todas las herramientas.
+PAUSA_HORAS = 24            # horas sin abrir MercadoLibre después de una verificación
+PAUSA_REPITE = 72           # si vuelve a pedirla durante la semana lenta, la pausa dura 3 días
+LENTO_DIAS = 7              # los 7 días que siguen a una pausa se abre la mitad: 10 páginas de más vendidos y 20 búsquedas
 NICHO = (3000, 150000)      # avisos que tiene una categoría "nicho": con venta, pero sin los miles de vendedores de las grandes
 MIN_TECHO_AFUERA = 2000     # bajo esto ni AliExpress alcanza. Era $3.000; el 2026-12-24 bajó a $2.000: comprando 10 unidades (pedido sobre
                             # $9.000, envío gratis) lo más chico llega a unos $1.200–1.500 por unidad con IVA, y la cuenta ya acepta $2.000 por venta
@@ -397,28 +406,130 @@ def _uso_leer(d):
         return json.loads(json.dumps(base or {}))
 
 
+def AHORA():
+    return dt.datetime.now()
+
+
+def _uso_escribir(u):
+    for k in sorted(u)[:-14]:
+        del u[k]
+    try:
+        os.makedirs(os.path.dirname(USO), exist_ok=True)
+        with open(USO + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(u, f, ensure_ascii=False, indent=1)
+        os.replace(USO + ".tmp", USO)
+        return True
+    except OSError:
+        return False
+
+
+def _pausas(u):
+    return [v["pausa"] for v in u.values() if isinstance(v, dict) and isinstance(v.get("pausa"), dict) and v["pausa"].get("desde") and v["pausa"].get("hasta")]
+
+
+def pausa_de(u, ahora=None):
+    """El freno de MercadoLibre según el contador: (pausa vigente o None, tope de páginas de ese día).
+    La pausa nace cuando un agente ve verificación, captcha o "actividad inusual" y corre `bloqueo`: PAUSA_HORAS sin MercadoLibre
+    (PAUSA_REPITE si ya venía de otra pausa). Terminada, por LENTO_DIAS días se abre la mitad."""
+    ahora = ahora or AHORA()
+    ps = sorted(_pausas(u), key=lambda x: x["hasta"])
+    if not ps:
+        return None, dict(TOPE_DIA)
+    ult = ps[-1]
+    if ahora.isoformat(timespec="minutes") < ult["hasta"]:
+        return ult, {k: 0 for k in TOPE_DIA}
+    if (ahora.date() - dt.date.fromisoformat(ult["hasta"][:10])).days < LENTO_DIAS:
+        return None, {k: v // 2 for k, v in TOPE_DIA.items()}
+    return None, dict(TOPE_DIA)
+
+
+def bloquear(que, cuando=None):
+    """MercadoLibre pidió verificación: desde `cuando` (ahora, si no se dice) ninguna herramienta lo entrega hasta que termine la pausa.
+    Escribe solo el archivo local, igual que `contar`: lo puede llamar cualquier agente sin ensuciar el repositorio. Devuelve la pausa.
+    Si ya hay una pausa corriendo es el mismo episodio: no se alarga ni se acorta, solo queda anotado que se vio otra vez."""
+    u = _uso_leer(None)
+    ahora = cuando or AHORA()
+    act, tope = pausa_de(u, ahora)
+    if act:
+        act["otra_vez"] = (act.get("otra_vez") or [])[-4:] + [ahora.isoformat(timespec="minutes")]
+    else:
+        horas = PAUSA_REPITE if tope["paginas"] < TOPE_DIA["paginas"] else PAUSA_HORAS      # todavía en la semana lenta de otra pausa: se repitió
+        act = {"desde": ahora.isoformat(timespec="minutes"), "hasta": (ahora + dt.timedelta(hours=horas)).isoformat(timespec="minutes"),
+               "que": " ".join(str(que).split())[:160] or "verificación", "horas": horas}
+        u.setdefault(ahora.date().isoformat(), {"paginas": 0, "busquedas": 0})["pausa"] = act
+    _uso_escribir(u)
+    return act
+
+
+_RONDA_VISTA = []
+
+
+def _pausa_de_la_ronda(u):
+    """Red de seguridad: si una de las últimas rondas del Cazador anotó "mercadolibre":"bloqueado" y nadie corrió `bloqueo`, la pausa se
+    anota sola con la hora de esa ronda. Así no depende de que el agente se acuerde de la orden. Se mira una vez por corrida."""
+    if _RONDA_VISTA:
+        return
+    _RONDA_VISTA.append(1)
+    try:
+        with open(os.path.join(RAIZ, "datos", "caza.json"), encoding="utf-8") as f:
+            rondas = json.load(f).get("rondas", [])[-3:]
+    except (OSError, ValueError, AttributeError):
+        return
+    ahora = AHORA()
+    for r in rondas:
+        try:
+            if r.get("mercadolibre") != "bloqueado":
+                continue
+            t = dt.datetime.fromisoformat(f"{r['fecha']}T{(r.get('hora') or '00:00')[:5]}")
+        except (ValueError, KeyError, AttributeError, TypeError):
+            continue
+        ti = t.isoformat(timespec="minutes")
+        if t > ahora or (ahora - t).total_seconds() >= PAUSA_REPITE * 3600:
+            continue                                   # del futuro (reloj raro) o tan vieja que ni la pausa larga seguiría
+        if any(p["desde"] >= ti or p["desde"] <= ti < p["hasta"] for p in _pausas(u)):
+            continue                                   # esa ronda ya tiene su pausa, o corrió con MercadoLibre ya en pausa
+        que = next((x.split(":", 1)[-1].strip() for x in r.get("fuentes") or [] if isinstance(x, str) and x.lower().startswith("mercadolibre")), "")
+        nueva = bloquear((que or "verificación o captcha") + f" [ronda del Cazador de las {ti[11:]}]", cuando=t)
+        u.setdefault(t.date().isoformat(), {"paginas": 0, "busquedas": 0})["pausa"] = nueva
+
+
+def freno(d=None):
+    """(pausa vigente o None, tope de hoy). Para los mensajes y para la página."""
+    u = _uso_leer(d)
+    try:
+        _pausa_de_la_ronda(u)
+    except Exception:
+        pass
+    return pausa_de(u)
+
+
+def texto_pausa(p):
+    h = dt.datetime.fromisoformat(p["hasta"])
+    return (f"MercadoLibre está EN PAUSA hasta el {h:%d-%m} a las {h:%H:%M} porque pidió una verificación. Lo anotado: «{p['que']}». "
+            "No lo abras: ni más vendidos, ni búsquedas, ni fichas. Nadie resuelve la verificación.")
+
+
 def uso(d, que=None, n=1, url=""):
     """Suma páginas de MercadoLibre abiertas hoy ("paginas" de más vendidos, "busquedas") y devuelve cuántas quedan para hoy.
     Una misma dirección de búsqueda se cuenta una sola vez al día, aunque sirva para anotar el piso de varios productos.
-    Deja en d["uso"] una copia para el resumen de la página; el archivo que manda es el local (USO)."""
+    Deja en d["uso"] una copia para el resumen de la página; el archivo que manda es el local (USO).
+    Con MercadoLibre en pausa (`bloqueo`) quedan 0 y 0; en la semana lenta que sigue, la mitad del tope."""
     u = _uso_leer(d)
+    try:
+        _pausa_de_la_ronda(u)
+    except Exception:
+        pass
     hoy = u.setdefault(HOY, {"paginas": 0, "busquedas": 0})
     if que and n > 0 and not (url and url in hoy.get("urls", [])):
         hoy[que] = hoy.get(que, 0) + n
         if url:
             hoy.setdefault("urls", []).append(url)
-        for k in sorted(u)[:-14]:
-            del u[k]
-        try:
-            os.makedirs(os.path.dirname(USO), exist_ok=True)
-            with open(USO + ".tmp", "w", encoding="utf-8") as f:
-                json.dump(u, f, ensure_ascii=False, indent=1)
-            os.replace(USO + ".tmp", USO)
-        except OSError:
-            pass
+        _uso_escribir(u)
+    tope = pausa_de(u)[1]
     if isinstance(d, dict):
-        d["uso"] = {k: {"paginas": v.get("paginas", 0), "busquedas": v.get("busquedas", 0)} for k, v in sorted(u.items())[-14:]}
-    return {k: max(0, TOPE_DIA[k] - hoy.get(k, 0)) for k in TOPE_DIA}
+        d["uso"] = {k: dict({"paginas": v.get("paginas", 0), "busquedas": v.get("busquedas", 0)}, **({"pausa": v["pausa"]} if v.get("pausa") else {}))
+                    for k, v in sorted(u.items())[-14:]}
+    return {k: max(0, tope[k] - hoy.get(k, 0)) for k in TOPE_DIA}
 
 
 def piso_tipico(d):
@@ -602,7 +713,13 @@ def cupo():
     sin = sin_piso(d)
     pend = sum(1 for p in d["productos"] if (p["estado"] == "pista" and not p.get("piso")) or p["estado"] == "duda") + len(sin)
     mirar = sum(1 for p in sin if not p.get("afuera_costo"))      # se pueden mirar afuera sin abrir MercadoLibre
-    return dict(q, afuera=afu, sin_piso=pend, mirar_afuera=mirar, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0 or mirar > 0)
+    r = dict(q, afuera=afu, sin_piso=pend, mirar_afuera=mirar, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0 or mirar > 0)
+    pausa, tope = freno(d)
+    if pausa:                 # MercadoLibre pidió verificación: no se abre; `alcanza` solo queda en true si hay algo que mirar AFUERA
+        r["pausa"] = f"hasta {pausa['hasta'].replace('T', ' ')}: {pausa['que']}"
+    elif tope != TOPE_DIA:
+        r["lento"] = f"semana a la mitad después de una verificación: hoy el tope es {tope['paginas']} páginas y {tope['busquedas']} búsquedas"
+    return r
 
 
 def guardar(d):
@@ -631,7 +748,13 @@ def guardar(d):
     cats = mapa(d)
     corta = lambda i: " > ".join(d["categorias"].get(i, {}).get("n", i).split(" > ")[-2:])
     medidas = sorted(cats.items(), key=lambda x: x[1]["mejor"]["veces"])
-    chico = dict(d["resumen"], uso_hoy=d["uso"][HOY], tope_dia=TOPE_DIA,
+    pausa, tope_hoy = freno(d)
+    ultima = max(_pausas(_uso_leer(d)), key=lambda x: x["hasta"], default=None)       # la última, aunque ya haya terminado
+    chico = dict(d["resumen"], uso_hoy={k: d["uso"][HOY].get(k, 0) for k in TOPE_DIA}, tope_dia=tope_hoy,
+                 # freno de MercadoLibre (2026-12-24): pausa vigente por una verificación, o la semana a la mitad que le sigue
+                 freno={"pausa": {k: pausa.get(k) for k in ("desde", "hasta", "que", "horas")} if pausa else None,
+                        "ultima": {k: ultima.get(k) for k in ("desde", "hasta", "que", "horas")} if ultima else None,
+                        "lento": not pausa and tope_hoy != TOPE_DIA, "lento_dias": LENTO_DIAS, "normal": TOPE_DIA},
                  # mapa de lo medido (2026-12-24): cuántas categorías tienen algo medido y cómo quedó cada una; "veces" = cuántas veces cuesta
                  # lo que la cuenta aguanta (1 o menos pasa). Las más cercanas van primero.
                  mapa={"productos_medidos": sum(x["n"] for x in cats.values()),
@@ -756,10 +879,17 @@ def siguiente(a):
     if not d["categorias"]:
         sys.exit("primero corre: python3 herramientas/ml_caza.py arbol")
     n = min(a.n, MAX_PAGINAS, uso(d)["paginas"])
+    pausa, tope = freno(d)
     if n <= 0:
-        print(f"Hoy ya se abrieron {d['uso'][HOY]['paginas']} páginas de más vendidos (tope diario {TOPE_DIA['paginas']}). No abras más hoy: "
-              "sigue con `ml_caza.py afuera` y `ml_caza.py abiertos`.")
+        if pausa:
+            print(texto_pausa(pausa) + " Esta ronda es de mirar AFUERA: `ml_caza.py afuera -n 12` (los vistazos en AliExpress no gastan MercadoLibre).")
+        else:
+            print(f"Hoy ya se abrieron {d['uso'][HOY]['paginas']} páginas de más vendidos (tope de hoy {tope['paginas']}). No abras más hoy: "
+                  "sigue con `ml_caza.py afuera` y `ml_caza.py abiertos`.")
         return
+    if tope != TOPE_DIA:
+        print(f"Semana a la mitad: MercadoLibre pidió verificación hace poco. Hoy el tope es {tope['paginas']} páginas de más vendidos y "
+              f"{tope['busquedas']} búsquedas. Si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\"` y no se abre más.")
     falta = len(sin_piso(d)) + sum(1 for p in d["productos"] if p["estado"] in ("duda", "pista"))
     if falta >= 30 and n > 4:
         print(f"Hay {falta} productos guardados sin precio confirmado: esta ronda van solo 4 páginas nuevas. Las búsquedas son para ellos "
@@ -882,8 +1012,11 @@ def anotar(a):
     q = uso(d, "paginas", tot["paginas"])
     guardar(d)
     print(tot, "· páginas de más vendidos que quedan para hoy:", q["paginas"])
-    if d["uso"][HOY]["paginas"] > TOPE_DIA["paginas"]:
-        print(f"OJO: hoy van {d['uso'][HOY]['paginas']} páginas de más vendidos y el tope es {TOPE_DIA['paginas']}. No abras más hoy.")
+    pausa, tope = freno(d)
+    if pausa:
+        print("OJO: " + texto_pausa(pausa))
+    elif d["uso"][HOY]["paginas"] > tope["paginas"]:
+        print(f"OJO: hoy van {d['uso'][HOY]['paginas']} páginas de más vendidos y el tope de hoy es {tope['paginas']}. No abras más hoy.")
     gordos = sorted((b for b in botados if b["v"] >= 1000), key=lambda b: -b["v"])
     if gordos:
         print("Quedaron fuera sin mirar (revisa que la palabra no esté botando algo que sí se puede vender; todos: `ml_caza.py fuera`):")
@@ -1100,6 +1233,9 @@ def ojo(p):
 
 def abiertos(a):
     d = cargar()
+    pausa = freno(d)[0]
+    if pausa:
+        print(texto_pausa(pausa) + " Hoy no se confirman pisos: de esta lista mira solo la foto y la ficha de cada PROVEEDOR.\n")
     ab = [p for p in d["productos"] if p["estado"] in ("pista", "duda")]
     # primero los que tienen más holgura (el proveedor más barato frente al costo máximo) y ya vendieron harto; las dudas van al final
     hol = lambda p: min((s["c"] for s in p.get("prov") or []), default=0) / max(1, p["techo"])
@@ -1254,7 +1390,9 @@ def piso(a):
             p["resultado"] += f"; traerlo de afuera cuesta {F(c)}"
     guardar(d)
     if q["busquedas"] <= 0:
-        print(f"Tope diario de búsquedas en MercadoLibre alcanzado ({TOPE_DIA['busquedas']}): no abras más búsquedas hoy.")
+        fp, ft = freno(d)
+        print("OJO: " + texto_pausa(fp) if fp else
+              f"Tope de búsquedas en MercadoLibre alcanzado (hoy {ft['busquedas']}): no abras más búsquedas hoy.")
 
 
 def pista(a):
@@ -1307,6 +1445,10 @@ def reabrir(a):
 def afuera(a):
     """Lo que falta mirar en AliExpress / Alibaba: tiene precio piso, se vende harto y ningún proveedor de Chile guardado da la cuenta."""
     d = cargar()
+    pausa = freno(d)[0]
+    if pausa:
+        print(texto_pausa(pausa) + " Mirar afuera sí se puede: los vistazos en AliExpress no gastan MercadoLibre (hasta 12 esta ronda). "
+              "Los links de `piso` y de las fichas de MercadoLibre que salen abajo NO se abren hasta que termine la pausa.\n")
     # primero los livianos y de todo el año; dentro de eso, los que venden lo suficiente (sobre VENTAS_TOPE da igual) y dejan más espacio para el costo
     ab = sorted((p for p in d["productos"] if p["estado"] == "afuera"),
                 key=lambda p: (len(peros(p["t"], p.get("rep"))), -min(p.get("v") or 0, VENTAS_TOPE), -round((p.get("techo_sin_factura") or 0) / max(1, p.get("venta") or p["p"]), 3)))
@@ -1501,6 +1643,17 @@ def ver_criterios(a):
           f"la compra de prueba cabe en {F(fm.TOPE_PRUEBA)} y sobre {F(fm.TOPE_PRECIO_DUENO)} se le pregunta.")
 
 
+def ver_bloqueo(a):
+    """`bloqueo "<qué salió>"`: MercadoLibre pidió verificación, captcha o dijo "actividad inusual". Deja la pausa anotada para todos."""
+    if len(a.que.strip()) < 4:
+        sys.exit('bloqueo: escribe qué salió, por ejemplo: bloqueo "captcha en la primera búsqueda"')
+    p = bloquear(a.que)
+    print(texto_pausa(p))
+    print("Anota en la ronda `\"mercadolibre\":\"bloqueado\"` (solo en la ronda en que apareció) y dilo en tu resumen: el dueño tiene que saberlo, "
+          "el Chrome tiene abierta su cuenta. Sigue con lo que no necesita MercadoLibre: `ml_caza.py afuera -n 12` (vistazos en AliExpress), "
+          "tiendas y Biblioteca de Meta.")
+
+
 def resumen(a):
     d = cargar()
     guardar(d)
@@ -1539,5 +1692,6 @@ if __name__ == "__main__":
     sp.add_parser("cupo").set_defaults(f=lambda a: print(json.dumps(cupo(), ensure_ascii=False)))
     b = sp.add_parser("conto"); b.add_argument("que", choices=list(TOPE_DIA)); b.add_argument("n", type=int)
     b.set_defaults(f=lambda a: print("quedan hoy:", contar(a.que, a.n)) if a.n > 0 else sys.exit("conto: el número de páginas tiene que ser 1 o más"))
+    b = sp.add_parser("bloqueo"); b.add_argument("que"); b.set_defaults(f=ver_bloqueo)
     a = ap.parse_args()
     a.f(a)

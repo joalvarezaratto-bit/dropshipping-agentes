@@ -106,13 +106,16 @@ def ronda():
         cup = ml_caza.cupo()
     except Exception:
         cup = {"alcanza": True, "busquedas": 999}
+    aviso = lambda: print(f"(MercadoLibre en pausa, {cup['pausa']}. No se abre: haz lo que no lo necesita, y los vistazos afuera de 3M punto 7.)") if cup.get("pausa") else None
     if tipos[-2:] != ["mercadolibre", "mercadolibre"]:
         if cup["alcanza"]:
             print("mercadolibre")
+            aviso()
             return
     otras = [t for t in tipos if t in ("anunciantes", "barrido")]
     # el barrido abre 12 páginas de búsqueda de MercadoLibre: sin cupo, anunciantes
     print("barrido" if otras and otras[-1] == "anunciantes" and cup["busquedas"] >= 12 else "anunciantes")
+    aviso()
 
 
 def leer():

@@ -13,11 +13,31 @@
  "fuera_por_palabra": 103,
  "uso_hoy": {
   "paginas": 0,
-  "busquedas": 0
+  "busquedas": 1
  },
  "tope_dia": {
-  "paginas": 20,
-  "busquedas": 40
+  "paginas": 0,
+  "busquedas": 0
+ },
+ "freno": {
+  "pausa": {
+   "desde": "2026-12-24T00:33",
+   "hasta": "2026-12-25T00:33",
+   "que": "pidió verificación (captcha) en la primera búsqueda; no se abrió más [ronda del Cazador de las 00:33]",
+   "horas": 24
+  },
+  "ultima": {
+   "desde": "2026-12-24T00:33",
+   "hasta": "2026-12-25T00:33",
+   "que": "pidió verificación (captcha) en la primera búsqueda; no se abrió más [ronda del Cazador de las 00:33]",
+   "horas": 24
+  },
+  "lento": false,
+  "lento_dias": 7,
+  "normal": {
+   "paginas": 20,
+   "busquedas": 40
+  }
  },
  "mapa": {
   "productos_medidos": 26,

@@ -11134,7 +11134,13 @@
   },
   "2026-12-24": {
    "paginas": 0,
-   "busquedas": 0
+   "busquedas": 1,
+   "pausa": {
+    "desde": "2026-12-24T00:33",
+    "hasta": "2026-12-25T00:33",
+    "que": "pidió verificación (captcha) en la primera búsqueda; no se abrió más [ronda del Cazador de las 00:33]",
+    "horas": 24
+   }
   }
  },
  "fuera": [

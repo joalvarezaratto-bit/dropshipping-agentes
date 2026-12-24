@@ -146,7 +146,32 @@ Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 
 
 **Qué NO cambió.** Las reglas de ganancia son del dueño y siguen igual: 20% y al menos $2.000 por venta, costo de 40% del precio o menos, escenario malo, compra de prueba de hasta $75.000 y tope de $60.000. Los vendedores reales de MercadoLibre Chile que tenemos anotados (`mentores/vendedores-ml-chile.md`) dicen ganar 5–15% neto, o sea venden a 1,6–2 veces el costo; nuestra regla pide cerca de 3 veces. Si un producto concreto queda a un paso solo por esa regla, se le lleva **ese caso** al dueño; nunca se afloja por cuenta propia.
 
-**Qué falta saber (sin verificar al 2026-12-24):** si los nichos y los repuestos dan productos cerca (la primera lectura de repuestos es la ronda de esa madrugada); si 500 ventas es el número correcto; si 3 medidos bastan para dormir una categoría (es una decisión práctica, no una prueba). Se revisa con `ml_caza.py mapa` cuando haya 10 categorías chicas medidas.
+**Qué falta saber (sin verificar al 2026-12-24):** si los nichos y los repuestos dan productos cerca (la primera lectura de repuestos iba a ser la ronda de esa madrugada, pero MercadoLibre pidió verificación y quedó en pausa hasta el 25-dic a las 00:33: ver 2f); si 500 ventas es el número correcto; si 3 medidos bastan para dormir una categoría (es una decisión práctica, no una prueba). Se revisa con `ml_caza.py mapa` cuando haya 10 categorías chicas medidas.
+
+## 2f. Cuando MercadoLibre pide verificación: la pausa (2026-12-24)
+
+**Qué pasó.** El 2026-12-24 a las 00:34, en la primera búsqueda del día, MercadoLibre le mostró al Cazador una verificación (captcha), la que muestra cuando sospecha de un robot. El día anterior el equipo había abierto 23 listas de más vendidos y 42 búsquedas (el tope era 20 y 40). El Cazador no la resolvió y no abrió nada más. El Chrome del Mac tiene abierta la cuenta del dueño, la misma con la que vendería.
+
+**El hueco que había.** La regla decía "se deja MercadoLibre por ese día", pero dependía de que cada agente se acordara: las herramientas seguían diciendo que quedaban 20 páginas y 39 búsquedas, y el agente siguiente (cada uno parte de cero) lo habría vuelto a abrir. Además, en esa ronda no se miró afuera ninguno de los 39 productos que esperaban, aunque mirar afuera no necesita MercadoLibre.
+
+**La regla ahora (la llevan las herramientas, no la memoria):**
+
+| Situación | Qué pasa |
+|---|---|
+| Aparece verificación, captcha, "actividad inusual" o un muro de inicio de sesión | Nadie la resuelve ni recarga. Se corre `python3 herramientas/ml_caza.py bloqueo "<qué salió>"` |
+| Pausa | 24 horas sin abrir MercadoLibre, para **todos** los agentes: ni más vendidos, ni búsquedas, ni fichas |
+| Semana siguiente a la pausa | La mitad del tope: 10 listas de más vendidos y 20 búsquedas al día |
+| Vuelve a pedirla en esa semana | Pausa de 3 días, y otra semana a la mitad |
+| El agente se olvidó de la orden pero anotó `"mercadolibre":"bloqueado"` en la ronda | La herramienta lo ve sola y deja la pausa con la hora de esa ronda |
+
+- `python3 herramientas/ml_caza.py cupo` trae `pausa` (hasta cuándo y por qué) o `lento`. Con pausa, `ml_caza.py siguiente`, `piso_ml.py siguiente` y `filtro_ml.py` no entregan direcciones y lo dicen. `anunciantes.py ronda` lo avisa en una segunda línea.
+- `filtro_ml.py revisar … --bloqueado "captcha…"` también deja la pausa. `--bloqueado "sin cupo"` o `"pausa"` no cuentan página ni crean pausa.
+- La pausa vive en `datos/local/ml_uso.json` (solo en el Mac) y viaja copiada en `datos/ml_caza.json` → `uso`, para que la nube y la página la vean. La página la muestra arriba de la sección de MercadoLibre y la revisión de salud la marca como grave mientras dura.
+- **Con MercadoLibre en pausa la ronda no se pierde:** se usa en mirar afuera (`ml_caza.py afuera -n 12`), tiendas y Biblioteca de Meta.
+
+**Qué no se sabe.** Por qué la pidió justo ahí (puede ser la cantidad del día anterior, la velocidad con que se abren las páginas o las dos) y si deja algo anotado en la cuenta del dueño. Una sola verificación no es un bloqueo de cuenta, pero es un aviso. Los números de la regla (24 horas, una semana a la mitad, 3 días) son una decisión prudente, no una medida.
+
+**Lo que solo puede decidir el dueño.** Si el equipo sigue abriendo MercadoLibre en el Chrome donde está abierta su cuenta, o si él cierra esa sesión ahí (las listas de más vendidos y las búsquedas se ven igual sin cuenta). Los agentes no inician ni cierran sesiones.
 
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.

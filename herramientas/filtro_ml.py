@@ -111,8 +111,12 @@ def revisar(a):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import ml_caza
         # sin cupo no se abrió nada (0); si se abrieron varias páginas (la búsqueda + fichas), se dice con --paginas
-        n = a.paginas if a.paginas is not None else 0 if a.bloqueado and "cupo" in a.bloqueado.lower() else 1
+        motivo = (a.bloqueado or "").lower()
+        nada = any(x in motivo for x in ("cupo", "pausa"))          # no se abrió MercadoLibre: no cuenta páginas ni es una verificación nueva
+        n = a.paginas if a.paginas is not None else 0 if nada else 1
         ml_caza.contar("busquedas", n)
+        if motivo and not nada and any(x in motivo for x in ("captcha", "verific", "inusual", "robot", "iniciar sesi", "login")):
+            print(ml_caza.texto_pausa(ml_caza.bloquear(a.bloqueado)))     # pausa para todos los agentes (ml_caza.py: PAUSA_HORAS)
     except Exception:
         pass
     with open(ARCH, "w", encoding="utf-8") as f:
@@ -134,6 +138,14 @@ def buscar(a):
             n += 1
     if not n:
         print("sin revisar")
+    try:                               # con MercadoLibre en pausa no se abre la búsqueda: se anota --bloqueado "pausa"
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ml_caza
+        pausa = ml_caza.freno()[0]
+        if pausa:
+            print(ml_caza.texto_pausa(pausa) + ' Lo que no esté "vigente" se anota con --bloqueado "pausa" y queda SIN_REVISAR.')
+    except Exception:
+        pass
 
 
 if __name__ == "__main__":

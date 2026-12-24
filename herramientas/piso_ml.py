@@ -93,7 +93,13 @@ def siguiente(n):
     from urllib.parse import quote
     n = min(n, cupo_ml() // 2)
     if n <= 0:
-        print("Hoy ya se llegó al tope diario de páginas de MercadoLibre (python3 herramientas/ml_caza.py cupo). No abras más búsquedas hoy.")
+        try:
+            import ml_caza
+            pausa = ml_caza.freno()[0]
+        except Exception:
+            pausa = None
+        print(ml_caza.texto_pausa(pausa) if pausa else
+              "Hoy ya se llegó al tope diario de páginas de MercadoLibre (python3 herramientas/ml_caza.py cupo). No abras más búsquedas hoy.")
         return
     d = cargar()
     banco = json.load(open(os.path.join(RAIZ, "datos", "banco_busquedas.json"), encoding="utf-8"))["terminos"]

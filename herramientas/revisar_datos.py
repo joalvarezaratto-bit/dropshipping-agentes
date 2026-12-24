@@ -178,7 +178,20 @@ if rondas:
         if r.get("candidatos") or (isinstance(m, dict) and m.get("a_la_mira")):
             break
         vacias += 1
-    if any(r.get("mercadolibre") == "bloqueado" for r in rondas[-3:]):
+    freno_ml = None
+    try:                                   # la pausa la lleva ml_caza.py (`bloqueo`, 2026-12-24): manda sobre lo que digan las rondas
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ml_caza
+        freno_ml = ml_caza.freno()
+    except Exception:
+        pass
+    if freno_ml and freno_ml[0]:
+        p("grave", "Cazador", "MercadoLibre pidió verificación: en pausa hasta el " + freno_ml[0]["hasta"].replace("T", " a las "),
+          "nadie la resuelve ni lo abre hasta esa hora; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
+    elif freno_ml and freno_ml[1] != ml_caza.TOPE_DIA:
+        p("aviso", "Cazador", f"MercadoLibre va a la mitad del ritmo por una semana porque pidió verificación: hoy el tope es {freno_ml[1]['paginas']} "
+          f"páginas y {freno_ml[1]['busquedas']} búsquedas", "si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\"` y descansa 3 días")
+    elif freno_ml is None and any(r.get("mercadolibre") == "bloqueado" for r in rondas[-3:]):
         p("grave", "Cazador", "MercadoLibre pidió verificación o captcha: los agentes dejaron de abrirlo",
           "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
     ml = leer("ml_caza.json") or {}
@@ -188,8 +201,9 @@ if rondas:
             hoy_ml = json.load(f).get(dt.date.today().isoformat(), hoy_ml)
     except (OSError, ValueError):
         pass
-    pasado = [f"{hoy_ml.get(k, 0)} {n} (tope {t})" for k, n, t in (("paginas", "listas de más vendidos", 20), ("busquedas", "búsquedas", 40))
-              if hoy_ml.get(k, 0) > t]
+    tope_ml = freno_ml[1] if freno_ml else {"paginas": 20, "busquedas": 40}      # en la semana lenta el tope es la mitad
+    pasado = [] if freno_ml and freno_ml[0] else [                                # en pausa ya salió el aviso grave de arriba
+        f"{hoy_ml.get(k, 0)} {n} (tope {tope_ml[k]})" for k, n in (("paginas", "listas de más vendidos"), ("busquedas", "búsquedas")) if hoy_ml.get(k, 0) > tope_ml[k]]
     if pasado:
         p("aviso", "Cazador", "hoy se pasó el tope diario de páginas de MercadoLibre: " + " y ".join(pasado),
           "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta")
