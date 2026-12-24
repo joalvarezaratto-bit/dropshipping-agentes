@@ -2528,8 +2528,13 @@
     {
      "fecha": "2026-12-18",
      "nota": "Ficha DESCARTAR (Juez + Abogado). Tarea Cazador: antes de pasar un producto de >$25.000, revisar MercadoLibre Chile; si está a menos de la mitad de nuestro precio, no pasarlo."
+    },
+    {
+     "fecha": "2026-12-24",
+     "nota": "Abogado (defender): sin error; tarea Mac: ver ficha Dropi 99796 (batería, PSI, pantalla, peso, SEC) y comparar con MLC47253161 solo si hay cupo."
     }
-   ]
+   ],
+   "defendido": "2026-12-24: sigue descartado (piso ML $14.922, costo máx ~$5.969; mayorista Chile $9.500). Pista: Dropi dropi:99796 a $6.850 (¿a batería?) pasaría desde ~$17.125; el Mac revisa la ficha en Dropi antes de abrir ML."
   },
   {
    "id": "G-039",
