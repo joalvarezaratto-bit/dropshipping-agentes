@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -211,8 +211,8 @@
   },
   {
    "inicio": "2026-12-24T18:32:48Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T18:43:33Z",
+   "resumen": "Sin candidatos nuevos; una varilla para enfriar vino queda en espera hasta ver MercadoLibre mañana",
    "pasos": [
     {
      "hora": "2026-12-24T18:32:48Z",
@@ -229,6 +229,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: del mayorista al precio de otras tiendas",
- "actualizado": "2026-12-24T18:41:15Z"
+ "haciendo": "Sin candidatos nuevos; una varilla para enfriar vino queda en espera hasta ver MercadoLibre mañana",
+ "actualizado": "2026-12-24T18:43:33Z"
 }
