@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "listo",
- "haciendo": "Bidé G-043: nadie vende a $12.500 o menos (AliExpress desde $25.500, Made-in-China pide 100 unidades). Bolsas al vacío M-002: tampoco aparece a $16.700",
- "actualizado": "2026-12-23T22:14:08Z",
+ "estado": "trabajando",
+ "haciendo": "Reviso productos y tareas pendientes de proveedores",
+ "actualizado": "2026-12-24T14:10:01Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -57,6 +57,17 @@
     {
      "hora": "2026-12-23T22:13:15Z",
      "que": "Hago las cuentas y guardo lo encontrado"
+    }
+   ]
+  },
+  {
+   "inicio": "2026-12-24T14:10:01Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T14:10:01Z",
+     "que": "Reviso productos y tareas pendientes de proveedores"
     }
    ]
   }
