@@ -150,7 +150,7 @@
    "cat": "auto",
    "paises": {
     "CL": {
-     "fecha": "2026-12-18",
+     "fecha": "2026-12-24",
      "tiendas": 1,
      "con_30_dias": 1
     },
@@ -842,6 +842,11 @@
      "fecha": "2026-12-23",
      "tiendas": 6,
      "con_30_dias": 5
+    },
+    "MX": {
+     "fecha": "2026-12-24",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -957,6 +962,11 @@
      "fecha": "2026-12-23",
      "tiendas": 1,
      "con_30_dias": 0
+    },
+    "MX": {
+     "fecha": "2026-12-24",
+     "tiendas": 3,
+     "con_30_dias": 1
     }
    }
   },
@@ -1408,6 +1418,11 @@
      "fecha": "2026-12-22",
      "tiendas": 10,
      "con_30_dias": 2
+    },
+    "MX": {
+     "fecha": "2026-12-24",
+     "tiendas": 3,
+     "con_30_dias": 0
     }
    }
   },
@@ -1523,7 +1538,13 @@
   {
    "t": "power bank",
    "cat": "tecnologia",
-   "paises": {}
+   "paises": {
+    "CL": {
+     "fecha": "2026-12-24",
+     "tiendas": 1,
+     "con_30_dias": 1
+    }
+   }
   },
   {
    "t": "lámpara de escritorio led",
@@ -1641,6 +1662,11 @@
      "fecha": "2026-12-23",
      "tiendas": 4,
      "con_30_dias": 1
+    },
+    "MX": {
+     "fecha": "2026-12-24",
+     "tiendas": 1,
+     "con_30_dias": 1
     }
    }
   },
@@ -1739,8 +1765,8 @@
      "con_30_dias": 0
     },
     "CL": {
-     "fecha": "2026-12-18",
-     "tiendas": 2,
+     "fecha": "2026-12-24",
+     "tiendas": 0,
      "con_30_dias": 0
     },
     "EC": {
@@ -2401,5 +2427,5 @@
    }
   }
  ],
- "actualizado": "2026-12-23"
+ "actualizado": "2026-12-24"
 }

@@ -7,7 +7,7 @@
 var _m=async()=>{const S=n=>new Promise(r=>setTimeout(r,n)),U=new URL(location.href).searchParams;
 for(let i=0;i<25&&!/Identificador de la biblioteca/.test(document.body.innerText);i++)await S(400);
 let n=0;for(let i=0;i<9;i++){window.scrollTo(0,document.body.scrollHeight);await S(1300);const m=document.body.scrollHeight;if(m===n)break;n=m;}
-const ME={ene:1,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sept:9,sep:9,oct:10,nov:11,dic:12},G={};let L=0;
+const ME={ene:1,jan:1,apr:4,aug:8,dec:12,feb:2,mar:3,abr:4,may:5,jun:6,jul:7,ago:8,sept:9,sep:9,oct:10,nov:11,dic:12},G={};let L=0;
 for(const e of document.querySelectorAll('span,div')){if(e.children.length||!/^Identificador de la biblioteca: \d+/.test(e.textContent))continue;
  let c=e,p=e;while(p.parentElement&&(p.parentElement.innerText.match(/Identificador de la biblioteca/g)||[]).length<2){p=p.parentElement;c=p;}
  const t=c.innerText,id=e.textContent.match(/\d+/)[0];L++;

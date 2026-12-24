@@ -4415,6 +4415,68 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "MercadoLibre no tenía cupo, así que la ronda fue mirar afuera 7 productos muy vendidos (marcadores acrílicos de 120 colores, rodillo quita pelos tipo ZeroPelo, 2 cubrecolchones impermeables, funda de auto con felpa, partidor con powerbank y el pack de 2 lámparas de sal). En AliExpress cuestan entre 2 y 7 veces lo que la cuenta aguanta (la lámpara de sal de piedra no está) y quedaron cerrados con el precio anotado; ninguno pasa a la mira. Sin lecturas nuevas de categorías, no hay dato nuevo sobre los nichos."
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "00:33",
+   "tipo": "barrido",
+   "mercadolibre": "bloqueado",
+   "fuentes": [
+    "mercadolibre: pidió verificación (captcha) en la primera búsqueda; no se abrió más",
+    "espía: mycocos.cl (guardada), dtodohogar.cl y tendflux.store (leídas)",
+    "meta CL por dominio: mycocos.cl (~380), dtodohogar.cl (~360)",
+    "meta CL banco: power bank (~2.100, casi todo extranjero), cargador reparador de baterías (~5), rueda abdominal (~2)",
+    "meta MX banco: selladora al vacío (~56), hidrolavadora inalámbrica (~32), clóset armable (~26), bebedero para mascotas (~18)",
+    "meta CL frases: 'pagas al recibir 54.990' (~5), '49.990 envío gratis pagas al recibir' (~5), 'pagas al recibir herramienta' (~140), 'pagas al recibir auto' (~720)",
+    "aliexpress: 'gafas luz led manos libres' y más vendidos 'auto' (solo ampolletas LED de marca)",
+    "amazon movers & shakers: el navegador no deja abrir el sitio"
+   ],
+   "paises": [
+    "CL",
+    "MX"
+   ],
+   "leidos": 800,
+   "fuera_por_precio": 9,
+   "tiendas_espiadas": [
+    "mycocos.cl",
+    "dtodohogar.cl",
+    "tendflux.store"
+   ],
+   "senales": {
+    "ESTABLE": 3,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [
+    "power bank CL",
+    "cargador reparador de baterías CL",
+    "rueda abdominal CL",
+    "selladora al vacío MX",
+    "hidrolavadora inalámbrica MX",
+    "clóset armable MX",
+    "bebedero para mascotas MX"
+   ],
+   "packs": [],
+   "espera": [
+    "E-014",
+    "E-015",
+    "E-016"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [
+    "Gafas con luz LED manos libres LuzVista (Faro Express, https://tiendafaroexpress.com/products/luzvista-gafas-luz-led-manos-libres): $33.990, 25 anuncios desde 2026-11-19, una sola tienda; afuera lo parecido cuesta unos $7.400 con IVA y sin ventas (https://es.aliexpress.com/item/1005013838870078.html); falta segunda tienda y precio en MercadoLibre",
+    "Cámara de auto doble CrashCam Dúo (DTH Chile): $49.990, 24 anuncios desde 2026-12-02: le faltan días; la cámara de auto ya se cerró el 23-dic por costo",
+    "Kit 800 clips para auto AutoClip Max (Pulpería Urbana): $31.990, 20–30 anuncios desde 2026-09-12, una tienda; nadie compra 2: pack sin sentido",
+    "Llave multifuncional LlaveMax (Pulpería Urbana): $25.990, 40 anuncios desde 2026-11-13; bajo $45.000 y ya vista por precio bajo"
+   ],
+   "resumen": "Ronda de barrido sin candidatos. MercadoLibre pidió verificación en la primera búsqueda y se dejó por hoy, así que los 3 productos en espera (cinta antimoho, kit Dyson, kit Xiaomi) pasan al 25-dic. Lo que más anuncios tiene en Chile (limpiadora a vapor de DTH, afeitadoras My cocos, cargador de baterías de Pulpería Urbana) ya estaba revisado y no pasa; lo nuevo cuesta $25.000–40.000 en una sola tienda."
   }
  ],
  "candidatos": [
@@ -7445,7 +7507,7 @@
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
    "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango"
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango · 2026-12-24 00:42: leída sin guardar (22.000 letras); top sigue en suplementos, EMS y cosmética; nuevo: mochila para cola de moto $59.990 (creada 5-dic)"
   },
   {
    "nombre": "Goldenfy",
@@ -7724,15 +7786,15 @@
    "nombre": "My cocos",
    "url": "https://mycocos.cl",
    "desde": "2026-03-14",
-   "revisada": "",
-   "nota": "agregada 2026-12-23: marca propia de cuidado masculino; rasuradora facial Daily Shaver $51.990 con 39+ anuncios"
+   "revisada": "2026-12-24",
+   "nota": "agregada 2026-12-23: marca propia de cuidado masculino; rasuradora facial Daily Shaver $51.990 con 39+ anuncios · 2026-12-24 00:45: espiada (primer historial): marca propia; rasuradora 4.0 $55.990 y Daily Shaver $51.990 ESTABLE, ~380 anuncios activos en Meta CL (ya revisadas el 22 y 23-dic: RIESGO, por_que_caro = marca)"
   },
   {
    "nombre": "DTH Chile",
    "url": "https://dtodohogar.cl",
    "desde": "2026-06-26",
-   "revisada": "",
-   "nota": "agregada 2026-12-23: limpiadora a vapor SteamForce $42.990, 65+ anuncios"
+   "revisada": "2026-12-24",
+   "nota": "agregada 2026-12-23: limpiadora a vapor SteamForce $42.990, 65+ anuncios · 2026-12-24 00:50: catálogo leído pero sin guardar historial (el tema no entrega el orden de más vendidos); Meta CL ~360 anuncios: SteamForce 2500W $42.990 con 371+ anuncios desde 26-jun-2026 (ya vista, no pasa por costo), encendedor VoltFire 2x1 $25.990 (36, desde 21-nov), portabebés NidoFlex $26.990 (35, 12-nov), bases antivibración x4 $22.990 (30, 12-nov), CrashCam Dúo $49.990 (24, desde 2-dic: le faltan días)"
   }
  ]
 }

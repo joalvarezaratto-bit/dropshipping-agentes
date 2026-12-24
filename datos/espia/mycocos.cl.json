@@ -1,0 +1,163 @@
+{
+ "tienda": "mycocos.cl",
+ "lecturas": [
+  {
+   "fecha": "2026-12-24",
+   "productos": 38,
+   "mas_vendidos": [
+    "esencial-kit-rasuradora-mycocos",
+    "rasuradora-facial-daily-shaver-mycocos®-🎁",
+    "perfect-trio-mycocos®-🎁",
+    "rasuradora-mycocos-4-0",
+    "rasuradora-facial-daily-shaver",
+    "recortadora-de-nariz-mycocos®",
+    "hojilla-skinsecure-mycocos-4-0-cuchilla-de-ceramica",
+    "safety-razor-mycocos®-1-0",
+    "jabon-perfumado-para-hombre-wachito-rico",
+    "toallitas-humedas-15-und-wipes-to-go"
+   ],
+   "senales": 4,
+   "error": ""
+  }
+ ],
+ "productos": {
+  "rasuradora-facial-daily-shaver": {
+   "t": "RASURADORA FACIAL DAILY SHAVER MyCOCOS®",
+   "creado": "2025-07-07",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 51990
+   },
+   "puestos": {
+    "2026-12-24": 5
+   },
+   "estado": "activo",
+   "tachado": 57990
+  },
+  "jabon-perfumado-para-hombre-wachito-rico": {
+   "t": "JABÓN PERFUMADO PARA HOMBRE - WACHITO RICO Pocas unidades 🚨",
+   "creado": "2026-01-02",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 8990
+   },
+   "puestos": {
+    "2026-12-24": 9
+   },
+   "estado": "activo",
+   "tachado": 0
+  },
+  "recortadora-de-nariz-mycocos®": {
+   "t": "RASURADORA DE NARIZ Y OREJAS - MyCOCOS®",
+   "creado": "2021-11-16",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 35990
+   },
+   "puestos": {
+    "2026-12-24": 6
+   },
+   "estado": "activo",
+   "tachado": 41990
+  },
+  "toallitas-humedas-15-und-wipes-to-go": {
+   "t": "Toallitas Húmedas 15 und - WIPES TO GO",
+   "creado": "2025-07-10",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 4990
+   },
+   "puestos": {
+    "2026-12-24": 10
+   },
+   "estado": "agotado",
+   "tachado": 0
+  },
+  "safety-razor-mycocos®-1-0": {
+   "t": "FACIAL SAFETY RAZOR  - MyCOCOS®",
+   "creado": "2021-08-28",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 27990
+   },
+   "puestos": {
+    "2026-12-24": 8
+   },
+   "estado": "activo",
+   "tachado": 39990
+  },
+  "rasuradora-mycocos-4-0": {
+   "t": "RASURADORA MyCOCOS® 4.0",
+   "creado": "2024-03-27",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 55990
+   },
+   "puestos": {
+    "2026-12-24": 4
+   },
+   "estado": "activo",
+   "tachado": 69990
+  },
+  "hojilla-skinsecure-mycocos-4-0-cuchilla-de-ceramica": {
+   "t": "HOJILLA SKINSECURE MyCOCOS® 4.0  (Cuchilla de cerámica)",
+   "creado": "2024-07-02",
+   "visto_desde": "2026-12-24",
+   "precios": {
+    "2026-12-24": 17990
+   },
+   "puestos": {
+    "2026-12-24": 7
+   },
+   "estado": "activo",
+   "tachado": 0
+  }
+ },
+ "ultimas_senales": [
+  {
+   "tienda": "mycocos.cl",
+   "producto": "RASURADORA FACIAL DAILY SHAVER MyCOCOS®",
+   "url": "https://mycocos.cl/products/rasuradora-facial-daily-shaver",
+   "precio": 51990,
+   "creado": "2025-07-07",
+   "dias": 535,
+   "puesto": 5,
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  },
+  {
+   "tienda": "mycocos.cl",
+   "producto": "FACIAL SAFETY RAZOR  - MyCOCOS®",
+   "url": "https://mycocos.cl/products/safety-razor-mycocos®-1-0",
+   "precio": 27990,
+   "creado": "2021-08-28",
+   "dias": 1944,
+   "puesto": 8,
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x2"
+  },
+  {
+   "tienda": "mycocos.cl",
+   "producto": "RASURADORA MyCOCOS® 4.0",
+   "url": "https://mycocos.cl/products/rasuradora-mycocos-4-0",
+   "precio": 55990,
+   "creado": "2024-03-27",
+   "dias": 1002,
+   "puesto": 4,
+   "senal": "ESTABLE",
+   "como_venderlo": "solo"
+  },
+  {
+   "tienda": "mycocos.cl",
+   "producto": "HOJILLA SKINSECURE MyCOCOS® 4.0  (Cuchilla de cerámica)",
+   "url": "https://mycocos.cl/products/hojilla-skinsecure-mycocos-4-0-cuchilla-de-ceramica",
+   "precio": 17990,
+   "creado": "2024-07-02",
+   "dias": 905,
+   "puesto": 7,
+   "prohibido": "Cuchill",
+   "senal": "ESTABLE",
+   "como_venderlo": "pack x3"
+  }
+ ]
+}
