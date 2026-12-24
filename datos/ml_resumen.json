@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "categorias": 1566,
  "categorias_leidas": 23,
  "productos_guardados": 131,
@@ -12,13 +12,175 @@
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
-  "paginas": 23,
-  "busquedas": 42
+  "paginas": 0,
+  "busquedas": 0
  },
  "tope_dia": {
   "paginas": 20,
   "busquedas": 40
  },
+ "mapa": {
+  "productos_medidos": 19,
+  "estados": {
+   "caliente": 0,
+   "tibia": 0,
+   "pocos datos": 6,
+   "fria": 4
+  },
+  "duermen": 15,
+  "cats": [
+   {
+    "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 2.04,
+    "t": "Cepillo Quita Pelos ZeroPelo TwoBrothers",
+    "costo": 7378,
+    "tope": 3619,
+    "clase": "igual"
+   },
+   {
+    "n": "Hogar y Muebles > Baños",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 2.08,
+    "t": "Pack X3 Esquinero Organizador Para Ducha Esquineros Ducha Ma",
+    "costo": 7854,
+    "tope": 3779,
+    "clase": "igual"
+   },
+   {
+    "n": "Hogar y Muebles > Textiles de Hogar y Decoración",
+    "estado": "fria",
+    "medidos": 3,
+    "veces": 2.42,
+    "t": "Cubrecolchon Acolchado Impermeable 2 Plazas Funda Protector ",
+    "costo": 15946,
+    "tope": 6597,
+    "clase": "igual"
+   },
+   {
+    "n": "Arte, Librería y Cordonería > Librería",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 2.48,
+    "t": "Lápices Acrílicos Marcadores 120 Colores Punta Pincel",
+    "costo": 16779,
+    "tope": 6757,
+    "clase": "igual"
+   },
+   {
+    "n": "Accesorios para Vehículos > Accesorios de Auto y Camioneta",
+    "estado": "fria",
+    "medidos": 3,
+    "veces": 3.1,
+    "t": "Cámara para automóvil HYsmart 3 1080p PANTALLA 2\" Dash Cam",
+    "costo": 18683,
+    "tope": 6028,
+    "clase": "igual"
+   },
+   {
+    "n": "Accesorios para Vehículos > Herramientas para Vehículos",
+    "estado": "fria",
+    "medidos": 3,
+    "veces": 3.1,
+    "t": "Compresor Inflador De Neumaticos Compresor Aire Portatil",
+    "costo": 17731,
+    "tope": 5721,
+    "clase": "igual"
+   },
+   {
+    "n": "Souvenirs, Cotillón y Fiestas > Decoración para Fiestas",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 3.17,
+    "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2 M",
+    "costo": 14875,
+    "tope": 4695,
+    "clase": "igual"
+   },
+   {
+    "n": "Hogar y Muebles > Iluminación para el Hogar",
+    "estado": "fria",
+    "medidos": 3,
+    "veces": 3.75,
+    "t": "Guirnalda Con Panel Solar Con 10 Ampolletas Led 10m Calido",
+    "costo": 4500,
+    "tope": 1199,
+    "clase": "igual"
+   },
+   {
+    "n": "Deportes y Fitness > Fitness y Musculación",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 6.07,
+    "t": "Set 4 Bandas Elasticas Resistencia Power Band Globufit Gym M",
+    "costo": 21182,
+    "tope": 3490,
+    "clase": "igual"
+   },
+   {
+    "n": "Hogar y Muebles > Organización para el Hogar",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 9.19,
+    "t": "Ganchos, Colgadores Para Ropa Antideslizante 100 Unidades Co",
+    "costo": 56406,
+    "tope": 6141,
+    "clase": "igual"
+   }
+  ]
+ },
+ "criterios": [
+  {
+   "que": "Precio mínimo para guardar un producto",
+   "valor": "$7.990",
+   "antes": "$9.990",
+   "por": "Con el mínimo de $2.000 por venta, a $7.990 todavía puede costar unos $2.000. Antes se botaba sin mirar casi la mitad de lo más vendido."
+  },
+  {
+   "que": "Ventas mínimas para buscarlo afuera",
+   "valor": "+500",
+   "antes": "+1.000",
+   "por": "En las categorías chicas lo más vendido rara vez llega a 1.000 y quedaba guardado sin que nadie lo mirara."
+  },
+  {
+   "que": "A quién se mira primero",
+   "valor": "al que deja más espacio para el costo",
+   "antes": "al más vendido",
+   "por": "Sobre 1.000 ventas, vender más no adelanta: lo más vendido es lo que más vendedores copian."
+  },
+  {
+   "que": "Categoría nueva",
+   "valor": "se mide 1 producto de cada una antes de seguir",
+   "antes": "se medían varios de la misma",
+   "por": "Así se sabe pronto qué categorías sirven y cuáles no."
+  },
+  {
+   "que": "Categoría fría",
+   "valor": "descansa 60 días",
+   "antes": "se seguía mirando",
+   "por": "Con 3 productos medidos y todos a más de 2 veces el costo máximo, sus otros productos no gastan más búsquedas."
+  },
+  {
+   "que": "Categoría vecina de una buena",
+   "valor": "se lee antes que el resto",
+   "antes": "orden fijo por tamaño",
+   "por": "Si un producto queda cerca de pasar (hasta 1,5 veces el costo máximo), lo más probable es que sus vecinas también."
+  },
+  {
+   "que": "Mirar afuera",
+   "valor": "vistazo a 8 por ronda; a fondo solo los que quedan cerca",
+   "antes": "3 por ronda, todos a fondo",
+   "por": "Si ni el parecido más barato de afuera da, se cierra sin revisar opción por opción."
+  },
+  {
+   "que": "Calidad del proveedor de afuera",
+   "antes": "una nota escrita a mano",
+   "valor": "nota 4,5 o más, 30+ reseñas, 100+ vendidos y la queja más repetida leída",
+   "por": "Sin eso un producto no llega a tu página como candidato, aunque la cuenta dé."
+  }
+ ],
  "proximo": {
   "n": 25,
   "cuales": [
