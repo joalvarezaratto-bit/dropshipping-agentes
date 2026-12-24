@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -137,8 +137,8 @@
   },
   {
    "inicio": "2026-12-24T20:28:40Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T20:28:54Z",
+   "resumen": "Sin pendientes: 8 planes esperan precio de MercadoLibre (en pausa hasta mañana 00:33)",
    "pasos": [
     {
      "hora": "2026-12-24T20:28:40Z",
@@ -147,6 +147,6 @@
    ]
   }
  ],
- "haciendo": "Turno: reviso escuela, candidatos y planes",
- "actualizado": "2026-12-24T20:28:40Z"
+ "haciendo": "Sin pendientes: 8 planes esperan precio de MercadoLibre (en pausa hasta mañana 00:33)",
+ "actualizado": "2026-12-24T20:28:54Z"
 }
