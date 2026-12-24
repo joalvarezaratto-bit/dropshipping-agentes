@@ -60,6 +60,7 @@ nav a{flex:none;padding:8px 14px;border-radius:99px;text-decoration:none;color:v
 #tip{display:none;position:fixed;z-index:9;max-width:260px;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.35;padding:7px 10px;border-radius:8px;pointer-events:none}
 @media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.dos,.kan{grid-template-columns:minmax(0,1fr)}.camino{flex-direction:column;gap:2px}.fl{transform:rotate(90deg)}.hb{grid-template-columns:112px 1fr 58px}.mlp .hb{grid-template-columns:104px 1fr 62px}.mp{grid-template-columns:118px 1fr 58px}.hn{width:92px}nav{gap:2px}nav a{padding:8px 9px;font-size:14px}nav .em{display:none}.op .res{font-size:16px}}
 .fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}.fotos figure{margin:0}.fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block;background:#fff}.fotos figcaption{font-size:13px;color:var(--muted);margin-top:4px}
+.arv{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line,#8884)}.arv img{width:96px;height:96px;object-fit:cover;border-radius:8px;flex:none;background:#fff}.arv p{margin:4px 0}
 </style>
 </head>
 <body>
@@ -222,6 +223,6 @@ function ficha(f){
  ${(a.ganadores||[]).length?`<p><b>Anuncios que llevan más tiempo:</b></p><ul>${a.ganadores.map(g=>`<li>${esc(g.tienda)} desde ${esc(g.desde)} · ${esc(g.formato)} · “${esc(g.gancho)}” · ${esc(g.oferta)} ${link(g.url)}</li>`).join("")}</ul>`:""}
  </details></div>`}).join("")})();
 </script>
-<script src="tablero.js?v=10"></script>
+<script src="tablero.js?v=11"></script>
 </body>
 </html>

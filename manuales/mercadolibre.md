@@ -219,6 +219,15 @@ Lo que enseñó, y lo que se cambió ese mismo día (03:55):
 
 **Lo que significa.** En una misma noche los dos sitios le pidieron verificación al equipo. Hasta el 25-dic (00:33 MercadoLibre, 03:55 AliExpress) no se miden productos nuevos, y después los dos van una semana a la mitad: la cacería va a ir más lenta que hasta ahora. El principio es el de 2f: la pausa es para molestar menos, no para pasar desapercibidos. Si alguno vuelve a pedirla después de su pausa de 3 días, los agentes dejan de leer ese sitio y se le propone al dueño otra forma.
 
+## 2h. Cacería al revés y prueba de aflojar las reglas (2026-12-24)
+El dueño pidió ver productos que puedan pasar y, si hacía falta, cambiar parámetros y reglas. Se probó con números antes de tocar nada.
+- **Aflojar la ganancia no rescata nada.** Con los 23 más vendidos que tienen costo de afuera medido: con la regla actual (20%, $2.000, costo 40%) pasan 0; con 15% y $1.500, 0; con 10%, $1.000 y costo 50%, 0. Al precio del más vendido (que un vendedor nuevo no puede cobrar) pasan 1 o 2 guirnaldas solares. **Las reglas de plata quedan igual**: bajarlas solo daría productos que ganan menos, no más productos.
+- **Lo que cambió es por dónde se parte.** Partir de lo más vendido lleva a donde ya compite el que importa por contenedor. Partir del **mayorista** muestra primero lo que se consigue barato y después se mira a cuánto se vende (`mayoristas.py al_reves` y `medido`; quedan en `datos/al_reves.json`).
+- **Primera pasada: 16 tipos medidos, 3 siguen.** Los tres son de Colorina (billeteras y tarjetero); los 8 de Solo Mayorista cayeron porque otras tiendas ya los venden a menos de lo que tendríamos que cobrar. **Ninguno está aprobado:** falta su piso en MercadoLibre.
+- **El lote mínimo real importa.** Solo Mayorista figuraba con mínimo de 1 unidad en sus 306 productos y era falso (hay de 10, 50 y 100): con el mínimo real solo 164 de 305 caben en $75.000. Colorina figuraba siempre con paquete de 6 y 309 de 743 son de 12. Los dos quedaron corregidos en `mayoristas.py`. Imblasco y Sumex no publican mínimo: no entran a esta cacería.
+- **Comisión de moda y accesorios sin leer:** no está en `datos/ml_comisiones.json`; se usa 17%, la más alta. Leerla en la página oficial cuando toque.
+- **Quejas vistas en un tarjetero parecido (nota 3,6):** se salió el botón al usarlo y la palanca no sacaba las tarjetas. Es lo que hay que revisar en el proveedor.
+
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
 

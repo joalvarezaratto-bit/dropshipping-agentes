@@ -4,6 +4,9 @@
   python3 herramientas/mayoristas.py bajar [--segundos 55]   → lee un rato (cada vez sigue donde quedó; lo más viejo primero)
   python3 herramientas/mayoristas.py buscar "mochila viaje" [--max 16700]  → quién lo vende por mayor, costo CON IVA y mínimo
   python3 herramientas/mayoristas.py estado                → cuántos productos hay por mayorista
+  python3 herramientas/mayoristas.py al_reves [n]          → CACERÍA AL REVÉS (2026-12-24): n tipos de producto livianos y baratos por mayor,
+                                                             con su lote real + despacho y el precio desde el cual pasan en MercadoLibre
+  python3 herramientas/mayoristas.py medido "<clave>" <precio de tienda> "<link>" "<qué comparaste>"  → anota y dice si sigue vivo
 
 El catálogo queda en datos/local/mayoristas.json (solo en este computador). Los precios se guardan CON IVA.
 Solo entran sitios cuyo robots.txt lo permite. NO agregar meiggsstore.cl ni espacioimportaciones.cl: lo prohíben.
@@ -69,8 +72,10 @@ def solo_leer(t):
                 o = o[0] if isinstance(o, list) else o
                 c = float(o.get("price") or o.get("highPrice") or 0)
                 im = x.get("image")
+                # La ficha dice "se vende desde N unidades": hasta el 2026-12-24 se guardaba 1 y era falso (hay de 10, 50 y 60).
+                mi = re.search(r'minCompra\\*"\s*:\s*(\d+)', t) or re.search(r"se vende desde (?:<!-- -->)?(\d+)", t)
                 if c and "OutOfStock" not in str(o.get("availability")):
-                    return [fila(o.get("url") or x.get("url") or "", x["name"], c, 1, im[0] if isinstance(im, list) and im else im or "", x.get("description"))]
+                    return [fila(o.get("url") or x.get("url") or "", x["name"], c, int(mi[1]) if mi else 1, im[0] if isinstance(im, list) and im else im or "", x.get("description"))]
     return []
 
 
@@ -119,7 +124,8 @@ def colo_leer(t):
     for p in L:
         if p.get("isInStock") and p.get("price"):
             im = (p.get("media") or [{}])[0].get("url", "")
-            out.append(fila("https://www.colorina.cl/product-page/" + p["urlPart"], p["name"], p["price"] * IVA, 6, im if im.startswith("http") else "https://static.wixstatic.com/media/" + im))
+            pq = re.search(r"(\d+)", p.get("ribbon") or "")   # "pte de 12 unidades": el paquete no siempre es de 6
+            out.append(fila("https://www.colorina.cl/product-page/" + p["urlPart"], p["name"], p["price"] * IVA, int(pq[1]) if pq else 6, im if im.startswith("http") else "https://static.wixstatic.com/media/" + im))
     return out
 
 
@@ -200,6 +206,77 @@ def buscar(a):
     print(len(hay), "por mayor")
 
 
+REVES = os.path.join(RAIZ, "datos", "al_reves.json")
+DESPACHO = 5000          # ESTIMADO cuando el mayorista no lo publica (Solo Mayorista cobra $4.900 en la Región Metropolitana)
+COMISION_REVES = 17      # la más alta: moda y accesorios no están en datos/ml_comisiones.json
+REPLICA = re.compile(r"labubu|stitch|hello kitty|disney|pokemon|marvel|kipling|capibara|kuromi|sanrio|nike|adidas|gucci|baofeng|d'addario|ernie|apple|samsung|zapat|sandalia|polera|gorro|pantal|calza|falda|chaleco|chala|crock|vestido|blusa|short|calcet|media|bikini|agua|inflable|playero|flotador|depil|masaj|medic|fetal|leche|pulso|"
+                     r"trofeo|medalla|copa |galvano|llavero|anzuelo|jersey|equipo de f|navid|cepillo de dientes|cinta de embalaje", re.I)
+
+
+def clave(n):
+    return " ".join(w for w in re.sub(r"[^a-záéíóúñ ]", " ", re.sub(r"[A-Z]{2,4}\d+\S*|\b\d+\w*", " ", n).lower()).split() if len(w) > 2 and w not in ("para", "con", "carlo", "set", "los", "las", "por"))[:60].split(" ")[:3]
+
+
+def lote(x):
+    """Lo que hay que pagar de verdad por la compra mínima, con despacho, y a cuánto queda cada unidad."""
+    t = x["c"] * max(int(x["min"] or 1), 1) + DESPACHO
+    return t, round(t / max(int(x["min"] or 1), 1))
+
+
+def pasa_desde(costo, peso=0.3):
+    """Precio más bajo (de $4.990 a $60.000) desde el que pasa la regla de MercadoLibre sin factura."""
+    import formula_ml as fm
+    return next((p for p in range(4990, 60001, 100) if fm.cuenta(p, costo, False, comision=COMISION_REVES, peso=peso)["pasa"]), None)
+
+
+def reves_cargar():
+    if os.path.exists(REVES):
+        with open(REVES, encoding="utf-8") as f:
+            return json.load(f)
+    return {"nota": "Cacería al revés (mayoristas.py al_reves): tipos de producto medidos desde el mayorista. 'tienda' es el precio más bajo visto en otra tienda: es una pista, el piso de MercadoLibre manda.", "medidos": []}
+
+
+def al_reves(a):
+    import formula_ml as fm
+    ya, tipos = {m["clave"] for m in reves_cargar()["medidos"]}, {}
+    for x in todos():
+        if x["m"] in ("imblasco.cl", "sumeximportadora.cl") and int(x["min"] or 1) == 1:
+            continue                                   # su compra mínima no está publicada: no se puede calcular el lote
+        k = " ".join(clave(x["n"]))
+        t, u = lote(x)
+        if not k or k in ya or int(x["min"] or 1) < 3 or t > fm.TOPE_PRUEBA or not 1200 <= u <= 6500 or not x["img"] or PROHIBIDO.search(x["n"]) or REPLICA.search(x["n"]):
+            continue
+        g = tipos.setdefault(k, dict(x, k=k, t=t, u=u, veces=0))
+        g["veces"] += 1
+        if u < g["u"]:
+            tipos[k] = dict(x, k=k, t=t, u=u, veces=g["veces"])
+    # de a uno por mayorista, primero los que tienen más variantes de lo mismo (lo que más mueve)
+    porm = {}
+    for x in sorted(tipos.values(), key=lambda x: -x["veces"]):
+        porm.setdefault(x["m"], []).append(x)
+    fila_ = [x for i in range(max(map(len, porm.values()), default=0)) for l in porm.values() for x in l[i:i + 1]]
+    for x in fila_[:a.n]:
+        print(f"[{x['k']}] {x['n'][:60]} · {x['m']} · ${x['c']:,} × {x['min']} + despacho = ${x['t']:,} (${x['u']:,} c/u) · pasa desde ${pasa_desde(x['u']):,} · {x['url']}")
+    print(f"{len(tipos)} tipos sin medir, {len(ya)} medidos. Mira primero foto, medida y marca en el mayorista; después el precio en otra tienda, y anótalo con `medido`.")
+
+
+def medido(a):
+    d, x = reves_cargar(), next((x for x in sorted(todos(), key=lambda x: lote(x)[1]) if " ".join(clave(x["n"])) == a.clave and int(x["min"] or 1) >= 3), None)
+    if not x:
+        sys.exit("no hay un producto con esa clave: cópiala entre corchetes de `al_reves`")
+    if a.costo_url:
+        x = next((y for y in todos() if y["url"] == a.costo_url), None) or sys.exit("ese link no está en el catálogo")
+    t, u = lote(x)
+    p = pasa_desde(u)
+    vive = bool(p and a.precio >= p)
+    d["medidos"] = [m for m in d["medidos"] if m["clave"] != a.clave]
+    d["medidos"].append({"clave": a.clave, "n": x["n"], "mayorista": x["m"], "url": x["url"], "img": x["img"], "c": x["c"], "min": x["min"], "lote": t, "unidad": u, "pasa_desde": p,
+                         "tienda": a.precio, "tienda_url": a.url, "nota": a.nota, "vive": vive, "f": HOY})
+    with open(REVES, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False, indent=1)
+    print("SIGUE: falta su piso en MercadoLibre (espera.py agregar … --motivo \"falta el piso en MercadoLibre …\")" if vive else "NO", f"· tienda ${a.precio:,}, pasa desde ${p or 0:,}, cada uno ${u:,}, lote ${t:,}")
+
+
 def estado(a):
     for m, d in cargar().items():
         print(m, len(d.get("productos", {})), f"páginas {len(d.get('paginas', {}))}/{d.get('total_paginas')}", d.get("error", ""))
@@ -210,6 +287,8 @@ if __name__ == "__main__":
     sp = ap.add_subparsers(dest="cmd", required=True)
     b = sp.add_parser("bajar"); b.add_argument("--segundos", type=int, default=55, help="segundos que lee"); b.set_defaults(f=bajar)
     b = sp.add_parser("buscar"); b.add_argument("texto"); b.add_argument("--max", type=float, default=1e9); b.set_defaults(f=buscar)
+    b = sp.add_parser("al_reves"); b.add_argument("n", type=int, nargs="?", default=12); b.set_defaults(f=al_reves)
+    b = sp.add_parser("medido"); b.add_argument("clave"); b.add_argument("precio", type=int); b.add_argument("url"); b.add_argument("nota"); b.add_argument("--costo_url", help="link del modelo exacto comparado, si no es el más barato del tipo"); b.set_defaults(f=medido)
     b = sp.add_parser("estado"); b.set_defaults(f=estado)
     a = ap.parse_args()
     a.f(a)
