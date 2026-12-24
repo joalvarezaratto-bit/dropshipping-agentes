@@ -8230,12 +8230,20 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11660,
    "techo": 4642,
    "techo_sin_factura": 3901,
    "prov": [],
-   "cruzado": "2026-12-23"
+   "cruzado": "2026-12-23",
+   "afuera_parecido": {
+    "c": 37604,
+    "url": "https://es.aliexpress.com/item/1005008973057331.html",
+    "nota": "10 bolsas de 50x70 (más chicas que 100x70): 37.604 con IVA; 1 sola de 50x70 ya cuesta 5.288; 196 vendidos, nota 4,6; otro aviso: 2 de 70x100 por 10.710",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $37.604 por unidad puesto en Chile (10 bolsas de 50x70 (más chicas que 100x70): 37.604 con IVA; 1 sola de 50x70 ya cuesta 5.28) y al precio del más vendido ($11.660) podría costar hasta $3.901; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC42962560",
@@ -8309,7 +8317,7 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 9990,
    "techo": 3804,
    "techo_sin_factura": 3197,
@@ -8318,7 +8326,15 @@
    "reabierto": {
     "f": "2026-12-23",
     "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
-   }
+   },
+   "afuera_parecido": {
+    "c": 29393,
+    "url": "https://es.aliexpress.com/item/1005008973057331.html",
+    "nota": "10 bolsas de 40x60 (menos y más chicas que las 12 de 50x60): 29.393 con IVA; 5 de 40x60 14.994; 196 vendidos, nota 4,6 con 28 reseñas",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $29.393 por unidad puesto en Chile (10 bolsas de 40x60 (menos y más chicas que las 12 de 50x60): 29.393 con IVA; 5 de 40x60 14) y al precio del más vendido ($9.990) podría costar hasta $3.197; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC59455450",
@@ -8655,10 +8671,19 @@
    "cat": "MLC1621",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 13890,
    "techo": 5556,
-   "techo_sin_factura": 4699
+   "techo_sin_factura": 4699,
+   "afuera_parecido": {
+    "c": 8925,
+    "url": "https://es.aliexpress.com/item/1005013707378695.html",
+    "nota": "hamaca infantil de 1 m SIN cojín, aviso nuevo sin ventas ni reseñas: 8.925 con IVA (la de 1,5 m 12.971); el precio de portada 1.867 es de un gancho accesorio; con ventas (30) la más barata vista 15.11",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.925 por unidad puesto en Chile (hamaca infantil de 1 m SIN cojín, aviso nuevo sin ventas ni reseñas: 8.925 con IVA (la de ) y al precio del más vendido ($13.890) podría costar hasta $4.699; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC40002855",
@@ -10319,7 +10344,7 @@
    "cat": "MLC440031",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 10590,
    "techo": 3981,
    "techo_sin_factura": 3345,
@@ -10328,7 +10353,15 @@
    "prov_no": {
     "https://comprasaqui.cl/estuche-para-lapices-95558": "ESTUCHE PARA LAPICES: es un estuche vacío de 19 cm, no un set de 96 piezas de dibujo",
     "https://chilemayoristas.cl/#CMA306728": "Estuche de Lápices: ficha y foto vistas el 2026-12-23: estuche vacío de goma tipo pop-it de 20 cm; no un set de 96 piezas de dibujo"
-   }
+   },
+   "afuera_parecido": {
+    "c": 44625,
+    "url": "https://es.aliexpress.com/item/1005005750764876.html",
+    "nota": "set de 96 piezas (72 lápices de colores + 24 de bocetos): 44.625 con IVA, 16 vendidos; otro aviso de 96 piezas 47.600 (33 vendidos); un estuche de solo 12 colores ya cuesta 3.663",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $44.625 por unidad puesto en Chile (set de 96 piezas (72 lápices de colores + 24 de bocetos): 44.625 con IVA, 16 vendidos; otr) y al precio del más vendido ($10.590) podría costar hasta $3.345; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC80131943",
@@ -10687,7 +10720,13 @@
    "estado": "visto",
    "venta": 9990,
    "techo": 3804,
-   "techo_sin_factura": 3197
+   "techo_sin_factura": 3197,
+   "afuera_parecido": {
+    "c": 3059,
+    "url": "https://es.aliexpress.com/item/1005008819500744.html",
+    "nota": "kit de crochet de 100 piezas SIN estuche: 3.059 con IVA; el mismo CON estuche 4.114 (109 vendidos, nota 4,7 con 16 reseñas); otros kits del aviso 10.948 a 13.209; falta ver qué trae el de MercadoLibre",
+    "f": "2026-12-24"
+   }
   },
   {
    "id": "MLC64866273",
@@ -10844,10 +10883,19 @@
    "cat": "MLC440031",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 14990,
    "techo": 5996,
-   "techo_sin_factura": 5150
+   "techo_sin_factura": 5150,
+   "afuera_parecido": {
+    "c": 13804,
+    "url": "https://es.aliexpress.com/item/1005008913584310.html",
+    "nota": "36 plumones acrílicos punta suave: 13.804 con IVA (12 colores 5.823, 24 colores 9.639); 128 vendidos, nota 4,8 con 11 reseñas; otro aviso (LANGUO 36 con caja) 33.439",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $13.804 por unidad puesto en Chile (36 plumones acrílicos punta suave: 13.804 con IVA (12 colores 5.823, 24 colores 9.639); 12) y al precio del más vendido ($14.990) podría costar hasta $5.150; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU5355389025",
@@ -10940,10 +10988,19 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 13969,
    "techo": 5587,
-   "techo_sin_factura": 4871
+   "techo_sin_factura": 4871,
+   "afuera_parecido": {
+    "c": 10829,
+    "url": "https://es.aliexpress.com/item/1005013349298543.html",
+    "nota": "mini selladora de mano SIN las 20 bolsas, aviso sin ventas: 10.829 con IVA; con ventas (282, nota 4,7) la mini al vacío inalámbrica cuesta 14.161; una selladora de calor sin vacío 7.140",
+    "f": "2026-12-24"
+   },
+   "cerrado": "2026-12-24",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.829 por unidad puesto en Chile (mini selladora de mano SIN las 20 bolsas, aviso sin ventas: 10.829 con IVA; con ventas (28) y al precio del más vendido ($13.969) podría costar hasta $4.871; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU1155711341",
@@ -11066,7 +11123,7 @@
   "en_duda": 11,
   "pistas_abiertas": 1,
   "para_buscar_afuera": 0,
-  "cerrados": 49,
+  "cerrados": 55,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },

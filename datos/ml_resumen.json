@@ -8,7 +8,7 @@
  "en_duda": 11,
  "pistas_abiertas": 1,
  "para_buscar_afuera": 0,
- "cerrados": 49,
+ "cerrados": 55,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
@@ -20,24 +20,34 @@
   "busquedas": 40
  },
  "mapa": {
-  "productos_medidos": 19,
+  "productos_medidos": 26,
   "estados": {
    "caliente": 0,
    "tibia": 0,
    "pocos datos": 6,
-   "fria": 4
+   "fria": 6
   },
-  "duermen": 15,
+  "duermen": 19,
   "cats": [
    {
     "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
     "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 0.96,
+    "t": "Estuche Crochet Silicona Accesorios Para Tejer",
+    "costo": 3059,
+    "tope": 3197,
+    "clase": "parecido"
+   },
+   {
+    "n": "Hogar y Muebles > Jardín y Aire Libre",
+    "estado": "pocos datos",
     "medidos": 1,
-    "veces": 2.04,
-    "t": "Cepillo Quita Pelos ZeroPelo TwoBrothers",
-    "costo": 7378,
-    "tope": 3619,
-    "clase": "igual"
+    "veces": 1.9,
+    "t": "Columpio Sensorial Hamaca Niños Interior Y Exterio Con Cojín",
+    "costo": 8925,
+    "tope": 4699,
+    "clase": "parecido"
    },
    {
     "n": "Hogar y Muebles > Baños",
@@ -48,6 +58,16 @@
     "costo": 7854,
     "tope": 3779,
     "clase": "igual"
+   },
+   {
+    "n": "Hogar y Muebles > Cocina y Menaje",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 2.22,
+    "t": "Máquina Selladora Al Vacío Para Sellar Alimentos + 20 Bolsas",
+    "costo": 10829,
+    "tope": 4871,
+    "clase": "parecido"
    },
    {
     "n": "Hogar y Muebles > Textiles de Hogar y Decoración",
@@ -61,8 +81,8 @@
    },
    {
     "n": "Arte, Librería y Cordonería > Librería",
-    "estado": "pocos datos",
-    "medidos": 1,
+    "estado": "fria",
+    "medidos": 3,
     "veces": 2.48,
     "t": "Lápices Acrílicos Marcadores 120 Colores Punta Pincel",
     "costo": 16779,
@@ -121,8 +141,8 @@
    },
    {
     "n": "Hogar y Muebles > Organización para el Hogar",
-    "estado": "pocos datos",
-    "medidos": 1,
+    "estado": "fria",
+    "medidos": 3,
     "veces": 9.19,
     "t": "Ganchos, Colgadores Para Ropa Antideslizante 100 Unidades Co",
     "costo": 56406,
