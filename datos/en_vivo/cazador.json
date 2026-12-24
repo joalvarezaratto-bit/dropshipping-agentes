@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -181,8 +181,8 @@
   },
   {
    "inicio": "2026-12-24T12:32:49Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T12:41:41Z",
+   "resumen": "Ronda de anunciantes sin candidatos: 10 cerrados y el mini proyector de galaxia en espera (E-019). MercadoLibre y AliExpress siguen en pausa.",
    "pasos": [
     {
      "hora": "2026-12-24T12:32:49Z",
@@ -191,6 +191,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de anunciantes: Biblioteca de Meta (MercadoLibre y AliExpress en pausa)",
- "actualizado": "2026-12-24T12:32:49Z"
+ "haciendo": "Ronda de anunciantes sin candidatos: 10 cerrados y el mini proyector de galaxia en espera (E-019). MercadoLibre y AliExpress siguen en pausa.",
+ "actualizado": "2026-12-24T12:41:41Z"
 }
