@@ -119,6 +119,7 @@ El dueño pidió mejorar los parámetros con que se eligen los productos, "sobre
 | Costo máximo mínimo para buscar afuera (`MIN_TECHO_AFUERA`) | $2.000 | $3.000 | Sigue al mínimo por venta del dueño |
 | Orden de la fila de afuera | espera piso → el vistazo no descartó → uno por categoría sin medir (`EXPLORAR`) → resto por espacio para el costo | lo más vendido primero | Medir pronto una de cada categoría dice cuáles sirven; sobre 1.000 ventas, vender más no adelanta |
 | Mirar afuera | **vistazo** a 8 por ronda; a fondo hasta 4, solo lo que el vistazo no descarta | 3 por ronda, todos a fondo | Lo lejano se cierra con 1 o 2 páginas |
+| Categorías grandes (`GRANDES_CADA`) | 1 de cada 8 páginas de más vendidos | 1 de cada 4 | 26 productos medidos en las 22 más grandes y ninguno cerca; con 20 páginas al día rinden más las chicas. No queda en cero: lo masivo se sigue muestreando |
 | Categoría fría | descansa 60 días y sus productos duermen | se seguía mirando | 3 de 3 lejos en la misma lista de más vendidos |
 | Vecinas de una tibia o caliente | se leen antes (hijas, hermanas, primas; no las categorías madre) | orden fijo por tamaño | Lo bueno se contagia a las vecinas; lo malo no (una categoría grande lejos no dice nada de sus nichos) |
 | Calidad del aviso de afuera (`CALIDAD_AFUERA`) | nota 4,5+, 30+ reseñas, 100+ vendidos y la queja más repetida, como datos | nota a mano | Sin eso un producto no va a la mira aunque la cuenta dé |

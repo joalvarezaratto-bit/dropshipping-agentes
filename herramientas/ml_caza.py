@@ -98,6 +98,9 @@ FRIA_CON = 3                # con 3 medidos y el mejor LEJOS, la categoría es F
 FRIA_DIAS = 60              # lo medido vale 60 días: después la categoría se vuelve a leer y a medir
 HOLGURA_PARECIDO = 1.3      # un vistazo (`costo --parecido`) cierra solo si el parecido más barato cuesta más de 1,3 veces el costo máximo
 VISTAZOS = 8                # vistazos afuera por ronda (antes: 3 productos por ronda, todos a fondo)
+GRANDES_CADA = 8            # 1 de cada 8 páginas de más vendidos va a una categoría grande (antes 1 de cada 4). En las 22 más grandes se
+                            # midieron 26 productos y ninguno quedó cerca (el mejor, a 1,9 veces); con 20 páginas al día rinden más las chicas.
+                            # No se dejan en cero: lo masivo se sigue muestreando por si cambia.
 CALIDAD_AFUERA = {"estrellas": 4.5, "resenas": 30, "vendidos": 100}   # el aviso de afuera que se anota como costo: nota, reseñas y vendidos mínimos
 PISO_TIPICO = 0.6           # el mismo producto más barato suele estar al 60% del precio del más vendido (mediana de 12 comparaciones confirmadas, 2026-12-23)
 # ¿El aviso barato sirve para poner nuestro precio? si = mismas piezas, medida y material · mejor = más grande o más completo y aun así más barato
@@ -567,6 +570,8 @@ def criterios():
          "por": f"Sobre {VENTAS_TOPE:,}".replace(",", ".") + " ventas, vender más no adelanta: lo más vendido es lo que más vendedores copian."},
         {"que": "Categoría nueva", "valor": "se mide 1 producto de cada una antes de seguir", "antes": "se medían varios de la misma",
          "por": "Así se sabe pronto qué categorías sirven y cuáles no."},
+        {"que": "Categorías grandes", "valor": f"1 de cada {GRANDES_CADA} páginas", "antes": "1 de cada 4",
+         "por": "En las 22 más grandes se midieron 26 productos y ninguno quedó cerca. Las 20 páginas del día rinden más en categorías chicas y repuestos."},
         {"que": "Categoría fría", "valor": f"descansa {FRIA_DIAS} días", "antes": "se seguía mirando",
          "por": f"Con {FRIA_CON} productos medidos y todos a más de {LEJOS:g} veces el costo máximo, sus otros productos no gastan más búsquedas."},
         {"que": "Categoría vecina de una buena", "valor": "se lee antes que el resto", "antes": "orden fijo por tamaño",
@@ -779,7 +784,8 @@ def siguiente(a):
     vecina = lambda i, c: par[i][0] <= 1 and c.get("total", 0) >= NICHO[0]
     # Desde 2026-12-23: primero los NICHOS (nivel 3 con NICHO[0] a NICHO[1] avisos, del más grande al más chico). El primer día se
     # leyeron las 22 categorías más grandes (hasta 9 millones de avisos) y de 122 más vendidos no pasó ninguno: ahí está lo que
-    # más vendedores copian. 1 de cada 4 páginas sigue siendo de las grandes, para no dejar de mirar lo masivo.
+    # más vendedores copian. 1 de cada GRANDES_CADA páginas sigue siendo de las grandes, para no dejar de mirar lo masivo (hasta el
+    # 2026-12-24 era 1 de cada 4: se midieron 26 productos de las grandes y ninguno quedó cerca).
     # `primero` (2026-12-23) = categoría marcada para leerse antes que el resto, con su razón (`ml_caza.py primero`). Va como nicho aunque
     # pase de NICHO[1] avisos, y entre todas ocupan la ronda menos la página de cada 4 que va a las grandes (3 de 4): están marcadas
     # con un dato medido y conviene leerlas pronto. La marca se borra sola al leerla (`anotar`).
@@ -799,7 +805,7 @@ def siguiente(a):
                 return lista.pop(k)
 
     while len(sal) < n:
-        x = saca(resto if len(sal) % 4 == 3 else nichos) or saca(nichos) or saca(resto)
+        x = saca(resto if len(sal) % GRANDES_CADA == GRANDES_CADA - 1 else nichos) or saca(nichos) or saca(resto)
         if not x:
             break
         sal.append(x)
