@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -132,8 +132,8 @@
   },
   {
    "inicio": "2026-12-24T03:33:15Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T03:47:57Z",
+   "resumen": "Sin candidatos: MercadoLibre pidió verificación y se dejó por hoy; 3 tiendas espiadas y 13 búsquedas en Meta (Chile y México), nada nuevo que pase",
    "pasos": [
     {
      "hora": "2026-12-24T03:33:15Z",
@@ -146,6 +146,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre pidió verificación: se deja por hoy; sigo con el espía de tiendas y la Biblioteca de Meta",
- "actualizado": "2026-12-24T03:34:29Z"
+ "haciendo": "Sin candidatos: MercadoLibre pidió verificación y se dejó por hoy; 3 tiendas espiadas y 13 búsquedas en Meta (Chile y México), nada nuevo que pase",
+ "actualizado": "2026-12-24T03:47:57Z"
 }
