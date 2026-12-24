@@ -980,21 +980,26 @@
   {
    "id": "G-043",
    "nombre": "Adaptador de bidé para WC sin electricidad (doble boquilla, se pone bajo el asiento)",
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-24",
    "veredicto": "DESCARTAR",
-   "por_que": "Bizoni lo vende a $69.990 con 26 anuncios desde agosto, pero con un equipo genérico no podemos sostener $54.990: el mismo equipo se ve en MercadoLibre a $14.790 (+1.000 vendidos) y en Falabella a $18.990. La cuenta pasa solo comprando 10 unidades (pérdida máxima ~$82.000, sobre el tope por prueba) y con factura que Builder no confirma.",
-   "puntaje": 3,
+   "por_que": "El bidé se vende (Bizoni, anuncios desde agosto a $69.990), pero a $54.990 ningún proveedor encontrado pasa la cuenta: máximo $12.500 por unidad puesto en la casa; Xiamen Angel cuesta $10.914 + IVA = $12.988 sin envío; comprado a $14.790 en MercadoLibre el caso malo pierde $5.001. A $59.990 pasaría con $15.190 pero quedaría sobre Bizoni con cupón y la prueba pasa $75.000.",
+   "puntaje": 4,
    "precio_venta_clp": 54990,
    "ganador": "[{'fuente': 'meta', 'pais': 'CL', 'tienda': 'Bizoni (bizoni.cl)', 'url': 'https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=bidet&search_type=keyword_unordered&media_type=all', 'desde': '2026-08-17', 'anuncios': 26, 'precio_local': '$69.000 en el anuncio (id 2406674",
-   "falta": [],
+   "falta": [
+    "Buscador (Mac): abrir ficha de Lscolo (modelo, caja, envío a Santiago por 3 y 6 u)",
+    "Buscador: reabrir Falabella 149146202 y corregir precio",
+    "Corregir filtro_ml.json: el de $14.790 es de una boquilla"
+   ],
    "riesgos": [
     "Mismo equipo a $14.790–$18.990 en tiendas grandes",
     "Factura no confirmada",
     "Mínimo 10 unidades para el costo que pasa"
    ],
-   "abogado": "No se llamó: el Juez no lo marcó LISTO.",
+   "abogado": "No sobrevive: el costo y la plata tumban (importar exige $165.000+ de prueba). Única puerta: Lscolo (Alibaba, $8.201 desde 1 u) si el envío es ≤ $2.300 por unidad; falta abrir su ficha. Error del equipo: el rival de $14.790 es de una boquilla, no el mismo modelo.",
    "se_revive_si": "Se revive con un modelo claramente distinto (ej. agua tibia sin electricidad) que no esté bajo $45.000 en MercadoLibre, y proveedor de pocas unidades con factura.",
-   "pasos_dueno": []
+   "pasos_dueno": [],
+   "que_lo_salvaria": "Costo final ≤ $12.500 con IVA y envío en ≤ 6 unidades (o ≤ $16.700 vendiendo a $59.990 si Bizoni sube), doble boquilla y T de 1/2\" confirmadas, prueba de fugas y prueba total ≤ $75.000."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-23",
- "ganadores_descartados": 42,
+ "fecha": "2026-12-24",
+ "ganadores_descartados": 43,
  "packs_que_no_pasan": 89,
  "causas": [
   {
@@ -32,6 +32,11 @@
    "causa": "Otra",
    "ganadores": 1,
    "packs": 2
+  },
+  {
+   "causa": "Falta prueba de venta o proveedor",
+   "ganadores": 1,
+   "packs": 0
   }
  ],
  "que_cambiaria": {
