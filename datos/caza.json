@@ -4567,6 +4567,70 @@
     "Pack 15 soportes adhesivos sin taladro (BuyPepo, 40+ anuncios, 90 días, $25.990): falta el filtro de MercadoLibre, queda en espera E-018"
    ],
    "resumen": "Ronda de anunciantes con MercadoLibre y AliExpress en pausa (no se abrió ninguno). 10 búsquedas en la Biblioteca de Meta de Chile, 91 grupos leídos; de los más fuertes se cerraron 8 (bidet ya era C-042, masajeador con EMS, sartén doble, 3 tablas de acero, consola retro) y el pack de soportes adhesivos de BuyPepo quedó en espera hasta poder mirar MercadoLibre. Sin candidatos nuevos."
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "09:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "en pausa",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 0,
+    "a_la_mira": []
+   },
+   "aliexpress": "en pausa",
+   "anunciantes": [
+    115,
+    120,
+    117,
+    108,
+    110,
+    94,
+    119,
+    114,
+    116,
+    112,
+    118
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "alibaba",
+    "dropi_catalogo",
+    "mayoristas",
+    "dropdata"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 111,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-019"
+   ],
+   "filtro_ml": {
+    "revisados": 1,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "dropdata": "solo vista pública, sin nombres",
+   "candidatos": [],
+   "debiles": [
+    "Mini proyector de galaxia USB con 12 películas (shopytic.org, 8+ anuncios, 111 días, $34.990): una sola tienda, falta el filtro de MercadoLibre y un proveedor del mismo modelo; en espera E-019"
+   ],
+   "resumen": "Ronda de anunciantes con MercadoLibre y AliExpress en pausa (no se abrió ninguno). 10 búsquedas en la Biblioteca de Meta de Chile, 111 grupos leídos; casi todo lo fuerte nuevo son suplementos (prohibidos). Se cerraron 10 (6 suplementos, producto dental de mascotas, malla sombra 3x3, pomo LED de auto, bolso antirrobo) y el mini proyector de galaxia quedó en espera E-019. Foto diaria de Dropi bajada (4.442 productos). Sin candidatos nuevos."
   }
  ],
  "candidatos": [
@@ -7487,86 +7551,79 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-23",
-  "fuente": "https://www.dropdata.app/dashboard-preview y https://www.dropdata.app/productos-ganadores-dropi/chile (vista gratis, solo lectura; no se abrió ninguna llave)",
-  "nota": "23-dic: 903 productos con ventas, 81 proveedores, ticket $5.387 (▼21,4% vs 7 días). Con nombre en ventas del día: cadena dorada Fígaro (Jose $4.500, 147), lentes One Power (Meibo $999, 135; Vida y Hogar $950, 107), convertidor de óxido 300 g (Meibo $2.500, 118 ▲46), pack 30 bolsas herméticas (Vida y Hogar $3.800, 118 ▲68), 'VERANO 2 en 1 (aire caliente y frío)' (Xiuju ID 93273 a $11.000, 96; mismo tipo que E-005 y más barato que Tao), aire acondicionado frío y calor Pro (63), pizarra con luz Magik (54), lonchera eléctrica (77; ya C-014), antena TV digital (80; ya vista), tripack destapa caño (72); el resto suplementos y cosmética (vetados). Nada en $45–60 mil.",
+  "fecha": "2026-12-24",
+  "fuente": "https://www.dropdata.app/productos-ganadores-dropi/chile (vista pública, solo lectura; los nombres están reservados para cuentas y no se abrió ninguno)",
+  "nota": "Cierre del 23-dic: 12.604 unidades vendidas en el día, 903 productos con ventas, 81 proveedores, precio promedio $5.387; 106.524 unidades en 7 días.",
   "top": [
    {
     "puesto": 1,
-    "nombre": "oculto",
-    "ventas_14d": 2041,
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 2086,
     "precio_proveedor": 3500,
-    "proveedor": ""
+    "proveedor": null
    },
    {
     "puesto": 2,
-    "nombre": "oculto",
-    "ventas_14d": 1962,
-    "precio_proveedor": 5754,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 2019,
+    "precio_proveedor": 1600,
+    "proveedor": null
    },
    {
     "puesto": 3,
-    "nombre": "oculto",
-    "ventas_14d": 1958,
-    "precio_proveedor": 4536,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1928,
+    "precio_proveedor": 4500,
+    "proveedor": null
    },
    {
     "puesto": 4,
-    "nombre": "oculto",
-    "ventas_14d": 1842,
-    "precio_proveedor": 1600,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1845,
+    "precio_proveedor": 5750,
+    "proveedor": null
    },
    {
     "puesto": 5,
-    "nombre": "oculto",
-    "ventas_14d": 1836,
-    "precio_proveedor": 11385,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1754,
+    "precio_proveedor": 6500,
+    "proveedor": null
    },
    {
     "puesto": 6,
-    "nombre": "oculto",
-    "ventas_14d": 1792,
-    "precio_proveedor": 2500,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1738,
+    "precio_proveedor": 11375,
+    "proveedor": null
    },
    {
     "puesto": 7,
-    "nombre": "oculto",
-    "ventas_14d": 1754,
-    "precio_proveedor": 6500,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1697,
+    "precio_proveedor": 2500,
+    "proveedor": null
    },
    {
     "puesto": 8,
-    "nombre": "oculto",
-    "ventas_14d": 1621,
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1588,
     "precio_proveedor": 2000,
-    "proveedor": ""
+    "proveedor": null
    },
    {
     "puesto": 9,
-    "nombre": "MILK THISTLE X 90 CAPS (suplemento: vetado)",
-    "ventas_14d": 1512,
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1540,
     "precio_proveedor": 6200,
-    "proveedor": ""
+    "proveedor": null
    },
    {
     "puesto": 10,
-    "nombre": "oculto",
-    "ventas_14d": 1390,
-    "precio_proveedor": 3500,
-    "proveedor": ""
-   },
-   {
-    "puesto": 23,
-    "nombre": "Lente One Power",
-    "ventas_14d": 993,
-    "precio_proveedor": 0,
-    "proveedor": ""
+    "nombre": "reservado (no visible sin cuenta)",
+    "ventas_14d": 1367,
+    "precio_proveedor": 5200,
+    "proveedor": null
    }
   ]
  },

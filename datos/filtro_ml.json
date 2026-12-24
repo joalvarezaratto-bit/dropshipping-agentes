@@ -660,34 +660,6 @@
    ]
   },
   {
-   "nombre": "Malla sombra colgante 3x3 m para exterior (pack x2)",
-   "fecha": "2026-12-22",
-   "nuestro_precio": 49990,
-   "unidades": 2,
-   "resultado": "NO",
-   "rival_equivalente_clp": 19464,
-   "rival": {
-    "mismo_modelo": "si",
-    "precio": 9732,
-    "unidades": 1,
-    "url": "https://articulo.mercadolibre.cl/MLC-46228789"
-   },
-   "ml": [
-    {
-     "mismo_modelo": "si",
-     "precio": 9732,
-     "unidades": 1,
-     "url": "https://articulo.mercadolibre.cl/MLC-46228789"
-    },
-    {
-     "mismo_modelo": "parecido",
-     "precio": 8990,
-     "unidades": 1,
-     "url": "https://articulo.mercadolibre.cl/MLC-62046656"
-    }
-   ]
-  },
-  {
    "nombre": "Linterna recargable de cabeza (pack x3)",
    "fecha": "2026-12-22",
    "nuestro_precio": 49990,
@@ -1256,6 +1228,46 @@
    "rival": null,
    "ml": [],
    "bloqueado": "sin cupo del día"
+  },
+  {
+   "nombre": "Malla sombra colgante 3x3 m para exterior (pack x2)",
+   "fecha": "2026-12-24",
+   "nuestro_precio": 49990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 19464,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 9732,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-46228789"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 9732,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-46228789"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 8990,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-62046656"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Atacama Entregas (superentregas.cl)",
+     "precio": 29990,
+     "unidades": 1,
+     "desde": "2026-09-05",
+     "anuncios": 15,
+     "url": "https://www.facebook.com/ads/library/?id=1350711813799972",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Atacama Entregas (superentregas.cl)"
   }
  ]
 }
