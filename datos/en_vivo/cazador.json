@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -230,8 +230,8 @@
   },
   {
    "inicio": "2026-12-24T21:32:52Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T21:42:45Z",
+   "resumen": "Sin candidatos nuevos: 7 productos de anuncios revisados (6 cerrados, 1 en espera) y 3 tipos de mayorista medidos, ninguno pasa. MercadoLibre y AliExpress siguen en pausa",
    "pasos": [
     {
      "hora": "2026-12-24T21:32:52Z",
@@ -248,6 +248,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: del mayorista al precio en otras tiendas",
- "actualizado": "2026-12-24T21:40:06Z"
+ "haciendo": "Sin candidatos nuevos: 7 productos de anuncios revisados (6 cerrados, 1 en espera) y 3 tipos de mayorista medidos, ninguno pasa. MercadoLibre y AliExpress siguen en pausa",
+ "actualizado": "2026-12-24T21:42:45Z"
 }
