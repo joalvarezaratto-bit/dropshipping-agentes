@@ -207,6 +207,18 @@
      "resultado": "otra vez 2026-12-25: MercadoLibre pidió verificación (captcha) el 2026-12-24 a las 00:40; no se abrió más ese día"
     }
    ]
+  },
+  {
+   "id": "E-017",
+   "nombre": "Estuche de crochet (MLC52027545)",
+   "anotado": "2026-12-24",
+   "revisar": "2026-12-25",
+   "motivo": "falta leer en la ficha de MercadoLibre cuántas piezas trae y de qué son (MercadoLibre en pausa hasta el 25-dic 00:33). Afuera, visto por el Cazador el 24-dic a las 03:32: kit de 14 ganchillos $7.497 con IVA (https://es.aliexpress.com/item/1005007138170299.html), 31 piezas $12.376, 100 piezas $14.161; la cuenta aguanta $3.197 al precio del más vendido ($9.990). Con el dato de la ficha: anotar lo más parecido que traiga lo mismo o menos con ml_caza.py costo MLC52027545 <precio> <link> --parecido",
+   "buscar": "MLC52027545",
+   "pais": "CL",
+   "url": "https://www.mercadolibre.cl/p/MLC52027545",
+   "estado": "esperando",
+   "historial": []
   }
  ]
 }

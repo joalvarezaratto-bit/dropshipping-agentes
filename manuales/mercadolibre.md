@@ -124,7 +124,7 @@ El dueño pidió mejorar los parámetros con que se eligen los productos, "sobre
 | Vecinas de una tibia o caliente | se leen antes (hijas, hermanas, primas; no las categorías madre) | orden fijo por tamaño | Lo bueno se contagia a las vecinas; lo malo no (una categoría grande lejos no dice nada de sus nichos) |
 | Calidad del aviso de afuera (`CALIDAD_AFUERA`) | nota 4,5+, 30+ reseñas, 100+ vendidos y la queja más repetida, como datos | nota a mano | Sin eso un producto no va a la mira aunque la cuenta dé |
 
-**El vistazo (`ml_caza.py costo <id> <pesos> "<link>" --parecido --nota "<qué trae>"`).** Una búsqueda en AliExpress leída con `herramientas/ali_vistazo.js`. Se anota el más barato del mismo tipo que trae **lo mismo o menos**. Si ni ese da (más de 1,3 veces el costo máximo), el producto se cierra: el mismo cuesta eso o más. Si no, pasa a mirarse a fondo. **Un vistazo solo prueba que algo está lejos:** que 12 lápices salgan baratos no dice nada de un estuche de 96, y por eso un vistazo nunca deja tibia a una categoría.
+**El vistazo (`ml_caza.py costo <id> <pesos> "<link>" --parecido --nota "<qué trae>"`).** Una búsqueda en AliExpress leída con `herramientas/ali_vistazo.js`. Se anota **lo más parecido** que trae **lo mismo o menos** y, de eso, el aviso más barato (hasta la ronda de las 03:32 del 2026-12-24 decía «el más barato del mismo tipo», y un parecido lejano no cerraba nada: ver más abajo). Si ni ese da (más de 1,3 veces el costo máximo), el producto se cierra: el mismo cuesta eso o más. Si no, pasa a mirarse a fondo. **Un vistazo solo prueba que algo está lejos:** que 12 lápices salgan baratos no dice nada de un estuche de 96, y por eso un vistazo nunca deja tibia a una categoría.
 
 **Dos trampas de AliExpress vistas en la primera prueba:**
 - **El precio de la lista es el de la opción más chica.** "Bolsas al vacío" a $3.448 era 1 bolsa de 35×50; las 10 de 50×70 costaban $31.600. "Rotuladores 12–80 colores" a $4.893 eran 12; los 36 costaban $11.600. `herramientas/ali_opciones.js` lee el precio de cada opción del aviso.
@@ -143,6 +143,29 @@ El dueño pidió mejorar los parámetros con que se eligen los productos, "sobre
 | **Estuche de crochet, $9.990** | $3.197 | la opción barata del aviso ($3.059) serían 100 marcadores de punto de plástico, no ganchillos (lo dice una reseña; foto sin ver); los kits con ganchillos del mismo aviso cuestan $10.948 (22 piezas) a $13.209 | sin medir | **no descartado:** falta ver qué trae el de MercadoLibre y encontrar el mismo kit |
 
 Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 por ronda. 6 se cerraron y 1 sigue abierto (el crochet: la primera anotación decía "kit de 100 piezas a $3.059" y era la trampa de la opción más chica otra vez; se corrigió a los 10 minutos al leer las reseñas. **Antes de anotar un parecido barato, lee qué es esa opción**). **Los avisos de afuera de la tabla no tienen la calidad revisada** (varios son avisos nuevos sin ventas): sirven para cerrar, no para aprobar.
+
+**Primera ronda del Cazador con vistazos (2026-12-24, 03:32–03:36, con MercadoLibre en pausa: no lo abrió).** 11 productos mirados en AliExpress en 4 minutos; el mapa pasó de 12 a 16 categorías con algo medido (0 calientes, 0 tibias, 10 con pocos datos, 6 frías).
+
+| Más vendido en MercadoLibre | La cuenta aguanta | Afuera (vistazo) | Veces | Quedó |
+|---|---|---|---|---|
+| Aspiradora vertical 700 W, $26.990 | $7.755 | la más barata del mismo tipo $23.800 | 3,1 | cerrado |
+| Set mancuernas 20 kg, $16.500 | $5.770 | barra y pesas de 20 kg $15.946, sin sumar el envío | 2,8 | cerrado |
+| 50 discos de corte 4,5", $10.450 | $3.601 | 6 discos $8.687 | 2,4 | cerrado |
+| Set mancuernas 20 kg, $19.980 | $7.198 | el mismo aviso, $15.946 | 2,2 | cerrado |
+| 10 botellas de vidrio de 1 litro, $13.990 | $4.880 | 1 sola botella $10.472 | 2,2 | cerrado |
+| Batería de cocina 10 piezas, $55.280 | $20.186 | el juego más barato $39.151 (el de 5 piezas $43.792) | 1,9 | cerrado |
+| Set mancuernas 20 kg con pesa rusa, $28.492 | $8.641 | el mismo aviso, $15.946 | 1,9 | cerrado |
+| Tornillo de banco 4", $15.190 | $5.688 | uno de 4" para taladradora $6.783 | 1,2 | abierto: falta el mismo, con su envío (pesa) |
+| Cortina lino blackout 2 paños, $19.980 | $7.398 | 1 paño translúcido $8.687 (la opaca de 1 paño: $12.852) | 1,2 | abierto, y con la opaca ya cerraba |
+| Maletín 150 herramientas, $17.990 | $6.921 | juego de 13 piezas $6.545 | 0,95 | abierto: 13 piezas no dicen nada de 150 |
+| Olla a presión Fantuzzi 10 L, $56.990 | $20.904 | genérica de 10 L $12.138, 2 vendidos, sin nota | 0,58 | **cerrado después: es de marca** |
+
+Lo que enseñó, y lo que se cambió ese mismo día (03:55):
+- **Un parecido lejano no cierra nada.** El Cazador anotó el más barato de todos, como decía la instrucción, y dos productos quedaron abiertos sin necesidad. Ahora se anota **lo más parecido** que traiga lo mismo o menos (y de eso el más barato), con una segunda búsqueda si la primera no trae nada cercano, y la herramienta lo recuerda cuando un vistazo no descarta.
+- **Una marca se coló.** Fantuzzi (como Ilko y Marmicoc) es una marca chilena de menaje: se vende por la marca y no se consigue afuera. Las tres entraron a la lista de marcas de `ml_caza.py`, y **lo que el filtro bota ya no cuenta como medida de su categoría** (`no_mide`): la olla dejaba a "Cocina y Menaje" a 0,58 veces, y eso era el precio de la marca contra un genérico.
+- **Un vistazo que no descartó no es "cerca".** En el mapa de la página esas categorías ahora dicen «🔎 falta mirarlo a fondo» (campo `falta` del resumen) mientras el producto siga abierto; `ml_caza.py mapa` lo avisa igual.
+- **Con MercadoLibre en pausa no se puede abrir la ficha del producto.** Si falta un dato que solo está ahí (el estuche de crochet: cuántas piezas trae), va a la lista de espera (`espera.py`) para el día en que termina la pausa y no se repite la búsqueda en cada ronda.
+- **La fila se quedó sin productos "limpios".** Los 27 que quedan por mirar afuera tienen todos algún «OJO» (18 pesados o voluminosos, 4 de temporada, 3 eléctricos de 220 V, el resto de nota baja o sobre $60.000): van al final y lo más probable es que se cierren. Productos nuevos solo entran leyendo MercadoLibre, y eso vuelve el 25-dic a las 00:33.
 
 **Qué NO cambió.** Las reglas de ganancia son del dueño y siguen igual: 20% y al menos $2.000 por venta, costo de 40% del precio o menos, escenario malo, compra de prueba de hasta $75.000 y tope de $60.000. Los vendedores reales de MercadoLibre Chile que tenemos anotados (`mentores/vendedores-ml-chile.md`) dicen ganar 5–15% neto, o sea venden a 1,6–2 veces el costo; nuestra regla pide cerca de 3 veces. Si un producto concreto queda a un paso solo por esa regla, se le lleva **ese caso** al dueño; nunca se afloja por cuenta propia.
 

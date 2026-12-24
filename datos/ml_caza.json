@@ -8201,7 +8201,7 @@
      "x": "24 CM"
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -8433,7 +8433,7 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 56990,
    "techo": 22796,
    "techo_sin_factura": 20904,
@@ -8442,7 +8442,10 @@
     "url": "https://es.aliexpress.com/item/1005011782603369.html",
     "nota": "olla a presión 'micro' de 10 L para gas e inducción, 2 vendidos, sin nota; al abrir el aviso no mostró precio (12.138 es el de la lista, con IVA). Hay un aviso a 3.154 sin ventas que parece gancho, no",
     "f": "2026-12-24"
-   }
+   },
+   "cerrado": "2026-12-24",
+   "prov": [],
+   "resultado": "nada: marca conocida («Fantuzzi»)"
   },
   {
    "id": "MLC63469258",
@@ -8615,14 +8618,14 @@
     "f": "2026-12-23",
     "por": "se cerró porque unas toallas del mayorista eran de microfibra y más chicas; las de algodón de 500 g nunca se revisaron (la de 70×140 que queda como pista no dice material ni gramaje)"
    },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA281412": "Toalla de baño: ficha vista el 2026-12-23: toalla 70x140 de microfibra, no de algodón 100% de 500 g; $4.830 c/u con IVA, mínimo 3"
+   },
    "no_calzan": [
     "Toalla de baño (chilemayoristas.cl, $4.830): 140x70 ≠ 90x50",
     "Toalla de baño (chilemayoristas.cl, $2.898): 140x70 ≠ 75x35",
     "Toalla de baño (chilemayoristas.cl, $3.542): 140x70 ≠ 75x35"
-   ],
-   "prov_no": {
-    "https://chilemayoristas.cl/#CMA281412": "Toalla de baño: ficha vista el 2026-12-23: toalla 70x140 de microfibra, no de algodón 100% de 500 g; $4.830 c/u con IVA, mínimo 3"
-   }
+   ]
   },
   {
    "id": "MLC52201090",
@@ -8991,7 +8994,7 @@
      "x": "LED SOLAR SENSOR PARED"
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9268,7 +9271,7 @@
      "stock": 292
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9419,7 +9422,7 @@
      "stock": 1395
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 15630,
    "piso_url": "https://listado.mercadolibre.cl/carpa-cubre-auto-felpa",
    "piso_fecha": "2026-12-23",
@@ -9618,7 +9621,7 @@
      "stock": 1
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -9930,7 +9933,7 @@
      "stock": 777
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10105,7 +10108,7 @@
      "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
     }
    ],
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-24",
    "distinto": {
     "p": 2264,
     "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
@@ -11207,7 +11210,7 @@
   "en_duda": 11,
   "pistas_abiertas": 1,
   "para_buscar_afuera": 0,
-  "cerrados": 62,
+  "cerrados": 63,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },

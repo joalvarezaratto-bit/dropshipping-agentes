@@ -8,7 +8,7 @@
  "en_duda": 11,
  "pistas_abiertas": 1,
  "para_buscar_afuera": 0,
- "cerrados": 62,
+ "cerrados": 63,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
@@ -40,7 +40,7 @@
   }
  },
  "mapa": {
-  "productos_medidos": 37,
+  "productos_medidos": 36,
   "estados": {
    "caliente": 0,
    "tibia": 0,
@@ -50,16 +50,6 @@
   "duermen": 19,
   "cats": [
    {
-    "n": "Hogar y Muebles > Cocina y Menaje",
-    "estado": "pocos datos",
-    "medidos": 4,
-    "veces": 0.58,
-    "t": "Fantuzzi Comprezzo Olla A Presión 10 Litros Aluminio Color P",
-    "costo": 12138,
-    "tope": 20904,
-    "clase": "parecido"
-   },
-   {
     "n": "Herramientas > Herramientas Manuales",
     "estado": "pocos datos",
     "medidos": 2,
@@ -67,7 +57,8 @@
     "t": "Set de Herramientas Manuales Maletín Portátil Lernen 150 Pie",
     "costo": 6545,
     "tope": 6921,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": true
    },
    {
     "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
@@ -77,7 +68,8 @@
     "t": "Estuche Crochet Silicona Accesorios Para Tejer",
     "costo": 3059,
     "tope": 3197,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": true
    },
    {
     "n": "Hogar y Muebles > Adornos y Decoración del Hogar",
@@ -87,7 +79,8 @@
     "t": "Cortina Lino Con Blackout 100% Térmica Engomada 2 Paños Crud",
     "costo": 8687,
     "tope": 7398,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": true
    },
    {
     "n": "Deportes y Fitness > Fitness y Musculación",
@@ -97,7 +90,8 @@
     "t": "Set Mancuerna Ajustable 20kg Pesa Rusa, Barra Extensión Marc",
     "costo": 15946,
     "tope": 8641,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": false
    },
    {
     "n": "Hogar y Muebles > Jardín y Aire Libre",
@@ -107,7 +101,19 @@
     "t": "Columpio Sensorial Hamaca Niños Interior Y Exterio Con Cojín",
     "costo": 8925,
     "tope": 4699,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Hogar y Muebles > Cocina y Menaje",
+    "estado": "pocos datos",
+    "medidos": 3,
+    "veces": 1.94,
+    "t": "Juego Bateria Cocina Granito Antiadherente Olla Sarten 10pcs",
+    "costo": 39151,
+    "tope": 20186,
+    "clase": "parecido",
+    "falta": false
    },
    {
     "n": "Hogar y Muebles > Baños",
@@ -117,7 +123,8 @@
     "t": "Pack X3 Esquinero Organizador Para Ducha Esquineros Ducha Ma",
     "costo": 7854,
     "tope": 3779,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Herramientas > Accesorios para Herramientas",
@@ -127,7 +134,8 @@
     "t": "Disco Corte 4.5 1mm Linea Corte Yts 50 Unid",
     "costo": 8687,
     "tope": 3601,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": false
    },
    {
     "n": "Hogar y Muebles > Textiles de Hogar y Decoración",
@@ -137,7 +145,8 @@
     "t": "Cubrecolchon Acolchado Impermeable 2 Plazas Funda Protector ",
     "costo": 15946,
     "tope": 6597,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Arte, Librería y Cordonería > Librería",
@@ -147,7 +156,8 @@
     "t": "Lápices Acrílicos Marcadores 120 Colores Punta Pincel",
     "costo": 16779,
     "tope": 6757,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Electrodomésticos > Pequeños Electrodomésticos",
@@ -157,7 +167,8 @@
     "t": "Aspiradora Vertical con Cable 700W con Filtro HEPA STK12",
     "costo": 23800,
     "tope": 7755,
-    "clase": "parecido"
+    "clase": "parecido",
+    "falta": false
    },
    {
     "n": "Accesorios para Vehículos > Accesorios de Auto y Camioneta",
@@ -167,7 +178,8 @@
     "t": "Cámara para automóvil HYsmart 3 1080p PANTALLA 2\" Dash Cam",
     "costo": 18683,
     "tope": 6028,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Accesorios para Vehículos > Herramientas para Vehículos",
@@ -177,7 +189,8 @@
     "t": "Compresor Inflador De Neumaticos Compresor Aire Portatil",
     "costo": 17731,
     "tope": 5721,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Souvenirs, Cotillón y Fiestas > Decoración para Fiestas",
@@ -187,7 +200,8 @@
     "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2 M",
     "costo": 14875,
     "tope": 4695,
-    "clase": "igual"
+    "clase": "igual",
+    "falta": false
    }
   ]
  },

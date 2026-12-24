@@ -31,7 +31,7 @@ Parte de lo que YA se vende en MercadoLibre y busca quién lo vende más barato 
                                                          vendido da, lo cierra sin gastar una búsqueda; si da, lo deja primero en la fila del piso.
                                                          Con --estrellas 4.8 --resenas 159 --vendidos 1000 --quejas "<la queja que más se repite en 1 a 3
                                                          estrellas>" queda anotada la calidad del aviso de afuera (sin eso no va a la mira).
-                                                         Con --parecido es un VISTAZO: el más barato del mismo tipo que trae lo mismo o menos. Si ni ese
+                                                         Con --parecido es un VISTAZO: lo más parecido que trae lo mismo o menos (de eso, el más barato). Si ni ese
                                                          da (1,3 veces el costo máximo o más) lo cierra; si no, lo deja para mirarlo a fondo.
   python3 herramientas/ml_caza.py cerrar <id> "M-007" | "nada: <por qué>" [--costo <lo que cuesta afuera, puesto en Chile>]
   python3 herramientas/ml_caza.py mapa                 → lo medido por categoría: calientes, tibias, con pocos datos y frías (las frías descansan 60 días)
@@ -165,7 +165,7 @@ def vetada(n):
 # "Controles Remotos" por "motos", "Llaves" por "aves", "Alarmas" por "armas", "Camping, Caza y Pesca" entero, "Cocción y Horneado").
 MARCAS = re.compile(r"\b(dewalt|ingco|bosch|black ?\+? ?(and|&)? ?decker|makita|einhell|stanley|milwaukee|philips|oster|xiaomi|redmi|samsung|apple|sony|"
                     r"jbl|logitech|catit|nike|adidas|lego|tefal|tramontina|braun|oral-b|ninja|dyson|roborock|dreame|irobot|roomba|ecovacs|eufy|bissell|hoover|electrolux|"
-                    r"de ?'?longhi|nutribullet|kitchenaid|moulinex|bialetti|cosori|instant ?pot|singer|janome|midea|karcher|k[aä]rcher|siegen|thomas|ursus|mademsa|sindelen|"
+                    r"de ?'?longhi|nutribullet|kitchenaid|moulinex|bialetti|cosori|instant ?pot|fantuzzi|ilko|marmicoc|singer|janome|midea|karcher|k[aä]rcher|siegen|thomas|ursus|mademsa|sindelen|"
                     r"somela|anker|soundcore|master-?g|blik|redragon|onikuma|baofeng|starlink|motorola|huawei|lenovo|(?<!\d )hp|epson|canon|nikon|gopro|"
                     r"mattel|hasbro|barbie|hot wheels|fisher|playmobil|nerf|funko|disney|marvel|pokemon|stitch|labubu|bubba|infanti|chicco|"
                     r"raid|ariel|omo|abolengo|favorita|virginia|clorox|cif|lysoform|poett|glade|"
@@ -579,6 +579,13 @@ def estado_de(ms):
     return "fria" if len(ms) >= FRIA_CON and min(m["veces"] for m in ms) > LEJOS else "pocos datos"
 
 
+def no_mide(p):
+    """Lo que el filtro bota (marca conocida, palabra no permitida) no mide a su categoría: su precio es el de la marca, no el de un genérico.
+    El 2026-12-24 una olla a presión Fantuzzi de $56.990 dejaba a "Cocina y Menaje" a 0,58 veces con un genérico de $12.138.
+    Vale también para lo que alguien cerró a mano con ese motivo (una marca que la lista todavía no conoce)."""
+    return bool(fuera_por(p["t"], p.get("rep"))) or str(p.get("resultado", "")).lower().startswith(("nada: marca conocida", "nada: no permitido"))
+
+
 def mapa(d):
     """Lo medido en los últimos FRIA_DIAS días, por categoría:
     {id: {"estado", "n": cuántos medidos, "mejor": la medida del que quedó más cerca, con su id y su título}}."""
@@ -586,8 +593,9 @@ def mapa(d):
     por = {}
     for p in d["productos"]:
         m = medida_de(p)
-        if m and m["f"] >= desde:
-            por.setdefault(p["cat"], []).append(dict(m, id=p["id"], t=p["t"]))
+        if m and m["f"] >= desde and not no_mide(p):
+            # abierto = el producto sigue en la fila: si su medida es un vistazo, todavía falta el costo del mismo producto
+            por.setdefault(p["cat"], []).append(dict(m, id=p["id"], t=p["t"], abierto=p["estado"] != "cerrado"))
     return {i: {"estado": estado_de(ms), "n": len(ms), "mejor": min(ms, key=lambda m: m["veces"])} for i, ms in por.items()}
 
 
@@ -761,7 +769,9 @@ def guardar(d):
                        "estados": {e: sum(1 for x in cats.values() if x["estado"] == e) for e in ("caliente", "tibia", "pocos datos", "fria")},
                        "duermen": len(sin_piso(d, dormidos=True)),
                        "cats": [{"n": corta(i), "estado": x["estado"], "medidos": x["n"], "veces": x["mejor"]["veces"], "t": x["mejor"]["t"][:60],
-                                 "costo": x["mejor"]["costo"], "tope": x["mejor"]["tope"], "clase": x["mejor"]["clase"]} for i, x in medidas[:14]]},
+                                 "costo": x["mejor"]["costo"], "tope": x["mejor"]["tope"], "clase": x["mejor"]["clase"],
+                                 # falta = el más cercano es un vistazo que no descartó y sigue abierto: no está "cerca", falta el costo del mismo producto
+                                 "falta": x["mejor"]["clase"] == "parecido" and bool(x["mejor"].get("abierto"))} for i, x in medidas[:14]]},
                  criterios=criterios(),
                  # lo que los cazadores leen antes que el resto (`ml_caza.py primero`): cuántas categorías, las 3 más grandes y el motivo de la primera
                  proximo={"n": len(pri), "cuales": [" > ".join(c["n"].split(" > ")[-2:]) for c in pri[:3]], "por": pri[0]["primero"].get("por", "")} if pri else None,
@@ -1474,7 +1484,7 @@ def afuera(a):
         print(f"   FALTA SOLO EL PISO (primero estos): {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]} · afuera cuesta {F(p['afuera_costo']['c'])} · piso: {busqueda(p['t'], p.get('rep'))}")
     if mirar:
         print(f"Sin piso todavía, para mirar afuera (el mismo producto más barato suele estar al {round(r * 100)}% del precio del más vendido).\n"
-              f"VISTAZO primero ({VISTAZOS} por ronda): una búsqueda afuera y el más barato del mismo tipo que traiga LO MISMO O MENOS → "
+              f"VISTAZO primero ({VISTAZOS} por ronda): una búsqueda afuera; anota LO MÁS PARECIDO que traiga lo mismo o MENOS (nunca más) y, de eso, el aviso más barato → "
               "`costo <id> <pesos> \"<link>\" --parecido --nota \"<qué trae ese>\"`. Si ni ese da, se cierra solo; si no queda descartado, se mira a fondo.")
     for p in mirar[:a.n]:
         t1, t2 = topes_sin_piso(p, r)
@@ -1508,7 +1518,7 @@ def costo(a):
         sys.exit(f"{a.id} está cerrado ({str(p.get('resultado', ''))[:90]}). Si hay que mirarlo de nuevo: reabrir {a.id} \"<por qué>\".")
     com = p.get("com", fm.COMISION)
     if a.parecido:
-        # Vistazo: el más barato del mismo tipo que trae lo mismo o MENOS. No prueba que el producto dé (para eso hay que encontrar el igual);
+        # Vistazo: lo más parecido que trae lo mismo o MENOS (de eso, el más barato). No prueba que el producto dé (para eso hay que encontrar el igual);
         # sirve para cerrar rápido lo que está lejos: si ni el parecido más simple da con holgura, el igual tampoco.
         conf = bool(p.get("piso")) and p.get("igual") in ("si", "mejor")
         ref = min(p["p"], p["piso"]) if conf else p["p"]
@@ -1521,7 +1531,9 @@ def costo(a):
             print(f"{a.id}: CERRADO con un vistazo, sin gastar una búsqueda de MercadoLibre: {p['resultado']}")
         else:
             print(f"{a.id}: el parecido más barato de afuera cuesta {F(a.clp)} y {donde} puede costar hasta {F(tope)}: NO QUEDA DESCARTADO "
-                  "(eso no prueba que dé: el parecido trae lo mismo o menos). Ahora a fondo: encuentra el MISMO producto (mismas piezas, medida y material), lee sus reseñas de 1 a 3 estrellas y anótalo con "
+                  "(eso no prueba que dé: el parecido trae lo mismo o menos). Si en la búsqueda había uno MÁS parecido que también trae lo mismo o menos "
+                  "(más piezas sin pasarse, la medida justa, el mismo material), anótalo en vez de este con --parecido: mientras más se parece, más cierra. "
+                  "Si no lo hay, a fondo: encuentra el MISMO producto (mismas piezas, medida y material), lee sus reseñas de 1 a 3 estrellas y anótalo con "
                   "`costo` sin --parecido, con --estrellas, --resenas, --vendidos y --quejas.")
         guardar(d)
         return
@@ -1626,7 +1638,8 @@ def ver_mapa(a):
         m = x["mejor"]
         print(f"{x['estado'].upper():11} · {C.get(i, {}).get('n', i)} · {x['n']} medido{'s' if x['n'] != 1 else ''} · el más cerca: {veces(m)} veces el costo máximo "
               f"({m['t'][:50]}: cuesta {F(m['costo'])}{' o más (vistazo)' if m['clase'] == 'parecido' else ''} y aguanta {F(m['tope'])} "
-              f"{'a su piso' if m['piso'] else 'al precio del más vendido'})")
+              f"{'a su piso' if m['piso'] else 'al precio del más vendido'})"
+              + (" · OJO: es un vistazo que no descartó; falta el costo del mismo producto, todavía no está cerca" if m["clase"] == "parecido" and m.get("abierto") else ""))
     n = {e: sum(1 for x in cats.values() if x["estado"] == e) for e in ("caliente", "tibia", "pocos datos", "fria")}
     print(f"{len(cats)} categorías con algo medido: {n['caliente']} calientes (uno pasa la cuenta de una venta) · {n['tibia']} tibias (uno quedó a "
           f"{str(CERCA).replace('.', ',')} veces o menos) · {n['pocos datos']} con pocos datos · {n['fria']} frías ({FRIA_CON}+ medidos y todos a más de {LEJOS:g} veces). "
@@ -1681,7 +1694,7 @@ if __name__ == "__main__":
     b = sp.add_parser("afuera"); b.add_argument("-n", type=int, default=5); b.set_defaults(f=afuera)
     b = sp.add_parser("costo"); b.add_argument("id"); b.add_argument("clp", type=int); b.add_argument("url"); b.add_argument("--nota", default="")
     b.add_argument("--unidades", type=int)
-    b.add_argument("--parecido", action="store_true", help="vistazo: el más barato del mismo tipo que trae lo mismo o menos (no el mismo producto)")
+    b.add_argument("--parecido", action="store_true", help="vistazo: lo más parecido que trae lo mismo o menos, y de eso el más barato (no el mismo producto)")
     b.add_argument("--estrellas", type=float, help="nota del aviso de afuera (4.8)"); b.add_argument("--resenas", type=int, help="cuántas reseñas tiene")
     b.add_argument("--vendidos", type=int, help="cuántos vendió ese aviso"); b.add_argument("--quejas", default="", help="la queja que más se repite en 1 a 3 estrellas")
     b.set_defaults(f=costo)

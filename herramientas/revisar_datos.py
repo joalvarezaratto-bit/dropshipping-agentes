@@ -175,6 +175,8 @@ if rondas:
     vacias = 0
     for r in reversed(rondas):
         m = r.get("mercadolibre")          # ronda de MercadoLibre (desde 2026-12-23): encontrar = dejar algo "a la mira"
+        if not isinstance(m, dict):        # en pausa o bloqueado la ronda dice "en pausa"/"bloqueado" y el detalle va en mercadolibre_detalle
+            m = r.get("mercadolibre_detalle")
         if r.get("candidatos") or (isinstance(m, dict) and m.get("a_la_mira")):
             break
         vacias += 1
