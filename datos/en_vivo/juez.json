@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -78,8 +78,8 @@
   },
   {
    "inicio": "2026-12-24T00:28:49Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T00:30:45Z",
+   "resumen": "G-043 cerrado: DESCARTAR (costo y tope de plata); sin candidatos nuevos",
    "pasos": [
     {
      "hora": "2026-12-24T00:28:49Z",
@@ -92,6 +92,6 @@
    ]
   }
  ],
- "haciendo": "Reviso G-043 con la lectura nueva del Buscador",
- "actualizado": "2026-12-24T00:29:03Z"
+ "haciendo": "G-043 cerrado: DESCARTAR (costo y tope de plata); sin candidatos nuevos",
+ "actualizado": "2026-12-24T00:30:45Z"
 }
