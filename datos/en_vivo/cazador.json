@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -178,8 +178,19 @@
      "que": "Revisando a fondo los 5 productos con más anuncios (costos en Dropi, mayoristas y Alibaba)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T12:32:49Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T12:32:49Z",
+     "que": "Ronda de anunciantes: Biblioteca de Meta (MercadoLibre y AliExpress en pausa)"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos: 9 productos con muchos anuncios revisados, 8 cerrados y 1 en espera (soportes adhesivos) hasta poder mirar MercadoLibre",
- "actualizado": "2026-12-24T09:38:43Z"
+ "haciendo": "Ronda de anunciantes: Biblioteca de Meta (MercadoLibre y AliExpress en pausa)",
+ "actualizado": "2026-12-24T12:32:49Z"
 }
