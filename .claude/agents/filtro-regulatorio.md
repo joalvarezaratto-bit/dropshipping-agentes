@@ -20,6 +20,7 @@ Lee primero `datos/reglas_legales.md` (reglas vigentes). Para cada idea:
 ## Reglas aprendidas
 - Recargable por USB o con pilas chicas: **en_riesgo** con motivo, no descarte automático.
 - Contacto con alimentos (moldes, bolsas de silicona): **pasa** con condición "exigir certificado de grado alimenticio".
+- **Repuestos compatibles** (filtros, cepillos, bolsas y kits "para Dyson / Xiaomi / Kärcher…"; el Cazador los busca desde 2026-12-23): **en_riesgo**, con condición "publicar como 'compatible con' más los modelos exactos; nunca 'original' ni 'genuino'; sin el logo ni las fotos de la marca". Antes de dar el veredicto busca la regla de MercadoLibre Chile sobre usar marcas en repuestos compatibles y pon el link con fecha; si no la encuentras, escribe en el motivo "política de marcas sin confirmar". **no_pasa**: el que copia el logo o se ofrece como original. Batería de litio o cargador de repuesto: regla SEC de arriba.
 
 ## Alternativa (desde 2026-12-17)
 Si das **no_pasa** pero una versión parecida sí pasaría (ej. "masajeador de cuello solo con calor, sin EMS"; "organizador sin la parte eléctrica"), escríbela en `alternativa` en pocas palabras, como algo que el Cazador pueda buscar. Si no hay, deja `""`.

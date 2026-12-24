@@ -1,14 +1,14 @@
 {
  "fecha": "2026-12-23",
- "categorias": 1523,
+ "categorias": 1566,
  "categorias_leidas": 23,
  "productos_guardados": 131,
  "con_piso": 24,
  "piso_confirmado": 12,
  "en_duda": 11,
- "pistas_abiertas": 8,
+ "pistas_abiertas": 1,
  "para_buscar_afuera": 0,
- "cerrados": 44,
+ "cerrados": 49,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
@@ -18,6 +18,15 @@
  "tope_dia": {
   "paginas": 20,
   "busquedas": 40
+ },
+ "proximo": {
+  "n": 25,
+  "cuales": [
+   "Para Aspiradoras > Cepillos",
+   "Para Aspiradoras > Filtros",
+   "Para Aspiradoras > Otros"
+  ],
+  "por": "repuestos de aspiradora cuestan afuera una fracción: kit Xiaomi S10 (cepillo + 2 laterales + 2 filtros + mopa) $5.855 puesto en Chile comprando 10; en MercadoLibre $19.990-21.900 sin confirmar"
  },
  "nota": "De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $2.000 por venta, cuesta 40% del precio o menos y la compra de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
  "pendientes": [
@@ -29,42 +38,6 @@
    "v": 1000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/p/MLC26226231"
-  },
-  {
-   "id": "MLC63469258",
-   "t": "Estante Repisa Extensible Horno Microondas Organizador Rack",
-   "p": 9990,
-   "piso": null,
-   "v": 1000,
-   "estado": "pista",
-   "url": "https://www.mercadolibre.cl/p/MLC63469258"
-  },
-  {
-   "id": "MLC-1493463917",
-   "t": "Juego Bateria Cocina Granito Antiadherente Olla Sarten 10pcs",
-   "p": 55280,
-   "piso": null,
-   "v": 5000,
-   "estado": "pista",
-   "url": "https://articulo.mercadolibre.cl/MLC-1493463917-_JM"
-  },
-  {
-   "id": "MLC53265618",
-   "t": "Pack 2 Toallas de Baño Casa Nerola 140 x 70 cm 100% Algodón 500 GSM Gris Oscuro ",
-   "p": 27990,
-   "piso": null,
-   "v": 500,
-   "estado": "pista",
-   "url": "https://www.mercadolibre.cl/p/MLC53265618"
-  },
-  {
-   "id": "MLC47291875",
-   "t": "X6 Luces De Navidad Y Decorativas Generac Guirnalda 100 Led 10 M Con Cable Verde",
-   "p": 12708,
-   "piso": null,
-   "v": 1000,
-   "estado": "pista",
-   "url": "https://www.mercadolibre.cl/p/MLC47291875"
   },
   {
    "id": "MLC45499727",
@@ -92,6 +65,42 @@
    "v": 1000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/up/MLCU3375800103"
+  },
+  {
+   "id": "MLCU3280452240",
+   "t": "Foco Solar Exterior 800w Sensor Movimiento+soporte Con Mando",
+   "p": 15015,
+   "piso": 4990,
+   "v": 5000,
+   "estado": "duda",
+   "url": "https://www.mercadolibre.cl/up/MLCU3280452240"
+  },
+  {
+   "id": "MLCU3949275272",
+   "t": "Carpa Funda Cubre Auto Premium Extra Gruesa Con Felpa Xxxl",
+   "p": 19713,
+   "piso": 15630,
+   "v": 500,
+   "estado": "duda",
+   "url": "https://www.mercadolibre.cl/up/MLCU3949275272"
+  },
+  {
+   "id": "MLC-1719316499",
+   "t": "Funda Cubreasiento Automovil Universal 9 Piezas Negro",
+   "p": 26992,
+   "piso": 15390,
+   "v": 1000,
+   "estado": "duda",
+   "url": "https://articulo.mercadolibre.cl/MLC-1719316499-_JM"
+  },
+  {
+   "id": "MLC46418020",
+   "t": "Compresor de aire portatil a batería inflador de neumaticos color negro",
+   "p": 18930,
+   "piso": 13990,
+   "v": 5000,
+   "estado": "duda",
+   "url": "https://www.mercadolibre.cl/p/MLC46418020"
   }
  ],
  "ultimos": [
