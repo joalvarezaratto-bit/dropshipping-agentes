@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -12,8 +12,19 @@
      "que": "Productos ganadores: cómo los encuentran"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T04:28:43Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T04:28:43Z",
+     "que": "Casos reales de tiendas chilenas"
+    }
+   ]
   }
  ],
- "haciendo": "5+ creativos por anunciante; Google Trends Chile",
- "actualizado": "2026-12-23T04:30:04Z"
+ "haciendo": "Casos reales de tiendas chilenas",
+ "actualizado": "2026-12-24T04:28:43Z"
 }
