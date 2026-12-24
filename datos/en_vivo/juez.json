@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -101,8 +101,19 @@
      "que": "Reviso candidatos y fichas del turno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T08:28:44Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T08:28:44Z",
+     "que": "Abro el turno: reviso candidatos y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Clase guardada; sin candidatos nuevos; G-039 defendido, sigue descartado",
- "actualizado": "2026-12-24T04:30:30Z"
+ "haciendo": "Abro el turno: reviso candidatos y fichas",
+ "actualizado": "2026-12-24T08:28:44Z"
 }
