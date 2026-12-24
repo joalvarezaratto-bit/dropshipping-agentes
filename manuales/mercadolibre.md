@@ -139,9 +139,9 @@ El dueño pidió mejorar los parámetros con que se eligen los productos, "sobre
 | Set 36 plumones acrílicos, $14.990 | $5.150 | 36 colores $13.804 | 2,7 | cerrado |
 | Selladora al vacío + 20 bolsas, $13.969 | $4.871 | mini de mano sin bolsas $10.829 | 2,2 | cerrado |
 | Columpio sensorial con cojín, $13.890 | $4.699 | hamaca de 1 m sin cojín $8.925 | 1,9 | cerrado |
-| **Estuche de crochet, $9.990** | $3.197 | kit de 100 piezas sin estuche $3.059 · con estuche $4.114 | 0,96–1,29 | **no descartado:** falta ver si trae lo mismo y su piso |
+| **Estuche de crochet, $9.990** | $3.197 | la opción barata del aviso ($3.059) serían 100 marcadores de punto de plástico, no ganchillos (lo dice una reseña; foto sin ver); los kits con ganchillos del mismo aviso cuestan $10.948 (22 piezas) a $13.209 | sin medir | **no descartado:** falta ver qué trae el de MercadoLibre y encontrar el mismo kit |
 
-Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 por ronda. 6 se cerraron y 1 sigue vivo. **Los avisos de afuera de la tabla no tienen la calidad revisada** (varios son avisos nuevos sin ventas): sirven para cerrar, no para aprobar.
+Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 por ronda. 6 se cerraron y 1 sigue abierto (el crochet: la primera anotación decía "kit de 100 piezas a $3.059" y era la trampa de la opción más chica otra vez; se corrigió a los 10 minutos al leer las reseñas. **Antes de anotar un parecido barato, lee qué es esa opción**). **Los avisos de afuera de la tabla no tienen la calidad revisada** (varios son avisos nuevos sin ventas): sirven para cerrar, no para aprobar.
 
 **Qué NO cambió.** Las reglas de ganancia son del dueño y siguen igual: 20% y al menos $2.000 por venta, costo de 40% del precio o menos, escenario malo, compra de prueba de hasta $75.000 y tope de $60.000. Los vendedores reales de MercadoLibre Chile que tenemos anotados (`mentores/vendedores-ml-chile.md`) dicen ganar 5–15% neto, o sea venden a 1,6–2 veces el costo; nuestra regla pide cerca de 3 veces. Si un producto concreto queda a un paso solo por esa regla, se le lleva **ese caso** al dueño; nunca se afloja por cuenta propia.
 
