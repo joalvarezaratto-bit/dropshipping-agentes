@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -134,8 +134,19 @@
      "que": "Reviso candidatos y fichas del turno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T20:28:40Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T20:28:40Z",
+     "que": "Turno: reviso escuela, candidatos y planes"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos ni fichas pendientes; Cazador en pausa por verificación",
- "actualizado": "2026-12-24T16:29:02Z"
+ "haciendo": "Turno: reviso escuela, candidatos y planes",
+ "actualizado": "2026-12-24T20:28:40Z"
 }
