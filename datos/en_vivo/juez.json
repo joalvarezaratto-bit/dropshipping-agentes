@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -90,8 +90,19 @@
      "que": "Reviso G-043 con la lectura nueva del Buscador"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-24T04:28:38Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-24T04:28:38Z",
+     "que": "Reviso candidatos y fichas del turno"
+    }
+   ]
   }
  ],
- "haciendo": "G-043 cerrado: DESCARTAR (costo y tope de plata); sin candidatos nuevos",
- "actualizado": "2026-12-24T00:30:45Z"
+ "haciendo": "Reviso candidatos y fichas del turno",
+ "actualizado": "2026-12-24T04:28:38Z"
 }
