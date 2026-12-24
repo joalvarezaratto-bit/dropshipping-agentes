@@ -189,13 +189,13 @@ if rondas:
         pass
     if freno_ml and freno_ml[0]:
         p("grave", "Cazador", "MercadoLibre pidió verificación: en pausa hasta el " + freno_ml[0]["hasta"].replace("T", " a las "),
-          "nadie la resuelve ni lo abre hasta esa hora; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
+          "nadie la resuelve ni lo abre hasta esa hora; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre; él decidió dejarla abierta el 2026-12-24: se le avisa, no se le vuelve a preguntar)")
     elif freno_ml and freno_ml[1] != ml_caza.TOPE_DIA:
         p("aviso", "Cazador", f"MercadoLibre va a la mitad del ritmo por una semana porque pidió verificación: hoy el tope es {freno_ml[1]['paginas']} "
           f"páginas y {freno_ml[1]['busquedas']} búsquedas", "si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\"` y descansa 3 días")
     elif freno_ml is None and any(r.get("mercadolibre") == "bloqueado" for r in rondas[-3:]):
         p("grave", "Cazador", "MercadoLibre pidió verificación o captcha: los agentes dejaron de abrirlo",
-          "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
+          "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre; él decidió dejarla abierta el 2026-12-24: se le avisa, no se le vuelve a preguntar)")
     try:                                   # AliExpress también pide verificación (2026-12-24): la misma regla, la lleva ml_caza.py
         pali, lento_ali = ml_caza.pausa_ali()
         if pali:
