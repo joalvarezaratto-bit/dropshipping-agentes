@@ -99,7 +99,7 @@ FRIA_DIAS = 60              # lo medido vale 60 días: después la categoría se
 HOLGURA_PARECIDO = 1.3      # un vistazo (`costo --parecido`) cierra solo si el parecido más barato cuesta más de 1,3 veces el costo máximo
 VISTAZOS = 8                # vistazos afuera por ronda (antes: 3 productos por ronda, todos a fondo)
 GRANDES_CADA = 8            # 1 de cada 8 páginas de más vendidos va a una categoría grande (antes 1 de cada 4). En las 22 más grandes se
-                            # midieron 26 productos y ninguno quedó cerca (el mejor, a 1,9 veces); con 20 páginas al día rinden más las chicas.
+                            # midieron 26 productos: 25 lejos (el mejor, a 1,9 veces) y 1 abierto; con 20 páginas al día rinden más las chicas.
                             # No se dejan en cero: lo masivo se sigue muestreando por si cambia.
 CALIDAD_AFUERA = {"estrellas": 4.5, "resenas": 30, "vendidos": 100}   # el aviso de afuera que se anota como costo: nota, reseñas y vendidos mínimos
 PISO_TIPICO = 0.6           # el mismo producto más barato suele estar al 60% del precio del más vendido (mediana de 12 comparaciones confirmadas, 2026-12-23)
@@ -571,7 +571,7 @@ def criterios():
         {"que": "Categoría nueva", "valor": "se mide 1 producto de cada una antes de seguir", "antes": "se medían varios de la misma",
          "por": "Así se sabe pronto qué categorías sirven y cuáles no."},
         {"que": "Categorías grandes", "valor": f"1 de cada {GRANDES_CADA} páginas", "antes": "1 de cada 4",
-         "por": "En las 22 más grandes se midieron 26 productos y ninguno quedó cerca. Las 20 páginas del día rinden más en categorías chicas y repuestos."},
+         "por": "Al 24-dic, de 26 productos medidos en las 22 más grandes, 25 quedaron lejos y 1 sigue abierto. Las 20 páginas del día rinden más en categorías chicas y repuestos."},
         {"que": "Categoría fría", "valor": f"descansa {FRIA_DIAS} días", "antes": "se seguía mirando",
          "por": f"Con {FRIA_CON} productos medidos y todos a más de {LEJOS:g} veces el costo máximo, sus otros productos no gastan más búsquedas."},
         {"que": "Categoría vecina de una buena", "valor": "se lee antes que el resto", "antes": "orden fijo por tamaño",
