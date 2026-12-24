@@ -8861,16 +8861,19 @@
    "cat": "MLC1631",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
    "afuera_parecido": {
-    "c": 8687,
-    "url": "https://es.aliexpress.com/item/1005012184891664.html",
-    "nota": "1 cortina de lino translúcida, sin blackout (355 vendidos; precio de la opción más chica); el de MercadoLibre son 2 paños con blackout. La opaca más barata con ojales, 1 paño: 12.852 con IVA (10050126",
+    "c": 10558,
+    "url": "https://es.aliexpress.com/item/1005012995259976.html",
+    "nota": "la cortina OPACA más barata de la búsqueda (3 vendidos; visto el 24-dic 03:54, sin abrir el aviso); la opaca de 1 paño con ojales y térmica cuesta 12.852 (1005012651434522). El de MercadoLibre trae 2 ",
     "f": "2026-12-24"
-   }
+   },
+   "cerrado": "2026-12-24",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.558 por unidad puesto en Chile (la cortina OPACA más barata de la búsqueda (3 vendidos; visto el 24-dic 03:54, sin abrir e) y al precio del más vendido ($19.980) podría costar hasta $7.398; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC28711927",
@@ -11210,7 +11213,7 @@
   "en_duda": 11,
   "pistas_abiertas": 1,
   "para_buscar_afuera": 0,
-  "cerrados": 63,
+  "cerrados": 64,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },
