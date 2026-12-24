@@ -102,6 +102,8 @@ def nuevo(a):
     d["planes"].append(p)
     guardar(d)
     print(p["id"], p["nombre"], "· falta:", ", ".join(falta(p)))
+    if not p["foto"]:
+        print("sin foto: agrega \"foto\" (link de la imagen en la página del mayorista) con `escribir`")
 
 
 def escribir(a):
