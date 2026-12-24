@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -162,8 +162,8 @@
   },
   {
    "inicio": "2026-12-24T09:32:44Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T09:38:43Z",
+   "resumen": "Sin candidatos nuevos: 9 productos con muchos anuncios revisados, 8 cerrados y 1 en espera (soportes adhesivos) hasta poder mirar MercadoLibre",
    "pasos": [
     {
      "hora": "2026-12-24T09:32:44Z",
@@ -180,6 +180,6 @@
    ]
   }
  ],
- "haciendo": "Revisando a fondo los 5 productos con más anuncios (costos en Dropi, mayoristas y Alibaba)",
- "actualizado": "2026-12-24T09:36:33Z"
+ "haciendo": "Sin candidatos nuevos: 9 productos con muchos anuncios revisados, 8 cerrados y 1 en espera (soportes adhesivos) hasta poder mirar MercadoLibre",
+ "actualizado": "2026-12-24T09:38:43Z"
 }
