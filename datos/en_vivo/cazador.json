@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -121,8 +121,8 @@
   },
   {
    "inicio": "2026-12-24T00:32:43Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T00:36:23Z",
+   "resumen": "Sin cupo de MercadoLibre: 7 productos mirados en AliExpress, ninguno da; 0 a la mira",
    "pasos": [
     {
      "hora": "2026-12-24T00:32:43Z",
@@ -131,6 +131,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: mirar afuera (AliExpress y Alibaba) lo más vendido",
- "actualizado": "2026-12-24T00:32:43Z"
+ "haciendo": "Sin cupo de MercadoLibre: 7 productos mirados en AliExpress, ninguno da; 0 a la mira",
+ "actualizado": "2026-12-24T00:36:23Z"
 }
