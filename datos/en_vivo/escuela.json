@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -15,8 +15,8 @@
   },
   {
    "inicio": "2026-12-24T04:28:43Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-24T04:30:12Z",
+   "resumen": "Pago en Chile: débito/transferencia dominan; en MercadoLibre se paga dentro",
    "pasos": [
     {
      "hora": "2026-12-24T04:28:43Z",
@@ -25,6 +25,6 @@
    ]
   }
  ],
- "haciendo": "Casos reales de tiendas chilenas",
- "actualizado": "2026-12-24T04:28:43Z"
+ "haciendo": "Pago en Chile: débito/transferencia dominan; en MercadoLibre se paga dentro",
+ "actualizado": "2026-12-24T04:30:12Z"
 }
