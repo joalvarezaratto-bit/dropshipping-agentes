@@ -106,7 +106,13 @@ def ronda():
         cup = ml_caza.cupo()
     except Exception:
         cup = {"alcanza": True, "busquedas": 999}
-    aviso = lambda: print(f"(MercadoLibre en pausa, {cup['pausa']}. No se abre: haz lo que no lo necesita, y los vistazos afuera de 3M punto 7.)") if cup.get("pausa") else None
+    def aviso():
+        if cup.get("pausa"):
+            print(f"(MercadoLibre en pausa, {cup['pausa']}. No se abre: haz lo que no lo necesita"
+                  + (".)" if cup.get("ali_pausa") else ", y los vistazos afuera de 3M punto 7.)"))
+        if cup.get("ali_pausa"):       # AliExpress también pide verificación (2026-12-24)
+            print(f"(AliExpress en pausa, {cup['ali_pausa']}. No se abre: sin vistazos ni revisiones a fondo; los costos se buscan en Dropi, "
+                  "mayoristas de Chile o Alibaba.)")
     if tipos[-2:] != ["mercadolibre", "mercadolibre"]:
         if cup["alcanza"]:
             print("mercadolibre")

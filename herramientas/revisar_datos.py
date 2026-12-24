@@ -196,6 +196,16 @@ if rondas:
     elif freno_ml is None and any(r.get("mercadolibre") == "bloqueado" for r in rondas[-3:]):
         p("grave", "Cazador", "MercadoLibre pidió verificación o captcha: los agentes dejaron de abrirlo",
           "no insistir; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)")
+    try:                                   # AliExpress también pide verificación (2026-12-24): la misma regla, la lleva ml_caza.py
+        pali, lento_ali = ml_caza.pausa_ali()
+        if pali:
+            p("aviso", "Cazador", "AliExpress pidió verificación: en pausa hasta el " + pali["hasta"].replace("T", " a las "),
+              "nadie la resuelve ni lo abre hasta esa hora; los costos de afuera esperan o se buscan en Dropi, mayoristas y Alibaba")
+        elif lento_ali:
+            p("aviso", "Cazador", f"AliExpress va a la mitad del ritmo por una semana porque pidió verificación: {ml_caza.VISTAZOS // 2} vistazos por ronda",
+              "si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\" --sitio aliexpress` y descansa 3 días")
+    except Exception:
+        pass
     ml = leer("ml_caza.json") or {}
     hoy_ml = (ml.get("uso") or {}).get(dt.date.today().isoformat(), {})
     try:                                   # el contador que manda vive solo en este computador (ml_caza.py: USO); en la nube no existe

@@ -190,13 +190,34 @@ Lo que enseñó, y lo que se cambió ese mismo día (03:55):
 - `python3 herramientas/ml_caza.py cupo` trae `pausa` (hasta cuándo y por qué) o `lento`. Con pausa, `ml_caza.py siguiente`, `piso_ml.py siguiente` y `filtro_ml.py` no entregan direcciones y lo dicen. `anunciantes.py ronda` lo avisa en una segunda línea.
 - `filtro_ml.py revisar … --bloqueado "captcha…"` también deja la pausa. `--bloqueado "sin cupo"` o `"pausa"` no cuentan página ni crean pausa.
 - La pausa vive en `datos/local/ml_uso.json` (solo en el Mac) y viaja copiada en `datos/ml_caza.json` → `uso`, para que la nube y la página la vean. La página la muestra arriba de la sección de MercadoLibre y la revisión de salud la marca como grave mientras dura.
-- **Con MercadoLibre en pausa la ronda no se pierde:** se usa en mirar afuera (`ml_caza.py afuera -n 12`), tiendas y Biblioteca de Meta.
+- **Con MercadoLibre en pausa la ronda no se pierde:** se usa en mirar afuera (`ml_caza.py afuera -n 8`; eran 12 hasta que AliExpress también pidió verificación: ver 2g), tiendas y Biblioteca de Meta.
 
 **Qué no se sabe.** Por qué la pidió justo ahí (puede ser la cantidad del día anterior, la velocidad con que se abren las páginas o las dos) y si deja algo anotado en la cuenta del dueño. Una sola verificación no es un bloqueo de cuenta, pero es un aviso. Los números de la regla (24 horas, una semana a la mitad, 3 días) son una decisión prudente, no una medida.
 
 **Lo que solo puede decidir el dueño.** Si el equipo sigue abriendo MercadoLibre en el Chrome donde está abierta su cuenta, o si él cierra esa sesión ahí (las listas de más vendidos y las búsquedas son páginas públicas; no se ha probado todavía que los lectores funcionen igual sin sesión). Los agentes no inician ni cierran sesiones.
 
 **Si se sigue repitiendo.** La pausa es para molestar menos, no para pasar desapercibidos: no se agregan esperas al azar, ni otro navegador, ni nada pensado para que MercadoLibre no note la lectura. Si después de la pausa de 3 días vuelve a pedirla, los agentes dejan de leer MercadoLibre y se le propone al dueño otra forma (por ejemplo, que él mire las listas, o la vía oficial para desarrolladores de MercadoLibre, que habría que estudiar).
+
+## 2g. AliExpress también pide verificación (2026-12-24, 03:55)
+
+**Qué pasó.** Entre las 03:32 y las 03:36 la ronda del Cazador leyó 11 búsquedas de AliExpress y varios avisos en 4 minutos (en el Chrome del Mac); en uno de esos avisos anotó que «no mostró precio». A las 03:54, desde el otro navegador del mismo computador, una búsqueda cargó bien (60 avisos). A las 03:55, al abrir un aviso (`/item/1005012995259976.html`), AliExpress mostró **«Necesitamos comprobar que no eres un robot»** con un reCAPTCHA. Nadie lo resolvió y la pestaña se cerró.
+
+**Lo que no se sabe.** Qué lo gatilló (la cantidad, la velocidad o que el navegador lo maneja un programa); si el aviso «sin precio» del Cazador ya era esta misma pantalla (lo más probable: la pantalla de verificación no trae ni título ni precio, y el lector no la reconocía); cuánto dura; si las búsquedas también se cierran. Tampoco se sabe si el Chrome del Mac tiene abierta una cuenta de AliExpress del dueño.
+
+**La regla, igual que con MercadoLibre (la llevan las herramientas):**
+
+| Situación | Qué pasa |
+|---|---|
+| AliExpress muestra verificación, captcha, «no eres un robot» o deslizar | Nadie la resuelve ni recarga. `python3 herramientas/ml_caza.py bloqueo "<qué salió y en qué página>" --sitio aliexpress` |
+| Pausa | **24 horas** sin AliExpress para todos los agentes (búsquedas y avisos). 3 días si se repite en la semana que sigue |
+| Después | **Una semana a la mitad:** 4 vistazos y 2 revisiones a fondo por ronda |
+| Siempre | **8 vistazos por ronda como máximo** (se acabaron los 12 de las rondas con MercadoLibre en pausa) y sin abrir páginas en ráfaga |
+
+**Cómo lo dicen las herramientas.** `ml_caza.py afuera` muestra la pausa y no entrega la lista; `ml_caza.py cupo` trae `ali_pausa` (o `ali_lento`), y con las dos pausas `alcanza` queda en falso para que `anunciantes.py ronda` mande una ronda de anunciantes; `revisar_datos.py` lo avisa; la página muestra una tarjeta. Los lectores `ali_vistazo.js` y `ali_opciones.js` reconocen la pantalla de verificación (solo cuando la página no trae avisos ni precio) y devuelven `VERIFICACION|…` con la orden; un aviso que no carga devuelve `SIN PRECIO|…`; y avisan si la página anterior se leyó hace menos de 20 segundos. Si una ronda anota `"aliexpress":"bloqueado"` y nadie corrió `bloqueo`, la pausa se anota sola con la hora de la ronda.
+
+**Qué hace el equipo mientras tanto.** Lo que no necesita AliExpress: Biblioteca de anuncios de Meta, espía de tiendas, catálogos guardados de mayoristas y Dropi (`cruzar`) y Alibaba. Lo que esperaba un vistazo o una revisión a fondo, espera.
+
+**Lo que significa.** En una misma noche los dos sitios le pidieron verificación al equipo. Hasta el 25-dic (00:33 MercadoLibre, 03:55 AliExpress) no se miden productos nuevos, y después los dos van una semana a la mitad: la cacería va a ir más lenta que hasta ahora. El principio es el de 2f: la pausa es para molestar menos, no para pasar desapercibidos. Si alguno vuelve a pedirla después de su pausa de 3 días, los agentes dejan de leer ese sitio y se le propone al dueño otra forma.
 
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.

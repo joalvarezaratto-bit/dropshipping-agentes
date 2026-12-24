@@ -423,8 +423,9 @@ def _uso_escribir(u):
         return False
 
 
-def _pausas(u):
-    return [v["pausa"] for v in u.values() if isinstance(v, dict) and isinstance(v.get("pausa"), dict) and v["pausa"].get("desde") and v["pausa"].get("hasta")]
+def _pausas(u, k="pausa"):
+    """Las pausas anotadas en el contador: k="pausa" las de MercadoLibre, k="pausa_ali" las de AliExpress."""
+    return [v[k] for v in u.values() if isinstance(v, dict) and isinstance(v.get(k), dict) and v[k].get("desde") and v[k].get("hasta")]
 
 
 def pausa_de(u, ahora=None):
@@ -465,8 +466,9 @@ _RONDA_VISTA = []
 
 
 def _pausa_de_la_ronda(u):
-    """Red de seguridad: si una de las últimas rondas del Cazador anotó "mercadolibre":"bloqueado" y nadie corrió `bloqueo`, la pausa se
-    anota sola con la hora de esa ronda. Así no depende de que el agente se acuerde de la orden. Se mira una vez por corrida."""
+    """Red de seguridad: si una de las últimas rondas del Cazador anotó "mercadolibre":"bloqueado" (o "aliexpress":"bloqueado") y nadie
+    corrió `bloqueo`, la pausa se anota sola con la hora de esa ronda. Así no depende de que el agente se acuerde de la orden.
+    Se mira una vez por corrida."""
     if _RONDA_VISTA:
         return
     _RONDA_VISTA.append(1)
@@ -476,21 +478,22 @@ def _pausa_de_la_ronda(u):
     except (OSError, ValueError, AttributeError):
         return
     ahora = AHORA()
-    for r in rondas:
-        try:
-            if r.get("mercadolibre") != "bloqueado":
+    for campo, llave, anota in (("mercadolibre", "pausa", bloquear), ("aliexpress", "pausa_ali", bloquear_ali)):
+        for r in rondas:
+            try:
+                if r.get(campo) != "bloqueado":
+                    continue
+                t = dt.datetime.fromisoformat(f"{r['fecha']}T{(r.get('hora') or '00:00')[:5]}")
+            except (ValueError, KeyError, AttributeError, TypeError):
                 continue
-            t = dt.datetime.fromisoformat(f"{r['fecha']}T{(r.get('hora') or '00:00')[:5]}")
-        except (ValueError, KeyError, AttributeError, TypeError):
-            continue
-        ti = t.isoformat(timespec="minutes")
-        if t > ahora or (ahora - t).total_seconds() >= PAUSA_REPITE * 3600:
-            continue                                   # del futuro (reloj raro) o tan vieja que ni la pausa larga seguiría
-        if any(p["desde"] >= ti or p["desde"] <= ti < p["hasta"] for p in _pausas(u)):
-            continue                                   # esa ronda ya tiene su pausa, o corrió con MercadoLibre ya en pausa
-        que = next((x.split(":", 1)[-1].strip() for x in r.get("fuentes") or [] if isinstance(x, str) and x.lower().startswith("mercadolibre")), "")
-        nueva = bloquear((que or "verificación o captcha") + f" [ronda del Cazador de las {ti[11:]}]", cuando=t)
-        u.setdefault(t.date().isoformat(), {"paginas": 0, "busquedas": 0})["pausa"] = nueva
+            ti = t.isoformat(timespec="minutes")
+            if t > ahora or (ahora - t).total_seconds() >= PAUSA_REPITE * 3600:
+                continue                                   # del futuro (reloj raro) o tan vieja que ni la pausa larga seguiría
+            if any(p["desde"] >= ti or p["desde"] <= ti < p["hasta"] for p in _pausas(u, llave)):
+                continue                                   # esa ronda ya tiene su pausa, o corrió con el sitio ya en pausa
+            que = next((x.split(":", 1)[-1].strip() for x in r.get("fuentes") or [] if isinstance(x, str) and x.lower().startswith(campo)), "")
+            nueva = anota((que or "verificación o captcha") + f" [ronda del Cazador de las {ti[11:]}]", cuando=t)
+            u.setdefault(t.date().isoformat(), {"paginas": 0, "busquedas": 0})[llave] = nueva
 
 
 def freno(d=None):
@@ -507,6 +510,45 @@ def texto_pausa(p):
     h = dt.datetime.fromisoformat(p["hasta"])
     return (f"MercadoLibre está EN PAUSA hasta el {h:%d-%m} a las {h:%H:%M} porque pidió una verificación. Lo anotado: «{p['que']}». "
             "No lo abras: ni más vendidos, ni búsquedas, ni fichas. Nadie resuelve la verificación.")
+
+
+# ── AliExpress también pide verificación (2026-12-24, 03:55: «Necesitamos comprobar que no eres un robot» al abrir un aviso, veinte minutos
+# después de una ronda que leyó 11 búsquedas y varios avisos en 4 minutos). La misma regla que con MercadoLibre, y la llevan las herramientas:
+# PAUSA_HORAS sin abrirlo (PAUSA_REPITE si se repite en la semana que sigue) y después LENTO_DIAS días a la mitad (VISTAZOS // 2 por ronda).
+def pausa_ali(u=None, ahora=None):
+    """(pausa vigente de AliExpress o None, lento: está en la semana a la mitad que sigue a una pausa)."""
+    u = _uso_leer(None) if u is None else u
+    ahora = ahora or AHORA()
+    ps = sorted(_pausas(u, "pausa_ali"), key=lambda x: x["hasta"])
+    if not ps:
+        return None, False
+    ult = ps[-1]
+    if ahora.isoformat(timespec="minutes") < ult["hasta"]:
+        return ult, False
+    return None, (ahora.date() - dt.date.fromisoformat(ult["hasta"][:10])).days < LENTO_DIAS
+
+
+def bloquear_ali(que, cuando=None):
+    """AliExpress pidió verificación: nadie lo abre hasta que termine la pausa. Escribe solo el archivo local, igual que `bloquear`.
+    Si ya hay una pausa corriendo es el mismo episodio: solo queda anotado que se vio otra vez."""
+    u = _uso_leer(None)
+    ahora = cuando or AHORA()
+    act, lento = pausa_ali(u, ahora)
+    if act:
+        act["otra_vez"] = (act.get("otra_vez") or [])[-4:] + [ahora.isoformat(timespec="minutes")]
+    else:
+        horas = PAUSA_REPITE if lento else PAUSA_HORAS         # todavía en la semana lenta de otra pausa: se repitió
+        act = {"desde": ahora.isoformat(timespec="minutes"), "hasta": (ahora + dt.timedelta(hours=horas)).isoformat(timespec="minutes"),
+               "que": " ".join(str(que).split())[:160] or "verificación", "horas": horas}
+        u.setdefault(ahora.date().isoformat(), {"paginas": 0, "busquedas": 0})["pausa_ali"] = act
+    _uso_escribir(u)
+    return act
+
+
+def texto_pausa_ali(p):
+    h = dt.datetime.fromisoformat(p["hasta"])
+    return (f"AliExpress está EN PAUSA hasta el {h:%d-%m} a las {h:%H:%M} porque pidió una verificación. Lo anotado: «{p['que']}». "
+            "No lo abras: ni búsquedas ni avisos. Nadie resuelve la verificación.")
 
 
 def uso(d, que=None, n=1, url=""):
@@ -527,7 +569,8 @@ def uso(d, que=None, n=1, url=""):
         _uso_escribir(u)
     tope = pausa_de(u)[1]
     if isinstance(d, dict):
-        d["uso"] = {k: dict({"paginas": v.get("paginas", 0), "busquedas": v.get("busquedas", 0)}, **({"pausa": v["pausa"]} if v.get("pausa") else {}))
+        d["uso"] = {k: dict({"paginas": v.get("paginas", 0), "busquedas": v.get("busquedas", 0)}, **({"pausa": v["pausa"]} if v.get("pausa") else {}),
+                            **({"pausa_ali": v["pausa_ali"]} if v.get("pausa_ali") else {}))
                     for k, v in sorted(u.items())[-14:]}
     return {k: max(0, tope[k] - hoy.get(k, 0)) for k in TOPE_DIA}
 
@@ -721,7 +764,14 @@ def cupo():
     sin = sin_piso(d)
     pend = sum(1 for p in d["productos"] if (p["estado"] == "pista" and not p.get("piso")) or p["estado"] == "duda") + len(sin)
     mirar = sum(1 for p in sin if not p.get("afuera_costo"))      # se pueden mirar afuera sin abrir MercadoLibre
-    r = dict(q, afuera=afu, sin_piso=pend, mirar_afuera=mirar, alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or afu > 0 or mirar > 0)
+    pali, lento_ali = pausa_ali(_uso_leer(d))
+    # con AliExpress en pausa, lo de "mirar afuera" no es trabajo para una ronda de MercadoLibre
+    r = dict(q, afuera=afu, sin_piso=pend, mirar_afuera=mirar,
+             alcanza=(q["busquedas"] >= 5 and (pend > 0 or q["paginas"] >= 4)) or ((afu > 0 or mirar > 0) and not pali))
+    if pali:
+        r["ali_pausa"] = f"hasta {pali['hasta'].replace('T', ' ')}: {pali['que']}"
+    elif lento_ali:
+        r["ali_lento"] = f"semana a la mitad después de una verificación: {VISTAZOS // 2} vistazos y 2 revisiones a fondo por ronda"
     pausa, tope = freno(d)
     if pausa:                 # MercadoLibre pidió verificación: no se abre; `alcanza` solo queda en true si hay algo que mirar AFUERA
         r["pausa"] = f"hasta {pausa['hasta'].replace('T', ' ')}: {pausa['que']}"
@@ -758,11 +808,17 @@ def guardar(d):
     medidas = sorted(cats.items(), key=lambda x: x[1]["mejor"]["veces"])
     pausa, tope_hoy = freno(d)
     ultima = max(_pausas(_uso_leer(d)), key=lambda x: x["hasta"], default=None)       # la última, aunque ya haya terminado
+    pali = pausa_ali(_uso_leer(d))[0]
+    ult_ali = max(_pausas(_uso_leer(d), "pausa_ali"), key=lambda x: x["hasta"], default=None)
     chico = dict(d["resumen"], uso_hoy={k: d["uso"][HOY].get(k, 0) for k in TOPE_DIA}, tope_dia=tope_hoy,
                  # freno de MercadoLibre (2026-12-24): pausa vigente por una verificación, o la semana a la mitad que le sigue
                  freno={"pausa": {k: pausa.get(k) for k in ("desde", "hasta", "que", "horas")} if pausa else None,
                         "ultima": {k: ultima.get(k) for k in ("desde", "hasta", "que", "horas")} if ultima else None,
                         "lento": not pausa and tope_hoy != TOPE_DIA, "lento_dias": LENTO_DIAS, "normal": TOPE_DIA},
+                 # lo mismo para AliExpress (2026-12-24): pausa vigente, o la última para la semana a la mitad
+                 freno_ali={"pausa": {k: pali.get(k) for k in ("desde", "hasta", "que", "horas")} if pali else None,
+                            "ultima": {k: ult_ali.get(k) for k in ("desde", "hasta", "que", "horas")} if ult_ali else None,
+                            "lento_dias": LENTO_DIAS, "vistazos": VISTAZOS},
                  # mapa de lo medido (2026-12-24): cuántas categorías tienen algo medido y cómo quedó cada una; "veces" = cuántas veces cuesta
                  # lo que la cuenta aguanta (1 o menos pasa). Las más cercanas van primero.
                  mapa={"productos_medidos": sum(x["n"] for x in cats.values()),
@@ -892,7 +948,8 @@ def siguiente(a):
     pausa, tope = freno(d)
     if n <= 0:
         if pausa:
-            print(texto_pausa(pausa) + " Esta ronda es de mirar AFUERA: `ml_caza.py afuera -n 12` (los vistazos en AliExpress no gastan MercadoLibre).")
+            print(texto_pausa(pausa) + " Esta ronda es de mirar AFUERA: `ml_caza.py afuera -n 8` (los vistazos en AliExpress no gastan MercadoLibre; "
+                  "si AliExpress también está en pausa, `afuera` lo dice).")
         else:
             print(f"Hoy ya se abrieron {d['uso'][HOY]['paginas']} páginas de más vendidos (tope de hoy {tope['paginas']}). No abras más hoy: "
                   "sigue con `ml_caza.py afuera` y `ml_caza.py abiertos`.")
@@ -1456,9 +1513,18 @@ def afuera(a):
     """Lo que falta mirar en AliExpress / Alibaba: tiene precio piso, se vende harto y ningún proveedor de Chile guardado da la cuenta."""
     d = cargar()
     pausa = freno(d)[0]
+    pali, lento_ali = pausa_ali(_uso_leer(d))
     if pausa:
-        print(texto_pausa(pausa) + " Mirar afuera sí se puede: los vistazos en AliExpress no gastan MercadoLibre (hasta 12 esta ronda). "
-              "Los links de `piso` y de las fichas de MercadoLibre que salen abajo NO se abren hasta que termine la pausa.\n")
+        print(texto_pausa(pausa) + ("" if pali else f" Mirar afuera sí se puede: los vistazos en AliExpress no gastan MercadoLibre ({VISTAZOS} por ronda, no más).")
+              + " Los links de `piso` y de las fichas de MercadoLibre que salen abajo NO se abren hasta que termine la pausa.\n")
+    if pali:
+        print(texto_pausa_ali(pali) + " Hoy no hay vistazos ni revisiones a fondo en AliExpress: la lista no se muestra hasta que termine. "
+              "Sigue lo que no lo necesita: Biblioteca de anuncios de Meta, tiendas (espía), catálogos guardados (`cruzar`), Dropi y Alibaba.\n")
+        a.n = 0
+    elif lento_ali:
+        a.n = min(a.n, VISTAZOS // 2)
+        print(f"AliExpress va a la mitad por una semana porque pidió una verificación: {VISTAZOS // 2} vistazos y 2 revisiones a fondo por ronda, "
+              "y sin abrir páginas en ráfaga. Si la vuelve a pedir: `ml_caza.py bloqueo \"<qué salió>\" --sitio aliexpress`.\n")
     # primero los livianos y de todo el año; dentro de eso, los que venden lo suficiente (sobre VENTAS_TOPE da igual) y dejan más espacio para el costo
     ab = sorted((p for p in d["productos"] if p["estado"] == "afuera"),
                 key=lambda p: (len(peros(p["t"], p.get("rep"))), -min(p.get("v") or 0, VENTAS_TOPE), -round((p.get("techo_sin_factura") or 0) / max(1, p.get("venta") or p["p"]), 3)))
@@ -1477,14 +1543,14 @@ def afuera(a):
     r = piso_tipico(d)
     con = [p for p in sin if p.get("afuera_costo")]
     mirar = [p for p in sin if not p.get("afuera_costo")]
-    print(len(ab), "para buscar afuera con el piso confirmado ·", len(mirar), "vendidos sin piso que también se miran afuera YA (no gasta MercadoLibre) ·",
+    print(len(ab), "para buscar afuera con el piso confirmado ·", len(mirar), "vendidos sin piso que también se miran afuera " + ("cuando termine la pausa de AliExpress ·" if pali else "YA (no gasta MercadoLibre) ·"),
           len(con), "con costo de afuera anotado, esperando su piso ·", duermen, "duermen (su categoría está fría: `ml_caza.py mapa`) · "
           "búsquedas de MercadoLibre que quedan hoy:", uso(d)["busquedas"])
     for p in con[:a.n]:
         print(f"   FALTA SOLO EL PISO (primero estos): {p['id']} · {F(p['p'])} · +{p['v']} · {p['t'][:60]} · afuera cuesta {F(p['afuera_costo']['c'])} · piso: {busqueda(p['t'], p.get('rep'))}")
-    if mirar:
+    if mirar and not pali:
         print(f"Sin piso todavía, para mirar afuera (el mismo producto más barato suele estar al {round(r * 100)}% del precio del más vendido).\n"
-              f"VISTAZO primero ({VISTAZOS} por ronda): una búsqueda afuera; anota LO MÁS PARECIDO que traiga lo mismo o MENOS (nunca más) y, de eso, el aviso más barato → "
+              f"VISTAZO primero ({VISTAZOS // 2 if lento_ali else VISTAZOS} por ronda): una búsqueda afuera; anota LO MÁS PARECIDO que traiga lo mismo o MENOS (nunca más) y, de eso, el aviso más barato → "
               "`costo <id> <pesos> \"<link>\" --parecido --nota \"<qué trae ese>\"`. Si ni ese da, se cierra solo; si no queda descartado, se mira a fondo.")
     for p in mirar[:a.n]:
         t1, t2 = topes_sin_piso(p, r)
@@ -1660,10 +1726,16 @@ def ver_bloqueo(a):
     """`bloqueo "<qué salió>"`: MercadoLibre pidió verificación, captcha o dijo "actividad inusual". Deja la pausa anotada para todos."""
     if len(a.que.strip()) < 4:
         sys.exit('bloqueo: escribe qué salió, por ejemplo: bloqueo "captcha en la primera búsqueda"')
+    if getattr(a, "sitio", "mercadolibre") == "aliexpress":
+        p = bloquear_ali(a.que)
+        print(texto_pausa_ali(p))
+        print("Anota en la ronda `\"aliexpress\":\"bloqueado\"` (solo en la ronda en que apareció) y dilo en la primera línea de tu resumen. "
+              "Sigue con lo que no necesita AliExpress: Biblioteca de anuncios de Meta, tiendas (espía), catálogos guardados (`cruzar`), Dropi y Alibaba.")
+        return
     p = bloquear(a.que)
     print(texto_pausa(p))
     print("Anota en la ronda `\"mercadolibre\":\"bloqueado\"` (solo en la ronda en que apareció) y dilo en tu resumen: el dueño tiene que saberlo, "
-          "el Chrome tiene abierta su cuenta. Sigue con lo que no necesita MercadoLibre: `ml_caza.py afuera -n 12` (vistazos en AliExpress), "
+          "el Chrome tiene abierta su cuenta. Sigue con lo que no necesita MercadoLibre: `ml_caza.py afuera -n 8` (vistazos en AliExpress), "
           "tiendas y Biblioteca de Meta.")
 
 
@@ -1705,6 +1777,7 @@ if __name__ == "__main__":
     sp.add_parser("cupo").set_defaults(f=lambda a: print(json.dumps(cupo(), ensure_ascii=False)))
     b = sp.add_parser("conto"); b.add_argument("que", choices=list(TOPE_DIA)); b.add_argument("n", type=int)
     b.set_defaults(f=lambda a: print("quedan hoy:", contar(a.que, a.n)) if a.n > 0 else sys.exit("conto: el número de páginas tiene que ser 1 o más"))
-    b = sp.add_parser("bloqueo"); b.add_argument("que"); b.set_defaults(f=ver_bloqueo)
+    b = sp.add_parser("bloqueo"); b.add_argument("que"); b.add_argument("--sitio", choices=["mercadolibre", "aliexpress"], default="mercadolibre")
+    b.set_defaults(f=ver_bloqueo)
     a = ap.parse_args()
     a.f(a)
