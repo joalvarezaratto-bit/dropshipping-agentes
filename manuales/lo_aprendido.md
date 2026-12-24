@@ -154,3 +154,11 @@ Cada lección lleva si es dato u opinión, la fuente y la fecha. El Juez y el Ca
 - Tiendanube 'más vendidos Chile 2026' pone electrónica de consumo al frente; lista de plataforma con interés comercial y marcas ajenas: sirve para categoría, no para copiar. (opinión, https://www.tiendanube.com/cl/blog/productos-mas-vendidos-chile/, 2026-12-22)
 - StoreCensus lista tiendas Shopify de Chile por categoría (cifras contradictorias; ventas estimadas por terceros): usar solo para sacar nombres de tiendas para el espía. (opinión, https://www.storecensus.com/stores/country/chile/category/electronics-and-gadgets, 2026-12-22)
 - Límite: sernac.cl y cnnchile.com no abrieron; todo viene de resúmenes de búsqueda. Sigue sin existir un caso verificable de dropshipper chileno con ventas y margen. (dato, 2026-12-22)
+
+## Contra entrega y dropshipping en Latinoamérica (2026-12-24)
+- El pago online en comercios chilenos: 56,7% transferencia, 21% débito/prepago, 4,5% efectivo; ofrecer transferencia y débito desde el día 1 (dato con reserva, encuesta a comercios, portalinnova.cl, 2025)
+- El débito es el medio más usado en e-commerce en Chile (19,4% a 32,5%; Banco Central ENUPE); la pasarela debe aceptar débito (dato, theclinic.cl, 2026-05-08)
+- Reenviar un pedido devuelto solo si paga antes, con 10-15% de descuento; cancelaciones 18-23% comunes, <15% ideal (opinión, blog afiliado Andrey Business, no se pudo leer, 2026-12-24)
+- MercadoLibre Chile: la Compra Protegida cubre solo lo pagado con Mercado Pago; no hay pago al recibir, el rechazo de contra entrega no aplica en ML y cobrar por fuera arriesga la cuenta (dato, mercadolibre.cl/l/compra-seguro, 2026-12-24)
+- Meta no tiene norma específica de contra entrega en Chile; no hay cifra neutral de rechazo por medio de pago: el 20% y 30% de la cuenta deben medirse con la prueba propia (dato, transparency.meta.com, 2026-12-24)
+- MercadoLibre no libera el dinero de inmediato; anotar en la ficha de ML cuántos días tarda en volver la plata (tercero, upseller.com, sin fecha clara, 2026-12-24)

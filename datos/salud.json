@@ -1,13 +1,19 @@
 {
- "fecha": "2026-12-24T00:30:51Z",
- "estado": "ojo",
- "graves": 0,
+ "fecha": "2026-12-24T04:30:36Z",
+ "estado": "mal",
+ "graves": 1,
  "avisos": 2,
  "problemas": [
   {
+   "nivel": "grave",
+   "quien": "Cazador",
+   "que": "MercadoLibre pidió verificación: en pausa hasta el 2026-12-25 a las 00:33",
+   "arreglo": "nadie la resuelve ni lo abre hasta esa hora; avisarle al dueño (el Chrome tiene abierta su cuenta de MercadoLibre)"
+  },
+  {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "12 búsquedas seguidas sin candidatos",
+   "que": "14 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   },
   {
@@ -23,9 +29,9 @@
   "en_busca_proveedor": 0,
   "fichas_listas": 0,
   "tiendas_seguidas": 45,
-  "tiendas_revisadas": 43,
-  "senales_espia": 170,
-  "en_espera": 14,
+  "tiendas_revisadas": 45,
+  "senales_espia": 173,
+  "en_espera": 16,
   "packs_probados": 90,
   "packs_que_pasan": 1,
   "pistas_pendientes": 0
