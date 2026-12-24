@@ -97,6 +97,56 @@ El dueño preguntó si había que ajustar las reglas. Se probó con los datos gu
 - **Qué manda eso en la publicación:** el título dice "compatible con" y los modelos exactos; la primera foto muestra las piezas contadas y los modelos; nunca "original", ni el logo ni las fotos de la marca. La política de marcas de MercadoLibre para repuestos compatibles **no se ha leído: sin confirmar**; la revisa el `filtro-regulatorio` antes de que algo de esta rama llegue a la página del dueño.
 - **Zona mala de precio:** entre $19.990 y unos $22.500 el envío gratis obligatorio deja menos costo máximo que a $17.990. Un kit cuyo piso cae ahí necesita costar menos de $5.000 o armarse más grande para venderse sobre $22.500.
 
+## 2e. Con qué eligen los cazadores: criterios revisados el 2026-12-24
+El dueño pidió mejorar los parámetros con que se eligen los productos, "sobre todo lo de los cazadores". Antes de cambiar nada se midió con lo guardado (`datos/ml_caza.json`).
+
+**Qué estaba fallando (medido el 2026-12-24):**
+- Los 131 más vendidos guardados salieron todos de las 22 categorías más grandes. 19 tenían el costo del **mismo** producto: costaban entre **2,0 y 9,2 veces** lo que la cuenta aguanta (los más cercanos: cepillo quita pelos 2,04; pack x3 esquinero de ducha 2,08; cubrecolchón 2,42). Ninguno cerca, y nada separa a unos de otros dentro de esa población: hay que cambiar **dónde** se busca.
+- La fila de "mirar afuera" partía por **lo más vendido**. Lo más vendido es lo que más vendedores copian y lo que alguien ya importa por contenedor.
+- **193 de unos 440** más vendidos leídos (44%) se botaron por costar menos de $9.990. Ese mínimo venía de cuando se pedían $3.000 por venta; con los $2.000 de hoy, a $7.990 un producto todavía puede costar unos $2.000.
+- Solo se miraban afuera los de **1.000+ ventas**. En un nicho o en un repuesto, 500 ya es mucho, y quedaban guardados sin que nadie los mirara.
+- Cada producto se miraba **a fondo** (opción por opción, reseñas), 3 por ronda. Con 39 en la fila eran 13 rondas para recorrerla, sin aprender nada entre medio.
+- **Nada de lo medido volvía a la búsqueda:** una categoría con 3 productos lejos se seguía mirando igual que una sin medir.
+- La calidad del aviso de afuera era una nota escrita a mano: no se podía exigir ni contar.
+
+**La medida nueva: "veces".** Costo puesto en Chile ÷ costo máximo que la cuenta aguanta (`formula_ml.py`, con las reglas del dueño). **1 o menos = pasa la cuenta de una venta.** Con eso cada categoría queda en un estado (`python3 herramientas/ml_caza.py mapa`):
+- **caliente:** el mismo producto de uno pasa, con su piso confirmado · **tibia:** el mismo producto de uno quedó a 1,5 veces o menos · **fría:** 3 o más medidos y todos a más de 2 veces · **pocos datos:** el resto. Lo medido vale 60 días.
+
+| Criterio (`ml_caza.py criterios`) | Ahora | Antes | Por qué |
+|---|---|---|---|
+| Precio mínimo para guardar un más vendido (`PRECIO_MIN`) | $7.990 | $9.990 | A $7.990 la cuenta deja $1.916–2.316 de costo máximo según la comisión; a $6.990, $1.326–1.675: no alcanza |
+| Ventas mínimas para mirarlo afuera (`VENTAS_AFUERA`) | 500 | 1.000 | Los nichos y repuestos rara vez llegan a 1.000. **Sin calibrar:** se revisa con las primeras listas de repuestos |
+| Costo máximo mínimo para buscar afuera (`MIN_TECHO_AFUERA`) | $2.000 | $3.000 | Sigue al mínimo por venta del dueño |
+| Orden de la fila de afuera | espera piso → el vistazo no descartó → uno por categoría sin medir (`EXPLORAR`) → resto por espacio para el costo | lo más vendido primero | Medir pronto una de cada categoría dice cuáles sirven; sobre 1.000 ventas, vender más no adelanta |
+| Mirar afuera | **vistazo** a 8 por ronda; a fondo hasta 4, solo lo que el vistazo no descarta | 3 por ronda, todos a fondo | Lo lejano se cierra con 1 o 2 páginas |
+| Categoría fría | descansa 60 días y sus productos duermen | se seguía mirando | 3 de 3 lejos en la misma lista de más vendidos |
+| Vecinas de una tibia o caliente | se leen antes (hijas, hermanas, primas; no las categorías madre) | orden fijo por tamaño | Lo bueno se contagia a las vecinas; lo malo no (una categoría grande lejos no dice nada de sus nichos) |
+| Calidad del aviso de afuera (`CALIDAD_AFUERA`) | nota 4,5+, 30+ reseñas, 100+ vendidos y la queja más repetida, como datos | nota a mano | Sin eso un producto no va a la mira aunque la cuenta dé |
+
+**El vistazo (`ml_caza.py costo <id> <pesos> "<link>" --parecido --nota "<qué trae>"`).** Una búsqueda en AliExpress leída con `herramientas/ali_vistazo.js`. Se anota el más barato del mismo tipo que trae **lo mismo o menos**. Si ni ese da (más de 1,3 veces el costo máximo), el producto se cierra: el mismo cuesta eso o más. Si no, pasa a mirarse a fondo. **Un vistazo solo prueba que algo está lejos:** que 12 lápices salgan baratos no dice nada de un estuche de 96, y por eso un vistazo nunca deja tibia a una categoría.
+
+**Dos trampas de AliExpress vistas en la primera prueba:**
+- **El precio de la lista es el de la opción más chica.** "Bolsas al vacío" a $3.448 era 1 bolsa de 35×50; las 10 de 50×70 costaban $31.600. "Rotuladores 12–80 colores" a $4.893 eran 12; los 36 costaban $11.600. `herramientas/ali_opciones.js` lee el precio de cada opción del aviso.
+- **Precio de gancho.** "Columpio sensorial" a $1.867 era un gancho accesorio; la hamaca de 1 m costaba $7.500.
+
+**Primera prueba con productos reales (2026-12-24, 00:15–00:20, solo AliExpress: no gastó cupo de MercadoLibre).** Precios de AliExpress con IVA 19%, links en `datos/ml_caza.json` → `afuera_parecido`:
+
+| Más vendido en MercadoLibre | La cuenta aguanta | Afuera | Veces | Quedó |
+|---|---|---|---|---|
+| Estuche 96 lápices de colores, $10.590 | $3.345 | set de 96 piezas $44.625 (solo 12 colores: $3.663) | 13,3 | cerrado |
+| 10 bolsas al vacío 100×70, $11.660 | $3.901 | 10 de 50×70 (más chicas) $37.604 | 9,6 | cerrado |
+| Pack 12 bolsas al vacío 50×60, $9.990 | $3.197 | 10 de 40×60 $29.393 | 9,2 | cerrado |
+| Set 36 plumones acrílicos, $14.990 | $5.150 | 36 colores $13.804 | 2,7 | cerrado |
+| Selladora al vacío + 20 bolsas, $13.969 | $4.871 | mini de mano sin bolsas $10.829 | 2,2 | cerrado |
+| Columpio sensorial con cojín, $13.890 | $4.699 | hamaca de 1 m sin cojín $8.925 | 1,9 | cerrado |
+| **Estuche de crochet, $9.990** | $3.197 | kit de 100 piezas sin estuche $3.059 · con estuche $4.114 | 0,96–1,29 | **no descartado:** falta ver si trae lo mismo y su piso |
+
+Son 7 productos en unas 15 páginas de AliExpress; con la forma anterior eran 3 por ronda. 6 se cerraron y 1 sigue vivo. **Los avisos de afuera de la tabla no tienen la calidad revisada** (varios son avisos nuevos sin ventas): sirven para cerrar, no para aprobar.
+
+**Qué NO cambió.** Las reglas de ganancia son del dueño y siguen igual: 20% y al menos $2.000 por venta, costo de 40% del precio o menos, escenario malo, compra de prueba de hasta $75.000 y tope de $60.000. Los vendedores reales de MercadoLibre Chile que tenemos anotados (`mentores/vendedores-ml-chile.md`) dicen ganar 5–15% neto, o sea venden a 1,6–2 veces el costo; nuestra regla pide cerca de 3 veces. Si un producto concreto queda a un paso solo por esa regla, se le lleva **ese caso** al dueño; nunca se afloja por cuenta propia.
+
+**Qué falta saber (sin verificar al 2026-12-24):** si los nichos y los repuestos dan productos cerca (la primera lectura de repuestos es la ronda de esa madrugada); si 500 ventas es el número correcto; si 3 medidos bastan para dormir una categoría (es una decisión práctica, no una prueba). Se revisa con `ml_caza.py mapa` cuando haya 10 categorías chicas medidas.
+
 ## 3. La publicación
 **Título:** palabras clave reales del buscador, sin marcas ajenas. Formato: producto + atributo principal + uso o beneficio + medida o cantidad. Ejemplo: "Red Protección Gatos Balcón 3x3 m Transparente Con Kit Fijación". Claro, no ingenioso (Mark). Cada palabra tiene que ser algo que la gente escribe.
 
