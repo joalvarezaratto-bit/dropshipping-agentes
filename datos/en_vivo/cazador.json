@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-22T21:32:37Z",
-   "fin": "2026-12-22T21:41:52Z",
-   "resumen": "Sin candidatos nuevos: 12 categorías de MercadoLibre, México y Perú en Meta, 3 tiendas y 4 packs revisados; tarea de packs de viaje respondida",
-   "pasos": [
-    {
-     "hora": "2026-12-22T21:32:37Z",
-     "que": "Buscar productos que ya se venden: tareas, espera, pistas, espía de tiendas y MercadoLibre"
-    },
-    {
-     "hora": "2026-12-22T21:33:01Z",
-     "que": "Barrido de 12 categorías en MercadoLibre"
-    },
-    {
-     "hora": "2026-12-22T21:36:44Z",
-     "que": "Biblioteca de anuncios de Meta: tarea de packs de viaje y búsquedas en México y Perú"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T00:32:38Z",
    "fin": "2026-12-23T00:41:52Z",
@@ -349,8 +330,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-25T15:31:47Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T15:31:47Z",
+     "que": "Revisando qué ronda toca y el cupo de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "0 a la mira: 18 más vendidos guardados, 2 cerrados afuera por costo, 2 en espera de la ficha de MercadoLibre",
- "actualizado": "2026-12-25T12:37:18Z"
+ "haciendo": "Revisando qué ronda toca y el cupo de MercadoLibre y AliExpress",
+ "actualizado": "2026-12-25T15:31:47Z"
 }
