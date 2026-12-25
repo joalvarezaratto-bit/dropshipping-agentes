@@ -6,7 +6,7 @@
    "clave": "tarjetero emergente",
    "nombre": "Tarjetero con broche que saca las tarjetas",
    "foto": "https://static.wixstatic.com/media/217284_8e23cf68ea454653a03b4445d756c699~mv2.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -31,15 +31,21 @@
     "nota": "mismo tipo: ecocuero, broche y caja que saca las tarjetas (nota 4,8 con 15 opiniones). Sin broche hay desde $7.090 (nota 4,6): si el cliente los ve iguales, no pasa. En MercadoLibre, el 27-nov, los que vendían 1.000 o más estaban a $17.390-17.993. Uno parecido (nota 3,6) tuvo quejas: se le salió el botón y no sacaba las tarjetas",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 5394,
+    "url": "https://listado.mercadolibre.cl/tarjetero-hombre-automatico-broche",
+    "vendidos": 1000,
+    "nota": "Aviso 'Billetera Compacta Anti Clonación Robo Tarjetero Cuero café' de SUPERCENTER, +1000 vendidos, nota 4,7, visto el 2026-12-25: en la foto es la misma caja metálica que saca las tarjetas, forrada en símil cuero y con broche. Otro igual de Baellerry a $5.200 con +500 vendidos. Comparado por foto y título de la lista; no se abrió la ficha.",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 11990,
-    "ganancia": 3638,
-    "margen_pct": 30.3,
-    "malo": 2283,
-    "recupera_con": 5,
-    "si_vende_todo": 43656,
-    "pasa": true
+    "precio": 5394,
+    "ganancia": -56,
+    "margen_pct": -1.0,
+    "malo": -665,
+    "recupera_con": 13,
+    "si_vende_todo": -672,
+    "pasa": false
    },
    "historial": [
     {
@@ -53,6 +59,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $5.394: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/tarjetero-hombre-automatico-broche",
@@ -98,14 +108,15 @@
     "Calidad real del broche y de la palanca",
     "Cuántas tarjetas caben",
     "Precio del despacho"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $5.394 y pasa desde $8.890"
   },
   {
    "id": "P-002",
    "clave": "billetera larga doble",
    "nombre": "Billetera larga de mujer con doble cierre",
    "foto": "https://static.wixstatic.com/media/217284_53e8b6146a194e5b9110291eb98abe55~mv2.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -152,6 +163,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Cayó: nadie vende 100 de este en MercadoLibre: en https://listado.mercadolibre.cl/billetera-mujer-larga-doble-cierre (2026-12-25) ninguna billetera larga de mujer con cierre llega a 100 vendidos, y las que hay sin ventas están a $2.990, $4.731 y $5.990 (pasa desde $9.490); las de +100 vendidos son otra cosa (corta de ecocuero a $4.890, de marca desde $12.990)"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/billetera-mujer-larga-doble-cierre",
@@ -197,14 +212,15 @@
     "Material",
     "Si la correa se saca",
     "Precio del despacho"
-   ]
+   ],
+   "motivo": "nadie vende 100 de este en MercadoLibre: en https://listado.mercadolibre.cl/billetera-mujer-larga-doble-cierre (2026-12-25) ninguna billetera larga de mujer con cierre llega a 100 vendidos, y las que hay sin ventas están a $2.990, $4.731 y $5.990 (pasa desde $9.490); las de +100 vendidos son otra cosa (corta de ecocuero a $4.890, de marca desde $12.990)"
   },
   {
    "id": "P-003",
    "clave": "billetera hombre",
    "nombre": "Billetera de hombre de ecocuero",
    "foto": "https://static.wixstatic.com/media/217284_260233f37cc34b23934cd61e108b69ac~mv2.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -229,15 +245,21 @@
     "nota": "Billetera Unisex Ecocuero $7.990 (8 opiniones); hay una a $6.990. Queda justo: gana poco si baja el precio",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 2990,
+    "url": "https://articulo.mercadolibre.cl/MLC-2954911846-oh-cartera-billetera-eco-cuero-modelo-elegante-_JM",
+    "vendidos": 100,
+    "nota": "Ficha abierta el 2026-12-25: billetera doblada de hombre, material eco cuero, 11 x 9 x 2 cm, con monedero, vendedor KADIMAN, nota 4,8, +100 vendidos, $2.990. Mismo tipo que la nuestra (doblada, ecocuero); las medidas de la nuestra no se saben.",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 7990,
-    "ganancia": 2191,
-    "margen_pct": 27.4,
-    "malo": 1288,
-    "recupera_con": 6,
-    "si_vende_todo": 26292,
-    "pasa": true
+    "precio": 2990,
+    "ganancia": -761,
+    "margen_pct": -25.4,
+    "malo": -1099,
+    "recupera_con": 22,
+    "si_vende_todo": -9132,
+    "pasa": false
    },
    "historial": [
     {
@@ -251,6 +273,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $2.990: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/billetera-hombre-ecocuero",
@@ -294,14 +320,15 @@
     "Medidas",
     "Espacios para tarjetas",
     "Precio del despacho"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $2.990 y pasa desde $7.690"
   },
   {
    "id": "P-004",
    "clave": "funda maleta",
    "nombre": "Funda elástica para maleta mediana",
    "foto": "https://comprasaqui.cl/assets/img/product/yollgo_82390-1_1.jpg",
-   "estado": "falta_precio",
+   "estado": "en_revision",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -326,14 +353,20 @@
     "nota": "Mismo tipo: funda de tela elástica con cierre abajo. La de Compras Aquí es talla M y estampada; la de Falabella es negra y tiene 1 opinión (nota 5). Falta confirmar medida exacta",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 11471,
+    "url": "https://listado.mercadolibre.cl/funda-maleta-elastica-mediana",
+    "vendidos": 100,
+    "nota": "OJO, piso débil: el único aviso del mismo tipo (funda elástica negra con cierre abajo) con +100 vendidos es el de 26 a 27 pulgadas a $11.471 (nota 4,9), una talla MÁS GRANDE que la M. La misma funda en 24 a 25 pulgadas (talla M) está a $8.199 (sin ventas) y $8.799 (+25 vendidos, nota 5,0): a ese precio la cuenta queda justo en el límite (pasa desde $8.590). Una de lycra para maleta de 23 kilos vende +500 a $17.900. Visto el 2026-12-25 por foto y título de la lista; no se abrió la ficha. La nuestra es estampada y falta su medida exacta.",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 10990,
-    "ganancia": 3271,
-    "margen_pct": 29.8,
-    "malo": 2229,
+    "precio": 11471,
+    "ganancia": 3555,
+    "margen_pct": 31.0,
+    "malo": 2258,
     "recupera_con": 5,
-    "si_vende_todo": 39252,
+    "si_vende_todo": 42660,
     "pasa": true
    },
    "historial": [
@@ -344,6 +377,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $11.471: en_revision"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/funda-maleta-elastica-mediana",
@@ -392,7 +429,7 @@
    "clave": "billeteras corta cierre",
    "nombre": "Billetera corta de mujer con cierre",
    "foto": "https://static.wixstatic.com/media/217284_5f6d8eb8b9c84896898fe043b9ef2a84~mv2.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -417,15 +454,21 @@
     "nota": "Mismo tipo: billetera corta con cierre, 12,5 x 9 cm. La de Falabella es marca Basement, de poliéster y está rebajada desde 12.990: sin marca hay que cobrar igual o menos",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 4890,
+    "url": "https://listado.mercadolibre.cl/billetera-mujer-corta-cierre",
+    "vendidos": 1000,
+    "nota": "Aviso 'Billetera Tarjetero Monedero Elegante De Mujer Eco Cuero - Corta 11cm*9cm', +1000 vendidos, a $4.890: billetera corta de mujer de ecocuero con monedero, el mismo tipo para la clienta. Otra corta de 1 cierre en ecocuero con cinta a $2.999 (sin ventas). Visto el 2026-12-25 por título de la lista; no se abrió la ficha (no se confirmó si el monedero cierra con cierre o broche).",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 8990,
-    "ganancia": 2781,
-    "margen_pct": 30.9,
-    "malo": 1765,
-    "recupera_con": 5,
-    "si_vende_todo": 33372,
-    "pasa": true
+    "precio": 4890,
+    "ganancia": 361,
+    "margen_pct": 7.4,
+    "malo": -192,
+    "recupera_con": 10,
+    "si_vende_todo": 4332,
+    "pasa": false
    },
    "historial": [
     {
@@ -439,6 +482,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $4.890: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/billetera-mujer-corta-cierre",
@@ -483,14 +530,15 @@
     "Medidas",
     "Material",
     "Precio del despacho"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $4.890 y pasa desde $7.690"
   },
   {
    "id": "P-006",
    "clave": "funda lavadora",
    "nombre": "Funda para lavadora",
    "foto": "https://comprasaqui.cl/assets/img/product/prod_1780174237_7279.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.4,
@@ -515,15 +563,21 @@
     "nota": "La más barata de Ripley, gris lisa; las de carga frontal valen 11.990",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 3381,
+    "url": "https://listado.mercadolibre.cl/funda-lavadora",
+    "vendidos": 500,
+    "nota": "Aviso 'Funda Cobertor Impermeable Lavadora Secadora Carga Frontal' (MLC27415719), +500 vendidos, a $3.381; de carga superior impermeable a $3.790 con +100 vendidos; varias de +1000 vendidos entre $5.710 y $8.399. Son fundas impermeables, igual o mejores que la nuestra (que no dice si lo es). Visto el 2026-12-25 por título de la lista; no se abrió la ficha.",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 10490,
-    "ganancia": 2821,
-    "margen_pct": 26.9,
-    "malo": 1845,
-    "recupera_con": 6,
-    "si_vende_todo": 33852,
-    "pasa": true
+    "precio": 3381,
+    "ganancia": -1166,
+    "margen_pct": -34.5,
+    "malo": -1548,
+    "recupera_con": 24,
+    "si_vende_todo": -13992,
+    "pasa": false
    },
    "historial": [
     {
@@ -537,6 +591,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $3.381: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/funda-lavadora",
@@ -581,14 +639,15 @@
     "Si es impermeable",
     "Material",
     "Si sirve también para carga superior"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $3.381 y pasa desde $8.790"
   },
   {
    "id": "P-007",
    "clave": "album fotos",
    "nombre": "Álbum de fotos con diseño",
    "foto": "https://comprasaqui.cl/assets/img/product/prod_1780176444_2027.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.6,
@@ -613,15 +672,21 @@
     "nota": "Álbum tapa dura de 100 fotos 10x15, el más barato de Paris. Falta saber cuántas fotos caben en el nuestro",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 3790,
+    "url": "https://listado.mercadolibre.cl/album-fotos-10x15-100-fotos",
+    "vendidos": 100,
+    "nota": "Aviso 'Album De Fotos Infantiles Bebe Diseño 100 Fotos 10x15cm Vgo' (MLC-2482032602), +100 vendidos, a $3.790; 'Album De Fotos Estrella Para 100 Fotos 10x15cm Vgo' (MLC-1489888769) a $3.990 con +100 vendidos. Álbumes con diseño para 100 fotos de 10x15, como el de Paris con que se comparó; el nuestro no dice cuántas fotos caben. Visto el 2026-12-25 por título de la lista; no se abrió la ficha.",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 9990,
-    "ganancia": 2744,
-    "margen_pct": 27.5,
-    "malo": 1825,
-    "recupera_con": 6,
-    "si_vende_todo": 32928,
-    "pasa": true
+    "precio": 3790,
+    "ganancia": -706,
+    "margen_pct": -18.6,
+    "malo": -1134,
+    "recupera_con": 19,
+    "si_vende_todo": -8472,
+    "pasa": false
    },
    "historial": [
     {
@@ -639,6 +704,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $3.790: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/album-fotos-10x15-100-fotos",
@@ -683,14 +752,15 @@
     "Tamaño de foto",
     "Medidas y peso",
     "Si la tapa es dura"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $3.790 y pasa desde $8.390"
   },
   {
    "id": "P-008",
    "clave": "matutero",
    "nombre": "Pack de 3 bolsas matuteras de 80 cm",
    "foto": "https://static.wixstatic.com/media/217284_ee06d9c075c04b37ab31dcf6ebaf106e~mv2.jpg",
-   "estado": "falta_precio",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.9,
@@ -717,15 +787,21 @@
     "nota": "Ripley la vende solo en pack de 3 a 29.990: 9.997 cada una. Va como pack de 3",
     "f": "2026-12-24"
    },
-   "piso": null,
+   "piso": {
+    "precio": 7125,
+    "url": "https://listado.mercadolibre.cl/pack-3-bolsas-matuteras",
+    "vendidos": 100,
+    "nota": "Aviso 'Pack 3 Bolsa Matutera Bolso Para Almacenaje 80x60x20cm' (MLCU22301678), +100 vendidos, a $7.125: mismo pack de 3 y misma medida de 80 cm. Sueltas de 80x60x24 a $2.900 con +1000 vendidos (MLC28701917); pack de 6 de 80x60x20 a $10.990. Visto el 2026-12-25 por título de la lista; no se abrió la ficha (material sin comparar).",
+    "f": "2026-12-25"
+   },
    "cuenta": {
-    "precio": 29990,
-    "ganancia": 9011,
-    "margen_pct": 30.0,
-    "malo": 5621,
-    "recupera_con": 4,
-    "si_vende_todo": 72088,
-    "pasa": true
+    "precio": 7125,
+    "ganancia": -2067,
+    "margen_pct": -29.0,
+    "malo": -2872,
+    "recupera_con": 13,
+    "si_vende_todo": -16536,
+    "pasa": false
    },
    "historial": [
     {
@@ -735,6 +811,10 @@
     {
      "f": "2026-12-24",
      "t": "Publicación y revisión de compra escritas"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Precio en MercadoLibre $7.125: caido"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/pack-3-bolsas-matuteras",
@@ -781,8 +861,9 @@
     "Material",
     "Alto y ancho",
     "Peso del pack"
-   ]
+   ],
+   "motivo": "en MercadoLibre está a $7.125 y pasa desde $16.690"
   }
  ],
- "actualizado": "2026-12-24"
+ "actualizado": "2026-12-25"
 }
