@@ -7552,7 +7552,12 @@
   "MLC438203": {
    "n": "Deportes y Fitness > Camping, Caza y Pesca > Equipamiento para Camping",
    "nivel": 3,
-   "total": 148813
+   "total": 148813,
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 20,
+   "fuera_por_precio": 3,
+   "utiles": 10
   },
   "MLC1979": {
    "n": "Deportes y Fitness > Camping, Caza y Pesca > Equipamiento para Pescar",
@@ -7802,10 +7807,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Otros",
    "nivel": 6,
    "total": 33283,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC411106": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Freidoras",
@@ -11624,7 +11630,13 @@
    "estado": "visto",
    "venta": 42990,
    "techo": 17196,
-   "techo_sin_factura": 15020
+   "techo_sin_factura": 15020,
+   "afuera_parecido": {
+    "c": 8211,
+    "url": "https://es.aliexpress.com/item/1005011688577966.html",
+    "nota": "juego de 3.700 cuentas de arcilla polimérica de 6 mm en caja de 24 compartimentos (131 vendidos, nota 4,9): trae menos piezas que el de 4.655; precio de portada, falta leer sus opciones. Búsqueda: htt",
+    "f": "2026-12-25"
+   }
   },
   {
    "id": "MLC21773028",
@@ -11694,6 +11706,30 @@
      "por": 1,
      "min": 4,
      "url": "https://chilemayoristas.cl/#CMA298906",
+     "img": "",
+     "pts": 1.2,
+     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Bolsa para Aspiradora",
+     "c": 1539,
+     "unitario": 1539,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA298904",
+     "img": "",
+     "pts": 1.2,
+     "x": "Bolsa de almacenamiento al vacío de 80x100 cm, diseñada para reducir el volumen de ropa y protegerla contra polvo y humedad."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Bolsa para Aspiradora",
+     "c": 1539,
+     "unitario": 1539,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA298907",
      "img": "",
      "pts": 1.2,
      "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
@@ -12070,21 +12106,189 @@
     }
    ],
    "cruzado": "2026-12-25"
+  },
+  {
+   "id": "MLCU5634298159",
+   "t": "Carpa Cortes Malla Sombra 4x3m 95% Bloqueo Café Para Jardín",
+   "p": 15492,
+   "v": 1000,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 15492,
+   "techo": 6196,
+   "techo_sin_factura": 5356
+  },
+  {
+   "id": "MLC52221717",
+   "t": "Saco De Dormir Extremo Wild Travel -15° +10° Camping 1800g",
+   "p": 19890,
+   "v": 5000,
+   "nota": 4.9,
+   "pos": 4,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "cerrado",
+   "venta": 19890,
+   "techo": 7956,
+   "techo_sin_factura": 7161,
+   "afuera_parecido": {
+    "c": 13804,
+    "url": "https://es.aliexpress.com/item/1005008773332547.html",
+    "nota": "saco de dormir tipo sobre de 1,6 kg para invierno (el de MercadoLibre dice 1.800 g): más liviano y aun así $11.600 + IVA; hasta un forro polar delgado cuesta $9.877 con IVA (item 1005013643457257). Bú",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $13.804 por unidad puesto en Chile (saco de dormir tipo sobre de 1,6 kg para invierno (el de MercadoLibre dice 1.800 g): más l) y al precio del más vendido ($19.890) podría costar hasta $7.161; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLCU3750787479",
+   "t": "Silla Plegable De Camping Con Porta Vaso Rohe 80x50cm",
+   "p": 7990,
+   "v": 5000,
+   "nota": 4.5,
+   "pos": 6,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 7990,
+   "techo": 2471,
+   "techo_sin_factura": 2076
+  },
+  {
+   "id": "MLC33963191",
+   "t": "Mesa plegable valija 180 exterior interior blanco",
+   "p": 34990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 34990,
+   "techo": 13456,
+   "techo_sin_factura": 11307
+  },
+  {
+   "id": "MLC32050801",
+   "t": "Lona Carpa Repuesto Toldo Plegable 3x3 Mts Techo Color Blanco",
+   "p": 15000,
+   "v": 1000,
+   "nota": 4.3,
+   "pos": 10,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 15000,
+   "techo": 6000,
+   "techo_sin_factura": 5155
+  },
+  {
+   "id": "MLC23976137",
+   "t": "Carpa Caseta D Baño Vestidor Portátil Para Camping 1 Persona",
+   "p": 12340,
+   "v": 10000,
+   "nota": 4.8,
+   "pos": 11,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 12340,
+   "techo": 4835,
+   "techo_sin_factura": 4063
+  },
+  {
+   "id": "MLC37875706",
+   "t": "Pack de 2 Sillas Plegables de Playa y Camping de Acero",
+   "p": 14000,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 13,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 14000,
+   "techo": 5600,
+   "techo_sin_factura": 4744
+  },
+  {
+   "id": "MLCU5543074297",
+   "t": "Silla Luna Plegable De Camping Portátil Soporta 100kg",
+   "p": 11399,
+   "v": 500,
+   "nota": null,
+   "pos": 15,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 11399,
+   "techo": 4376,
+   "techo_sin_factura": 3677
+  },
+  {
+   "id": "MLCU5682682866",
+   "t": "Carpa Jardín 3x4 M Malla Sombra Reforzada Con Ojales",
+   "p": 22129,
+   "v": 1000,
+   "nota": null,
+   "pos": 16,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 22129,
+   "techo": 7176,
+   "techo_sin_factura": 6030
+  },
+  {
+   "id": "MLCU2493222621",
+   "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
+   "p": 39990,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 17,
+   "cat": "MLC438203",
+   "com": 15.0,
+   "f": "2026-12-25",
+   "estado": "cerrado",
+   "venta": 39990,
+   "techo": 15897,
+   "techo_sin_factura": 13359,
+   "afuera_parecido": {
+    "c": 19635,
+    "url": "https://es.aliexpress.com/item/1005013497910124.html",
+    "nota": "cama plegable para adultos con colchón (estructura metálica, sin ventas a la vista); la siguiente igual cuesta $27.489 con IVA (item 1005012263454240). Además es pesada y voluminosa. Búsqueda: https:/",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $19.635 por unidad puesto en Chile (cama plegable para adultos con colchón (estructura metálica, sin ventas a la vista); la si) y al precio del más vendido ($39.990) podría costar hasta $13.359; el mismo producto cuesta eso o más"
   }
  ],
  "resumen": {
   "fecha": "2026-12-25",
   "categorias": 1566,
-  "categorias_leidas": 31,
-  "productos_guardados": 162,
+  "categorias_leidas": 33,
+  "productos_guardados": 172,
   "con_piso": 24,
   "piso_confirmado": 12,
   "en_duda": 11,
   "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 74,
+  "cerrados": 76,
   "a_la_mira": 0,
-  "fuera_por_palabra": 104
+  "fuera_por_palabra": 111
  },
  "uso": {
   "2026-12-23": {
@@ -12108,8 +12312,8 @@
    }
   },
   "2026-12-25": {
-   "paginas": 8,
-   "busquedas": 22
+   "paginas": 10,
+   "busquedas": 23
   }
  },
  "fuera": [
@@ -12943,6 +13147,62 @@
    "p": 37040,
    "v": 50,
    "por": "marca conocida («Philips») y dice «original»: es el repuesto de la marca, no un compatible",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC22764635",
+   "t": "Colchón Inflable Doble Klimber + Inflador + 2 Almohadas",
+   "p": 17990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC45389970",
+   "t": "Colchón Inflable Eléctrico Automático 2 Plazas Queen Bomba Recargable Con Luz Ca",
+   "p": 59990,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC22974590",
+   "t": "Colchón Inflable Eléctrico High Palace Twin Beige Doite",
+   "p": 45390,
+   "v": 10000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC22021430",
+   "t": "Colchón Inflable Alicante Single Celeste Doite Celeste",
+   "p": 10690,
+   "v": 5000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC45773217",
+   "t": "Colchón Inflable Plegable Portátil Para Acampar Colchoneta Color Azul",
+   "p": 13491,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC52369520",
+   "t": "Colchón Inflable Electrico Plaza y media Overfit Bomba Portatil De Inflado 190 X",
+   "p": 49990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchón» del título)",
+   "f": "2026-12-25"
+  },
+  {
+   "id": "MLC52909343",
+   "t": "Colchon Inflable 2 Plazas Electrico Autoinflable Overfit Bomba Portatil De Infla",
+   "p": 62990,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «colchon» del título)",
    "f": "2026-12-25"
   }
  ]
