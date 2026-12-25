@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -249,8 +249,8 @@
   },
   {
    "inicio": "2026-12-25T00:32:50Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T00:41:51Z",
+   "resumen": "Sin candidatos: 8 productos cerrados, 2 quedan en espera para mañana (juego de palabras con timbre y canasto parrillero)",
    "pasos": [
     {
      "hora": "2026-12-25T00:32:50Z",
@@ -263,6 +263,6 @@
    ]
   }
  ],
- "haciendo": "Revisando a fondo los 5 productos más fuertes (costo en Dropi y mayoristas de Chile)",
- "actualizado": "2026-12-25T00:36:54Z"
+ "haciendo": "Sin candidatos: 8 productos cerrados, 2 quedan en espera para mañana (juego de palabras con timbre y canasto parrillero)",
+ "actualizado": "2026-12-25T00:41:51Z"
 }
