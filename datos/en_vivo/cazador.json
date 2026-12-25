@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T00:32:38Z",
-   "fin": "2026-12-23T00:41:52Z",
-   "resumen": "Sin candidatos: la válvula flotante para estanque tiene anuncios desde septiembre, pero MercadoLibre la vende desde $4.990",
-   "pasos": [
-    {
-     "hora": "2026-12-23T00:32:38Z",
-     "que": "Buscar productos que ya se venden: tareas, espera, pistas, espía, MercadoLibre y Meta"
-    },
-    {
-     "hora": "2026-12-23T00:35:57Z",
-     "que": "Barrido de 12 categorías en MercadoLibre"
-    },
-    {
-     "hora": "2026-12-23T00:37:20Z",
-     "que": "Biblioteca de anuncios de Meta: Chile y Colombia"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T12:24:05Z",
    "fin": "2026-12-23T12:40:12Z",
@@ -345,8 +326,19 @@
      "que": "Meta no carga: cacería al revés desde mayoristas y vistazos en AliExpress"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-25T18:31:52Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T18:31:52Z",
+     "que": "Ronda de MercadoLibre: más vendidos de categorías nuevas y mirar afuera"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: Meta dio solo productos ya vistos o prohibidos; afuera se cerraron 4 y al revés 5, ninguno sigue",
- "actualizado": "2026-12-25T15:48:38Z"
+ "haciendo": "Ronda de MercadoLibre: más vendidos de categorías nuevas y mirar afuera",
+ "actualizado": "2026-12-25T18:31:52Z"
 }
