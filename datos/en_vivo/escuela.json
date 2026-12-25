@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -23,8 +23,19 @@
      "que": "Casos reales de tiendas chilenas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-25T04:28:50Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T04:28:50Z",
+     "que": "Proveedores fuera de Dropi y cómo contactarlos"
+    }
+   ]
   }
  ],
- "haciendo": "Pago en Chile: débito/transferencia dominan; en MercadoLibre se paga dentro",
- "actualizado": "2026-12-24T04:30:12Z"
+ "haciendo": "Proveedores fuera de Dropi y cómo contactarlos",
+ "actualizado": "2026-12-25T04:28:50Z"
 }
