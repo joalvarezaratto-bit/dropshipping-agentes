@@ -108,7 +108,12 @@
   "MLC163539": {
    "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Marcos para Fotos",
    "nivel": 3,
-   "total": 149747
+   "total": 149747,
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 19,
+   "fuera_por_precio": 11,
+   "utiles": 7
   },
   "MLC430147": {
    "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Paneles Decorativos",
@@ -7751,10 +7756,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Filtros Reutilizables",
    "nivel": 6,
    "total": 47956,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 7,
+   "fuera_por_precio": 3,
+   "utiles": 3
   },
   "MLC455145": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Jarras",
@@ -7927,9 +7933,14 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras",
    "nivel": 5,
    "total": 700903,
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 12,
+   "fuera_por_precio": 1,
+   "utiles": 11,
    "primero": {
     "f": "2026-12-25",
-    "por": "2026-12-25: las hojas Cepillos (MLC455131) y Otros (MLC455113) no tienen página de más vendidos ('Parece que esta página no existe'); Filtros (MLC455118) sí, con 6 productos"
+    "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
    }
   },
   "MLC455114": {
@@ -8030,10 +8041,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado > Prensatelas",
    "nivel": 6,
    "total": 33626,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   }
  },
  "productos": [
@@ -10570,16 +10582,22 @@
    "cat": "MLC162494",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 15190,
    "techo": 6076,
    "techo_sin_factura": 5688,
-   "afuera_parecido": {
+   "afuera_costo": {
     "c": 6783,
     "url": "https://es.aliexpress.com/item/1005013853616652.html",
-    "nota": "tornillo de banco de 4 pulgadas (100 mm de mordaza) de hierro fundido para taladradora, sin opciones; el aviso dice 900+ vendidos, sin nota ni reseñas, y precio tachado 11.400 (5.700 sin IVA). Envío g",
-    "f": "2026-12-24"
-   }
+    "nota": "mismo tipo: tornillo de banco de 4 pulgadas (100 mm de mordaza) de hierro fundido para taladro de columna, sin opciones; $5.700 + IVA, envío gratis sobre $9.000; 900+ vendidos, el aviso no muestra not",
+    "f": "2026-12-25",
+    "vendidos": 900,
+    "calidad": "sin confirmar: falta la nota, cuántas reseñas tiene, la queja que más se repite en las reseñas de 1 a 3 estrellas"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $6.783 por unidad puesto en Chile (mismo tipo: tornillo de banco de 4 pulgadas (100 mm de mordaza) de hierro fundido para tal) y ni vendiéndolo al precio del más vendido ($15.190) da: podría costar hasta $5.688",
+   "costo_visto": 6783
   },
   {
    "id": "MLC34858521",
@@ -11530,28 +11548,16 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 8490,
    "techo": 2935,
    "techo_sin_factura": 2466,
-   "prov": [
-    {
-     "de": "comprasaqui.cl",
-     "n": "CAJA ORGANIZADORA",
-     "c": 1568,
-     "unitario": 1568,
-     "por": 1,
-     "min": 4,
-     "url": "https://comprasaqui.cl/caja-organizadora-153699",
-     "img": "",
-     "pts": 1.0,
-     "x": "8,8 X 15 X 12,7 CM"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-25",
    "prov_no": {
     "https://comprasaqui.cl/caja-organizadora-153698": "CAJA ORGANIZADORA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
-    "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja"
+    "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
+    "https://comprasaqui.cl/caja-organizadora-153699": "CAJA ORGANIZADORA: es solo una caja organizadora vacía de 8,8x15x12,7 cm; el de MercadoLibre es un kit de mostacillas con caja"
    }
   },
   {
@@ -11598,21 +11604,463 @@
    "venta": 42990,
    "techo": 17196,
    "techo_sin_factura": 15020
+  },
+  {
+   "id": "MLC21773028",
+   "t": "Kit 4 Bolsas Aspiradora Electrolux E201",
+   "p": 9480,
+   "v": 5000,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 9480,
+   "techo": 3440,
+   "techo_sin_factura": 2891
+  },
+  {
+   "id": "MLCU63317683",
+   "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
+   "p": 12990,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 4,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 12990,
+   "techo": 4998,
+   "techo_sin_factura": 4200
+  },
+  {
+   "id": "MLCU55468711",
+   "t": "Bolsa De Genero Para Aspiradoras De Arrastre Thomas Trotter",
+   "p": 8990,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 5,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "pista",
+   "rep": true,
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Bolsa para Aspiradora",
+     "c": 1267,
+     "unitario": 1267,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA298905",
+     "img": "",
+     "pts": 1.2,
+     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Bolsa para Aspiradora",
+     "c": 1358,
+     "unitario": 1358,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA298906",
+     "img": "",
+     "pts": 1.2,
+     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
+    }
+   ],
+   "cruzado": "2026-12-25",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA298902": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa (68x98 / 70x100 cm), no una bolsa de género para aspiradora Thomas",
+    "https://chilemayoristas.cl/#CMA298903": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa (68x98 / 70x100 cm), no una bolsa de género para aspiradora Thomas"
+   }
+  },
+  {
+   "id": "MLCU55776848",
+   "t": "Bolsa Repuesto Para Thomas Junior Th-1216 Th-1516 Genero",
+   "p": 10490,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 7,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 10490,
+   "techo": 3807,
+   "techo_sin_factura": 3199
+  },
+  {
+   "id": "MLCU58879298",
+   "t": "Barre Alfombras Aspiradoras Universal 32mm A 38mm Con Ruedas",
+   "p": 11999,
+   "v": 1000,
+   "nota": null,
+   "pos": 8,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 11999,
+   "techo": 4526,
+   "techo_sin_factura": 3803
+  },
+  {
+   "id": "MLCU2886547792",
+   "t": "Set 10 Bolsas De Repuesto Aspiradora Einhell 20 Lts.",
+   "p": 13986,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 9,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 13986,
+   "techo": 5472,
+   "techo_sin_factura": 4599
+  },
+  {
+   "id": "MLCU3353815281",
+   "t": "15 Bolsas Papel Prar Aspiradora Karcher Wd3 Mv3 A2201 A2204",
+   "p": 11832,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 10,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 11832,
+   "techo": 4446,
+   "techo_sin_factura": 3736,
+   "prov": [],
+   "cruzado": "2026-12-25",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA288947": "BOLSAS DE PAPEL BLANCAS: son bolsas de papel blancas de regalo/embalaje, no bolsas de filtro para aspiradora Karcher WD3"
+   },
+   "afuera_parecido": {
+    "c": 5670,
+    "url": "https://es.aliexpress.com/item/1005009129386073.html",
+    "nota": "bolsas de polvo para Karcher WD3/MV3/A2204, opción más chica del aviso (menos de 15 o igual; cantidad sin abrir), 18 vendidos. El de papel con más ventas (392 vendidos, nota 4,5, 55 reseñas) parte en ",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $5.670 por unidad puesto en Chile (bolsas de polvo para Karcher WD3/MV3/A2204, opción más chica del aviso (menos de 15 o igua) y al precio del más vendido ($11.832) podría costar hasta $3.736; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLCU62918527",
+   "t": "Tubo Para Aspiradoras Thomas Karcher Black And Decker Metal",
+   "p": 11990,
+   "v": 1000,
+   "nota": null,
+   "pos": 12,
+   "cat": "MLC440050",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 11990,
+   "techo": 4522,
+   "techo_sin_factura": 3800
+  },
+  {
+   "id": "MLC35956115",
+   "t": "Filtros Reutilizables Para Cafetera Aeropress En Acero Inox",
+   "p": 19500,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 5,
+   "cat": "MLC455144",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 19500,
+   "techo": 7800,
+   "techo_sin_factura": 6806
+  },
+  {
+   "id": "MLC68435968",
+   "t": "Filtro Cafe Cafetera Acero Inoxidable Maquina Expresso 51mm",
+   "p": 10990,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 6,
+   "cat": "MLC455144",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 10990,
+   "techo": 4045,
+   "techo_sin_factura": 3399
+  },
+  {
+   "id": "MLC-1479087661",
+   "t": "Portafiltro De Filtro Reutilizable De Café De 51mm",
+   "p": 13743,
+   "v": 500,
+   "nota": 4.2,
+   "pos": 7,
+   "cat": "MLC455144",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 13743,
+   "techo": 5357,
+   "techo_sin_factura": 4501
+  },
+  {
+   "id": "MLCU4698524055",
+   "t": "Marco Con Profundidad M-701 (30x30cm)",
+   "p": 8540,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 6,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 8540,
+   "techo": 2972,
+   "techo_sin_factura": 2497
+  },
+  {
+   "id": "MLC51105010",
+   "t": "12 Marcos Fotos Decorativo Pared Portaretrato - Norplat Color Blanco",
+   "p": 19980,
+   "v": 1000,
+   "nota": 4.2,
+   "pos": 8,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "pista",
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 7398,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 2084,
+     "unitario": 2084,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209032",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 21 x29.7 cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 2084,
+     "unitario": 2084,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209041",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 2084,
+     "unitario": 2084,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209046",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico de 20x25cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "MARCO DE FOTOS",
+     "c": 2114,
+     "unitario": 2114,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA300110",
+     "img": "",
+     "pts": 1.1,
+     "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
+    }
+   ],
+   "cruzado": "2026-12-25"
+  },
+  {
+   "id": "MLCU4121376181",
+   "t": "Pack 5 Portaretrato Marcos De Foto 21x29.7cm A4 Decoración",
+   "p": 11901,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 12,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 11901,
+   "techo": 4760,
+   "techo_sin_factura": 4002
+  },
+  {
+   "id": "MLC41103372",
+   "t": "Vertigo Portarretrato VGO PF15070 color negro de 50cm x 70xm",
+   "p": 18981,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 14,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 18981,
+   "techo": 7592,
+   "techo_sin_factura": 6978
+  },
+  {
+   "id": "MLCU333086928",
+   "t": "Marco De Arte De Niños Para Dibujos Con Apertura Frontal",
+   "p": 8688,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 15,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 8688,
+   "techo": 3081,
+   "techo_sin_factura": 2589
+  },
+  {
+   "id": "MLCU4594642940",
+   "t": "Pack 4 Marco Foto Portaretrato Pared Decorativo Madera Mesa",
+   "p": 9975,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 18,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "pista",
+   "venta": 9975,
+   "techo": 3990,
+   "techo_sin_factura": 3387,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3964,
+     "unitario": 991,
+     "por": 4.0,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209028",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 10x15cm"
+    }
+   ],
+   "cruzado": "2026-12-25"
+  },
+  {
+   "id": "MLCU4222773153",
+   "t": "Pack 5 Marco Para Foto Portaretrato Decoración Cuadro A4",
+   "p": 15990,
+   "v": 100,
+   "nota": 4.0,
+   "pos": 19,
+   "cat": "MLC163539",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "pista",
+   "venta": 15990,
+   "techo": 6396,
+   "techo_sin_factura": 5721,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 4955,
+     "unitario": 991,
+     "por": 5.0,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209028",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 10x15cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 5210,
+     "unitario": 1042,
+     "por": 5.0,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209026",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 13x18cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 5210,
+     "unitario": 1042,
+     "por": 5.0,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209029",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 13x18cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 5210,
+     "unitario": 1042,
+     "por": 5.0,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209039",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico de 10x15cm"
+    }
+   ],
+   "cruzado": "2026-12-25"
   }
  ],
  "resumen": {
   "fecha": "2026-12-25",
   "categorias": 1566,
-  "categorias_leidas": 27,
-  "productos_guardados": 144,
+  "categorias_leidas": 31,
+  "productos_guardados": 162,
   "con_piso": 24,
   "piso_confirmado": 12,
   "en_duda": 11,
-  "pistas_abiertas": 4,
+  "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 68,
+  "cerrados": 70,
   "a_la_mira": 0,
-  "fuera_por_palabra": 103
+  "fuera_por_palabra": 104
  },
  "uso": {
   "2026-12-23": {
@@ -11636,7 +12084,7 @@
    }
   },
   "2026-12-25": {
-   "paginas": 4,
+   "paginas": 8,
    "busquedas": 20
   }
  },
@@ -12464,6 +12912,14 @@
    "v": 5000,
    "por": "marca conocida («House Safe»)",
    "f": "2026-12-23"
+  },
+  {
+   "id": "MLCU5240764821",
+   "t": "Filtro De Agua Para Cafetera Philips Saeco Original",
+   "p": 37040,
+   "v": 50,
+   "por": "marca conocida («Philips») y dice «original»: es el repuesto de la marca, no un compatible",
+   "f": "2026-12-25"
   }
  ]
 }

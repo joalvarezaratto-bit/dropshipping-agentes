@@ -1,18 +1,18 @@
 {
  "fecha": "2026-12-25",
  "categorias": 1566,
- "categorias_leidas": 27,
- "productos_guardados": 144,
+ "categorias_leidas": 31,
+ "productos_guardados": 162,
  "con_piso": 24,
  "piso_confirmado": 12,
  "en_duda": 11,
- "pistas_abiertas": 4,
+ "pistas_abiertas": 7,
  "para_buscar_afuera": 0,
- "cerrados": 68,
+ "cerrados": 70,
  "a_la_mira": 0,
- "fuera_por_palabra": 103,
+ "fuera_por_palabra": 104,
  "uso_hoy": {
-  "paginas": 4,
+  "paginas": 8,
   "busquedas": 20
  },
  "tope_dia": {
@@ -46,10 +46,10 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 41,
+  "productos_medidos": 42,
   "estados": {
    "caliente": 0,
-   "tibia": 0,
+   "tibia": 1,
    "pocos datos": 12,
    "fria": 6
   },
@@ -90,14 +90,14 @@
    },
    {
     "n": "Herramientas > Herramientas Manuales",
-    "estado": "pocos datos",
+    "estado": "tibia",
     "medidos": 2,
     "veces": 1.19,
     "t": "Tornillo De Banco Mecánico 4 Pulgadas 100mm Morsa",
     "costo": 6783,
     "tope": 5688,
-    "clase": "parecido",
-    "falta": true
+    "clase": "igual",
+    "falta": false
    },
    {
     "n": "Hogar y Muebles > Adornos y Decoración del Hogar",
@@ -107,6 +107,17 @@
     "t": "Cortina Lino Con Blackout 100% Térmica Engomada 2 Paños Crud",
     "costo": 10558,
     "tope": 7398,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Repuestos y Accesorios > Para Aspiradoras",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.52,
+    "t": "15 Bolsas Papel Prar Aspiradora Karcher Wd3 Mv3 A2201 A2204",
+    "costo": 5670,
+    "tope": 3736,
     "clase": "parecido",
     "falta": false
    },
@@ -197,17 +208,6 @@
     "tope": 7755,
     "clase": "parecido",
     "falta": false
-   },
-   {
-    "n": "Accesorios para Vehículos > Accesorios de Auto y Camioneta",
-    "estado": "fria",
-    "medidos": 3,
-    "veces": 3.1,
-    "t": "Cámara para automóvil HYsmart 3 1080p PANTALLA 2\" Dash Cam",
-    "costo": 18683,
-    "tope": 6028,
-    "clase": "igual",
-    "falta": false
    }
   ]
  },
@@ -268,13 +268,13 @@
   }
  ],
  "proximo": {
-  "n": 23,
+  "n": 21,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Para Cafeteras > Filtros Reutilizables",
-   "Para Costura y Bordado > Prensatelas"
+   "Para Cafeteras > Otros",
+   "Para Aspiradoras > Boquillas"
   ],
-  "por": "2026-12-25: las hojas Cepillos (MLC455131) y Otros (MLC455113) no tienen página de más vendidos ('Parece que esta página no existe'); Filtros (MLC455118) sí, con 6 productos"
+  "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },
  "nota": "De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $2.000 por venta, cuesta 40% del precio o menos y la compra de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
  "pendientes": [
