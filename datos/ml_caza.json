@@ -10609,10 +10609,13 @@
    "cat": "MLC162494",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 61735,
    "techo": 24694,
-   "techo_sin_factura": 24134
+   "techo_sin_factura": 24134,
+   "resultado": "nada: marca conocida (Lernen): juego de 216 piezas a $61.735, se vende por la marca, pesa varios kilos y pasa el tope de $60.000",
+   "cerrado": "2026-12-25",
+   "prov": []
   },
   {
    "id": "MLCU55875870",
@@ -10624,10 +10627,19 @@
    "cat": "MLC162494",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 10950,
    "techo": 4380,
-   "techo_sin_factura": 3821
+   "techo_sin_factura": 3821,
+   "afuera_parecido": {
+    "c": 22729,
+    "url": "https://es.aliexpress.com/item/1005013136709484.html",
+    "nota": "mismo vistazo que el juego de 14 (sin abrir otra página): solo llaves combinadas, aviso de 6 a 14 piezas, precio de lista = 6 llaves, sin la caja de 40 dados: trae menos. Caja de 40 dados sola $4.777 ",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $22.729 por unidad puesto en Chile (mismo vistazo que el juego de 14 (sin abrir otra página): solo llaves combinadas, aviso de) y al precio del más vendido ($10.950) podría costar hasta $3.821; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU55827452",
@@ -10639,10 +10651,19 @@
    "cat": "MLC162494",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 13950,
    "techo": 5580,
-   "techo_sin_factura": 5142
+   "techo_sin_factura": 5142,
+   "afuera_parecido": {
+    "c": 22729,
+    "url": "https://es.aliexpress.com/item/1005013136709484.html",
+    "nota": "solo llaves combinadas (punta corona), aviso de 6 a 14 piezas: el precio de lista es la opción más chica (6 llaves) y no trae la caja de 40 dados: trae menos. El juego de 14 llaves solo se vio a $34.0",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $22.729 por unidad puesto en Chile (solo llaves combinadas (punta corona), aviso de 6 a 14 piezas: el precio de lista es la op) y al precio del más vendido ($13.950) podría costar hasta $5.142; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC52295971",
@@ -11931,10 +11952,13 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18981,
    "techo": 7592,
-   "techo_sin_factura": 6978
+   "techo_sin_factura": 6978,
+   "resultado": "nada: marca conocida (Vertigo): portarretrato VGO PF15070 de 50x70, se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-25",
+   "prov": []
   },
   {
    "id": "MLCU333086928",
@@ -12058,7 +12082,7 @@
   "en_duda": 11,
   "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 70,
+  "cerrados": 74,
   "a_la_mira": 0,
   "fuera_por_palabra": 104
  },
@@ -12085,7 +12109,7 @@
   },
   "2026-12-25": {
    "paginas": 8,
-   "busquedas": 20
+   "busquedas": 22
   }
  },
  "fuera": [

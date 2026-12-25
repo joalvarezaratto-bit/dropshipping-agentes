@@ -5168,6 +5168,71 @@
     "papel térmico impresora (5 rollos 80x80): NO (Ripley $10.998 por 5 rollos, pasa desde $16.990; Paris no lo vende)"
    ],
    "resumen": "Ronda de MercadoLibre sin búsquedas (las 20 del día ya estaban usadas): 4 páginas de más vendidos sin verificación; Para Aspiradoras dio 11, Filtros de cafetera 4, Marcos para fotos 8 y Prensatelas no tiene página. Afuera: tornillo de banco 4\" cerrado (mismo tipo $6.783, aguanta $5.688), 15 bolsas Karcher WD3 cerrado ($5.670 la opción chica, aguanta $3.736); kit de cuentas 1870 pzs (E-036) y bolsas Electrolux E201 (E-037: 10 bolsas a $5.441 afuera contra 4 a $9.480, sin ventas a la vista) esperan la ficha de MercadoLibre. Nada a la mira."
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "12:31",
+   "tipo": "anunciantes",
+   "mercadolibre": "sin cupo",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 3,
+    "a_la_mira": []
+   },
+   "anunciantes": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "aliexpress_vistazo",
+    "al_reves"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 104,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-038"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": "sin_conexion",
+   "al_reves": [
+    "billeteras hombre",
+    "billetera corta doble",
+    "mascara snorkel infantil",
+    "conversor adaptador hdmi",
+    "metros cable red"
+   ],
+   "candidatos": [],
+   "debiles": [],
+   "resumen": "Ronda de anunciantes sin candidatos: las 4 direcciones de la Biblioteca de Meta (2 frases y los dominios chiletrend.org y shopytica.com) dieron 33 grupos y 11 con señal, todos ya vistos o prohibidos (reloj Curren, plantas, fertilizante, repelente, aros de germanio, guardabarros = C-008, que no pasa ni con el costo más barato de AliExpress, $7.497). Afuera, 3 vistazos sin verificación: se cerraron los dos juegos de llaves + 40 dados (solo 6 llaves cuestan $22.729) y dos de marca (Vertigo, Lernen); el cuarto vistazo no cargó (conexión cortada) y se dejó AliExpress. Al revés: 5 tipos medidos, ninguno sigue. Dropi no respondió (sin_conexion); MercadoLibre sin búsquedas hoy; Facebook cargó lento y una pestaña quedó pegada."
   }
  ],
  "candidatos": [
@@ -5526,7 +5591,12 @@
     "una sola red de tiendas lo anuncia"
    ],
    "id": "C-008",
-   "fecha": "2026-12-11"
+   "fecha": "2026-12-11",
+   "revisado": {
+    "fecha": "2026-12-25",
+    "nota": "Shopytic sigue anunciándolo (33 anuncios, el más antiguo del 2026-08-27, ids 1058229210146864 y 1647115813789496) a $34.990 el kit de 4; la tienda creó el producto el 2026-02-26. En AliExpress el kit universal de 4 más barato de la lista cuesta $7.497 con IVA (item 1005010501515930, 127 vendidos, nota 4,5; el precio de lista puede ser la opción más chica) y los kits con más ventas $26.656 (585 vendidos, nota 4,9). Ni con $7.497 pasa la cuenta de anuncios: gana 13,3% a $34.990 y el precio queda bajo los $45.000. MercadoLibre sin revisar (sin búsquedas el 25-dic).",
+    "url": "https://es.aliexpress.com/w/wholesale-guardabarros-universal-coche-4-piezas.html"
+   }
   },
   {
    "id": "C-009",
