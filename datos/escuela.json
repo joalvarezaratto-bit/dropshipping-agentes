@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-24",
+ "ultima_fecha": "2026-12-25",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -319,6 +319,38 @@
    ],
    "cambia_regla": "",
    "resumen": "Sin fuente neutral de rechazo por medio de pago en Chile; débito y transferencia dominan el pago online; en MercadoLibre se paga dentro de la plataforma."
+  },
+  {
+   "fecha": "2026-12-25",
+   "tema": "Proveedores fuera de Dropi y cómo contactarlos",
+   "lecciones": [
+    "El MOQ se pregunta por separado para 4 casos: producto estándar, con logo, con empaque propio y con color personalizado. Para MercadoLibre conviene pedir solo el estándar en stock (pocas unidades, tope $75.000) (opinión, https://www.chilat.com/blog/2087439202122723329, 2026-12-25)",
+    "Una muestra no es política de venta sin mínimo: confirmar por escrito mínimo por SKU, mínimo total de la orden, empaque, flete y requisitos de importación; comparar la primera unidad del lote con la muestra (Chilat vende servicios de compra: interés comercial; fecha no confirmada) (opinión, https://www.chilat.com/blog/2087439202122723329, 2026-12-25)",
+    "Pedir cotizaciones idénticas (mismo producto, cantidad y destino) a 2-3 proveedores, con MOQ y costo de muestra incluidos (opinión, https://www.chilat.com/blog/2087439202122723329, 2026-12-25)",
+    "DDP = el vendedor paga derechos e impuestos; DDU = los paga el comprador al recibir. Escribir cuál en la cotización: cambia el costo puesto en Chile. Sin fuente sobre cómo se aplica DDP con IVA 19% en Chile: preguntar por escrito (dato, https://seller.alibaba.com/blogs/2026/southeast-asia/apparel-accessories/cross-border-shipping-guide-alibaba-b2b, 2026-12-25)",
+    "Las listas de 'mayoristas' tipo Chilat Shop piden ~US$6.000 de mínimo total (~$5,5 millones, resumen de búsqueda): más de 70 veces nuestro tope de $75.000; no sirve (dato, https://www.chilat.com/al-por-mayor/abarroteras-mayoristas-en-chile, 2026-12-25)",
+    "Factura para revender: no hay regla SII 2026 hallada sobre crédito fiscal del revendedor; pedir 'factura a nombre de mi empresa', comprobar RUT en sii.cl y consultar a un contador (dato, https://www.sii.cl/destacados/factura_electronica/guias_ayuda/emitir_factura_compra_electronica.pdf, 2026-12-25)"
+   ],
+   "fuentes_de_ganadores": [
+    {
+     "nombre": "Tienda MercadoLibre BL Importaciones (pista, confirmar RUT en el Mac)",
+     "url": "https://www.mercadolibre.cl/tienda/bl-importaciones/quienes-somos-"
+    },
+    {
+     "nombre": "Tienda MercadoLibre Tecno Ochagavía (pista sin verificar)",
+     "url": "https://www.mercadolibre.cl/tienda/tecno-ochagavia"
+    },
+    {
+     "nombre": "Tienda MercadoLibre Imperio Morales SpA (pista sin verificar)",
+     "url": "https://www.mercadolibre.cl/pagina/imperiomorales/nuestrahistoria"
+    },
+    {
+     "nombre": "Yapo, sección por mayor",
+     "url": "https://www.yapo.cl/paginas/misc/por-mayor"
+    }
+   ],
+   "cambia_regla": [],
+   "resumen": "MOQ por caso, DDP/DDU por escrito, mayoristas de US$6.000 de mínimo no sirven, sin mayorista chileno verificado de gadgets/hogar."
   }
  ],
  "fuentes_de_ganadores": [
@@ -397,6 +429,22 @@
   {
    "url": "https://paymentscmi.com/e-commerce-infographics/2025_PCMI_Chile-Radiografia-Comercio-Electronico_ES.pdf",
    "nombre": "PCMI Radiografía del comercio electrónico Chile 2025"
+  },
+  {
+   "nombre": "Tienda MercadoLibre BL Importaciones (pista, confirmar RUT en el Mac)",
+   "url": "https://www.mercadolibre.cl/tienda/bl-importaciones/quienes-somos-"
+  },
+  {
+   "nombre": "Tienda MercadoLibre Tecno Ochagavía (pista sin verificar)",
+   "url": "https://www.mercadolibre.cl/tienda/tecno-ochagavia"
+  },
+  {
+   "nombre": "Tienda MercadoLibre Imperio Morales SpA (pista sin verificar)",
+   "url": "https://www.mercadolibre.cl/pagina/imperiomorales/nuestrahistoria"
+  },
+  {
+   "nombre": "Yapo, sección por mayor",
+   "url": "https://www.yapo.cl/paginas/misc/por-mayor"
   }
  ],
  "propuestas": [
