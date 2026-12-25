@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T12:24:05Z",
-   "fin": "2026-12-23T12:40:12Z",
-   "resumen": "Ronda sin candidatos: lo único fuerte (aspiradora lava alfombras) se cae por peso y costo; lo demás está más barato en MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-23T12:24:05Z",
-     "que": "Buscar productos que ya se venden: tareas, lista de espera, pistas, Meta, espía y MercadoLibre"
-    },
-    {
-     "hora": "2026-12-23T12:24:54Z",
-     "que": "MercadoLibre pidió verificación (captcha): se salta. Sigo con tiendas espiadas y anuncios de Meta"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T12:41:06Z",
    "fin": "2026-12-23T12:53:13Z",
@@ -341,8 +326,19 @@
      "que": "Revisando proveedores de lo guardado y mirando precios afuera"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-25T21:31:58Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T21:31:58Z",
+     "que": "Ronda de MercadoLibre: más vendidos de categorías chicas y precios afuera"
+    }
+   ]
   }
  ],
- "haciendo": "2 páginas de MercadoLibre, 10 guardados, 2 cerrados por costo afuera, 0 a la mira",
- "actualizado": "2026-12-25T18:35:47Z"
+ "haciendo": "Ronda de MercadoLibre: más vendidos de categorías chicas y precios afuera",
+ "actualizado": "2026-12-25T21:31:58Z"
 }
