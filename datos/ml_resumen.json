@@ -8,12 +8,12 @@
  "en_duda": 11,
  "pistas_abiertas": 1,
  "para_buscar_afuera": 0,
- "cerrados": 64,
+ "cerrados": 66,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
   "paginas": 0,
-  "busquedas": 10
+  "busquedas": 20
  },
  "tope_dia": {
   "paginas": 10,
@@ -35,12 +35,7 @@
   }
  },
  "freno_ali": {
-  "pausa": {
-   "desde": "2026-12-24T03:55",
-   "hasta": "2026-12-25T03:55",
-   "que": "reCAPTCHA «no eres un robot» al abrir un aviso; la búsqueda de un minuto antes cargó bien [revisión de las 03:55]",
-   "horas": 24
-  },
+  "pausa": null,
   "ultima": {
    "desde": "2026-12-24T03:55",
    "hasta": "2026-12-25T03:55",
@@ -51,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 36,
+  "productos_medidos": 37,
   "estados": {
    "caliente": 0,
    "tibia": 0,
@@ -61,17 +56,6 @@
   "duermen": 19,
   "cats": [
    {
-    "n": "Herramientas > Herramientas Manuales",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 0.95,
-    "t": "Set de Herramientas Manuales Maletín Portátil Lernen 150 Pie",
-    "costo": 6545,
-    "tope": 6921,
-    "clase": "parecido",
-    "falta": true
-   },
-   {
     "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
     "estado": "pocos datos",
     "medidos": 2,
@@ -79,6 +63,17 @@
     "t": "Estuche Crochet Silicona Accesorios Para Tejer",
     "costo": 3059,
     "tope": 3197,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Herramientas > Herramientas Manuales",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.19,
+    "t": "Tornillo De Banco Mecánico 4 Pulgadas 100mm Morsa",
+    "costo": 6783,
+    "tope": 5688,
     "clase": "parecido",
     "falta": true
    },
@@ -96,7 +91,7 @@
    {
     "n": "Deportes y Fitness > Fitness y Musculación",
     "estado": "pocos datos",
-    "medidos": 4,
+    "medidos": 5,
     "veces": 1.85,
     "t": "Set Mancuerna Ajustable 20kg Pesa Rusa, Barra Extensión Marc",
     "costo": 15946,

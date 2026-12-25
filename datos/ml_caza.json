@@ -10017,10 +10017,19 @@
    "cat": "MLC1338",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18990,
    "techo": 7596,
-   "techo_sin_factura": 6792
+   "techo_sin_factura": 6792,
+   "afuera_parecido": {
+    "c": 26180,
+    "url": "https://es.aliexpress.com/item/1005013790208815.html",
+    "nota": "vistazo 2026-12-25: juego de mancuernas ajustables, la opción más chica (10 kg, menos que los 20 kg del de MercadoLibre) cuesta $22.000 + IVA; los sets de 20 kg con barra van de $69.000 a $100.000. Pe",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $26.180 por unidad puesto en Chile (vistazo 2026-12-25: juego de mancuernas ajustables, la opción más chica (10 kg, menos que ) y al precio del más vendido ($18.990) podría costar hasta $6.792; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC52634158",
@@ -10433,16 +10442,19 @@
    "cat": "MLC162494",
    "com": 12.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 17990,
    "techo": 7196,
    "techo_sin_factura": 6921,
    "afuera_parecido": {
-    "c": 6545,
-    "url": "https://es.aliexpress.com/item/1005013604740136.html",
-    "nota": "juego de herramientas de casa de 13 piezas (931 vendidos, nota 4,9); el de MercadoLibre trae 150 piezas en maletín. Los de 40 piezas (llaves de vaso) parten en 7.140 con IVA.",
-    "f": "2026-12-24"
-   }
+    "c": 30107,
+    "url": "https://es.aliexpress.com/item/1005013000231697.html",
+    "nota": "vistazo 2026-12-25 buscando '150 piezas': juego de herramientas con maletín de 150/46 piezas; el precio de la lista ($25.300 + IVA) es el de la opción chica de 46 piezas, menos que las 150 del de Merc",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $30.107 por unidad puesto en Chile (vistazo 2026-12-25 buscando '150 piezas': juego de herramientas con maletín de 150/46 piez) y al precio del más vendido ($17.990) podría costar hasta $6.921; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC34191632",
@@ -11213,7 +11225,7 @@
   "en_duda": 11,
   "pistas_abiertas": 1,
   "para_buscar_afuera": 0,
-  "cerrados": 64,
+  "cerrados": 66,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },
@@ -11240,7 +11252,7 @@
   },
   "2026-12-25": {
    "paginas": 0,
-   "busquedas": 10
+   "busquedas": 20
   }
  },
  "fuera": [

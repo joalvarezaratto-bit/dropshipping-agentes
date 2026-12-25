@@ -2116,6 +2116,74 @@
    "pasa": false,
    "motivo": "pack sin sentido: ya viene de a 2; nadie compra 6 peladores, y el tope es $2.900 c/u",
    "mejor": null
+  },
+  {
+   "fecha": "2026-12-25",
+   "nombre": "Clips de fijación para malla de sombra, pack de 20 (tipo Shade Grip)",
+   "precio_chile_suelto": 26990.0,
+   "url_chile": "https://www.shopytic.org/products/shade-grip-clips-de-fijaci-n-para-media-sombra-pack-100-unidades-100-mts",
+   "costo_unidad": {
+    "clp": 3501.0
+   },
+   "costo_url": "https://es.aliexpress.com/item/1005006894634831.html",
+   "costo_es": "real (link)",
+   "pasa": true,
+   "mejor": {
+    "precio_pack": 59990,
+    "unidades": 3,
+    "por_unidad": 19997,
+    "pasa": true,
+    "margen_medio_pct": 34.4,
+    "gana_medio_clp": 20636,
+    "pesimista_clp": 3238
+   },
+   "probados": [
+    {
+     "precio_pack": 44990,
+     "unidades": 2,
+     "por_unidad": 22495,
+     "pasa": false,
+     "margen_medio_pct": 24.4,
+     "gana_medio_clp": 10973,
+     "pesimista_clp": -5116
+    },
+    {
+     "precio_pack": 44990,
+     "unidades": 3,
+     "por_unidad": 14997,
+     "pasa": false,
+     "margen_medio_pct": 17.8,
+     "gana_medio_clp": 8031,
+     "pesimista_clp": -8617
+    },
+    {
+     "precio_pack": 49990,
+     "unidades": 3,
+     "por_unidad": 16663,
+     "pasa": false,
+     "margen_medio_pct": 24.5,
+     "gana_medio_clp": 12232,
+     "pesimista_clp": -4666
+    },
+    {
+     "precio_pack": 54990,
+     "unidades": 3,
+     "por_unidad": 18330,
+     "pasa": true,
+     "margen_medio_pct": 29.9,
+     "gana_medio_clp": 16434,
+     "pesimista_clp": -714
+    },
+    {
+     "precio_pack": 59990,
+     "unidades": 3,
+     "por_unidad": 19997,
+     "pasa": true,
+     "margen_medio_pct": 34.4,
+     "gana_medio_clp": 20636,
+     "pesimista_clp": 3238
+    }
+   ]
   }
  ]
 }
