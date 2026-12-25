@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -306,8 +306,8 @@
   },
   {
    "inicio": "2026-12-25T09:31:45Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T09:37:17Z",
+   "resumen": "Sin productos nuevos: 13 más vendidos guardados, 2 cerrados por costo afuera y 2 siguen abiertos",
    "pasos": [
     {
      "hora": "2026-12-25T09:31:45Z",
@@ -328,6 +328,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: parto del mayorista y busco a cuánto se vende",
- "actualizado": "2026-12-25T09:35:54Z"
+ "haciendo": "Sin productos nuevos: 13 más vendidos guardados, 2 cerrados por costo afuera y 2 siguen abiertos",
+ "actualizado": "2026-12-25T09:37:17Z"
 }
