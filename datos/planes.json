@@ -328,7 +328,7 @@
    "clave": "funda maleta",
    "nombre": "Funda elástica para maleta mediana",
    "foto": "https://comprasaqui.cl/assets/img/product/yollgo_82390-1_1.jpg",
-   "estado": "en_revision",
+   "estado": "caido",
    "creado": "2026-12-24",
    "comision": 17,
    "peso": 0.3,
@@ -381,6 +381,10 @@
     {
      "f": "2026-12-25",
      "t": "Precio en MercadoLibre $11.471: en_revision"
+    },
+    {
+     "f": "2026-12-25",
+     "t": "Revisión: no. Juez y Abogado, 2026-12-25: el piso de $11.471 es de una funda más grande (26-27 pulgadas); en talla M nadie llega a 100 vendidos (se ve a $8.199-8.799). El mayorista no dice la medida en cm ni la tela, y manda diseños surtidos"
     }
    ],
    "buscar_ml": "https://listado.mercadolibre.cl/funda-maleta-elastica-mediana",
@@ -422,7 +426,13 @@
    "sin_confirmar": [
     "Medida exacta de la talla M",
     "Composición de la tela"
-   ]
+   ],
+   "motivo": "Juez y Abogado, 2026-12-25: el piso de $11.471 es de una funda más grande (26-27 pulgadas); en talla M nadie llega a 100 vendidos (se ve a $8.199-8.799). El mayorista no dice la medida en cm ni la tela, y manda diseños surtidos",
+   "revision": {
+    "si": false,
+    "por_que": "Juez y Abogado, 2026-12-25: el piso de $11.471 es de una funda más grande (26-27 pulgadas); en talla M nadie llega a 100 vendidos (se ve a $8.199-8.799). El mayorista no dice la medida en cm ni la tela, y manda diseños surtidos",
+    "f": "2026-12-25"
+   }
   },
   {
    "id": "P-005",

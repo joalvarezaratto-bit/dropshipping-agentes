@@ -209,6 +209,7 @@ def buscar(a):
 REVES = os.path.join(RAIZ, "datos", "al_reves.json")
 DESPACHO = 5000          # ESTIMADO cuando el mayorista no lo publica (Solo Mayorista cobra $4.900 en la Región Metropolitana)
 GRATIS = {"comprasaqui.cl": 49990}   # despacho gratis sobre este monto, publicado en su ficha (leído el 2026-12-24)
+MINIMO = {"chilemayoristas.cl": 29990}   # compra mínima en plata, publicada en su página (leído el 2026-12-25; ahí mismo dice despacho gratis desde $49.990 y desde $99.990: se cobra igual hasta confirmarlo)
 COMISION_REVES = 17      # la más alta: moda y accesorios no están en datos/ml_comisiones.json
 REPLICA = re.compile(r"labubu|stitch|hello kitty|disney|pokemon|marvel|kipling|capibara|kuromi|sanrio|nike|adidas|gucci|baofeng|d'addario|ernie|apple|samsung|zapat|sandalia|polera|gorro|pantal|calza|falda|chaleco|chala|crock|vestido|blusa|short|calcet|media|bikini|agua|inflable|playero|flotador|depil|masaj|medic|fetal|leche|pulso|"
                      r"trofeo|medalla|copa |galvano|llavero|anzuelo|jersey|equipo de f|navid|cepillo de dientes|cinta de embalaje", re.I)
@@ -236,6 +237,9 @@ def cantidad(x):
         g = m * -(-(GRATIS[x["m"]] + 1) // (x["c"] * m))
         if g <= 24 and x["c"] * g <= TOPE_PRUEBA:
             q = g
+    falta = MINIMO.get(x["m"], 0)
+    while x["c"] * q < falta:  # no venden menos que esto
+        q += m
     return q
 
 
@@ -244,6 +248,11 @@ def lote(x):
     q = cantidad(x)
     t = x["c"] * q + (0 if x["c"] * q > GRATIS.get(x["m"], 1e9) else DESPACHO)
     return t, round(t / q)
+
+
+# Cuánto del precio de Falabella, Ripley o Paris queda en MercadoLibre. Medido el 2026-12-25 en 6 planes con el mismo tipo de
+# producto y 100+ vendidos: 0,24 · 0,32 · 0,37 · 0,38 · 0,45 · 0,54. Se usa el MEJOR de los seis: si ni así llega, no vale una búsqueda.
+FRACCION_ML = 0.54
 
 
 def pasa_desde(costo, peso=0.3):
@@ -291,13 +300,15 @@ def medido(a):
         x = next((y for y in todos() if y["url"] == a.costo_url), None) or sys.exit("ese link no está en el catálogo")
     t, u = lote(x)
     p = pasa_desde(u)
-    vive = bool(p and a.precio >= p)
+    de_ml = "mercadolibre." in a.url  # un precio de MercadoLibre se compara directo; el de otra tienda se baja primero
+    esperado = a.precio if de_ml else round(a.precio * FRACCION_ML)
+    vive = bool(p and esperado >= p)
     d["medidos"] = [m for m in d["medidos"] if m["clave"] != a.clave]
     d["medidos"].append({"clave": a.clave, "n": nombre(x)[:90], "mayorista": x["m"], "url": x["url"], "img": x["img"], "c": x["c"], "min": x["min"], "cant": cantidad(x), "lote": t, "unidad": u, "pasa_desde": p,
-                         "tienda": a.precio, "tienda_url": a.url, "nota": a.nota, "vive": vive, "f": HOY})
+                         "tienda": a.precio, "esperado_ml": esperado, "tienda_url": a.url, "nota": a.nota, "vive": vive, "f": HOY})
     with open(REVES, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
-    print("SIGUE: falta su piso en MercadoLibre (espera.py agregar … --motivo \"falta el piso en MercadoLibre …\")" if vive else "NO", f"· tienda ${a.precio:,}, pasa desde ${p or 0:,}, cada uno ${u:,}, lote ${t:,}")
+    print("SIGUE: falta su piso en MercadoLibre (espera.py agregar … --motivo \"falta el piso en MercadoLibre …\")" if vive else ("NO" if a.precio < (p or 0) or de_ml else "NO: pista débil"), f"· {'MercadoLibre' if de_ml else 'tienda'} ${a.precio:,}{'' if de_ml else f' (en MercadoLibre se espera ${esperado:,} o menos)'}, pasa desde ${p or 0:,}, cada uno ${u:,}, lote ${t:,}")
 
 
 def estado(a):
