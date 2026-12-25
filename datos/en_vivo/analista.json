@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Reviso tareas y elijo hasta 3 productos para leer reseñas y anuncios",
- "actualizado": "2026-12-25T01:13:24Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: no hay tareas para el analista ni productos vivos; MercadoLibre y AliExpress siguen en pausa",
+ "actualizado": "2026-12-25T01:13:42Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -65,8 +65,8 @@
   },
   {
    "inicio": "2026-12-25T01:13:24Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T01:13:42Z",
+   "resumen": "Sin pendientes: no hay tareas para el analista ni productos vivos; MercadoLibre y AliExpress siguen en pausa",
    "pasos": [
     {
      "hora": "2026-12-25T01:13:24Z",
