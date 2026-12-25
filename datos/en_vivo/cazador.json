@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T12:41:06Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-25T21:31:58Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T21:36:59Z",
+   "resumen": "Sin candidatos: 6 productos de mayorista medidos, solo la pintura diamante sigue y espera su precio en MercadoLibre",
    "pasos": [
     {
      "hora": "2026-12-25T21:31:58Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin búsquedas hoy: cacería al revés desde mayoristas",
- "actualizado": "2026-12-25T21:32:39Z"
+ "haciendo": "Sin candidatos: 6 productos de mayorista medidos, solo la pintura diamante sigue y espera su precio en MercadoLibre",
+ "actualizado": "2026-12-25T21:36:59Z"
 }
