@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -170,8 +170,8 @@
   },
   {
    "inicio": "2026-12-25T08:28:43Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T08:30:13Z",
+   "resumen": "Revisé 1 candidato nuevo (clips malla de sombra): pasa la cuenta, busca proveedor",
    "pasos": [
     {
      "hora": "2026-12-25T08:28:43Z",
@@ -180,6 +180,6 @@
    ]
   }
  ],
- "haciendo": "Reviso candidatos, planes y fichas del turno",
- "actualizado": "2026-12-25T08:28:43Z"
+ "haciendo": "Revisé 1 candidato nuevo (clips malla de sombra): pasa la cuenta, busca proveedor",
+ "actualizado": "2026-12-25T08:30:13Z"
 }
