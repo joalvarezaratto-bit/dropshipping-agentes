@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-25T12:30:10Z",
+ "fecha": "2026-12-25T16:28:50Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 3,
+ "avisos": 4,
  "problemas": [
   {
    "nivel": "aviso",
@@ -18,8 +18,14 @@
   },
   {
    "nivel": "aviso",
+   "quien": "Cazador",
+   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 22 búsquedas (tope 20)",
+   "arreglo": "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta"
+  },
+  {
+   "nivel": "aviso",
    "quien": "Turno (nube)",
-   "que": "9 tropiezos en los últimos 6 turnos",
+   "que": "7 tropiezos en los últimos 6 turnos",
    "arreglo": "mirar registro.json → fallas"
   }
  ],
@@ -31,7 +37,7 @@
   "tiendas_seguidas": 47,
   "tiendas_revisadas": 47,
   "senales_espia": 173,
-  "en_espera": 25,
+  "en_espera": 28,
   "packs_probados": 91,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
