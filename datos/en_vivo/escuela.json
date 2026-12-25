@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -26,8 +26,8 @@
   },
   {
    "inicio": "2026-12-25T04:28:50Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T04:30:14Z",
+   "resumen": "MOQ por caso, DDP/DDU y mínimos de mayoristas",
    "pasos": [
     {
      "hora": "2026-12-25T04:28:50Z",
@@ -36,6 +36,6 @@
    ]
   }
  ],
- "haciendo": "Proveedores fuera de Dropi y cómo contactarlos",
- "actualizado": "2026-12-25T04:28:50Z"
+ "haciendo": "MOQ por caso, DDP/DDU y mínimos de mayoristas",
+ "actualizado": "2026-12-25T04:30:14Z"
 }
