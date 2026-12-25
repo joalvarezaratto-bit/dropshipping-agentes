@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -156,8 +156,19 @@
      "que": "Turno: reviso planes, candidatos y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-25T04:28:41Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T04:28:41Z",
+     "que": "Reviso planes, candidatos y fichas del turno"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes; defendí G-042 (sigue descartado)",
- "actualizado": "2026-12-25T00:29:49Z"
+ "haciendo": "Reviso planes, candidatos y fichas del turno",
+ "actualizado": "2026-12-25T04:28:41Z"
 }
