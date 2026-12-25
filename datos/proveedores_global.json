@@ -7038,7 +7038,7 @@
   {
    "ganador": "G-043",
    "fecha": "2026-12-25",
-   "nota": "Cuarta lectura (tarea del Abogado del 25-dic). Leído: ficha de Bienok en MercadoLibre, Bizoni (Shopify .json), Alibaba (búsqueda y fichas de Lscolo y Aquatown; cargó sin verificación). No leído: AliExpress (el aviso de los clips devolvió 'página no encontrada' y no se insistió), CJ (pide verificación humana, no se resolvió). ERROR DEL BUSCADOR: se abrieron 2 páginas de MercadoLibre (1 búsqueda y 1 ficha) con el cupo de búsquedas del día ya en 0; quedaron anotadas (22 de 20). No salió ninguna verificación. Punto 4 de la tarea (cómo despachar contra entrega fuera de Dropi) no se investigó.",
+   "nota": "Cuarta lectura (tarea del Abogado del 25-dic). Leído: ficha de Bienok en MercadoLibre, Bizoni (Shopify .json), Alibaba (búsqueda y fichas de Lscolo y Aquatown; cargó sin verificación). No leído: AliExpress (el aviso de los clips devolvió 'página no encontrada' y no se insistió), CJ (pide verificación humana, no se resolvió). ERROR DEL BUSCADOR: se abrieron 2 páginas de MercadoLibre (1 búsqueda y 1 ficha) con el cupo de búsquedas del día ya en 0; quedaron anotadas (22 de 20). No salió ninguna verificación. Punto 4 de la tarea (cómo despachar contra entrega fuera de Dropi) no se investigó. || SEGUNDA RONDA 19:00: Dropi revisado con el conector oficial (no tiene el modelo) y mayoristas.py (solo un WC inteligente de $495.900). No se abrió MercadoLibre (cupo agotado: el cupón de Bizoni sigue sin revisar), ni AliExpress para este producto (se usó el cupo lento en los clips; lectura del 23-dic vigente), ni CJ (verificación humana). El envío de Lscolo sigue sin publicarse: solo se sabe preguntando. Punto 4 (contra entrega fuera de Dropi) sigue sin investigar.",
    "proveedores": [
     {
      "origen": "chile",
@@ -7132,6 +7132,37 @@
      },
      "puntaje": 3,
      "nota": "CLP 10.343 por unidad desde 1 (SL13/SL12/SL09). Más caro que Lscolo y que Xiamen Angel ($10.914 desde 2, lectura del 23-dic), pero es la fábrica con más ventas y más reportes de prueba. Logo propio desde 500 unidades."
+    },
+    {
+     "origen": "dropi",
+     "nombre": "Dropi Chile (conector oficial, búsqueda 'Bidet')",
+     "url": "https://app.dropi.cl",
+     "precio": null,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no aplica",
+     "dias": "no aplica",
+     "resenas": "no aplica",
+     "contacto": {
+      "web": "https://app.dropi.cl",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "solo por la plataforma"
+     },
+     "mismo_modelo": "no hay",
+     "puntaje": 0,
+     "calidad": {
+      "material": "no aplica",
+      "peso": "no aplica",
+      "medidas": "no aplica",
+      "cierres_o_piezas": "los 7 productos son duchas de mano (bidé árabe con manguera), no la placa bajo el asiento",
+      "quejas": "no aplica",
+      "igual_que_el_caro": "no",
+      "prueba": "nombres de los 7 productos y foto del 48239 'Bidet para Baño' ($12.990, stock 20): es ducha de mano con llave en T"
+     },
+     "nota": "Leído 2026-12-25 por la tarde: Dropi NO tiene el adaptador de bidé bajo el asiento. Lo más barato es otra cosa (duchas de mano de $6.000 a $20.990)."
     }
    ],
    "retail_chile": [
@@ -7452,13 +7483,75 @@
      }
     }
    },
-   "resumen": "Con Bienok ($15.190, envío gratis, factura) la cuenta por venta pasa a $58.990 y $59.990 (gana $18.357 y $19.197; en el pesimista pierde $2.240 y $1.449), pero la prueba completa sale $82.490 según la calculadora (muestra $22.490 + anuncios $60.000): sobre el tope de $75.000 que puso el Abogado para volver al Juez. A $54.990 no pasa. Sigue sin confirmar que sea igual al de Bizoni (no dice autolimpieza ni la medida de la T) y Lscolo vende desde 1 unidad a $7.773 sin publicar el envío."
+   "resumen": "Con Bienok ($15.190, envío gratis, factura) la cuenta por venta pasa a $58.990 y $59.990 (gana $18.357 y $19.197; en el pesimista pierde $2.240 y $1.449), pero la prueba completa sale $82.490 según la calculadora (muestra $22.490 + anuncios $60.000): sobre el tope de $75.000 que puso el Abogado para volver al Juez. A $54.990 no pasa. Sigue sin confirmar que sea igual al de Bizoni (no dice autolimpieza ni la medida de la T) y Lscolo vende desde 1 unidad a $7.773 sin publicar el envío. Tarde: Dropi tampoco lo tiene (solo duchas de mano); nada cambia en la cuenta."
   },
   {
    "ganador": "G-044",
    "fecha": "2026-12-25",
-   "nota": "Primera lectura. Leído: Shopytic (Shopify .json), Alibaba (búsqueda y 3 fichas), Sodimac, MercadoLibre (1 búsqueda), Google y Ferretería Emanuel. No leído: AliExpress (el aviso 1005006894634831 devolvió 'página no encontrada'; no se insistió: el precio de AliExpress es el que leyó el Cazador hoy), CJ (verificación humana, no se resolvió), páginas de contacto de las fábricas de Alibaba (no cargaron), Falabella, Paris, Ripley, Líder y Easy (no se abrieron), mallasraschel.cl (no cargó), marienberg.cl (error 500). ERROR DEL BUSCADOR: la búsqueda en MercadoLibre se abrió con el cupo de búsquedas del día en 0; quedó anotada.",
+   "nota": "Primera lectura. Leído: Shopytic (Shopify .json), Alibaba (búsqueda y 3 fichas), Sodimac, MercadoLibre (1 búsqueda), Google y Ferretería Emanuel. No leído: AliExpress (el aviso 1005006894634831 devolvió 'página no encontrada'; no se insistió: el precio de AliExpress es el que leyó el Cazador hoy), CJ (verificación humana, no se resolvió), páginas de contacto de las fábricas de Alibaba (no cargaron), Falabella, Paris, Ripley, Líder y Easy (no se abrieron), mallasraschel.cl (no cargó), marienberg.cl (error 500). ERROR DEL BUSCADOR: la búsqueda en MercadoLibre se abrió con el cupo de búsquedas del día en 0; quedó anotada. || SEGUNDA RONDA 19:00. Leído: foto de Ferretería Emanuel, AliExpress (1 búsqueda y 1 aviso, sin verificación), Falabella, Ripley, Líder, Easy, Paris (solo listados), Google, Dimaco, Marienberg, Construferre, Dropi (conector oficial: no tiene clips, solo rollos de malla), mayoristas.py (nada). No leído: MercadoLibre (cupo del día agotado, 23 de 20: sigue sin piso), CJ (pidió verificación humana otra vez, no se resolvió), reseñas de 1 a 3 estrellas de AliExpress.",
    "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "Lovemy Home Store (aviso más vendido de la búsqueda)",
+     "url": "https://es.aliexpress.com/item/1005007342320977.html",
+     "precio": 7200,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "'Envío gratis a partir de $9.000'; con menos, el costo no se leyó",
+     "dias": "entrega 4 a 8 de enero (10 a 14 días), leído 2026-12-25",
+     "resenas": "4,7 con 597 valoraciones, 4.000+ vendidos. Etiquetas: entrega rápida (24), como se describe (24), satisfactorio (22), buena calidad (19), muy pequeño (14), excelente (12)",
+     "contacto": {
+      "web": "https://es.aliexpress.com/store/1103617485",
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "como": "mensaje en la tienda de AliExpress"
+     },
+     "mismo_modelo": "si",
+     "puntaje": 5,
+     "calidad": {
+      "material": "plástico; la ficha dice 'acrílico' en el campo de material (dato dudoso, es un campo genérico)",
+      "peso": "sin confirmar",
+      "medidas": "7,2 cm de largo abierto y 2,8 cm de diámetro (foto de la ficha)",
+      "cierres_o_piezas": "clip redondo negro con púas, bisagra y argolla: el mismo tipo que anuncia Shopytic",
+      "quejas": "etiqueta 'muy pequeño' en 14 reseñas; las de 1 a 3 estrellas no se abrieron",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "misma forma en fotos; Shopytic no publica medidas, y la fábrica Zhenjiang Rongfa vende uno de 4 cm de diámetro: puede haber dos tamaños"
+     },
+     "nota": "Precio normal sin IVA, leído 2026-12-25 opción por opción: 100 clips $7.200 ($72 c/u), 50 clips $4.797 ($96 c/u), 5 clips $1.998. 'IVA se calcula al final': 100 clips = $8.568 con IVA (ESTIMADO: 7.200 x 1,19). Quedaban 5 del pack de 50. Sin factura chilena. Puntaje: ganancia 4, calidad sin confirmar 0, plazo 1."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Marienberg (fábrica chilena de mallas, Maipú)",
+     "url": "https://marienberg.cl/producto/broche-redondo-para-malla-raschel-sombra-negro-200-unidades/337",
+     "precio": 10990,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "'Despachos a todo Chile' (costo no leído); sala de ventas en Santa Marta 1600, Maipú",
+     "dias": "no publicado",
+     "resenas": "sin reseñas en la ficha",
+     "contacto": {
+      "web": "https://marienberg.cl",
+      "correo": "ventas@marienberg.cl",
+      "whatsapp": "botón de WhatsApp en la página (número no leído)",
+      "telefono": "+56 2 2947 4000 (sala de ventas); +56 2 2947 4041 (asistencia web)",
+      "instagram": "https://www.instagram.com/marienbergchile",
+      "como": "correo o teléfono de la sala de ventas"
+     },
+     "mismo_modelo": "parecido",
+     "puntaje": 7,
+     "calidad": {
+      "material": "'polímeros resistentes a los rayos UV' (ficha)",
+      "peso": "la ficha dice 0,14 kg el empaque de 200: parece poco, sin confirmar",
+      "medidas": "50 x 35 mm (ficha)",
+      "cierres_o_piezas": "broche redondo negro Marienberg con bisagra, línea Black; bolsa de 200",
+      "quejas": "sin reseñas",
+      "igual_que_el_caro": "no",
+      "prueba": "foto y ficha: es el broche redondo chileno, no el clip con púas de Shopytic; hace lo mismo y declara protección UV, que el clip chino no declara"
+     },
+     "nota": "Bolsa de 200 broches a $10.990 (antes $11.990), leído 2026-12-25: $55 cada uno, 60 broches = $3.297. No dice si el precio incluye IVA (sin confirmar). Stock disponible. Es fábrica: se supone que da factura, sin confirmar. El mismo broche suelto está a $140 en Dimaco Chilemat (Cauquenes, (71) 267-1261, https://www.dimaco.cl/products/broche-redondo-para-malla-sombra-raschel-200-unidades). Construferre (Colina, Ventas@construferre.cl, +56 9 6575 2727) vende la bolsa de 50 a $5.690 pero está AGOTADA. Puntaje: ganancia 4, entrega en Chile 1, contacto directo 1, UV declarado 1; no es el mismo modelo 0."
+    },
     {
      "origen": "aliexpress",
      "nombre": "Aviso 1005006894634831 (tienda no leída)",
@@ -7488,7 +7581,7 @@
       "prueba": "solo foto"
      },
      "puntaje": 4,
-     "nota": "Dato del Cazador (ganadores.json, 2026-12-25), no releído: pack de 20 a $3.501 con IVA; 50 a $4.939 y 100 a $7.200 sin IVA. El Buscador no pudo abrir el aviso hoy. Sin factura chilena."
+     "nota": "Dato del Cazador (ganadores.json, 2026-12-25), no releído: pack de 20 a $3.501 con IVA; 50 a $4.939 y 100 a $7.200 sin IVA. El Buscador no pudo abrir el aviso hoy. Sin factura chilena. TARDE 25-dic: no se volvió a abrir; se leyó otro aviso con más ventas (Lovemy Home Store)."
     },
     {
      "origen": "chile",
@@ -7513,13 +7606,13 @@
       "material": "sin confirmar",
       "peso": "sin confirmar",
       "medidas": "sin confirmar",
-      "cierres_o_piezas": "sin confirmar: la foto no cargó, no se sabe si es el clip redondo o el de bisagra",
+      "cierres_o_piezas": "broche negro de dos óvalos con bisagra y botón (foto de la ficha, vista 2026-12-25): distinto del clip redondo con púas",
       "quejas": "sin reseñas",
-      "igual_que_el_caro": "sin confirmar",
-      "prueba": "solo el nombre 'Broches Clips Para Malla Raschel'"
+      "igual_que_el_caro": "no",
+      "prueba": "foto de la ficha"
      },
      "puntaje": 5,
-     "nota": "$120 cada clip con IVA incluido, 275 disponibles (SKU 6568589, leído 2026-12-25): 60 clips = $7.200. Factura, garantía y plazo no publicados. Falta ver la foto para saber si es el mismo clip."
+     "nota": "$120 cada clip con IVA incluido, 275 disponibles (SKU 6568589, leído 2026-12-25): 60 clips = $7.200. Factura, garantía y plazo no publicados. Falta ver la foto para saber si es el mismo clip. TARDE 25-dic: se vio la foto. NO es el clip redondo de Shopytic: es el broche chileno de dos óvalos con bisagra. Sirve para lo mismo, pero no es el mismo producto."
     },
     {
      "origen": "alibaba",
@@ -7618,16 +7711,48 @@
      "nota": "pack de 20, tachado $39.990"
     },
     {
-     "tienda": "Falabella, Paris, Ripley, Líder, Easy",
-     "url": "",
+     "tienda": "Falabella (vendedor Juguetería T-rex)",
+     "url": "https://www.falabella.com/falabella-cl/product/147243057/Ganchos-Clips-Para-Malla-Raschel-Malla-Sombra-100-Piezas/147243058",
+     "precio": 17990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25",
+     "nota": "100 piezas a $17.990 (dato del listado, ficha no abierta). También en Falabella: 50 negros a $11.990 (Mundo Ventas, el mismo aviso de Sodimac) y sets de 20 a $6.990 (Kuangye y Neblisur)"
+    },
+    {
+     "tienda": "Ripley (marketplace)",
+     "url": "https://simple.ripley.cl/set-20-clips-pvc-malla-raschel-color-negro-mpm10003024707",
+     "precio": 24990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25",
+     "nota": "set de 20 clips de PVC a $24.990 (tachado $44.990); ficha no abierta"
+    },
+    {
+     "tienda": "Líder (marketplace)",
+     "url": "https://www.lider.cl/search?q=clips%20malla%20raschel",
+     "precio": 41990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25",
+     "nota": "'Clips Para Malla Raschel Set De 50 Ganchos Negros' a $41.990, envío sin costo (dato del listado; link de la búsqueda, ficha no abierta)"
+    },
+    {
+     "tienda": "Easy",
+     "url": "https://www.easy.cl/search/clips%20malla",
+     "precio": 2990,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25",
+     "nota": "EBT 'Clip mallas 10 cm negro 25 unidades' a $2.990 (normal $5.990): por el nombre es otro clip, más largo; foto no vista"
+    },
+    {
+     "tienda": "Paris",
+     "url": "https://www.paris.cl/search/?q=clips+malla+raschel",
      "precio": null,
      "mismo_modelo": "no_hay",
      "fecha": "2026-12-25",
-     "nota": "NO revisados en esta ronda (no significa que no lo tengan)"
+     "nota": "18 resultados, los primeros son rollos de malla; no se vio ningún clip"
     }
    ],
-   "mejor_chile": "Ferretería Emanuel, $120 por clip con IVA (60 = $7.200), tel. +56 9 6426 3958; falta confirmar que sea el clip redondo",
-   "mejor_afuera": "AliExpress 1005006894634831, pack de 20 a $3.501 con IVA (dato del Cazador)",
+   "mejor_chile": "Marienberg (fábrica, Maipú): bolsa de 200 broches redondos con protección UV a $10.990, ventas@marienberg.cl, +56 2 2947 4000. Es un broche parecido, no el mismo clip",
+   "mejor_afuera": "Lovemy Home Store (AliExpress): 100 clips a $7.200 sin IVA (unos $8.568 con IVA), 4,7 con 597 valoraciones, llega en 10 a 14 días",
    "mensajes": [
     {
      "para": "Ferretería Emanuel (WhatsApp de la ficha o tel. +56 9 6426 3958)",
@@ -7638,6 +7763,16 @@
      "para": "Zhenjiang Rongfa (Alibaba, botón 'Chatea ahora' en https://www.alibaba.com/product-detail/x_11000021372600.html)",
      "idioma": "en",
      "texto": "Hello, I sell in Chile (online ads). I am interested in your round black shade cloth lock grip clips, model P6136 (4 cm x 11 cm). Please tell me: 1) price for 500, 1,000 and 3,000 pieces; 2) shipping cost and time to Santiago, Chile by courier; 3) exact material (PP, HDPE, PVC?) and is it UV stabilized? weight per piece; 4) is it exactly the model in the photos? Please send a real video; 5) can you pack them in plain bags of 20 with no logo? 6) sample price; 7) warranty if items arrive broken. Thank you."
+    },
+    {
+     "para": "Lovemy Home Store (AliExpress)",
+     "idioma": "en",
+     "texto": "Hello. I am interested in your shade cloth clips (item 1005007342320977). Could you tell me: 1) the exact plastic material (PP, nylon or ABS) and whether it has UV protection; 2) the exact size (diameter and length) and the weight of one clip; 3) the price for 300 and 600 pieces with shipping to Santiago, Chile, and the delivery time; 4) whether the pieces and the bag come without any logo; 5) real photos of the product, not catalog photos. Thank you."
+    },
+    {
+     "para": "Marienberg (ventas@marienberg.cl)",
+     "idioma": "es",
+     "texto": "Hola. Me interesa el Broche Redondo para Malla Raschel negro, bolsa de 200 unidades (SKU BROREDNE). Quisiera saber: 1) si el precio de $10.990 incluye IVA y si emiten factura; 2) precio por 5, 10 y 30 bolsas; 3) costo y plazo de despacho a Santiago, o si puedo retirar en Maipú; 4) cuántos años dura al sol (protección UV) y qué garantía tiene; 5) si el broche se puede abrir y volver a usar sin que se rompa; 6) stock actual. Gracias."
     }
    ],
    "cuentas": {
@@ -7754,9 +7889,293 @@
       "total_a_poner_clp": 77803,
       "perdida_maxima_clp": 77803
      }
+    },
+    "importar_54990_aliexpress_pack100_entero_sin_factura": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 8568,
+     "ganancia_por_venta_clp": 19192,
+     "margen_pct": 34.9,
+     "pasa": true,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 8568,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 8780
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 26590,
+      "margen_pack_2_pct": 35.9,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 21412,
+      "margen_pedido_promedio_pct": 35.3,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 24048,
+       "margen_1_pct": 43.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 26267
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 16692,
+       "margen_1_pct": 30.4,
+       "ganancia_pedido_promedio_con_oferta2_clp": 18912
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 1221,
+       "margen_1_pct": 2.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 3156
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 21354,
+     "cpa_maximo_para_20pct_clp": 12555,
+     "plata": {
+      "muestra_clp": 15868,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 75868,
+      "perdida_maxima_clp": 75868
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 153537
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Sin factura del proveedor: el IVA de la compra no se descuenta.",
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "importar_54990_aliexpress_60_de_100_sin_factura": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 5141,
+     "ganancia_por_venta_clp": 22619,
+     "margen_pct": 41.1,
+     "pasa": true,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 5141,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 8780
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 33444,
+      "margen_pack_2_pct": 45.2,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 25867,
+      "margen_pedido_promedio_pct": 42.6,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 27475,
+       "margen_1_pct": 50.0,
+       "ganancia_pedido_promedio_con_oferta2_clp": 30723
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 20119,
+       "margen_1_pct": 36.6,
+       "ganancia_pedido_promedio_con_oferta2_clp": 23367
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 4648,
+       "margen_1_pct": 8.5,
+       "ganancia_pedido_promedio_con_oferta2_clp": 7611
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 24095,
+     "cpa_maximo_para_20pct_clp": 15297,
+     "plata": {
+      "muestra_clp": 12441,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 72441,
+      "perdida_maxima_clp": 72441
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 180953
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Sin factura del proveedor: el IVA de la compra no se descuenta.",
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
+    },
+    "chile_54990_marienberg_60_de_200": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 3297,
+     "ganancia_por_venta_clp": 24989,
+     "margen_pct": 45.4,
+     "pasa": true,
+     "precio_en_rango_45_60k": true,
+     "pasa_regla_antigua": true,
+     "detalle_por_venta": {
+      "costo_unitario": 3297,
+      "flete": 7300,
+      "recaudo": 0,
+      "rechazos": 3650,
+      "anuncio": 7500,
+      "iva_neto": 8254
+     },
+     "oferta_llevas_2": {
+      "precio_2_unidades_clp": 73990,
+      "ganancia_pack_2_clp": 38185,
+      "margen_pack_2_pct": 51.6,
+      "parte_que_toma_2": 0.3,
+      "ganancia_pedido_promedio_clp": 28948,
+      "margen_pedido_promedio_pct": 47.7,
+      "pasa_con_oferta2": true,
+      "dato": "precio de pack sugerido y % que elige 2 son ESTIMADOS"
+     },
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 29845,
+       "margen_1_pct": 54.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": 33804
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 22489,
+       "margen_1_pct": 40.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 26448
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 6492,
+       "margen_1_pct": 11.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": 10008
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "cpa_maximo_sin_perder_clp": 25992,
+     "cpa_maximo_para_20pct_clp": 17193,
+     "plata": {
+      "muestra_clp": 10597,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 70597,
+      "perdida_maxima_clp": 70597
+     },
+     "si_funciona": {
+      "pedidos_con_el_presupuesto": "7-15 (si cada pedido cuesta $4.000-8.000 en anuncios)",
+      "ventas_entregadas_esperadas": 8,
+      "ganancia_esperada_prueba_clp": 199916
+     },
+     "supuestos": {
+      "cpa": 6000,
+      "flete": 7300,
+      "rechazo": 0.2,
+      "recaudo": 0.0,
+      "dato": "estimado hasta tener ventas propias"
+     },
+     "notas": [
+      "Dropi: no se compra stock; cada pedido se paga cuando se vende."
+     ]
     }
    },
-   "resumen": "La cuenta pasa a $54.990 por 60 clips (costo $7.200 en Chile o $10.503 por AliExpress), pero el MISMO clip está mucho más barato que nuestro precio en tiendas grandes: 50 por $11.990 en Sodimac y 50 por $6.290 en MercadoLibre (60 clips ≈ $7.500–$14.400). Solo sobrevive si el Juez aplica la excepción 'tienda comprobada' por Shopytic (20 por $26.990, 99 anuncios desde agosto). Gana $21.710 por venta con el costo de Chile ($17.257 con AliExpress, que en el pesimista pierde $714); plata total de la prueba $74.500 (Chile) o $77.803 (AliExpress)."
+   "resumen": "Proveedores hay y baratos: 100 clips iguales por unos $8.568 con IVA en AliExpress (4,7, 4.000+ vendidos) y 200 broches chilenos con UV por $10.990 en Marienberg (parecidos, no iguales). La cuenta pasa a $54.990 por 60 clips (gana $19.192 a $24.989 por venta y no pierde en el pesimista), pero ese precio no se sostiene: clips del mismo tipo están a $17.990 los 100 y $11.990 los 50 en Falabella/Sodimac y a $6.290 los 50 en MercadoLibre; solo sobrevive si el Juez aplica la excepción 'tienda comprobada' por Shopytic. La ferretería de la mañana vende otro broche."
   }
  ]
 }
