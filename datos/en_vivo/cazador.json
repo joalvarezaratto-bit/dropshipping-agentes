@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T12:24:05Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-25T18:31:52Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T18:35:47Z",
+   "resumen": "2 páginas de MercadoLibre, 10 guardados, 2 cerrados por costo afuera, 0 a la mira",
    "pasos": [
     {
      "hora": "2026-12-25T18:31:52Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Revisando proveedores de lo guardado y mirando precios afuera",
- "actualizado": "2026-12-25T18:32:37Z"
+ "haciendo": "2 páginas de MercadoLibre, 10 guardados, 2 cerrados por costo afuera, 0 a la mira",
+ "actualizado": "2026-12-25T18:35:47Z"
 }
