@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:32:38Z",
@@ -333,8 +333,8 @@
   },
   {
    "inicio": "2026-12-25T15:31:47Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T15:48:38Z",
+   "resumen": "Sin candidatos: Meta dio solo productos ya vistos o prohibidos; afuera se cerraron 4 y al revés 5, ninguno sigue",
    "pasos": [
     {
      "hora": "2026-12-25T15:31:47Z",
@@ -347,6 +347,6 @@
    ]
   }
  ],
- "haciendo": "Meta no carga: cacería al revés desde mayoristas y vistazos en AliExpress",
- "actualizado": "2026-12-25T15:39:02Z"
+ "haciendo": "Sin candidatos: Meta dio solo productos ya vistos o prohibidos; afuera se cerraron 4 y al revés 5, ninguno sigue",
+ "actualizado": "2026-12-25T15:48:38Z"
 }
