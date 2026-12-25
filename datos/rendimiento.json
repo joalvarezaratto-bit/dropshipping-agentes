@@ -63,13 +63,21 @@
    "listas": 0,
    "puntaje_promedio": 58,
    "valor": 11.8
+  },
+  {
+   "fuente": "anunciantes",
+   "candidatos": 1,
+   "sobreviven_turno": 1,
+   "con_ficha": 0,
+   "listas": 0,
+   "puntaje_promedio": 56,
+   "valor": 10.6
   }
  ],
  "sin_datos_aun": [
-  "anunciantes",
   "pista",
   "ml_piso",
   "dropi"
  ],
- "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): anunciantes, pista, ml_piso, dropi."
+ "consejo": "Más tiempo a: dropdata, espia. Probar sí o sí (nuevas): pista, ml_piso, dropi."
 }

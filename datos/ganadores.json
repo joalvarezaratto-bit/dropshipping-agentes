@@ -3000,6 +3000,79 @@
      }
     ]
    }
+  },
+  {
+   "id": "G-044",
+   "caza_id": "C-043",
+   "nombre": "Clips de fijación para malla de sombra (pack de 60, tipo Shade Grip)",
+   "que_es": "Clips redondos de plástico negro con traba que muerden la malla de sombra (raschel) sin romperla y dejan una argolla para amarrarla; se ponen a mano, sin taladro. La tienda chilena vende 20 por $26.990.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Shopytic (páginas Julieta tendencias top, Carolina Ramos - Creadora, Agustín Recomendaciones, Gonza Recomendaciones Chile, Tips de jardineria)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CL&q=clips%20media%20sombra&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-08-24",
+     "anuncios": 99,
+     "precio_local": "$26.990 el pack de 20 (tachado $39.990) en el anuncio id 1088043820662254; más antiguo id 1585238693179008; grupo más grande id 1402321432100894 (56 anuncios, desde 2026-10-22). Leído 2026-12-25"
+    },
+    {
+     "fuente": "otra",
+     "pais": "CL",
+     "tienda": "Shopytic (la misma tienda; Shopify .json)",
+     "url": "https://www.shopytic.org/products/shade-grip-clips-de-fijaci-n-para-media-sombra-pack-100-unidades-100-mts",
+     "desde": "",
+     "anuncios": 0,
+     "precio_local": "creado 2026-01-14; $26.990 el pack de 20, 'cubre hasta 100 m' según la tienda (leído 2026-12-25). La página dice '758 personas compraron': es un texto de la tienda, no una prueba"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005006894634831.html",
+    "precio_usd": 0,
+    "precio_clp_con_iva": 3501,
+    "vendidos": "1.000+",
+    "nota": 4.6,
+    "detalle": "opción '20pcs' $2.942 sin IVA (baja a $2.795 llevando 2 o más); '50pcs' $4.939; '100pcs' $7.200. Precio normal, no de primer pedido. Las reseñas que se alcanzaron a leer eran de 5 estrellas: quejas de 1 a 3 estrellas sin leer"
+   },
+   "multiplo": 0,
+   "legal": {
+    "resultado": "en_riesgo",
+    "condiciones": [
+     "No usar 'Shade Grip'/'Lock Grip' en el título; confirmar marca en INAPI",
+     "Piezas y bolsa sin logo",
+     "Rotulado en español, sin prometer resistencia/UV sin prueba",
+     "Garantía 6 meses y retracto 10 días en la ficha"
+    ]
+   },
+   "cuenta_rapida": {
+    "herramienta": "packs.py y ficha_decision.py, 2026-12-25",
+    "costo_pedido_clp": 10503,
+    "detalle": "3 packs de 20 a $3.501 = $10.503. A $54.990 gana 29,9% en el escenario medio ($16.434) y pierde $714 en el pesimista: pasa. A $49.990 no pasa (pesimista -$4.666). Con 2 packs a $44.990 no pasa (pesimista -$5.116)",
+    "pasa": true
+   },
+   "filtro_ml": {
+    "resultado": "SIN_REVISAR",
+    "rival_equivalente_clp": null,
+    "url": "",
+    "fecha": "2026-12-25",
+    "nota": "sin cupo del día en MercadoLibre (las 20 búsquedas se usaron a las 00:33)"
+   },
+   "riesgos": [
+    "Marca 'Shade Grip' sin confirmar en INAPI",
+    "MercadoLibre sin revisar (sin cupo hoy): si allá hay el mismo clip más barato, cae",
+    "Una sola tienda anuncia (Shopytic)",
+    "Material/UV y medida sin confirmar"
+   ],
+   "estado": "busca_proveedor",
+   "motivo": "Cuenta rápida pasa a $54.990 (pack x3); legal en riesgo, no descarta. Falta proveedor con contacto y piso de MercadoLibre.",
+   "creado": "2026-12-25",
+   "historial": [
+    {
+     "fecha": "2026-12-25",
+     "nota": "Creado desde C-043; filtro legal en_riesgo. Tarea Buscador: proveedor con contacto, medida/material, piso ML cuando haya cupo."
+    }
+   ]
   }
  ]
 }
