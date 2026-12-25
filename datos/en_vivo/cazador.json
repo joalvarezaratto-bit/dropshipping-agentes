@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-25T12:31:45Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T12:37:18Z",
+   "resumen": "0 a la mira: 18 más vendidos guardados, 2 cerrados afuera por costo, 2 en espera de la ficha de MercadoLibre",
    "pasos": [
     {
      "hora": "2026-12-25T12:31:45Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: del mayorista al precio en otras tiendas",
- "actualizado": "2026-12-25T12:36:22Z"
+ "haciendo": "0 a la mira: 18 más vendidos guardados, 2 cerrados afuera por costo, 2 en espera de la ficha de MercadoLibre",
+ "actualizado": "2026-12-25T12:37:18Z"
 }
