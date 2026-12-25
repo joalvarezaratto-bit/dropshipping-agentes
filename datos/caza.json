@@ -4828,6 +4828,80 @@
     "Clóset armable de tela OrdenaFácil (Faro Express, 15 anuncios desde 2026-12-12): 12 días"
    ],
    "resumen": "Ronda de anunciantes sin candidatos, con MercadoLibre y AliExpress en pausa (no se abrieron). 10 búsquedas en la Biblioteca de Meta de Chile y 59 grupos leídos; se cerraron 6 de los más fuertes (mini motosierra y cortacésped de Faro Express, tapetes 2x1, collar, polvo disolvente de pelo y el kit de viaje que ya es C-041 / M-002) y el ahorrador de agua quedó en espera E-030. Al revés: cable HDMI de 5 m, huincha de 3 m y alfombra de baño 60x40 no pasan."
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "21:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "en pausa",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 0,
+    "a_la_mira": []
+   },
+   "aliexpress": "en pausa",
+   "alibaba": "pidió verificación (captcha de deslizar) en la primera búsqueda; no se resolvió ni se insistió",
+   "anunciantes": [
+    149,
+    151,
+    137,
+    150,
+    133,
+    154,
+    155,
+    72
+   ],
+   "fuentes": [
+    "meta CL por anunciantes: 5 frases de problema ('deja de' envío gratis, 'sin instalación' garantía, parrilla asado, trabajas sentado, niños sin pantallas) y 4 dominios (vitanaturi.com, kuranatural.com, curezpros.com, nexolabmarket.com); bola de nieve: 'juego palabras bloques timbre', 'juego de ortografía', 'canasto parrillero'",
+    "shopify .json y ficha de pulperiaurbana.cl (3 productos), brynparrillero.com y tiendafaroexpress.com",
+    "Dropi (catálogo guardado + conector, solo lectura) y mayoristas de Chile",
+    "Made-in-China (1 búsqueda: canasto parrillero)",
+    "cacería al revés: Falabella (3 búsquedas)"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 57,
+   "fuera_por_precio": 4,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-031",
+    "E-032"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [
+    160757,
+    130793,
+    117991
+   ],
+   "al_reves": [
+    "vaso vidrio + bombilla 400 ml: NO ($2.890 en Falabella, pasa desde $7.190)",
+    "cable HDMI 1,5 m: NO ($1.990 en Falabella, pasa desde $7.090)",
+    "monedero de tela: NO ($6.990 en Falabella, pasa desde $7.790; comparación floja)"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Juego de palabras con bloques y timbre (E-031): una sola tienda (Pulpería Urbana, 20+ anuncios desde 2026-11-12, $31.990); Dropi $5.500 con la misma foto; falta MercadoLibre y el idioma de las tarjetas",
+    "Canasto parrillero giratorio (E-032): una sola tienda (BRYN, 21 anuncios desde 2026-11-07, $49.990); falta costo al detalle (tope $8.800) y MercadoLibre",
+    "Bingo juego de mesa (Pulpería Urbana, 93 anuncios, $44.990): anuncios desde 2026-12-07, 17 días; regalo de fiestas, temporada",
+    "Encendedor eléctrico recargable VoltFire (dtodohogar.cl, 165 anuncios desde 2026-11-21) y ParriRoll cepillo eléctrico de parrilla (Faro Express, 36 anuncios desde 2026-12-08): precio no leído; el cepillo de parrilla ya se cayó el 2026-12-22 por MercadoLibre"
+   ],
+   "resumen": "Ronda de anunciantes sin candidatos, con MercadoLibre y AliExpress en pausa (no se abrieron); Alibaba pidió verificación en la primera búsqueda y se dejó. 9 búsquedas en la Biblioteca de Meta de Chile y 57 grupos leídos; los 4 dominios eran suplementos, cosméticos y lentes. Se cerraron 8: dos quedan en espera para mañana (juego de palabras con timbre E-031, con costo Dropi $5.500, y canasto parrillero E-032, sin costo al detalle) y 6 se caen (repelente solar: la tienda vende 3 por $52.990; kit de crochet; foco solar; 2 cosméticos; paños). Al revés: 3 medidos en Falabella, ninguno pasa."
   }
  ],
  "candidatos": [
