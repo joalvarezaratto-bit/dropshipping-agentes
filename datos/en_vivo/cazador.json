@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-22T21:32:37Z",
@@ -287,8 +287,8 @@
   },
   {
    "inicio": "2026-12-25T06:32:46Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-25T07:01:28Z",
+   "resumen": "1 candidato nuevo (C-043, clips para malla de sombra; falta mirar MercadoLibre). 5 productos cerrados con precios; MercadoLibre sin cupo hoy",
    "pasos": [
     {
      "hora": "2026-12-25T06:32:46Z",
@@ -305,6 +305,6 @@
    ]
   }
  ],
- "haciendo": "Espero el fin de la pausa de AliExpress (03:55) para ver el costo de 2 productos",
- "actualizado": "2026-12-25T06:41:44Z"
+ "haciendo": "1 candidato nuevo (C-043, clips para malla de sombra; falta mirar MercadoLibre). 5 productos cerrados con precios; MercadoLibre sin cupo hoy",
+ "actualizado": "2026-12-25T07:01:28Z"
 }
