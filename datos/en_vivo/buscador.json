@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "listo",
- "haciendo": "Sin productos esperando proveedor. Bolsa de viaje al vacío: tercer intento, no se llega a $16.700 con datos publicados; quedó un proveedor nuevo con mensaje listo",
- "actualizado": "2026-12-24T22:11:41Z",
+ "estado": "trabajando",
+ "haciendo": "Busco proveedores para el bidé (G-043) y los clips de malla (G-044)",
+ "actualizado": "2026-12-25T14:09:14Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -91,6 +91,17 @@
     {
      "hora": "2026-12-24T22:10:25Z",
      "que": "Tercer intento: busco la bolsa de viaje al vacío con bomba más barata"
+    }
+   ]
+  },
+  {
+   "inicio": "2026-12-25T14:09:14Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-25T14:09:14Z",
+     "que": "Busco proveedores para el bidé (G-043) y los clips de malla (G-044)"
     }
    ]
   }
