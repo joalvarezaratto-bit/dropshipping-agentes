@@ -2961,7 +2961,7 @@
     "con_llevas_2_pedido_promedio": 14478,
     "nota": "estimado"
    },
-   "estado": "descartado",
+   "estado": "busca_proveedor",
    "motivo": "Juez 2026-12-24: DESCARTAR. A $54.990 ningún proveedor pasa (máx $12.500 con IVA y envío; Xiamen Angel $10.914+IVA ya da $12.988); a $59.990 pasa con $15.190 pero quedaría sobre Bizoni con cupón ($59.491) y la prueba pasa el tope de $75.000.",
    "creado": "2026-12-22",
    "historial": [
@@ -2980,6 +2980,10 @@
     {
      "fecha": "2026-12-24",
      "nota": "Juez DESCARTAR + Abogado: no sobrevive. Se revive si hay costo final ≤ $12.500 con IVA y envío en ≤6 unidades, doble boquilla y T de 1/2\" confirmadas. Única puerta sin revisar: Lscolo (Alibaba, $8.201 desde 1 u, leído 2026-12-22 solo en listado; pasa si envío ≤ $2.300 por unidad)."
+    },
+    {
+     "fecha": "2026-12-25",
+     "nota": "Abogado (defender) reabre. Tarea Buscador (Mac, respetando cupo/pausas): 1) ficha Bienok: precio hoy, envío Santiago por 1-3 u., stock, factura, doble boquilla real, T de 1/2 pulgada, caja, material, quejas de fugas; 2) ficha_decision.py --precio 58990 y 59990 --sin_factura con costo+envío; 3) ¿Bizoni mantiene $69.990 y cupón $59.491?; 4) cómo se despacha contra entrega fuera de Dropi; 5) Lscolo/Aquatown si Ali/Alibaba no piden verificación. Vuelve al Juez solo si costo puesto ≤ $15.950 a $58.990 y prueba total ≤ $75.000; si no, descartar definitivo."
     }
    ],
    "filtro_ml": {
@@ -2999,7 +3003,8 @@
       "falta": []
      }
     ]
-   }
+   },
+   "defendido": "2026-12-25: reabierto. Errores del motivo: el MOQ 100 no es de Xiamen Angel (vende desde 2 unidades, $10.914 c/u sin IVA ni envío); el rival $59.491 es el precio con cupón en MercadoLibre (Bizoni sin cupón $69.990); solo se probaron $54.990 y $59.990, a $58.990 pasa con Bienok $15.190 (ESTIMADO a mano, falta correr ficha_decision). A $54.990 sigue sin pasar."
   },
   {
    "id": "G-044",
