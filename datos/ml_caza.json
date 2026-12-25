@@ -6299,7 +6299,12 @@
   "MLC436810": {
    "n": "Arte, Librería y Cordonería > Artículos de Cordonería > Artículos para Bisutería",
    "nivel": 3,
-   "total": 149956
+   "total": 149956,
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 12,
+   "fuera_por_precio": 4,
+   "utiles": 7
   },
   "MLC416582": {
    "n": "Arte, Librería y Cordonería > Artículos de Cordonería > Barras de Silicona",
@@ -7921,7 +7926,11 @@
   "MLC440050": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras",
    "nivel": 5,
-   "total": 700903
+   "total": 700903,
+   "primero": {
+    "f": "2026-12-25",
+    "por": "2026-12-25: las hojas Cepillos (MLC455131) y Otros (MLC455113) no tienen página de más vendidos ('Parece que esta página no existe'); Filtros (MLC455118) sí, con 6 productos"
+   }
   },
   "MLC455114": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Bolsas",
@@ -7945,19 +7954,21 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Cepillos",
    "nivel": 6,
    "total": 214173,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "repuestos de aspiradora cuestan afuera una fracción: kit Xiaomi S10 (cepillo + 2 laterales + 2 filtros + mopa) $5.855 puesto en Chile comprando 10; en MercadoLibre $19.990-21.900 sin confirmar"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455118": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Filtros",
    "nivel": 6,
    "total": 157707,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "kit filtros Dyson V7/V8 (pre + HEPA) cuesta $4.864 puesto en Chile comprando 10 (es.aliexpress.com/item/1005003717320954.html); en MercadoLibre se vio a $13.500-17.700, sin confirmar"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 6,
+   "fuera_por_precio": 0,
+   "utiles": 6
   },
   "MLC455116": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Mangueras",
@@ -7972,10 +7983,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Otros",
    "nivel": 6,
    "total": 128074,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "aquí van los kits de varias piezas: kit Xiaomi S10 $5.855 puesto en Chile comprando 10 (es.aliexpress.com/item/1005005571254012.html); en MercadoLibre $19.990-21.900, sin confirmar"
-   }
+   "ofrecida": "2026-12-25",
+   "leida": "2026-12-25",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC440054": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado",
@@ -8063,10 +8075,25 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 12990,
    "techo": 5196,
-   "techo_sin_factura": 4460
+   "techo_sin_factura": 4460,
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Organizador de Ropa Pequeña",
+     "c": 4000,
+     "unitario": 4000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:158810",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/158810/d1e1e09b-7d4b-40d4-b267-ed4462936830.png",
+     "pts": 1.1,
+     "stock": 200
+    }
+   ],
+   "cruzado": "2026-12-25"
   },
   {
    "id": "MLC49926205",
@@ -8201,7 +8228,7 @@
      "x": "24 CM"
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -8753,12 +8780,20 @@
    "cat": "MLC1621",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 17990,
    "techo": 7196,
    "techo_sin_factura": 6381,
    "prov": [],
-   "cruzado": "2026-12-23"
+   "cruzado": "2026-12-23",
+   "afuera_parecido": {
+    "c": 11186,
+    "url": "https://es.aliexpress.com/item/1005007184391528.html",
+    "nota": "toldo vela de malla HDPE beige, precio de lista (la medida más chica del aviso, menor que 3x5 m), 31 vendidos. Lo más barato de la búsqueda con forma de malla de sombra es una red de sombreado simple ",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $11.186 por unidad puesto en Chile (toldo vela de malla HDPE beige, precio de lista (la medida más chica del aviso, menor que ) y al precio del más vendido ($17.990) podría costar hasta $6.381; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC53539245",
@@ -8974,15 +9009,27 @@
    "prov": [
     {
      "de": "Dropi",
-     "n": "Foco Solar + Sensor de Movimiento 64 LED",
-     "c": 4400,
-     "unitario": 4400,
+     "n": "MINI FOCO SOLAR",
+     "c": 4240,
+     "unitario": 4240,
      "por": 1,
      "min": 1,
-     "url": "dropi:35281",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/35281/1729045969Antes%20(5).png",
-     "pts": 1.03,
-     "stock": 498
+     "url": "dropi:14397",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/14397/1780429083Captura%20de%20pantalla%202026-06-02%20a%20la(s)%2015.26.55-dropicup.png",
+     "pts": 1.2,
+     "stock": 446
+    },
+    {
+     "de": "Dropi",
+     "n": "Foco Led Solar- Tipo Camara",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:2374",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2374/17145782631714578263720dfgdfg720_1080x1080.jpeg",
+     "pts": 1.05,
+     "stock": 319
     },
     {
      "de": "chilemayoristas.cl",
@@ -8995,9 +9042,21 @@
      "img": "",
      "pts": 0.95,
      "x": "LED SOLAR SENSOR PARED"
+    },
+    {
+     "de": "Dropi",
+     "n": "Foco Solar 64 LED con Sensor",
+     "c": 4400,
+     "unitario": 4400,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:35280",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/35280/1729045844Antes%20(2).png",
+     "pts": 0.9,
+     "stock": 991
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9251,30 +9310,42 @@
    "prov": [
     {
      "de": "Dropi",
-     "n": "Foco Solar con sensor De Movimiento",
-     "c": 4990,
-     "unitario": 4990,
+     "n": "Pack Foco Solar Led Exterior Sensor M",
+     "c": 5000,
+     "unitario": 5000,
      "por": 1,
      "min": 1,
-     "url": "dropi:29588",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/29588/1723508449WhatsApp%20Image%202024-08-12%20at%208.15.36%20PM%20(1).jpeg",
-     "pts": 1.4,
-     "stock": 587
+     "url": "dropi:9990",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/9990/1704279589D_NQ_NP_2X_646102-MLC50866114306_072022-F.jpg",
+     "pts": 1.2,
+     "stock": 987
     },
     {
      "de": "Dropi",
-     "n": "Foco Solar Premium Con Sensor Movimiento",
+     "n": "Foco Led Solar Con Sensor De Movimiento",
      "c": 5990,
      "unitario": 5990,
      "por": 1,
      "min": 1,
-     "url": "dropi:18878",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18878/17119748237b771cc604366e68e366be86042c377d_480x480_4efb868a-d895-4673-acab-5b84fad235e3_720x720.webp",
-     "pts": 1.4,
-     "stock": 292
+     "url": "dropi:32958",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/32958/1727148900Captura%20de%20Pantalla%202024-09-24%20a%20la(s)%2000.28.46.png",
+     "pts": 1.2,
+     "stock": 1
+    },
+    {
+     "de": "Dropi",
+     "n": "MINI FOCO SOLAR",
+     "c": 4240,
+     "unitario": 4240,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:14397",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/14397/1780429083Captura%20de%20pantalla%202026-06-02%20a%20la(s)%2015.26.55-dropicup.png",
+     "pts": 1.2,
+     "stock": 446
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9425,7 +9496,7 @@
      "stock": 1395
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "piso": 15630,
    "piso_url": "https://listado.mercadolibre.cl/carpa-cubre-auto-felpa",
    "piso_fecha": "2026-12-23",
@@ -9575,12 +9646,25 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 24565,
    "techo": 8657,
    "techo_sin_factura": 7275,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Cargador De Bateria Para Coche 12v",
+     "c": 7500,
+     "unitario": 7500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:154124",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/154124/47416d39-a022-4632-b8f3-7ad6ee3ddcdb.jpg",
+     "pts": 1.05,
+     "stock": 1049
+    }
+   ],
+   "cruzado": "2026-12-25",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
@@ -9610,20 +9694,7 @@
    "venta": 13990,
    "techo": 5596,
    "techo_sin_factura": 4880,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "COMPRESOR INFLADOR DE AIRE",
-     "c": 6990,
-     "unitario": 6990,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:50687",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
-     "pts": 1.3,
-     "stock": 1
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-24",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
@@ -9889,54 +9960,54 @@
    "prov": [
     {
      "de": "Dropi",
-     "n": "Mini Compresor Aire Inflador Auto",
-     "c": 8000,
-     "unitario": 8000,
+     "n": "COMPRESOR DE AIRE PARA AUTO",
+     "c": 9300,
+     "unitario": 9300,
      "por": 1,
      "min": 1,
-     "url": "dropi:100283",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/100283/1771520128Screenshot%202026-02-19%20134904.png",
-     "pts": 1.4,
-     "stock": 90
+     "url": "dropi:68116",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/68116/1757535294Captura%20de%20pantalla%202025-09-10%20123314.png",
+     "pts": 1.3,
+     "stock": 358
     },
     {
      "de": "Dropi",
-     "n": "Mini compresor Inflador Portatil Auto",
-     "c": 6850,
-     "unitario": 6850,
+     "n": "COMPRESOR DE AIRE",
+     "c": 8500,
+     "unitario": 8500,
      "por": 1,
      "min": 1,
-     "url": "dropi:99796",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/99796/1771277587612P09mJzjL._AC_SL1500_.jpg",
-     "pts": 1.3,
-     "stock": 93
+     "url": "dropi:63552",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/63552/17533049181730574553021524.png",
+     "pts": 1.2,
+     "stock": 276
     },
     {
      "de": "Dropi",
-     "n": "COMPRESOR INFLADOR DE AIRE",
-     "c": 6990,
-     "unitario": 6990,
+     "n": "COMPRESOR DE AIRE PORTATIL",
+     "c": 8500,
+     "unitario": 8500,
      "por": 1,
      "min": 1,
-     "url": "dropi:50687",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
-     "pts": 1.3,
-     "stock": 1
+     "url": "dropi:156599",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/156599/9d345b00-04a7-403d-9179-d3c45d918b50.webp",
+     "pts": 1.2,
+     "stock": 119
     },
     {
      "de": "Dropi",
-     "n": "Compresor De Aire Para Autos",
-     "c": 8000,
-     "unitario": 8000,
+     "n": "MINI COMPRESOR DE AIRE",
+     "c": 9500,
+     "unitario": 9500,
      "por": 1,
      "min": 1,
-     "url": "dropi:37040",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/37040/1730574553021524.png",
-     "pts": 1.3,
-     "stock": 777
+     "url": "dropi:24473",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/24473/1717019385COMPRESOR1.webp",
+     "pts": 1.2,
+     "stock": 89
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10115,12 +10186,36 @@
      "url": "dropi:2182",
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2182/17266230581-6.png",
      "pts": 1.4,
-     "stock": 899,
+     "stock": 894,
      "visto": "igual",
      "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
+    },
+    {
+     "de": "Dropi",
+     "n": "Bandas Elásticas Ajustables Resistencia",
+     "c": 4990,
+     "unitario": 4990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:169657",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/169657/img_6a9ffe1b5cebd5.31868117_0.jpg",
+     "pts": 1.05,
+     "stock": 300
+    },
+    {
+     "de": "Dropi",
+     "n": "Bandas x3 De Ejercicio Para Fitness",
+     "c": 4000,
+     "unitario": 4000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:171020",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/171020/2c65a0c9-4b6d-4ed7-aeb9-ccaf8f9b7522.jpg",
+     "pts": 0.75,
+     "stock": 300
     }
    ],
-   "cruzado": "2026-12-24",
+   "cruzado": "2026-12-25",
    "distinto": {
     "p": 2264,
     "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
@@ -10207,10 +10302,19 @@
    "cat": "MLC1338",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18980,
    "techo": 7592,
-   "techo_sin_factura": 6788
+   "techo_sin_factura": 6788,
+   "afuera_parecido": {
+    "c": 14399,
+    "url": "https://es.aliexpress.com/item/1005013833511139.html",
+    "nota": "esterilla NBR de 185x61 cm y 10 mm (más delgada que la de 15 mm), precio de lista sin ventas a la vista. Las de 15 mm de tamaño completo se ven desde $26.299 (item 1005006690537138, nota 4,1) y $27.60",
+    "f": "2026-12-25"
+   },
+   "cerrado": "2026-12-25",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $14.399 por unidad puesto en Chile (esterilla NBR de 185x61 cm y 10 mm (más delgada que la de 15 mm), precio de lista sin vent) y al precio del más vendido ($18.980) podría costar hasta $6.788; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC66418530",
@@ -10567,8 +10671,57 @@
    "venta": 26400,
    "techo": 8947,
    "techo_sin_factura": 7518,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Mini Máquina de Coser Eléctrica",
+     "c": 7990,
+     "unitario": 7990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:12002",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/12002/1706040581151-1.png",
+     "pts": 1.3,
+     "stock": 47
+    },
+    {
+     "de": "Dropi",
+     "n": "Mini máquina de coser portátil",
+     "c": 7400,
+     "unitario": 7400,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:197753",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/197753/5cc107cf-34d1-4f31-bf9a-26b0b81a3c5b.jpg",
+     "pts": 1.2,
+     "stock": 496
+    },
+    {
+     "de": "Dropi",
+     "n": "Maquina De Coser Portatil Hogar",
+     "c": 7400,
+     "unitario": 7400,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:154752",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/154752/06ce7626-969c-43d8-9582-eb70de83dd0d.jpg",
+     "pts": 1.2,
+     "stock": 826
+    },
+    {
+     "de": "Dropi",
+     "n": "Máquina de coser portátil",
+     "c": 8990,
+     "unitario": 8990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:18558",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18558/17114729991.png",
+     "pts": 1.2,
+     "stock": 110
+    }
+   ],
+   "cruzado": "2026-12-25",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -11213,19 +11366,251 @@
    "venta": 12990,
    "techo": 5153,
    "techo_sin_factura": 4330
+  },
+  {
+   "id": "MLCU65584926",
+   "t": "Esponja Repuesto Para Thomas Biovac Aquafilter 1420 1220af",
+   "p": 8990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 1,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597
+  },
+  {
+   "id": "MLCU3338450295",
+   "t": "Filtro Y Bolsa Para Aspiradora Thomas Junior Th1216 Th1516",
+   "p": 37490,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 2,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 37490,
+   "techo": 14230,
+   "techo_sin_factura": 11958
+  },
+  {
+   "id": "MLCU3089367354",
+   "t": "15pk Filtros Aspiradora Para Thomas Aqua+antiallergy Pet",
+   "p": 8990,
+   "v": 500,
+   "nota": null,
+   "pos": 3,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597
+  },
+  {
+   "id": "MLCU3065542047",
+   "t": "Filtros Para Aspiradora Samsung Sc4580 Vc18m3110vb",
+   "p": 7990,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 4,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 7990,
+   "techo": 2376,
+   "techo_sin_factura": 1996
+  },
+  {
+   "id": "MLCU335464439",
+   "t": "Filtro Para Aspiradora Polvo Y Agua Einhell",
+   "p": 15990,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 5,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 15990,
+   "techo": 6396,
+   "techo_sin_factura": 5401,
+   "afuera_parecido": {
+    "c": 3650,
+    "url": "https://es.aliexpress.com/item/1005007328600448.html",
+    "nota": "1 bolsa de tela (filtro textil) para aspiradoras Einhell de polvo y agua, 73 vendidos, nota 4,9; es el tipo de filtro más simple. El kit de 3 filtros de espuma para BT-VC 1250 cuesta $4.865 (162 vendi",
+    "f": "2026-12-25"
+   }
+  },
+  {
+   "id": "MLCU390020049",
+   "t": "10pk Filtros Aspiradora Para Thomas Aqua+antiallergy Pet",
+   "p": 8443,
+   "v": 500,
+   "nota": null,
+   "pos": 6,
+   "cat": "MLC455118",
+   "com": 16.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "rep": true,
+   "venta": 8443,
+   "techo": 2699,
+   "techo_sin_factura": 2268
+  },
+  {
+   "id": "MLCU3294270835",
+   "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
+   "p": 9489,
+   "v": 500,
+   "nota": null,
+   "pos": 1,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 9489,
+   "techo": 3672,
+   "techo_sin_factura": 3086
+  },
+  {
+   "id": "MLC-1951209219",
+   "t": "Juego De Charms Para Hacer Pulseras 76 Uds Diy Para Niñas",
+   "p": 15811,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 2,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 15811,
+   "techo": 6324,
+   "techo_sin_factura": 5645
+  },
+  {
+   "id": "MLC-2685722004",
+   "t": "Set Bricolaje De Cuentas Kit Para Hacer Pulseras 1870+pzs",
+   "p": 15677,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 15677,
+   "techo": 6270,
+   "techo_sin_factura": 5589,
+   "afuera_parecido": {
+    "c": 5359,
+    "url": "https://es.aliexpress.com/item/1005005495588448.html",
+    "nota": "kit de cuentas de arcilla polimérica con letras, en caja; cantidad de piezas sin confirmar (el precio de lista es la opción más chica). En la misma búsqueda los kits de unas 2.000 piezas (2.000 a 2.22",
+    "f": "2026-12-25"
+   }
+  },
+  {
+   "id": "MLCU3677294596",
+   "t": "Kit Mostacillas Para Manualidades Con Caja Organizadora",
+   "p": 8490,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "pista",
+   "venta": 8490,
+   "techo": 2935,
+   "techo_sin_factura": 2466,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "CAJA ORGANIZADORA",
+     "c": 1568,
+     "unitario": 1568,
+     "por": 1,
+     "min": 4,
+     "url": "https://comprasaqui.cl/caja-organizadora-153699",
+     "img": "",
+     "pts": 1.0,
+     "x": "8,8 X 15 X 12,7 CM"
+    }
+   ],
+   "cruzado": "2026-12-25",
+   "prov_no": {
+    "https://comprasaqui.cl/caja-organizadora-153698": "CAJA ORGANIZADORA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
+    "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja"
+   }
+  },
+  {
+   "id": "MLCU88190690",
+   "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
+   "p": 11609,
+   "v": 1000,
+   "nota": null,
+   "pos": 8,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 11609,
+   "techo": 4616,
+   "techo_sin_factura": 3879
+  },
+  {
+   "id": "MLC84650681",
+   "t": "Juego De Charms Para Hacer Pulseras 117 Piezas Para Niñas",
+   "p": 14990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 11,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 14990,
+   "techo": 5996,
+   "techo_sin_factura": 5300
+  },
+  {
+   "id": "MLC78732501",
+   "t": "Kit para Hacer Pulseras y Joyería DIY con 4655 Piezas, Cuentas, Hilos de Bordar y Caja Org",
+   "p": 42990,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 12,
+   "cat": "MLC436810",
+   "com": 14.0,
+   "f": "2026-12-25",
+   "estado": "visto",
+   "venta": 42990,
+   "techo": 17196,
+   "techo_sin_factura": 15020
   }
  ],
  "resumen": {
   "fecha": "2026-12-25",
   "categorias": 1566,
-  "categorias_leidas": 23,
-  "productos_guardados": 131,
+  "categorias_leidas": 27,
+  "productos_guardados": 144,
   "con_piso": 24,
   "piso_confirmado": 12,
   "en_duda": 11,
-  "pistas_abiertas": 1,
+  "pistas_abiertas": 4,
   "para_buscar_afuera": 0,
-  "cerrados": 66,
+  "cerrados": 68,
   "a_la_mira": 0,
   "fuera_por_palabra": 103
  },
@@ -11251,7 +11636,7 @@
    }
   },
   "2026-12-25": {
-   "paginas": 0,
+   "paginas": 4,
    "busquedas": 20
   }
  },

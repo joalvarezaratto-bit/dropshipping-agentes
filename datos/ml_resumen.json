@@ -1,18 +1,18 @@
 {
  "fecha": "2026-12-25",
  "categorias": 1566,
- "categorias_leidas": 23,
- "productos_guardados": 131,
+ "categorias_leidas": 27,
+ "productos_guardados": 144,
  "con_piso": 24,
  "piso_confirmado": 12,
  "en_duda": 11,
- "pistas_abiertas": 1,
+ "pistas_abiertas": 4,
  "para_buscar_afuera": 0,
- "cerrados": 66,
+ "cerrados": 68,
  "a_la_mira": 0,
  "fuera_por_palabra": 103,
  "uso_hoy": {
-  "paginas": 0,
+  "paginas": 4,
   "busquedas": 20
  },
  "tope_dia": {
@@ -46,15 +46,26 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 37,
+  "productos_medidos": 41,
   "estados": {
    "caliente": 0,
    "tibia": 0,
-   "pocos datos": 10,
+   "pocos datos": 12,
    "fria": 6
   },
-  "duermen": 19,
+  "duermen": 17,
   "cats": [
+   {
+    "n": "Para Aspiradoras > Filtros",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 0.68,
+    "t": "Filtro Para Aspiradora Polvo Y Agua Einhell",
+    "costo": 3650,
+    "tope": 5401,
+    "clase": "parecido",
+    "falta": true
+   },
    {
     "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
     "estado": "pocos datos",
@@ -63,6 +74,17 @@
     "t": "Estuche Crochet Silicona Accesorios Para Tejer",
     "costo": 3059,
     "tope": 3197,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Artículos de Cordonería > Artículos para Bisutería",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 0.96,
+    "t": "Set Bricolaje De Cuentas Kit Para Hacer Pulseras 1870+pzs",
+    "costo": 5359,
+    "tope": 5589,
     "clase": "parecido",
     "falta": true
    },
@@ -89,24 +111,24 @@
     "falta": false
    },
    {
-    "n": "Deportes y Fitness > Fitness y Musculación",
+    "n": "Hogar y Muebles > Jardín y Aire Libre",
     "estado": "pocos datos",
-    "medidos": 5,
-    "veces": 1.85,
-    "t": "Set Mancuerna Ajustable 20kg Pesa Rusa, Barra Extensión Marc",
-    "costo": 15946,
-    "tope": 8641,
+    "medidos": 2,
+    "veces": 1.75,
+    "t": "Malla Rectangular Toldo Vela Sombra 3x5 Terraza Carpa Vela B",
+    "costo": 11186,
+    "tope": 6381,
     "clase": "parecido",
     "falta": false
    },
    {
-    "n": "Hogar y Muebles > Jardín y Aire Libre",
+    "n": "Deportes y Fitness > Fitness y Musculación",
     "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.9,
-    "t": "Columpio Sensorial Hamaca Niños Interior Y Exterio Con Cojín",
-    "costo": 8925,
-    "tope": 4699,
+    "medidos": 6,
+    "veces": 1.85,
+    "t": "Set Mancuerna Ajustable 20kg Pesa Rusa, Barra Extensión Marc",
+    "costo": 15946,
+    "tope": 8641,
     "clase": "parecido",
     "falta": false
    },
@@ -186,28 +208,6 @@
     "tope": 6028,
     "clase": "igual",
     "falta": false
-   },
-   {
-    "n": "Accesorios para Vehículos > Herramientas para Vehículos",
-    "estado": "fria",
-    "medidos": 3,
-    "veces": 3.1,
-    "t": "Compresor Inflador De Neumaticos Compresor Aire Portatil",
-    "costo": 17731,
-    "tope": 5721,
-    "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Souvenirs, Cotillón y Fiestas > Decoración para Fiestas",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 3.17,
-    "t": "Base Estructura Circular Arco De Globos Decoraciones Aro 2 M",
-    "costo": 14875,
-    "tope": 4695,
-    "clase": "igual",
-    "falta": false
    }
   ]
  },
@@ -268,16 +268,25 @@
   }
  ],
  "proximo": {
-  "n": 25,
+  "n": 23,
   "cuales": [
-   "Para Aspiradoras > Cepillos",
-   "Para Aspiradoras > Filtros",
-   "Para Aspiradoras > Otros"
+   "Repuestos y Accesorios > Para Aspiradoras",
+   "Para Cafeteras > Filtros Reutilizables",
+   "Para Costura y Bordado > Prensatelas"
   ],
-  "por": "repuestos de aspiradora cuestan afuera una fracción: kit Xiaomi S10 (cepillo + 2 laterales + 2 filtros + mopa) $5.855 puesto en Chile comprando 10; en MercadoLibre $19.990-21.900 sin confirmar"
+  "por": "2026-12-25: las hojas Cepillos (MLC455131) y Otros (MLC455113) no tienen página de más vendidos ('Parece que esta página no existe'); Filtros (MLC455118) sí, con 6 productos"
  },
  "nota": "De cada producto muy vendido se busca el mismo producto más barato que ya vende en MercadoLibre (ese sería nuestro precio) y cuánto cuesta conseguirlo afuera. Pasa si deja 20% y al menos $2.000 por venta, cuesta 40% del precio o menos y la compra de prueba cabe en $75.000. Sobre $60.000 se te pregunta antes.",
  "pendientes": [
+  {
+   "id": "MLC25707665",
+   "t": "Perchero Organizador Colgante de Ropa Doble Barra Tendedero Metálico Colgador Ro",
+   "p": 12990,
+   "piso": null,
+   "v": 5000,
+   "estado": "pista",
+   "url": "https://www.mercadolibre.cl/p/MLC25707665"
+  },
   {
    "id": "MLC26226231",
    "t": "Espejo Tocador Maquillaje Profesional Aumento Led Plegable Color Blanco",
@@ -340,15 +349,6 @@
    "v": 1000,
    "estado": "duda",
    "url": "https://articulo.mercadolibre.cl/MLC-1719316499-_JM"
-  },
-  {
-   "id": "MLC46418020",
-   "t": "Compresor de aire portatil a batería inflador de neumaticos color negro",
-   "p": 18930,
-   "piso": 13990,
-   "v": 5000,
-   "estado": "duda",
-   "url": "https://www.mercadolibre.cl/p/MLC46418020"
   }
  ],
  "ultimos": [
