@@ -7034,6 +7034,729 @@
    "pasa_escenario_medio": true,
    "no_pierde_en_pesimista": false,
    "resumen": "Con la calculadora nueva (envío real de Dropi) ningún proveedor encontrado pasa a $54.990: comprando 1 unidad en Chile a $14.790 se ganan $12.832 por venta en el escenario medio, pero el pesimista pierde $5.001 (tope $3.000); para pasar el costo debe ser $12.500 o menos. La única vía a ese costo es la fábrica Xiamen Angel (desde 2 unidades a CLP 10.914), pero su envío no está publicado y con envío estimado tampoco pasa; además el modelo de una boquilla está a $14.790 en MercadoLibre y Bizoni mismo vende ahí. Tarde: AliExpress al por menor parte en $25.500 y el más vendido está en $38.400 más IVA (la cuenta pierde); Made-in-China pide 100 unidades a US$10. Sigue sin aparecer nadie a $12.500 o menos: la única puerta es que Xiamen Angel conteste cuánto cobra el envío de 2 a 10 unidades."
+  },
+  {
+   "ganador": "G-043",
+   "fecha": "2026-12-25",
+   "nota": "Cuarta lectura (tarea del Abogado del 25-dic). Leído: ficha de Bienok en MercadoLibre, Bizoni (Shopify .json), Alibaba (búsqueda y fichas de Lscolo y Aquatown; cargó sin verificación). No leído: AliExpress (el aviso de los clips devolvió 'página no encontrada' y no se insistió), CJ (pide verificación humana, no se resolvió). ERROR DEL BUSCADOR: se abrieron 2 páginas de MercadoLibre (1 búsqueda y 1 ficha) con el cupo de búsquedas del día ya en 0; quedaron anotadas (22 de 20). No salió ninguna verificación. Punto 4 de la tarea (cómo despachar contra entrega fuera de Dropi) no se investigó.",
+   "proveedores": [
+    {
+     "origen": "chile",
+     "nombre": "Bienok, tienda oficial en MercadoLibre (compra de 1 a 3 unidades)",
+     "url": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+     "precio": 15190,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "'Llega gratis mañana sábado' a Santiago (leído 2026-12-25)",
+     "dias": "1 día; despacha dentro de 12 horas hábiles (descripción)",
+     "resenas": "5,0 con 10 opiniones; +100 vendidos; 9º en Cubre WC y Bidets; tienda con +100 mil ventas; ninguna queja en las 7 opiniones con texto",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+      "como": "solo por la plataforma (preguntas y chat de MercadoLibre)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "ABS + acero inoxidable + latón (ficha); manguera metálica",
+      "peso": "sin confirmar",
+      "medidas": "31,4 x 10,2 cm (ficha)",
+      "cierres_o_piezas": "doble boquilla (posterior y femenina), perilla lateral; caja: bidé, manguera metálica, conector en T, cinta de teflón. Medida de la T NO publicada (1/2 pulgada sin confirmar). No dice autolimpieza ni boquilla retráctil",
+      "quejas": "ninguna en 10 opiniones (pocas)",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "Bizoni anuncia doble boquilla retráctil con autolimpieza; Bienok anuncia doble boquilla y perilla, sin autolimpieza. Bizoni no publica material ni medidas"
+     },
+     "puntaje": 6,
+     "nota": "Factura: SÍ, publicada ('factura si lo requiere', se pide al comprar o por mensaje con RUT). Devolución gratis 30 días. Stock exacto no leído. Precio hoy $15.190 (tachado $15.990), igual que el 22-dic. Es un vendedor de MercadoLibre: sirve para una prueba de 1 a 3 unidades, no como proveedor estable. Puntaje: ganancia 4 (pasa a $58.990), factura 1, despacho 1; mismo modelo 0."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Lscolo (Xiamen) Health Technology Co., Ltd. (fabricante, 7 años, Verified, #7 en ventas de bidés)",
+     "url": "https://www.alibaba.com/product-detail/x_1600564168330.html",
+     "precio": 7773,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "NO publicado: 'Tarifa de envío y fecha de entrega por definir. Chatea con el proveedor' (probado con 1 y con 4 unidades)",
+     "dias": "no publicado",
+     "resenas": "tienda 4,7/5 (220); responde en ≤4 h; 100% despacho a tiempo; este producto sin reseñas",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://www.alibaba.com/product-detail/x_1600564168330.html",
+      "como": "solo por la plataforma (botón 'Chatea ahora' en la ficha de Alibaba)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "ABS (ficha)",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "boquilla de doble chorro con autolimpieza, perilla lateral; blanco o negro; qué trae la caja sin confirmar",
+      "quejas": "sin reseñas en la ficha",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo foto y texto de la ficha; 4 certificaciones de producto sin detalle visible"
+     },
+     "puntaje": 3,
+     "nota": "CLP 7.773 de 1 a 499 unidades (precio que Alibaba muestra en pesos, leído 2026-12-25; el 22-dic el listado decía $8.201). La puerta que dejó el Juez sigue SIN cerrar: el envío no se publica, hay que preguntarlo. Pasa si el envío es ≤ $2.300 por unidad (ESTIMADO: (7.773+2.300) x 1,19 = $11.987; a $58.990 sin factura la cuenta pasa)."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Xiamen Aquatown Technology Co., Ltd. (fabricante, 14 años, Verified, #2 en ventas de bidés)",
+     "url": "https://www.alibaba.com/product-detail/x_1600990643987.html",
+     "precio": 10343,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "NO publicado: 'por definir, chatea con el proveedor'",
+     "dias": "no publicado",
+     "resenas": "tienda 4,9/5 (327); 16.186 vendidos de esta ficha; responde en ≤2 h; 99,1% despacho a tiempo",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://www.alibaba.com/product-detail/x_1600990643987.html",
+      "como": "solo por la plataforma (botón 'Chatea ahora' en la ficha de Alibaba)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "ABS (ficha)",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "doble boquilla con autolimpieza, control giratorio; modelos SL13, SL12 y SL09",
+      "quejas": "sin reseñas en la ficha",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo ficha; 7 certificaciones de producto y 9 reportes de prueba listados, sin abrir"
+     },
+     "puntaje": 3,
+     "nota": "CLP 10.343 por unidad desde 1 (SL13/SL12/SL09). Más caro que Lscolo y que Xiamen Angel ($10.914 desde 2, lectura del 23-dic), pero es la fábrica con más ventas y más reportes de prueba. Logo propio desde 500 unidades."
+    }
+   ],
+   "retail_chile": [
+    {
+     "tienda": "Bizoni (tienda comprobada)",
+     "url": "https://bizoni.cl/products/instantbidet-bizoni-adaptador-bidet",
+     "precio": 69990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-25",
+     "nota": "sigue a $69.990 (tachado $89.990), negro y plateado. El cupón de $59.491 no se pudo revisar (habría sido otra página de MercadoLibre)"
+    },
+    {
+     "tienda": "MercadoLibre",
+     "url": "https://www.mercadolibre.cl/bidet-para-wc-mecanico-ajustable-doble-boquilla-con-control/up/MLCU3794334263",
+     "precio": 15190,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25"
+    }
+   ],
+   "mejor_chile": "Bienok en MercadoLibre, $15.190 con envío gratis y factura",
+   "mejor_afuera": "Lscolo (Alibaba), $7.773 desde 1 unidad, envío sin publicar",
+   "mensajes": [
+    {
+     "para": "Lscolo (Alibaba, botón 'Chatea ahora' en https://www.alibaba.com/product-detail/x_1600564168330.html)",
+     "idioma": "en",
+     "texto": "Hello, I sell in Chile (cash on delivery, online ads). I am interested in your non-electric bidet attachment with dual nozzle (this listing, white). Please tell me: 1) price for 4, 10 and 30 units; 2) shipping cost and time to Santiago, Chile by courier, for 4 units and for 10 units; 3) is it exactly the model in the photos, with two nozzles (rear and feminine) and self-cleaning? Please send a real video; 4) what is in the box: T-valve (1/2 inch?), hose, other adapters; 5) exact material of the nozzles and of the T-valve, and weight of the unit; 6) do you have a leak test report? 7) sample price; 8) warranty if items arrive broken or leak. Thank you."
+    },
+    {
+     "para": "Bienok (MercadoLibre, preguntas de la publicación)",
+     "idioma": "es",
+     "texto": "Hola. Me interesa el bidé de doble boquilla. Antes de comprar 3 unidades quiero confirmar: 1) ¿el conector en T es de 1/2 pulgada? ¿Trae algún adaptador para otras llaves de estanque? 2) ¿las boquillas son retráctiles y se limpian solas? 3) ¿tienen stock para 3 unidades y hacen precio por 10? 4) ¿emiten factura con mi RUT? 5) ¿qué garantía tiene si gotea o no calza con el WC? Gracias."
+    }
+   ],
+   "cuentas": {
+    "chile_58990": {
+     "modo": "dropi",
+     "precio_venta_clp": 58990,
+     "costo_unitario_puesto_clp": 15190,
+     "ganancia_por_venta_clp": 18357,
+     "margen_pct": 31.1,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 23213,
+       "margen_1_pct": 39.4,
+       "ganancia_pedido_promedio_con_oferta2_clp": 24677
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 15857,
+       "margen_1_pct": 26.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 17321
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -2240,
+       "margen_1_pct": -3.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -1817
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 22490,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82490,
+      "perdida_maxima_clp": 82490
+     }
+    },
+    "chile_59990": {
+     "modo": "dropi",
+     "precio_venta_clp": 59990,
+     "costo_unitario_puesto_clp": 15190,
+     "ganancia_por_venta_clp": 19197,
+     "margen_pct": 32.0,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 24053,
+       "margen_1_pct": 40.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": 25518
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 16697,
+       "margen_1_pct": 27.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": 18162
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -1449,
+       "margen_1_pct": -2.4,
+       "ganancia_pedido_promedio_con_oferta2_clp": -1027
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 22490,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82490,
+      "perdida_maxima_clp": 82490
+     }
+    },
+    "chile_58990_sin_factura": {
+     "modo": "dropi",
+     "precio_venta_clp": 58990,
+     "costo_unitario_puesto_clp": 15190,
+     "ganancia_por_venta_clp": 15931,
+     "margen_pct": 27.0,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 20787,
+       "margen_1_pct": 35.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 21524
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 13431,
+       "margen_1_pct": 22.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": 14169
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -2240,
+       "margen_1_pct": -3.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -1817
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 22490,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82490,
+      "perdida_maxima_clp": 82490
+     }
+    },
+    "chile_54990": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 15190,
+     "ganancia_por_venta_clp": 14995,
+     "margen_pct": 27.3,
+     "pasa": false,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 19851,
+       "margen_1_pct": 36.1,
+       "ganancia_pedido_promedio_con_oferta2_clp": 20812
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 12495,
+       "margen_1_pct": 22.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 13456
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -5401,
+       "margen_1_pct": -9.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": -5453
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": false,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 22490,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 82490,
+      "perdida_maxima_clp": 82490
+     }
+    },
+    "importar_lscolo_58990_ESTIMADO_envio_2300": {
+     "modo": "dropi",
+     "precio_venta_clp": 58990,
+     "costo_unitario_puesto_clp": 11987,
+     "ganancia_por_venta_clp": 19134,
+     "margen_pct": 32.4,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 23990,
+       "margen_1_pct": 40.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 25688
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 16634,
+       "margen_1_pct": 28.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 18332
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 963,
+       "margen_1_pct": 1.6,
+       "ganancia_pedido_promedio_con_oferta2_clp": 2347
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 19287,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 79287,
+      "perdida_maxima_clp": 79287
+     }
+    }
+   },
+   "resumen": "Con Bienok ($15.190, envío gratis, factura) la cuenta por venta pasa a $58.990 y $59.990 (gana $18.357 y $19.197; en el pesimista pierde $2.240 y $1.449), pero la prueba completa sale $82.490 según la calculadora (muestra $22.490 + anuncios $60.000): sobre el tope de $75.000 que puso el Abogado para volver al Juez. A $54.990 no pasa. Sigue sin confirmar que sea igual al de Bizoni (no dice autolimpieza ni la medida de la T) y Lscolo vende desde 1 unidad a $7.773 sin publicar el envío."
+  },
+  {
+   "ganador": "G-044",
+   "fecha": "2026-12-25",
+   "nota": "Primera lectura. Leído: Shopytic (Shopify .json), Alibaba (búsqueda y 3 fichas), Sodimac, MercadoLibre (1 búsqueda), Google y Ferretería Emanuel. No leído: AliExpress (el aviso 1005006894634831 devolvió 'página no encontrada'; no se insistió: el precio de AliExpress es el que leyó el Cazador hoy), CJ (verificación humana, no se resolvió), páginas de contacto de las fábricas de Alibaba (no cargaron), Falabella, Paris, Ripley, Líder y Easy (no se abrieron), mallasraschel.cl (no cargó), marienberg.cl (error 500). ERROR DEL BUSCADOR: la búsqueda en MercadoLibre se abrió con el cupo de búsquedas del día en 0; quedó anotada.",
+   "proveedores": [
+    {
+     "origen": "aliexpress",
+     "nombre": "Aviso 1005006894634831 (tienda no leída)",
+     "url": "https://es.aliexpress.com/item/1005006894634831.html",
+     "precio": 3501,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "no leído hoy por el Buscador",
+     "dias": null,
+     "resenas": "4,6; 1.000+ vendidos (dato del Cazador, 2026-12-25); reseñas de 1 a 3 estrellas sin leer",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://es.aliexpress.com/item/1005006894634831.html",
+      "como": "mensaje en la tienda de AliExpress (link de la tienda no leído)"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "sin confirmar",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "clip redondo negro con traba y argolla",
+      "quejas": "sin leer",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo foto"
+     },
+     "puntaje": 4,
+     "nota": "Dato del Cazador (ganadores.json, 2026-12-25), no releído: pack de 20 a $3.501 con IVA; 50 a $4.939 y 100 a $7.200 sin IVA. El Buscador no pudo abrir el aviso hoy. Sin factura chilena."
+    },
+    {
+     "origen": "chile",
+     "nombre": "Ferretería Emanuel",
+     "url": "https://ferreteriaemanuel.cl/tienda/materiales-de-construccion/mallas-y-alambres/mallas-y-alambre/broches-clips-para-malla-raschel/",
+     "precio": 120,
+     "moneda": "CLP",
+     "minimo": 1,
+     "envio_chile": "'Despacho a todo Chile' (costo no publicado)",
+     "dias": null,
+     "resenas": "sin reseñas",
+     "contacto": {
+      "web": "https://ferreteriaemanuel.cl",
+      "correo": null,
+      "whatsapp": "botón de WhatsApp en la ficha (número no leído)",
+      "telefono": "+56 9 6426 3958",
+      "instagram": null,
+      "como": "teléfono publicado arriba de la página y botón de WhatsApp en la ficha"
+     },
+     "mismo_modelo": "parecido",
+     "calidad": {
+      "material": "sin confirmar",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar",
+      "cierres_o_piezas": "sin confirmar: la foto no cargó, no se sabe si es el clip redondo o el de bisagra",
+      "quejas": "sin reseñas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "solo el nombre 'Broches Clips Para Malla Raschel'"
+     },
+     "puntaje": 5,
+     "nota": "$120 cada clip con IVA incluido, 275 disponibles (SKU 6568589, leído 2026-12-25): 60 clips = $7.200. Factura, garantía y plazo no publicados. Falta ver la foto para saber si es el mismo clip."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Nantong Aonie Trading Co., Ltd. (comercializadora, 9 años)",
+     "url": "https://www.alibaba.com/product-detail/x_1601168706143.html",
+     "precio": 104,
+     "moneda": "CLP",
+     "minimo": 100,
+     "envio_chile": "CLP 79.402 a 100.129 por 100 unidades (publicado)",
+     "dias": "entrega 9 de enero a 3 de marzo",
+     "resenas": "producto sin reseñas; responde en ≤7 h; 100% despacho a tiempo",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://www.alibaba.com/product-detail/x_1601168706143.html",
+      "como": "solo por la plataforma (botón 'Chatea ahora'); la página de contacto no cargó"
+     },
+     "mismo_modelo": "si",
+     "calidad": {
+      "material": "plástico (no dice cuál)",
+      "peso": "sin confirmar",
+      "medidas": "sin confirmar (la foto trae medidas, no se alcanzaron a leer)",
+      "cierres_o_piezas": "clip redondo negro con traba, 'Shade Cloth Heavy Duty Lock Grip', modelo Sk-521",
+      "quejas": "sin reseñas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "foto del mismo tipo de clip"
+     },
+     "puntaje": 2,
+     "nota": "CLP 104 por clip de 100 a 499; 94 de 500 a 999; 83 desde 1.000. Con el envío publicado, 100 clips salen a unos $900–1.100 cada uno puestos en Chile antes de IVA: mucho más caro que AliExpress o Chile en lotes chicos."
+    },
+    {
+     "origen": "alibaba",
+     "nombre": "Zhenjiang Rongfa Plastic Products Co., Ltd. (fabricante, 18 años, Verified)",
+     "url": "https://www.alibaba.com/product-detail/x_11000021372600.html",
+     "precio": 63,
+     "moneda": "CLP",
+     "minimo": 500,
+     "envio_chile": "no publicado: 'por definir, chatea con el proveedor'",
+     "dias": "no publicado",
+     "resenas": "tienda 4,7/5 (624); 210 vendidos; responde en ≤6 h; 96,9% despacho a tiempo",
+     "contacto": {
+      "correo": null,
+      "whatsapp": null,
+      "telefono": null,
+      "instagram": null,
+      "web": "https://www.alibaba.com/product-detail/x_11000021372600.html",
+      "como": "solo por la plataforma (botón 'Chatea ahora'); la página de contacto no cargó"
+     },
+     "mismo_modelo": "si",
+     "calidad": {
+      "material": "plástico (no dice cuál)",
+      "peso": "sin confirmar",
+      "medidas": "4 cm de diámetro x 11 cm (ficha)",
+      "cierres_o_piezas": "clip redondo negro con traba, modelo P6136",
+      "quejas": "sin reseñas",
+      "igual_que_el_caro": "sin confirmar",
+      "prueba": "foto del mismo tipo de clip puesto en malla; Shopytic no publica medidas"
+     },
+     "puntaje": 2,
+     "nota": "CLP 63 de 500 a 999; 52 de 1.000 a 4.999; 42 de 5.000 a 9.999; 32 desde 10.000. Es la única ficha que publica la medida. Mínimo 500 clips (unos $31.500 sin envío)."
+    }
+   ],
+   "retail_chile": [
+    {
+     "tienda": "MercadoLibre",
+     "url": "https://www.mercadolibre.cl/p/MLCU4077056062",
+     "precio": 6290,
+     "mismo_modelo": "parecido",
+     "fecha": "2026-12-25",
+     "nota": "'Ganchos Clips Para Malla Raschel Malla Sombra 50 Piezas', +100 vendidos (dato del listado https://listado.mercadolibre.cl/clips-malla-raschel-sombra; la ficha no se abrió, por eso 'parecido'; el link se armó con el código del listado). También: set de 20 clips de PVC Qrubber $4.490 (+100 vendidos, MLCU2867936769) y 10 clips para toldo $7.598 (MLC58099424)"
+    },
+    {
+     "tienda": "Sodimac (vendedor Mundo Ventas)",
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/150986305/ganchos-clips-para-malla-raschel-malla-sombra-50-negro/150986306",
+     "precio": 11990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-25",
+     "nota": "50 clips redondos negros, misma foto de catálogo que el clip de Shopytic; 'llega mañana'"
+    },
+    {
+     "tienda": "Sodimac (vendedor World Super Store, marca Kuangye)",
+     "url": "https://www.sodimac.cl/sodimac-cl/articulo/133230870/Set-De-20-Clips-De-Pvc-Para-Malla-Raschel-Negro/133230871",
+     "precio": 6990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-25",
+     "nota": "set de 20; también NEBLISUR 20 piezas $6.990 (artículo 150164605)"
+    },
+    {
+     "tienda": "Shopytic (la tienda que anuncia)",
+     "url": "https://www.shopytic.org/products/shade-grip-clips-de-fijaci-n-para-media-sombra-pack-100-unidades-100-mts",
+     "precio": 26990,
+     "mismo_modelo": "si",
+     "fecha": "2026-12-25",
+     "nota": "pack de 20, tachado $39.990"
+    },
+    {
+     "tienda": "Falabella, Paris, Ripley, Líder, Easy",
+     "url": "",
+     "precio": null,
+     "mismo_modelo": "no_hay",
+     "fecha": "2026-12-25",
+     "nota": "NO revisados en esta ronda (no significa que no lo tengan)"
+    }
+   ],
+   "mejor_chile": "Ferretería Emanuel, $120 por clip con IVA (60 = $7.200), tel. +56 9 6426 3958; falta confirmar que sea el clip redondo",
+   "mejor_afuera": "AliExpress 1005006894634831, pack de 20 a $3.501 con IVA (dato del Cazador)",
+   "mensajes": [
+    {
+     "para": "Ferretería Emanuel (WhatsApp de la ficha o tel. +56 9 6426 3958)",
+     "idioma": "es",
+     "texto": "Hola. Me interesan los Broches Clips Para Malla Raschel (SKU 6568589, $120 c/u). Antes de comprar quiero confirmar: 1) ¿es el clip redondo negro con traba y argolla? ¿Me puede mandar una foto real y la medida? 2) precio por 60, 300 y 600 unidades; 3) ¿dan factura? 4) stock y cada cuánto reponen; 5) en cuántos días despachan a Santiago y cuánto cuesta el envío; 6) material (¿PVC, HDPE, con protección UV?) y qué pasa si llegan rotos. Gracias."
+    },
+    {
+     "para": "Zhenjiang Rongfa (Alibaba, botón 'Chatea ahora' en https://www.alibaba.com/product-detail/x_11000021372600.html)",
+     "idioma": "en",
+     "texto": "Hello, I sell in Chile (online ads). I am interested in your round black shade cloth lock grip clips, model P6136 (4 cm x 11 cm). Please tell me: 1) price for 500, 1,000 and 3,000 pieces; 2) shipping cost and time to Santiago, Chile by courier; 3) exact material (PP, HDPE, PVC?) and is it UV stabilized? weight per piece; 4) is it exactly the model in the photos? Please send a real video; 5) can you pack them in plain bags of 20 with no logo? 6) sample price; 7) warranty if items arrive broken. Thank you."
+    }
+   ],
+   "cuentas": {
+    "chile_54990_pack60_ferreteria": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 7200,
+     "ganancia_por_venta_clp": 21710,
+     "margen_pct": 39.5,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 26566,
+       "margen_1_pct": 48.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": 29540
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 19210,
+       "margen_1_pct": 34.9,
+       "ganancia_pedido_promedio_con_oferta2_clp": 22184
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": 2589,
+       "margen_1_pct": 4.7,
+       "ganancia_pedido_promedio_con_oferta2_clp": 4934
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 14500,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 74500,
+      "perdida_maxima_clp": 74500
+     }
+    },
+    "importar_54990_pack60_aliexpress_ya_con_iva": {
+     "modo": "dropi",
+     "precio_venta_clp": 54990,
+     "costo_unitario_puesto_clp": 10503,
+     "ganancia_por_venta_clp": 17257,
+     "margen_pct": 31.4,
+     "pasa": true,
+     "escenarios": {
+      "optimista": {
+       "supuestos": {
+        "cpa": 5000,
+        "rechazo": 0.15,
+        "flete": 5700,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 22113,
+       "margen_1_pct": 40.2,
+       "ganancia_pedido_promedio_con_oferta2_clp": 23752
+      },
+      "medio": {
+       "supuestos": {
+        "cpa": 8000,
+        "rechazo": 0.2,
+        "flete": 7300,
+        "recaudo": 0.0,
+        "factura": true
+       },
+       "ganancia_1_clp": 14757,
+       "margen_1_pct": 26.8,
+       "ganancia_pedido_promedio_con_oferta2_clp": 16396
+      },
+      "pesimista": {
+       "supuestos": {
+        "cpa": 12000,
+        "rechazo": 0.3,
+        "flete": 8900,
+        "recaudo": 0.05,
+        "factura": false
+       },
+       "ganancia_1_clp": -714,
+       "margen_1_pct": -1.3,
+       "ganancia_pedido_promedio_con_oferta2_clp": 640
+      }
+     },
+     "pasa_escenario_medio": true,
+     "no_pierde_en_pesimista": true,
+     "perdida_max_pesimista_clp": 3000,
+     "plata": {
+      "muestra_clp": 17803,
+      "stock_clp": 0,
+      "unidades_stock": 0,
+      "anuncios_prueba_clp": 60000,
+      "total_a_poner_clp": 77803,
+      "perdida_maxima_clp": 77803
+     }
+    }
+   },
+   "resumen": "La cuenta pasa a $54.990 por 60 clips (costo $7.200 en Chile o $10.503 por AliExpress), pero el MISMO clip está mucho más barato que nuestro precio en tiendas grandes: 50 por $11.990 en Sodimac y 50 por $6.290 en MercadoLibre (60 clips ≈ $7.500–$14.400). Solo sobrevive si el Juez aplica la excepción 'tienda comprobada' por Shopytic (20 por $26.990, 99 anuncios desde agosto). Gana $21.710 por venta con el costo de Chile ($17.257 con AliExpress, que en el pesimista pierde $714); plata total de la prueba $74.500 (Chile) o $77.803 (AliExpress)."
   }
  ]
 }
