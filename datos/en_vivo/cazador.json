@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T09:32:44Z",
-   "fin": "2026-12-24T09:38:43Z",
-   "resumen": "Sin candidatos nuevos: 9 productos con muchos anuncios revisados, 8 cerrados y 1 en espera (soportes adhesivos) hasta poder mirar MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-24T09:32:44Z",
-     "que": "Ronda del Cazador: ver qué toca y qué sitios están en pausa"
-    },
-    {
-     "hora": "2026-12-24T09:32:50Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta"
-    },
-    {
-     "hora": "2026-12-24T09:36:33Z",
-     "que": "Revisando a fondo los 5 productos con más anuncios (costos en Dropi, mayoristas y Alibaba)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T12:32:49Z",
    "fin": "2026-12-24T12:41:41Z",
@@ -365,8 +346,19 @@
      "que": "MercadoLibre sin cupo: miro un producto afuera (AliExpress)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T21:31:52Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T21:31:52Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "0 candidatos: los 5 productos con más anuncios ya están en MercadoLibre a $3.000–7.000. Se abrieron 6 búsquedas de MercadoLibre sobre el tope del día (26 de 20).",
- "actualizado": "2026-12-26T18:36:18Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-26T21:31:52Z"
 }
