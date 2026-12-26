@@ -1,22 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T04:28:31Z",
-   "fin": "2026-12-23T04:30:06Z",
-   "resumen": "Sin candidatos nuevos; G-043 espera al Buscador",
-   "pasos": [
-    {
-     "hora": "2026-12-23T04:28:31Z",
-     "que": "Reviso candidatos nuevos y fichas pendientes"
-    },
-    {
-     "hora": "2026-12-23T04:28:48Z",
-     "que": "G-043 espera al Buscador (Mac); sin candidatos nuevos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T08:28:35Z",
    "fin": "2026-12-23T08:28:45Z",
@@ -237,8 +222,19 @@
      "que": "Turno: reviso planes y candidatos"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T12:28:37Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T12:28:37Z",
+     "que": "Reviso planes y candidatos del turno"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes; defensa de G-044: sigue descartado",
- "actualizado": "2026-12-26T08:30:20Z"
+ "haciendo": "Reviso planes y candidatos del turno",
+ "actualizado": "2026-12-26T12:28:37Z"
 }
