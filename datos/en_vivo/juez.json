@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T00:28:34Z",
@@ -225,8 +225,8 @@
   },
   {
    "inicio": "2026-12-26T04:28:40Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T04:30:41Z",
+   "resumen": "G-043 y G-044 descartados; clase de Escuela guardada",
    "pasos": [
     {
      "hora": "2026-12-26T04:28:40Z",
@@ -239,6 +239,6 @@
    ]
   }
  ],
- "haciendo": "Espero a Escuela, Juez y Abogado",
- "actualizado": "2026-12-26T04:29:04Z"
+ "haciendo": "G-043 y G-044 descartados; clase de Escuela guardada",
+ "actualizado": "2026-12-26T04:30:41Z"
 }
