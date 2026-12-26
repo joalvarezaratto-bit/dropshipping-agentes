@@ -1,18 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T00:32:43Z",
-   "fin": "2026-12-24T00:36:23Z",
-   "resumen": "Sin cupo de MercadoLibre: 7 productos mirados en AliExpress, ninguno da; 0 a la mira",
-   "pasos": [
-    {
-     "hora": "2026-12-24T00:32:43Z",
-     "que": "Ronda de MercadoLibre: mirar afuera (AliExpress y Alibaba) lo más vendido"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T03:33:15Z",
    "fin": "2026-12-24T03:47:57Z",
@@ -349,8 +338,19 @@
      "que": "Reviso en MercadoLibre y AliExpress los productos de la lista de espera que vencieron"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T12:31:49Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T12:31:49Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "1 candidato: varilla enfriadora de vino en pack de 2 (C-044), con alerta por MercadoLibre a $4.250; 8 de la lista de espera pasan a mañana por falta de cupo",
- "actualizado": "2026-12-26T09:37:31Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-26T12:31:49Z"
 }
