@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T12:28:42Z",
-   "fin": "2026-12-23T12:28:58Z",
-   "resumen": "Sin candidatos nuevos; Cazador sin correr hace 12 h",
-   "pasos": [
-    {
-     "hora": "2026-12-23T12:28:42Z",
-     "que": "Reviso candidatos nuevos y fichas pendientes"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T16:28:42Z",
    "fin": "2026-12-23T16:30:20Z",
@@ -233,8 +222,19 @@
      "que": "Reviso planes, candidatos y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T20:28:33Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T20:28:33Z",
+     "que": "Reviso planes, candidatos y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes; G-045 defendido, sigue descartado",
- "actualizado": "2026-12-26T16:30:07Z"
+ "haciendo": "Reviso planes, candidatos y fichas",
+ "actualizado": "2026-12-26T20:28:33Z"
 }
