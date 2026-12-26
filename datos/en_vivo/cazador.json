@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-24T12:32:49Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2026-12-26T21:31:52Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T21:34:31Z",
+   "resumen": "Sin productos nuevos: 1 cerrado mirando afuera y 4 de mayorista que no dan; MercadoLibre sin cupo hoy",
    "pasos": [
     {
      "hora": "2026-12-26T21:31:52Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin cupo hoy: miro precios afuera y parto del mayorista",
- "actualizado": "2026-12-26T21:31:59Z"
+ "haciendo": "Sin productos nuevos: 1 cerrado mirando afuera y 4 de mayorista que no dan; MercadoLibre sin cupo hoy",
+ "actualizado": "2026-12-26T21:34:31Z"
 }
