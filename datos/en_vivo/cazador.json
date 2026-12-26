@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T06:32:46Z",
-   "fin": "2026-12-24T06:36:30Z",
-   "resumen": "MercadoLibre en pausa: 11 productos mirados en AliExpress, 7 cerrados, 4 siguen, ninguno a la mira",
-   "pasos": [
-    {
-     "hora": "2026-12-24T06:32:46Z",
-     "que": "MercadoLibre en pausa: miro en AliExpress hasta 12 productos de la fila"
-    },
-    {
-     "hora": "2026-12-24T06:36:12Z",
-     "que": "Anotando los costos de AliExpress de 11 productos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T09:32:44Z",
    "fin": "2026-12-24T09:38:43Z",
@@ -361,8 +346,19 @@
      "que": "Sin cupo en MercadoLibre hoy: miro precios afuera y parto del mayorista"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T18:31:50Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T18:31:50Z",
+     "que": "Reviso qué ronda toca y si hay pausas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin cupo en MercadoLibre: 1 producto cerrado afuera y 3 del mayorista medidos, ninguno pasa",
- "actualizado": "2026-12-26T15:36:34Z"
+ "haciendo": "Reviso qué ronda toca y si hay pausas",
+ "actualizado": "2026-12-26T18:31:50Z"
 }
