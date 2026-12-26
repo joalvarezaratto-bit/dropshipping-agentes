@@ -195,7 +195,7 @@ PROHIBIDO = re.compile(
     r"\bcaf[ée] (?:en granos?|de grano|molido|instant[áa]neo|soluble|tostado|descafeinado|liofilizado)|granos? de caf[ée]|"
     r"\bcaf[ée]\b(?=.*\b\d+ ?(?:g|gr|grs|kg|gramos)\b)|"
     r"\bcomidas?\b|\balimentos?\b|\bsnacks?\b|\bems\b|\btens\b|"
-    r"electroest|ortop[ée]dic|\bm[ée]dic[oa]s?\b|medicament|medicinal|terap[ée]ut|pesta[ñn]|perfume|shampoo|champ[úu]|\barmas?\b|cuchill|navaja|"
+    r"electroest|ortop[ée]dic|\bm[ée]dic[oa]s?\b|medicament|medicinal|terap[ée]ut|pesta[ñn]|perfume|shampoo|champ[úu]|\barmas?\b|cuchill(?!as?\b(?=.*\b(?:jugueras?|licuadoras?|aspas|acople|oster|procesador(?:a|as|es)?|minipimer|batidoras?)\b))|navaja|"
     r"vape|cigarr|sexual|er[óo]tic|vibrador|\baceites?\b|detergente|papel higi|toalla de papel|"
     r"\bpa[ñn]al(?:es)?\b|sabanilla|mascarilla|\bjab[óo]n(?:es)?\b|desodorante|"
     r"antiparasit|pipeta|pastilla|gomitas|prote[ií]na|creatina|zapatillas?\b(?! el[ée]ctric)|polera|pantal[óo]n|calcet|chaqueta|\bvestidos?\b|"

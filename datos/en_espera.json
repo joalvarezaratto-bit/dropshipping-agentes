@@ -616,8 +616,14 @@
    "buscar": "MLC78732501",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: piso $8.590 (kit de 6.500 piezas de arcilla, +100 vendidos, https://www.mercadolibre.cl/up/MLCU4377245082), aguanta $2.528 y afuera un kit de 3.700 cuesta $8.211"
+    }
+   ],
+   "resultado": "nada: piso $8.590 (kit de 6.500 piezas de arcilla, +100 vendidos, https://www.mercadolibre.cl/up/MLCU4377245082), aguanta $2.528 y afuera un kit de 3.700 cuesta $8.211"
   },
   {
    "id": "E-040",
@@ -658,6 +664,18 @@
    "buscar": "linterna táctica",
    "pais": "CL",
    "url": "https://coloresshop.com/products/linterna-tactica",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-043",
+   "nombre": "Set de cuentas para pulseras 1.870+ piezas (MLC-2685722004)",
+   "anotado": "2026-12-26",
+   "revisar": "2026-12-30",
+   "motivo": "falta un aviso de afuera del mismo kit con 100+ vendidos y nota 4,5+: el 26-dic el kit de arcilla 1005005495588448 (https://es.aliexpress.com/item/1005005495588448.html) cuesta $5.359 a $6.664 con IVA según la opción (10 opciones numeradas, sin decir cuántas piezas trae cada una), 33 vendidos y sin nota; al precio del más vendido ($15.677) aguanta $5.589. En MercadoLibre no salió otro kit igual con 100+ vendidos (26-dic)",
+   "buscar": "MLC-2685722004",
+   "pais": "CL",
+   "url": null,
    "estado": "esperando",
    "historial": []
   }

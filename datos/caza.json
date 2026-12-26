@@ -5416,6 +5416,49 @@
     "Cargador de batería 12/24 V (MLCU3050003061): queda la pista Dropi 154124 a $7.500 (foto: cargador de 10 A); falta comparar con la ficha"
    ],
    "resumen": "Ronda de MercadoLibre sin productos a la mira. 3 pisos de la lista de espera caen (alfombrilla $4.254, pintura diamante $4.390, kit Xiaomi sin ventas), bolsas Karcher cierra por piso ($7.490) y afuera cierran filtro Einhell ($23.443), estuche de crochet ($7.497) y bolsas Electrolux ($5.500). Se usaron 4 páginas, 10 búsquedas y 4 vistazos de AliExpress, sin verificaciones."
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "03:31",
+   "tipo": "mercadolibre",
+   "mercadolibre": {
+    "categorias": [
+     "MLC430156",
+     "MLC455116",
+     "MLC430155",
+     "MLC161223"
+    ],
+    "guardados": 12,
+    "pistas": 15,
+    "pisos": 7,
+    "afuera": 6,
+    "a_la_mira": []
+   },
+   "fuentes": [
+    "mercadolibre",
+    "aliexpress",
+    "falabella"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 29,
+   "fuera_por_precio": 15,
+   "espera": [
+    "E-039",
+    "E-043"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "candidatos": [],
+   "debiles": [
+    "Set de cuentas para pulseras 1.870+ piezas (MLC-2685722004): afuera $5.359–6.664 según opción, aguanta $5.589; el aviso tiene 33 vendidos y no dice cuántas piezas trae cada opción (E-043)",
+    "Jarro de vidrio redondo Oster BLSTKAG (MLC63126141), cuchilla Oster Xpert (MLC37266951) y film empavonado 1 m x 5 m (MLCU3300121179): piso en duda, falta abrir las fichas",
+    "Boquilla de aspiradora (MLCU63317683): sigue faltando leer su ficha de MercadoLibre"
+   ],
+   "resumen": "Ronda de MercadoLibre sin productos a la mira. Se leyeron 4 categorías (cuchillas, mangueras y vasos de licuadora o aspiradora, y vinilos; la de mangueras no mostró lista): 12 guardados; la palabra «cuchill» botaba las cuchillas de licuadora y se corrigió en ml_caza.py. 5 búsquedas de MercadoLibre (quedan 2 hoy) y sin verificación. Cerrados 6 por costo: vaso de vidrio Oster (piso $11.210, afuera $9.520, aguanta $3.487), kit de pulseras 4.655 piezas (piso real $8.590 por un kit de 6.500; afuera $8.211), 10 bolsas Einhell ($7.482 contra $4.599), kit de cautín con tester ($5.950 contra $4.249), filtro Thomas ($30.702 contra $11.958) y 2 cuchillas de poca venta; el amperímetro Uni-T se cerró por marca. AliExpress: 3 vistazos y 2 a fondo, sin verificación. Cacería al revés: juego de 48 dinosaurios de Solo Mayorista da NO (Falabella $8.990, pasa desde $18.690). Los 8 planes siguen caídos: 0 LISTO."
   }
  ],
  "candidatos": [

@@ -148,7 +148,12 @@
   "MLC161223": {
    "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Vinilos Decorativos",
    "nivel": 3,
-   "total": 147397
+   "total": 147397,
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 19,
+   "fuera_por_precio": 13,
+   "utiles": 4
   },
   "MLC116339": {
    "n": "Hogar y Muebles > Adornos y Decoración del Hogar > Árboles y Adornos de Navidad",
@@ -7855,10 +7860,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Cuchillas",
    "nivel": 6,
    "total": 17154,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 6,
+   "fuera_por_precio": 2,
+   "utiles": 4
   },
   "MLC431067": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Tapas para Licuadoras",
@@ -7873,10 +7879,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Vasos",
    "nivel": 6,
    "total": 13122,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 4,
+   "fuera_por_precio": 0,
+   "utiles": 4
   },
   "MLC392009": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Procesadoras y Batidoras",
@@ -7999,10 +8006,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Mangueras",
    "nivel": 6,
    "total": 15318,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455113": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Otros",
@@ -11446,11 +11454,20 @@
    "cat": "MLC455118",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 37490,
    "techo": 14230,
-   "techo_sin_factura": 11958
+   "techo_sin_factura": 11958,
+   "afuera_parecido": {
+    "c": 30702,
+    "url": "https://es.aliexpress.com/item/1005008941996390.html",
+    "nota": "1 filtro HEPA de cartucho para Thomas 1216/1516/1520/1616, sin bolsa (trae menos), 14 vendidos; es el único aviso para Thomas de la búsqueda",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $30.702 por unidad puesto en Chile (1 filtro HEPA de cartucho para Thomas 1216/1516/1520/1616, sin bolsa (trae menos), 14 vend) y al precio del más vendido ($37.490) podría costar hasta $11.958; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3089367354",
@@ -11646,16 +11663,30 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
-   "venta": 42990,
-   "techo": 17196,
-   "techo_sin_factura": 15020,
+   "estado": "cerrado",
+   "venta": 8590,
+   "techo": 3009,
+   "techo_sin_factura": 2528,
    "afuera_parecido": {
     "c": 8211,
     "url": "https://es.aliexpress.com/item/1005011688577966.html",
-    "nota": "juego de 3.700 cuentas de arcilla polimérica de 6 mm en caja de 24 compartimentos (131 vendidos, nota 4,9): trae menos piezas que el de 4.655; precio de portada, falta leer sus opciones. Búsqueda: htt",
-    "f": "2026-12-25"
-   }
+    "nota": "visto el 25-dic: 3.700 cuentas de arcilla de 6 mm, caja de 24 compartimentos (menos piezas que las 6.500 del piso)",
+    "f": "2026-12-26"
+   },
+   "piso": 8590,
+   "piso_url": "https://listado.mercadolibre.cl/kit-hacer-pulseras-cuentas-arcilla",
+   "piso_fecha": "2026-12-26",
+   "igual": "mejor",
+   "igual_nota": "ficha leída 26-dic: 4.800+ cuentas de arcilla de 6 mm en 24 colores + 900 letras + accesorios, caja de 48 compartimentos: 6.500 piezas, más que las 4.655 del más vendido, y cuesta menos",
+   "rival": {
+    "id": "MLC4210790484",
+    "t": "Juego De Cuentas 24 Colores Y Letras 6500 Kit Hacer Pulseras",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "cerrado": "2026-12-26",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.211 por unidad puesto en Chile (visto el 25-dic: 3.700 cuentas de arcilla de 6 mm, caja de 24 compartimentos (menos piezas) y a $8.590, que es a lo que ya se vende, podría costar hasta $2.528; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC21773028",
@@ -11772,17 +11803,20 @@
    "cat": "MLC440050",
    "com": 16.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 13986,
    "techo": 5472,
    "techo_sin_factura": 4599,
    "afuera_parecido": {
-    "c": 3741,
+    "c": 7482,
     "url": "https://es.aliexpress.com/item/1005009473395549.html",
-    "nota": "5 bolsas de 20 L para Einhell BT-VC 1250 S (la mitad de las 10 del de MercadoLibre), 9 vendidos, sin nota; avisos de 5/10 bolsas con ventas desde $12.971 con IVA la opción más chica (https://es.aliexp",
+    "nota": "el aviso solo vende paquetes de 5 bolsas (47x30 cm, Einhell BT-VC1250S) a 3.741 con IVA: 10 bolsas son 2 paquetes = 7.482; 9 vendidos, sin nota. Los avisos de 10 bolsas con ventas parten en 12.971",
     "f": "2026-12-26"
-   }
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.482 por unidad puesto en Chile (el aviso solo vende paquetes de 5 bolsas (47x30 cm, Einhell BT-VC1250S) a 3.741 con IVA: 1) y al precio del más vendido ($13.986) podría costar hasta $4.599; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3353815281",
@@ -12379,10 +12413,19 @@
    "cat": "MLC455200",
    "com": 14.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 12490,
    "techo": 4996,
-   "techo_sin_factura": 4249
+   "techo_sin_factura": 4249,
+   "afuera_parecido": {
+    "c": 5950,
+    "url": "https://es.aliexpress.com/item/4000211425153.html",
+    "nota": "kit de cautín JCD con multímetro digital (21 vendidos, sin nota): el kit con tester más barato de la búsqueda; el siguiente con tester cuesta 7.259. Accesorios sin contar",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $5.950 por unidad puesto en Chile (kit de cautín JCD con multímetro digital (21 vendidos, sin nota): el kit con tester más ba) y al precio del más vendido ($12.490) podría costar hasta $4.249; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3163167205",
@@ -12424,10 +12467,13 @@
    "cat": "MLC455200",
    "com": 14.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 40752,
    "techo": 16300,
-   "techo_sin_factura": 14079
+   "techo_sin_factura": 14079,
+   "resultado": "nada: marca conocida (Uni-T)",
+   "cerrado": "2026-12-26",
+   "prov": []
   },
   {
    "id": "MLC-1802512335",
@@ -12488,21 +12534,313 @@
    "venta": 35492,
    "techo": 14123,
    "techo_sin_factura": 11868
+  },
+  {
+   "id": "MLCU3130350670",
+   "t": "Para Piolet Oster De 4 O 6 Filos + Kit De Accesorios",
+   "p": 11099,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 6,
+   "cat": "MLC430156",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "rep": true,
+   "venta": 11099,
+   "techo": 4097,
+   "techo_sin_factura": 3443
+  },
+  {
+   "id": "MLCU2930125218",
+   "t": "Vaso Vidrio Cuadrado Para Juguera Licuadora Oster Y Tapa",
+   "p": 11400,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC430155",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 11210,
+   "techo": 4150,
+   "techo_sin_factura": 3487,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA283564": "Vaso de vidrio: es un vaso para tomar; el más vendido es el jarro de vidrio de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA283567": "Vaso de vidrio: es un vaso para tomar; el más vendido es el jarro de vidrio de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: son vasos para tomar; el más vendido es el jarro de vidrio de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA283565": "Vaso de vidrio: son vasos para tomar; el más vendido es el jarro de vidrio de una juguera Oster"
+   },
+   "piso": 11210,
+   "piso_url": "https://listado.mercadolibre.cl/vaso-vidrio-juguera-oster",
+   "piso_fecha": "2026-12-26",
+   "igual": "si",
+   "igual_nota": "los dos: jarro de vidrio cuadrado con tapa, compatible con juguera Oster; modelos exactos y capacidad sin leer en ficha",
+   "rival": {
+    "id": "MLC2842273954",
+    "t": "Vaso Vidrio Cuadrado Y Tapa Compatible Con Licuadora Oster",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "afuera_parecido": {
+    "c": 9520,
+    "url": "https://es.aliexpress.com/item/1005010728063366.html",
+    "nota": "jarro de vidrio de 6 tazas con tapa para Oster Osterizer clásica (20 vendidos); hasta un vaso mini de plástico cuesta 6.426 con IVA (1005009373066815)",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.520 por unidad puesto en Chile (jarro de vidrio de 6 tazas con tapa para Oster Osterizer clásica (20 vendidos); hasta un v) y a $11.210, que es a lo que ya se vende, podría costar hasta $3.487; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLC63126141",
+   "t": "Repuesto Jarro Vidrio Para Juguera Oster Blstkag",
+   "p": 11990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC430155",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "duda",
+   "rep": true,
+   "venta": 11381,
+   "techo": 4231,
+   "techo_sin_factura": 3556,
+   "piso": 11381,
+   "piso_url": "https://listado.mercadolibre.cl/vaso-vidrio-juguera-oster",
+   "piso_fecha": "2026-12-26",
+   "igual": "duda",
+   "igual_nota": "el barato es redondo con tapa para Oster BLSTMG; el más vendido dice BLSTKAG: falta ver en las fichas si son el mismo jarro",
+   "rival": {
+    "id": "MLC2046356609",
+    "t": "Vaso De Vidrio Con Tapa Para Juguera Redondo Oster Blstmg",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov": []
+  },
+  {
+   "id": "MLCU3997712145",
+   "t": "Vaso Para Licuadora Juguera Thomas Th-501v Y Th-510vi",
+   "p": 12300,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 3,
+   "cat": "MLC430155",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "rep": true,
+   "venta": 12300,
+   "techo": 4669,
+   "techo_sin_factura": 3924,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "prov_no": {
+    "dropi:4530": "MINI LICUADORA JUGUERA PORTATIL: es una mini licuadora portátil; el más vendido es el vaso de repuesto de una juguera Thomas"
+   }
+  },
+  {
+   "id": "MLCU3894601492",
+   "t": "Vaso De Vidrio Redondo Completo Para Juguera Oster",
+   "p": 24985,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 4,
+   "cat": "MLC430155",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "rep": true,
+   "venta": 24985,
+   "techo": 8273,
+   "techo_sin_factura": 6952,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA133218": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA283552": "Vaso de vidrio: son vasos para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA133215": "VASO DE VIDRIO: son vasos para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster"
+   }
+  },
+  {
+   "id": "MLCU3848992507",
+   "t": "Vinilos Para Ventanas Con Efecto Espejo Lámina 6m*1m",
+   "p": 19990,
+   "v": 100,
+   "nota": 4.5,
+   "pos": 6,
+   "cat": "MLC161223",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 19990,
+   "techo": 6369,
+   "techo_sin_factura": 5352
+  },
+  {
+   "id": "MLCU3300121179",
+   "t": "Empavonado Para Vidrios Privacidad Opaco Film 1m*5m",
+   "p": 13990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC161223",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "duda",
+   "venta": 6800,
+   "techo": 1687,
+   "techo_sin_factura": 1418,
+   "piso": 6800,
+   "piso_url": "https://listado.mercadolibre.cl/empavonado-vidrios-film-1m-5m",
+   "piso_fecha": "2026-12-26",
+   "igual": "duda",
+   "igual_nota": "el más vendido es de 1 m x 5 m; el de 6.800 no dice medida en el título. Los que sí dicen medida son más chicos: 60 cm x 5 m a 7.888 (100+) y 8.443 (500+), 60 cm x 3 m a 5.588 (1000+)",
+   "rival": {
+    "id": "MLC932278564",
+    "t": "Lamina Para Vidrios Rollo Film Empavonado Ventana Vinilo",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov": []
+  },
+  {
+   "id": "MLCU356992647",
+   "t": "Vinilo Para Vidrio Films Empavonado Autoadhesivo Ventana 3m",
+   "p": 8599,
+   "v": 500,
+   "nota": null,
+   "pos": 14,
+   "cat": "MLC161223",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 8599,
+   "techo": 3015,
+   "techo_sin_factura": 2534
+  },
+  {
+   "id": "MLCU3294239011",
+   "t": "Cortinas Blackout 420d Revestidas De Plata 1.45*2m",
+   "p": 11727,
+   "v": 100,
+   "nota": 4.5,
+   "pos": 17,
+   "cat": "MLC161223",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 11727,
+   "techo": 4675,
+   "techo_sin_factura": 3929
+  },
+  {
+   "id": "MLC72188322",
+   "t": "Cuchilla Para Oster Reversible 6 Aspas + Kit Acople + Base",
+   "p": 10073,
+   "v": 100,
+   "nota": 4.4,
+   "pos": 2,
+   "cat": "MLC430156",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "rep": true,
+   "piso": 6595,
+   "piso_url": "https://listado.mercadolibre.cl/cuchilla-juguera-oster-acople",
+   "piso_fecha": "2026-12-26",
+   "igual": "duda",
+   "igual_nota": "el más vendido: cuchilla reversible de 6 aspas + kit acople + base; el barato: cuchilla + base + tapa, sin decir aspas ni acople",
+   "rival": {
+    "id": "MLC1549387591",
+    "t": "Piezas Blender Cuchilla Base Tapa Para Oster Osterizer",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "venta": 6595,
+   "techo": 1379,
+   "techo_sin_factura": 1159,
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: vende poco (+100) y ningún proveedor guardado lo tiene bajo $3.608, que es lo que podría costar vendiéndolo al precio del más vendido. El parecido más barato está a $6.595 (Piezas Blender Cuchilla Base Tapa Para Oster Oster), sin confirmar que sea el mismo"
+  },
+  {
+   "id": "MLC37266951",
+   "t": "Cuchilla Oster Xpert de Acero Inoxidable para Picar Hielo",
+   "p": 14450,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 3,
+   "cat": "MLC430156",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "duda",
+   "rep": true,
+   "piso": 7480,
+   "piso_url": "https://listado.mercadolibre.cl/cuchilla-juguera-oster-acople",
+   "piso_fecha": "2026-12-26",
+   "igual": "duda",
+   "igual_nota": "el más vendido es la cuchilla de la línea Xpert (puede ser original Oster); el barato es de 4 aspas picahielo para Oster clásica: falta ver en fichas si calzan en el mismo vaso. Hay genéricas a 3.693 y 5.490 con 500+ y 1000+ vendidos",
+   "rival": {
+    "id": "MLC1975403073",
+    "t": "Cuchilla Cortador Oster Para Licuadora 4 Aspas Picahielo",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "venta": 7480,
+   "techo": 2011,
+   "techo_sin_factura": 1690,
+   "prov": []
+  },
+  {
+   "id": "MLCU67149531",
+   "t": "Cuchilla Juguera 4 Aspas Oster Con Goma Y Acople",
+   "p": 13290,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 4,
+   "cat": "MLC430156",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "rep": true,
+   "piso": 5490,
+   "piso_url": "https://listado.mercadolibre.cl/cuchilla-juguera-oster-acople",
+   "piso_fecha": "2026-12-26",
+   "igual": "duda",
+   "igual_nota": "los dos: cuchilla de 4 aspas para juguera Oster; el más vendido dice que trae goma y acople y el barato no lo dice en el título",
+   "rival": {
+    "id": "MLC2060925506",
+    "t": "Cuchilla Cortador Juguera Licuadora 4 Aspas Generica",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "venta": 5490,
+   "techo": 590,
+   "techo_sin_factura": 495,
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: vende poco (+100) y ningún proveedor guardado lo tiene bajo $5.141, que es lo que podría costar vendiéndolo al precio del más vendido. El parecido más barato está a $5.490 (Cuchilla Cortador Juguera Licuadora 4 Aspas Generi), sin confirmar que sea el mismo"
   }
  ],
  "resumen": {
   "fecha": "2026-12-26",
   "categorias": 1566,
-  "categorias_leidas": 37,
-  "productos_guardados": 185,
-  "con_piso": 25,
-  "piso_confirmado": 13,
-  "en_duda": 11,
+  "categorias_leidas": 41,
+  "productos_guardados": 197,
+  "con_piso": 32,
+  "piso_confirmado": 15,
+  "en_duda": 14,
   "pistas_abiertas": 6,
   "para_buscar_afuera": 0,
-  "cerrados": 80,
+  "cerrados": 88,
   "a_la_mira": 0,
-  "fuera_por_palabra": 111
+  "fuera_por_palabra": 114
  },
  "uso": {
   "2026-12-23": {
@@ -12530,8 +12868,8 @@
    "busquedas": 23
   },
   "2026-12-26": {
-   "paginas": 4,
-   "busquedas": 13
+   "paginas": 8,
+   "busquedas": 18
   }
  },
  "fuera": [
@@ -13422,6 +13760,30 @@
    "v": 500,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «colchon» del título)",
    "f": "2026-12-25"
+  },
+  {
+   "id": "MLC72188322",
+   "t": "Cuchilla Para Oster Reversible 6 Aspas + Kit Acople + Base",
+   "p": 10073,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cuchill» del título)",
+   "f": "2026-12-26"
+  },
+  {
+   "id": "MLC37266951",
+   "t": "Cuchilla Oster Xpert de Acero Inoxidable para Picar Hielo",
+   "p": 14450,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cuchill» del título)",
+   "f": "2026-12-26"
+  },
+  {
+   "id": "MLCU67149531",
+   "t": "Cuchilla Juguera 4 Aspas Oster Con Goma Y Acople",
+   "p": 13290,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cuchill» del título)",
+   "f": "2026-12-26"
   }
  ]
 }
