@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T18:32:41Z",
@@ -325,8 +325,8 @@
   },
   {
    "inicio": "2026-12-26T03:31:47Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T03:38:14Z",
+   "resumen": "Ronda de MercadoLibre: 4 categorías leídas, 7 productos cerrados con precios, ninguno pasa todavía",
    "pasos": [
     {
      "hora": "2026-12-26T03:31:47Z",
@@ -347,6 +347,6 @@
    ]
   }
  ],
- "haciendo": "Vistazos en AliExpress (4, de a uno)",
- "actualizado": "2026-12-26T03:36:04Z"
+ "haciendo": "Ronda de MercadoLibre: 4 categorías leídas, 7 productos cerrados con precios, ninguno pasa todavía",
+ "actualizado": "2026-12-26T03:38:14Z"
 }
