@@ -1,19 +1,19 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "categorias": 1566,
- "categorias_leidas": 33,
- "productos_guardados": 172,
- "con_piso": 24,
- "piso_confirmado": 12,
+ "categorias_leidas": 37,
+ "productos_guardados": 185,
+ "con_piso": 25,
+ "piso_confirmado": 13,
  "en_duda": 11,
- "pistas_abiertas": 7,
+ "pistas_abiertas": 6,
  "para_buscar_afuera": 0,
- "cerrados": 76,
+ "cerrados": 80,
  "a_la_mira": 0,
  "fuera_por_palabra": 111,
  "uso_hoy": {
-  "paginas": 10,
-  "busquedas": 23
+  "paginas": 4,
+  "busquedas": 13
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 47,
+  "productos_medidos": 50,
   "estados": {
    "caliente": 0,
    "tibia": 1,
@@ -67,24 +67,13 @@
     "falta": true
    },
    {
-    "n": "Para Aspiradoras > Filtros",
+    "n": "Repuestos y Accesorios > Para Aspiradoras",
     "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 0.68,
-    "t": "Filtro Para Aspiradora Polvo Y Agua Einhell",
-    "costo": 3650,
-    "tope": 5401,
-    "clase": "parecido",
-    "falta": true
-   },
-   {
-    "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 0.96,
-    "t": "Estuche Crochet Silicona Accesorios Para Tejer",
-    "costo": 3059,
-    "tope": 3197,
+    "medidos": 4,
+    "veces": 0.81,
+    "t": "Set 10 Bolsas De Repuesto Aspiradora Einhell 20 Lts.",
+    "costo": 3741,
+    "tope": 4599,
     "clase": "parecido",
     "falta": true
    },
@@ -122,17 +111,6 @@
     "falta": false
    },
    {
-    "n": "Repuestos y Accesorios > Para Aspiradoras",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.52,
-    "t": "15 Bolsas Papel Prar Aspiradora Karcher Wd3 Mv3 A2201 A2204",
-    "costo": 5670,
-    "tope": 3736,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
     "n": "Hogar y Muebles > Jardín y Aire Libre",
     "estado": "pocos datos",
     "medidos": 2,
@@ -163,6 +141,17 @@
     "costo": 39151,
     "tope": 20186,
     "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 2.04,
+    "t": "Cepillo Quita Pelos ZeroPelo TwoBrothers",
+    "costo": 7378,
+    "tope": 3619,
+    "clase": "igual",
     "falta": false
    },
    {
@@ -207,6 +196,17 @@
     "costo": 16779,
     "tope": 6757,
     "clase": "igual",
+    "falta": false
+   },
+   {
+    "n": "Electrodomésticos > Pequeños Electrodomésticos",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 3.07,
+    "t": "Aspiradora Vertical con Cable 700W con Filtro HEPA STK12",
+    "costo": 23800,
+    "tope": 7755,
+    "clase": "parecido",
     "falta": false
    }
   ]
@@ -268,11 +268,11 @@
   }
  ],
  "proximo": {
-  "n": 20,
+  "n": 17,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Para Aspiradoras > Boquillas",
-   "Repuestos y Accesorios > Para Freidoras"
+   "Para Licuadoras > Cuchillas",
+   "Para Aspiradoras > Mangueras"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },

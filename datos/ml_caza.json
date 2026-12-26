@@ -7297,7 +7297,12 @@
   "MLC455200": {
    "n": "Herramientas > Herramientas de Medición > Medidores de Electricidad",
    "nivel": 3,
-   "total": 148463
+   "total": 148463,
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 16,
+   "fuera_por_precio": 5,
+   "utiles": 10
   },
   "MLC413321": {
    "n": "Herramientas > Herramientas de Medición > Medidores de Espesores",
@@ -7817,10 +7822,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Freidoras",
    "nivel": 5,
    "total": 27138,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 3,
+   "fuera_por_precio": 1,
+   "utiles": 1
   },
   "MLC389246": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Jugueras",
@@ -7953,19 +7959,21 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Bolsas",
    "nivel": 6,
    "total": 20383,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 9,
+   "fuera_por_precio": 2,
+   "utiles": 7
   },
   "MLC455117": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Boquillas",
    "nivel": 6,
    "total": 28703,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 3,
+   "fuera_por_precio": 2,
+   "utiles": 1
   },
   "MLC455131": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Aspiradoras > Cepillos",
@@ -8111,7 +8119,7 @@
      "stock": 200
     }
    ],
-   "cruzado": "2026-12-25"
+   "cruzado": "2026-12-26"
   },
   {
    "id": "MLC49926205",
@@ -8246,7 +8254,7 @@
      "x": "24 CM"
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -9027,15 +9035,27 @@
    "prov": [
     {
      "de": "Dropi",
-     "n": "MINI FOCO SOLAR",
-     "c": 4240,
-     "unitario": 4240,
+     "n": "foco solar",
+     "c": 4000,
+     "unitario": 4000,
      "por": 1,
      "min": 1,
-     "url": "dropi:14397",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/14397/1780429083Captura%20de%20pantalla%202026-06-02%20a%20la(s)%2015.26.55-dropicup.png",
+     "url": "dropi:68688",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/68688/175804507917338964776-1.png",
      "pts": 1.2,
-     "stock": 446
+     "stock": 4763
+    },
+    {
+     "de": "Dropi",
+     "n": "Foco Led Solar Tipo Camara",
+     "c": 4300,
+     "unitario": 4300,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:68048",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/68048/175746891117145782631714578263720dfgdfg720_1080x1080.jpeg",
+     "pts": 1.05,
+     "stock": 219
     },
     {
      "de": "Dropi",
@@ -9050,31 +9070,19 @@
      "stock": 319
     },
     {
-     "de": "chilemayoristas.cl",
-     "n": "LED SOLAR SENSOR PARED",
-     "c": 4151,
-     "unitario": 4151,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA92679",
-     "img": "",
-     "pts": 0.95,
-     "x": "LED SOLAR SENSOR PARED"
-    },
-    {
      "de": "Dropi",
-     "n": "Foco Solar 64 LED con Sensor",
+     "n": "Foco Solar + Sensor de Movimiento 64 LED",
      "c": 4400,
      "unitario": 4400,
      "por": 1,
      "min": 1,
-     "url": "dropi:35280",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/35280/1729045844Antes%20(2).png",
-     "pts": 0.9,
-     "stock": 991
+     "url": "dropi:35281",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/35281/1729045969Antes%20(5).png",
+     "pts": 1.03,
+     "stock": 498
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9328,6 +9336,18 @@
    "prov": [
     {
      "de": "Dropi",
+     "n": "Foco Solar Premium Con Sensor Movimiento",
+     "c": 5990,
+     "unitario": 5990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:18878",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18878/17119748237b771cc604366e68e366be86042c377d_480x480_4efb868a-d895-4673-acab-5b84fad235e3_720x720.webp",
+     "pts": 1.4,
+     "stock": 292
+    },
+    {
+     "de": "Dropi",
      "n": "Pack Foco Solar Led Exterior Sensor M",
      "c": 5000,
      "unitario": 5000,
@@ -9352,18 +9372,18 @@
     },
     {
      "de": "Dropi",
-     "n": "MINI FOCO SOLAR",
-     "c": 4240,
-     "unitario": 4240,
+     "n": "foco solar",
+     "c": 4000,
+     "unitario": 4000,
      "por": 1,
      "min": 1,
-     "url": "dropi:14397",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/14397/1780429083Captura%20de%20pantalla%202026-06-02%20a%20la(s)%2015.26.55-dropicup.png",
+     "url": "dropi:68688",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/68688/175804507917338964776-1.png",
      "pts": 1.2,
-     "stock": 446
+     "stock": 4763
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9500,20 +9520,7 @@
    "venta": 15630,
    "techo": 6252,
    "techo_sin_factura": 5569,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "x - CARPA FUNDA PROTECTOR AUTO",
-     "c": 7000,
-     "unitario": 7000,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:55244",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/55244/1742521891gsc_115485434_1135681_1.jpg",
-     "pts": 1.05,
-     "stock": 1395
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-25",
    "piso": 15630,
    "piso_url": "https://listado.mercadolibre.cl/carpa-cubre-auto-felpa",
@@ -9682,7 +9689,7 @@
      "stock": 1049
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
@@ -9695,7 +9702,16 @@
     "https://chilemayoristas.cl/#CMA133630": "CARGADOR DE BATERÍA: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bater",
     "https://chilemayoristas.cl/#CMA133257": "CARGADOR DE BATERÍA: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bater",
     "https://chilemayoristas.cl/#CMA133241": "CARGADOR DE BATERÍA: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bater",
-    "https://comprasaqui.cl/cargador-de-baterias-165880": "CARGADOR DE BATERIAS: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bate"
+    "https://comprasaqui.cl/cargador-de-baterias-165880": "CARGADOR DE BATERIAS: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bate",
+    "dropi:174188": "cargador de bateria para coche 12v: foto de Dropi 174188: cargador inteligente chico de 12 V (el mismo tipo que en MercadoLibre está a $8.305); el más vendido e"
+   },
+   "distinto": {
+    "p": 8305,
+    "t": "Cargador de Batería Inteligente Valerius 12V 6A Pantalla LCD Auto Moto",
+    "id": "MLC46003527",
+    "nota": "el barato es solo de 12 V y 6 A; el más vendido es de 12 V y 24 V para gel/AGM/ciclo profundo (más grande). En la búsqueda no salió otro 12/24 V con 100+ vendidos; visto 2026-12-26",
+    "url": "https://listado.mercadolibre.cl/cargador-bateria-rapido-12v",
+    "f": "2026-12-26"
    }
   },
   {
@@ -9712,8 +9728,21 @@
    "venta": 13990,
    "techo": 5596,
    "techo_sin_factura": 4880,
-   "prov": [],
-   "cruzado": "2026-12-24",
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "COMPRESOR INFLADOR DE AIRE",
+     "c": 6990,
+     "unitario": 6990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:50687",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
+     "pts": 1.3,
+     "stock": 1
+    }
+   ],
+   "cruzado": "2026-12-26",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -9978,54 +10007,54 @@
    "prov": [
     {
      "de": "Dropi",
-     "n": "COMPRESOR DE AIRE PARA AUTO",
-     "c": 9300,
-     "unitario": 9300,
+     "n": "Mini compresor Inflador Portatil Auto",
+     "c": 6850,
+     "unitario": 6850,
      "por": 1,
      "min": 1,
-     "url": "dropi:68116",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/68116/1757535294Captura%20de%20pantalla%202025-09-10%20123314.png",
+     "url": "dropi:99796",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/99796/1771277587612P09mJzjL._AC_SL1500_.jpg",
      "pts": 1.3,
-     "stock": 358
+     "stock": 93
     },
     {
      "de": "Dropi",
-     "n": "COMPRESOR DE AIRE",
-     "c": 8500,
-     "unitario": 8500,
+     "n": "COMPRESOR INFLADOR DE AIRE",
+     "c": 6990,
+     "unitario": 6990,
      "por": 1,
      "min": 1,
-     "url": "dropi:63552",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/63552/17533049181730574553021524.png",
-     "pts": 1.2,
-     "stock": 276
+     "url": "dropi:50687",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/50687/17393899721729190299Captura%20de%20pantalla%202024-10-17%20153516.png",
+     "pts": 1.3,
+     "stock": 1
     },
     {
      "de": "Dropi",
-     "n": "COMPRESOR DE AIRE PORTATIL",
-     "c": 8500,
-     "unitario": 8500,
+     "n": "Mini Compresor De Aire Auto Portatil",
+     "c": 7000,
+     "unitario": 7000,
      "por": 1,
      "min": 1,
-     "url": "dropi:156599",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/156599/9d345b00-04a7-403d-9179-d3c45d918b50.webp",
-     "pts": 1.2,
-     "stock": 119
+     "url": "dropi:136635",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/136635/1782414358731104647_1543153840690605_549537698584411682_n.jpg",
+     "pts": 1.3,
+     "stock": 262
     },
     {
      "de": "Dropi",
-     "n": "MINI COMPRESOR DE AIRE",
-     "c": 9500,
-     "unitario": 9500,
+     "n": "Inflador Compresor Aire Auto Portátil",
+     "c": 5800,
+     "unitario": 5800,
      "por": 1,
      "min": 1,
-     "url": "dropi:24473",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/24473/1717019385COMPRESOR1.webp",
+     "url": "dropi:62589",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/62589/17532017891000113464.png",
      "pts": 1.2,
-     "stock": 89
+     "stock": 231
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10204,36 +10233,12 @@
      "url": "dropi:2182",
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2182/17266230581-6.png",
      "pts": 1.4,
-     "stock": 894,
+     "stock": 890,
      "visto": "igual",
      "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
-    },
-    {
-     "de": "Dropi",
-     "n": "Bandas Elásticas Ajustables Resistencia",
-     "c": 4990,
-     "unitario": 4990,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:169657",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/169657/img_6a9ffe1b5cebd5.31868117_0.jpg",
-     "pts": 1.05,
-     "stock": 300
-    },
-    {
-     "de": "Dropi",
-     "n": "Bandas x3 De Ejercicio Para Fitness",
-     "c": 4000,
-     "unitario": 4000,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:171020",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/171020/2c65a0c9-4b6d-4ed7-aeb9-ccaf8f9b7522.jpg",
-     "pts": 0.75,
-     "stock": 300
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "distinto": {
     "p": 2264,
     "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
@@ -10731,18 +10736,6 @@
     },
     {
      "de": "Dropi",
-     "n": "Mini máquina de coser portátil",
-     "c": 7400,
-     "unitario": 7400,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:197753",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/197753/5cc107cf-34d1-4f31-bf9a-26b0b81a3c5b.jpg",
-     "pts": 1.2,
-     "stock": 496
-    },
-    {
-     "de": "Dropi",
      "n": "Maquina De Coser Portatil Hogar",
      "c": 7400,
      "unitario": 7400,
@@ -10764,9 +10757,21 @@
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18558/17114729991.png",
      "pts": 1.2,
      "stock": 110
+    },
+    {
+     "de": "Dropi",
+     "n": "Mini Maquina de coser portatil",
+     "c": 8990,
+     "unitario": 8990,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:30287",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/30287/172434599571a21ddc-eb84-4782-8775-c073b6f70846.gif",
+     "pts": 1.2,
+     "stock": 198
     }
    ],
-   "cruzado": "2026-12-25",
+   "cruzado": "2026-12-26",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -11008,16 +11013,19 @@
    "cat": "MLC179312",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 9990,
    "techo": 3804,
    "techo_sin_factura": 3197,
    "afuera_parecido": {
-    "c": 3059,
-    "url": "https://es.aliexpress.com/item/1005008819500744.html",
-    "nota": "OJO: la opción barata '100pcs XBK' (3.059 con IVA; con caja 4.114) serían 100 marcadores de punto de plástico, NO ganchillos (lo dice una reseña del aviso; sin ver la foto): trae menos que un estuche.",
-    "f": "2026-12-24"
-   }
+    "c": 7497,
+    "url": "https://es.aliexpress.com/item/1005007138170299.html",
+    "nota": "kit de 14 ganchillos en estuche (visto 24-dic): trae menos que el de MercadoLibre, que según su ficha (leída 2026-12-26) son 59 piezas: 8 ganchillos de aluminio con mango de silicona, 12 de hierro, 5 ",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.497 por unidad puesto en Chile (kit de 14 ganchillos en estuche (visto 24-dic): trae menos que el de MercadoLibre, que seg) y al precio del más vendido ($9.990) podría costar hasta $3.197; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC64866273",
@@ -11486,17 +11494,20 @@
    "cat": "MLC455118",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 15990,
    "techo": 6396,
    "techo_sin_factura": 5401,
    "afuera_parecido": {
-    "c": 3650,
-    "url": "https://es.aliexpress.com/item/1005007328600448.html",
-    "nota": "1 bolsa de tela (filtro textil) para aspiradoras Einhell de polvo y agua, 73 vendidos, nota 4,9; es el tipo de filtro más simple. El kit de 3 filtros de espuma para BT-VC 1250 cuesta $4.865 (162 vendi",
-    "f": "2026-12-25"
-   }
+    "c": 23443,
+    "url": "https://es.aliexpress.com/item/1005007167149856.html",
+    "nota": "cartucho plegado compatible con Einhell BT-VC 1115/1215 S/1250, 1 pieza, 1 vendido, sin nota; es el mismo tipo que el de MercadoLibre (cartucho de 150x135 mm, ficha leída 2026-12-26, marca Einhell). L",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $23.443 por unidad puesto en Chile (cartucho plegado compatible con Einhell BT-VC 1115/1215 S/1250, 1 pieza, 1 vendido, sin no) y al precio del más vendido ($15.990) podría costar hasta $5.401; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU390020049",
@@ -11563,6 +11574,14 @@
     "url": "https://es.aliexpress.com/item/1005005495588448.html",
     "nota": "kit de cuentas de arcilla polimérica con letras, en caja; cantidad de piezas sin confirmar (el precio de lista es la opción más chica). En la misma búsqueda los kits de unas 2.000 piezas (2.000 a 2.22",
     "f": "2026-12-25"
+   },
+   "distinto": {
+    "p": 6555,
+    "t": "Kit de Mostacillas JKR Home 24 Colores Pulseras Anillos Con Tijera",
+    "id": "MLC37682948",
+    "nota": "ese es de mostacillas chicas en 24 colores; el más vendido trae 1.841-2.010 piezas: 600 perlas de 6 mm, 200 de 8 mm, 900 cuentas de arcilla, 120 letras, tijera, alambre y estuche (ficha leída 2026-12-26). En la búsqueda no salió otro kit igual",
+    "url": "https://listado.mercadolibre.cl/bricolaje-cuentas-hacer-pulseras",
+    "f": "2026-12-26"
    }
   },
   {
@@ -11647,12 +11666,21 @@
    "pos": 3,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
-   "estado": "visto",
+   "f": "2026-12-26",
+   "estado": "cerrado",
    "rep": true,
    "venta": 9480,
    "techo": 3440,
-   "techo_sin_factura": 2891
+   "techo_sin_factura": 2891,
+   "afuera_parecido": {
+    "c": 5500,
+    "url": "https://es.aliexpress.com/item/1005009915180384.html",
+    "nota": "bolsa compatible tipo S-Bag para Electrolux GR201/E201B, precio de la opción más chica del aviso (98 vendidos, nota 4,8, 15 reseñas); otro aviso S-Bag con 410 vendidos y nota 4,9 parte en $5.857 (1005",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $5.500 por unidad puesto en Chile (bolsa compatible tipo S-Bag para Electrolux GR201/E201B, precio de la opción más chica del) y al precio del más vendido ($9.480) podría costar hasta $2.891; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU63317683",
@@ -11663,12 +11691,18 @@
    "pos": 4,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "estado": "visto",
    "rep": true,
    "venta": 12990,
    "techo": 4998,
-   "techo_sin_factura": 4200
+   "techo_sin_factura": 4200,
+   "afuera_parecido": {
+    "c": 4710,
+    "url": "https://es.aliexpress.com/item/1005013651450398.html",
+    "nota": "boquilla angosta para hendiduras de 35 mm para Karcher WD2/WD3/WD4, 1 pieza, 1 vendido, sin nota: es la boquilla más simple. Una boquilla de piso de 35 mm cuesta $5.047 (1005013629043695, 2 vendidos).",
+    "f": "2026-12-26"
+   }
   },
   {
    "id": "MLCU55468711",
@@ -11679,66 +11713,21 @@
    "pos": 5,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
-   "estado": "pista",
+   "f": "2026-12-26",
+   "estado": "visto",
    "rep": true,
    "venta": 8990,
    "techo": 3090,
    "techo_sin_factura": 2597,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Bolsa para Aspiradora",
-     "c": 1267,
-     "unitario": 1267,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA298905",
-     "img": "",
-     "pts": 1.2,
-     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Bolsa para Aspiradora",
-     "c": 1358,
-     "unitario": 1358,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA298906",
-     "img": "",
-     "pts": 1.2,
-     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Bolsa para Aspiradora",
-     "c": 1539,
-     "unitario": 1539,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA298904",
-     "img": "",
-     "pts": 1.2,
-     "x": "Bolsa de almacenamiento al vacío de 80x100 cm, diseñada para reducir el volumen de ropa y protegerla contra polvo y humedad."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Bolsa para Aspiradora",
-     "c": 1539,
-     "unitario": 1539,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA298907",
-     "img": "",
-     "pts": 1.2,
-     "x": "Bolsa de almacenamiento al vacío perfumada con aroma a lavanda."
-    }
-   ],
-   "cruzado": "2026-12-25",
+   "prov": [],
+   "cruzado": "2026-12-26",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA298902": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa (68x98 / 70x100 cm), no una bolsa de género para aspiradora Thomas",
-    "https://chilemayoristas.cl/#CMA298903": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa (68x98 / 70x100 cm), no una bolsa de género para aspiradora Thomas"
+    "https://chilemayoristas.cl/#CMA298903": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa (68x98 / 70x100 cm), no una bolsa de género para aspiradora Thomas",
+    "https://chilemayoristas.cl/#CMA298905": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa, no una bolsa de aspiradora",
+    "https://chilemayoristas.cl/#CMA298904": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa, no una bolsa de aspiradora",
+    "https://chilemayoristas.cl/#CMA298907": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora",
+    "https://chilemayoristas.cl/#CMA298906": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora"
    }
   },
   {
@@ -11750,7 +11739,7 @@
    "pos": 7,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "estado": "visto",
    "rep": true,
    "venta": 10490,
@@ -11782,12 +11771,18 @@
    "pos": 9,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "estado": "visto",
    "rep": true,
    "venta": 13986,
    "techo": 5472,
-   "techo_sin_factura": 4599
+   "techo_sin_factura": 4599,
+   "afuera_parecido": {
+    "c": 3741,
+    "url": "https://es.aliexpress.com/item/1005009473395549.html",
+    "nota": "5 bolsas de 20 L para Einhell BT-VC 1250 S (la mitad de las 10 del de MercadoLibre), 9 vendidos, sin nota; avisos de 5/10 bolsas con ventas desde $12.971 con IVA la opción más chica (https://es.aliexp",
+    "f": "2026-12-26"
+   }
   },
   {
    "id": "MLCU3353815281",
@@ -11798,7 +11793,7 @@
    "pos": 10,
    "cat": "MLC440050",
    "com": 16.0,
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "estado": "cerrado",
    "rep": true,
    "venta": 11832,
@@ -11961,7 +11956,7 @@
      "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
     }
    ],
-   "cruzado": "2026-12-25"
+   "cruzado": "2026-12-26"
   },
   {
    "id": "MLCU4121376181",
@@ -12039,7 +12034,7 @@
      "x": "Marco de fotos de madera de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-25"
+   "cruzado": "2026-12-26"
   },
   {
    "id": "MLCU4222773153",
@@ -12105,7 +12100,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-25"
+   "cruzado": "2026-12-26"
   },
   {
    "id": "MLCU5634298159",
@@ -12274,19 +12269,238 @@
    "cerrado": "2026-12-25",
    "prov": [],
    "resultado": "nada: ni el parecido más barato de afuera da: cuesta $19.635 por unidad puesto en Chile (cama plegable para adultos con colchón (estructura metálica, sin ventas a la vista); la si) y al precio del más vendido ($39.990) podría costar hasta $13.359; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLCU3282254724",
+   "t": "Silicona Moldes Freidora De Aire Rectangular Air Fryer X Par",
+   "p": 10791,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC411106",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "rep": true,
+   "venta": 10791,
+   "techo": 3950,
+   "techo_sin_factura": 3320
+  },
+  {
+   "id": "MLCU338086896",
+   "t": "10pz Bolsas Pape Aspiradora Para Karcher Wd3 Mv3 Se4001 Nt20",
+   "p": 7995,
+   "v": 1000,
+   "nota": null,
+   "pos": 7,
+   "cat": "MLC455114",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 7490,
+   "techo": 2018,
+   "techo_sin_factura": 1696,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA298902": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa, no una bolsa de papel para aspiradora",
+    "https://chilemayoristas.cl/#CMA298903": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa, no una bolsa de papel para aspiradora",
+    "https://chilemayoristas.cl/#CMA298906": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora",
+    "https://chilemayoristas.cl/#CMA298905": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora"
+   },
+   "piso": 7490,
+   "piso_url": "https://listado.mercadolibre.cl/10pz-bolsas-aspiradora-karcher-wd3-mv3",
+   "piso_fecha": "2026-12-26",
+   "igual": "si",
+   "igual_nota": "los dos son 10 bolsas de papel para Karcher WD3/MV3/SE4001/NT20, por título (ficha sin abrir); visto 2026-12-26",
+   "rival": {
+    "id": "MLC4210816278",
+    "t": "Set 10 Bolsas Papel Aspiradora Karcher Wd3 Mv3 Se4001 Nt20",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "cerrado": "2026-12-26",
+   "resultado": "nada: en MercadoLibre el mismo producto más barato que ya vende está a $7.490 (Set 10 Bolsas Papel Aspiradora Karcher Wd3 Mv3 Se4); a ese precio puede costar hasta $2.018"
+  },
+  {
+   "id": "MLC74739481",
+   "t": "Bolsa Para Aspiradora Electrolux Gt20i",
+   "p": 19990,
+   "v": 100,
+   "nota": 4.4,
+   "pos": 8,
+   "cat": "MLC455114",
+   "com": 16.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "rep": true,
+   "venta": 19990,
+   "techo": 5893,
+   "techo_sin_factura": 4952
+  },
+  {
+   "id": "MLC51233218",
+   "t": "Tester Sensor Detector Voltaje Lapiz 12v / 1000v Total Color Turquesa",
+   "p": 8890,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 4,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 8890,
+   "techo": 3230,
+   "techo_sin_factura": 2714
+  },
+  {
+   "id": "MLCU3782903238",
+   "t": "Amperímetros Pinza Amperimétrica Digital Universal Ut202+",
+   "p": 31400,
+   "v": 100,
+   "nota": null,
+   "pos": 5,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 31400,
+   "techo": 12076,
+   "techo_sin_factura": 10148
+  },
+  {
+   "id": "MLC52784332",
+   "t": "De Tester Y Cautín Soldador Con Accesorios",
+   "p": 12490,
+   "v": 1000,
+   "nota": 4.5,
+   "pos": 6,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 12490,
+   "techo": 4996,
+   "techo_sin_factura": 4249
+  },
+  {
+   "id": "MLCU3163167205",
+   "t": "Probador De Enchufes 90-250v 45-65hz",
+   "p": 9480,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 7,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 9480,
+   "techo": 3666,
+   "techo_sin_factura": 3080
+  },
+  {
+   "id": "MLC81277011",
+   "t": "Múltiplo digital DM850 de alta precisión, portátil con pantalla LCD",
+   "p": 8686,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 8,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 8686,
+   "techo": 3080,
+   "techo_sin_factura": 2588
+  },
+  {
+   "id": "MLC53459313",
+   "t": "Amperímetro De Tenaza Ut202+ Uni-t",
+   "p": 40752,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 40752,
+   "techo": 16300,
+   "techo_sin_factura": 14079
+  },
+  {
+   "id": "MLC-1802512335",
+   "t": "Punta Lógica Coche Circuito Electrico Detector Voltaje Em285",
+   "p": 10610,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 13,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 10610,
+   "techo": 4117,
+   "techo_sin_factura": 3459
+  },
+  {
+   "id": "MLC50723305",
+   "t": "Buscapolo Detector De Voltaje Digital 1000 V Alarma Sonora Color Amarillo",
+   "p": 8180,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 14,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 8180,
+   "techo": 2706,
+   "techo_sin_factura": 2274
+  },
+  {
+   "id": "MLC37763158",
+   "t": "Multímetro De Alta Precisión Aneng850",
+   "p": 10698,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 15,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 10698,
+   "techo": 4161,
+   "techo_sin_factura": 3496
+  },
+  {
+   "id": "MLC47915439",
+   "t": "Pinza Amperimétrica Digital Uni-t Ut202a",
+   "p": 35492,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 16,
+   "cat": "MLC455200",
+   "com": 14.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 35492,
+   "techo": 14123,
+   "techo_sin_factura": 11868
   }
  ],
  "resumen": {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "categorias": 1566,
-  "categorias_leidas": 33,
-  "productos_guardados": 172,
-  "con_piso": 24,
-  "piso_confirmado": 12,
+  "categorias_leidas": 37,
+  "productos_guardados": 185,
+  "con_piso": 25,
+  "piso_confirmado": 13,
   "en_duda": 11,
-  "pistas_abiertas": 7,
+  "pistas_abiertas": 6,
   "para_buscar_afuera": 0,
-  "cerrados": 76,
+  "cerrados": 80,
   "a_la_mira": 0,
   "fuera_por_palabra": 111
  },
@@ -12314,6 +12528,10 @@
   "2026-12-25": {
    "paginas": 10,
    "busquedas": 23
+  },
+  "2026-12-26": {
+   "paginas": 4,
+   "busquedas": 13
   }
  },
  "fuera": [

@@ -209,7 +209,7 @@
    "buscar": "kit repuestos xiaomi robot vacuum s10",
    "pais": "CL",
    "url": "https://es.aliexpress.com/item/1005005571254012.html",
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2026-12-24",
@@ -218,8 +218,13 @@
     {
      "fecha": "2026-12-25",
      "resultado": "otra vez 2026-12-26: MercadoLibre sin cupo hoy (las 20 búsquedas del día se usaron en la ronda de las 00:33) y AliExpress en pausa hasta las 03:55; sin esos dos no se puede decidir"
+    },
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: ningún kit para S10 llega a 100 vendidos en MercadoLibre (https://listado.mercadolibre.cl/kit-repuestos-xiaomi-robot-vacuum-s10, 2026-12-26): avisos internacionales sin ventas de $6.897 a $13.619 y filtro x2 a $7.990 sin ventas; no hay piso con venta probada y lo internacional ya está cerca del costo ($5.855)"
     }
-   ]
+   ],
+   "resultado": "nada: ningún kit para S10 llega a 100 vendidos en MercadoLibre (https://listado.mercadolibre.cl/kit-repuestos-xiaomi-robot-vacuum-s10, 2026-12-26): avisos internacionales sin ventas de $6.897 a $13.619 y filtro x2 a $7.990 sin ventas; no hay piso con venta probada y lo internacional ya está cerca del costo ($5.855)"
   },
   {
    "id": "E-017",
@@ -230,13 +235,18 @@
    "buscar": "MLC52027545",
    "pais": "CL",
    "url": "https://www.mercadolibre.cl/p/MLC52027545",
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2026-12-25",
      "resultado": "otra vez 2026-12-26: MercadoLibre sin cupo hoy (las 20 búsquedas del día se usaron en la ronda de las 00:33) y AliExpress en pausa hasta las 03:55; sin esos dos no se puede decidir"
+    },
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: ficha leída (59 piezas con 20 ganchillos y 5 ovillos); afuera un kit de solo 14 ganchillos cuesta $7.497 con IVA (https://es.aliexpress.com/item/1005007138170299.html) y la cuenta aguanta $3.197"
     }
-   ]
+   ],
+   "resultado": "nada: ficha leída (59 piezas con 20 ganchillos y 5 ovillos); afuera un kit de solo 14 ganchillos cuesta $7.497 con IVA (https://es.aliexpress.com/item/1005007138170299.html) y la cuenta aguanta $3.197"
   },
   {
    "id": "E-018",
@@ -523,8 +533,14 @@
    "buscar": "alfombrilla atrapa arena gato",
    "pais": "CL",
    "url": "https://listado.mercadolibre.cl/alfombrilla-atrapa-arena-gato-30x40",
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: piso $4.254 (alfombra atrapa arena 45x60 cm, más grande, +5.000 vendidos, MLC28897564, https://listado.mercadolibre.cl/alfombrilla-atrapa-arena-gato-30x40, visto 2026-12-26), pasa desde $8.290"
+    }
+   ],
+   "resultado": "nada: piso $4.254 (alfombra atrapa arena 45x60 cm, más grande, +5.000 vendidos, MLC28897564, https://listado.mercadolibre.cl/alfombrilla-atrapa-arena-gato-30x40, visto 2026-12-26), pasa desde $8.290"
   },
   {
    "id": "E-035",
@@ -542,13 +558,18 @@
    "id": "E-036",
    "nombre": "Kit de cuentas para pulseras 1870+ piezas (MLC-2685722004)",
    "anotado": "2026-12-25",
-   "revisar": "2026-12-26",
+   "revisar": "2027-01-09",
    "motivo": "falta leer en la ficha de MercadoLibre cuántos colores/casillas trae y de qué material son las 1870 piezas (sin búsquedas de MercadoLibre el 25-dic). Afuera se vio el 25-dic 09:50: https://es.aliexpress.com/item/1005005495588448.html $5.359 con IVA la opción más barata, solo 33 vendidos y sin nota, no dice cuántas piezas; kits en caja de 24 colores $7.973 (https://es.aliexpress.com/item/1005010562996083.html, 22 vendidos) a $9.520 (https://es.aliexpress.com/item/1005009646815803.html, 48 vendidos); kit en caja de 45 tipos $3.317 la opción más chica (https://es.aliexpress.com/item/1005005121343863.html, 50 vendidos). Ningún aviso llega a 100 vendidos y 30 reseñas; la cuenta aguanta $5.589 al precio del más vendido",
    "buscar": "MLC-2685722004",
    "pais": "CL",
    "url": null,
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "otra vez 2027-01-09: ficha leída el 26-dic (1.841-2.010 piezas: 600 perlas 6 mm, 200 de 8 mm, 900 de arcilla, 120 letras, tijera, alambre, estuche); en la búsqueda de MercadoLibre no salió otro kit igual (https://listado.mercadolibre.cl/bricolaje-cuentas-hacer-pulseras); afuera ningún aviso igual llega a 100 vendidos ni 30 reseñas (el más parecido $5.359 con 33 vendidos, aguanta $5.589)"
+    }
+   ]
   },
   {
    "id": "E-037",
@@ -559,8 +580,14 @@
    "buscar": "MLC21773028",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: la ficha dice marca Electrolux E201S, 4 bolsas desechables; afuera la opción más chica de bolsas S-Bag compatibles con ventas cuesta $5.500-5.857 con IVA (https://es.aliexpress.com/item/1005009915180384.html) y la cuenta aguanta $2.891"
+    }
+   ],
+   "resultado": "nada: la ficha dice marca Electrolux E201S, 4 bolsas desechables; afuera la opción más chica de bolsas S-Bag compatibles con ventas cuesta $5.500-5.857 con IVA (https://es.aliexpress.com/item/1005009915180384.html) y la cuenta aguanta $2.891"
   },
   {
    "id": "E-038",
@@ -571,8 +598,14 @@
    "buscar": "MLCU335464439",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: la ficha dice cartucho plegado 150x135 mm marca Einhell; afuera el cartucho compatible cuesta $23.443 con IVA (https://es.aliexpress.com/item/1005007167149856.html) y la cuenta aguanta $5.401"
+    }
+   ],
+   "resultado": "nada: la ficha dice cartucho plegado 150x135 mm marca Einhell; afuera el cartucho compatible cuesta $23.443 con IVA (https://es.aliexpress.com/item/1005007167149856.html) y la cuenta aguanta $5.401"
   },
   {
    "id": "E-039",
@@ -595,8 +628,14 @@
    "buscar": "pintura diamante 30x40",
    "pais": "CL",
    "url": "https://listado.mercadolibre.cl/pintura-diamante-30x40",
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "resultado": "nada: piso $4.390 (pintura diamante 40x30 Norplat, +100 vendidos, MLC3178954014) y $7.674 el kit 5D 30x40 con +1.000 vendidos (MLC976854698), https://listado.mercadolibre.cl/pintura-diamante-30x40, visto 2026-12-26; pasa desde $8.790"
+    }
+   ],
+   "resultado": "nada: piso $4.390 (pintura diamante 40x30 Norplat, +100 vendidos, MLC3178954014) y $7.674 el kit 5D 30x40 con +1.000 vendidos (MLC976854698), https://listado.mercadolibre.cl/pintura-diamante-30x40, visto 2026-12-26; pasa desde $8.790"
   },
   {
    "id": "E-041",
