@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-24T09:32:44Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2026-12-26T18:31:50Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T18:36:18Z",
+   "resumen": "0 candidatos: los 5 productos con más anuncios ya están en MercadoLibre a $3.000–7.000. Se abrieron 6 búsquedas de MercadoLibre sobre el tope del día (26 de 20).",
    "pasos": [
     {
      "hora": "2026-12-26T18:31:50Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin cupo: miro un producto afuera (AliExpress)",
- "actualizado": "2026-12-26T18:35:24Z"
+ "haciendo": "0 candidatos: los 5 productos con más anuncios ya están en MercadoLibre a $3.000–7.000. Se abrieron 6 búsquedas de MercadoLibre sobre el tope del día (26 de 20).",
+ "actualizado": "2026-12-26T18:36:18Z"
 }
