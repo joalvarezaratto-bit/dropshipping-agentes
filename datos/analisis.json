@@ -777,6 +777,13 @@
    "resenas": {
     "fuentes": [
      {
+      "sitio": "AliExpress (Xiaofeng Home Store, mismo clip redondo negro con traba, packs de 30 a 200)",
+      "url": "https://es.aliexpress.com/item/1005008207144102.html",
+      "leidas": 74,
+      "nota": 4.6,
+      "detalle": "Leído 2026-12-25 a las 22:20, sin iniciar sesión. 357 calificaciones y 2.000+ vendidos según la lista. Se leyeron las 29 de 1 a 3 estrellas (9 de 1, 7 de 2 y 13 de 3; 15 traían texto) y unas 45 de 5 estrellas. La ficha dice PVC (resumen automático de AliExpress, no del vendedor); el otro aviso decía PP: el plástico sigue sin confirmar. 30 clips a $4.547 ese día ($152 cada uno)."
+     },
+     {
       "sitio": "AliExpress (Lovemy Home Store, clip redondo negro de PP, packs de 5 a 300)",
       "url": "https://es.aliexpress.com/item/1005009398903010.html",
       "leidas": 0,
@@ -812,28 +819,81 @@
       "detalle": "La página quedó en negro y no cargó resultados."
      }
     ],
-    "quejas": [],
-    "elogios": [],
-    "pct_quejas_graves": null,
-    "riesgo_devolucion": "sin confirmar",
-    "riesgo_devolucion_nota": "No se leyó ninguna reseña con texto (0 de 0), así que no hay porcentaje. Lo único medido son las notas: 4,6 en AliExpress (41 valoraciones) y entre 3,3 y 5,0 en los avisos de MercadoLibre de la lista. Hay que repetir la lectura cuando haya cupo de MercadoLibre.",
+    "quejas": [
+     {
+      "tema": "Plástico débil: la traba del centro se quiebra al cerrarla o llegan piezas falladas",
+      "veces": 5,
+      "ejemplo": "A uno se le rompió el gancho en el primer intento; a otro le llegaron 5 clips que no servían"
+     },
+     {
+      "tema": "Más chico de lo que esperaban",
+      "veces": 5,
+      "ejemplo": "Varios dicen que es como la mitad de lo que imaginaban, más chico que un corcho de botella; a la mayoría igual le sirvió"
+     },
+     {
+      "tema": "Llegan menos clips de los que dice el pack",
+      "veces": 2,
+      "ejemplo": "Uno recibió 48 de 50 y otro 44 de 50"
+     },
+     {
+      "tema": "No aguanta bien el viento",
+      "veces": 1,
+      "ejemplo": "Un comprador dice que no resistieron el viento como se prometía"
+     },
+     {
+      "tema": "Problemas del despacho, no del producto",
+      "veces": 2,
+      "ejemplo": "El repartidor devolvió el paquete sin entregarlo"
+     }
+    ],
+    "elogios": [
+     {
+      "tema": "Sujeta bien la malla y es fácil de poner y sacar",
+      "veces": 8
+     },
+     {
+      "tema": "Buena calidad para el precio",
+      "veces": 10
+     },
+     {
+      "tema": "Vuelven a comprar (segundo pedido)",
+      "veces": 2
+     },
+     {
+      "tema": "Se puede reutilizar si se abre con cuidado",
+      "veces": 1
+     },
+     {
+      "tema": "Sirve también para malla antigranizo y agrofibra",
+      "veces": 2
+     }
+    ],
+    "pct_quejas_graves": 8,
+    "riesgo_devolucion": "bajo",
+    "riesgo_devolucion_nota": "29 de 357 calificaciones (8%) son de 3 estrellas o menos y 16 (4%) de 1 o 2, en un aviso de AliExpress del mismo clip leído el 2026-12-25. Queda bajo, pero cerca del límite de 10% y con una sola fuente: en MercadoLibre no había cupo hoy y sus opiniones siguen sin leer. Ojo: ahí cada clip cuesta $152; a $916 cada uno (el plan de $54.990 por 60) el comprador va a perdonar menos un clip quebrado.",
     "que_prometer": [
-     "sin confirmar: no hay reseñas leídas que lo respalden"
+     "Se pone a mano, sin herramientas, y se saca fácil (lo confirman varios compradores)",
+     "Sirve para malla de sombra, antigranizo y agrofibra"
     ],
     "que_no_prometer": [
+     "Que aguanta viento fuerte: hay una queja directa y varias de plástico débil",
      "Que resiste el sol por años o 'protección UV': la ficha de AliExpress solo dice plástico PP, sin prueba",
      "Que 20 clips cubren 100 metros (lo dice la tienda chilena; sería 1 clip cada 5 metros, no hay prueba de que aguante)",
-     "Aguante de viento en kilos o km/h"
+     "Aguante de viento en kilos o km/h",
+     "Que no se rompe: la traba del centro es la parte que falla"
     ],
     "aclarar_en_anuncio": [
+     "La medida real del clip con una foto en la mano: la queja que más se repite es que es más chico de lo esperado",
      "Cuántos clips trae y cada cuántos centímetros se pone uno (para que el cliente calcule los que necesita)",
      "Diámetro del clip y grosor de cuerda o amarra que le entra",
-     "Que es plástico (PP) y que no trae cuerda ni amarras, si es así"
+     "Que es plástico (PP) y que no trae cuerda ni amarras, si es así",
+     "Mandar unos clips de más por pack (2 o 3), porque llegan algunos fallados o faltan"
     ],
     "preguntas_para_proveedor": [
      "¿De qué plástico es el clip (PP, nailon) y tiene aditivo contra el sol (UV)? ¿Hay ficha o prueba?",
      "¿Cuánto mide el clip (diámetro y alto) y qué grosor de cuerda o amarra entra por la argolla?",
-     "¿Cada cuántos centímetros recomiendan poner un clip y cuánto peso aguanta cada uno antes de soltarse?"
+     "¿Cada cuántos centímetros recomiendan poner un clip y cuánto peso aguanta cada uno antes de soltarse?",
+     "¿Cuántos clips fallados vienen por cada 100 y mandan de repuesto? ¿Cuentan las unidades por peso o una a una?"
     ]
    },
    "comparacion": {
@@ -861,15 +921,17 @@
     "por_que_cobra_mas": "Por lo visto, por el anuncio y el pago contra entrega, no por el producto: Shopytic le vende a gente que no buscó en MercadoLibre. No hay ningún dato de material o medida que muestre que su clip sea mejor.",
     "prueba": "Lista de MercadoLibre leída el 2026-12-25 (https://listado.mercadolibre.cl/clips-malla-sombra-raschel), 48 avisos de clips, broches o ganchos. Otros precios de esa lista: 50 broches de botón a $7.490 (4,8, +1000 vendidos, MLC52759063); 100 clips de tela de sombra a $6.018 (4,4, +25 vendidos, MLC2058698593); pack 100 clips sujetadores a $9.026 (MLC4779128426); 100 clips 'arandela' a $20.990 (4,3, +25 vendidos, MLC1457747005); el más caro, 100 clips redondos a $51.427 sin ventas a la vista (MLC2082933772). No se abrió ningún aviso, así que la forma exacta de cada clip (redondo con traba, gota, bisagra, botón) no está confirmada.",
     "como_ser_mejores": [
-     "Poner en la primera foto el clip con una regla al lado y la cuenta hecha: 'malla de 4 x 10 m = tantos clips', porque ni la tienda cara ni los avisos baratos dicen cuántos se necesitan",
+     "Poner en la primera foto el clip en la mano con una regla al lado (la queja más repetida es el tamaño) y la cuenta hecha: 'malla de 4 x 10 m = tantos clips'",
      "Vender el kit completo para una malla estándar de 4,2 x 10 m (clips + amarras o cuerda), que en la lista casi nadie ofrece junto",
-     "Mostrar una foto real del clip puesto después de semanas al sol y decir el plástico exacto; hoy todos escriben 'resistente' sin prueba"
+     "Mostrar una foto real del clip puesto después de semanas al sol y decir el plástico exacto; hoy todos escriben 'resistente' sin prueba",
+     "Mandar clips de repuesto en cada pack y decirlo ('trae 3 de más'): en AliExpress se quejan de trabas quebradas y de packs incompletos"
     ],
     "sin_confirmar": [
      "Si los avisos baratos de MercadoLibre son el mismo clip redondo con traba que anuncia Shopytic (hay que abrirlos y mirar piezas, medida y material)",
      "Material y tratamiento UV de todos",
      "Medida del clip y grosor de cuerda que acepta",
-     "Opiniones de 1 a 3 estrellas en MercadoLibre y AliExpress"
+     "Opiniones de 1 a 3 estrellas en MercadoLibre (en AliExpress ya se leyeron el 2026-12-25)",
+     "Si el plástico es PP o PVC: dos avisos de AliExpress dicen cosas distintas"
     ]
    },
    "anuncios": {
@@ -990,7 +1052,8 @@
     ]
    },
    "alerta": "El plan actual es vender 60 clips a $54.990 ($916 cada uno). En MercadoLibre la lista del 2026-12-25 muestra packs de 50 a 100 clips entre $6.000 y $12.000 ($60 a $224 cada uno) con cientos de ventas. Falta confirmar que sean el mismo clip, pero si lo son, el precio de $54.990 no se sostiene. Le toca al Cazador o al Buscador abrir esos avisos cuando haya cupo y anotar el filtro de MercadoLibre (hoy está 'SIN_REVISAR').",
-   "resumen": "No se pudo leer ninguna reseña (AliExpress no las mostró y MercadoLibre no tenía cupo), así que el riesgo de devolución queda sin confirmar. Lo más importante: en MercadoLibre hay packs de 50 a 100 clips por $6.000 a $12.000, muy por debajo de los $54.990 planeados; hay que confirmar si son el mismo clip antes de seguir."
+   "resumen": "En AliExpress el mismo clip tiene nota 4,6 y solo 8% de opiniones de 3 estrellas o menos: riesgo de devolución bajo; lo que falla es la traba, que se quiebra, y que es más chico de lo que la gente espera. Sigue pendiente lo más importante: en MercadoLibre hay packs de 50 a 100 clips por $6.000 a $12.000, muy por debajo de los $54.990 planeados, y falta confirmar si son el mismo clip (hoy no había cupo para abrirlo).",
+   "actualizado": "2026-12-25 22:25: se agregaron las reseñas de AliExpress que faltaban"
   }
  ]
 }
