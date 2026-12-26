@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-24T00:32:43Z",
@@ -337,8 +337,8 @@
   },
   {
    "inicio": "2026-12-26T09:31:50Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T09:37:31Z",
+   "resumen": "1 candidato: varilla enfriadora de vino en pack de 2 (C-044), con alerta por MercadoLibre a $4.250; 8 de la lista de espera pasan a mañana por falta de cupo",
    "pasos": [
     {
      "hora": "2026-12-26T09:31:50Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Reviso en MercadoLibre y AliExpress los productos de la lista de espera que vencieron",
- "actualizado": "2026-12-26T09:34:03Z"
+ "haciendo": "1 candidato: varilla enfriadora de vino en pack de 2 (C-044), con alerta por MercadoLibre a $4.250; 8 de la lista de espera pasan a mañana por falta de cupo",
+ "actualizado": "2026-12-26T09:37:31Z"
 }
