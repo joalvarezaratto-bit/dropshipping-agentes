@@ -3190,8 +3190,13 @@
     {
      "fecha": "2026-12-26",
      "nota": "Descartado por el Director: Varilla enfriadora de vino: la cuenta no pasa (pierde $3.063 en el escenario malo, el tope es $3.000), Elvora ya vende 2 por $44.985 (bajo el mínimo de $45.000 del camino de anuncios) y en MercadoLibre hay una igual a $4.250 con 100+ vendidos. Material sin confirmar (AliExpress dice plástico)."
+    },
+    {
+     "fecha": "2026-12-26",
+     "nota": "Abogado defendió: sigue descartado (rival Elvora $44.985 x2)."
     }
-   ]
+   ],
+   "defendido": "2026-12-26: sigue descartado. Corrección: la cuenta falla por $63 solo a $54.990; desde ~$55.070 pasaría (ficha_decision a $55.990: pasa), pero se descarta porque Elvora vende 2 por $44.985 y en MercadoLibre hay una parecida a $4.250 (mismo modelo sin confirmar). Costo que lo salvaría a $54.990: ~$6.394 por varilla. Material sin confirmar (acero vs plástico)."
   }
  ]
 }
