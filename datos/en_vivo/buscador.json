@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Reviso si hay productos esperando proveedor",
- "actualizado": "2026-12-26T22:09:13Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: ningún producto espera proveedor, ni hay candidatos nuevos ni tareas asignadas",
+ "actualizado": "2026-12-26T22:09:23Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -141,8 +141,8 @@
   },
   {
    "inicio": "2026-12-26T22:09:13Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T22:09:23Z",
+   "resumen": "Sin pendientes: ningún producto espera proveedor, ni hay candidatos nuevos ni tareas asignadas",
    "pasos": [
     {
      "hora": "2026-12-26T22:09:13Z",
