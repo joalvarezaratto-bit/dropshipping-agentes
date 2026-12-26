@@ -12540,10 +12540,19 @@
    "cat": "MLC455200",
    "com": 14.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 10698,
    "techo": 4161,
-   "techo_sin_factura": 3496
+   "techo_sin_factura": 3496,
+   "afuera_parecido": {
+    "c": 8092,
+    "url": "https://es.aliexpress.com/item/1005005981700177.html",
+    "nota": "multímetro digital DM850 automático de 1999 cuentas, sin marca Aneng (nota 4,6, 829 reseñas); el Aneng DM850 sale $9.163 (1005012928281259); visto 2026-12-26 en https://es.aliexpress.com/w/wholesale-m",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.092 por unidad puesto en Chile (multímetro digital DM850 automático de 1999 cuentas, sin marca Aneng (nota 4,6, 829 reseña) y al precio del más vendido ($10.698) podría costar hasta $3.496; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC47915439",
@@ -13055,7 +13064,7 @@
   "en_duda": 14,
   "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 96,
+  "cerrados": 97,
   "a_la_mira": 0,
   "fuera_por_palabra": 115
  },
@@ -13086,7 +13095,7 @@
   },
   "2026-12-26": {
    "paginas": 10,
-   "busquedas": 20
+   "busquedas": 26
   }
  },
  "fuera": [
