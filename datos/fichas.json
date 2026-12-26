@@ -1014,6 +1014,26 @@
    "se_revive_si": "Otro producto con una diferencia visible que no esté en tiendas grandes; el costo ya sobra, falla el precio de venta",
    "pasos_dueno": [],
    "abogado": "No sobrevive: el mismo clip está en Sodimac a $11.990 por 50 y llega mañana; nosotros cobraríamos $916 por clip contra $240. Defensa: solo un kit distinto sería otro candidato."
+  },
+  {
+   "id": "G-045",
+   "nombre": "Varilla enfriadora de vino de acero con vertedor (pack de 2)",
+   "fecha": "2026-12-26",
+   "veredicto": "DESCARTAR",
+   "por_que": "Varilla enfriadora de vino: la cuenta no pasa (pierde $3.063 en el escenario malo, el tope es $3.000), Elvora ya vende 2 por $44.985 (bajo el mínimo de $45.000 del camino de anuncios) y en MercadoLibre hay una igual a $4.250 con 100+ vendidos. Material sin confirmar (AliExpress dice plástico).",
+   "puntaje": 61,
+   "precio_venta_clp": 54990,
+   "falta": [],
+   "riesgos": [
+    "parecido más barato en ML: $4.250 la unidad con 100+ vendidos (aviso internacional); pasa el filtro solo por la excepción 'tienda comprobada' (Lindner)",
+    "la cuenta NO pasa con el modelo con vertedor: falta bajar el costo de $6.426 a unos $6.300 por varilla (por $63 en el escenario malo)",
+    "Elvora ya vende 2 por $44.985: $10.000 menos que el precio de la cuenta",
+    "importado de AliExpress: llega en semanas y el dueño tendría que tener las unidades"
+   ],
+   "que_lo_salvaria": "Un costo de unos $6.300 o menos por varilla y que nadie venda el pack bajo $45.000; hoy ninguna de las dos se cumple.",
+   "se_revive_si": "Un costo de unos $6.300 o menos por varilla y que nadie venda el pack bajo $45.000.",
+   "pasos_dueno": [],
+   "abogado": "No revisado por el Abogado este turno: la cuenta y el precio de la competencia ya lo dejan fuera."
   }
  ]
 }

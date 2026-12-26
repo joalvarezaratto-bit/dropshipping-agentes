@@ -3092,6 +3092,106 @@
     }
    ],
    "defendido": "2026-12-26: sigue descartado. Abogado: clips parecidos en Sodimac ($240 c/u), Falabella (~$80 c/u), MercadoLibre ($6.290 por 50); nuestro $916 c/u no se sostiene. Corrección: el Sodimac es 'parecido, medida y material sin confirmar'."
+  },
+  {
+   "id": "G-045",
+   "caza_id": "C-044",
+   "nombre": "Varilla enfriadora de vino de acero con vertedor (pack de 2)",
+   "que_es": "Varilla de acero que se guarda en el congelador y se mete en la botella abierta: enfría el vino sin hielo y trae un vertedor en la punta para servir sin sacarla. La tienda que más la anuncia en Chile vende 2 por $54.990.",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lindner & Co",
+     "url": "https://www.facebook.com/ads/library/?id=28809053492060519",
+     "desde": "2026-10-06",
+     "anuncios": 74,
+     "precio_local": "2 por $54.990 ('1+1 gratis', tachado $109.980), 4 por $98.990, 6 por $138.990 en https://lindnerco.store/es-cl/products/wine-cooler (leído 2026-12-26). Anuncios contados el 2026-12-24"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Lindner & Co (la misma empresa)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=lindnerco.store&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-06",
+     "anuncios": 111,
+     "precio_local": "sin leer (dato del 2026-12-24, lista de espera E-029)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Lindner & Co (la misma empresa)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=lindnerco.store&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-24",
+     "anuncios": 41,
+     "precio_local": "sin leer (dato del 2026-12-24, lista de espera E-029)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Elvora (elvorashop.cl)",
+     "url": "https://elvorashop.cl",
+     "desde": "2026-12-06",
+     "anuncios": 10,
+     "precio_local": "1 por $29.990, 2 por $44.985, 3 por $59.980 (leído 2026-12-24)"
+    },
+    {
+     "fuente": "mercadolibre",
+     "pais": "CL",
+     "tienda": "aviso internacional MLC2078431075",
+     "url": "https://listado.mercadolibre.cl/varilla-enfriador-vino-vertedor",
+     "vendidos": "100+",
+     "precio_local": "$4.250 la unidad ('Enfriador Vino Con Aireador Vertedor Acero Inox'), leído 2026-12-26 en la búsqueda; ficha sin abrir (sin cupo)"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008658084017.html",
+    "precio_usd": 0,
+    "precio_clp_con_iva": 6426,
+    "vendidos": "1.000+",
+    "nota": 4.8,
+    "detalle": "'1 juego de barra enfriadora de vino con vertedor', opción única '1set' $5.400 sin IVA (tachado $11.020), 50 valoraciones, envío gratis desde $9.000; no muestra precio de primer pedido. Queja que más se repite en el resumen de reseñas: 'empaque deficiente' (3). Otro aviso, sin vertedor en el título: https://es.aliexpress.com/item/1005013136015438.html a $5.633 con IVA sin caja y $6.783 con caja (1.000+ vendidos, nota 4,8, 36 valoraciones; dice 'máx. 1 unidad por comprador a este precio'; queja: 'entrega lenta' (2)). Leídos 2026-12-26"
+   },
+   "multiplo": 0,
+   "puntaje": 61,
+   "filtro_ml": {
+    "resultado": "RIESGO",
+    "rival_equivalente_clp": 8500,
+    "url": "https://articulo.mercadolibre.cl/MLC-2078431075",
+    "fecha": "2026-12-26",
+    "excepcion": "tienda comprobada: Lindner & Co",
+    "tiendas": [
+     {
+      "tienda": "Lindner & Co",
+      "precio": 54990,
+      "unidades": 2,
+      "desde": "2026-10-06",
+      "anuncios": 74,
+      "url": "https://lindnerco.store/es-cl/products/wine-cooler"
+     }
+    ],
+    "nota": "búsqueda https://listado.mercadolibre.cl/varilla-enfriador-vino-vertedor: $4.250 con 100+ vendidos (internacional), $4.012 con 25+ (internacional), $5.201 '3 en 1' con 25+ (internacional). Sin la excepción sería NO"
+   },
+   "cuenta_rapida": {
+    "herramienta": "ficha_decision.py, 2026-12-26",
+    "costo_pedido_clp": 12852,
+    "detalle": "2 varillas con vertedor a $6.426 = $12.852, sin factura. A $54.990 gana 22,6% ($12.408) en el escenario medio y pierde $3.063 en el pesimista: NO pasa por $63 (el tope de pérdida es $3.000). Con el aviso de $5.633 (2 = $11.266) sí pasa (30%), pero ese aviso no dice que traiga vertedor y limita a 1 unidad por comprador a ese precio.",
+    "pasa": false
+   },
+   "legal": {
+    "resultado": "en_riesgo",
+    "nota": "Contacto con bebida: no prometer salud; acero apto alimentos sin confirmar"
+   },
+   "estado": "descartado",
+   "motivo": "Varilla enfriadora de vino: la cuenta no pasa (pierde $3.063 en el escenario malo, el tope es $3.000), Elvora ya vende 2 por $44.985 (bajo el mínimo de $45.000 del camino de anuncios) y en MercadoLibre hay una igual a $4.250 con 100+ vendidos. Material sin confirmar (AliExpress dice plástico).",
+   "creado": "2026-12-26",
+   "historial": [
+    {
+     "fecha": "2026-12-26",
+     "nota": "Descartado por el Director: Varilla enfriadora de vino: la cuenta no pasa (pierde $3.063 en el escenario malo, el tope es $3.000), Elvora ya vende 2 por $44.985 (bajo el mínimo de $45.000 del camino de anuncios) y en MercadoLibre hay una igual a $4.250 con 100+ vendidos. Material sin confirmar (AliExpress dice plástico)."
+    }
+   ]
   }
  ]
 }
