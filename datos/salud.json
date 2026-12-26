@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-26T04:30:40Z",
+ "fecha": "2026-12-26T08:30:20Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 5,
+ "avisos": 4,
  "problemas": [
   {
    "nivel": "aviso",
@@ -25,14 +25,8 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "7 búsquedas seguidas sin candidatos",
+   "que": "8 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
-  },
-  {
-   "nivel": "aviso",
-   "quien": "Turno (nube)",
-   "que": "4 tropiezos en los últimos 6 turnos",
-   "arreglo": "mirar registro.json → fallas"
   }
  ],
  "conteo": {
