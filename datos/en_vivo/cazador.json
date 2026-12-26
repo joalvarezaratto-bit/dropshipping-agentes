@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T03:33:15Z",
-   "fin": "2026-12-24T03:47:57Z",
-   "resumen": "Sin candidatos: MercadoLibre pidió verificación y se dejó por hoy; 3 tiendas espiadas y 13 búsquedas en Meta (Chile y México), nada nuevo que pase",
-   "pasos": [
-    {
-     "hora": "2026-12-24T03:33:15Z",
-     "que": "Ronda de barrido: lista de espera, pistas, espía de 3 tiendas, banco y MercadoLibre al revés"
-    },
-    {
-     "hora": "2026-12-24T03:34:29Z",
-     "que": "MercadoLibre pidió verificación: se deja por hoy; sigo con el espía de tiendas y la Biblioteca de Meta"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T06:32:46Z",
    "fin": "2026-12-24T06:36:30Z",
@@ -361,8 +346,19 @@
      "que": "Cacería al revés: parto de mayoristas de Chile y miro a cuánto se vende en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T15:31:51Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T15:31:51Z",
+     "que": "Ronda del Cazador: reviso qué toca y los cupos"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos a la mira: 10 guardados, 7 cerrados, 2 esperan la ficha de MercadoLibre mañana",
- "actualizado": "2026-12-26T12:37:27Z"
+ "haciendo": "Ronda del Cazador: reviso qué toca y los cupos",
+ "actualizado": "2026-12-26T15:31:51Z"
 }
