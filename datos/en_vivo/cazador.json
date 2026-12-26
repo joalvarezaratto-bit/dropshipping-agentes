@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T21:32:41Z",
-   "fin": "2026-12-23T21:35:45Z",
-   "resumen": "Sin productos nuevos: 6 mirados en AliExpress, todos cuestan mucho más de lo que aguanta la cuenta",
-   "pasos": [
-    {
-     "hora": "2026-12-23T21:32:41Z",
-     "que": "Ronda del Cazador: viendo qué tipo toca"
-    },
-    {
-     "hora": "2026-12-23T21:32:50Z",
-     "que": "MercadoLibre sin cupo hoy: mirando costos afuera (AliExpress y Alibaba)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T00:32:43Z",
    "fin": "2026-12-24T00:36:23Z",
@@ -349,8 +334,19 @@
      "que": "Mirando en AliExpress cuánto cuestan 4 productos"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T09:31:50Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T09:31:50Z",
+     "que": "Ronda del Cazador: reviso qué toca y busco productos"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos: 4 categorías leídas, 8 productos cerrados con precios; nada pasa la cuenta",
- "actualizado": "2026-12-26T06:39:12Z"
+ "haciendo": "Ronda del Cazador: reviso qué toca y busco productos",
+ "actualizado": "2026-12-26T09:31:50Z"
 }
