@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T08:28:35Z",
@@ -225,8 +225,8 @@
   },
   {
    "inicio": "2026-12-26T12:28:37Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T12:29:04Z",
+   "resumen": "Revisé 1 candidato (varilla enfriadora de vino): descartado",
    "pasos": [
     {
      "hora": "2026-12-26T12:28:37Z",
@@ -235,6 +235,6 @@
    ]
   }
  ],
- "haciendo": "Reviso planes y candidatos del turno",
- "actualizado": "2026-12-26T12:28:37Z"
+ "haciendo": "Revisé 1 candidato (varilla enfriadora de vino): descartado",
+ "actualizado": "2026-12-26T12:29:04Z"
 }
