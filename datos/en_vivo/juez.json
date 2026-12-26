@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T08:28:35Z",
-   "fin": "2026-12-23T08:28:45Z",
-   "resumen": "Sin candidatos nuevos; G-043 espera al Buscador",
-   "pasos": [
-    {
-     "hora": "2026-12-23T08:28:35Z",
-     "que": "Reviso candidatos nuevos y fichas pendientes"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T12:28:42Z",
    "fin": "2026-12-23T12:28:58Z",
@@ -233,8 +222,19 @@
      "que": "Reviso planes y candidatos del turno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T16:28:43Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T16:28:43Z",
+     "que": "Reviso planes, candidatos y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Revisé 1 candidato (varilla enfriadora de vino): descartado",
- "actualizado": "2026-12-26T12:29:04Z"
+ "haciendo": "Reviso planes, candidatos y fichas",
+ "actualizado": "2026-12-26T16:28:43Z"
 }
