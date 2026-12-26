@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T12:28:42Z",
@@ -225,8 +225,8 @@
   },
   {
    "inicio": "2026-12-26T16:28:43Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T16:30:07Z",
+   "resumen": "Sin pendientes; G-045 defendido, sigue descartado",
    "pasos": [
     {
      "hora": "2026-12-26T16:28:43Z",
@@ -235,6 +235,6 @@
    ]
   }
  ],
- "haciendo": "Reviso planes, candidatos y fichas",
- "actualizado": "2026-12-26T16:28:43Z"
+ "haciendo": "Sin pendientes; G-045 defendido, sigue descartado",
+ "actualizado": "2026-12-26T16:30:07Z"
 }
