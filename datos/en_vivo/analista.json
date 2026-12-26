@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Reviso qué productos toca analizar",
- "actualizado": "2026-12-26T01:12:25Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: los 2 productos vivos ya tienen análisis de esta semana",
+ "actualizado": "2026-12-26T01:12:50Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -95,8 +95,8 @@
   },
   {
    "inicio": "2026-12-26T01:12:25Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T01:12:50Z",
+   "resumen": "Sin pendientes: los 2 productos vivos ya tienen análisis de esta semana",
    "pasos": [
     {
      "hora": "2026-12-26T01:12:25Z",
