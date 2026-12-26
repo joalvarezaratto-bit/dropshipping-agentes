@@ -2793,7 +2793,12 @@
   "MLC1074": {
    "n": "Mascotas > Perros > Juguetes",
    "nivel": 3,
-   "total": 147133
+   "total": 147133,
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 19,
+   "fuera_por_precio": 8,
+   "utiles": 10
   },
   "MLC417323": {
    "n": "Mascotas > Perros > Perros de Cruza",
@@ -7845,7 +7850,11 @@
   "MLC440048": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras",
    "nivel": 5,
-   "total": 47815
+   "total": 47815,
+   "primero": {
+    "f": "2026-12-26",
+    "por": "Tapas para Licuadoras (MLC431067) no muestra lista de más vendidos: 'Parece que esta página no existe' (2026-12-26 09:35)"
+   }
   },
   "MLC432099": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Cardanes para Licuadoras",
@@ -7870,10 +7879,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Tapas para Licuadoras",
    "nivel": 6,
    "total": 9682,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-26",
+   "leida": "2026-12-26",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC430155": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Vasos",
@@ -11636,7 +11646,13 @@
    "estado": "visto",
    "venta": 11609,
    "techo": 4616,
-   "techo_sin_factura": 3879
+   "techo_sin_factura": 3879,
+   "afuera_parecido": {
+    "c": 3496,
+    "url": "https://es.aliexpress.com/item/1005013627088616.html",
+    "nota": "set de cuentas de arcilla blanda de 24 colores, 2.000 piezas, en caja (3 variantes de color); 146 vendidos, sin nota a la vista; .938 + IVA, envío gratis desde $9.000. No se pudo comparar piezas con l",
+    "f": "2026-12-26"
+   }
   },
   {
    "id": "MLC84650681",
@@ -11729,9 +11745,9 @@
    "techo": 4998,
    "techo_sin_factura": 4200,
    "afuera_parecido": {
-    "c": 4710,
-    "url": "https://es.aliexpress.com/item/1005013651450398.html",
-    "nota": "boquilla angosta para hendiduras de 35 mm para Karcher WD2/WD3/WD4, 1 pieza, 1 vendido, sin nota: es la boquilla más simple. Una boquilla de piso de 35 mm cuesta $5.047 (1005013629043695, 2 vendidos).",
+    "c": 3461,
+    "url": "https://es.aliexpress.com/item/1005007006153387.html",
+    "nota": "boquilla chica de sofá para Karcher/Bosch/Samsung (17 vendidos, sin nota), más chica que una de piso; cabezal de piso para Karcher VC2/VC3 a $5.047 con IVA (2 vendidos, https://es.aliexpress.com/item/",
     "f": "2026-12-26"
    }
   },
@@ -11857,11 +11873,20 @@
    "cat": "MLC440050",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 11990,
    "techo": 4522,
-   "techo_sin_factura": 3800
+   "techo_sin_factura": 3800,
+   "afuera_parecido": {
+    "c": 7735,
+    "url": "https://es.aliexpress.com/item/1005013704951960.html",
+    "nota": "tubo de extensión universal de PLÁSTICO para aspiradora (material más simple que el metálico de MercadoLibre); el metálico para Karcher más barato visto: $10.591 con IVA (https://es.aliexpress.com/ite",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.735 por unidad puesto en Chile (tubo de extensión universal de PLÁSTICO para aspiradora (material más simple que el metáli) y al precio del más vendido ($11.990) podría costar hasta $3.800; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC35956115",
@@ -12653,12 +12678,25 @@
    "cat": "MLC430155",
    "com": 16.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "pista",
    "rep": true,
    "venta": 24985,
    "techo": 8273,
    "techo_sin_factura": 6952,
-   "prov": [],
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Vaso de vidrio",
+     "c": 4669,
+     "unitario": 4669,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA283551",
+     "img": "",
+     "pts": 1.2,
+     "x": "Vaso para zumo con forma de pétalo, 495 ml de altura."
+    }
+   ],
    "cruzado": "2026-12-26",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
@@ -12826,21 +12864,191 @@
    "cerrado": "2026-12-26",
    "prov": [],
    "resultado": "nada: vende poco (+100) y ningún proveedor guardado lo tiene bajo $5.141, que es lo que podría costar vendiéndolo al precio del más vendido. El parecido más barato está a $5.490 (Cuchilla Cortador Juguera Licuadora 4 Aspas Generi), sin confirmar que sea el mismo"
+  },
+  {
+   "id": "MLC26501708",
+   "t": "Peluche Kong Resistente Con Sonido Perros Chicos Y Medianos Color Beige S/M",
+   "p": 10990,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 3,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 10990,
+   "techo": 4176,
+   "techo_sin_factura": 3509,
+   "resultado": "nada: marca conocida (Kong): se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-26",
+   "prov": []
+  },
+  {
+   "id": "MLC-1437808429",
+   "t": "Pelota Loca De Platillo Con Luces Para Mascotas",
+   "p": 12000,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 4,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 12000,
+   "techo": 4669,
+   "techo_sin_factura": 3924
+  },
+  {
+   "id": "MLC25192873",
+   "t": "Kong Oso De Peluche Para Perro Diversión Y Entretenimiento Color Marrón oscuro",
+   "p": 11990,
+   "v": 100,
+   "nota": 4.4,
+   "pos": 5,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 11990,
+   "techo": 4664,
+   "techo_sin_factura": 3919,
+   "resultado": "nada: marca conocida (Kong): se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-26",
+   "prov": []
+  },
+  {
+   "id": "MLC25274874",
+   "t": "Juguete Chillón Kong Cozie Talla M Color Fucsia Diseño Elefante",
+   "p": 10390,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 6,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 10390,
+   "techo": 3883,
+   "techo_sin_factura": 3263,
+   "resultado": "nada: marca conocida (Kong): se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-26",
+   "prov": []
+  },
+  {
+   "id": "MLC25541263",
+   "t": "Kong Goodie Bone Juguete Rellenable Hueso S Perro Raza Small Color Rojo",
+   "p": 8890,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 8890,
+   "techo": 3124,
+   "techo_sin_factura": 2625,
+   "resultado": "nada: marca conocida (Kong): se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-26",
+   "prov": []
+  },
+  {
+   "id": "MLC25776953",
+   "t": "Juguete Para Perros Kong Floppy Knots Zorro S/M Con Sonido - 24x15cm",
+   "p": 12290,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 10,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 12290,
+   "techo": 4811,
+   "techo_sin_factura": 4043,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "resultado": "nada: marca conocida (Kong): se vende por la marca y no se consigue afuera",
+   "cerrado": "2026-12-26"
+  },
+  {
+   "id": "MLCU4377189316",
+   "t": "Set 10 Juguetes Para Mascotas, Pelota De Cuerda, Disco Y Más",
+   "p": 8890,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 12,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 8890,
+   "techo": 3124,
+   "techo_sin_factura": 2625
+  },
+  {
+   "id": "MLC25554899",
+   "t": "2 huesos de fémur de cerdo ahumados para perros Peppy Dog Natural Color",
+   "p": 13990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 15,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "cerrado",
+   "venta": 13990,
+   "techo": 5596,
+   "techo_sin_factura": 4740,
+   "prov": [],
+   "cruzado": "2026-12-26",
+   "resultado": "nada: comida de mascotas (huesos de fémur de cerdo), prohibido por regla del dueño",
+   "cerrado": "2026-12-26"
+  },
+  {
+   "id": "MLCU3233759179",
+   "t": "Set 28 Juguetes Para Mascotas, Pelota De Cuerda, Disco Y Más",
+   "p": 16099,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 16,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 16099,
+   "techo": 6439,
+   "techo_sin_factura": 5606
+  },
+  {
+   "id": "MLC63067451",
+   "t": "Juguetes Dispensador Interactivo Perro Comedero Antiestrés Amarillo",
+   "p": 7990,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 19,
+   "cat": "MLC1074",
+   "com": 15.0,
+   "f": "2026-12-26",
+   "estado": "visto",
+   "venta": 7990,
+   "techo": 2471,
+   "techo_sin_factura": 2076
   }
  ],
  "resumen": {
   "fecha": "2026-12-26",
   "categorias": 1566,
-  "categorias_leidas": 41,
-  "productos_guardados": 197,
+  "categorias_leidas": 43,
+  "productos_guardados": 207,
   "con_piso": 32,
   "piso_confirmado": 15,
   "en_duda": 14,
-  "pistas_abiertas": 6,
+  "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 88,
+  "cerrados": 95,
   "a_la_mira": 0,
-  "fuera_por_palabra": 114
+  "fuera_por_palabra": 115
  },
  "uso": {
   "2026-12-23": {
@@ -12868,8 +13076,8 @@
    "busquedas": 23
   },
   "2026-12-26": {
-   "paginas": 8,
-   "busquedas": 18
+   "paginas": 10,
+   "busquedas": 20
   }
  },
  "fuera": [
@@ -13783,6 +13991,14 @@
    "p": 13290,
    "v": 100,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «cuchill» del título)",
+   "f": "2026-12-26"
+  },
+  {
+   "id": "MLC52159006",
+   "t": "Hueso Para Perros Femur De Cerdo Snacks 100% Natural Color Marrón",
+   "p": 7990,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «snacks» del título)",
    "f": "2026-12-26"
   }
  ]

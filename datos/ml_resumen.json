@@ -1,19 +1,19 @@
 {
  "fecha": "2026-12-26",
  "categorias": 1566,
- "categorias_leidas": 41,
- "productos_guardados": 197,
+ "categorias_leidas": 43,
+ "productos_guardados": 207,
  "con_piso": 32,
  "piso_confirmado": 15,
  "en_duda": 14,
- "pistas_abiertas": 6,
+ "pistas_abiertas": 7,
  "para_buscar_afuera": 0,
- "cerrados": 88,
+ "cerrados": 95,
  "a_la_mira": 0,
- "fuera_por_palabra": 114,
+ "fuera_por_palabra": 115,
  "uso_hoy": {
-  "paginas": 8,
-  "busquedas": 18
+  "paginas": 10,
+  "busquedas": 20
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 53,
+  "productos_medidos": 55,
   "estados": {
    "caliente": 0,
    "tibia": 1,
@@ -56,24 +56,24 @@
   "duermen": 17,
   "cats": [
    {
-    "n": "Artículos de Cordonería > Artículos para Bisutería",
+    "n": "Repuestos y Accesorios > Para Aspiradoras",
     "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 0.96,
-    "t": "Set Bricolaje De Cuentas Kit Para Hacer Pulseras 1870+pzs",
-    "costo": 5359,
-    "tope": 5589,
+    "medidos": 5,
+    "veces": 0.82,
+    "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
+    "costo": 3461,
+    "tope": 4200,
     "clase": "parecido",
     "falta": true
    },
    {
-    "n": "Repuestos y Accesorios > Para Aspiradoras",
+    "n": "Artículos de Cordonería > Artículos para Bisutería",
     "estado": "pocos datos",
-    "medidos": 4,
-    "veces": 1.12,
-    "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
-    "costo": 4710,
-    "tope": 4200,
+    "medidos": 3,
+    "veces": 0.9,
+    "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
+    "costo": 3496,
+    "tope": 3879,
     "clase": "parecido",
     "falta": true
    },
@@ -271,7 +271,7 @@
   "n": 14,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Para Licuadoras > Tapas para Licuadoras",
+   "Repuestos y Accesorios > Para Licuadoras",
    "Para Cafeteras > Porta Filtros"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
