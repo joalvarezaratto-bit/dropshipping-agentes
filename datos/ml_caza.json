@@ -13015,10 +13015,19 @@
    "cat": "MLC1074",
    "com": 15.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 16099,
    "techo": 6439,
-   "techo_sin_factura": 5606
+   "techo_sin_factura": 5606,
+   "afuera_parecido": {
+    "c": 15113,
+    "url": "https://es.aliexpress.com/item/1005013825609582.html",
+    "nota": "24 juguetes de cuerda de algodón anudada (opción 24Pcs, $12.700 sin IVA; 6 piezas $4.890, 12 $7.400, 48 $25.500), solo cuerda, sin pelotas ni disco, 3 vendidos y sin nota; el de MercadoLibre trae 28. ",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $15.113 por unidad puesto en Chile (24 juguetes de cuerda de algodón anudada (opción 24Pcs, $12.700 sin IVA; 6 piezas $4.890, ) y al precio del más vendido ($16.099) podría costar hasta $5.606; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC63067451",
@@ -13046,7 +13055,7 @@
   "en_duda": 14,
   "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 95,
+  "cerrados": 96,
   "a_la_mira": 0,
   "fuera_por_palabra": 115
  },
