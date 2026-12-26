@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T15:32:37Z",
@@ -325,8 +325,8 @@
   },
   {
    "inicio": "2026-12-26T00:31:48Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T00:37:11Z",
+   "resumen": "Sin candidatos: 4 productos cerrados por costo y 2 en lista de espera",
    "pasos": [
     {
      "hora": "2026-12-26T00:31:48Z",
@@ -339,6 +339,6 @@
    ]
   }
  ],
- "haciendo": "Ordeno los anuncios leídos en Meta y reviso los más fuertes",
- "actualizado": "2026-12-26T00:33:32Z"
+ "haciendo": "Sin candidatos: 4 productos cerrados por costo y 2 en lista de espera",
+ "actualizado": "2026-12-26T00:37:11Z"
 }
