@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T18:32:41Z",
-   "fin": "2026-12-23T18:39:04Z",
-   "resumen": "Sin candidatos nuevos: 7 revisados y cerrados; la cinta antimoho quedó en espera hasta mañana (falta MercadoLibre)",
-   "pasos": [
-    {
-     "hora": "2026-12-23T18:32:41Z",
-     "que": "Ronda de anunciantes: 5 productos a fondo"
-    },
-    {
-     "hora": "2026-12-23T18:36:50Z",
-     "que": "Revisando a fondo los 5 productos con más anuncios"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T21:32:41Z",
    "fin": "2026-12-23T21:35:45Z",
@@ -345,8 +330,19 @@
      "que": "Vistazos en AliExpress (4, de a uno)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T06:31:56Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T06:31:56Z",
+     "que": "Ronda de MercadoLibre: pisos pendientes, más vendidos y mirar afuera"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: 4 categorías leídas, 7 productos cerrados con precios, ninguno pasa todavía",
- "actualizado": "2026-12-26T03:38:14Z"
+ "haciendo": "Ronda de MercadoLibre: pisos pendientes, más vendidos y mirar afuera",
+ "actualizado": "2026-12-26T06:31:56Z"
 }
