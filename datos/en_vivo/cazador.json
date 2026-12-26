@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T12:41:06Z",
-   "fin": "2026-12-23T12:53:13Z",
-   "resumen": "Ronda sin candidatos: lo que se vende en rango se cae por MercadoLibre o por costo; 7 búsquedas nuevas en el mapa y 6 abiertos cerrados",
-   "pasos": [
-    {
-     "hora": "2026-12-23T12:41:06Z",
-     "que": "Ronda de caza: tareas, espera, pistas, espía de 3 tiendas, Meta y barrido de MercadoLibre"
-    },
-    {
-     "hora": "2026-12-23T12:44:36Z",
-     "que": "Espía de 3 tiendas chilenas y anuncios de Meta en Perú y Colombia"
-    },
-    {
-     "hora": "2026-12-23T12:51:35Z",
-     "que": "AliExpress más vendidos y cierre de la ronda"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T15:32:37Z",
    "fin": "2026-12-23T15:48:09Z",
@@ -341,8 +322,19 @@
      "que": "MercadoLibre sin búsquedas hoy: cacería al revés desde mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T00:31:48Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T00:31:48Z",
+     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress siguen en pausa"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 6 productos de mayorista medidos, solo la pintura diamante sigue y espera su precio en MercadoLibre",
- "actualizado": "2026-12-25T21:36:59Z"
+ "haciendo": "Reviso qué ronda toca y si MercadoLibre y AliExpress siguen en pausa",
+ "actualizado": "2026-12-26T00:31:48Z"
 }
