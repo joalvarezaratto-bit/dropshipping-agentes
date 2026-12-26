@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T16:28:42Z",
@@ -225,8 +225,8 @@
   },
   {
    "inicio": "2026-12-26T20:28:33Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T20:28:47Z",
+   "resumen": "Sin pendientes: nada nuevo que revisar",
    "pasos": [
     {
      "hora": "2026-12-26T20:28:33Z",
@@ -235,6 +235,6 @@
    ]
   }
  ],
- "haciendo": "Reviso planes, candidatos y fichas",
- "actualizado": "2026-12-26T20:28:33Z"
+ "haciendo": "Sin pendientes: nada nuevo que revisar",
+ "actualizado": "2026-12-26T20:28:47Z"
 }
