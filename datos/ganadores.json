@@ -2961,8 +2961,8 @@
     "con_llevas_2_pedido_promedio": 14478,
     "nota": "estimado"
    },
-   "estado": "busca_proveedor",
-   "motivo": "Juez 2026-12-24: DESCARTAR. A $54.990 ningún proveedor pasa (máx $12.500 con IVA y envío; Xiamen Angel $10.914+IVA ya da $12.988); a $59.990 pasa con $15.190 pero quedaría sobre Bizoni con cupón ($59.491) y la prueba pasa el tope de $75.000.",
+   "estado": "descartado",
+   "motivo": "Juez 2026-12-26: DESCARTAR. Bidé: la cuenta pasa a $58.990 con Bienok ($15.190) pero la prueba sale $82.490 (sobre $75.000) y el cliente ve un bidé parecido a $15.190 en MercadoLibre. Lscolo sin envío publicado.",
    "creado": "2026-12-22",
    "historial": [
     {
@@ -2984,6 +2984,10 @@
     {
      "fecha": "2026-12-25",
      "nota": "Abogado (defender) reabre. Tarea Buscador (Mac, respetando cupo/pausas): 1) ficha Bienok: precio hoy, envío Santiago por 1-3 u., stock, factura, doble boquilla real, T de 1/2 pulgada, caja, material, quejas de fugas; 2) ficha_decision.py --precio 58990 y 59990 --sin_factura con costo+envío; 3) ¿Bizoni mantiene $69.990 y cupón $59.491?; 4) cómo se despacha contra entrega fuera de Dropi; 5) Lscolo/Aquatown si Ali/Alibaba no piden verificación. Vuelve al Juez solo si costo puesto ≤ $15.950 a $58.990 y prueba total ≤ $75.000; si no, descartar definitivo."
+    },
+    {
+     "fecha": "2026-12-26",
+     "nota": "Juez: DESCARTAR. Bidé: la cuenta pasa a $58.990 con Bienok ($15.190) pero la prueba sale $82.490 (sobre $75.000) y el cliente ve un bidé parecido a $15.190 en MercadoLibre. Lscolo sin envío publicado."
     }
    ],
    "filtro_ml": {
@@ -3004,7 +3008,8 @@
      }
     ]
    },
-   "defendido": "2026-12-25: reabierto. Errores del motivo: el MOQ 100 no es de Xiamen Angel (vende desde 2 unidades, $10.914 c/u sin IVA ni envío); el rival $59.491 es el precio con cupón en MercadoLibre (Bizoni sin cupón $69.990); solo se probaron $54.990 y $59.990, a $58.990 pasa con Bienok $15.190 (ESTIMADO a mano, falta correr ficha_decision). A $54.990 sigue sin pasar."
+   "defendido": "2026-12-25: reabierto. Errores del motivo: el MOQ 100 no es de Xiamen Angel (vende desde 2 unidades, $10.914 c/u sin IVA ni envío); el rival $59.491 es el precio con cupón en MercadoLibre (Bizoni sin cupón $69.990); solo se probaron $54.990 y $59.990, a $58.990 pasa con Bienok $15.190 (ESTIMADO a mano, falta correr ficha_decision). A $54.990 sigue sin pasar.",
+   "se_revive_si": "Costo puesto ≤ $15.950 a $58.990, prueba ≤ $75.000 y una diferencia visible frente al de $15.190 (boquilla que se limpia sola, T de 1/2\", prueba de fugas)"
   },
   {
    "id": "G-044",
@@ -3069,13 +3074,17 @@
     "Una sola tienda anuncia (Shopytic)",
     "Material/UV y medida sin confirmar"
    ],
-   "estado": "busca_proveedor",
-   "motivo": "Cuenta rápida pasa a $54.990 (pack x3); legal en riesgo, no descarta. Falta proveedor con contacto y piso de MercadoLibre.",
+   "estado": "descartado",
+   "motivo": "Juez 2026-12-26: DESCARTAR. Clips malla de sombra: la cuenta pasa, pero el mismo tipo de clip está en Sodimac a $11.990 los 50 y $6.990 los 20; pedir $54.990 por 60 no se sostiene. Una sola tienda anuncia, producto de verano.",
    "creado": "2026-12-25",
    "historial": [
     {
      "fecha": "2026-12-25",
      "nota": "Creado desde C-043; filtro legal en_riesgo. Tarea Buscador: proveedor con contacto, medida/material, piso ML cuando haya cupo."
+    },
+    {
+     "fecha": "2026-12-26",
+     "nota": "Juez: DESCARTAR. Clips malla de sombra: la cuenta pasa, pero el mismo tipo de clip está en Sodimac a $11.990 los 50 y $6.990 los 20; pedir $54.990 por 60 no se sostiene. Una sola tienda anuncia, producto de verano."
     }
    ]
   }
