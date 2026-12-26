@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "listo",
- "haciendo": "G-044 clips de malla: reseñas sin poder leer; en MercadoLibre hay packs de 50 a 100 clips por 6 a 12 mil, falta confirmar si son el mismo",
- "actualizado": "2026-12-25T17:22:06Z",
+ "estado": "trabajando",
+ "haciendo": "Reviso qué productos toca analizar",
+ "actualizado": "2026-12-26T01:12:25Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -90,6 +90,17 @@
     {
      "hora": "2026-12-25T17:17:39Z",
      "que": "Leo los anuncios de los clips en la biblioteca de Meta"
+    }
+   ]
+  },
+  {
+   "inicio": "2026-12-26T01:12:25Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T01:12:25Z",
+     "que": "Reviso qué productos toca analizar"
     }
    ]
   }
