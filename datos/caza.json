@@ -5459,6 +5459,68 @@
     "Boquilla de aspiradora (MLCU63317683): sigue faltando leer su ficha de MercadoLibre"
    ],
    "resumen": "Ronda de MercadoLibre sin productos a la mira. Se leyeron 4 categorías (cuchillas, mangueras y vasos de licuadora o aspiradora, y vinilos; la de mangueras no mostró lista): 12 guardados; la palabra «cuchill» botaba las cuchillas de licuadora y se corrigió en ml_caza.py. 5 búsquedas de MercadoLibre (quedan 2 hoy) y sin verificación. Cerrados 6 por costo: vaso de vidrio Oster (piso $11.210, afuera $9.520, aguanta $3.487), kit de pulseras 4.655 piezas (piso real $8.590 por un kit de 6.500; afuera $8.211), 10 bolsas Einhell ($7.482 contra $4.599), kit de cautín con tester ($5.950 contra $4.249), filtro Thomas ($30.702 contra $11.958) y 2 cuchillas de poca venta; el amperímetro Uni-T se cerró por marca. AliExpress: 3 vistazos y 2 a fondo, sin verificación. Cacería al revés: juego de 48 dinosaurios de Solo Mayorista da NO (Falabella $8.990, pasa desde $18.690). Los 8 planes siguen caídos: 0 LISTO."
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "06:31",
+   "tipo": "anunciantes",
+   "mercadolibre": "sin cupo",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 0,
+    "a_la_mira": []
+   },
+   "anunciantes": [
+    134
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "espera",
+    "mercadolibre_filtro",
+    "aliexpress_vistazo"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 210,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-029",
+    "E-032",
+    "E-014",
+    "E-018",
+    "E-019",
+    "E-030",
+    "E-031",
+    "E-035",
+    "E-042"
+   ],
+   "filtro_ml": {
+    "revisados": 2,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [
+    "C-044"
+   ],
+   "debiles": [
+    "Canasto parrillero cilíndrico tipo BRYN (E-032): en MercadoLibre hay uno parecido a $6.990 con 100+ vendidos y en AliExpress cuesta $9.877 (aguanta $8.800); falta comparar las fichas",
+    "22 abiertos de anunciantes sin revisar a fondo: no quedaban búsquedas de MercadoLibre para pasarlos por el filtro"
+   ],
+   "resumen": "Ronda de anunciantes con 1 candidato: C-044, varilla enfriadora de vino con vertedor en pack de 2 (Lindner & Co: 74+ anuncios en Chile desde 2026-10-06, también México y España; Elvora desde 2026-12-06). En MercadoLibre un aviso internacional la tiene a $4.250 con 100+ vendidos, así que pasa el filtro solo por la excepción de tienda comprobada; en AliExpress cuesta $6.426 con IVA (1.000+ vendidos, nota 4,8) y la cuenta a $54.990 no pasa por $63. Las 2 direcciones de la Biblioteca de Meta (210 anuncios, 31 grupos) no trajeron nada nuevo con señal. Se usaron las 2 últimas búsquedas de MercadoLibre del día y 4 páginas de AliExpress (2 vistazos, 2 a fondo), sin verificaciones; 8 productos de la lista de espera pasan al 27-dic por falta de cupo."
   }
  ],
  "candidatos": [
@@ -8476,6 +8538,143 @@
    ],
    "puntaje": 46,
    "nivel": "medio"
+  },
+  {
+   "id": "C-044",
+   "fecha": "2026-12-26",
+   "nombre": "Varilla enfriadora de vino de acero con vertedor (pack de 2)",
+   "que_es": "Varilla de acero que se guarda en el congelador y se mete en la botella abierta: enfría el vino sin hielo y trae un vertedor en la punta para servir sin sacarla. La tienda que más la anuncia en Chile vende 2 por $54.990.",
+   "por_que_ganador": "Lindner & Co (empresa sueca, Lindner Marketing AB) la anuncia en Chile desde 2026-10-06 (81 días) con 74+ anuncios activos de este producto, y la misma empresa la anuncia en México (111 anuncios, desde 2026-10-06) y España (41, desde 2026-09-24): datos leídos el 2026-12-24. Segunda tienda chilena: Elvora, 10 anuncios desde 2026-12-06. En AliExpress el mismo tipo de varilla con vertedor tiene 1.000+ vendidos y nota 4,8 (50 valoraciones, leído 2026-12-26). Anuncios no son ventas: es la mejor señal pública, no una prueba. Qué tiene el nuestro que no tenga el de MercadoLibre a $4.250: nada que se vea en el producto; la diferencia sería despacho desde Chile en días (el de MercadoLibre es un aviso internacional que llega en semanas), el pack de 2 para regalo y la presentación.",
+   "fuente": "espera",
+   "temporada": "todo el año",
+   "evidencia": [
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Lindner & Co",
+     "url": "https://www.facebook.com/ads/library/?id=28809053492060519",
+     "desde": "2026-10-06",
+     "anuncios": 74,
+     "precio_local": "2 por $54.990 ('1+1 gratis', tachado $109.980), 4 por $98.990, 6 por $138.990 en https://lindnerco.store/es-cl/products/wine-cooler (leído 2026-12-26). Anuncios contados el 2026-12-24"
+    },
+    {
+     "fuente": "meta",
+     "pais": "MX",
+     "tienda": "Lindner & Co (la misma empresa)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&q=lindnerco.store&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-10-06",
+     "anuncios": 111,
+     "precio_local": "sin leer (dato del 2026-12-24, lista de espera E-029)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "ES",
+     "tienda": "Lindner & Co (la misma empresa)",
+     "url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=lindnerco.store&search_type=keyword_unordered&media_type=all",
+     "desde": "2026-09-24",
+     "anuncios": 41,
+     "precio_local": "sin leer (dato del 2026-12-24, lista de espera E-029)"
+    },
+    {
+     "fuente": "meta",
+     "pais": "CL",
+     "tienda": "Elvora (elvorashop.cl)",
+     "url": "https://elvorashop.cl",
+     "desde": "2026-12-06",
+     "anuncios": 10,
+     "precio_local": "1 por $29.990, 2 por $44.985, 3 por $59.980 (leído 2026-12-24)"
+    },
+    {
+     "fuente": "mercadolibre",
+     "pais": "CL",
+     "tienda": "aviso internacional MLC2078431075",
+     "url": "https://listado.mercadolibre.cl/varilla-enfriador-vino-vertedor",
+     "vendidos": "100+",
+     "precio_local": "$4.250 la unidad ('Enfriador Vino Con Aireador Vertedor Acero Inox'), leído 2026-12-26 en la búsqueda; ficha sin abrir (sin cupo)"
+    }
+   ],
+   "precio_venta_chile_clp": 54990,
+   "precio_venta_es": "real: Lindner & Co vende 2 por $54.990 (https://lindnerco.store/es-cl/products/wine-cooler, leído 2026-12-26). Elvora vende 2 por $44.985: a ese precio el pack queda bajo $45.000 y no entra en la regla",
+   "pack": {
+    "unidades": 2,
+    "precio_pack_sugerido": 54990
+   },
+   "aliexpress": {
+    "url": "https://es.aliexpress.com/item/1005008658084017.html",
+    "precio_usd": 0,
+    "precio_clp_con_iva": 6426,
+    "vendidos": "1.000+",
+    "nota": 4.8,
+    "detalle": "'1 juego de barra enfriadora de vino con vertedor', opción única '1set' $5.400 sin IVA (tachado $11.020), 50 valoraciones, envío gratis desde $9.000; no muestra precio de primer pedido. Queja que más se repite en el resumen de reseñas: 'empaque deficiente' (3). Otro aviso, sin vertedor en el título: https://es.aliexpress.com/item/1005013136015438.html a $5.633 con IVA sin caja y $6.783 con caja (1.000+ vendidos, nota 4,8, 36 valoraciones; dice 'máx. 1 unidad por comprador a este precio'; queja: 'entrega lenta' (2)). Leídos 2026-12-26"
+   },
+   "cuenta": {
+    "herramienta": "ficha_decision.py, 2026-12-26",
+    "costo_pedido_clp": 12852,
+    "detalle": "2 varillas con vertedor a $6.426 = $12.852, sin factura. A $54.990 gana 22,6% ($12.408) en el escenario medio y pierde $3.063 en el pesimista: NO pasa por $63 (el tope de pérdida es $3.000). Con el aviso de $5.633 (2 = $11.266) sí pasa (30%), pero ese aviso no dice que traiga vertedor y limita a 1 unidad por comprador a ese precio.",
+    "pasa": false
+   },
+   "multiplo": 0,
+   "filtro_ml": {
+    "resultado": "RIESGO",
+    "rival_equivalente_clp": 8500,
+    "url": "https://articulo.mercadolibre.cl/MLC-2078431075",
+    "fecha": "2026-12-26",
+    "excepcion": "tienda comprobada: Lindner & Co",
+    "tiendas": [
+     {
+      "tienda": "Lindner & Co",
+      "precio": 54990,
+      "unidades": 2,
+      "desde": "2026-10-06",
+      "anuncios": 74,
+      "url": "https://lindnerco.store/es-cl/products/wine-cooler"
+     }
+    ],
+    "nota": "búsqueda https://listado.mercadolibre.cl/varilla-enfriador-vino-vertedor: $4.250 con 100+ vendidos (internacional), $4.012 con 25+ (internacional), $5.201 '3 en 1' con 25+ (internacional). Sin la excepción sería NO"
+   },
+   "detalles": {
+    "material": "acero inoxidable según los títulos y según Lindner ('acero inoxidable premium apto para uso alimentario'); la ficha técnica de los dos avisos de AliExpress dice 'plástico' (puede ser el vertedor o un error de la ficha): sin confirmar",
+    "peso": "sin dato",
+    "medidas": "sin leer",
+    "trae": "Lindner: varilla + vertedor extraíble, apta para lavavajillas. AliExpress 1005008658084017: 1 juego de varilla con vertedor",
+    "por_que_caro": "marca",
+    "diferencia": "Lindner cobra $27.495 por varilla y en MercadoLibre un aviso internacional la tiene a $4.250: en las fotos y títulos es el mismo tipo de varilla con vertedor. Lindner cobra más por su página (4,78 con 370 opiniones propias, traducidas), la oferta '1+1 gratis' pensada para regalo y más de 70 anuncios; no se vio una diferencia en el producto.",
+    "sin_confirmar": [
+     "material real (acero o plástico) de la varilla de AliExpress",
+     "medida y peso",
+     "si la del aviso de MercadoLibre a $4.250 es exactamente el mismo modelo (ficha sin abrir: sin cupo)",
+     "precio de AliExpress comprando 10 o más",
+     "si trae caja de regalo",
+     "reseñas de 1 a 3 estrellas completas"
+    ],
+    "fuentes": [
+     "https://lindnerco.store/es-cl/products/wine-cooler",
+     "https://es.aliexpress.com/item/1005008658084017.html",
+     "https://es.aliexpress.com/item/1005013136015438.html",
+     "https://listado.mercadolibre.cl/varilla-enfriador-vino-vertedor"
+    ]
+   },
+   "competidor": {
+    "tienda": "Lindner & Co (lindnerco.store)",
+    "anuncios_producto": 74,
+    "desde": "2026-10-06",
+    "por_que_le_compran": "Lo vende como regalo fácil para quien toma vino ('1+1 gratis', uno para mí y otro para regalar), con una página cuidada, 370 opiniones a la vista y decenas de anuncios distintos sobre un momento conocido: la botella que no alcanzó a enfriarse.",
+    "punto_debil": "Cobra $27.495 por una varilla que afuera cuesta $6.400; es una empresa de Suecia, sus opiniones son traducidas y no dice desde dónde despacha ni en cuánto llega.",
+    "problema_en_palabras_del_cliente": "\"Abres el refri y la botella no está. Otra vez.\" (texto de su anuncio, leído 2026-12-24)",
+    "nuestra_ventaja": "Despacho desde Chile en pocos días y pago al recibir. No hay ventaja de producto, y quien busque en MercadoLibre la encuentra a $4.250: es la debilidad principal."
+   },
+   "alertas": [
+    "parecido más barato en ML: $4.250 la unidad con 100+ vendidos (aviso internacional); pasa el filtro solo por la excepción 'tienda comprobada' (Lindner)",
+    "la cuenta NO pasa con el modelo con vertedor: falta bajar el costo de $6.426 a unos $6.300 por varilla (por $63 en el escenario malo)",
+    "Elvora ya vende 2 por $44.985: $10.000 menos que el precio de la cuenta",
+    "importado de AliExpress: llega en semanas y el dueño tendría que tener las unidades",
+    "material sin confirmar (la ficha de AliExpress dice plástico)",
+    "va en contacto con una bebida: no prometer nada de salud; confirmar que el acero es apto para alimentos",
+    "fábrica en Made-in-China a US$2,00 pide 100 unidades: no cabe en la plata",
+    "el puntaje lo castiga como producto de verano (regla por palabras): se usa más con calor"
+   ],
+   "puntaje": 61,
+   "nivel": "fuerte"
   }
  ],
  "dropdata": {
@@ -8875,7 +9074,7 @@
    "nombre": "Lindner & Co",
    "url": "https://lindnerco.store/es-cl",
    "desde": "2026-10-06",
-   "revisada": "2026-12-24",
+   "revisada": "2026-12-26",
    "nota": "2026-12-24: empresa sueca (Lindner Marketing AB) que anuncia igual en CL, MX y ES; varilla enfriadora de vino 2 por $54.990 y sacacorchos de aire $31.990"
   },
   {

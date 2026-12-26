@@ -1270,17 +1270,6 @@
    "excepcion": "tienda comprobada: Atacama Entregas (superentregas.cl)"
   },
   {
-   "nombre": "Varilla enfriadora de vino 3 en 1 con vertedor, pack x2",
-   "fecha": "2026-12-24",
-   "nuestro_precio": 54990,
-   "unidades": 2,
-   "resultado": "SIN_REVISAR",
-   "rival_equivalente_clp": null,
-   "rival": null,
-   "ml": [],
-   "bloqueado": "pausa"
-  },
-  {
    "nombre": "Clips de fijación para malla de sombra (pack 40)",
    "fecha": "2026-12-25",
    "nuestro_precio": 48990,
@@ -1290,6 +1279,68 @@
    "rival": null,
    "ml": [],
    "bloqueado": "sin cupo del día"
+  },
+  {
+   "nombre": "Varilla enfriadora de vino 3 en 1 con vertedor, pack x2",
+   "fecha": "2026-12-26",
+   "nuestro_precio": 54990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 8500,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 4250,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-2078431075"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 4250,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-2078431075"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 5201,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-4647540884"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Lindner & Co",
+     "precio": 54990,
+     "unidades": 2,
+     "desde": "2026-10-06",
+     "anuncios": 74,
+     "url": "https://lindnerco.store/es-cl/products/wine-cooler",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Lindner & Co"
+  },
+  {
+   "nombre": "Canasto parrillero cilíndrico giratorio de acero inoxidable (tipo BRYN)",
+   "fecha": "2026-12-26",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 6990,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 6990,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-2076621672"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 6990,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-2076621672"
+    }
+   ]
   }
  ]
 }
