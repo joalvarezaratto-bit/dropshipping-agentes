@@ -11787,11 +11787,20 @@
    "cat": "MLC440050",
    "com": 16.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 10490,
    "techo": 3807,
-   "techo_sin_factura": 3199
+   "techo_sin_factura": 3199,
+   "afuera_parecido": {
+    "c": 4227,
+    "url": "https://es.aliexpress.com/item/1005007506433681.html",
+    "nota": "1 bolsa de tela universal lavable chica (boca 11x10 cm), 14 vendidos, sin nota; no nombra Thomas TH-1216/1516. Búsqueda https://es.aliexpress.com/w/wholesale-bolsa-tela-aspiradora-thomas-junior.html (",
+    "f": "2026-12-26"
+   },
+   "cerrado": "2026-12-26",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.227 por unidad puesto en Chile (1 bolsa de tela universal lavable chica (boca 11x10 cm), 14 vendidos, sin nota; no nombra ) y al precio del más vendido ($10.490) podría costar hasta $3.199; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU58879298",
@@ -13064,7 +13073,7 @@
   "en_duda": 14,
   "pistas_abiertas": 7,
   "para_buscar_afuera": 0,
-  "cerrados": 97,
+  "cerrados": 98,
   "a_la_mira": 0,
   "fuera_por_palabra": 115
  },
