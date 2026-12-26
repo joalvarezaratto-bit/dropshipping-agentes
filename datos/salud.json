@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-26T16:30:12Z",
+ "fecha": "2026-12-26T20:28:47Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 3,
+ "avisos": 4,
  "problemas": [
   {
    "nivel": "aviso",
@@ -15,6 +15,12 @@
    "quien": "Cazador",
    "que": "AliExpress va a la mitad del ritmo por una semana porque pidió verificación: 4 vistazos por ronda",
    "arreglo": "si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\" --sitio aliexpress` y descansa 3 días"
+  },
+  {
+   "nivel": "aviso",
+   "quien": "Cazador",
+   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 26 búsquedas (tope 20)",
+   "arreglo": "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta"
   },
   {
    "nivel": "aviso",
