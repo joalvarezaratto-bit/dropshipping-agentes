@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T00:28:34Z",
-   "fin": "2026-12-23T00:28:46Z",
-   "resumen": "Sin pendientes: no hay candidatos nuevos ni fichas por cerrar",
-   "pasos": [
-    {
-     "hora": "2026-12-23T00:28:34Z",
-     "que": "Reviso candidatos nuevos y fichas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T04:28:31Z",
    "fin": "2026-12-23T04:30:06Z",
@@ -237,8 +226,19 @@
      "que": "Espero a Escuela, Juez y Abogado"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T08:28:47Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T08:28:47Z",
+     "que": "Turno: reviso planes y candidatos"
+    }
+   ]
   }
  ],
- "haciendo": "G-043 y G-044 descartados; clase de Escuela guardada",
- "actualizado": "2026-12-26T04:30:41Z"
+ "haciendo": "Turno: reviso planes y candidatos",
+ "actualizado": "2026-12-26T08:28:47Z"
 }
