@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-23T15:32:37Z",
-   "fin": "2026-12-23T15:48:09Z",
-   "resumen": "Sin candidatos nuevos: 6 productos revisados y cerrados; el bidé (C-042) quedó con el costo al día",
-   "pasos": [
-    {
-     "hora": "2026-12-23T15:32:37Z",
-     "que": "Buscando productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-23T15:42:24Z",
-     "que": "Estudiando a fondo el adaptador de bidet y la rasuradora facial"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-23T18:32:41Z",
    "fin": "2026-12-23T18:39:04Z",
@@ -337,8 +322,19 @@
      "que": "Ordeno los anuncios leídos en Meta y reviso los más fuertes"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-26T03:31:47Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-26T03:31:47Z",
+     "que": "Revisar qué ronda toca y cazar productos"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 4 productos cerrados por costo y 2 en lista de espera",
- "actualizado": "2026-12-26T00:37:11Z"
+ "haciendo": "Revisar qué ronda toca y cazar productos",
+ "actualizado": "2026-12-26T03:31:47Z"
 }
