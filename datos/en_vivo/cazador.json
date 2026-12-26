@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-24T03:33:15Z",
@@ -341,8 +341,8 @@
   },
   {
    "inicio": "2026-12-26T12:31:49Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T12:37:27Z",
+   "resumen": "Sin productos nuevos a la mira: 10 guardados, 7 cerrados, 2 esperan la ficha de MercadoLibre mañana",
    "pasos": [
     {
      "hora": "2026-12-26T12:31:49Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: parto de mayoristas de Chile y miro a cuánto se vende en otras tiendas",
- "actualizado": "2026-12-26T12:36:13Z"
+ "haciendo": "Sin productos nuevos a la mira: 10 guardados, 7 cerrados, 2 esperan la ficha de MercadoLibre mañana",
+ "actualizado": "2026-12-26T12:37:27Z"
 }
