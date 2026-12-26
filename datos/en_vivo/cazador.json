@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T21:32:41Z",
@@ -333,8 +333,8 @@
   },
   {
    "inicio": "2026-12-26T06:31:56Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-26T06:39:12Z",
+   "resumen": "Sin productos nuevos: 4 categorías leídas, 8 productos cerrados con precios; nada pasa la cuenta",
    "pasos": [
     {
      "hora": "2026-12-26T06:31:56Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Mirando en AliExpress cuánto cuestan 4 productos",
- "actualizado": "2026-12-26T06:35:36Z"
+ "haciendo": "Sin productos nuevos: 4 categorías leídas, 8 productos cerrados con precios; nada pasa la cuenta",
+ "actualizado": "2026-12-26T06:39:12Z"
 }
