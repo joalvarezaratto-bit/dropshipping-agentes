@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T09:31:45Z",
@@ -333,8 +333,8 @@
   },
   {
    "inicio": "2026-12-27T18:32:18Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-27T18:38:07Z",
+   "resumen": "Sin candidatos: 2 productos cerrados por costo en AliExpress y 3 de mayoristas quedaron bajo su precio mínimo",
    "pasos": [
     {
      "hora": "2026-12-27T18:32:18Z",
@@ -347,6 +347,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin cupo hoy: miro afuera (AliExpress) y parto de los mayoristas",
- "actualizado": "2026-12-27T18:32:32Z"
+ "haciendo": "Sin candidatos: 2 productos cerrados por costo en AliExpress y 3 de mayoristas quedaron bajo su precio mínimo",
+ "actualizado": "2026-12-27T18:38:07Z"
 }
