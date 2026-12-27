@@ -1,18 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T12:32:49Z",
-   "fin": "2026-12-24T12:41:41Z",
-   "resumen": "Ronda de anunciantes sin candidatos: 10 cerrados y el mini proyector de galaxia en espera (E-019). MercadoLibre y AliExpress siguen en pausa.",
-   "pasos": [
-    {
-     "hora": "2026-12-24T12:32:49Z",
-     "que": "Ronda de anunciantes: Biblioteca de Meta (MercadoLibre y AliExpress en pausa)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T15:32:50Z",
    "fin": "2026-12-24T15:38:54Z",
@@ -361,8 +350,19 @@
      "que": "MercadoLibre sin cupo hoy: miro precios afuera y parto del mayorista"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T00:31:52Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T00:31:52Z",
+     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos: 1 cerrado mirando afuera y 4 de mayorista que no dan; MercadoLibre sin cupo hoy",
- "actualizado": "2026-12-26T21:34:31Z"
+ "haciendo": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles",
+ "actualizado": "2026-12-27T00:31:52Z"
 }
