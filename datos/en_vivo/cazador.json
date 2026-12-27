@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T06:32:46Z",
-   "fin": "2026-12-25T07:01:28Z",
-   "resumen": "1 candidato nuevo (C-043, clips para malla de sombra; falta mirar MercadoLibre). 5 productos cerrados con precios; MercadoLibre sin cupo hoy",
-   "pasos": [
-    {
-     "hora": "2026-12-25T06:32:46Z",
-     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress siguen en pausa"
-    },
-    {
-     "hora": "2026-12-25T06:33:02Z",
-     "que": "Biblioteca de anuncios de Meta: tiendas que pagan anuncios por meses"
-    },
-    {
-     "hora": "2026-12-25T06:41:44Z",
-     "que": "Espero el fin de la pausa de AliExpress (03:55) para ver el costo de 2 productos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T09:31:45Z",
    "fin": "2026-12-25T09:37:17Z",
@@ -349,8 +330,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T18:32:18Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T18:32:18Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 5 guardados, 2 cerrados afuera, 2 abiertos esperando piso; 3 del mayorista no siguen",
- "actualizado": "2026-12-27T15:38:40Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-27T18:32:18Z"
 }
