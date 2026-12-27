@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-27T12:28:57Z",
+ "fecha": "2026-12-27T16:28:50Z",
  "estado": "ojo",
  "graves": 0,
  "avisos": 5,
@@ -19,7 +19,7 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 23 búsquedas (tope 20)",
+   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 27 búsquedas (tope 20)",
    "arreglo": "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta"
   },
   {
@@ -31,7 +31,7 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "8 búsquedas seguidas sin candidatos",
+   "que": "10 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   }
  ],
