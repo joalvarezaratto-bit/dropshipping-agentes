@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -40,8 +40,19 @@
    "fin": "2026-12-26T04:29:45Z",
    "resumen": "IVA 19% sin cambios; nuevo reglamento SEC",
    "pasos": []
+  },
+  {
+   "inicio": "2026-12-27T04:28:42Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T04:28:42Z",
+     "que": "Clase del día"
+    }
+   ]
   }
  ],
- "haciendo": "IVA 19% sin cambios; nuevo reglamento SEC",
- "actualizado": "2026-12-26T04:29:45Z"
+ "haciendo": "Clase del día",
+ "actualizado": "2026-12-27T04:28:42Z"
 }
