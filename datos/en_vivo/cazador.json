@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T03:32:51Z",
@@ -337,8 +337,8 @@
   },
   {
    "inicio": "2026-12-27T12:32:18Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-27T12:37:03Z",
+   "resumen": "Sin candidatos: 6 productos con anuncios revisados, todos caen por precio en MercadoLibre o por regla",
    "pasos": [
     {
      "hora": "2026-12-27T12:32:18Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Dropdata y vistazos en AliExpress (MercadoLibre sin cupo hoy)",
- "actualizado": "2026-12-27T12:35:40Z"
+ "haciendo": "Sin candidatos: 6 productos con anuncios revisados, todos caen por precio en MercadoLibre o por regla",
+ "actualizado": "2026-12-27T12:37:03Z"
 }
