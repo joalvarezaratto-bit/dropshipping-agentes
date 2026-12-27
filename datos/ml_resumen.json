@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 58,
+  "productos_medidos": 59,
   "estados": {
    "caliente": 0,
    "tibia": 1,
@@ -55,6 +55,17 @@
   },
   "duermen": 17,
   "cats": [
+   {
+    "n": "Herramientas de Medición > Medidores de Electricidad",
+    "estado": "pocos datos",
+    "medidos": 3,
+    "veces": 0.64,
+    "t": "Tester Sensor Detector Voltaje Lapiz 12v / 1000v Total Color",
+    "costo": 1740,
+    "tope": 2714,
+    "clase": "parecido",
+    "falta": true
+   },
    {
     "n": "Repuestos y Accesorios > Para Aspiradoras",
     "estado": "pocos datos",
@@ -86,17 +97,6 @@
     "costo": 6783,
     "tope": 5688,
     "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Herramientas de Medición > Medidores de Electricidad",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.4,
-    "t": "De Tester Y Cautín Soldador Con Accesorios",
-    "costo": 5950,
-    "tope": 4249,
-    "clase": "parecido",
     "falta": false
    },
    {
