@@ -1,22 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T00:28:49Z",
-   "fin": "2026-12-24T00:30:45Z",
-   "resumen": "G-043 cerrado: DESCARTAR (costo y tope de plata); sin candidatos nuevos",
-   "pasos": [
-    {
-     "hora": "2026-12-24T00:28:49Z",
-     "que": "Reviso candidatos, fichas y clase del día"
-    },
-    {
-     "hora": "2026-12-24T00:29:03Z",
-     "que": "Reviso G-043 con la lectura nueva del Buscador"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T04:28:38Z",
    "fin": "2026-12-24T04:30:30Z",
@@ -229,8 +214,19 @@
      "que": "Turno: reviso planes, candidatos y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T08:28:44Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T08:28:44Z",
+     "que": "Turno: reviso candidatos y planes"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes; clase de la Escuela dada",
- "actualizado": "2026-12-27T04:29:38Z"
+ "haciendo": "Turno: reviso candidatos y planes",
+ "actualizado": "2026-12-27T08:28:44Z"
 }
