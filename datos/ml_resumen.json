@@ -1,18 +1,18 @@
 {
  "fecha": "2026-12-27",
  "categorias": 1566,
- "categorias_leidas": 51,
- "productos_guardados": 230,
+ "categorias_leidas": 53,
+ "productos_guardados": 235,
  "con_piso": 36,
  "piso_confirmado": 17,
  "en_duda": 16,
  "pistas_abiertas": 12,
  "para_buscar_afuera": 0,
- "cerrados": 110,
+ "cerrados": 112,
  "a_la_mira": 0,
  "fuera_por_palabra": 121,
  "uso_hoy": {
-  "paginas": 8,
+  "paginas": 10,
   "busquedas": 27
  },
  "tope_dia": {
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 63,
+  "productos_medidos": 65,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 18,
+   "pocos datos": 19,
    "fria": 6
   },
   "duermen": 17,
@@ -67,13 +67,24 @@
     "falta": true
    },
    {
+    "n": "Herramientas para Vehículos > Extractores de Polea",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 0.94,
+    "t": "Kit Herramientas Desmontaje Molduras Coche 19 Piezas Plástic",
+    "costo": 3090,
+    "tope": 3278,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
     "n": "Artículos de Cordonería > Artículos para Bisutería",
     "estado": "pocos datos",
     "medidos": 4,
-    "veces": 0.9,
-    "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
-    "costo": 3496,
-    "tope": 3879,
+    "veces": 0.96,
+    "t": "Set Bricolaje De Cuentas Kit Para Hacer Pulseras 1870+pzs",
+    "costo": 5359,
+    "tope": 5589,
     "clase": "parecido",
     "falta": true
    },
@@ -197,17 +208,6 @@
     "tope": 3601,
     "clase": "parecido",
     "falta": false
-   },
-   {
-    "n": "Hogar y Muebles > Textiles de Hogar y Decoración",
-    "estado": "fria",
-    "medidos": 3,
-    "veces": 2.42,
-    "t": "Cubrecolchon Acolchado Impermeable 2 Plazas Funda Protector ",
-    "costo": 15946,
-    "tope": 6597,
-    "clase": "igual",
-    "falta": false
    }
   ]
  },
@@ -268,11 +268,11 @@
   }
  ],
  "proximo": {
-  "n": 9,
+  "n": 8,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Para Cafeteras > Juntas",
-   "Para Cafeteras > Jarras"
+   "Para Cafeteras > Jarras",
+   "Para Procesadoras y Batidoras > Otros"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },

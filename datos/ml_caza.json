@@ -1352,7 +1352,12 @@
   "MLC392534": {
    "n": "Accesorios para Vehículos > Herramientas para Vehículos > Extractores de Polea",
    "nivel": 3,
-   "total": 141374
+   "total": 141374,
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 6,
+   "fuera_por_precio": 1,
+   "utiles": 5
   },
   "MLC437795": {
    "n": "Accesorios para Vehículos > Herramientas para Vehículos > Herramientas de Inspección",
@@ -7810,10 +7815,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Juntas",
    "nivel": 6,
    "total": 6207,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455148": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Porta Cápsulas",
@@ -11588,16 +11594,19 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 9489,
    "techo": 3672,
    "techo_sin_factura": 3086,
    "afuera_parecido": {
-    "c": 3496,
-    "url": "https://es.aliexpress.com/item/1005013627088616.html",
-    "nota": "mismo aviso visto el 2026-12-26 para MLCU88190690: set de cuentas de arcilla blanda de 24 colores, 2.000 piezas, en caja; 146 vendidos, sin nota a la vista. Falta saber cuántas piezas trae el de Merca",
+    "c": 7259,
+    "url": "https://es.aliexpress.com/item/1005008042387937.html",
+    "nota": "juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la opción más chica, 15), 751 vendidos, nota 4,6 con 73 reseñas; las cajas de 24 compartimentos de la misma búsqued",
     "f": "2026-12-27"
-   }
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.259 por unidad puesto en Chile (juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la op) y al precio del más vendido ($9.489) podría costar hasta $3.086; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC-1951209219",
@@ -11687,16 +11696,19 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11609,
    "techo": 4616,
    "techo_sin_factura": 3879,
    "afuera_parecido": {
-    "c": 3496,
-    "url": "https://es.aliexpress.com/item/1005013627088616.html",
-    "nota": "set de cuentas de arcilla blanda de 24 colores, 2.000 piezas, en caja (3 variantes de color); 146 vendidos, sin nota a la vista; .938 + IVA, envío gratis desde $9.000. No se pudo comparar piezas con l",
-    "f": "2026-12-26"
-   }
+    "c": 7259,
+    "url": "https://es.aliexpress.com/item/1005008042387937.html",
+    "nota": "juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la opción más chica, 15), 751 vendidos, nota 4,6 con 73 reseñas; las cajas de 24 compartimentos de la misma búsqued",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.259 por unidad puesto en Chile (juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la op) y al precio del más vendido ($11.609) podría costar hasta $3.879; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC84650681",
@@ -13827,19 +13839,106 @@
    "venta": 15318,
    "techo": 6107,
    "techo_sin_factura": 5132
+  },
+  {
+   "id": "MLCU12279942",
+   "t": "Extractor De Bujes Rodamientos Interior - 3 Patas Automotriz",
+   "p": 19980,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 1,
+   "cat": "MLC392534",
+   "com": 14.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 7398,
+   "afuera_parecido": {
+    "c": 7378,
+    "url": "https://es.aliexpress.com/item/1005012378522524.html",
+    "nota": "juego de extractores de 3 mordazas para rodamientos internos, 1 vendido, sin nota; en la misma búsqueda hay un extractor suelto de 3 mordazas de 100 mm a $3.684 con IVA sin ventas (posible gancho) y e",
+    "f": "2026-12-27"
+   }
+  },
+  {
+   "id": "MLC40566081",
+   "t": "Kit Herramientas Desmontaje Molduras Coche 19 Piezas Plástico Nylon",
+   "p": 9799,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 2,
+   "cat": "MLC392534",
+   "com": 14.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 9799,
+   "techo": 3901,
+   "techo_sin_factura": 3278,
+   "afuera_parecido": {
+    "c": 3090,
+    "url": "https://es.aliexpress.com/item/1005013863033840.html",
+    "nota": "juego de 19 herramientas para desmontar molduras de coche (misma cantidad de piezas), sin ventas ni nota a la vista; otros juegos parecidos con ventas: $2.641 (116 vendidos, nota 4,3) y $4.866 (203 ve",
+    "f": "2026-12-27"
+   }
+  },
+  {
+   "id": "MLC60093749",
+   "t": "Universal de 1 garras Vida Buenas 1 de acero x 1u",
+   "p": 11910,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC392534",
+   "com": 14.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 11910,
+   "techo": 4764,
+   "techo_sin_factura": 4006
+  },
+  {
+   "id": "MLC73184237",
+   "t": "Removedor De Rodamientos De Elevación De Desmontaje De 23pzs",
+   "p": 54999,
+   "v": 100,
+   "nota": 4.5,
+   "pos": 4,
+   "cat": "MLC392534",
+   "com": 14.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 54999,
+   "techo": 21999,
+   "techo_sin_factura": 20068
+  },
+  {
+   "id": "MLC53294492",
+   "t": "Kit Dados Para Sensores De Oxígeno Automotriz Universal 5 Pc",
+   "p": 10440,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 5,
+   "cat": "MLC392534",
+   "com": 14.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 10440,
+   "techo": 4032,
+   "techo_sin_factura": 3388
   }
  ],
  "resumen": {
   "fecha": "2026-12-27",
   "categorias": 1566,
-  "categorias_leidas": 51,
-  "productos_guardados": 230,
+  "categorias_leidas": 53,
+  "productos_guardados": 235,
   "con_piso": 36,
   "piso_confirmado": 17,
   "en_duda": 16,
   "pistas_abiertas": 12,
   "para_buscar_afuera": 0,
-  "cerrados": 110,
+  "cerrados": 112,
   "a_la_mira": 0,
   "fuera_por_palabra": 121
  },
@@ -13873,7 +13972,7 @@
    "busquedas": 26
   },
   "2026-12-27": {
-   "paginas": 8,
+   "paginas": 10,
    "busquedas": 27
   }
  },
