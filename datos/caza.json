@@ -5856,6 +5856,62 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "Sin candidatos. 4 páginas de más vendidos, sin verificación y sin búsquedas (el cupo del día ya estaba en 0): Para Cafeteras trae casi solo líquidos descalcificadores de marca (Durgol, Nespresso, Gaggia: 6 cerrados por regla) y una jarra Hario (marca); Moldes para Manualidades trae poco y con 100 ventas o menos; Batidores (MLC455141) y Accesorios para Quilting (MLC440058) no existen como lista. AliExpress, 2 páginas sin verificación (la segunda a 14 s de la primera): marco de arte para niños con apertura frontal cerrado (afuera el más chico cuesta $8.330 con IVA y aguanta $2.589) y bolsa de género Thomas Trotter cerrada (bolsa universal de tela más chica $4.402, aguanta $2.597); el segundo set de mostacillas de 24 colores queda como el primero, esperando su ficha (E-045, 29-dic). Cacería al revés, 6 búsquedas en Falabella: banano ($6.990 sin marca, pasa desde $10.690), tarjetero con botón (MercadoLibre $2.990, pasa desde $8.290), guirnalda solar (10 m a $4.490, pasa desde $12.990), marco 10x15 ($3.990, pasa desde $6.690) y bolsa de 100 amarras ($1.954, pasa desde $5.190): todos NO. Candado de 60 mm: Falabella solo trae la marca Odis, no sirve para comparar; lima de uñas: la búsqueda no trajo el producto. No se revisaron las fotos de las 12 pistas abiertas ni se anotó ningún piso."
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "09:32",
+   "tipo": "anunciantes",
+   "anunciantes": [
+    102,
+    113,
+    64,
+    107,
+    66,
+    67
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "mercadolibre",
+    "dropdata",
+    "aliexpress"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 193,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 3,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": "sin_conexion",
+   "dropdata": "top visible solo con cuenta: productos reservados",
+   "mercadolibre": "sin cupo",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 1,
+    "a_la_mira": []
+   },
+   "candidatos": [],
+   "debiles": [
+    "Fuente de agua solar flotante (Mcsell): 9 anuncios desde 2026-12-18, ya vista el 26-dic",
+    "Adaptador bidet Bizoni a $69.990: 4 anuncios desde 2026-11-18; ya es C-042, MercadoLibre parecido a $14.790"
+   ],
+   "resumen": "Sin candidatos. La Biblioteca de Meta de Chile solo entregó 2 búsquedas (193 anuncios, 0 productos nuevos con señal). De los abiertos más fuertes se cerraron 6: funda de sofá BuyPepo $29.990 (MercadoLibre $12.790), perfiladora dorada 2 por $31.990 (MercadoLibre $5.990), depiladora Venus $23.990 (MercadoLibre $2.340-4.690 y promete quitar el vello para siempre), botella perineal (muy barata), pulsera y anillo (bisutería). ERROR DE ESTA RONDA: se abrieron 4 búsquedas de MercadoLibre cuando el cupo del día ya estaba en 0 (leí mal `cupo`: el número es lo que queda); el día quedó en 27 búsquedas con tope 20. No apareció verificación. No se abrió más MercadoLibre. Dropi no respondió (sin conexión). Dropdata muestra el top solo con cuenta. AliExpress: 1 vistazo y 1 aviso, sin verificación: juego de 5 filtros Thomas Aqua+ a $2.223 con IVA (el de MercadoLibre trae 15 a $8.990 y aguanta $2.597); la esponja Thomas Biovac 1420/1220 no tiene parecido en AliExpress en una búsqueda."
   }
  ],
  "candidatos": [
@@ -9013,79 +9069,88 @@
   }
  ],
  "dropdata": {
-  "fecha": "2026-12-24",
-  "fuente": "https://www.dropdata.app/productos-ganadores-dropi/chile (vista pública, solo lectura; los nombres están reservados para cuentas y no se abrió ninguno)",
-  "nota": "Cierre del 23-dic: 12.604 unidades vendidas en el día, 903 productos con ventas, 81 proveedores, precio promedio $5.387; 106.524 unidades en 7 días.",
+  "fecha": "2026-12-27",
+  "url": "https://www.dropdata.app/productos-ganadores-dropi/chile",
   "top": [
    {
     "puesto": 1,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 2086,
-    "precio_proveedor": 3500,
-    "proveedor": null
+    "categoria": "Hogar",
+    "ventas_14d": 2840,
+    "precio_proveedor": 1600,
+    "proveedor": "no visible"
    },
    {
     "puesto": 2,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 2019,
-    "precio_proveedor": 1600,
-    "proveedor": null
+    "categoria": "Hogar",
+    "ventas_14d": 2080,
+    "precio_proveedor": 11250,
+    "proveedor": "no visible"
    },
    {
     "puesto": 3,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1928,
+    "categoria": "Salud",
+    "ventas_14d": 2005,
     "precio_proveedor": 4500,
-    "proveedor": null
+    "proveedor": "no visible"
    },
    {
     "puesto": 4,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1845,
-    "precio_proveedor": 5750,
-    "proveedor": null
+    "categoria": "Hogar",
+    "ventas_14d": 1948,
+    "precio_proveedor": 3500,
+    "proveedor": "no visible"
    },
    {
     "puesto": 5,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1754,
-    "precio_proveedor": 6500,
-    "proveedor": null
+    "categoria": "Salud",
+    "ventas_14d": 1563,
+    "precio_proveedor": 5200,
+    "proveedor": "no visible"
    },
    {
     "puesto": 6,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1738,
-    "precio_proveedor": 11375,
-    "proveedor": null
+    "categoria": "Belleza",
+    "ventas_14d": 1549,
+    "precio_proveedor": 6500,
+    "proveedor": "no visible"
    },
    {
     "puesto": 7,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1697,
-    "precio_proveedor": 2500,
-    "proveedor": null
+    "categoria": "Moda",
+    "ventas_14d": 1494,
+    "precio_proveedor": 2000,
+    "proveedor": "no visible"
    },
    {
     "puesto": 8,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1588,
-    "precio_proveedor": 2000,
-    "proveedor": null
+    "categoria": "Salud",
+    "ventas_14d": 1427,
+    "precio_proveedor": 5600,
+    "proveedor": "no visible"
    },
    {
     "puesto": 9,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1540,
+    "categoria": "Belleza",
+    "ventas_14d": 1410,
     "precio_proveedor": 6200,
-    "proveedor": null
+    "proveedor": "no visible"
    },
    {
     "puesto": 10,
     "nombre": "reservado (no visible sin cuenta)",
-    "ventas_14d": 1367,
-    "precio_proveedor": 5200,
-    "proveedor": null
+    "categoria": "Moda",
+    "ventas_14d": 1338,
+    "precio_proveedor": 1350,
+    "proveedor": "no visible"
    }
   ]
  },

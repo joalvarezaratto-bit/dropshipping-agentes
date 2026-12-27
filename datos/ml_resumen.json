@@ -13,7 +13,7 @@
  "fuera_por_palabra": 121,
  "uso_hoy": {
   "paginas": 8,
-  "busquedas": 23
+  "busquedas": 27
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 62,
+  "productos_medidos": 63,
   "estados": {
    "caliente": 0,
    "tibia": 1,
@@ -55,6 +55,17 @@
   },
   "duermen": 17,
   "cats": [
+   {
+    "n": "Para Aspiradoras > Filtros",
+    "estado": "pocos datos",
+    "medidos": 3,
+    "veces": 0.86,
+    "t": "15pk Filtros Aspiradora Para Thomas Aqua+antiallergy Pet",
+    "costo": 2223,
+    "tope": 2597,
+    "clase": "parecido",
+    "falta": true
+   },
    {
     "n": "Artículos de Cordonería > Artículos para Bisutería",
     "estado": "pocos datos",
@@ -195,17 +206,6 @@
     "t": "Cubrecolchon Acolchado Impermeable 2 Plazas Funda Protector ",
     "costo": 15946,
     "tope": 6597,
-    "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Arte, Librería y Cordonería > Librería",
-    "estado": "fria",
-    "medidos": 3,
-    "veces": 2.48,
-    "t": "Lápices Acrílicos Marcadores 120 Colores Punta Pincel",
-    "costo": 16779,
-    "tope": 6757,
     "clase": "igual",
     "falta": false
    }
