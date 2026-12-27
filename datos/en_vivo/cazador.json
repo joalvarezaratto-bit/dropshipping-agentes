@@ -1,30 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T03:32:51Z",
-   "fin": "2026-12-25T03:42:50Z",
-   "resumen": "0 candidatos. MercadoLibre volvió: 7 de 8 planes caen por precio, la funda de maleta queda en revisión; bozal de perro a la espera",
-   "pasos": [
-    {
-     "hora": "2026-12-25T03:32:51Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de Meta y lista de espera"
-    },
-    {
-     "hora": "2026-12-25T03:34:35Z",
-     "que": "Buscando en MercadoLibre el precio de los 8 planes y de los 2 kits de repuestos (10 búsquedas, de a una)"
-    },
-    {
-     "hora": "2026-12-25T03:37:34Z",
-     "que": "Revisando a fondo los productos con más anuncios (tiendas, Dropi y mayoristas)"
-    },
-    {
-     "hora": "2026-12-25T03:41:08Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas, para armar planes nuevos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T06:32:46Z",
    "fin": "2026-12-25T07:01:28Z",
@@ -349,8 +326,19 @@
      "que": "Dropdata y vistazos en AliExpress (MercadoLibre sin cupo hoy)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T15:32:19Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T15:32:19Z",
+     "que": "Ronda del Cazador: reviso qué tipo toca y el cupo"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 6 productos con anuncios revisados, todos caen por precio en MercadoLibre o por regla",
- "actualizado": "2026-12-27T12:37:03Z"
+ "haciendo": "Ronda del Cazador: reviso qué tipo toca y el cupo",
+ "actualizado": "2026-12-27T15:32:19Z"
 }
