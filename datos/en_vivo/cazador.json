@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T18:32:48Z",
-   "fin": "2026-12-24T18:43:33Z",
-   "resumen": "Sin candidatos nuevos; una varilla para enfriar vino queda en espera hasta ver MercadoLibre mañana",
-   "pasos": [
-    {
-     "hora": "2026-12-24T18:32:48Z",
-     "que": "Ronda de anunciantes: tiendas que pagan anuncios hace meses"
-    },
-    {
-     "hora": "2026-12-24T18:36:18Z",
-     "que": "Revisando los productos con más anuncios (Faro Express y otras tiendas)"
-    },
-    {
-     "hora": "2026-12-24T18:41:15Z",
-     "que": "Cacería al revés: del mayorista al precio de otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T21:32:52Z",
    "fin": "2026-12-24T21:42:45Z",
@@ -361,8 +342,19 @@
      "que": "Ronda de barrido: lista de espera, espía de tiendas y anuncios de Meta"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T06:32:21Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T06:32:21Z",
+     "que": "Ronda de MercadoLibre: leer más vendidos de categorías nuevas y mirar costos afuera"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos nuevos; 9 productos de la lista de espera cerrados con precios de MercadoLibre",
- "actualizado": "2026-12-27T03:38:30Z"
+ "haciendo": "Ronda de MercadoLibre: leer más vendidos de categorías nuevas y mirar costos afuera",
+ "actualizado": "2026-12-27T06:32:21Z"
 }
