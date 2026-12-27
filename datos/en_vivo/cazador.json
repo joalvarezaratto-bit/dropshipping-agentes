@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T12:31:45Z",
@@ -325,8 +325,8 @@
   },
   {
    "inicio": "2026-12-27T21:32:17Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-27T21:39:24Z",
+   "resumen": "Sin candidatos: 11 productos de anuncios cerrados y 6 de MercadoLibre cerrados por costo. AliExpress pidió verificación: en pausa hasta el 30-dic",
    "pasos": [
     {
      "hora": "2026-12-27T21:32:17Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre sin cupo hoy: mirando 4 productos en AliExpress, de a uno",
- "actualizado": "2026-12-27T21:35:09Z"
+ "haciendo": "Sin candidatos: 11 productos de anuncios cerrados y 6 de MercadoLibre cerrados por costo. AliExpress pidió verificación: en pausa hasta el 30-dic",
+ "actualizado": "2026-12-27T21:39:24Z"
 }
