@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T00:32:50Z",
@@ -341,8 +341,8 @@
   },
   {
    "inicio": "2026-12-27T09:32:21Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-27T09:37:33Z",
+   "resumen": "Sin productos nuevos: 4 páginas de MercadoLibre, 2 cerrados mirando afuera y 5 del mayorista medidos, ninguno pasa",
    "pasos": [
     {
      "hora": "2026-12-27T09:32:21Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: más vendidos, mirar afuera y cacería al revés",
- "actualizado": "2026-12-27T09:32:21Z"
+ "haciendo": "Sin productos nuevos: 4 páginas de MercadoLibre, 2 cerrados mirando afuera y 5 del mayorista medidos, ninguno pasa",
+ "actualizado": "2026-12-27T09:37:33Z"
 }
