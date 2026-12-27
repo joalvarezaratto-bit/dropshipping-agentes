@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-24T21:32:52Z",
@@ -345,8 +345,8 @@
   },
   {
    "inicio": "2026-12-27T06:32:21Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-27T06:37:47Z",
+   "resumen": "Sin candidatos: 3 productos cerrados con precios (rellenos de cojín y vaso de licuadora) y 2 en duda (boquilla de aspiradora y kit de cuentas)",
    "pasos": [
     {
      "hora": "2026-12-27T06:32:21Z",
@@ -359,6 +359,6 @@
    ]
   }
  ],
- "haciendo": "Anotando la ronda: 4 páginas de MercadoLibre, 9 búsquedas y 3 productos mirados en AliExpress",
- "actualizado": "2026-12-27T06:37:23Z"
+ "haciendo": "Sin candidatos: 3 productos cerrados con precios (rellenos de cojín y vaso de licuadora) y 2 en duda (boquilla de aspiradora y kit de cuentas)",
+ "actualizado": "2026-12-27T06:37:47Z"
 }
