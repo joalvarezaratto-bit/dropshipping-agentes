@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-27T00:28:59Z",
+ "fecha": "2026-12-27T04:29:42Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 3,
+ "avisos": 4,
  "problemas": [
   {
    "nivel": "aviso",
@@ -21,6 +21,12 @@
    "quien": "Cazador",
    "que": "11 productos de MercadoLibre llevan más de 3 días con el precio en duda",
    "arreglo": "abrir las dos fichas y anotar `ml_caza.py piso … --igual si|no` (son 2 páginas por producto)"
+  },
+  {
+   "nivel": "aviso",
+   "quien": "Cazador",
+   "que": "6 búsquedas seguidas sin candidatos",
+   "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   }
  ],
  "conteo": {
@@ -31,7 +37,7 @@
   "tiendas_seguidas": 47,
   "tiendas_revisadas": 47,
   "senales_espia": 173,
-  "en_espera": 27,
+  "en_espera": 19,
   "packs_probados": 91,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
