@@ -1,30 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T09:31:45Z",
-   "fin": "2026-12-25T09:37:17Z",
-   "resumen": "Sin productos nuevos: 13 más vendidos guardados, 2 cerrados por costo afuera y 2 siguen abiertos",
-   "pasos": [
-    {
-     "hora": "2026-12-25T09:31:45Z",
-     "que": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress"
-    },
-    {
-     "hora": "2026-12-25T09:31:59Z",
-     "que": "Leo 4 páginas de más vendidos de MercadoLibre (repuestos de aspiradora)"
-    },
-    {
-     "hora": "2026-12-25T09:33:06Z",
-     "que": "Miro afuera (AliExpress, 4 vistazos de a uno) lo guardado sin precio"
-    },
-    {
-     "hora": "2026-12-25T09:35:54Z",
-     "que": "Cacería al revés: parto del mayorista y busco a cuánto se vende"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T12:31:45Z",
    "fin": "2026-12-25T12:37:18Z",
@@ -345,8 +322,19 @@
      "que": "MercadoLibre sin cupo hoy: miro afuera (AliExpress) y parto de los mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T21:32:17Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T21:32:17Z",
+     "que": "Ronda del Cazador: viendo qué tipo toca y qué sitios están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 2 productos cerrados por costo en AliExpress y 3 de mayoristas quedaron bajo su precio mínimo",
- "actualizado": "2026-12-27T18:38:07Z"
+ "haciendo": "Ronda del Cazador: viendo qué tipo toca y qué sitios están disponibles",
+ "actualizado": "2026-12-27T21:32:17Z"
 }
