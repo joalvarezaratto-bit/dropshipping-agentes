@@ -5712,6 +5712,72 @@
     "playa piezas"
    ],
    "resumen": "MercadoLibre sin cupo hoy (0 páginas y 0 búsquedas): no se abrió. Afuera (1 página de AliExpress, sin verificación): tester lápiz de voltaje, el parecido cuesta $1.740 con IVA y aguanta $2.714: no queda descartado, espera su ficha de MercadoLibre (E-046, 27-dic; 'Total' puede ser marca); los otros 3 de la fila ya esperaban su ficha. Al revés, 4 tipos de mayorista medidos en Paris, Falabella y Ripley (5 búsquedas, sin verificación) y ninguno sigue: banano de lona ($8.990 en Paris, pasa desde $9.890), juego de ducha ($9.975 en Falabella, pasa desde $13.290), 50 globos metálicos ($8.790 uno más grande, pasa desde $8.790) y set de playa ($6.000 en Ripley, pasa desde $11.490). 0 planes nuevos."
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "00:32",
+   "tipo": "barrido",
+   "fuentes": [
+    "espera",
+    "meta banco CO (soplador inalámbrico, selladora de bolsas, cortapelo inalámbrico, organizador maletero) y PE (selladora al vacío, organizador de zapatos)",
+    "meta CL 'soplador inalámbrico'",
+    "espía de tiendas",
+    "filtro de MercadoLibre"
+   ],
+   "paises": [
+    "CO",
+    "PE",
+    "CL"
+   ],
+   "leidos": 155,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "TendFlux",
+    "Goldenfy"
+   ],
+   "senales": {
+    "ESTABLE": 3,
+    "SUBE": 8,
+    "NUEVO": 2,
+    "SACADO": 1
+   },
+   "banco": [
+    "soplador inalámbrico CO",
+    "selladora de bolsas CO",
+    "cortapelo inalámbrico CO",
+    "selladora al vacío PE",
+    "organizador de zapatos PE"
+   ],
+   "packs": [],
+   "espera": [
+    "E-006",
+    "E-014",
+    "E-018",
+    "E-019",
+    "E-030",
+    "E-031",
+    "E-032",
+    "E-035",
+    "E-042",
+    "E-044",
+    "E-045",
+    "E-046"
+   ],
+   "filtro_ml": {
+    "revisados": 8,
+    "NO": 8
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "mercadolibre_uso": "10 páginas de búsqueda o ficha de las 20 del día; sin verificación",
+   "debiles": [
+    "Soplador turbo inalámbrico: en Chile shopbellamira.com (43 anuncios desde 2026-11-21) y Pulpería Urbana (5 desde 2026-10-02); en Colombia 4 tiendas. Es el ya visto C-030, no es nuevo",
+    "Organizador de zapatos en V ajustable (Perú, KasaJapon, 14 anuncios desde 2026-12-15): le faltan días y es barato",
+    "TendFlux ESTABLE a $29.990 (Wonder Core 6 en 1, pistola de soldar con caja, otoscopio con cámara): sin revisar en MercadoLibre esta ronda para guardar búsquedas"
+   ],
+   "sin_hacer": "No se hicieron en esta ronda: barrido al revés de MercadoLibre (3f, gasta 24 páginas y hoy el tope es 20 búsquedas), packs pendientes, cruce de Dropi, AliExpress más vendidos y Google Trends. CentralDrop, Room Essentials y Casa Pavic siguen sin dirección web para espiar. Dropi, mayoristas y Dropdata tocan en la primera ronda después de las 9:00.",
+   "resumen": "Sin candidatos nuevos. Se limpió la lista de espera: 8 productos caen porque MercadoLibre tiene lo mismo o un parecido a una fracción del precio pensado (cinta antimoho, soportes adhesivos, proyector de galaxia, ahorrador de agua, juego de deletreo, clips de malla, linterna con rompevidrios, organizador de maletero) y el tester de voltaje se cierra por ser de marca Total. C-043 (clips de malla) queda con alerta: 60 clips valen unos $12.000 en MercadoLibre."
   }
  ],
  "candidatos": [
@@ -8685,11 +8751,11 @@
    },
    "multiplo": 0,
    "filtro_ml": {
-    "resultado": "SIN_REVISAR",
-    "rival_equivalente_clp": null,
-    "url": "",
-    "fecha": "2026-12-25",
-    "nota": "sin cupo del día en MercadoLibre (las 20 búsquedas se usaron a las 00:33)"
+    "resultado": "RIESGO",
+    "rival_equivalente_clp": 11976,
+    "url": "https://www.mercadolibre.cl/up/MLCU2816562206",
+    "fecha": "2026-12-27",
+    "nota": "50 broches tipo bisagra para malla raschel a $9.980 (100+ vendidos) y 50 ganchos Fitpro a $11.990 (500+ vendidos); búsqueda https://listado.mercadolibre.cl/clips-malla-sombra"
    },
    "detalles": {
     "material": "plástico (así lo dice AliExpress; la tienda chilena no lo dice)",
@@ -8720,7 +8786,7 @@
     "nuestra_ventaja": "Tres veces más clips por el doble de plata (60 por $54.990): alcanza para un patio entero. No es una ventaja de calidad: es la misma pieza."
    },
    "alertas": [
-    "MercadoLibre sin revisar (sin cupo hoy): si allá hay packs parecidos por menos de $20.000, este candidato cae",
+    "parecido más barato en ML: 60 clips equivalen a unos $12.000 (visto 2026-12-27) y este pack se pensaba a $54.990: no se vio diferencia que el cliente note; con ese precio el candidato no se sostiene",
     "una sola tienda chilena lo anuncia",
     "producto de verano: no sirve como primer producto (regla del dueño)",
     "importado de AliExpress: llega en semanas y el dueño tendría que tener las unidades",
@@ -8971,14 +9037,14 @@
    "nombre": "TendFlux",
    "url": "https://tendflux.store",
    "desde": "2026-10-09",
-   "revisada": "2026-12-22",
+   "revisada": "2026-12-27",
    "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-17 (primer historial en datos/espia/) · 2026-12-19 00:40: catálogo completo (74 con detalle + 272 nombres); top = suplementos/EMS/ortopédicos (prohibidos), Wonder Core, pistola de soldar $29.990, otoscopio $29.990: nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles · 2026-12-22 03:45: espiada (URLs públicas en Python); NUEVO mochila para cola de moto $59.990 (creada 2026-12-05): vigilar · 2026-12-22 21:40: espiada (URLs públicas en Python); sin señales nuevas en rango · 2026-12-24 00:42: leída sin guardar (22.000 letras); top sigue en suplementos, EMS y cosmética; nuevo: mochila para cola de moto $59.990 (creada 5-dic)"
   },
   {
    "nombre": "Goldenfy",
    "url": "https://goldenfy.cl",
    "desde": "2026-08-25",
-   "revisada": "2026-12-22",
+   "revisada": "2026-12-27",
    "nota": "vende mascarillas faciales (cosmético, fuera por regla); también goldenchilemask.store; páginas \"Dra./Dr.\" en Meta · 2026-12-20 21:40: primer espía (204 con detalle); todo el catálogo aparece creado el 2026-12-19 (recargado) y el top 25 es casi todo suplementos, cosmética y joyas (prohibidos o bajo $30 mil): nada en $45–60 mil · 2026-12-21 09:50: espiada (mismas URLs públicas de espia_tienda.js en Python); sin señales nuevas útiles"
   },
   {

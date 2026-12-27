@@ -983,6 +983,11 @@
      "fecha": "2026-12-22",
      "tiendas": 33,
      "con_30_dias": 28
+    },
+    "PE": {
+     "fecha": "2026-12-27",
+     "tiendas": 2,
+     "con_30_dias": 1
     }
    }
   },
@@ -1025,6 +1030,11 @@
     "CL": {
      "fecha": "2026-12-22",
      "tiendas": 7,
+     "con_30_dias": 3
+    },
+    "CO": {
+     "fecha": "2026-12-27",
+     "tiendas": 3,
      "con_30_dias": 3
     }
    }
@@ -1423,6 +1433,11 @@
      "fecha": "2026-12-24",
      "tiendas": 3,
      "con_30_dias": 0
+    },
+    "PE": {
+     "fecha": "2026-12-27",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -1575,6 +1590,11 @@
      "fecha": "2026-12-21",
      "tiendas": 1,
      "con_30_dias": 1
+    },
+    "CO": {
+     "fecha": "2026-12-27",
+     "tiendas": 0,
+     "con_30_dias": 0
     }
    }
   },
@@ -2205,6 +2225,11 @@
      "fecha": "2026-12-22",
      "tiendas": 5,
      "con_30_dias": 2
+    },
+    "CO": {
+     "fecha": "2026-12-27",
+     "tiendas": 4,
+     "con_30_dias": 3
     }
    }
   },
@@ -2427,5 +2452,5 @@
    }
   }
  ],
- "actualizado": "2026-12-24"
+ "actualizado": "2026-12-27"
 }

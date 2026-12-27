@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-26",
+ "fecha": "2026-12-27",
  "categorias": 1566,
  "categorias_leidas": 43,
  "productos_guardados": 207,
@@ -8,12 +8,12 @@
  "en_duda": 14,
  "pistas_abiertas": 7,
  "para_buscar_afuera": 0,
- "cerrados": 98,
+ "cerrados": 99,
  "a_la_mira": 0,
  "fuera_por_palabra": 115,
  "uso_hoy": {
-  "paginas": 10,
-  "busquedas": 26
+  "paginas": 0,
+  "busquedas": 9
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 59,
+  "productos_medidos": 58,
   "estados": {
    "caliente": 0,
    "tibia": 1,
@@ -55,17 +55,6 @@
   },
   "duermen": 17,
   "cats": [
-   {
-    "n": "Herramientas de Medición > Medidores de Electricidad",
-    "estado": "pocos datos",
-    "medidos": 3,
-    "veces": 0.64,
-    "t": "Tester Sensor Detector Voltaje Lapiz 12v / 1000v Total Color",
-    "costo": 1740,
-    "tope": 2714,
-    "clase": "parecido",
-    "falta": true
-   },
    {
     "n": "Repuestos y Accesorios > Para Aspiradoras",
     "estado": "pocos datos",
@@ -97,6 +86,17 @@
     "costo": 6783,
     "tope": 5688,
     "clase": "igual",
+    "falta": false
+   },
+   {
+    "n": "Herramientas de Medición > Medidores de Electricidad",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.4,
+    "t": "De Tester Y Cautín Soldador Con Accesorios",
+    "costo": 5950,
+    "tope": 4249,
+    "clase": "parecido",
     "falta": false
    },
    {
