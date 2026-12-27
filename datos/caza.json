@@ -6009,6 +6009,70 @@
     "Esponja Thomas Aquafilter 1420/1220 (MLCU65584926): sin proveedor en AliExpress, en espera E-047"
    ],
    "resumen": "Sin candidatos. MercadoLibre no se abrió: el cupo del día (10 páginas y 20 búsquedas) ya estaba en 0. AliExpress, sin verificación: 3 búsquedas y 2 avisos, de a uno. Cerrados: kit de 19 herramientas para molduras (el mismo de 19 piezas cuesta $6.181 con IVA al abrir el aviso, la lista mostraba un gancho de $3.090; aguanta $3.278) y 15 filtros Thomas Aqua+ (tres juegos de 5 cuestan $6.669 o más; aguanta $2.597). La esponja Thomas no apareció afuera: espera E-047. Al revés, 5 búsquedas en Falabella: candado 60 mm ($3.590), colgante solar mariposa ($8.990) y martillo carpintero ($7.990) quedan muy bajo su precio mínimo; lonchera y monedero solo traían marcas, y quitasol no cargó."
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "18:32",
+   "tipo": "anunciantes",
+   "anunciantes": [
+    69,
+    86,
+    59,
+    88,
+    89,
+    90,
+    91,
+    92,
+    95,
+    97,
+    98
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "dropi (catálogo guardado)",
+    "mayoristas (catálogo guardado)",
+    "aliexpress"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 191,
+   "fuera_por_precio": 7,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-048"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "mercadolibre": "sin cupo",
+   "aliexpress": "bloqueado",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 6,
+    "a_la_mira": []
+   },
+   "candidatos": [],
+   "debiles": [
+    "Gel antimoho Hongo y Moho Clear 2x1 a $29.990 (Topicks, en la tienda desde 2026-06-11, 3+ anuncios 62 días): falta el filtro de MercadoLibre y el costo; quedó en espera E-048",
+    "Fuente de agua solar flotante (Mcsell): 9 + 3 anuncios desde 2026-12-18/20; le faltan días y ya estaba vista",
+    "Máquina de limpieza a vapor 2500W (DTH Chile, 14 anuncios desde 2026-07-29) y polvo limpiador de drenaje x3 (Paga En Casa, 12 desde 2026-09-17): la herramienta no los dejó como nuevos con señal"
+   ],
+   "resumen": "ALIEXPRESS PIDIÓ VERIFICACIÓN a las 18:50 (deslizador al abrir un aviso): no se resolvió, queda en pausa hasta el 30-dic 18:39 para todos los agentes. Sin candidatos. La Biblioteca de Meta de Chile entregó solo 2 búsquedas (191 anuncios, 0 productos nuevos con señal); se cerraron los 11 abiertos: 10 caen (packs sin sentido o bajo $45.000, costo de Dropi sobre el tope en mini sierra $13.990, funda cuadrillé $14.000 e hidrolavadora $11.500, Sculpiflex por promesa de salud) y el gel antimoho queda en espera. MercadoLibre no se abrió (cupo del día en 0). Afuera se cerraron 6 de MercadoLibre: vinilo empavonado ($3.464 contra $2.534 que aguanta), marco con profundidad 30x30 ($4.618 contra $2.497), malla sombra 3x4 m ($30.583 contra $6.030), extractor de rodamientos ($23.443 contra $7.398), esponja Thomas Biovac (no existe afuera) y 10 filtros Thomas Aqua+ ($4.446 contra $2.268). Los lectores de AliExpress no reconocían el texto «Arrastra el deslizador»: se agregó a ali_vistazo.js y ali_opciones.js."
   }
  ],
  "candidatos": [

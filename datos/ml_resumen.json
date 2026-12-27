@@ -8,7 +8,7 @@
  "en_duda": 16,
  "pistas_abiertas": 12,
  "para_buscar_afuera": 0,
- "cerrados": 114,
+ "cerrados": 120,
  "a_la_mira": 0,
  "fuera_por_palabra": 121,
  "uso_hoy": {
@@ -35,22 +35,27 @@
   }
  },
  "freno_ali": {
-  "pausa": null,
+  "pausa": {
+   "desde": "2026-12-27T18:39",
+   "hasta": "2026-12-30T18:39",
+   "que": "ventana «Arrastra el deslizador para verificar» al abrir el aviso 1005012378522524 (extractor de rodamientos), a las 18:50 del 27-dic, después de 4 búsquedas y ",
+   "horas": 72
+  },
   "ultima": {
-   "desde": "2026-12-24T03:55",
-   "hasta": "2026-12-25T03:55",
-   "que": "reCAPTCHA «no eres un robot» al abrir un aviso; la búsqueda de un minuto antes cargó bien [revisión de las 03:55]",
-   "horas": 24
+   "desde": "2026-12-27T18:39",
+   "hasta": "2026-12-30T18:39",
+   "que": "ventana «Arrastra el deslizador para verificar» al abrir el aviso 1005012378522524 (extractor de rodamientos), a las 18:50 del 27-dic, después de 4 búsquedas y ",
+   "horas": 72
   },
   "lento_dias": 7,
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 65,
+  "productos_medidos": 68,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 19,
+   "pocos datos": 20,
    "fria": 6
   },
   "duermen": 17,
@@ -78,17 +83,6 @@
     "falta": true
    },
    {
-    "n": "Herramientas para Vehículos > Extractores de Polea",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.0,
-    "t": "Extractor De Bujes Rodamientos Interior - 3 Patas Automotriz",
-    "costo": 7378,
-    "tope": 7398,
-    "clase": "parecido",
-    "falta": true
-   },
-   {
     "n": "Herramientas > Herramientas Manuales",
     "estado": "tibia",
     "medidos": 4,
@@ -109,6 +103,17 @@
     "tope": 4200,
     "clase": "parecido",
     "falta": true
+   },
+   {
+    "n": "Adornos y Decoración del Hogar > Vinilos Decorativos",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.37,
+    "t": "Vinilo Para Vidrio Films Empavonado Autoadhesivo Ventana 3m",
+    "costo": 3464,
+    "tope": 2534,
+    "clase": "parecido",
+    "falta": false
    },
    {
     "n": "Herramientas de Medición > Medidores de Electricidad",
@@ -135,7 +140,7 @@
    {
     "n": "Camping, Caza y Pesca > Equipamiento para Camping",
     "estado": "pocos datos",
-    "medidos": 2,
+    "medidos": 3,
     "veces": 1.47,
     "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
     "costo": 19635,
@@ -166,6 +171,28 @@
     "falta": false
    },
    {
+    "n": "Adornos y Decoración del Hogar > Marcos para Fotos",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.85,
+    "t": "Marco Con Profundidad M-701 (30x30cm)",
+    "costo": 4618,
+    "tope": 2497,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Herramientas para Vehículos > Extractores de Polea",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.89,
+    "t": "Kit Herramientas Desmontaje Molduras Coche 19 Piezas Plástic",
+    "costo": 6181,
+    "tope": 3278,
+    "clase": "igual",
+    "falta": false
+   },
+   {
     "n": "Hogar y Muebles > Cocina y Menaje",
     "estado": "pocos datos",
     "medidos": 3,
@@ -185,28 +212,6 @@
     "costo": 7378,
     "tope": 3619,
     "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Hogar y Muebles > Baños",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 2.08,
-    "t": "Pack X3 Esquinero Organizador Para Ducha Esquineros Ducha Ma",
-    "costo": 7854,
-    "tope": 3779,
-    "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Herramientas > Accesorios para Herramientas",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 2.41,
-    "t": "Disco Corte 4.5 1mm Linea Corte Yts 50 Unid",
-    "costo": 8687,
-    "tope": 3601,
-    "clase": "parecido",
     "falta": false
    }
   ]

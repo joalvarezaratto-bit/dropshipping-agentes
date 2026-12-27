@@ -11474,11 +11474,14 @@
    "cat": "MLC455118",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 8990,
    "techo": 3090,
-   "techo_sin_factura": 2597
+   "techo_sin_factura": 2597,
+   "resultado": "nada: en dos búsquedas de AliExpress (25 y 27-dic) no aparece la esponja para Thomas Biovac 1420/1220; las piezas Thomas más baratas, de otros modelos, cuestan $3.589 a $4.578 con IVA (https://es.aliexpress.com/w/wholesale-filtro-espuma-thomas-aquafilter.html) y la cuenta aguanta $2.597",
+   "cerrado": "2026-12-27",
+   "prov": []
   },
   {
    "id": "MLCU3338450295",
@@ -11581,11 +11584,14 @@
    "cat": "MLC455118",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 8443,
    "techo": 2699,
-   "techo_sin_factura": 2268
+   "techo_sin_factura": 2268,
+   "resultado": "nada: afuera el juego de 5 filtros para Thomas Aqua+ más barato cuesta $2.223 con IVA (16 vendidos, nota 4,0; https://es.aliexpress.com/item/1005008607622192.html); el de MercadoLibre trae 10: dos juegos son $4.446 y la cuenta aguanta $2.268 al precio del más vendido ($8.443). Mismo aviso medido hoy para el pack de 15",
+   "cerrado": "2026-12-27",
+   "prov": []
   },
   {
    "id": "MLCU3294270835",
@@ -12034,10 +12040,19 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 8540,
    "techo": 2972,
-   "techo_sin_factura": 2497
+   "techo_sin_factura": 2497,
+   "afuera_parecido": {
+    "c": 4618,
+    "url": "https://es.aliexpress.com/item/1005010627850448.html",
+    "nota": "caja de sombra de madera de 3 cm de profundidad, opción más chica del aviso (el de MercadoLibre es de 30x30 cm); el único más barato es un marco acrílico plano de 20/30 cm a $964 (1005006564137966), q",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.618 por unidad puesto en Chile (caja de sombra de madera de 3 cm de profundidad, opción más chica del aviso (el de Mercado) y al precio del más vendido ($8.540) podría costar hasta $2.497; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC51105010",
@@ -12400,10 +12415,19 @@
    "cat": "MLC438203",
    "com": 15.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 22129,
    "techo": 7176,
-   "techo_sin_factura": 6030
+   "techo_sin_factura": 6030,
+   "afuera_parecido": {
+    "c": 30583,
+    "url": "https://es.aliexpress.com/item/1005004629594344.html",
+    "nota": "malla de sombra reforzada tipo red, opción 3x4 m (misma medida), 14 vendidos, sin nota; la de 3x3 m cuesta $27.370 y la de 1,5x1,5 m $4.522. No se confirmó que traiga ojales",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $30.583 por unidad puesto en Chile (malla de sombra reforzada tipo red, opción 3x4 m (misma medida), 14 vendidos, sin nota; la) y al precio del más vendido ($22.129) podría costar hasta $6.030; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU2493222621",
@@ -12863,10 +12887,19 @@
    "cat": "MLC161223",
    "com": 14.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 8599,
    "techo": 3015,
-   "techo_sin_factura": 2534
+   "techo_sin_factura": 2534,
+   "afuera_parecido": {
+    "c": 3464,
+    "url": "https://es.aliexpress.com/item/1005008895101535.html",
+    "nota": "película esmerilada de privacidad para ventana, opción más chica del aviso (medida sin abrir; el de MercadoLibre dice 3 m); es el más barato de 55 avisos, el autoadhesivo mate más cercano cuesta $3.97",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $3.464 por unidad puesto en Chile (película esmerilada de privacidad para ventana, opción más chica del aviso (medida sin abr) y al precio del más vendido ($8.599) podría costar hasta $2.534; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3294239011",
@@ -13853,16 +13886,19 @@
    "cat": "MLC392534",
    "com": 14.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
    "afuera_parecido": {
-    "c": 7378,
+    "c": 23443,
     "url": "https://es.aliexpress.com/item/1005012378522524.html",
-    "nota": "juego de extractores de 3 mordazas para rodamientos internos, 1 vendido, sin nota; en la misma búsqueda hay un extractor suelto de 3 mordazas de 100 mm a $3.684 con IVA sin ventas (posible gancho) y e",
+    "nota": "juego de extractores de 3 mordazas con estuche, opción Type A: $19.700 sin IVA al abrir el aviso (1 vendido, sin nota, 3,3 kg, envío estándar que mostraba $227.490); el $7.378 anotado antes era el pre",
     "f": "2026-12-27"
-   }
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $23.443 por unidad puesto en Chile (juego de extractores de 3 mordazas con estuche, opción Type A: $19.700 sin IVA al abrir el) y al precio del más vendido ($19.980) podría costar hasta $7.398; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC40566081",
@@ -13950,7 +13986,7 @@
   "en_duda": 16,
   "pistas_abiertas": 12,
   "para_buscar_afuera": 0,
-  "cerrados": 114,
+  "cerrados": 120,
   "a_la_mira": 0,
   "fuera_por_palabra": 121
  },
@@ -13985,7 +14021,13 @@
   },
   "2026-12-27": {
    "paginas": 10,
-   "busquedas": 27
+   "busquedas": 27,
+   "pausa_ali": {
+    "desde": "2026-12-27T18:39",
+    "hasta": "2026-12-30T18:39",
+    "que": "ventana «Arrastra el deslizador para verificar» al abrir el aviso 1005012378522524 (extractor de rodamientos), a las 18:50 del 27-dic, después de 4 búsquedas y ",
+    "horas": 72
+   }
   }
  },
  "fuera": [
