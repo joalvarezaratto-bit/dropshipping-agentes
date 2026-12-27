@@ -6260,7 +6260,12 @@
   "MLC432923": {
    "n": "Arte, Librería y Cordonería > Arte y Manualidades > Moldes para Manualidades",
    "nivel": 3,
-   "total": 141982
+   "total": 141982,
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 7,
+   "fuera_por_precio": 3,
+   "utiles": 3
   },
   "MLC455715": {
    "n": "Arte, Librería y Cordonería > Arte y Manualidades > Máquinas Corta Botellas",
@@ -7752,10 +7757,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras",
    "nivel": 5,
    "total": 112163,
-   "primero": {
-    "f": "2026-12-27",
-    "por": "Porta Filtros (MLC455147) no muestra lista de más vendidos: 'Parece que esta página no existe' (2026-12-27)"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 17,
+   "fuera_por_precio": 6,
+   "utiles": 9
   },
   "MLC455156": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Bombas",
@@ -7921,10 +7927,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Procesadoras y Batidoras > Batidores",
    "nivel": 6,
    "total": 6380,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455153": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Procesadoras y Batidoras > Bowls",
@@ -8062,10 +8069,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado > Accesorios para Quilting",
    "nivel": 6,
    "total": 6323,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC440059": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado > Guías",
@@ -11577,7 +11585,13 @@
    "estado": "visto",
    "venta": 9489,
    "techo": 3672,
-   "techo_sin_factura": 3086
+   "techo_sin_factura": 3086,
+   "afuera_parecido": {
+    "c": 3496,
+    "url": "https://es.aliexpress.com/item/1005013627088616.html",
+    "nota": "mismo aviso visto el 2026-12-26 para MLCU88190690: set de cuentas de arcilla blanda de 24 colores, 2.000 piezas, en caja; 146 vendidos, sin nota a la vista. Falta saber cuántas piezas trae el de Merca",
+    "f": "2026-12-27"
+   }
   },
   {
    "id": "MLC-1951209219",
@@ -11797,7 +11811,7 @@
    "cat": "MLC440050",
    "com": 16.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 8990,
    "techo": 3090,
@@ -11811,7 +11825,15 @@
     "https://chilemayoristas.cl/#CMA298904": "Bolsa para Aspiradora: es una bolsa de almacenamiento al vacío para ropa, no una bolsa de aspiradora",
     "https://chilemayoristas.cl/#CMA298907": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora",
     "https://chilemayoristas.cl/#CMA298906": "Bolsa para Aspiradora: bolsas de almacenamiento al vacío para ropa, no de aspiradora"
-   }
+   },
+   "afuera_parecido": {
+    "c": 4402,
+    "url": "https://es.aliexpress.com/item/1005012389931789.html",
+    "nota": "bolsa universal de tela no tejida lavable de 11x10 cm (más chica y más simple que la de género para Thomas Trotter), 7 vendidos, sin nota; la universal lavable de 1 unidad cuesta $4.717 (1005007493683",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.402 por unidad puesto en Chile (bolsa universal de tela no tejida lavable de 11x10 cm (más chica y más simple que la de gé) y al precio del más vendido ($8.990) podría costar hasta $2.597; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU55776848",
@@ -11942,7 +11964,7 @@
    "pos": 5,
    "cat": "MLC455144",
    "com": 16.0,
-   "f": "2026-12-25",
+   "f": "2026-12-27",
    "estado": "visto",
    "rep": true,
    "venta": 19500,
@@ -12046,6 +12068,18 @@
      "img": "",
      "pts": 1.1,
      "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 2257,
+     "unitario": 2257,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209020",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 21 x 29.7 cm"
     }
    ],
    "cruzado": "2026-12-27",
@@ -12096,10 +12130,19 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 8688,
    "techo": 3081,
-   "techo_sin_factura": 2589
+   "techo_sin_factura": 2589,
+   "afuera_parecido": {
+    "c": 8330,
+    "url": "https://es.aliexpress.com/item/1005007303567213.html",
+    "nota": "marco de arte para niños con apertura frontal magnética, precio de la opción más chica del aviso; nota 4,4 con 149 reseñas; el A6 con apertura frontal cuesta $8.925 (1005010763613448). Búsqueda del 20",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.330 por unidad puesto en Chile (marco de arte para niños con apertura frontal magnética, precio de la opción más chica del) y al precio del más vendido ($8.688) podría costar hasta $2.589; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU4594642940",
@@ -13369,6 +13412,18 @@
      "img": "",
      "pts": 1.2,
      "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5383,
+     "unitario": 5383,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206973",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Azul"
     }
    ],
    "cruzado": "2026-12-27",
@@ -13572,21 +13627,215 @@
    "venta": 8990,
    "techo": 3090,
    "techo_sin_factura": 2597
+  },
+  {
+   "id": "MLC25874741",
+   "t": "Nespresso Kit Descalcificador Para Maquina De Café",
+   "p": 11990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 11990,
+   "techo": 4522,
+   "techo_sin_factura": 3800,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU107958947",
+   "t": "Descalcificador Durgol Para Todas Las Cafeteras 2 Botellas",
+   "p": 15990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 15990,
+   "techo": 6396,
+   "techo_sin_factura": 5401,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU3977398443",
+   "t": "Descalcificador Durgol Para Dolce Gusto Pack X2 250ml",
+   "p": 13074,
+   "v": 500,
+   "nota": null,
+   "pos": 4,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 13074,
+   "techo": 5038,
+   "techo_sin_factura": 4233,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU4256740321",
+   "t": "Descalcificador Durgol Para Dolce Gusto 1 Botella 125ml",
+   "p": 8990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 8,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLC39119715",
+   "t": "Descalcificador Gaggia Todo Tipo De Cafeteras - 1 Botellla",
+   "p": 18990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 9,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 18990,
+   "techo": 7596,
+   "techo_sin_factura": 6602,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU88634055",
+   "t": "Descalcificador Durgol Todo Tipo De Cafeteras - 1 Botellla",
+   "p": 8990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597,
+   "resultado": "nada: líquido descalcificador de marca (Durgol, Nespresso, Delonghi, Gaggia): cazar.md deja fuera pastillas y líquidos descalcificadores, y se vende por la marca",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU3438081300",
+   "t": "Jarra Repuesto Genérico Oster Bvstrc12",
+   "p": 14990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 15,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "rep": true,
+   "venta": 14990,
+   "techo": 5951,
+   "techo_sin_factura": 5001
+  },
+  {
+   "id": "MLCU63083093",
+   "t": "Jarra Decantadora Hario V60 Glass Range Server 600 Ml",
+   "p": 17790,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 16,
+   "cat": "MLC412099",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "rep": true,
+   "venta": 17790,
+   "techo": 7116,
+   "techo_sin_factura": 6121,
+   "resultado": "nada: marca conocida (Hario)",
+   "cerrado": "2026-12-27",
+   "prov": []
+  },
+  {
+   "id": "MLCU2924501021",
+   "t": "Set Arcilla Polimerica De 70 Colores No Tóxica Y Accesorios",
+   "p": 17327,
+   "v": 100,
+   "nota": 4.0,
+   "pos": 4,
+   "cat": "MLC432923",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 17327,
+   "techo": 6930,
+   "techo_sin_factura": 5936
+  },
+  {
+   "id": "MLCU72566829",
+   "t": "Arcilla Polimérica De 32 Colores Con Accesorios",
+   "p": 9879,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 5,
+   "cat": "MLC432923",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 9879,
+   "techo": 3725,
+   "techo_sin_factura": 3130
+  },
+  {
+   "id": "MLCU3960710089",
+   "t": "Silicona De Caucho Con Grado Alimenticio,1kg Rosada",
+   "p": 15318,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 7,
+   "cat": "MLC432923",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 15318,
+   "techo": 6107,
+   "techo_sin_factura": 5132
   }
  ],
  "resumen": {
   "fecha": "2026-12-27",
   "categorias": 1566,
-  "categorias_leidas": 47,
-  "productos_guardados": 219,
+  "categorias_leidas": 51,
+  "productos_guardados": 230,
   "con_piso": 36,
   "piso_confirmado": 17,
   "en_duda": 16,
   "pistas_abiertas": 12,
   "para_buscar_afuera": 0,
-  "cerrados": 101,
+  "cerrados": 110,
   "a_la_mira": 0,
-  "fuera_por_palabra": 120
+  "fuera_por_palabra": 121
  },
  "uso": {
   "2026-12-23": {
@@ -13618,7 +13867,7 @@
    "busquedas": 26
   },
   "2026-12-27": {
-   "paginas": 4,
+   "paginas": 8,
    "busquedas": 23
   }
  },
@@ -14448,14 +14697,6 @@
    "f": "2026-12-23"
   },
   {
-   "id": "MLCU5240764821",
-   "t": "Filtro De Agua Para Cafetera Philips Saeco Original",
-   "p": 37040,
-   "v": 50,
-   "por": "marca conocida («Philips») y dice «original»: es el repuesto de la marca, no un compatible",
-   "f": "2026-12-25"
-  },
-  {
    "id": "MLC22764635",
    "t": "Colchón Inflable Doble Klimber + Inflador + 2 Almohadas",
    "p": 17990,
@@ -14581,6 +14822,22 @@
    "p": 18530,
    "v": 100,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopédic» del título)",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLCU5240764821",
+   "t": "Filtro De Agua Para Cafetera Philips Saeco Original",
+   "p": 38990,
+   "v": 50,
+   "por": "marca conocida («Philips») y dice «original»: es el repuesto de la marca, no un compatible",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLCU55528863",
+   "t": "Descalcificante Delonghi Original 500 Ml- 5 Tratamientos",
+   "p": 54070,
+   "v": 500,
+   "por": "marca conocida («Delonghi») y dice «original»: es el repuesto de la marca, no un compatible",
    "f": "2026-12-27"
   }
  ]
