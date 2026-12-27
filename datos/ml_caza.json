@@ -11515,7 +11515,7 @@
    "cat": "MLC455118",
    "com": 16.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "cerrado",
    "rep": true,
    "venta": 8990,
    "techo": 3090,
@@ -11525,7 +11525,10 @@
     "url": "https://es.aliexpress.com/item/1005008607622192.html",
     "nota": "juego de 5 filtros para Thomas Aqua+ (Multi Clean X8, Pet & Family), 16 vendidos, nota 4,0 con 4 valoraciones; el de MercadoLibre trae 15: tres juegos costarían unos $6.669 con IVA",
     "f": "2026-12-27"
-   }
+   },
+   "resultado": "nada: afuera el juego de 5 filtros para Thomas Aqua+ más barato cuesta $2.223 con IVA (16 vendidos, nota 4,0; https://es.aliexpress.com/item/1005008607622192.html) y con ventas y nota 4,7 cuesta $5.243 (102 vendidos, 34 reseñas; https://es.aliexpress.com/item/32966465726.html); el de MercadoLibre trae 15: tres juegos son $6.669 o más y la cuenta aguanta $2.597 al precio del más vendido ($8.990). Visto 2026-12-27",
+   "cerrado": "2026-12-27",
+   "prov": []
   },
   {
    "id": "MLCU3065542047",
@@ -13871,16 +13874,25 @@
    "cat": "MLC392534",
    "com": 14.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 9799,
    "techo": 3901,
    "techo_sin_factura": 3278,
-   "afuera_parecido": {
-    "c": 3090,
+   "afuera_costo": {
+    "c": 6181,
     "url": "https://es.aliexpress.com/item/1005013863033840.html",
-    "nota": "juego de 19 herramientas para desmontar molduras de coche (misma cantidad de piezas), sin ventas ni nota a la vista; otros juegos parecidos con ventas: $2.641 (116 vendidos, nota 4,3) y $4.866 (203 ve",
-    "f": "2026-12-27"
-   }
+    "nota": "juego de 19 herramientas de plástico para desmontar molduras (mismas 19 piezas), opción azul o roja a $5.194 + IVA al abrir el aviso (la lista mostraba $2.597: gancho); 0 vendidos, sin nota. Con venta",
+    "f": "2026-12-27",
+    "estrellas": 0.0,
+    "resenas": 0,
+    "vendidos": 0,
+    "quejas": "sin reseñas",
+    "calidad": "baja: nota 0,0 (se pide 4,5 o más): busca otro vendedor de afuera"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: traerlo de afuera cuesta $6.181 por unidad puesto en Chile (juego de 19 herramientas de plástico para desmontar molduras (mismas 19 piezas), opción az) y ni vendiéndolo al precio del más vendido ($9.799) da: podría costar hasta $3.278",
+   "costo_visto": 6181
   },
   {
    "id": "MLC60093749",
@@ -13938,7 +13950,7 @@
   "en_duda": 16,
   "pistas_abiertas": 12,
   "para_buscar_afuera": 0,
-  "cerrados": 112,
+  "cerrados": 114,
   "a_la_mira": 0,
   "fuera_por_palabra": 121
  },

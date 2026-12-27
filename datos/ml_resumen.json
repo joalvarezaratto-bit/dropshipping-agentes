@@ -8,7 +8,7 @@
  "en_duda": 16,
  "pistas_abiertas": 12,
  "para_buscar_afuera": 0,
- "cerrados": 112,
+ "cerrados": 114,
  "a_la_mira": 0,
  "fuera_por_palabra": 121,
  "uso_hoy": {
@@ -64,18 +64,7 @@
     "costo": 2223,
     "tope": 2597,
     "clase": "parecido",
-    "falta": true
-   },
-   {
-    "n": "Herramientas para Vehículos > Extractores de Polea",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 0.94,
-    "t": "Kit Herramientas Desmontaje Molduras Coche 19 Piezas Plástic",
-    "costo": 3090,
-    "tope": 3278,
-    "clase": "parecido",
-    "falta": true
+    "falta": false
    },
    {
     "n": "Artículos de Cordonería > Artículos para Bisutería",
@@ -85,6 +74,17 @@
     "t": "Set Bricolaje De Cuentas Kit Para Hacer Pulseras 1870+pzs",
     "costo": 5359,
     "tope": 5589,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Herramientas para Vehículos > Extractores de Polea",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.0,
+    "t": "Extractor De Bujes Rodamientos Interior - 3 Patas Automotriz",
+    "costo": 7378,
+    "tope": 7398,
     "clase": "parecido",
     "falta": true
    },
