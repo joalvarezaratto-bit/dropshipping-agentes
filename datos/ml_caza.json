@@ -621,7 +621,12 @@
   "MLC1642": {
    "n": "Hogar y Muebles > Textiles de Hogar y Decoración > Cojines",
    "nivel": 3,
-   "total": 146970
+   "total": 146970,
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 19,
+   "fuera_por_precio": 2,
+   "utiles": 12
   },
   "MLC414079": {
    "n": "Hogar y Muebles > Textiles de Hogar y Decoración > Doseles para Camas y Cunas",
@@ -7746,7 +7751,11 @@
   "MLC412099": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras",
    "nivel": 5,
-   "total": 112163
+   "total": 112163,
+   "primero": {
+    "f": "2026-12-27",
+    "por": "Porta Filtros (MLC455147) no muestra lista de más vendidos: 'Parece que esta página no existe' (2026-12-27)"
+   }
   },
   "MLC455156": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Bombas",
@@ -7813,10 +7822,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Porta Filtros",
    "nivel": 6,
    "total": 7999,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455143": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Otros",
@@ -7851,19 +7861,21 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras",
    "nivel": 5,
    "total": 47815,
-   "primero": {
-    "f": "2026-12-26",
-    "por": "Tapas para Licuadoras (MLC431067) no muestra lista de más vendidos: 'Parece que esta página no existe' (2026-12-26 09:35)"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 11,
+   "fuera_por_precio": 3,
+   "utiles": 8
   },
   "MLC432099": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Cardanes para Licuadoras",
    "nivel": 6,
    "total": 7299,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-27",
+   "leida": "2026-12-27",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC430156": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras > Cuchillas",
@@ -8137,7 +8149,7 @@
      "stock": 200
     }
    ],
-   "cruzado": "2026-12-26"
+   "cruzado": "2026-12-27"
   },
   {
    "id": "MLC49926205",
@@ -8272,7 +8284,7 @@
      "x": "24 CM"
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -9100,7 +9112,7 @@
      "stock": 498
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9401,7 +9413,7 @@
      "stock": 4763
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9707,7 +9719,7 @@
      "stock": 1049
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
@@ -9760,7 +9772,7 @@
      "stock": 1
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10072,7 +10084,7 @@
      "stock": 231
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10256,7 +10268,7 @@
      "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "distinto": {
     "p": 2264,
     "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
@@ -10789,7 +10801,7 @@
      "stock": 198
     }
    ],
-   "cruzado": "2026-12-26",
+   "cruzado": "2026-12-27",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -11592,10 +11604,10 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
-   "venta": 15677,
-   "techo": 6270,
-   "techo_sin_factura": 5589,
+   "estado": "duda",
+   "venta": 6990,
+   "techo": 1828,
+   "techo_sin_factura": 1536,
    "afuera_parecido": {
     "c": 5359,
     "url": "https://es.aliexpress.com/item/1005005495588448.html",
@@ -11609,7 +11621,19 @@
     "nota": "ese es de mostacillas chicas en 24 colores; el más vendido trae 1.841-2.010 piezas: 600 perlas de 6 mm, 200 de 8 mm, 900 cuentas de arcilla, 120 letras, tijera, alambre y estuche (ficha leída 2026-12-26). En la búsqueda no salió otro kit igual",
     "url": "https://listado.mercadolibre.cl/bricolaje-cuentas-hacer-pulseras",
     "f": "2026-12-26"
-   }
+   },
+   "piso": 6990,
+   "piso_url": "https://listado.mercadolibre.cl/bricolaje-cuentas-hacer-pulseras",
+   "piso_fecha": "2026-12-27",
+   "igual": "duda",
+   "igual_nota": "ficha del más vendido leída 2026-12-27 ($15.710): 1.873 a 2.010 piezas con 600-700 perlas, 900 cuentas de arcilla, 120 letras, colgantes, 3 rollos de elástico y tijera. El kit Zavrek de 2 niveles a $6.990 podría ser parecido: su ficha no cargó (página en blanco), falta leer cuántas piezas trae",
+   "rival": {
+    "id": "MLC2045098982",
+    "t": "Kit De Artesania Cuentas Colores Letras 2 Niveles Zavrek",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "prov": []
   },
   {
    "id": "MLCU3677294596",
@@ -11739,17 +11763,29 @@
    "cat": "MLC440050",
    "com": 16.0,
    "f": "2026-12-26",
-   "estado": "visto",
+   "estado": "duda",
    "rep": true,
-   "venta": 12990,
-   "techo": 4998,
-   "techo_sin_factura": 4200,
+   "venta": 9590,
+   "techo": 3519,
+   "techo_sin_factura": 2957,
    "afuera_parecido": {
-    "c": 3461,
-    "url": "https://es.aliexpress.com/item/1005007006153387.html",
-    "nota": "boquilla chica de sofá para Karcher/Bosch/Samsung (17 vendidos, sin nota), más chica que una de piso; cabezal de piso para Karcher VC2/VC3 a $5.047 con IVA (2 vendidos, https://es.aliexpress.com/item/",
-    "f": "2026-12-26"
-   }
+    "c": 5047,
+    "url": "https://es.aliexpress.com/item/1005013629043695.html",
+    "nota": "cabezal de cepillo para suelos de 35 mm para Karcher VC2/VC3 (2 vendidos): es el tipo más cercano a la paleta barredora; no dice Thomas. Los más baratos de la búsqueda ($2.342-3.728) son boquillas chi",
+    "f": "2026-12-27"
+   },
+   "piso": 9590,
+   "piso_url": "https://listado.mercadolibre.cl/boquilla-aspiradora-thomas-karcher-black-and",
+   "piso_fecha": "2026-12-27",
+   "igual": "duda",
+   "igual_nota": "ficha del más vendido leída 2026-12-27: 1 paleta barredora de pisos duros y alfombras, plástico, 35 mm, 280 g, para Thomas/Karcher WD/Somela/B&D. El de $9.590 dice barrealfombras 35 mm para Thomas: falta abrir su ficha. También boquilla de suelos Karcher WD1 a $6.990 (+100), sin saber si calza en Thomas",
+   "rival": {
+    "id": "MLC2088126834",
+    "t": "Barrealfombras Para Aspiradoras Thomas 35mm - Ver Modelos",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "prov": []
   },
   {
    "id": "MLCU55468711",
@@ -11982,18 +12018,6 @@
      "unitario": 2084,
      "por": 1,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209032",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de madera de 21 x29.7 cm"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 2084,
-     "unitario": 2084,
-     "por": 1,
-     "min": 4,
      "url": "https://chilemayoristas.cl/#CMA209041",
      "img": "",
      "pts": 1.1,
@@ -12024,7 +12048,10 @@
      "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
     }
    ],
-   "cruzado": "2026-12-26"
+   "cruzado": "2026-12-27",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)"
+   }
   },
   {
    "id": "MLCU4121376181",
@@ -12102,7 +12129,7 @@
      "x": "Marco de fotos de madera de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-26"
+   "cruzado": "2026-12-27"
   },
   {
    "id": "MLCU4222773153",
@@ -12168,7 +12195,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-26"
+   "cruzado": "2026-12-27"
   },
   {
    "id": "MLCU5634298159",
@@ -12596,7 +12623,7 @@
    "pos": 6,
    "cat": "MLC430156",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "visto",
    "rep": true,
    "venta": 11099,
@@ -12612,7 +12639,7 @@
    "pos": 1,
    "cat": "MLC430155",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "cerrado",
    "rep": true,
    "venta": 11210,
@@ -12627,10 +12654,10 @@
     "https://chilemayoristas.cl/#CMA283565": "Vaso de vidrio: son vasos para tomar; el más vendido es el jarro de vidrio de una juguera Oster"
    },
    "piso": 11210,
-   "piso_url": "https://listado.mercadolibre.cl/vaso-vidrio-juguera-oster",
-   "piso_fecha": "2026-12-26",
+   "piso_url": "https://listado.mercadolibre.cl/vaso-vidrio-juguera-oster-tapa",
+   "piso_fecha": "2026-12-27",
    "igual": "si",
-   "igual_nota": "los dos: jarro de vidrio cuadrado con tapa, compatible con juguera Oster; modelos exactos y capacidad sin leer en ficha",
+   "igual_nota": "los dos: vaso de vidrio cuadrado con tapa para licuadora Oster, compatible; capacidad sin leer en ficha. Hay un 'vaso de vidrio genérico Oster 1,25 l' a $9.980 (+100) que no dice cuadrado ni tapa",
    "rival": {
     "id": "MLC2842273954",
     "t": "Vaso Vidrio Cuadrado Y Tapa Compatible Con Licuadora Oster",
@@ -12640,11 +12667,11 @@
    "afuera_parecido": {
     "c": 9520,
     "url": "https://es.aliexpress.com/item/1005010728063366.html",
-    "nota": "jarro de vidrio de 6 tazas con tapa para Oster Osterizer clásica (20 vendidos); hasta un vaso mini de plástico cuesta 6.426 con IVA (1005009373066815)",
-    "f": "2026-12-26"
+    "nota": "jarra de vidrio de 6 tazas con tapa para Oster Osterizer Classic (redonda, 20 vendidos); es lo más parecido que salió, no se vio la cuadrada. Búsqueda: https://es.aliexpress.com/w/wholesale-vaso-vidri",
+    "f": "2026-12-27"
    },
-   "cerrado": "2026-12-26",
-   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.520 por unidad puesto en Chile (jarro de vidrio de 6 tazas con tapa para Oster Osterizer clásica (20 vendidos); hasta un v) y a $11.210, que es a lo que ya se vende, podría costar hasta $3.487; el mismo producto cuesta eso o más"
+   "cerrado": "2026-12-27",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.520 por unidad puesto en Chile (jarra de vidrio de 6 tazas con tapa para Oster Osterizer Classic (redonda, 20 vendidos); e) y a $11.210, que es a lo que ya se vende, podría costar hasta $3.487; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC63126141",
@@ -12655,7 +12682,7 @@
    "pos": 2,
    "cat": "MLC430155",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "duda",
    "rep": true,
    "venta": 11381,
@@ -12683,7 +12710,7 @@
    "pos": 3,
    "cat": "MLC430155",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "visto",
    "rep": true,
    "venta": 12300,
@@ -12704,32 +12731,20 @@
    "pos": 4,
    "cat": "MLC430155",
    "com": 16.0,
-   "f": "2026-12-26",
-   "estado": "pista",
+   "f": "2026-12-27",
+   "estado": "visto",
    "rep": true,
    "venta": 24985,
    "techo": 8273,
    "techo_sin_factura": 6952,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Vaso de vidrio",
-     "c": 4669,
-     "unitario": 4669,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA283551",
-     "img": "",
-     "pts": 1.2,
-     "x": "Vaso para zumo con forma de pétalo, 495 ml de altura."
-    }
-   ],
-   "cruzado": "2026-12-26",
+   "prov": [],
+   "cruzado": "2026-12-27",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
     "https://chilemayoristas.cl/#CMA133218": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
     "https://chilemayoristas.cl/#CMA283552": "Vaso de vidrio: son vasos para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
-    "https://chilemayoristas.cl/#CMA133215": "VASO DE VIDRIO: son vasos para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster"
+    "https://chilemayoristas.cl/#CMA133215": "VASO DE VIDRIO: son vasos para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
+    "https://chilemayoristas.cl/#CMA283551": "Vaso de vidrio: es un vaso para jugo de 495 ml con forma de pétalo, no un vaso de licuadora Oster"
    }
   },
   {
@@ -12813,7 +12828,7 @@
    "pos": 2,
    "cat": "MLC430156",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "cerrado",
    "rep": true,
    "piso": 6595,
@@ -12837,13 +12852,13 @@
   {
    "id": "MLC37266951",
    "t": "Cuchilla Oster Xpert de Acero Inoxidable para Picar Hielo",
-   "p": 14450,
+   "p": 20980,
    "v": 1000,
    "nota": 4.8,
    "pos": 3,
    "cat": "MLC430156",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "duda",
    "rep": true,
    "piso": 7480,
@@ -12871,7 +12886,7 @@
    "pos": 4,
    "cat": "MLC430156",
    "com": 16.0,
-   "f": "2026-12-26",
+   "f": "2026-12-27",
    "estado": "cerrado",
    "rep": true,
    "piso": 5490,
@@ -13070,21 +13085,508 @@
    "venta": 7990,
    "techo": 2471,
    "techo_sin_factura": 2076
+  },
+  {
+   "id": "MLC75631115",
+   "t": "Cojin Rellenos Premium Suaves Lavables Liso 45x45 Cm Pack 4 Blanco Liso",
+   "p": 13454,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "venta": 9990,
+   "techo": 3566,
+   "techo_sin_factura": 2997,
+   "piso": 9990,
+   "piso_url": "https://listado.mercadolibre.cl/relleno-cojin-45x45-pack-4",
+   "piso_fecha": "2026-12-27",
+   "igual": "si",
+   "igual_nota": "los dos: 4 rellenos de cojín de 45x45 cm; gramos de relleno sin confirmar en ninguno",
+   "rival": {
+    "id": "MLC2177283106",
+    "t": "Pack 4 Relleno Cojin 45x45 - S9987",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "afuera_parecido": {
+    "c": 9401,
+    "url": "https://es.aliexpress.com/item/1005013596133179.html",
+    "nota": "1 relleno de cojín de fibra PP (uno solo, no 4); los otros rellenos sueltos de la búsqueda van de $11.067 a $11.305 con IVA. Búsqueda: https://es.aliexpress.com/w/wholesale-relleno-cojin-45x45-4-pieza",
+    "f": "2026-12-27"
+   },
+   "cerrado": "2026-12-27",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.401 por unidad puesto en Chile (1 relleno de cojín de fibra PP (uno solo, no 4); los otros rellenos sueltos de la búsqueda) y a $9.990, que es a lo que ya se vende, podría costar hasta $2.997; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLCU3861481672",
+   "t": "Cojines Lumbar Ergonómico Y Asiento Para Sillas Oficina Auto",
+   "p": 14990,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 4,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 14990,
+   "techo": 5951,
+   "techo_sin_factura": 5001,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín de Asiento",
+     "c": 5068,
+     "unitario": 5068,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA297484",
+     "img": "",
+     "pts": 1.2,
+     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5383,
+     "unitario": 5383,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206973",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    }
+   ],
+   "cruzado": "2026-12-27"
+  },
+  {
+   "id": "MLCU4259936437",
+   "t": "Cojín Con Relleno Reposera Silla Terraza Gris Geométrico",
+   "p": 17990,
+   "v": 100,
+   "nota": null,
+   "pos": 5,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 17990,
+   "techo": 7196,
+   "techo_sin_factura": 6202,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5383,
+     "unitario": 5383,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206973",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5730,
+     "unitario": 5730,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206952",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
+   "cruzado": "2026-12-27"
+  },
+  {
+   "id": "MLCU3951795262",
+   "t": "Cojin Lumbar Ergonomico Y Asiento Para Sillas Color Gris",
+   "p": 13980,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 6,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 13980,
+   "techo": 5470,
+   "techo_sin_factura": 4596,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín de Asiento",
+     "c": 5068,
+     "unitario": 5068,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA297484",
+     "img": "",
+     "pts": 1.2,
+     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5383,
+     "unitario": 5383,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206973",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    }
+   ],
+   "cruzado": "2026-12-27"
+  },
+  {
+   "id": "MLC28648340",
+   "t": "Cojin Lumbar Viscoelastico Con Gel Noobe Coxis Asiento Silla Negro",
+   "p": 16990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 7,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 16990,
+   "techo": 6796,
+   "techo_sin_factura": 5801,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín de Asiento",
+     "c": 5068,
+     "unitario": 5068,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA297484",
+     "img": "",
+     "pts": 1.2,
+     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
+    }
+   ],
+   "cruzado": "2026-12-27",
+   "prov_no": {
+    "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar"
+   }
+  },
+  {
+   "id": "MLCU60966525",
+   "t": "Pack X2 Relleno Para Cojín 45 X 45 Cms",
+   "p": 7990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 8,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "cerrado",
+   "venta": 7500,
+   "techo": 2026,
+   "techo_sin_factura": 1702,
+   "piso": 7500,
+   "piso_url": "https://listado.mercadolibre.cl/relleno-cojin-45x45-pack-4",
+   "piso_fecha": "2026-12-27",
+   "igual": "si",
+   "igual_nota": "los dos: 2 rellenos de cojín de 45x45 cm; gramos de relleno sin confirmar",
+   "rival": {
+    "id": "MLC1814871748",
+    "t": "Pack 2 Rellenos De Cojiin 45x45",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "cerrado": "2026-12-27",
+   "prov": [],
+   "resultado": "nada: en MercadoLibre el mismo producto más barato que ya vende está a $7.500 (Pack 2 Rellenos De Cojiin 45x45); a ese precio puede costar hasta $2.026"
+  },
+  {
+   "id": "MLC36522159",
+   "t": "Pack 6 De Fundas De Cojin Disenos Colores 43x43 Color 6 Cafe Flor",
+   "p": 10990,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 10990,
+   "techo": 4045,
+   "techo_sin_factura": 3399
+  },
+  {
+   "id": "MLC61071736",
+   "t": "Cojin Corrector Espalda Lumbar Silla Oficina Auto Ergonomico Negro Liso A2503-032 Irish Ho",
+   "p": 18990,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 11,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 18990,
+   "techo": 7596,
+   "techo_sin_factura": 6602,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5383,
+     "unitario": 5383,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206973",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 5730,
+     "unitario": 5730,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206952",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
+   "cruzado": "2026-12-27"
+  },
+  {
+   "id": "MLC39013152",
+   "t": "Mosley Paquete De 4 , Relleno Hipoalergénico De Almohada De Forma Cuadrada, 45 X 45 Cms (4",
+   "p": 14590,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 14,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 14590,
+   "techo": 5760,
+   "techo_sin_factura": 4840
+  },
+  {
+   "id": "MLC61071718",
+   "t": "Cojin Corrector Espalda Lumbar Silla Oficina Auto Ergonómico Negro Cojín A2503-031 Irish H",
+   "p": 9990,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 16,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "pista",
+   "venta": 9990,
+   "techo": 3566,
+   "techo_sin_factura": 2997,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206955",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cojín para Silla",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA206972",
+     "img": "",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    }
+   ],
+   "cruzado": "2026-12-27"
+  },
+  {
+   "id": "MLCU3792150079",
+   "t": "Pack 4 Almohadas 45x45cm X4",
+   "p": 13990,
+   "v": 100,
+   "nota": null,
+   "pos": 18,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 13990,
+   "techo": 5474,
+   "techo_sin_factura": 4600
+  },
+  {
+   "id": "MLC45906949",
+   "t": "Cojín Silla Cuadrado Extra Grueso 45x45 Cm -cojín Asiento Color Azul Oscuro",
+   "p": 8990,
+   "v": 500,
+   "nota": 4.1,
+   "pos": 19,
+   "cat": "MLC1642",
+   "com": 16.0,
+   "f": "2026-12-27",
+   "estado": "visto",
+   "venta": 8990,
+   "techo": 3090,
+   "techo_sin_factura": 2597
   }
  ],
  "resumen": {
   "fecha": "2026-12-27",
   "categorias": 1566,
-  "categorias_leidas": 43,
-  "productos_guardados": 207,
-  "con_piso": 32,
-  "piso_confirmado": 15,
-  "en_duda": 14,
-  "pistas_abiertas": 7,
+  "categorias_leidas": 47,
+  "productos_guardados": 219,
+  "con_piso": 36,
+  "piso_confirmado": 17,
+  "en_duda": 16,
+  "pistas_abiertas": 12,
   "para_buscar_afuera": 0,
-  "cerrados": 99,
+  "cerrados": 101,
   "a_la_mira": 0,
-  "fuera_por_palabra": 115
+  "fuera_por_palabra": 120
  },
  "uso": {
   "2026-12-23": {
@@ -13116,8 +13618,8 @@
    "busquedas": 26
   },
   "2026-12-27": {
-   "paginas": 0,
-   "busquedas": 9
+   "paginas": 4,
+   "busquedas": 23
   }
  },
  "fuera": [
@@ -14040,6 +14542,46 @@
    "v": 1000,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «snacks» del título)",
    "f": "2026-12-26"
+  },
+  {
+   "id": "MLC63061356",
+   "t": "Cojín Ortopédico Ergonómico de Memory Foam para Dolor Lumbar y Coxis",
+   "p": 11079,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopédic» del título)",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLC76128504",
+   "t": "Cojin Memoria Lumbar Viscoelastica Asiento Silla Ortopedico Gris Claro Med-10132",
+   "p": 15990,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopedic» del título)",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLCU5642615218",
+   "t": "Set 2 Cojín Asiento Lumbar Coxis Ergonómico Ortopédico Silla",
+   "p": 19390,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopédic» del título)",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLCU3982471219",
+   "t": "Cojín Coxis Ortopédico Ergonómico Con Memoria Asiento",
+   "p": 10590,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopédic» del título)",
+   "f": "2026-12-27"
+  },
+  {
+   "id": "MLCU5445192856",
+   "t": "Set 2 Cojín Lumbar Ortopédico Ergonómico Memory Foam Coxis",
+   "p": 18530,
+   "v": 100,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «ortopédic» del título)",
+   "f": "2026-12-27"
   }
  ]
 }

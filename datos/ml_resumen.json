@@ -1,19 +1,19 @@
 {
  "fecha": "2026-12-27",
  "categorias": 1566,
- "categorias_leidas": 43,
- "productos_guardados": 207,
- "con_piso": 32,
- "piso_confirmado": 15,
- "en_duda": 14,
- "pistas_abiertas": 7,
+ "categorias_leidas": 47,
+ "productos_guardados": 219,
+ "con_piso": 36,
+ "piso_confirmado": 17,
+ "en_duda": 16,
+ "pistas_abiertas": 12,
  "para_buscar_afuera": 0,
- "cerrados": 99,
+ "cerrados": 101,
  "a_la_mira": 0,
- "fuera_por_palabra": 115,
+ "fuera_por_palabra": 120,
  "uso_hoy": {
-  "paginas": 0,
-  "busquedas": 9
+  "paginas": 4,
+  "busquedas": 23
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,26 +46,15 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 58,
+  "productos_medidos": 59,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 16,
+   "pocos datos": 17,
    "fria": 6
   },
   "duermen": 17,
   "cats": [
-   {
-    "n": "Repuestos y Accesorios > Para Aspiradoras",
-    "estado": "pocos datos",
-    "medidos": 6,
-    "veces": 0.82,
-    "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
-    "costo": 3461,
-    "tope": 4200,
-    "clase": "parecido",
-    "falta": true
-   },
    {
     "n": "Artículos de Cordonería > Artículos para Bisutería",
     "estado": "pocos datos",
@@ -87,6 +76,17 @@
     "tope": 5688,
     "clase": "igual",
     "falta": false
+   },
+   {
+    "n": "Repuestos y Accesorios > Para Aspiradoras",
+    "estado": "pocos datos",
+    "medidos": 6,
+    "veces": 1.2,
+    "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
+    "costo": 5047,
+    "tope": 4200,
+    "clase": "parecido",
+    "falta": true
    },
    {
     "n": "Herramientas de Medición > Medidores de Electricidad",
@@ -268,11 +268,11 @@
   }
  ],
  "proximo": {
-  "n": 14,
+  "n": 12,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Repuestos y Accesorios > Para Licuadoras",
-   "Para Cafeteras > Porta Filtros"
+   "Repuestos y Accesorios > Para Cafeteras",
+   "Para Procesadoras y Batidoras > Batidores"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },
