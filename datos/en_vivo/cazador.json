@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T15:32:50Z",
-   "fin": "2026-12-24T15:38:54Z",
-   "resumen": "Sin candidatos: 9 cerrados y las patas antivibración para lavadora quedan en espera (E-020). Alibaba también pidió verificación",
-   "pasos": [
-    {
-     "hora": "2026-12-24T15:32:50Z",
-     "que": "Ronda de anunciantes: tiendas que pagan anuncios hace meses (MercadoLibre y AliExpress en pausa)"
-    },
-    {
-     "hora": "2026-12-24T15:35:32Z",
-     "que": "Revisando a fondo los 5 productos con más anuncios"
-    },
-    {
-     "hora": "2026-12-24T15:38:40Z",
-     "que": "Cerrando revisados y guardando la ronda"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-24T18:32:48Z",
    "fin": "2026-12-24T18:43:33Z",
@@ -365,8 +346,19 @@
      "que": "MercadoLibre sin cupo hoy: miro precios afuera y parto desde los mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T03:31:53Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T03:31:53Z",
+     "que": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos: MercadoLibre sin cupo; 1 precio visto afuera (tester, espera su ficha) y 4 productos de mayorista medidos, ninguno sigue",
- "actualizado": "2026-12-27T00:34:53Z"
+ "haciendo": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress",
+ "actualizado": "2026-12-27T03:31:53Z"
 }
