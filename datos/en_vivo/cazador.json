@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T00:32:50Z",
-   "fin": "2026-12-25T00:41:51Z",
-   "resumen": "Sin candidatos: 8 productos cerrados, 2 quedan en espera para mañana (juego de palabras con timbre y canasto parrillero)",
-   "pasos": [
-    {
-     "hora": "2026-12-25T00:32:50Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta (MercadoLibre y AliExpress en pausa)"
-    },
-    {
-     "hora": "2026-12-25T00:36:54Z",
-     "que": "Revisando a fondo los 5 productos más fuertes (costo en Dropi y mayoristas de Chile)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T03:32:51Z",
    "fin": "2026-12-25T03:42:50Z",
@@ -349,8 +334,19 @@
      "que": "Ronda de MercadoLibre: más vendidos, mirar afuera y cacería al revés"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T12:32:18Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T12:32:18Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos: 4 páginas de MercadoLibre, 2 cerrados mirando afuera y 5 del mayorista medidos, ninguno pasa",
- "actualizado": "2026-12-27T09:37:33Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-27T12:32:18Z"
 }
