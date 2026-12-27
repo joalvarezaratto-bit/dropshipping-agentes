@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-24T21:32:52Z",
-   "fin": "2026-12-24T21:42:45Z",
-   "resumen": "Sin candidatos nuevos: 7 productos de anuncios revisados (6 cerrados, 1 en espera) y 3 tipos de mayorista medidos, ninguno pasa. MercadoLibre y AliExpress siguen en pausa",
-   "pasos": [
-    {
-     "hora": "2026-12-24T21:32:52Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta (MercadoLibre y AliExpress en pausa)"
-    },
-    {
-     "hora": "2026-12-24T21:37:40Z",
-     "que": "Revisando a fondo los 5 productos con más anuncios"
-    },
-    {
-     "hora": "2026-12-24T21:40:06Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T00:32:50Z",
    "fin": "2026-12-25T00:41:51Z",
@@ -357,8 +338,19 @@
      "que": "Anotando la ronda: 4 páginas de MercadoLibre, 9 búsquedas y 3 productos mirados en AliExpress"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-27T09:32:21Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-27T09:32:21Z",
+     "que": "Ronda de MercadoLibre: más vendidos, mirar afuera y cacería al revés"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 3 productos cerrados con precios (rellenos de cojín y vaso de licuadora) y 2 en duda (boquilla de aspiradora y kit de cuentas)",
- "actualizado": "2026-12-27T06:37:47Z"
+ "haciendo": "Ronda de MercadoLibre: más vendidos, mirar afuera y cacería al revés",
+ "actualizado": "2026-12-27T09:32:21Z"
 }
