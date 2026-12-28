@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-26T06:31:56Z",
@@ -321,8 +321,8 @@
   },
   {
    "inicio": "2026-12-28T16:33:38Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T16:37:04Z",
+   "resumen": "Sin candidatos: 96 anuncios leídos en Chile, nada nuevo con señal; MercadoLibre sin cupo y AliExpress en pausa",
    "pasos": [
     {
      "hora": "2026-12-28T16:33:38Z",
@@ -339,6 +339,6 @@
    ]
   }
  ],
- "haciendo": "Espío 3 tiendas chilenas que pagan anuncios",
- "actualizado": "2026-12-28T16:35:22Z"
+ "haciendo": "Sin candidatos: 96 anuncios leídos en Chile, nada nuevo con señal; MercadoLibre sin cupo y AliExpress en pausa",
+ "actualizado": "2026-12-28T16:37:04Z"
 }
