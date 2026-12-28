@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T21:31:58Z",
-   "fin": "2026-12-25T21:36:59Z",
-   "resumen": "Sin candidatos: 6 productos de mayorista medidos, solo la pintura diamante sigue y espera su precio en MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-25T21:31:58Z",
-     "que": "Ronda de MercadoLibre: más vendidos de categorías chicas y precios afuera"
-    },
-    {
-     "hora": "2026-12-25T21:32:39Z",
-     "que": "MercadoLibre sin búsquedas hoy: cacería al revés desde mayoristas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T00:31:48Z",
    "fin": "2026-12-26T00:37:11Z",
@@ -341,8 +326,19 @@
      "que": "Leídas 4 páginas de más vendidos en MercadoLibre; ahora precios de lo guardado"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T09:31:26Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T09:31:26Z",
+     "que": "Reviso qué ronda toca y cuánto cupo queda"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 4 páginas y 5 búsquedas en MercadoLibre, nada pasa; AliExpress sigue en pausa",
- "actualizado": "2026-12-28T08:00:03Z"
+ "haciendo": "Reviso qué ronda toca y cuánto cupo queda",
+ "actualizado": "2026-12-28T09:31:26Z"
 }
