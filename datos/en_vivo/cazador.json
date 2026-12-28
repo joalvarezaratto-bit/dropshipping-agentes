@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T09:31:50Z",
-   "fin": "2026-12-26T09:37:31Z",
-   "resumen": "1 candidato: varilla enfriadora de vino en pack de 2 (C-044), con alerta por MercadoLibre a $4.250; 8 de la lista de espera pasan a mañana por falta de cupo",
-   "pasos": [
-    {
-     "hora": "2026-12-26T09:31:50Z",
-     "que": "Ronda del Cazador: reviso qué toca y busco productos"
-    },
-    {
-     "hora": "2026-12-26T09:34:03Z",
-     "que": "Reviso en MercadoLibre y AliExpress los productos de la lista de espera que vencieron"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T12:31:49Z",
    "fin": "2026-12-26T12:37:27Z",
@@ -337,8 +322,19 @@
      "que": "Cacería al revés: parto del mayorista y busco a cuánto se vende en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T21:32:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T21:32:32Z",
+     "que": "Ver qué ronda toca y qué fuentes están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 205 anuncios leídos en Chile, ninguno abierto; 2 productos de mayorista medidos al revés, ninguno sigue",
- "actualizado": "2026-12-28T18:35:55Z"
+ "haciendo": "Ver qué ronda toca y qué fuentes están disponibles",
+ "actualizado": "2026-12-28T21:32:32Z"
 }
