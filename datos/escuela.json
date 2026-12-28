@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-27",
+ "ultima_fecha": "2026-12-28",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -381,6 +381,22 @@
    "fuentes_de_ganadores": [],
    "cambia_regla": [],
    "resumen": "Meta castiga engaños y entregas lentas, no el dropshipping; no hay datos duros de ganchos para Chile, se prueban 3 variantes y se mide por pedido entregado."
+  },
+  {
+   "fecha": "2026-12-28",
+   "tema": "Casos reales de tiendas chilenas",
+   "lecciones": [
+    "MercadoLibre Chile cambia desde el 31-ago-2026 cómo calcula la reputación del vendedor (reclamos, cancelaciones del vendedor, envíos incorrectos); para cuenta nueva importa no cancelar y despachar en 24 h. Números nuevos sin confirmar",
+    "Límites viejos de reputación (terceros, sin confirmar): reclamos máx 1,5% (1% MercadoLíder), cancelaciones máx 1%. Con pocas ventas un reclamo pesa mucho: el primer producto debe ser uno sin quejas conocidas",
+    "Las fuentes no coinciden en cuántas ventas se necesitan para medir reputación de 60 días (Nubimetrics 50+, developers MercadoLibre Chile 40+); confirmar en centro de ayuda oficial antes de decírselo al dueño",
+    "Comisiones de MercadoLibre Chile entre 9% y 15% según rubro (ejecutivo citado en estudio FEN U. de Chile); sirve para revisar que ml_comisiones.json no tenga rubros fuera de rango, no es tarifa oficial",
+    "MercadoLibre anunció en 2026 inversión de US$750 millones en Chile y una unidad mayorista; podría ser fuente nueva de proveedores, sin detalles de mínimos ni acceso"
+   ],
+   "fuentes_de_ganadores": [
+    "ecosistemastartup.com historias de dos vendedores chilenos (solo Mac)"
+   ],
+   "cambia_regla": [],
+   "resumen": "Pocas lecciones sólidas: lo nuevo es el cambio de reputación de MercadoLibre desde 31-ago-2026 y que los umbrales siguen sin confirmar."
   }
  ],
  "fuentes_de_ganadores": [
@@ -475,6 +491,11 @@
   {
    "nombre": "Yapo, sección por mayor",
    "url": "https://www.yapo.cl/paginas/misc/por-mayor"
+  },
+  {
+   "nombre": "Mercado Libre Experience 2026: dos vendedores chilenos",
+   "url": "https://ecosistemastartup.com/mercado-libre-experience-2026-las-historias-de-dos-vendedores-chilenos/",
+   "nota": "solo Mac; pista, no aprobación"
   }
  ],
  "propuestas": [
