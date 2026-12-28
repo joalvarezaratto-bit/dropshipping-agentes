@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-26T00:31:48Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-28T09:31:26Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T10:07:32Z",
+   "resumen": "Sin candidatos: la fuente de acero para gatos queda en espera; Alibaba pidió verificación y no se resolvió",
    "pasos": [
     {
      "hora": "2026-12-28T09:31:26Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Leídas 6 búsquedas de la Biblioteca de Meta; reviso los productos con señal",
- "actualizado": "2026-12-28T10:04:11Z"
+ "haciendo": "Sin candidatos: la fuente de acero para gatos queda en espera; Alibaba pidió verificación y no se resolvió",
+ "actualizado": "2026-12-28T10:07:32Z"
 }
