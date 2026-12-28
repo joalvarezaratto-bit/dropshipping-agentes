@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T00:31:48Z",
-   "fin": "2026-12-26T00:37:11Z",
-   "resumen": "Sin candidatos: 4 productos cerrados por costo y 2 en lista de espera",
-   "pasos": [
-    {
-     "hora": "2026-12-26T00:31:48Z",
-     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress siguen en pausa"
-    },
-    {
-     "hora": "2026-12-26T00:33:32Z",
-     "que": "Ordeno los anuncios leídos en Meta y reviso los más fuertes"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T03:31:47Z",
    "fin": "2026-12-26T03:38:14Z",
@@ -341,8 +326,19 @@
      "que": "Leídas 6 búsquedas de la Biblioteca de Meta; reviso los productos con señal"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T12:55:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T12:55:35Z",
+     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios y 5 productos a fondo"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: la fuente de acero para gatos queda en espera; Alibaba pidió verificación y no se resolvió",
- "actualizado": "2026-12-28T10:07:32Z"
+ "haciendo": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios y 5 productos a fondo",
+ "actualizado": "2026-12-28T12:55:35Z"
 }
