@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T15:31:47Z",
-   "fin": "2026-12-25T15:48:38Z",
-   "resumen": "Sin candidatos: Meta dio solo productos ya vistos o prohibidos; afuera se cerraron 4 y al revés 5, ninguno sigue",
-   "pasos": [
-    {
-     "hora": "2026-12-25T15:31:47Z",
-     "que": "Revisando qué ronda toca y el cupo de MercadoLibre y AliExpress"
-    },
-    {
-     "hora": "2026-12-25T15:39:02Z",
-     "que": "Meta no carga: cacería al revés desde mayoristas y vistazos en AliExpress"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T18:31:52Z",
    "fin": "2026-12-25T18:35:47Z",
@@ -337,8 +322,19 @@
      "que": "Anoto la ronda y la subo"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T03:32:18Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T03:32:18Z",
+     "que": "Reviso qué ronda toca y los cupos de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: Meta sin productos nuevos y 4 tipos de mayorista medidos, ninguno da",
- "actualizado": "2026-12-28T00:36:25Z"
+ "haciendo": "Reviso qué ronda toca y los cupos de MercadoLibre y AliExpress",
+ "actualizado": "2026-12-28T03:32:18Z"
 }
