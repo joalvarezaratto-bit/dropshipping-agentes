@@ -1,30 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T03:31:47Z",
-   "fin": "2026-12-26T03:38:14Z",
-   "resumen": "Ronda de MercadoLibre: 4 categorías leídas, 7 productos cerrados con precios, ninguno pasa todavía",
-   "pasos": [
-    {
-     "hora": "2026-12-26T03:31:47Z",
-     "que": "Revisar qué ronda toca y cazar productos"
-    },
-    {
-     "hora": "2026-12-26T03:31:57Z",
-     "que": "Pisos pendientes en MercadoLibre (alfombrilla, pintura diamante, kit Xiaomi)"
-    },
-    {
-     "hora": "2026-12-26T03:33:33Z",
-     "que": "Leídas 4 categorías; ahora comparo proveedores y miro precios afuera"
-    },
-    {
-     "hora": "2026-12-26T03:36:04Z",
-     "que": "Vistazos en AliExpress (4, de a uno)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T06:31:56Z",
    "fin": "2026-12-26T06:39:12Z",
@@ -341,8 +318,19 @@
      "que": "Biblioteca leída: nada nuevo con señal fuerte; ahora cacería al revés desde mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T16:33:38Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T16:33:38Z",
+     "que": "Reviso qué ronda toca y cuánto cupo queda"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 3 búsquedas en la Biblioteca, nada con señal fuerte; 1 producto a la lista de espera",
- "actualizado": "2026-12-28T13:49:34Z"
+ "haciendo": "Reviso qué ronda toca y cuánto cupo queda",
+ "actualizado": "2026-12-28T16:33:38Z"
 }
