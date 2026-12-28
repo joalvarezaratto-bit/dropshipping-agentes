@@ -7342,7 +7342,12 @@
   "MLC455198": {
    "n": "Herramientas > Herramientas de Medición > Medidores de Longitud",
    "nivel": 3,
-   "total": 138195
+   "total": 138195,
+   "ofrecida": "2026-12-28",
+   "leida": "2026-12-28",
+   "leidos": 20,
+   "fuera_por_precio": 13,
+   "utiles": 1
   },
   "MLC455204": {
    "n": "Herramientas > Herramientas de Medición > Medidores de Presión",
@@ -7792,10 +7797,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Descalcificadores",
    "nivel": 6,
    "total": 4022,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-28",
+   "leida": "2026-12-28",
+   "leidos": 10,
+   "fuera_por_precio": 3,
+   "utiles": 6
   },
   "MLC455144": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Filtros Reutilizables",
@@ -7831,10 +7837,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Porta Cápsulas",
    "nivel": 6,
    "total": 3694,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-28",
+   "leida": "2026-12-28",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC455147": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Porta Filtros",
@@ -8073,10 +8080,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado > Accesorios para Patchwork",
    "nivel": 6,
    "total": 3657,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-28",
+   "leida": "2026-12-28",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC440058": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Hogar > Repuestos y Accesorios > Para Costura y Bordado > Accesorios para Quilting",
@@ -12086,34 +12094,10 @@
      "unitario": 2084,
      "por": 1,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209041",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de plástico"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 2084,
-     "unitario": 2084,
-     "por": 1,
-     "min": 4,
      "url": "https://chilemayoristas.cl/#CMA209046",
      "img": "",
      "pts": 1.1,
      "x": "Marco de fotos de plástico de 20x25cm"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "MARCO DE FOTOS",
-     "c": 2114,
-     "unitario": 2114,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA300110",
-     "img": "",
-     "pts": 1.1,
-     "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
     },
     {
      "de": "chilemayoristas.cl",
@@ -12130,7 +12114,17 @@
    ],
    "cruzado": "2026-12-28",
    "prov_no": {
-    "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)"
+    "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
+    "https://chilemayoristas.cl/#CMA209041": "Marco de fotos: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más",
+    "https://chilemayoristas.cl/#CMA300110": "MARCO DE FOTOS: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más"
+   },
+   "distinto": {
+    "p": 8990,
+    "t": "Marcos De Fotos Set Cuadros Decorativos 5 Unidades",
+    "id": "MLC2191045042",
+    "nota": "set de 5 marcos, no de 12; el resto de la búsqueda son ruedas giratorias de 12 fotos ($4.690), otro producto. Leído 2026-12-28",
+    "url": "https://listado.mercadolibre.cl/12-marcos-fotos-decorativo",
+    "f": "2026-12-28"
    }
   },
   {
@@ -13701,7 +13695,7 @@
    "pos": 1,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 11990,
@@ -13720,7 +13714,7 @@
    "pos": 2,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 15990,
@@ -13733,13 +13727,13 @@
   {
    "id": "MLCU3977398443",
    "t": "Descalcificador Durgol Para Dolce Gusto Pack X2 250ml",
-   "p": 13074,
+   "p": 14990,
    "v": 500,
    "nota": null,
    "pos": 4,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 13074,
@@ -13758,7 +13752,7 @@
    "pos": 8,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 8990,
@@ -13777,7 +13771,7 @@
    "pos": 9,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 18990,
@@ -13796,7 +13790,7 @@
    "pos": 10,
    "cat": "MLC412099",
    "com": 16.0,
-   "f": "2026-12-27",
+   "f": "2026-12-28",
    "estado": "cerrado",
    "rep": true,
    "venta": 8990,
@@ -14092,6 +14086,30 @@
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/8531/1706560295D_NQ_NP_2X_914251-CBT46498623709_062021-F.webp",
      "pts": 1.2,
      "stock": 113
+    },
+    {
+     "de": "Dropi",
+     "n": "LINTERNA TACTICA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:18492",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18492/17114010631706560510540.webp",
+     "pts": 1.2,
+     "stock": 317
+    },
+    {
+     "de": "Dropi",
+     "n": "LINTERNA LED",
+     "c": 5610,
+     "unitario": 5610,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:111290",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/111290/1775483078WhatsApp%20Image%202026-04-06%20at%2009.42.20s.jpeg",
+     "pts": 1.2,
+     "stock": 51
     }
    ],
    "cruzado": "2026-12-28",
@@ -14121,10 +14139,10 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
-   "venta": 11990,
-   "techo": 4664,
-   "techo_sin_factura": 3919,
+   "estado": "duda",
+   "venta": 2399,
+   "techo": 0,
+   "techo_sin_factura": 0,
    "prov": [
     {
      "de": "Dropi",
@@ -14161,11 +14179,34 @@
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/8531/1706560295D_NQ_NP_2X_914251-CBT46498623709_062021-F.webp",
      "pts": 1.2,
      "stock": 113
+    },
+    {
+     "de": "Dropi",
+     "n": "LINTERNA TACTICA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:18492",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18492/17114010631706560510540.webp",
+     "pts": 1.2,
+     "stock": 317
     }
    ],
    "cruzado": "2026-12-28",
    "prov_no": {
     "dropi:21890": "Linterna Láser Táctica Recargable LED: Dropi 21890 es una mini linterna con mosquetón; no es una táctica con zoom"
+   },
+   "piso": 2399,
+   "piso_url": "https://listado.mercadolibre.cl/linterna-tactica-led-recargable",
+   "piso_fecha": "2026-12-28",
+   "igual": "duda",
+   "igual_nota": "linterna táctica recargable por USB las dos; el título no dice tamaño, modos ni si es USB-C (la nuestra: 7 modos, USB-C). Otra a $2.857 con +500 (MLC48897565). Leído 2026-12-28",
+   "rival": {
+    "id": "MLC21332301",
+    "t": "Linterna Táctica LED Recargable USB 250000 lm Luz Blanca Camping",
+    "v": 1000,
+    "origen": "CHILE"
    }
   },
   {
@@ -14215,18 +14256,6 @@
    "prov": [
     {
      "de": "chilemayoristas.cl",
-     "n": "FOCO LED",
-     "c": 3020,
-     "unitario": 3020,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA246632",
-     "img": "",
-     "pts": 1.2,
-     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
-    },
-    {
-     "de": "chilemayoristas.cl",
      "n": "Foco led",
      "c": 3126,
      "unitario": 3126,
@@ -14236,21 +14265,21 @@
      "img": "",
      "pts": 1.2,
      "x": "Foco led solar de 20 led con sensor movimiento exterior."
-    },
-    {
-     "de": "comprasaqui.cl",
-     "n": "FOCO LED SOLAR-RECARGABLE",
-     "c": 6720,
-     "unitario": 6720,
-     "por": 1,
-     "min": 3,
-     "url": "https://comprasaqui.cl/foco-led-solar-recargable-108858",
-     "img": "",
-     "pts": 1.05,
-     "x": "1 PZA"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-28",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco recargable",
+    "https://comprasaqui.cl/foco-led-solar-recargable-108858": "FOCO LED SOLAR-RECARGABLE: es un foco solar de 20 led con sensor para muro, no un foco portátil de 1800W"
+   },
+   "distinto": {
+    "p": 4890,
+    "t": "Foco Recargable 1000 Watts Solar Portátil 5 Modos De Luz Usb Carcasa Negro",
+    "id": "MLC46436182",
+    "nota": "es de 1000 W con panel solar; el nuestro es Osmao L-056 de 1800 W con regulador: otro modelo y menos potencia. Ningún L-056 con 100+ vendidos en la búsqueda. Leído 2026-12-28",
+    "url": "https://listado.mercadolibre.cl/foco-led-recargable-056",
+    "f": "2026-12-28"
+   }
   },
   {
    "id": "MLCU3094249133",
@@ -14308,21 +14337,52 @@
     }
    ],
    "cruzado": "2026-12-28"
+  },
+  {
+   "id": "MLC35558941",
+   "t": "Pie De Metro Digital Acero Inoxidable 0-150mm Calibrador",
+   "p": 8390,
+   "v": 5000,
+   "nota": 4.7,
+   "pos": 1,
+   "cat": "MLC455198",
+   "com": 14.0,
+   "f": "2026-12-28",
+   "estado": "duda",
+   "venta": 4687,
+   "techo": 127,
+   "techo_sin_factura": 107,
+   "prov": [],
+   "cruzado": "2026-12-28",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA142470": "PIE DE METRO: el del mayorista es de plástico (TORO NEGRO TN0719) y análogo; el de MercadoLibre es digital de acero"
+   },
+   "piso": 4687,
+   "piso_url": "https://listado.mercadolibre.cl/pie-metro-digital-acero",
+   "piso_fecha": "2026-12-28",
+   "igual": "duda",
+   "igual_nota": "digital 0-150 mm los dos; el título del barato no dice el material (el nuestro es acero inoxidable). Más abajo hay uno digital de fibra de carbono a $3.690 con +10.000 vendidos (MLC2443041050), que es otro material. Leído 2026-12-28",
+   "rival": {
+    "id": "MLC2040346400",
+    "t": "Pie De Metro Digital Profesional 0-150mm Calibre Vernier",
+    "v": 1000,
+    "origen": "CHILE"
+   }
   }
  ],
  "resumen": {
   "fecha": "2026-12-28",
   "categorias": 1566,
-  "categorias_leidas": 57,
-  "productos_guardados": 244,
-  "con_piso": 38,
+  "categorias_leidas": 61,
+  "productos_guardados": 245,
+  "con_piso": 40,
   "piso_confirmado": 18,
-  "en_duda": 17,
-  "pistas_abiertas": 16,
+  "en_duda": 19,
+  "pistas_abiertas": 15,
   "para_buscar_afuera": 0,
   "cerrados": 121,
   "a_la_mira": 0,
-  "fuera_por_palabra": 122
+  "fuera_por_palabra": 128
  },
  "uso": {
   "2026-12-23": {
@@ -14364,8 +14424,8 @@
    }
   },
   "2026-12-28": {
-   "paginas": 4,
-   "busquedas": 13
+   "paginas": 8,
+   "busquedas": 18
   }
  },
  "fuera": [
@@ -15330,19 +15390,67 @@
    "f": "2026-12-27"
   },
   {
-   "id": "MLCU55528863",
-   "t": "Descalcificante Delonghi Original 500 Ml- 5 Tratamientos",
-   "p": 54070,
-   "v": 500,
-   "por": "marca conocida («Delonghi») y dice «original»: es el repuesto de la marca, no un compatible",
-   "f": "2026-12-27"
-  },
-  {
    "id": "MLC65698904",
    "t": "Linterna Led Recargable 330lm 7w Sfl2153/56 Philips Tcenter Blanco Gris",
    "p": 12290,
    "v": 500,
    "por": "marca conocida («Philips»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLCU55528863",
+   "t": "Descalcificante Delonghi Original 500 Ml- 5 Tratamientos",
+   "p": 54070,
+   "v": 500,
+   "por": "marca conocida («Delonghi») y dice «original»: es el repuesto de la marca, no un compatible",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLC23905397",
+   "t": "Cinta métrica PowerLock 10m/33' STANLEY 33-463S",
+   "p": 20010,
+   "v": 1000,
+   "por": "marca conocida («STANLEY»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLC23882885",
+   "t": "Huincha de Medir 8m/26' Sensor HCS STANLEY 33-428HT",
+   "p": 16990,
+   "v": 5000,
+   "por": "marca conocida («STANLEY»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLC23884373",
+   "t": "Huincha De Medir 8m/26' Diseño Compacto Dewalt Dwht34193l",
+   "p": 14980,
+   "v": 5000,
+   "por": "marca conocida («Dewalt»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLCU3907566984",
+   "t": "Huincha De Medir Seriestm 8m/26 Dewalt Dwht38126s",
+   "p": 19990,
+   "v": 100,
+   "por": "marca conocida («Dewalt»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLC24747580",
+   "t": "Huincha De Medir Dewalt De 5mts",
+   "p": 8900,
+   "v": 1000,
+   "por": "marca conocida («Dewalt»)",
+   "f": "2026-12-28"
+  },
+  {
+   "id": "MLC28600725",
+   "t": "Huincha De Medir Atomic Com Seriestm 8m/26 Dewalt",
+   "p": 19990,
+   "v": 1000,
+   "por": "marca conocida («Dewalt»)",
    "f": "2026-12-28"
   }
  ]
