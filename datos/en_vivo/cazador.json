@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-26T03:31:47Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-28T12:55:35Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T13:49:34Z",
+   "resumen": "Sin candidatos: 3 búsquedas en la Biblioteca, nada con señal fuerte; 1 producto a la lista de espera",
    "pasos": [
     {
      "hora": "2026-12-28T12:55:35Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Biblioteca leída: nada nuevo con señal fuerte; ahora cacería al revés desde mayoristas",
- "actualizado": "2026-12-28T13:31:47Z"
+ "haciendo": "Sin candidatos: 3 búsquedas en la Biblioteca, nada con señal fuerte; 1 producto a la lista de espera",
+ "actualizado": "2026-12-28T13:49:34Z"
 }
