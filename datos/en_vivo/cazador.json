@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T06:31:56Z",
-   "fin": "2026-12-26T06:39:12Z",
-   "resumen": "Sin productos nuevos: 4 categorías leídas, 8 productos cerrados con precios; nada pasa la cuenta",
-   "pasos": [
-    {
-     "hora": "2026-12-26T06:31:56Z",
-     "que": "Ronda de MercadoLibre: pisos pendientes, más vendidos y mirar afuera"
-    },
-    {
-     "hora": "2026-12-26T06:33:31Z",
-     "que": "Buscando el precio más bajo de 4 productos en MercadoLibre"
-    },
-    {
-     "hora": "2026-12-26T06:35:36Z",
-     "que": "Mirando en AliExpress cuánto cuestan 4 productos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T09:31:50Z",
    "fin": "2026-12-26T09:37:31Z",
@@ -337,8 +318,19 @@
      "que": "Espío 3 tiendas chilenas que pagan anuncios"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T18:32:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T18:32:32Z",
+     "que": "Reviso qué ronda toca y qué fuentes están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 96 anuncios leídos en Chile, nada nuevo con señal; MercadoLibre sin cupo y AliExpress en pausa",
- "actualizado": "2026-12-28T16:37:04Z"
+ "haciendo": "Reviso qué ronda toca y qué fuentes están disponibles",
+ "actualizado": "2026-12-28T18:32:32Z"
 }
