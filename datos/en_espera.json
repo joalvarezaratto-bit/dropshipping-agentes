@@ -772,13 +772,18 @@
    "buscar": "MLCU63317683",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2026-12-27",
      "resultado": "otra vez 2026-12-28: no se abrió su ficha para guardar búsquedas de MercadoLibre (semana a la mitad)"
+    },
+    {
+     "fecha": "2026-12-28",
+     "resultado": "nada: es una paleta de piso de 35 mm, plástico, 280 g (ficha https://www.mercadolibre.cl/up/MLCU63317683, 2026-12-28); en MercadoLibre hay barre alfombra de 35 mm con base metálica a $7.950 (https://listado.mercadolibre.cl/boquilla-aspiradora-35mm-pisos-alfombras): a ese precio aguanta $1.972 y afuera el cabezal de piso se vio a $5.047"
     }
-   ]
+   ],
+   "resultado": "nada: es una paleta de piso de 35 mm, plástico, 280 g (ficha https://www.mercadolibre.cl/up/MLCU63317683, 2026-12-28); en MercadoLibre hay barre alfombra de 35 mm con base metálica a $7.950 (https://listado.mercadolibre.cl/boquilla-aspiradora-35mm-pisos-alfombras): a ese precio aguanta $1.972 y afuera el cabezal de piso se vio a $5.047"
   },
   {
    "id": "E-045",
@@ -831,11 +836,28 @@
    "id": "E-048",
    "nombre": "Gel antimoho Hongo y Moho Clear 2x1 (anunciantes 59)",
    "anotado": "2026-12-27",
-   "revisar": "2026-12-28",
+   "revisar": "2026-12-31",
    "motivo": "falta filtro de MercadoLibre (sin cupo el 27-dic). Topicks lo vende 2 por $29.990 (tachado $49.990), en su tienda desde 2026-06-11: https://topicks.cl/products/hongo-y-moho-clear-promocion-2x1-combate-esas-manchas-negras-desde-la-raiz . Sin costo todavía: no está en Dropi ni en mayoristas. Es un químico de limpieza: confirmar si Dropi lo transporta",
    "buscar": "gel antimoho",
    "pais": "CL",
    "url": null,
+   "estado": "esperando",
+   "historial": [
+    {
+     "fecha": "2026-12-28",
+     "resultado": "otra vez 2026-12-31: filtro de MercadoLibre RIESGO (2026-12-28): quitamoho en spray de marca a $5.731 y $5.980 la unidad (https://listado.mercadolibre.cl/gel-antimoho) contra 2 por $29.990 de Topicks; ninguno es gel. Falta el costo afuera (AliExpress en pausa hasta 30-dic) y 2 por $29.990 queda bajo el mínimo de $45.000 del camino de anuncios: habría que armar pack de 3 o 4"
+    }
+   ]
+  },
+  {
+   "id": "E-049",
+   "nombre": "Banano liso sin marca (Colorina GCX260533020)",
+   "anotado": "2026-12-28",
+   "revisar": "2026-12-28",
+   "motivo": "PRIMERO. falta el piso en MercadoLibre: en Falabella un banano liso genérico se vende a $19.990 (https://www.falabella.com/falabella-cl/search?Ntt=banano+liso+mujer, 2026-12-28); pasa desde $10.690; cuesta $3.154 c/u con despacho, lote de 12 = $37.844 (https://www.colorina.cl/product-page/banano-liso-gcx260533020). Sin confirmar: medida y material (la página del mayorista no los dice)",
+   "buscar": "banano liso",
+   "pais": "CL",
+   "url": "https://listado.mercadolibre.cl/banano-liso",
    "estado": "esperando",
    "historial": []
   }

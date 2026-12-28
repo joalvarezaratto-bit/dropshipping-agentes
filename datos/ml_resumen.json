@@ -1,19 +1,19 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2026-12-28",
  "categorias": 1566,
- "categorias_leidas": 53,
- "productos_guardados": 235,
- "con_piso": 36,
- "piso_confirmado": 17,
- "en_duda": 16,
- "pistas_abiertas": 12,
+ "categorias_leidas": 57,
+ "productos_guardados": 244,
+ "con_piso": 38,
+ "piso_confirmado": 18,
+ "en_duda": 17,
+ "pistas_abiertas": 16,
  "para_buscar_afuera": 0,
- "cerrados": 120,
+ "cerrados": 121,
  "a_la_mira": 0,
- "fuera_por_palabra": 121,
+ "fuera_por_palabra": 122,
  "uso_hoy": {
-  "paginas": 10,
-  "busquedas": 27
+  "paginas": 4,
+  "busquedas": 13
  },
  "tope_dia": {
   "paginas": 10,
@@ -97,12 +97,12 @@
     "n": "Repuestos y Accesorios > Para Aspiradoras",
     "estado": "pocos datos",
     "medidos": 7,
-    "veces": 1.2,
-    "t": "Boquilla Para Aspiradora Thomas Karcher Black And Decker",
-    "costo": 5047,
-    "tope": 4200,
+    "veces": 1.32,
+    "t": "Bolsa Repuesto Para Thomas Junior Th-1216 Th-1516 Genero",
+    "costo": 4227,
+    "tope": 3199,
     "clase": "parecido",
-    "falta": true
+    "falta": false
    },
    {
     "n": "Adornos y Decoración del Hogar > Vinilos Decorativos",
@@ -273,11 +273,11 @@
   }
  ],
  "proximo": {
-  "n": 8,
+  "n": 5,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Para Cafeteras > Jarras",
-   "Para Procesadoras y Batidoras > Otros"
+   "Para Cafeteras > Descalcificadores",
+   "Para Cafeteras > Porta Cápsulas"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },
