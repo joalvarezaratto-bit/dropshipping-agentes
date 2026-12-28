@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T15:31:47Z",
@@ -321,8 +321,8 @@
   },
   {
    "inicio": "2026-12-28T00:32:18Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T00:36:25Z",
+   "resumen": "Sin candidatos: Meta sin productos nuevos y 4 tipos de mayorista medidos, ninguno da",
    "pasos": [
     {
      "hora": "2026-12-28T00:32:18Z",
@@ -339,6 +339,6 @@
    ]
   }
  ],
- "haciendo": "Anoto la ronda y la subo",
- "actualizado": "2026-12-28T00:36:21Z"
+ "haciendo": "Sin candidatos: Meta sin productos nuevos y 4 tipos de mayorista medidos, ninguno da",
+ "actualizado": "2026-12-28T00:36:25Z"
 }
