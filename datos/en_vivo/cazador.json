@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T18:31:52Z",
-   "fin": "2026-12-25T18:35:47Z",
-   "resumen": "2 páginas de MercadoLibre, 10 guardados, 2 cerrados por costo afuera, 0 a la mira",
-   "pasos": [
-    {
-     "hora": "2026-12-25T18:31:52Z",
-     "que": "Ronda de MercadoLibre: más vendidos de categorías nuevas y mirar afuera"
-    },
-    {
-     "hora": "2026-12-25T18:32:37Z",
-     "que": "Revisando proveedores de lo guardado y mirando precios afuera"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T21:31:58Z",
    "fin": "2026-12-25T21:36:59Z",
@@ -341,8 +326,19 @@
      "que": "Cacería al revés: del mayorista al precio en tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T06:53:15Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T06:53:15Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: linternas con piso en duda, boquilla cerrada, banano liso espera su precio en MercadoLibre",
- "actualizado": "2026-12-28T03:37:16Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-28T06:53:15Z"
 }
