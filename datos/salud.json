@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-27T20:28:50Z",
+ "fecha": "2026-12-28T00:28:56Z",
  "estado": "ojo",
  "graves": 0,
  "avisos": 6,
@@ -13,14 +13,8 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "AliExpress va a la mitad del ritmo por una semana porque pidió verificación: 4 vistazos por ronda",
-   "arreglo": "si vuelve a pedirla: `ml_caza.py bloqueo \"<qué salió>\" --sitio aliexpress` y descansa 3 días"
-  },
-  {
-   "nivel": "aviso",
-   "quien": "Cazador",
-   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 27 búsquedas (tope 20)",
-   "arreglo": "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta"
+   "que": "AliExpress pidió verificación: en pausa hasta el 2026-12-30 a las 18:39",
+   "arreglo": "nadie la resuelve ni lo abre hasta esa hora; los costos de afuera esperan o se buscan en Dropi, mayoristas y Alibaba"
   },
   {
    "nivel": "aviso",
@@ -31,14 +25,20 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "11 búsquedas seguidas sin candidatos",
+   "que": "12 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   },
   {
    "nivel": "aviso",
    "quien": "Turno (nube)",
-   "que": "4 tropiezos en los últimos 6 turnos",
+   "que": "7 tropiezos en los últimos 6 turnos",
    "arreglo": "mirar registro.json → fallas"
+  },
+  {
+   "nivel": "aviso",
+   "quien": "Cazador",
+   "que": "1 tiendas seguidas sin revisar hace más de 10 días",
+   "arreglo": "paso 3c"
   }
  ],
  "conteo": {
@@ -49,7 +49,7 @@
   "tiendas_seguidas": 47,
   "tiendas_revisadas": 47,
   "senales_espia": 173,
-  "en_espera": 20,
+  "en_espera": 21,
   "packs_probados": 91,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
