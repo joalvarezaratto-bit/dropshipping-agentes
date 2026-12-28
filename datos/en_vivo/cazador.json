@@ -1,30 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-25T12:31:45Z",
-   "fin": "2026-12-25T12:37:18Z",
-   "resumen": "0 a la mira: 18 más vendidos guardados, 2 cerrados afuera por costo, 2 en espera de la ficha de MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-25T12:31:45Z",
-     "que": "Reviso qué ronda toca y las pausas de MercadoLibre y AliExpress"
-    },
-    {
-     "hora": "2026-12-25T12:31:59Z",
-     "que": "Leo 4 páginas de más vendidos de MercadoLibre (repuestos primero)"
-    },
-    {
-     "hora": "2026-12-25T12:33:29Z",
-     "que": "Miro afuera (AliExpress, de a uno y lento) los que el vistazo no descartó"
-    },
-    {
-     "hora": "2026-12-25T12:36:22Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-25T15:31:47Z",
    "fin": "2026-12-25T15:48:38Z",
@@ -341,8 +318,19 @@
      "que": "MercadoLibre sin cupo hoy: mirando 4 productos en AliExpress, de a uno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-28T00:32:18Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-28T00:32:18Z",
+     "que": "Ronda del Cazador: reviso qué toca y las pausas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 11 productos de anuncios cerrados y 6 de MercadoLibre cerrados por costo. AliExpress pidió verificación: en pausa hasta el 30-dic",
- "actualizado": "2026-12-27T21:39:24Z"
+ "haciendo": "Ronda del Cazador: reviso qué toca y las pausas",
+ "actualizado": "2026-12-28T00:32:18Z"
 }
