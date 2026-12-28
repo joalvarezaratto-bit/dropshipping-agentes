@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-25T21:31:58Z",
@@ -329,8 +329,8 @@
   },
   {
    "inicio": "2026-12-28T06:53:15Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T08:00:03Z",
+   "resumen": "Sin candidatos: 4 páginas y 5 búsquedas en MercadoLibre, nada pasa; AliExpress sigue en pausa",
    "pasos": [
     {
      "hora": "2026-12-28T06:53:15Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Leídas 4 páginas de más vendidos en MercadoLibre; ahora precios de lo guardado",
- "actualizado": "2026-12-28T07:25:52Z"
+ "haciendo": "Sin candidatos: 4 páginas y 5 búsquedas en MercadoLibre, nada pasa; AliExpress sigue en pausa",
+ "actualizado": "2026-12-28T08:00:03Z"
 }
