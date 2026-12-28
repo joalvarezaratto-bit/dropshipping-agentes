@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Reviso qué productos toca analizar",
- "actualizado": "2026-12-28T17:08:59Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: los 45 ganadores están descartados y no hay tareas ni candidatos nuevos para analizar",
+ "actualizado": "2026-12-28T17:09:14Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -165,8 +165,8 @@
   },
   {
    "inicio": "2026-12-28T17:08:59Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-28T17:09:14Z",
+   "resumen": "Sin pendientes: los 45 ganadores están descartados y no hay tareas ni candidatos nuevos para analizar",
    "pasos": [
     {
      "hora": "2026-12-28T17:08:59Z",
