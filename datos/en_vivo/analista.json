@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Reviso tareas pendientes y elijo productos para analizar",
- "actualizado": "2026-12-29T17:13:24Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: no hay productos vivos ni tareas para el analista",
+ "actualizado": "2026-12-29T17:13:43Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -187,8 +187,8 @@
   },
   {
    "inicio": "2026-12-29T17:13:24Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-29T17:13:43Z",
+   "resumen": "Sin pendientes: no hay productos vivos ni tareas para el analista",
    "pasos": [
     {
      "hora": "2026-12-29T17:13:24Z",
