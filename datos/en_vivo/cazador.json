@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T00:31:52Z",
-   "fin": "2026-12-27T00:34:53Z",
-   "resumen": "Sin productos nuevos: MercadoLibre sin cupo; 1 precio visto afuera (tester, espera su ficha) y 4 productos de mayorista medidos, ninguno sigue",
-   "pasos": [
-    {
-     "hora": "2026-12-27T00:31:52Z",
-     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
-    },
-    {
-     "hora": "2026-12-27T00:31:59Z",
-     "que": "MercadoLibre sin cupo hoy: miro precios afuera y parto desde los mayoristas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T03:31:53Z",
    "fin": "2026-12-27T03:38:30Z",
@@ -345,8 +330,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T12:32:34Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T12:32:34Z",
+     "que": "Ronda del Cazador: reviso qué toca y las pausas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: Meta sin novedades; cosmetiquero acolchado quedó en espera de su precio en MercadoLibre",
- "actualizado": "2026-12-29T09:36:19Z"
+ "haciendo": "Ronda del Cazador: reviso qué toca y las pausas",
+ "actualizado": "2026-12-29T12:32:34Z"
 }
