@@ -1,19 +1,19 @@
 {
  "fecha": "2026-12-29",
  "categorias": 1566,
- "categorias_leidas": 69,
- "productos_guardados": 299,
+ "categorias_leidas": 71,
+ "productos_guardados": 308,
  "con_piso": 49,
  "piso_confirmado": 25,
  "en_duda": 21,
- "pistas_abiertas": 2,
+ "pistas_abiertas": 19,
  "para_buscar_afuera": 4,
  "cerrados": 124,
  "a_la_mira": 0,
  "fuera_por_palabra": 132,
  "uso_hoy": {
-  "paginas": 8,
-  "busquedas": 17
+  "paginas": 12,
+  "busquedas": 20
  },
  "tope_dia": {
   "paginas": 10,
@@ -58,7 +58,7 @@
    "pocos datos": 21,
    "fria": 6
   },
-  "duermen": 18,
+  "duermen": 15,
   "cats": [
    {
     "n": "Para Aspiradoras > Filtros",
@@ -292,6 +292,15 @@
    "url": "https://www.mercadolibre.cl/p/MLC26226231"
   },
   {
+   "id": "MLC53265618",
+   "t": "Pack 2 Toallas de Baño Casa Nerola 140 x 70 cm 100% Algodón 500 GSM Gris Oscuro ",
+   "p": 27990,
+   "piso": null,
+   "v": 500,
+   "estado": "pista",
+   "url": "https://www.mercadolibre.cl/p/MLC53265618"
+  },
+  {
    "id": "MLC45499727",
    "t": "Foco LED Solar 400 W EOLAND Exterior con Sensor Movimiento y Control Remoto",
    "p": 12590,
@@ -299,6 +308,15 @@
    "v": 10000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/p/MLC45499727"
+  },
+  {
+   "id": "MLC79417012",
+   "t": "Cinta de Luces LED RGB Wi-Fi LUZLAB de 10 Metros Multicolor",
+   "p": 10440,
+   "piso": null,
+   "v": 500,
+   "estado": "pista",
+   "url": "https://www.mercadolibre.cl/p/MLC79417012"
   },
   {
    "id": "MLC27346344",
@@ -335,24 +353,6 @@
    "v": 500,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/up/MLCU3949275272"
-  },
-  {
-   "id": "MLC-1719316499",
-   "t": "Funda Cubreasiento Automovil Universal 9 Piezas Negro",
-   "p": 26992,
-   "piso": 15390,
-   "v": 1000,
-   "estado": "duda",
-   "url": "https://articulo.mercadolibre.cl/MLC-1719316499-_JM"
-  },
-  {
-   "id": "MLCU3050003061",
-   "t": "Cargador De Batería Rápido 12v 24v Gel Agm Ciclo Profundo",
-   "p": 24565,
-   "piso": 9866,
-   "v": 5000,
-   "estado": "afuera",
-   "url": "https://www.mercadolibre.cl/up/MLCU3050003061"
   }
  ],
  "ultimos": [

@@ -29,7 +29,7 @@ NO_CAT = re.compile(r"ropa|polera|pantalon|zapat|calcet|lenceria|vestido|jeans|c
 
 def pide(url):
     r = urllib.request.Request(url, headers={"User-Agent": "catalogo-precios/1.0"})
-    with urllib.request.urlopen(r, timeout=20) as x:
+    with urllib.request.urlopen(r, timeout=30) as x:
         return x.read().decode("utf-8", "ignore")
 
 
@@ -94,6 +94,24 @@ def cmay_leer(t):
     return out
 
 
+def bm_pag():
+    """Barrio Meiggs por Mayor: la misma empresa y casi el mismo catálogo que Chilemayoristas, cerca de 14 % más barato
+    (182 productos comparados el 2026-12-29). Precio con IVA; despacho gratis desde $99.990 según su pie de página."""
+    t = pide("https://barriomeiggspormayor.cl/")
+    return [u for u in sorted({html.unescape(u) for u in re.findall(r'href="(https://barriomeiggspormayor\.cl/product\?id=[^"]+)"', t)}) if not NO_CAT.search(u.split('.cl/', 1)[1])]
+
+
+def bm_leer(t):
+    out, img = [], ""
+    for b in re.split(r'(?=<div class="img-product-card-container)', t)[1:]:
+        n, pr, sku = re.search(r"<h3[^>]*>(.*?)</h3>", b, re.S), re.search(r"\$([\d.]+)\s*c/(\w+), mínimo (\d+)", limpio(b)), re.search(r"SKU: (\w+)", b)
+        im = re.search(r'src="(https://barriomeiggspormayor\.cl/images/[^"]+)"', b)
+        if n and pr and sku:
+            ex = (re.search(r'description-product-card" title="([^"]*)', b) or ["", ""])[1]
+            out.append(fila(f"https://barriomeiggspormayor.cl/#{sku[1]}", n[1], num(pr[1]), int(pr[3]), im[1] if im else "", ("" if pr[2] == "Und" else f"(precio por {pr[2]}) ") + html.unescape(ex)))
+    return out
+
+
 def comp_pag():
     t = pide("https://comprasaqui.cl/")
     return [u for u in sorted(set(re.findall(r'href="(https://comprasaqui\.cl/[a-z0-9-]+/[a-z0-9-]+)"', t))) if not NO_CAT.search(u.split('.cl/', 1)[1])]
@@ -104,7 +122,12 @@ def comp_leer(t):
     for b in t.split('class="cp-title"')[1:]:
         a, pr, mi = re.search(r'<a href="([^"]+)">(.*?)</a>', b, re.S), re.search(r'cp-price-amount">\$([\d.]+)', b), re.search(r"mín\. (\d+)", limpio(b[:4000]))
         if a and pr:
-            out.append(fila(a[1], a[2], num(pr[1]), int(mi[1]) if mi else 1, "", (re.search(r'cp-size">(.*?)</span>', b, re.S) or ["", ""])[1]))
+            c, m, x = num(pr[1]), int(mi[1]) if mi else 1, (re.search(r'cp-size">(.*?)</span>', b, re.S) or ["", ""])[1]
+            # Ojo (2026-12-29): algunos precios son por PAQUETE ("cada paquete de 12 un."). Se guarda el precio de cada unidad.
+            pq = re.search(r'cp-price-unit">\s*cada [^<]*?de (\d+) un', b[:4000])
+            if pq and int(pq[1]) > 1:
+                c, m, x = c / int(pq[1]), m * int(pq[1]), x + f" · se vende en paquete de {pq[1]} a ${c:,}"
+            out.append(fila(a[1], a[2], c, m, "", x))
     return out
 
 
@@ -129,7 +152,48 @@ def colo_leer(t):
     return out
 
 
+def shopify(dom, minimo):
+    """Tiendas de importadores con catálogo público (precio con IVA). Venden desde 1: `minimo` es lo que pide el precio."""
+    def leer(t):
+        out = []
+        for p in json.loads(t)["products"]:
+            v = next((v for v in p["variants"] if v.get("available")), None)
+            if v and float(v["price"]):
+                im = (p.get("images") or [{}])[0].get("src", "")
+                out.append(fila(f"https://{dom}/products/{p['handle']}", p["title"], float(v["price"]), minimo, im, (f"peso {v['grams'] / 1000:g} kg. " if v.get("grams") else "") + (p.get("body_html") or "")))
+        return out
+    return (lambda: [f"https://{dom}/products.json?limit=250&page={i}" for i in range(1, 13)]), leer
+
+
+def eol_pag():
+    return [u for u in re.findall(r"<loc>([^<]+)", pide("https://eolandmayorista.cl/sitemap.xml")) if "/productos/" in u]
+
+
+def eol_leer(t):
+    """Eoland Mayorista: catálogo sin compra en línea (se pide por WhatsApp o correo). "Precios válidos desde 3 y 6 unidades,
+    según el producto"; no dice si incluyen IVA ni cuánto cuesta el despacho (leído el 2026-12-29): confirmar antes de un plan."""
+    for m in re.finditer(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', t, re.S):
+        try:
+            d = json.loads(m[1], strict=False)
+        except ValueError:
+            continue
+        if d.get("@type") == "Product":
+            o = d.get("offers") or {}
+            c = float(o.get("price") or 0)
+            if c and "OutOfStock" not in str(o.get("availability")):
+                kg = (d.get("weight") or {}).get("value")
+                return [fila(o.get("url") or d["mainEntityOfPage"]["@id"], d["name"], c, 6, d.get("image") or "", (f"peso {kg} kg. " if kg else "") + (d.get("description") or ""))]
+    return []
+
+
 SITIOS = {
+    "barriomeiggspormayor.cl": (bm_pag, bm_leer),
+    "eolandmayorista.cl": (eol_pag, eol_leer),
+    "gaccoa.cl": shopify("gaccoa.cl", 6),
+    "norplat.cl": shopify("norplat.cl", 1),
+    "eoland.cl": shopify("eoland.cl", 1),
+    "brooklyn.cl": shopify("brooklyn.cl", 1),
+    "vidabuenas.cl": woo("vidabuenas.cl", True, 1),
     "solomayorista.cl": (solo_pag, solo_leer),
     "chilemayoristas.cl": (cmay_pag, cmay_leer),
     "comprasaqui.cl": (comp_pag, comp_leer),
@@ -171,7 +235,7 @@ def un_sitio(nombre, d, hasta):
             hechas[u] = HOY
             n += len(its)
             fallas = 0
-            if not its and "wp-json" in u:
+            if not its and ("wp-json" in u or "products.json" in u):
                 for v in urls[urls.index(u):]:
                     hechas[v] = HOY
                 break
@@ -184,10 +248,12 @@ def un_sitio(nombre, d, hasta):
 def bajar(a):
     d = cargar()
     hasta = time.time() + a.segundos
-    with ThreadPoolExecutor(len(SITIOS)) as e:      # un hilo por sitio: nunca dos páginas a la vez del mismo
-        for nombre, n in e.map(lambda s: un_sitio(s, d.setdefault(s, {}), hasta), list(SITIOS)):
+    sitios = [s for s in SITIOS if not a.sitio or s in a.sitio]
+    with ThreadPoolExecutor(len(sitios)) as e:      # un hilo por sitio: nunca dos páginas a la vez del mismo
+        for nombre, n in e.map(lambda s: un_sitio(s, d.setdefault(s, {}), hasta), sitios):
             x = d[nombre]
             print(f"{nombre}: {n} leídos, {len(x.get('productos', {}))} guardados, páginas {len(x.get('paginas', {}))}/{x.get('total_paginas', '?')} {x.get('error', '')}")
+    d = {**cargar(), **{s: d[s] for s in sitios}}   # si otra bajada terminó mientras tanto, no se pisa lo suyo
     os.makedirs(os.path.dirname(ARCH), exist_ok=True)
     with open(ARCH + ".tmp", "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False)
@@ -209,7 +275,7 @@ def buscar(a):
 REVES = os.path.join(RAIZ, "datos", "al_reves.json")
 DESPACHO = 5000          # ESTIMADO cuando el mayorista no lo publica (Solo Mayorista cobra $4.900 en la Región Metropolitana)
 GRATIS = {"comprasaqui.cl": 49990}   # despacho gratis sobre este monto, publicado en su ficha (leído el 2026-12-24)
-MINIMO = {"chilemayoristas.cl": 29990}   # compra mínima en plata, publicada en su página (leído el 2026-12-25; ahí mismo dice despacho gratis desde $49.990 y desde $99.990: se cobra igual hasta confirmarlo)
+MINIMO = {"chilemayoristas.cl": 29990, "barriomeiggspormayor.cl": 29990}   # compra mínima en plata, publicada en su página (leído el 2026-12-25; ahí mismo dice despacho gratis desde $49.990 y desde $99.990: se cobra igual hasta confirmarlo; Barrio Meiggs es la misma empresa y no publica el suyo: se supone el mismo)
 COMISION_REVES = 17      # la más alta: moda y accesorios no están en datos/ml_comisiones.json
 REPLICA = re.compile(r"labubu|stitch|hello kitty|disney|pokemon|marvel|kipling|capibara|kuromi|sanrio|nike|adidas|gucci|baofeng|d'addario|ernie|apple|samsung|zapat|sandalia|polera|gorro|pantal|calza|falda|chaleco|chala|crock|vestido|blusa|short|calcet|media|bikini|agua|inflable|playero|flotador|depil|masaj|medic|fetal|leche|pulso|"
                      r"trofeo|medalla|copa |galvano|llavero|anzuelo|jersey|equipo de f|navid|cepillo de dientes|cinta de embalaje", re.I)
@@ -319,7 +385,7 @@ def estado(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
-    b = sp.add_parser("bajar"); b.add_argument("--segundos", type=int, default=55, help="segundos que lee"); b.set_defaults(f=bajar)
+    b = sp.add_parser("bajar"); b.add_argument("--segundos", type=int, default=55, help="segundos que lee"); b.add_argument("--sitio", action="append", help="solo este mayorista (se puede repetir)"); b.set_defaults(f=bajar)
     b = sp.add_parser("buscar"); b.add_argument("texto"); b.add_argument("--max", type=float, default=1e9); b.set_defaults(f=buscar)
     b = sp.add_parser("al_reves"); b.add_argument("n", type=int, nargs="?", default=12); b.set_defaults(f=al_reves)
     b = sp.add_parser("medido"); b.add_argument("clave"); b.add_argument("precio", type=int); b.add_argument("url"); b.add_argument("nota"); b.add_argument("--costo_url", help="link del modelo exacto comparado, si no es el más barato del tipo"); b.set_defaults(f=medido)

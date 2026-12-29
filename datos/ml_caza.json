@@ -3298,12 +3298,20 @@
   "MLC418291": {
    "n": "Juegos y Juguetes > Arte y Manualidades > Kits de Bisutería para Niños",
    "nivel": 3,
-   "total": 25040
+   "total": 25040,
+   "leida": "2026-12-29",
+   "leidos": 10,
+   "fuera_por_precio": 3,
+   "utiles": 7
   },
   "MLC455516": {
    "n": "Juegos y Juguetes > Arte y Manualidades > Kits de Pintura por Diamantes",
    "nivel": 3,
-   "total": 71717
+   "total": 71717,
+   "leida": "2026-12-29",
+   "leidos": 9,
+   "fuera_por_precio": 6,
+   "utiles": 2
   },
   "MLC455517": {
    "n": "Juegos y Juguetes > Arte y Manualidades > Kits para Hacer Slime",
@@ -8751,12 +8759,25 @@
    "cat": "MLC1613",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 27990,
    "techo": 10371,
    "techo_sin_factura": 8715,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Toalla de baño",
+     "c": 9600,
+     "unitario": 4800,
+     "por": 2.0,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM267603",
+     "img": "https://barriomeiggspormayor.cl/images/product/toalladebano_zonafrancachilepormayorspa_ila24004_0.webp",
+     "pts": 1.1,
+     "x": "Toalla de baño gris claro de 70x140cm"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque unas toallas del mayorista eran de microfibra y más chicas; las de algodón de 500 g nunca se revisaron (la de 70×140 que queda como pista no dice material ni gramaje)"
@@ -9219,12 +9240,25 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 10440,
    "techo": 3907,
    "techo_sin_factura": 3283,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Luces De 30 LED T-10",
+     "c": 2175,
+     "unitario": 2175,
+     "por": 1,
+     "min": 10,
+     "url": "https://barriomeiggspormayor.cl/#BM306970",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260330_111145_(300_x_300_pixel).jpg",
+     "pts": 0.95,
+     "x": "<span style="
+    }
+   ],
+   "cruzado": "2026-12-29",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado eran luces de 30 LED; la cinta RGB con wifi de 10 metros nunca se revisó"
@@ -9892,12 +9926,61 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 12990,
    "techo": 5196,
    "techo_sin_factura": 4460,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133252",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 79mm X 64mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133255",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man61246.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 92mm X 63mm"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133253": "CARGADOR DE BATERÍA: ficha y foto vistas el 2026-12-23: cargador de pilas AA/AAA de 94x42 mm, no un cargador de batería de auto"
    }
@@ -9983,10 +10066,61 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 12120,
    "techo": 4848,
-   "techo_sin_factura": 4094
+   "techo_sin_factura": 4094,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133252",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 79mm X 64mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133255",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man61246.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 92mm X 63mm"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC63898766",
@@ -11351,10 +11485,25 @@
    "cat": "MLC1574",
    "com": 17.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 28290,
    "techo": 9511,
-   "techo_sin_factura": 7992
+   "techo_sin_factura": 7992,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CORTINA ROLLER",
+     "c": 9000,
+     "unitario": 9000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM204023",
+     "img": "https://barriomeiggspormayor.cl/images/product/cortina_roller__aquistore_aqi8492.png",
+     "pts": 1.2,
+     "x": "CORTINA ROLLER DUO BLACK-OUT BEIGE OSCURO"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC25823931",
@@ -11782,10 +11931,25 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 14990,
    "techo": 5996,
-   "techo_sin_factura": 5300
+   "techo_sin_factura": 5300,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "PULSERA DE NIÑA",
+     "c": 1950,
+     "unitario": 1950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM121862",
+     "img": "https://barriomeiggspormayor.cl/images/product/Screenshot_9889880.png",
+     "pts": 1.0,
+     "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC78732501",
@@ -12119,11 +12283,60 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
-   "prov": [],
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209042",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3473,
+     "unitario": 3473,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209034",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3473,
+     "unitario": 3473,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209038",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 30 x 40 cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 4255,
+     "unitario": 4255,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209022",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 40x50cm"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
@@ -12844,13 +13057,62 @@
    "cat": "MLC430155",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "rep": true,
    "venta": 24985,
    "techo": 8273,
    "techo_sin_factura": 6952,
-   "prov": [],
-   "cruzado": "2026-12-27",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "VASO DE VIDRIO",
+     "c": 2550,
+     "unitario": 2550,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133215",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_electronicachilemayoristasspa_man24002.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 8.8cm X 8cm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "VASO DE VIDRIO",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133218",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_electronicachilemayoristasspa_man33774.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 105.5mm X 104mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Vaso de vidrio",
+     "c": 4640,
+     "unitario": 4640,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM269742",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_zonafrancachilepormayorspa_ila20763.webp",
+     "pts": 1.2,
+     "x": "Vaso para zumo con forma de pétalo, 495 ml de altura."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "VASOS DE VIDRIO",
+     "c": 6150,
+     "unitario": 6150,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133217",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasosdevidrio_electronicachilemayoristasspa_man93847.jpg",
+     "pts": 1.2,
+     "x": "(precio por Set) MEDIDAS: 12cm X 7cm"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
     "https://chilemayoristas.cl/#CMA133218": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
@@ -13252,11 +13514,60 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 14990,
    "techo": 5951,
    "techo_sin_factura": 5001,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4650,
+     "unitario": 4650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206973",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206952",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13275,11 +13586,60 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 17990,
    "techo": 7196,
    "techo_sin_factura": 6202,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4650,
+     "unitario": 4650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206973",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206952",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206952": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13298,11 +13658,60 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 13980,
    "techo": 5470,
    "techo_sin_factura": 4596,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4650,
+     "unitario": 4650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206973",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206952",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13321,11 +13730,60 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 16990,
    "techo": 6796,
    "techo_sin_factura": 5801,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4650,
+     "unitario": 4650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206973",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Azul"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206952",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Café"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar",
@@ -13395,6 +13853,42 @@
    "techo_sin_factura": 1216,
    "prov": [
     {
+     "de": "gaccoa.cl",
+     "n": "Cojin Corrector Espalda Lumbar Silla Oficina Ergonomico Auto",
+     "c": 5990,
+     "unitario": 5990,
+     "por": 1,
+     "min": 6,
+     "url": "https://gaccoa.cl/products/cojin-corrector-espalda-lumbar-silla-oficina-ergonomico-auto",
+     "img": "https://cdn.shopify.com/s/files/1/0661/7405/8747/files/1_6e5b3120-bdb4-4dea-b557-11b837e10538.png?v=1783352554",
+     "pts": 1.8,
+     "x": "Mejora tu postura y disfruta de una mayor comodidad con este cojín lumbar ergonómico, diseñado para brindar un soporte óptimo a la zona baja"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
+    {
      "de": "chilemayoristas.cl",
      "n": "Cojín para Silla",
      "c": 3126,
@@ -13405,42 +13899,6 @@
      "img": "",
      "pts": 1.2,
      "x": "Color: Gris Claro"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206972",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5383,
-     "unitario": 5383,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206973",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Azul"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5730,
-     "unitario": 5730,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206952",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Café"
     }
    ],
    "cruzado": "2026-12-29",
@@ -13486,6 +13944,30 @@
    "techo": 1447,
    "techo_sin_factura": 1216,
    "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    },
     {
      "de": "chilemayoristas.cl",
      "n": "Cojín para Silla",
@@ -13549,10 +14031,37 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 8990,
    "techo": 3090,
-   "techo_sin_factura": 2597
+   "techo_sin_factura": 2597,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206955",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Claro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 2700,
+     "unitario": 2700,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206972",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Beige"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC25874741",
@@ -14177,8 +14686,21 @@
    "venta": 4687,
    "techo": 127,
    "techo_sin_factura": 107,
-   "prov": [],
-   "cruzado": "2026-12-28",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "PIE DE METRO",
+     "c": 900,
+     "unitario": 900,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM142470",
+     "img": "https://barriomeiggspormayor.cl/images/product/Screenshot_318815.png",
+     "pts": 1.2,
+     "x": "Pie de metro 6 pulgadas plástico TORO NEGRO TN0719"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA142470": "PIE DE METRO: el del mayorista es de plástico (TORO NEGRO TN0719) y análogo; el de MercadoLibre es digital de acero"
    },
@@ -14254,11 +14776,36 @@
    "cat": "MLC440150",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 9490,
    "techo": 3796,
    "techo_sin_factura": 3276,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "DESTORNILLADOR PLANA",
+     "c": 1020,
+     "unitario": 1020,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM325289",
+     "img": "https://barriomeiggspormayor.cl/images/product/destornilladorplana_electroferreterochilepormayorspa_bri61310.webp",
+     "pts": 1.2,
+     "x": "DESTORNILLADOR PLANA 5*100MM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "DESTORNILLADOR PLANA",
+     "c": 1155,
+     "unitario": 1155,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM325290",
+     "img": "https://barriomeiggspormayor.cl/images/product/destornilladorplana_electroferreterochilepormayorspa_bri30399.webp",
+     "pts": 1.2,
+     "x": "DESTORNILLADOR PLANA 5*150MM"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA332948": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
@@ -14805,10 +15352,25 @@
    "cat": "MLC455260",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 7990,
    "techo": 2756,
-   "techo_sin_factura": 2316
+   "techo_sin_factura": 2316,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "extractor de tornillos",
+     "c": 2175,
+     "unitario": 2175,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM329639",
+     "img": "https://barriomeiggspormayor.cl/images/product/extractordetornillos_electroferreterochilepormayorspa_bri16334.webp",
+     "pts": 1.1,
+     "x": "(precio por Set) extractor de tornillos ,Cada set de 5 unidad -"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC25906743",
@@ -15075,17 +15637,194 @@
    "venta": 18694,
    "techo": 7477,
    "techo_sin_factura": 6296
+  },
+  {
+   "id": "MLCU3207470376",
+   "t": "Kit 6400 Hama Perler Beads 5mm 26 Color Mini Plancha Juguete",
+   "p": 15990,
+   "v": 1000,
+   "nota": 5.0,
+   "pos": 1,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 15990,
+   "techo": 6396,
+   "techo_sin_factura": 5401
+  },
+  {
+   "id": "MLC45117830",
+   "t": "Kit De Manualidades Crea Tus Accesorios Para El Cabello",
+   "p": 13990,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 13990,
+   "techo": 5474,
+   "techo_sin_factura": 4600
+  },
+  {
+   "id": "MLCU3338097976",
+   "t": "Juego De Charms Para Hacer Pulseras 76 Uds Diy Para Niñas",
+   "p": 16090,
+   "v": 100,
+   "nota": null,
+   "pos": 5,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 16090,
+   "techo": 6436,
+   "techo_sin_factura": 5441
+  },
+  {
+   "id": "MLCU3473020715",
+   "t": "Estudio De Pulseras Go Glam",
+   "p": 26990,
+   "v": 100,
+   "nota": null,
+   "pos": 6,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 26990,
+   "techo": 9228,
+   "techo_sin_factura": 7755
+  },
+  {
+   "id": "MLCU3791448596",
+   "t": "Kit Para Hacer Pulseras Niñas 76 Piezas Con Charms",
+   "p": 14590,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 8,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "pista",
+   "venta": 14590,
+   "techo": 5760,
+   "techo_sin_factura": 4840,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "PULSERA DE NIÑA",
+     "c": 1950,
+     "unitario": 1950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM121862",
+     "img": "https://barriomeiggspormayor.cl/images/product/Screenshot_9889880.png",
+     "pts": 1.1,
+     "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
+    }
+   ],
+   "cruzado": "2026-12-29"
+  },
+  {
+   "id": "MLC38940771",
+   "t": "Set de Mostacillas Girl Power para Diseño de Pulseras 7 Años",
+   "p": 7990,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 9,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 7990,
+   "techo": 2376,
+   "techo_sin_factura": 1996
+  },
+  {
+   "id": "MLCU4619208042",
+   "t": "Juego De Charms Para Hacer Pulseras Diy Para Niñas 134 Uds",
+   "p": 18490,
+   "v": 100,
+   "nota": null,
+   "pos": 10,
+   "cat": "MLC418291",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 18490,
+   "techo": 7396,
+   "techo_sin_factura": 6402
+  },
+  {
+   "id": "MLCU4513921314",
+   "t": "Kit Pintura Sirena Botella Arte Diamantes Pulseras Niñas",
+   "p": 19599,
+   "v": 100,
+   "nota": null,
+   "pos": 1,
+   "cat": "MLC455516",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "pista",
+   "venta": 19599,
+   "techo": 7839,
+   "techo_sin_factura": 6846,
+   "prov": [
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Pintura de Diamantes para Niñas",
+     "c": 2172,
+     "unitario": 2172,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA297627",
+     "img": "",
+     "pts": 1.3,
+     "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Pintura de Diamantes para Niñas",
+     "c": 2172,
+     "unitario": 2172,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA297687",
+     "img": "",
+     "pts": 1.3,
+     "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
+    }
+   ],
+   "cruzado": "2026-12-29"
+  },
+  {
+   "id": "MLCU53839771",
+   "t": "Kit 10pcs 5d Pintura Diamante Posavasos Estilo Mandala 10cm",
+   "p": 12490,
+   "v": 1000,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC455516",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 12490,
+   "techo": 4760,
+   "techo_sin_factura": 4000
   }
  ],
  "resumen": {
   "fecha": "2026-12-29",
   "categorias": 1566,
-  "categorias_leidas": 69,
-  "productos_guardados": 299,
+  "categorias_leidas": 71,
+  "productos_guardados": 308,
   "con_piso": 49,
   "piso_confirmado": 25,
   "en_duda": 21,
-  "pistas_abiertas": 2,
+  "pistas_abiertas": 19,
   "para_buscar_afuera": 4,
   "cerrados": 124,
   "a_la_mira": 0,
@@ -15135,8 +15874,8 @@
    "busquedas": 20
   },
   "2026-12-29": {
-   "paginas": 8,
-   "busquedas": 17
+   "paginas": 12,
+   "busquedas": 20
   }
  },
  "fuera": [
