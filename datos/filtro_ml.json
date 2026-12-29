@@ -1741,6 +1741,122 @@
      ]
     }
    ]
+  },
+  {
+   "nombre": "Campana de viento solar colibrí LED (ColibríSol, Pulpería Urbana) pack x2",
+   "fecha": "2026-12-29",
+   "nuestro_precio": 53990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 10580,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 5290,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC36642338"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 5290,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC36642338"
+    },
+    {
+     "mismo_modelo": "si",
+     "precio": 5980,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/campana-viento-solar-colibri"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Pulpería Urbana",
+     "precio": 29990,
+     "unidades": 1,
+     "desde": "2026-10-11",
+     "anuncios": 5,
+     "url": "https://pulperiaurbana.cl/products/campanillas-viento-de-colibri-luces-led",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Pulpería Urbana"
+  },
+  {
+   "nombre": "Perro de peluche que camina y ladra con correa (PeluPerrito, Pulpería Urbana)",
+   "fecha": "2026-12-29",
+   "nuestro_precio": 45000,
+   "unidades": 1,
+   "resultado": "NO",
+   "rival_equivalente_clp": 19490,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 19490,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC1892267929"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 19490,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC1892267929"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 24990,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC4188277360"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Pulpería Urbana",
+     "precio": 37990,
+     "unidades": 1,
+     "desde": "2026-11-27",
+     "anuncios": 40,
+     "url": "https://pulperiaurbana.cl/products/perro-de-peluche-interactiv",
+     "falta": [
+      "vende más barato que nosotros",
+      "menos de 60 días de anuncios"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Guirnalda solar 10 m con 10 ampolletas (SolarFest, Faro Express) pack x2",
+   "fecha": "2026-12-29",
+   "nuestro_precio": 52990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 12478,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 6239,
+    "unidades": 1,
+    "url": "https://listado.mercadolibre.cl/guirnalda-solar-10-ampolletas-10-metros"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 6239,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/guirnalda-solar-10-ampolletas-10-metros"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Faro Express",
+     "precio": 28990,
+     "unidades": 1,
+     "desde": "2026-09-27",
+     "anuncios": 140,
+     "url": "https://tiendafaroexpress.com/products/guirnalda-solar-10m-10-ampolletas-dg",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Faro Express"
   }
  ]
 }

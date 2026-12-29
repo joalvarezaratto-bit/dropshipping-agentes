@@ -925,6 +925,36 @@
    "buscar": "cosmetiquero puffer",
    "pais": "CL",
    "url": "https://listado.mercadolibre.cl/cosmetiquero-acolchado-puffer",
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2026-12-29",
+     "resultado": "nada: en MercadoLibre no hay ningún cosmetiquero acolchado tipo puffer con 100+ vendidos; los cosmetiqueros comunes parten en $3.550 (+5.000 vendidos), $3.990 (+500) y un set de 3 a $4.976 (https://listado.mercadolibre.cl/cosmetiquero-puffer, 29-dic); pasa desde $10.990"
+    }
+   ],
+   "resultado": "nada: en MercadoLibre no hay ningún cosmetiquero acolchado tipo puffer con 100+ vendidos; los cosmetiqueros comunes parten en $3.550 (+5.000 vendidos), $3.990 (+500) y un set de 3 a $4.976 (https://listado.mercadolibre.cl/cosmetiquero-puffer, 29-dic); pasa desde $10.990"
+  },
+  {
+   "id": "E-053",
+   "nombre": "Campana de viento solar colibrí LED, pack x2 (anunciantes 182)",
+   "anotado": "2026-12-29",
+   "revisar": "2027-01-12",
+   "motivo": "falta proveedor a ≤ $5.900 c/u: en Dropi el colibrí cuesta $6.500 (ids 9620 y 29492, foto del 25-dic) y otros diseños $5.200; a $53.990 el pack x2 gana 29,6% pero el escenario malo pierde $4.001. Pulpería Urbana la vende a $29.990 (5 anuncios desde 2026-10-11). Filtro de MercadoLibre: RIESGO con excepción tienda comprobada; la misma está a $5.290 y $5.980 con 100+ y 500+ vendidos (https://listado.mercadolibre.cl/campana-viento-solar-colibri, 29-dic). Una sola tienda la anuncia en Chile",
+   "buscar": "campana de viento solar colibrí",
+   "pais": "CL",
+   "url": "https://pulperiaurbana.cl/products/campanillas-viento-de-colibri-luces-led",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-054",
+   "nombre": "Recortadora de patas para mascotas Imperial Pro (anunciantes 179)",
+   "anotado": "2026-12-29",
+   "revisar": "2026-12-30",
+   "motivo": "falta el precio en MercadoLibre de una recortadora de patas con luz (sin búsquedas hoy). Pet Imperial la vende a $27.990 con 5+ anuncios desde 2026-10-22; pack x2 a $50.990 si cuesta ≤ $4.800 c/u. Ojo: los cortapelos de mascota comunes están desde $7.590 en MercadoLibre (22-dic)",
+   "buscar": "recortadora patas mascota",
+   "pais": "CL",
+   "url": "https://petimperial.cl/products/recortadora-imperial-pro",
    "estado": "esperando",
    "historial": []
   }

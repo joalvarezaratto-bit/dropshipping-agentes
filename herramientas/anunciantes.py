@@ -39,7 +39,11 @@ FRASES = ["cansado de envío gratis chile", "olvídate de envío gratis", "\"dej
           "yo antes gastaba envío gratis", "pensé que era estafa", "no compres otro", "antes de comprar en aliexpress", "así de fácil envío gratis casa",
           "miedo a que te roben envío gratis", "se te corta la luz", "calor en tu pieza envío gratis", "frío en tu casa envío gratis", "patio jardín fácil envío gratis",
           "herramienta que todo hombre necesita", "ordena tu clóset envío gratis", "baño siempre limpio envío gratis", "parrilla asado envío gratis",
-          "trabajas sentado envío gratis", "niños sin pantallas envío gratis", "tu auto como nuevo envío gratis"]
+          "trabajas sentado envío gratis", "niños sin pantallas envío gratis", "tu auto como nuevo envío gratis",
+          # agregadas el 2026-12-29: las 32 de arriba ya se habían buscado todas en Chile en la semana
+          "sin taladrar envío gratis pagas al recibir", "se acabó el desorden envío gratis", "pelos de tu mascota envío gratis",
+          "tu terraza envío gratis pagas al recibir", "neumático desinflado envío gratis", "sin wifi cámara solar envío gratis",
+          "cine en casa envío gratis pagas al recibir", "lavar el auto en casa envío gratis"]
 
 
 def cargar():
@@ -85,7 +89,9 @@ def tiendas():
 
 def siguiente(n, pais):
     d = cargar()
-    clave = lambda q: d["busquedas"].get(q + "|" + pais, {}).get("fecha", "")
+    # `leer` guarda la frase sin la comilla inicial ('deja de" envío…'): sin mirar también esa clave, las frases con comillas
+    # salían en todas las rondas como si nunca se hubieran buscado (2026-12-29: 4 rondas seguidas con las mismas 2).
+    clave = lambda q: max(d["busquedas"].get(k + "|" + pais, {}).get("fecha", "") for k in (q, q.lstrip('"'), q.strip('"')))
     lim = (HOY - dt.timedelta(days=7)).isoformat()
     f = sorted([q for q in FRASES if clave(q) <= lim], key=clave)
     t = sorted([q for q in tiendas() if clave(q) <= lim], key=clave) if pais == "CL" else []

@@ -6689,6 +6689,71 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "Sin candidatos y sin verificaciones nuevas. 2 búsquedas de la Biblioteca de Meta (CL): 196 anuncios leídos, 32 grupos, 0 abiertos (25 débiles, 4 prohibidos o con tallas; casi todo suplementos y cosméticos, el resto ya visto). AliExpress en pausa hasta el 30-dic 18:39; MercadoLibre no se abrió. Cacería al revés con 3 tipos: remachadora manual de 24 cm (Paris: de 10 pulgadas desde $5.500, pasa desde $14.290) y parlante con aro RGB M3 (Falabella: lámpara parlante con cargador inalámbrico a $9.990, pasa desde $19.090) caen; cosmetiquero acolchado tipo puffer de Colorina ($3.273 c/u, pasa desde $10.990) SIGUE con una pista floja (un solo aviso genérico a $29.990 en Ripley, sin ventas a la vista): quedó en espera E-052 para confirmar su piso en MercadoLibre."
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "09:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "no bloqueado: 3 búsquedas, las últimas del día (quedan 0 búsquedas y 2 páginas)",
+   "aliexpress": "en pausa hasta 2026-12-30 18:39",
+   "dropi": "sin_conexion",
+   "dropdata": "sin sesión a la vista: la página pública muestra los puestos sin nombre de producto",
+   "anunciantes": [
+    180,
+    178,
+    179,
+    182,
+    183,
+    176
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "tiendas (Shopify .json)",
+    "dropi_catalogo guardado (25-dic)",
+    "mayoristas",
+    "mercadolibre",
+    "al_reves (Paris, Ripley)"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 547,
+   "fuera_por_precio": 2,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [
+    "guirnalda solar 10 m x2/x3",
+    "campana de viento solar colibrí x2"
+   ],
+   "espera": [
+    "E-052 cerrado",
+    "E-053 agregado",
+    "E-054 agregado"
+   ],
+   "filtro_ml": {
+    "revisados": 3,
+    "NO": 1
+   },
+   "ml_piso": [],
+   "candidatos": [],
+   "al_reves": [
+    "funda notebook mate: NO",
+    "mini parlantes bluetooth: NO"
+   ],
+   "debiles": [
+    "Guirnalda solar 10 m con 10 ampolletas (Dropi 169407, $4.500): Faro Express $28.990 con 84–140 anuncios desde 2026-09-27 y AlegraMujer $26.990, pero Ocre.cl vende la misma a $15.990 y MercadoLibre a $6.239; con el precio de Ocre el pack x3 a $47.970 pierde $9.259 en el escenario malo",
+    "Campana de viento solar colibrí (Pulpería Urbana $29.990, 5 anuncios desde 2026-10-11): Dropi $6.500 y el pack x2 aguanta $5.900; en MercadoLibre $5.290. En espera E-053",
+    "Perro de peluche que camina y ladra (Pulpería Urbana $37.990, 40 anuncios, 32 días): MercadoLibre $19.490",
+    "Recortadora de patas Imperial Pro (Pet Imperial $27.990, 68 días): falta MercadoLibre, E-054",
+    "Sin mirar todavía (siguen abiertos): PetGlove de Trendo $22.990 (18 anuncios, 56 días) y ampolleta antiplagas de Pulpería Urbana $25.990 (10 anuncios, 41 días)"
+   ],
+   "resumen": "Sin candidatos y sin verificaciones nuevas. La herramienta repetía las mismas 2 frases de Meta en cada ronda (guardaba la frase sin la comilla inicial y la creía sin buscar): corregido en anunciantes.py y agregadas 8 frases nuevas. Con ellas: 10 búsquedas en la Biblioteca de Meta (CL), 547 anuncios leídos, 8 productos abiertos, 6 revisados. El más fuerte, la guirnalda solar de Faro Express (93 días, 84–140 anuncios, $28.990; es el producto 169407 de Dropi a $4.500), pasaba como pack x2 a $52.990, pero Ocre.cl vende la misma a $15.990 y MercadoLibre a $6.239: con ese precio no pasa. Campana colibrí a la espera de un proveedor a $5.900 o menos (E-053). E-052 cosmetiquero puffer cerrado: nadie vende 100 en MercadoLibre y los comunes parten en $3.550. Cacería al revés: funda de notebook 14 ($9.980 en Paris, pasa desde $12.490) y mini parlante RGB ($10.890 en Ripley, pasa desde $15.890) caen. Dropi no respondió a la bajada diaria; mayoristas bajados. AliExpress en pausa hasta el 30-dic 18:39; MercadoLibre quedó sin búsquedas por hoy."
   }
  ],
  "candidatos": [
