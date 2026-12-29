@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T12:32:18Z",
@@ -345,8 +345,8 @@
   },
   {
    "inicio": "2026-12-29T21:32:36Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-29T21:37:01Z",
+   "resumen": "Sin candidatos: 4 productos revisados, 2 quedan en espera (almohadas x2 y kit de guardabarros)",
    "pasos": [
     {
      "hora": "2026-12-29T21:32:36Z",
@@ -359,6 +359,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de anunciantes: tiendas que pagan anuncios hace meses (MercadoLibre sin cupo hoy, AliExpress en pausa)",
- "actualizado": "2026-12-29T21:32:45Z"
+ "haciendo": "Sin candidatos: 4 productos revisados, 2 quedan en espera (almohadas x2 y kit de guardabarros)",
+ "actualizado": "2026-12-29T21:37:01Z"
 }
