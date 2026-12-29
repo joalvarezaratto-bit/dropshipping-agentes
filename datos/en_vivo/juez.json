@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T00:28:46Z",
-   "fin": "2026-12-26T00:29:03Z",
-   "resumen": "Sin pendientes: nada nuevo que revisar",
-   "pasos": [
-    {
-     "hora": "2026-12-26T00:28:46Z",
-     "que": "Reviso planes, candidatos y fichas del turno"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T04:28:40Z",
    "fin": "2026-12-26T04:30:41Z",
@@ -225,8 +214,19 @@
      "que": "Reviso planes, candidatos y fichas del turno"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T08:28:44Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T08:28:44Z",
+     "que": "Turno: reviso candidatos y planes"
+    }
+   ]
   }
  ],
- "haciendo": "Turno sin pendientes; clase de la Escuela guardada",
- "actualizado": "2026-12-29T04:30:17Z"
+ "haciendo": "Turno: reviso candidatos y planes",
+ "actualizado": "2026-12-29T08:28:44Z"
 }
