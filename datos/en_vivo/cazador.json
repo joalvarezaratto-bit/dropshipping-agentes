@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T21:31:52Z",
-   "fin": "2026-12-26T21:34:31Z",
-   "resumen": "Sin productos nuevos: 1 cerrado mirando afuera y 4 de mayorista que no dan; MercadoLibre sin cupo hoy",
-   "pasos": [
-    {
-     "hora": "2026-12-26T21:31:52Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-26T21:31:59Z",
-     "que": "MercadoLibre sin cupo hoy: miro precios afuera y parto del mayorista"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T00:31:52Z",
    "fin": "2026-12-27T00:34:53Z",
@@ -341,8 +326,19 @@
      "que": "Cacería al revés: del mayorista al precio en tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T09:32:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T09:32:35Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos a la mira: 4 categorías leídas, 3 precios medidos y ninguno da; AliExpress sigue en pausa",
- "actualizado": "2026-12-29T06:39:33Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-29T09:32:35Z"
 }
