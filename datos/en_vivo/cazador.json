@@ -1,30 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T12:31:49Z",
-   "fin": "2026-12-26T12:37:27Z",
-   "resumen": "Sin productos nuevos a la mira: 10 guardados, 7 cerrados, 2 esperan la ficha de MercadoLibre mañana",
-   "pasos": [
-    {
-     "hora": "2026-12-26T12:31:49Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-26T12:32:02Z",
-     "que": "Leo 2 páginas de más vendidos de MercadoLibre (queda poco cupo hoy)"
-    },
-    {
-     "hora": "2026-12-26T12:32:51Z",
-     "que": "Miro precios afuera (AliExpress, de a poco) de 4 productos muy vendidos"
-    },
-    {
-     "hora": "2026-12-26T12:36:13Z",
-     "que": "Cacería al revés: parto de mayoristas de Chile y miro a cuánto se vende en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T15:31:51Z",
    "fin": "2026-12-26T15:36:34Z",
@@ -341,8 +318,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T00:32:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T00:32:32Z",
+     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 203 anuncios leídos y 3 productos de mayorista medidos; 1 espera su precio en MercadoLibre",
- "actualizado": "2026-12-28T21:36:59Z"
+ "haciendo": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles",
+ "actualizado": "2026-12-29T00:32:32Z"
 }
