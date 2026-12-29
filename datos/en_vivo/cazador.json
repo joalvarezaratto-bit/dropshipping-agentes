@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-26T21:31:52Z",
@@ -325,8 +325,8 @@
   },
   {
    "inicio": "2026-12-29T06:32:35Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-29T06:39:33Z",
+   "resumen": "Sin productos a la mira: 4 categorías leídas, 3 precios medidos y ninguno da; AliExpress sigue en pausa",
    "pasos": [
     {
      "hora": "2026-12-29T06:32:35Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: del mayorista al precio en tiendas",
- "actualizado": "2026-12-29T06:37:59Z"
+ "haciendo": "Sin productos a la mira: 4 categorías leídas, 3 precios medidos y ninguno da; AliExpress sigue en pausa",
+ "actualizado": "2026-12-29T06:39:33Z"
 }
