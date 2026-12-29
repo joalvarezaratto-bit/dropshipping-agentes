@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T15:31:51Z",
-   "fin": "2026-12-26T15:36:34Z",
-   "resumen": "Sin cupo en MercadoLibre: 1 producto cerrado afuera y 3 del mayorista medidos, ninguno pasa",
-   "pasos": [
-    {
-     "hora": "2026-12-26T15:31:51Z",
-     "que": "Ronda del Cazador: reviso qué toca y los cupos"
-    },
-    {
-     "hora": "2026-12-26T15:32:06Z",
-     "que": "Sin cupo en MercadoLibre hoy: miro precios afuera y parto del mayorista"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T18:31:50Z",
    "fin": "2026-12-26T18:36:18Z",
@@ -337,8 +322,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T03:32:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T03:32:32Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 2 búsquedas de Meta sin productos nuevos y 3 tipos de mayorista medidos en otras tiendas, ninguno llega al precio",
- "actualizado": "2026-12-29T00:36:11Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2026-12-29T03:32:32Z"
 }
