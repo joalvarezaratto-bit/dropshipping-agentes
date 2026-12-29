@@ -6877,6 +6877,59 @@
     "corta uñas"
    ],
    "resumen": "Sin candidatos y sin verificaciones nuevas (MercadoLibre sin cupo y AliExpress en pausa: no se abrieron). La lista de anunciantes estaba vacía: se agregaron 10 frases y se leyeron 10 búsquedas de la Biblioteca de Meta (CL), 403 anuncios, 10 productos con señal, 8 revisados. Quedan 2 en espera hasta el 31-dic: batería externa magnética (E-059; al pack x2 de $53.990 le falta $1 en el escenario malo con el costo de Dropi y falta su piso) y localizador tipo tag dual (E-060; falta proveedor del modelo dual). Los otros 6 caen: tienda cerrada, cosmético, réplica, pack sin sentido, mayorista caro y kit de riego que MercadoLibre tiene desde $8.990 (pista). Cacería al revés: arena de tofu ($5.490 en MercadoLibre, pasa desde $15.590) y cortaúñas ($1.930, pasa desde $6.990) caen."
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "18:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "sin cupo",
+   "aliexpress": "en pausa",
+   "anunciantes": [
+    197,
+    200,
+    201,
+    202
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "dropi",
+    "mayoristas"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 236,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-061",
+    "E-062"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [
+    39675,
+    70701
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Pack de 2 almohadas (Zigma Place, 13+ anuncios, 208 días, $29.990): en Dropi cuesta $7.990 (id 39675) y la cuenta pide $5.900 o menos; falta el piso en MercadoLibre",
+    "Kit de 4 guardabarros (Recomendaciones de Sofia, 6+ anuncios, 31 días, $34.990): una sola tienda y sin costo",
+    "Pack baño con 2 cabezales de ducha, tapete y mango (Zigma Place, 10+ anuncios, 225 días, $29.990): bajo $45.000; los 2 cabezales cuestan $4.400 en Dropi (id 70701) pero el tapete y el mango van aparte y nadie compra 2 packs; a $29.990 pierde en el escenario malo",
+    "Kit de riego por goteo 40 m (Zigma Place, 9+ anuncios, 31 días, $34.990): en Dropi solo hay de 20 m a $4.990; producto de verano"
+   ],
+   "resumen": "Sin candidatos y sin verificaciones nuevas (MercadoLibre sin cupo y AliExpress en pausa: no se abrieron). La herramienta entregó 4 tiendas; se leyeron en la Biblioteca de Meta (CL) 236 anuncios, 4 productos con señal, los 4 revisados. Dos quedan en espera hasta el 31-dic: almohadas x2 (E-061; Dropi cobra $7.990 y la cuenta pide $5.900) y kit de guardabarros (E-062; una tienda, sin costo). Caen la base de maquillaje (cosmético) y la soldadora de plásticos (3 anuncios, costo sobre el tope). Zigma Place se agregó a las tiendas seguidas. La foto de Dropi guardada es del 25-dic; los dos precios usados se confirmaron hoy con el conector."
   }
  ],
  "candidatos": [
@@ -10448,6 +10501,13 @@
    "desde": "2026-12-06",
    "revisada": "2026-12-24",
    "nota": "2026-12-24: página DropChile77; varilla enfriadora de vino 1 por $29.990, 2 por $44.985, 3 por $59.980"
+  },
+  {
+   "nombre": "Zigma Place",
+   "url": "https://zigmaplace.cl",
+   "desde": "2026-05-18",
+   "revisada": "",
+   "nota": "agregada 2026-12-29 desde la ronda de anunciantes: 83 anuncios activos; almohadas x2 $29.990 (13+ anuncios desde 2026-06-04), pack baño con 2 cabezales de ducha $29.990 (10+ desde 2026-05-18), kit de riego $34.990 (9+ desde 2026-11-28). Vende productos de Dropi (la ficha de las almohadas copia el texto de un proveedor de Dropi)"
   }
  ]
 }

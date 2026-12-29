@@ -774,6 +774,30 @@
    "leidos": 7,
    "total": "~7 resultados",
    "fuertes": 0
+  },
+  "fokus-cl.shop|CL": {
+   "fecha": "2026-12-29",
+   "leidos": 19,
+   "total": "~40 resultados",
+   "fuertes": 0
+  },
+  "mynova.cl|CL": {
+   "fecha": "2026-12-29",
+   "leidos": 105,
+   "total": "~110 resultados",
+   "fuertes": 0
+  },
+  "brosmarketchile.com|CL": {
+   "fecha": "2026-12-29",
+   "leidos": 29,
+   "total": "~33 resultados",
+   "fuertes": 0
+  },
+  "zigmaplace.cl|CL": {
+   "fecha": "2026-12-29",
+   "leidos": 83,
+   "total": "~83 resultados",
+   "fuertes": 1
   }
  },
  "productos": [
@@ -1340,13 +1364,13 @@
    "tienda": "Zigma Place Shop",
    "link": "zigmaplace.cl/products/cabezal-ducha-masajeador-con-filtro-x2",
    "pais": "CL",
-   "anuncios": 3,
+   "anuncios": 10,
    "desde": "2026-05-18",
-   "dias": 219,
-   "senal": "MIRAR",
+   "dias": 225,
+   "senal": "FUERTE",
    "anuncio": "https://www.facebook.com/ads/library/?id=989312756789994",
    "texto": "ducha",
-   "visto": "2026-12-23",
+   "visto": "2026-12-29",
    "estado": "cerrado",
    "precio": 29990,
    "n": 32,
@@ -4202,7 +4226,7 @@
    "tienda": "Reseña de Karla",
    "link": "fokus-cl.shop/products/lentesv3",
    "pais": "CL",
-   "anuncios": 42,
+   "anuncios": 56,
    "desde": "2026-10-16",
    "dias": 74,
    "senal": "FUERTE",
@@ -4256,7 +4280,7 @@
    "tienda": "Mynovaoficial",
    "link": "mynova.cl/products/novatag™-rastreador-gps-dual-ios-android-proteccion-total-24-7",
    "pais": "CL",
-   "anuncios": 12,
+   "anuncios": 26,
    "desde": "2026-11-07",
    "dias": 52,
    "senal": "SUBE",
@@ -4274,7 +4298,7 @@
    "tienda": "Bros Market",
    "link": "brosmarketchile.com/products/touchpods-audifonos-pantalla-tactil",
    "pais": "CL",
-   "anuncios": 12,
+   "anuncios": 16,
    "desde": "2026-11-21",
    "dias": 38,
    "senal": "SUBE",
@@ -4317,9 +4341,11 @@
    "anuncio": "https://www.facebook.com/ads/library/?id=1930252654808999",
    "texto": "Si usas tu auto todos los días, esto te va a doler… Sales en la mañana, llueve un poco ☔ P",
    "visto": "2026-12-29",
-   "estado": "abierto",
+   "estado": "cerrado",
    "precio": 34990,
-   "n": 197
+   "n": 197,
+   "resultado": "espera: E-062. una sola tienda, 31 días, $34.990 pack x4; sin costo (no está en Dropi ni mayoristas; AliExpress en pausa); pista de MercadoLibre $7.000–13.000 sin confirmar",
+   "cerrado": "2026-12-29"
   },
   {
    "clave": "zigmaplace.cl/kit-riego-automatico-goteo-10-metros",
@@ -4369,9 +4395,47 @@
    "anuncio": "https://www.facebook.com/ads/library/?id=2572700963168943",
    "texto": "¿Botaste algo de plástico solo porque se rajó y \"ya no tenía arreglo\"? 🤔 El parachoques d",
    "visto": "2026-12-29",
-   "estado": "abierto",
+   "estado": "cerrado",
    "precio": 36990,
-   "n": 200
+   "n": 200,
+   "resultado": "nada: solo 3 anuncios; a $36.990 queda bajo $45.000 y nadie compra 2 soldadoras; el único mayorista guardado cobra $11.970 (https://vidabuenas.cl/product/soldadora-de-plastico-con-clip-cuchillo-y-onda-clavos-3054/) contra tope $8.300; SEC",
+   "cerrado": "2026-12-29"
+  },
+  {
+   "clave": "mynova.cl/novaskin™-base-de-maquillaje-2-en-1",
+   "tienda": "Mynovaoficial",
+   "link": "mynova.cl/products/novaskin™-base-de-maquillaje-2-en-1",
+   "pais": "CL",
+   "anuncios": 25,
+   "desde": "2026-11-18",
+   "dias": 41,
+   "senal": "SUBE",
+   "anuncio": "https://www.facebook.com/ads/library/?id=2674631916301892",
+   "texto": "💄 ¿Tantas brochas y productos para maquillarte? ¡Simplifica tu rutina! 😍 Conoce NovaSkin",
+   "visto": "2026-12-29",
+   "estado": "cerrado",
+   "precio": 26990,
+   "n": 201,
+   "resultado": "nada: base de maquillaje, cosmético para la piel (prohibido)",
+   "cerrado": "2026-12-29"
+  },
+  {
+   "clave": "zigmaplace.cl/almohadas-winner-descanso-profundo-x2",
+   "tienda": "Zigma Place Shop",
+   "link": "zigmaplace.cl/products/almohadas-winner-descanso-profundo-x2",
+   "pais": "CL",
+   "anuncios": 13,
+   "desde": "2026-06-04",
+   "dias": 208,
+   "senal": "FUERTE",
+   "anuncio": "https://www.facebook.com/ads/library/?id=1473288714020940",
+   "texto": "¿Sigues durmiendo con almohadas viejas pensando que “ya da lo mismo”? Cambia solo lo neces",
+   "visto": "2026-12-29",
+   "estado": "cerrado",
+   "precio": 29990,
+   "n": 202,
+   "resultado": "espera: E-061. Zigma $29.990 (2 almohadas), 13+ anuncios desde 2026-06-04; Dropi 39675 $7.990; x2 packs a $53.990 pierde $6.981 en el escenario malo; falta proveedor a ≤ $5.900 y el filtro de MercadoLibre",
+   "cerrado": "2026-12-29"
   }
  ]
 }
