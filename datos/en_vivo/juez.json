@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T08:28:47Z",
-   "fin": "2026-12-26T08:30:20Z",
-   "resumen": "Sin pendientes; defensa de G-044: sigue descartado",
-   "pasos": [
-    {
-     "hora": "2026-12-26T08:28:47Z",
-     "que": "Turno: reviso planes y candidatos"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T12:28:37Z",
    "fin": "2026-12-26T12:29:04Z",
@@ -221,8 +210,19 @@
      "que": "Turno: reviso candidatos y planes"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T16:28:43Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T16:28:43Z",
+     "que": "Reviso candidatos, planes y fichas del turno"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes: sin candidatos, planes ni fichas nuevas",
- "actualizado": "2026-12-29T12:28:54Z"
+ "haciendo": "Reviso candidatos, planes y fichas del turno",
+ "actualizado": "2026-12-29T16:28:43Z"
 }
