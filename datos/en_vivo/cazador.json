@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T03:31:53Z",
-   "fin": "2026-12-27T03:38:30Z",
-   "resumen": "Sin candidatos nuevos; 9 productos de la lista de espera cerrados con precios de MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-27T03:31:53Z",
-     "que": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress"
-    },
-    {
-     "hora": "2026-12-27T03:32:05Z",
-     "que": "Ronda de barrido: lista de espera, espía de tiendas y anuncios de Meta"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T06:32:21Z",
    "fin": "2026-12-27T06:37:47Z",
@@ -349,8 +334,19 @@
      "que": "Cacería al revés: del mayorista al precio en otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T15:32:36Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T15:32:36Z",
+     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 6 productos con anuncios revisados y ninguno pasa; la guirnalda solar quedó cerca pero otra tienda la vende a $15.990",
- "actualizado": "2026-12-29T12:42:44Z"
+ "haciendo": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles",
+ "actualizado": "2026-12-29T15:32:36Z"
 }
