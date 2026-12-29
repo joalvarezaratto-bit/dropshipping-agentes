@@ -1054,7 +1054,12 @@
   "MLC455249": {
    "n": "Herramientas > Herramientas Manuales > Corte y Desbaste",
    "nivel": 3,
-   "total": 210298
+   "total": 210298,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 20,
+   "fuera_por_precio": 13,
+   "utiles": 6
   },
   "MLC455259": {
    "n": "Herramientas > Herramientas Manuales > Elevación y Tracción",
@@ -1074,12 +1079,22 @@
   "MLC455260": {
    "n": "Herramientas > Herramientas Manuales > Extracción",
    "nivel": 3,
-   "total": 139219
+   "total": 139219,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 16,
+   "fuera_por_precio": 4,
+   "utiles": 10
   },
   "MLC455252": {
    "n": "Herramientas > Herramientas Manuales > Fijación",
    "nivel": 3,
-   "total": 226620
+   "total": 226620,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 20,
+   "fuera_por_precio": 12,
+   "utiles": 8
   },
   "MLC163318": {
    "n": "Herramientas > Herramientas Manuales > Ganzúas",
@@ -3558,7 +3573,12 @@
   "MLC175991": {
    "n": "Juegos y Juguetes > Juegos de Mesa y Cartas > Puzzles y Rompecabezas",
    "nivel": 3,
-   "total": 132065
+   "total": 132065,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 17,
+   "fuera_por_precio": 5,
+   "utiles": 11
   },
   "MLC1167": {
    "n": "Juegos y Juguetes > Juegos de Plaza y Aire Libre",
@@ -8181,25 +8201,15 @@
    "cat": "MLC436414",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 12990,
    "techo": 5196,
    "techo_sin_factura": 4460,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "Organizador de Ropa Pequeña",
-     "c": 4000,
-     "unitario": 4000,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:158810",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/158810/d1e1e09b-7d4b-40d4-b267-ed4462936830.png",
-     "pts": 1.1,
-     "stock": 200
-    }
-   ],
-   "cruzado": "2026-12-29"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "dropi:158810": "Organizador de Ropa Pequeña: foto de Dropi 158810: caja organizadora de tela con divisiones para ropa interior; no es un perchero metálico colgante de doble bar"
+   }
   },
   {
    "id": "MLC49926205",
@@ -9751,24 +9761,11 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
-   "venta": 24565,
-   "techo": 8657,
-   "techo_sin_factura": 7275,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "Cargador De Bateria Para Coche 12v",
-     "c": 7500,
-     "unitario": 7500,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:154124",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/154124/47416d39-a022-4632-b8f3-7ad6ee3ddcdb.jpg",
-     "pts": 1.05,
-     "stock": 1049
-    }
-   ],
+   "estado": "afuera",
+   "venta": 9866,
+   "techo": 3946,
+   "techo_sin_factura": 3320,
+   "prov": [],
    "cruzado": "2026-12-29",
    "reabierto": {
     "f": "2026-12-23",
@@ -9792,7 +9789,19 @@
     "nota": "el barato es solo de 12 V y 6 A; el más vendido es de 12 V y 24 V para gel/AGM/ciclo profundo (más grande). En la búsqueda no salió otro 12/24 V con 100+ vendidos; visto 2026-12-26",
     "url": "https://listado.mercadolibre.cl/cargador-bateria-rapido-12v",
     "f": "2026-12-26"
-   }
+   },
+   "piso": 9866,
+   "piso_url": "https://listado.mercadolibre.cl/cargador-bateria-12v-24v",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "fichas abiertas 2026-12-29: el más vendido (Anhtczyx DQCDPCDQ-002) es 12/24 V, 8 A, 155 W, rojo; el Bisutime BS-5208 es 12/24 V automático con reparación por pulsos para baterías de 6 a 180 Ah (dice '400 A', amperes reales sin confirmar). Mismo uso y mismos voltajes. El de 9.600 (+5.000, MLC46047297) es solo 12 V 6 A: no vale. Siguiente 12/24 V: 15.946 (+500, MLC3875238408). Dropi 154124 cuesta 7.500 sin envío",
+   "rival": {
+    "id": "MLC46005701",
+    "t": "Cargador De Batería 12V/24V 400A Inteligente Auto Moto Bisutime BS-5208",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "local": "la pista de proveedor más barata cuesta $7.500"
   },
   {
    "id": "MLC46418020",
@@ -10298,26 +10307,11 @@
    "cat": "MLC1338",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "pista",
-   "venta": 19175,
-   "techo": 7670,
-   "techo_sin_factura": 6868,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "Bandas Elásticas de Resistencia Fitness",
-     "c": 7500,
-     "unitario": 7500,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:2182",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2182/17266230581-6.png",
-     "pts": 1.4,
-     "stock": 890,
-     "visto": "igual",
-     "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
-    }
-   ],
+   "estado": "cerrado",
+   "venta": 4002,
+   "techo": 0,
+   "techo_sin_factura": 0,
+   "prov": [],
    "cruzado": "2026-12-29",
    "distinto": {
     "p": 2264,
@@ -10334,7 +10328,21 @@
    "prov_no": {
     "https://comprasaqui.cl/bandas-de-resistencia-97605": "BANDAS DE RESISTENCIA: son bandas sueltas (5 piezas o 1 pieza), no el set de tubos con manillas",
     "https://comprasaqui.cl/banda-de-resistencia-71827": "BANDA DE RESISTENCIA: son bandas sueltas (5 piezas o 1 pieza), no el set de tubos con manillas"
-   }
+   },
+   "piso": 4002,
+   "piso_url": "https://listado.mercadolibre.cl/set-bandas-elasticas-tubulares-manillas",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "set de 11 piezas (5 tubos, 2 manillas, 2 tobilleras, ancla de puerta y bolsa), el mismo tipo que el más vendido; aviso INT (llega de afuera en semanas). En Chile el mismo set de 11 piezas está a 7.490 (+1.000, Lineasport, MLCU111674214) y uno con manijas a 5.405 (+5.000, MLC27039283). Dropi 2182 cuesta 7.500: no da con ninguno. Material sin confirmar; leído 2026-12-29",
+   "rival": {
+    "id": "MLC2058232055",
+    "t": "Set Bandas De Resistencia 11 Piezas Entrenamiento Red",
+    "v": 500,
+    "origen": "INT"
+   },
+   "costo_visto": 7500,
+   "cerrado": "2026-12-29",
+   "resultado": "nada: en MercadoLibre el mismo producto más barato que ya vende está a $4.002 (Set Bandas De Resistencia 11 Piezas Entrenamiento ); a ese precio puede costar hasta $0; el proveedor revisado más barato cuesta $7.500"
   },
   {
    "id": "MLC53544555",
@@ -10717,7 +10725,7 @@
    "pos": 10,
    "cat": "MLC162494",
    "com": 12.0,
-   "f": "2026-12-23",
+   "f": "2026-12-29",
    "estado": "cerrado",
    "venta": 10950,
    "techo": 4380,
@@ -11741,7 +11749,7 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "cerrado",
+   "estado": "afuera",
    "venta": 11609,
    "techo": 4616,
    "techo_sin_factura": 3879,
@@ -11751,9 +11759,18 @@
     "nota": "juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la opción más chica, 15), 751 vendidos, nota 4,6 con 73 reseñas; las cajas de 24 compartimentos de la misma búsqued",
     "f": "2026-12-27"
    },
-   "cerrado": "2026-12-27",
    "prov": [],
-   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.259 por unidad puesto en Chile (juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la op) y al precio del más vendido ($11.609) podría costar hasta $3.879; el mismo producto cuesta eso o más"
+   "piso": 11609,
+   "piso_url": "https://listado.mercadolibre.cl/set-mostacillas-arcilla-24-colores",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "no hay otro igual con 100+ vendidos. Ficha leída 2026-12-29: caja con unas 5.520 cuentas planas de arcilla polimérica en 24 colores + 550 dijes (letras, caritas, corazones, conchas, colgantes, argollas, cierres), 2 rollos de elástico de 5 m y tijera; agujero 1 mm. En la búsqueda: 7.990 (+100) es de mostacillas chicas, 17.000 uds, otro producto; 10.990 (+100, MLC4071316366) 'cuentas mostacillas letras 24 colores' no dice arcilla ni cantidad",
+   "rival": {
+    "id": "MLCU88190690",
+    "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
+    "v": 1000,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC84650681",
@@ -12115,7 +12132,11 @@
     "https://chilemayoristas.cl/#CMA209046": "Marco de fotos: el proveedor vende 1 marco suelto (20x25, 21x29,7 o 31x46 cm); el de MercadoLibre es un set de 12 marcos",
     "https://chilemayoristas.cl/#CMA209025": "Marco de fotos: el proveedor vende 1 marco suelto (20x25, 21x29,7 o 31x46 cm); el de MercadoLibre es un set de 12 marcos",
     "https://chilemayoristas.cl/#CMA300108": "MARCO DE FOTOS: el proveedor vende 1 marco suelto; el de MercadoLibre es un set de 12 marcos",
-    "https://chilemayoristas.cl/#CMA209020": "Marco de fotos: el proveedor vende 1 marco suelto; el de MercadoLibre es un set de 12 marcos"
+    "https://chilemayoristas.cl/#CMA209020": "Marco de fotos: el proveedor vende 1 marco suelto; el de MercadoLibre es un set de 12 marcos",
+    "https://chilemayoristas.cl/#CMA209021": "Marco de fotos: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
+    "https://chilemayoristas.cl/#CMA300107": "MARCO DE FOTOS: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
+    "https://chilemayoristas.cl/#CMA300111": "MARCO DE FOTOS: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
+    "https://chilemayoristas.cl/#CMA209033": "Marco de fotos: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000"
    },
    "distinto": {
     "p": 8990,
@@ -13231,61 +13252,18 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 14990,
    "techo": 5951,
    "techo_sin_factura": 5001,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206955",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Gris Claro"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206972",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín de Asiento",
-     "c": 5068,
-     "unitario": 5068,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA297484",
-     "img": "",
-     "pts": 1.2,
-     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5383,
-     "unitario": 5383,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206973",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Azul"
-    }
-   ],
-   "cruzado": "2026-12-29"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206972": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206955": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado"
+   }
   },
   {
    "id": "MLCU4259936437",
@@ -13297,61 +13275,18 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 17990,
    "techo": 7196,
    "techo_sin_factura": 6202,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206955",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Gris Claro"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206972",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5383,
-     "unitario": 5383,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206973",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Azul"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5730,
-     "unitario": 5730,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206952",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Café"
-    }
-   ],
-   "cruzado": "2026-12-29"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA206952": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206972": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206955": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado"
+   }
   },
   {
    "id": "MLCU3951795262",
@@ -13363,61 +13298,18 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 13980,
    "techo": 5470,
    "techo_sin_factura": 4596,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206955",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Gris Claro"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206972",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín de Asiento",
-     "c": 5068,
-     "unitario": 5068,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA297484",
-     "img": "",
-     "pts": 1.2,
-     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5383,
-     "unitario": 5383,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206973",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Azul"
-    }
-   ],
-   "cruzado": "2026-12-29"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206972": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206955": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado"
+   }
   },
   {
    "id": "MLC28648340",
@@ -13429,63 +13321,18 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 16990,
    "techo": 6796,
    "techo_sin_factura": 5801,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206955",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Gris Claro"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206972",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín de Asiento",
-     "c": 5068,
-     "unitario": 5068,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA297484",
-     "img": "",
-     "pts": 1.2,
-     "x": "Cojín que presenta una textura acolchada de felpa en un tono beige neutro."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Cojín para Silla",
-     "c": 5383,
-     "unitario": 5383,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA206973",
-     "img": "",
-     "pts": 1.2,
-     "x": "Color: Azul"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-29",
    "prov_no": {
-    "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar"
+    "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar",
+    "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206972": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
+    "https://chilemayoristas.cl/#CMA206955": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado"
    }
   },
   {
@@ -13934,7 +13781,7 @@
    "pos": 2,
    "cat": "MLC392534",
    "com": 14.0,
-   "f": "2026-12-27",
+   "f": "2026-12-29",
    "estado": "cerrado",
    "venta": 9799,
    "techo": 3901,
@@ -14752,21 +14599,497 @@
    "venta": 12986,
    "techo": 4996,
    "techo_sin_factura": 4198
+  },
+  {
+   "id": "MLC45646638",
+   "t": "Kit Remachadora Perforadora con 160 Ojetillos de 3 y 5 mm para Papel y Cuero",
+   "p": 12790,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 8,
+   "cat": "MLC455252",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 12790,
+   "techo": 5116,
+   "techo_sin_factura": 4631
+  },
+  {
+   "id": "MLCU3959242198",
+   "t": "430 Pcs Kit Remachadora Tuerca 86 M3 A M8 Remache Ciego",
+   "p": 26980,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 10,
+   "cat": "MLC455252",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 26980,
+   "techo": 10508,
+   "techo_sin_factura": 8830
+  },
+  {
+   "id": "MLC27411456",
+   "t": "Juego De Destornillador Total 18 Piezas Industrial",
+   "p": 11200,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 13,
+   "cat": "MLC455252",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11200,
+   "techo": 4480,
+   "techo_sin_factura": 3931
+  },
+  {
+   "id": "MLC37947459",
+   "t": "Danmi - Juego de llave punta corona industrial, 10 piezas (6-22 mm)",
+   "p": 12570,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 14,
+   "cat": "MLC455252",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 12570,
+   "techo": 5028,
+   "techo_sin_factura": 4535
+  },
+  {
+   "id": "MLC37132216",
+   "t": "Barrote De Fuerza 1/2'' De 10'' (8014250), Force Color Plateado",
+   "p": 9590,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 20,
+   "cat": "MLC455252",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9590,
+   "techo": 3836,
+   "techo_sin_factura": 3340
+  },
+  {
+   "id": "MLC-2404193144",
+   "t": "Kit De Cortador De Botellas De Vidrio + Accesorios",
+   "p": 14403,
+   "v": 1000,
+   "nota": 4.5,
+   "pos": 2,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 14403,
+   "techo": 5761,
+   "techo_sin_factura": 5342
+  },
+  {
+   "id": "MLCU3164749233",
+   "t": "150 Papel De Lija Con Velcro 5'' 125mm P60-600 Madera Metal",
+   "p": 11990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 5,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11990,
+   "techo": 4796,
+   "techo_sin_factura": 4279
+  },
+  {
+   "id": "MLCU376528038",
+   "t": "Hacha Leñadora Profesional Tipo Mazo 5.5 Lb",
+   "p": 25400,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 6,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 25400,
+   "techo": 9680,
+   "techo_sin_factura": 8134
+  },
+  {
+   "id": "MLC52247736",
+   "t": "3 Kit Nivelador De Cerámica Reutilizables 150 Unidades",
+   "p": 7992,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 8,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 7992,
+   "techo": 2757,
+   "techo_sin_factura": 2317
+  },
+  {
+   "id": "MLC65579593",
+   "t": "150 Disco De Lijas Con Velcro 8 Agujeros 5'' 125mm P60-600 150",
+   "p": 13041,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 11,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 13041,
+   "techo": 5216,
+   "techo_sin_factura": 4742
+  },
+  {
+   "id": "MLCU334059269",
+   "t": "Set 100 Lijas Velcro Con 8 Orificios 125mm 5 Pulgadas / Uss",
+   "p": 13980,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 14,
+   "cat": "MLC455249",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 13980,
+   "techo": 5592,
+   "techo_sin_factura": 5155
+  },
+  {
+   "id": "MLC62894902",
+   "t": "Kit De Herramientas Extractor Desmontaje Audio Tableros 19pc",
+   "p": 8910,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 1,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8910,
+   "techo": 3457,
+   "techo_sin_factura": 2905
+  },
+  {
+   "id": "MLC62990683",
+   "t": "Extractor De Rodamiento Interno Universal Extractor 21 En 1",
+   "p": 17790,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 2,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 17790,
+   "techo": 7116,
+   "techo_sin_factura": 6833
+  },
+  {
+   "id": "MLC74890900",
+   "t": "Set Dados Extractores Pernos Y Tornillos 13 Tuercas Rodadas",
+   "p": 7990,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 3,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 7990,
+   "techo": 2756,
+   "techo_sin_factura": 2316
+  },
+  {
+   "id": "MLC25906743",
+   "t": "Set Dados Extractores Pernos Y Tuercas Rodadas con medidas métricas y en pulgadas",
+   "p": 8488,
+   "v": 5000,
+   "nota": 4.7,
+   "pos": 4,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8488,
+   "techo": 3135,
+   "techo_sin_factura": 2635
+  },
+  {
+   "id": "MLC47404854",
+   "t": "Kit Extractor Rotulas Y Terminales De Direccion 5 Pcs",
+   "p": 27590,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 6,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 27590,
+   "techo": 10827,
+   "techo_sin_factura": 9098
+  },
+  {
+   "id": "MLCU3750768545",
+   "t": "Herramienta Opresor De Resortes De Amortiguador Automáti",
+   "p": 31990,
+   "v": 100,
+   "nota": null,
+   "pos": 8,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 31990,
+   "techo": 12796,
+   "techo_sin_factura": 11036
+  },
+  {
+   "id": "MLC29692123",
+   "t": "Kit Extractor De Bujes Y Rodamientos Polea Juego 14 Piezas",
+   "p": 26875,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 12,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 26875,
+   "techo": 10453,
+   "techo_sin_factura": 8784
+  },
+  {
+   "id": "MLC83735658",
+   "t": "Compresor Espirales Portátil Autaris para Resortes de Amortiguación",
+   "p": 8271,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 14,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8271,
+   "techo": 2970,
+   "techo_sin_factura": 2496
+  },
+  {
+   "id": "MLCU12318384",
+   "t": "Juego De Caliper De 21 Piezas",
+   "p": 15799,
+   "v": 100,
+   "nota": null,
+   "pos": 15,
+   "cat": "MLC455260",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 15799,
+   "techo": 6319,
+   "techo_sin_factura": 5956
+  },
+  {
+   "id": "MLC20534271",
+   "t": "Puzzle 200 Piezas Mapamundi",
+   "p": 9990,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9990,
+   "techo": 3447,
+   "techo_sin_factura": 2897
+  },
+  {
+   "id": "MLC36828923",
+   "t": "Rokr Robotime Rompecabezas De Madera En 3d Tren De Vapor Mc501",
+   "p": 11990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11990,
+   "techo": 4379,
+   "techo_sin_factura": 3680
+  },
+  {
+   "id": "MLC65092783",
+   "t": "Tabla De Rompecabezas Inclinable Con Soporte Y 6 Cajone",
+   "p": 19980,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 4,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 6798
+  },
+  {
+   "id": "MLC46279425",
+   "t": "Rompecabezas Pokémon Eevee 1000 Pzas Edición",
+   "p": 17587,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 8,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 17587,
+   "techo": 6979,
+   "techo_sin_factura": 5864
+  },
+  {
+   "id": "MLCU4138135433",
+   "t": "Rompecabezas De Madera Con Juego De Pesca Magnéticos",
+   "p": 8690,
+   "v": 100,
+   "nota": null,
+   "pos": 9,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8690,
+   "techo": 2772,
+   "techo_sin_factura": 2330
+  },
+  {
+   "id": "MLCU3239108014",
+   "t": "Mat Para Puzzles 3000 Piezas Manta Rompecabezas 140x 100 Cm",
+   "p": 18999,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 10,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 18999,
+   "techo": 7599,
+   "techo_sin_factura": 6415
+  },
+  {
+   "id": "MLC49398243",
+   "t": "Tapete Rompecabezas Nifuna 113x80cm Enrollable 2000 Piezas Antideslizante",
+   "p": 12345,
+   "v": 500,
+   "nota": 4.5,
+   "pos": 11,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 12345,
+   "techo": 4544,
+   "techo_sin_factura": 3818,
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA287752": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
+    "https://chilemayoristas.cl/#CMA287748": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
+    "https://chilemayoristas.cl/#CMA287747": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles"
+   }
+  },
+  {
+   "id": "MLC69342367",
+   "t": "Rompecabezas 4 En 1 Toy Story 5 Cuatro Rompecabezas Con Los Nuevos Personajes Electrónicos",
+   "p": 10761,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 12,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 10761,
+   "techo": 3808,
+   "techo_sin_factura": 3200
+  },
+  {
+   "id": "MLC-3106837800",
+   "t": "Juego Puzzle Rompecabezas De 100 Piezas Diseño Para Niños",
+   "p": 8989,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 13,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8989,
+   "techo": 2982,
+   "techo_sin_factura": 2506
+  },
+  {
+   "id": "MLC67698459",
+   "t": "Puzzle 3D Flor Sakura Cerezo Madera Rowood Decorativa DIY",
+   "p": 11570,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 14,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "cerrado",
+   "venta": 11570,
+   "techo": 4184,
+   "techo_sin_factura": 3516,
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "resultado": "nada: marca conocida (Rowood, de Robotime)",
+   "cerrado": "2026-12-29"
+  },
+  {
+   "id": "MLC23984085",
+   "t": "Rompecabezas Coleccionable, One Piece, 1000 Piezas, Novelty",
+   "p": 18694,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 16,
+   "cat": "MLC175991",
+   "com": 17.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 18694,
+   "techo": 7477,
+   "techo_sin_factura": 6296
   }
  ],
  "resumen": {
   "fecha": "2026-12-29",
   "categorias": 1566,
-  "categorias_leidas": 65,
-  "productos_guardados": 268,
-  "con_piso": 46,
-  "piso_confirmado": 22,
+  "categorias_leidas": 69,
+  "productos_guardados": 299,
+  "con_piso": 49,
+  "piso_confirmado": 25,
   "en_duda": 21,
-  "pistas_abiertas": 9,
-  "para_buscar_afuera": 2,
-  "cerrados": 123,
+  "pistas_abiertas": 2,
+  "para_buscar_afuera": 4,
+  "cerrados": 124,
   "a_la_mira": 0,
-  "fuera_por_palabra": 130
+  "fuera_por_palabra": 132
  },
  "uso": {
   "2026-12-23": {
@@ -14812,8 +15135,8 @@
    "busquedas": 20
   },
   "2026-12-29": {
-   "paginas": 4,
-   "busquedas": 10
+   "paginas": 8,
+   "busquedas": 17
   }
  },
  "fuera": [
@@ -15855,6 +16178,22 @@
    "p": 11488,
    "v": 1000,
    "por": "marca conocida («Truper»)",
+   "f": "2026-12-29"
+  },
+  {
+   "id": "MLC25838080",
+   "t": "Machete Truper Doble Filo 18 Mach-18",
+   "p": 12588,
+   "v": 1000,
+   "por": "marca conocida («Truper»)",
+   "f": "2026-12-29"
+  },
+  {
+   "id": "MLC41556753",
+   "t": "Rompecabezas Edición Pokemon 1000 Piezas",
+   "p": 15706,
+   "v": 100,
+   "por": "marca conocida («Pokemon»)",
    "f": "2026-12-29"
   }
  ]
