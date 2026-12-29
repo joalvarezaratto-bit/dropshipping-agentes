@@ -1857,6 +1857,40 @@
     }
    ],
    "excepcion": "tienda comprobada: Faro Express"
+  },
+  {
+   "nombre": "Limpiador a vapor de mano 1000W 450 ml con 9 accesorios (PowerSteamer)",
+   "fecha": "2026-12-29",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 17596,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 17596,
+    "unidades": 1,
+    "url": "https://listado.mercadolibre.cl/limpiador-vapor-de-mano-amarillo-1000w"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 17596,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/limpiador-vapor-de-mano-amarillo-1000w"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Haussen",
+     "precio": 49990,
+     "unidades": 1,
+     "desde": "2023-12-26",
+     "anuncios": 17,
+     "url": "https://haussen.cl/producto/powersteamer",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Haussen"
   }
  ]
 }

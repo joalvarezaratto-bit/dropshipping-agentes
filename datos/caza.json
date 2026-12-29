@@ -6754,6 +6754,68 @@
     "Sin mirar todavía (siguen abiertos): PetGlove de Trendo $22.990 (18 anuncios, 56 días) y ampolleta antiplagas de Pulpería Urbana $25.990 (10 anuncios, 41 días)"
    ],
    "resumen": "Sin candidatos y sin verificaciones nuevas. La herramienta repetía las mismas 2 frases de Meta en cada ronda (guardaba la frase sin la comilla inicial y la creía sin buscar): corregido en anunciantes.py y agregadas 8 frases nuevas. Con ellas: 10 búsquedas en la Biblioteca de Meta (CL), 547 anuncios leídos, 8 productos abiertos, 6 revisados. El más fuerte, la guirnalda solar de Faro Express (93 días, 84–140 anuncios, $28.990; es el producto 169407 de Dropi a $4.500), pasaba como pack x2 a $52.990, pero Ocre.cl vende la misma a $15.990 y MercadoLibre a $6.239: con ese precio no pasa. Campana colibrí a la espera de un proveedor a $5.900 o menos (E-053). E-052 cosmetiquero puffer cerrado: nadie vende 100 en MercadoLibre y los comunes parten en $3.550. Cacería al revés: funda de notebook 14 ($9.980 en Paris, pasa desde $12.490) y mini parlante RGB ($10.890 en Ripley, pasa desde $15.890) caen. Dropi no respondió a la bajada diaria; mayoristas bajados. AliExpress en pausa hasta el 30-dic 18:39; MercadoLibre quedó sin búsquedas por hoy."
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "12:32",
+   "tipo": "anunciantes",
+   "mercadolibre": "no se abrió: sin búsquedas del día (quedan 0 búsquedas y 2 páginas)",
+   "aliexpress": "en pausa hasta 2026-12-30 18:39",
+   "alibaba": "captcha en la primera búsqueda: no se resolvió ni se insistió",
+   "anunciantes": [
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    177,
+    181
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "tiendas (página y Shopify .json)",
+    "dropi_catalogo guardado (25-dic)",
+    "mayoristas",
+    "made-in-china",
+    "al_reves (Falabella)"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 173,
+   "fuera_por_precio": 6,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [
+    "ampolleta antizancudos x6 a $46.990: no pasa",
+    "guantes quita pelos x3: sin sentido"
+   ],
+   "espera": [],
+   "filtro_ml": {
+    "revisados": 1,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "al_reves": [
+    "set de arte 150 piezas: NO (Falabella desde $9.980, pasa desde $14.590)",
+    "bananos liso tela: sin medir, el mayorista no dice medida ni material y en Falabella no salió uno genérico comparable"
+   ],
+   "candidatos": [],
+   "debiles": [
+    "Limpiador a vapor de mano PowerSteamer (Haussen $49.990, 17+ anuncios desde 2023-12-26): filtro de MercadoLibre RIESGO con excepción tienda comprobada (el mismo tipo a $17.596), pero el costo no da: sin stock en Dropi ni mayoristas de Chile; Made-in-China US$12–13 con mínimo 12 deja ~$31.842 puesto en Chile (envío aéreo estimado) y pierde $5.700 por venta",
+    "Ampolleta LED + UV antizancudos x3 (Pulpería Urbana $25.990, 41 días): con el costo de Dropi (2 por $5.000) 6 ampolletas a $46.990 ganan 17,9%; verano y SEC",
+    "Pack 2 guantes quita pelos (Trendo $22.990, 56 días): producto común, mayorista $1.211 c/u"
+   ],
+   "resumen": "Sin candidatos y sin verificaciones nuevas en MercadoLibre ni AliExpress (no se abrieron); Alibaba pidió captcha y se dejó. Las últimas 2 búsquedas de la lista de anunciantes (haussen.cl y petimperial.cl): 173 anuncios, 9 productos revisados y cerrados. Haussen paga muchos anuncios hace años, pero 6 de sus 7 productos son electrodomésticos de su marca Maier a $89.990–659.990; el único en rango, el limpiador a vapor de $49.990, está a $17.596 en MercadoLibre y traerlo cuesta ~$31.842. Cacería al revés: set de arte de 150 piezas cae (Falabella $9.980, pasa desde $14.590). La lista de anunciantes quedó sin direcciones nuevas: hay que agregarle frases o tiendas."
   }
  ],
  "candidatos": [
