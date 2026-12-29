@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T06:32:21Z",
-   "fin": "2026-12-27T06:37:47Z",
-   "resumen": "Sin candidatos: 3 productos cerrados con precios (rellenos de cojín y vaso de licuadora) y 2 en duda (boquilla de aspiradora y kit de cuentas)",
-   "pasos": [
-    {
-     "hora": "2026-12-27T06:32:21Z",
-     "que": "Ronda de MercadoLibre: leer más vendidos de categorías nuevas y mirar costos afuera"
-    },
-    {
-     "hora": "2026-12-27T06:37:23Z",
-     "que": "Anotando la ronda: 4 páginas de MercadoLibre, 9 búsquedas y 3 productos mirados en AliExpress"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T09:32:21Z",
    "fin": "2026-12-27T09:37:33Z",
@@ -349,8 +334,19 @@
      "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T18:32:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T18:32:35Z",
+     "que": "Ronda del Cazador: reviso qué toca y busco productos con prueba"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 9 productos de anuncios revisados y cerrados (Haussen es marca propia y cara; el limpiador a vapor está a $17.596 en MercadoLibre). Alibaba pidió captcha y se dejó.",
- "actualizado": "2026-12-29T15:37:49Z"
+ "haciendo": "Ronda del Cazador: reviso qué toca y busco productos con prueba",
+ "actualizado": "2026-12-29T18:32:35Z"
 }
