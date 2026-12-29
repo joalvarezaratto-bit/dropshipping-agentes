@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-26T18:31:50Z",
@@ -325,8 +325,8 @@
   },
   {
    "inicio": "2026-12-29T03:32:32Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-29T03:39:14Z",
+   "resumen": "Sin productos a la mira: 3 categorías leídas, 23 guardados, 7 precios anotados, 3 cerrados",
    "pasos": [
     {
      "hora": "2026-12-29T03:32:32Z",
@@ -343,6 +343,6 @@
    ]
   }
  ],
- "haciendo": "Busco el precio más bajo en MercadoLibre de 9 productos nuevos",
- "actualizado": "2026-12-29T03:35:01Z"
+ "haciendo": "Sin productos a la mira: 3 categorías leídas, 23 guardados, 7 precios anotados, 3 cerrados",
+ "actualizado": "2026-12-29T03:39:14Z"
 }
