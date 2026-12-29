@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -62,8 +62,19 @@
      "que": "Casos reales de tiendas chilenas"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-29T04:28:47Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-29T04:28:47Z",
+     "que": "Productos ganadores: cómo los encuentran"
+    }
+   ]
   }
  ],
- "haciendo": "Reputación de MercadoLibre cambió desde 31-ago-2026",
- "actualizado": "2026-12-28T04:30:12Z"
+ "haciendo": "Productos ganadores: cómo los encuentran",
+ "actualizado": "2026-12-29T04:28:47Z"
 }
