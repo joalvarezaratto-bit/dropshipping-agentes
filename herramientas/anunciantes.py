@@ -43,7 +43,12 @@ FRASES = ["cansado de envío gratis chile", "olvídate de envío gratis", "\"dej
           # agregadas el 2026-12-29: las 32 de arriba ya se habían buscado todas en Chile en la semana
           "sin taladrar envío gratis pagas al recibir", "se acabó el desorden envío gratis", "pelos de tu mascota envío gratis",
           "tu terraza envío gratis pagas al recibir", "neumático desinflado envío gratis", "sin wifi cámara solar envío gratis",
-          "cine en casa envío gratis pagas al recibir", "lavar el auto en casa envío gratis"]
+          "cine en casa envío gratis pagas al recibir", "lavar el auto en casa envío gratis",
+          # agregadas el 2026-12-29 (15:30): la lista quedó sin direcciones en la ronda de las 12:32
+          "dolor de espalda alivio en casa envío gratis", "tu celular sin batería envío gratis", "duerme mejor envío gratis pagas al recibir",
+          "camping sin luz envío gratis", "malos olores envío gratis pagas al recibir", "se te pierde envío gratis pagas al recibir",
+          "estacionar sin miedo cámara envío gratis", "regar plantas vacaciones envío gratis", "hongos humedad en casa envío gratis",
+          "kit completo herramientas envío gratis pagas al recibir"]
 
 
 def cargar():

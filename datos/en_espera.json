@@ -1005,6 +1005,30 @@
    "url": "",
    "estado": "esperando",
    "historial": []
+  },
+  {
+   "id": "E-059",
+   "nombre": "Batería externa magnética inalámbrica (pack x2), anunciante 192",
+   "anotado": "2026-12-29",
+   "revisar": "2026-12-31",
+   "motivo": "falta el piso en MercadoLibre (sin cupo el 29-dic; pista de buscador: genéricas de 10.000 mAh desde $14.990) y falta proveedor a ≤ $5.900 c/u: Dropi 82420 cuesta $6.000 y el pack x2 a $53.990 pierde $3.001 en el escenario malo (límite $3.000). Pulpería Urbana la vende sola a $29.990 con 36+ anuncios desde 2026-09-25 (https://pulperiaurbana.cl/products/bateria-externa-portatil-magnetica). SEC y batería de litio: confirmar con Dropi si la transporta",
+   "buscar": "batería externa magnética",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-060",
+   "nombre": "Localizador tipo tag dual iPhone + Android, anunciante 194",
+   "anotado": "2026-12-29",
+   "revisar": "2026-12-31",
+   "motivo": "falta proveedor del modelo dual y el piso en MercadoLibre. Mynova lo vende a $24.990 (3 por $39.990, 5 por $59.990) con 12+ anuncios desde 2026-11-07 (https://mynova.cl/products/novatag™-rastreador-gps-dual-ios-android-proteccion-total-24-7). En Dropi hay solo para iPhone a $5.000 (107396) y uno sin ficha ni foto a $5.990 (50238); por anuncios el pack de 5 a $59.990 gana 11% y no pasa. Pista de buscador en MercadoLibre: solo iPhone desde $7.990, dual $19.990; a $19.990 la cuenta aguanta un costo de hasta el techo de formula_ml. Mirar AliExpress cuando termine su pausa (30-dic 18:39)",
+   "buscar": "localizador tag iphone android",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
   }
  ]
 }
