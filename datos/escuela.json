@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-28",
+ "ultima_fecha": "2026-12-29",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -397,6 +397,21 @@
    ],
    "cambia_regla": [],
    "resumen": "Pocas lecciones sólidas: lo nuevo es el cambio de reputación de MercadoLibre desde 31-ago-2026 y que los umbrales siguen sin confirmar."
+  },
+  {
+   "fecha": "2026-12-29",
+   "tema": "Productos ganadores: cómo los encuentran",
+   "lecciones": [
+    "Método de Nubimetrics: mirar ranking de demanda y oferta, ventas en los meses con stock y reparto entre presentaciones; anotar cuántos avisos compiten (opinión, https://academia.nubimetrics.com/evaluar-producto-mercado-libre, 2026-12-29)",
+    "Demanda insatisfecha = muchas búsquedas con pocos avisos o precios altos; sin fórmula abierta, se aproxima mirando resultados, avisos con 100+ vendidos y precios agrupados arriba (opinión, https://academia.nubimetrics.com/elegir-productos-vender, 2026-12-29)",
+    "Estacionalidad Chile: ventiladores aún entre lo más buscado en vuelta a clases 2026; con compra en China de semanas, priorizar stock en Chile o productos de todo el año (dato, https://www.mediabanco.com/zapatillas-mochilas-y-escritorios-lideran-las-busquedas-en-esta-vuelta-a-clases-2026/, 2026-03-04; solo resumen de búsqueda)",
+    "Lo más vendido en juguetes de Navidad 2025 en MercadoLibre Chile fue una licencia (Las Guerreras K-pop): marca ajena, no es candidato (dato, https://www.24horas.cl/tendencias/ocio/las-guerreras-k-pop-fenomeno-regalos-navidad, 2025-12)",
+    "Columna: el arbitraje de producto se erosiona a medida que MercadoLibre crece; coincide con lo medido, el margen está en traer directo (opinión, https://americaretail-malls.com/opinion/el-fin-del-arbitraje-mercado-libre-y-la-nueva-era-de-la-infraestructura/, 2026-06)",
+    "No existe lista pública de lo más buscado en Navidad 2026 de MercadoLibre Chile; lo publicado es de Argentina/Uruguay, solo pista regional (dato, https://www.iproup.com/innovacion/74087-mercado-libre-revelo-lo-mas-buscado-en-2026-y-que-eligen-los-argentinos-para-navidad, 2026-12-20)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": [],
+   "resumen": "Pocas lecciones sólidas (fetch falló): sumar cuántos avisos compiten al piso, evitar licencias de Navidad, priorizar productos de todo el año."
   }
  ],
  "fuentes_de_ganadores": [
@@ -496,6 +511,10 @@
    "nombre": "Mercado Libre Experience 2026: dos vendedores chilenos",
    "url": "https://ecosistemastartup.com/mercado-libre-experience-2026-las-historias-de-dos-vendedores-chilenos/",
    "nota": "solo Mac; pista, no aprobación"
+  },
+  {
+   "nombre": "Nubimetrics Academia: elegir productos",
+   "url": "https://academia.nubimetrics.com/elegir-productos-vender"
   }
  ],
  "propuestas": [
