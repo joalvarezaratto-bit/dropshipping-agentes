@@ -8304,6 +8304,18 @@
    "techo_sin_factura": 0,
    "prov": [
     {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Espejo maquillaje aumento",
+     "c": 750,
+     "unitario": 750,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM209515",
+     "img": "https://barriomeiggspormayor.cl/images/product/espejomaquillajeaumento_dbelindachilepormayorspa_kir47306.png",
+     "pts": 1.3,
+     "x": "Espejo maquillaje aumento"
+    },
+    {
      "de": "chilemayoristas.cl",
      "n": "Espejo maquillaje aumento",
      "c": 868,
@@ -8312,6 +8324,18 @@
      "min": 3,
      "url": "https://chilemayoristas.cl/#CMA209515",
      "img": "",
+     "pts": 1.3,
+     "x": "Espejo maquillaje aumento"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Espejo maquillaje aumento",
+     "c": 900,
+     "unitario": 900,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM209514",
+     "img": "https://barriomeiggspormayor.cl/images/product/espejomaquillajeaumento_dbelindachilepormayorspa_kir12393.png",
      "pts": 1.3,
      "x": "Espejo maquillaje aumento"
     },
@@ -8326,30 +8350,6 @@
      "img": "",
      "pts": 1.3,
      "x": "Espejo maquillaje aumento"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Espejo maquillaje aumento",
-     "c": 1389,
-     "unitario": 1389,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA209516",
-     "img": "",
-     "pts": 1.3,
-     "x": "Espejo maquillaje aumento"
-    },
-    {
-     "de": "comprasaqui.cl",
-     "n": "ESPEJO DE TOCADOR",
-     "c": 525,
-     "unitario": 525,
-     "por": 1,
-     "min": 6,
-     "url": "https://comprasaqui.cl/espejo-de-tocador-138909",
-     "img": "",
-     "pts": 1.2,
-     "x": "24 CM"
     }
    ],
    "cruzado": "2026-12-29",
@@ -8608,16 +8608,29 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 9990,
    "techo": 3804,
    "techo_sin_factura": 3197,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "estante organizador",
+     "c": 2625,
+     "unitario": 2625,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM233637",
+     "img": "https://barriomeiggspormayor.cl/images/product/estanteorganizador_electronicachilepormayorspa_csi31455.webp",
+     "pts": 1.2,
+     "x": "estante organizador con cremallera de 6 capas"
+    }
+   ],
    "reabierto": {
     "f": "2026-12-23",
     "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
    },
-   "cruzado": "2026-12-23",
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246809": "estante organizador: ficha y foto vistas el 2026-12-23: es un organizador de ropa colgante de tela con cierre, 6 niveles, 120x30x30 cm; no una repisa extensible"
    }
@@ -8953,7 +8966,8 @@
     "por": "se cerró porque el proveedor guardado era una vela aromática; el toldo de 2×3 nunca se revisó"
    },
    "no_calzan": [
-    "VELA RECTANGULAR (chilemayoristas.cl, $1.133): 3x2 ≠ 6x5"
+    "VELA RECTANGULAR (chilemayoristas.cl, $1.133): 3x2 ≠ 6x5",
+    "VELA RECTANGULAR (barriomeiggspormayor.cl, $1.125): 3x2 ≠ 6x5"
    ]
   },
   {
@@ -8984,10 +8998,37 @@
    "cat": "MLC1631",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 19980,
    "techo": 7992,
-   "techo_sin_factura": 7398
+   "techo_sin_factura": 7398,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Árboles Artificiales",
+     "c": 5040,
+     "unitario": 5040,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM286472",
+     "img": "https://barriomeiggspormayor.cl/images/product/1088114_0.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) Árboles artificiales tipo bonsái, cuentan con macetas decorativas que imitan la textura de la piedra."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Árboles Artificiales",
+     "c": 5400,
+     "unitario": 5400,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM286469",
+     "img": "https://barriomeiggspormayor.cl/images/product/178834_0.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) Pequeños árboles artificiales ideales para decorar espacios interiores como hogares u oficinas."
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC54515364",
@@ -9145,6 +9186,18 @@
    "techo_sin_factura": 245,
    "prov": [
     {
+     "de": "barriomeiggspormayor.cl",
+     "n": "FOCO LED",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM233460",
+     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
+     "pts": 1.2,
+     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
+    },
+    {
      "de": "Dropi",
      "n": "foco solar",
      "c": 4000,
@@ -9179,18 +9232,6 @@
      "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/2374/17145782631714578263720dfgdfg720_1080x1080.jpeg",
      "pts": 1.05,
      "stock": 319
-    },
-    {
-     "de": "Dropi",
-     "n": "Foco Solar + Sensor de Movimiento 64 LED",
-     "c": 4400,
-     "unitario": 4400,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:35281",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/35281/1729045969Antes%20(5).png",
-     "pts": 1.03,
-     "stock": 498
     }
    ],
    "cruzado": "2026-12-29",
@@ -9403,8 +9444,21 @@
    "venta": 9980,
    "techo": 3916,
    "techo_sin_factura": 3291,
-   "prov": [],
-   "cruzado": "2026-12-23",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "FOCO LED",
+     "c": 6000,
+     "unitario": 3000,
+     "por": 2.0,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM233460",
+     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
+     "pts": 1.2,
+     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "piso": 9980,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9795,11 +9849,24 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "afuera",
+   "estado": "pista",
    "venta": 9866,
    "techo": 3946,
    "techo_sin_factura": 3320,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    }
+   ],
    "cruzado": "2026-12-29",
    "reabierto": {
     "f": "2026-12-23",
@@ -9932,16 +9999,28 @@
    "techo_sin_factura": 4460,
    "prov": [
     {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4200,
-     "unitario": 4200,
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
      "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133253",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
      "pts": 1.2,
-     "x": "MEDIDAS: 94.5mm X 42mm"
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -9966,18 +10045,6 @@
      "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
      "pts": 1.2,
      "x": "MEDIDAS: 79mm X 64mm"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4800,
-     "unitario": 4800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133255",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man61246.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 92mm X 63mm"
     }
    ],
    "cruzado": "2026-12-29",
@@ -10072,6 +10139,30 @@
    "techo_sin_factura": 4094,
    "prov": [
     {
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
+     "pts": 1.2,
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    },
+    {
      "de": "barriomeiggspormayor.cl",
      "n": "CARGADOR DE BATERÍA",
      "c": 4200,
@@ -10094,30 +10185,6 @@
      "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
      "pts": 1.2,
      "x": "MEDIDAS: 95mm X 61mm"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4800,
-     "unitario": 4800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133252",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 79mm X 64mm"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4800,
-     "unitario": 4800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133255",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man61246.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 92mm X 63mm"
     }
    ],
    "cruzado": "2026-12-29"
@@ -11864,7 +11931,21 @@
     "v": 100,
     "origen": "CHILE"
    },
-   "prov": []
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "SET PARA HACER PULSERAS",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/set-para-hacer-pulseras-150762",
+     "img": "",
+     "pts": 1.0,
+     "x": "1 SET · se vende en paquete de 12 a $24,960"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLCU3677294596",
@@ -11876,12 +11957,25 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 8490,
    "techo": 2935,
    "techo_sin_factura": 2466,
-   "prov": [],
-   "cruzado": "2026-12-25",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CAJA ORGANIZADORA PEQUEÑA",
+     "c": 2250,
+     "unitario": 2250,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM327188",
+     "img": "https://barriomeiggspormayor.cl/images/product/cajaorganizadorapequena_zonafrancachilemayoristasspa_lkg11932.jpg",
+     "pts": 1.0,
+     "x": "SE ENVIAN COLORES SURTIDOS"
+    }
+   ],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://comprasaqui.cl/caja-organizadora-153698": "CAJA ORGANIZADORA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
     "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
@@ -11936,6 +12030,18 @@
    "techo": 5996,
    "techo_sin_factura": 5300,
    "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "SET PARA HACER PULSERAS",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/set-para-hacer-pulseras-150762",
+     "img": "",
+     "pts": 1.1,
+     "x": "1 SET · se vende en paquete de 12 a $24,960"
+    },
     {
      "de": "barriomeiggspormayor.cl",
      "n": "PULSERA DE NIÑA",
@@ -12289,52 +12395,52 @@
    "techo_sin_factura": 7398,
    "prov": [
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
+     "n": "MARCO DE FOTOS",
+     "c": 2100,
+     "unitario": 2100,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288251",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod91665.webp",
+     "pts": 1.1,
+     "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "MARCO DE FOTOS",
+     "c": 2250,
+     "unitario": 2250,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288249",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod34939.webp",
+     "pts": 1.1,
+     "x": "MARCO DE FOTOS 31*46CM Borde Negro"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "MARCO DE FOTOS",
+     "c": 2625,
+     "unitario": 2625,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288252",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod81800.webp",
+     "pts": 1.1,
+     "x": "MARCO DE FOTOS 30x40CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 3126,
-     "unitario": 3126,
+     "c": 2700,
+     "unitario": 2700,
      "por": 1,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209042",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209042",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip30134.png",
      "pts": 1.1,
      "x": "Marco de fotos de plástico"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 3473,
-     "unitario": 3473,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209034",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de madera"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 3473,
-     "unitario": 3473,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209038",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de madera de 30 x 40 cm"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 4255,
-     "unitario": 4255,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209022",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de madera de 40x50cm"
     }
    ],
    "cruzado": "2026-12-29",
@@ -12373,7 +12479,12 @@
    "estado": "visto",
    "venta": 11901,
    "techo": 4760,
-   "techo_sin_factura": 4002
+   "techo_sin_factura": 4002,
+   "no_calzan": [
+    "Marco de fotos (barriomeiggspormayor.cl, $4.500): 29.7x21 ≠ 18x13",
+    "Marco de fotos (barriomeiggspormayor.cl, $4.275): 29.7x21 ≠ 15x10",
+    "Marco de fotos (barriomeiggspormayor.cl, $4.500): 29.7x21 ≠ 18x13"
+   ]
   },
   {
    "id": "MLC41103372",
@@ -12433,16 +12544,52 @@
    "techo_sin_factura": 3387,
    "prov": [
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 3964,
-     "unitario": 991,
+     "c": 3420,
+     "unitario": 855,
      "por": 4.0,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209028",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209028",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip65245.png",
      "pts": 1.1,
      "x": "Marco de fotos de madera de 10x15cm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Marco de fotos",
+     "c": 3600,
+     "unitario": 900,
+     "por": 4.0,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM209026",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip58482.png",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 13x18cm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Marco de fotos",
+     "c": 3600,
+     "unitario": 900,
+     "por": 4.0,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM209029",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip58877.png",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 13x18cm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Marco de fotos",
+     "c": 3600,
+     "unitario": 900,
+     "por": 4.0,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM209039",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip89001.png",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
    "cruzado": "2026-12-29"
@@ -12463,50 +12610,50 @@
    "techo_sin_factura": 5721,
    "prov": [
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 4955,
-     "unitario": 991,
+     "c": 4275,
+     "unitario": 855,
      "por": 5.0,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209028",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209028",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip65245.png",
      "pts": 1.1,
      "x": "Marco de fotos de madera de 10x15cm"
     },
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 5210,
-     "unitario": 1042,
+     "c": 4500,
+     "unitario": 900,
      "por": 5.0,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209026",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209026",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip58482.png",
      "pts": 1.1,
      "x": "Marco de fotos de madera de 13x18cm"
     },
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 5210,
-     "unitario": 1042,
+     "c": 4500,
+     "unitario": 900,
      "por": 5.0,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209029",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209029",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip58877.png",
      "pts": 1.1,
      "x": "Marco de fotos de madera de 13x18cm"
     },
     {
-     "de": "chilemayoristas.cl",
+     "de": "barriomeiggspormayor.cl",
      "n": "Marco de fotos",
-     "c": 5210,
-     "unitario": 1042,
+     "c": 4500,
+     "unitario": 900,
      "por": 5.0,
      "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209039",
-     "img": "",
+     "url": "https://barriomeiggspormayor.cl/#BM209039",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip89001.png",
      "pts": 1.1,
      "x": "Marco de fotos de plástico de 10x15cm"
     }
@@ -13065,27 +13212,15 @@
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "VASO DE VIDRIO",
-     "c": 2550,
-     "unitario": 2550,
+     "n": "Vaso de vidrio",
+     "c": 3840,
+     "unitario": 3840,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133215",
-     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_electronicachilemayoristasspa_man24002.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269743",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_zonafrancachilepormayorspa_ila7739.webp",
      "pts": 1.2,
-     "x": "MEDIDAS: 8.8cm X 8cm"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "VASO DE VIDRIO",
-     "c": 2700,
-     "unitario": 2700,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133218",
-     "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_electronicachilemayoristasspa_man33774.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 105.5mm X 104mm"
+     "x": "Vaso para zumo con forma de pétalo, 380 ml."
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13098,6 +13233,18 @@
      "img": "https://barriomeiggspormayor.cl/images/product/vasodevidrio_zonafrancachilepormayorspa_ila20763.webp",
      "pts": 1.2,
      "x": "Vaso para zumo con forma de pétalo, 495 ml de altura."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "VASO VIDRIO",
+     "c": 5295,
+     "unitario": 5295,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM291579",
+     "img": "https://barriomeiggspormayor.cl/images/product/vasovidrio_universochinochilepormayorspa_yod34982.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) VASO VIDRIO 6PZAS LEXINGTON Botellas de agua de vidrio de 334 cm"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13521,39 +13668,27 @@
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojin de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206955",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269911",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojindeasiento_zonafrancachilepormayorspa_ila67902.webp",
      "pts": 1.2,
-     "x": "Color: Gris Claro"
+     "x": "Rosa claro - Cojín de asiento de la serie de estilo chic"
     },
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojines de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206972",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269912",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojinesdeasiento_zonafrancachilepormayorspa_ila40956.webp",
      "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 4650,
-     "unitario": 4650,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206973",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
-     "pts": 1.2,
-     "x": "Color: Azul"
+     "x": "Cojines de asiento de la serie Chic en color rosa"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13566,6 +13701,18 @@
      "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
      "pts": 1.2,
      "x": "Color: Café"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206956",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223657_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Marrón"
     }
    ],
    "cruzado": "2026-12-29",
@@ -13594,38 +13741,14 @@
     {
      "de": "barriomeiggspormayor.cl",
      "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "c": 4950,
+     "unitario": 4950,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206955",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM206956",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223657_(300_x_300_pixel)880.jpg",
      "pts": 1.2,
-     "x": "Color: Gris Claro"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206972",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
-     "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 4650,
-     "unitario": 4650,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206973",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
-     "pts": 1.2,
-     "x": "Color: Azul"
+     "x": "Color: Marrón"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13634,10 +13757,34 @@
      "unitario": 4950,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206952",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM206958",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223726_(300_x_300_pixel)880.jpg",
      "pts": 1.2,
      "x": "Color: Café"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206964",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223852_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Vermelho"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206968",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115421_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Gris Oscuro"
     }
    ],
    "cruzado": "2026-12-29",
@@ -13665,39 +13812,27 @@
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojin de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206955",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269911",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojindeasiento_zonafrancachilepormayorspa_ila67902.webp",
      "pts": 1.2,
-     "x": "Color: Gris Claro"
+     "x": "Rosa claro - Cojín de asiento de la serie de estilo chic"
     },
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojines de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206972",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269912",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojinesdeasiento_zonafrancachilepormayorspa_ila40956.webp",
      "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 4650,
-     "unitario": 4650,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206973",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
-     "pts": 1.2,
-     "x": "Color: Azul"
+     "x": "Cojines de asiento de la serie Chic en color rosa"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13710,6 +13845,18 @@
      "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
      "pts": 1.2,
      "x": "Color: Café"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206956",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223657_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Marrón"
     }
    ],
    "cruzado": "2026-12-29",
@@ -13737,39 +13884,27 @@
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojin de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206955",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223648_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269911",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojindeasiento_zonafrancachilepormayorspa_ila67902.webp",
      "pts": 1.2,
-     "x": "Color: Gris Claro"
+     "x": "Rosa claro - Cojín de asiento de la serie de estilo chic"
     },
     {
      "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 2700,
-     "unitario": 2700,
+     "n": "Cojines de asiento",
+     "c": 4640,
+     "unitario": 4640,
      "por": 1,
      "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206972",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115619_(300_x_300_pixel)880.jpg",
+     "url": "https://barriomeiggspormayor.cl/#BM269912",
+     "img": "https://barriomeiggspormayor.cl/images/product/cojinesdeasiento_zonafrancachilepormayorspa_ila40956.webp",
      "pts": 1.2,
-     "x": "Color: Beige"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Cojín para Silla",
-     "c": 4650,
-     "unitario": 4650,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM206973",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260315_115635_(300_x_300_pixel)880.jpg",
-     "pts": 1.2,
-     "x": "Color: Azul"
+     "x": "Cojines de asiento de la serie Chic en color rosa"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -13782,6 +13917,18 @@
      "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223510_(300_x_300_pixel)880.jpg",
      "pts": 1.2,
      "x": "Color: Café"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cojín para Silla",
+     "c": 4950,
+     "unitario": 4950,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM206956",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260314_223657_(300_x_300_pixel)880.jpg",
+     "pts": 1.2,
+     "x": "Color: Marrón"
     }
    ],
    "cruzado": "2026-12-29",
@@ -14366,11 +14513,60 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "afuera",
+   "estado": "pista",
    "venta": 10352,
    "techo": 3864,
    "techo_sin_factura": 3247,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "FOCO LED",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM233460",
+     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
+     "pts": 1.2,
+     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA RECARGABLE",
+     "c": 1425,
+     "unitario": 1425,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234267",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi62109.webp",
+     "pts": 1.1,
+     "x": "linterna recargable color celeste."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "linterna recargable",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234268",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi46386.webp",
+     "pts": 1.1,
+     "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "linterna recargable",
+     "c": 3300,
+     "unitario": 3300,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234271",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi66071.webp",
+     "pts": 1.1,
+     "x": "linterna multifuncional tipo martillo"
+    }
+   ],
    "cruzado": "2026-12-29",
    "piso": 10352,
    "piso_url": "https://listado.mercadolibre.cl/foco-linterna-led-recargable-tripode",
@@ -14432,40 +14628,40 @@
      "stock": 175
     },
     {
-     "de": "Dropi",
-     "n": "LINTERNA TACTICA",
-     "c": 4500,
-     "unitario": 4500,
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA LED MINI",
+     "c": 825,
+     "unitario": 825,
      "por": 1,
-     "min": 1,
-     "url": "dropi:8531",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/8531/1706560295D_NQ_NP_2X_914251-CBT46498623709_062021-F.webp",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234263",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternaledmini_electronicachilepormayorspa_csi53496.webp",
      "pts": 1.2,
-     "stock": 113
+     "x": "(precio por Set) mini linternas llavero LED"
     },
     {
-     "de": "Dropi",
-     "n": "LINTERNA TACTICA",
-     "c": 4500,
-     "unitario": 4500,
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA RECARGABLE",
+     "c": 1425,
+     "unitario": 1425,
      "por": 1,
-     "min": 1,
-     "url": "dropi:18492",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18492/17114010631706560510540.webp",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234267",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi62109.webp",
      "pts": 1.2,
-     "stock": 317
+     "x": "linterna recargable color celeste."
     },
     {
-     "de": "Dropi",
-     "n": "LINTERNA LED",
-     "c": 5610,
-     "unitario": 5610,
+     "de": "barriomeiggspormayor.cl",
+     "n": "linterna recargable",
+     "c": 1650,
+     "unitario": 1650,
      "por": 1,
-     "min": 1,
-     "url": "dropi:111290",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/111290/1775483078WhatsApp%20Image%202026-04-06%20at%2009.42.20s.jpeg",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234268",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi46386.webp",
      "pts": 1.2,
-     "stock": 51
+     "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
    "cruzado": "2026-12-29",
@@ -14513,40 +14709,40 @@
      "stock": 6
     },
     {
-     "de": "comprasaqui.cl",
-     "n": "LINTERNA RECARGABLE MULTIFUNCIONAL",
-     "c": 2850,
-     "unitario": 2850,
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA LED MINI",
+     "c": 825,
+     "unitario": 825,
      "por": 1,
-     "min": 4,
-     "url": "https://comprasaqui.cl/linterna-recargable-multifuncional-124122",
-     "img": "",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234263",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternaledmini_electronicachilepormayorspa_csi53496.webp",
      "pts": 1.2,
-     "x": "17 X 5 CM"
+     "x": "(precio por Set) mini linternas llavero LED"
     },
     {
-     "de": "Dropi",
-     "n": "LINTERNA TACTICA",
-     "c": 4500,
-     "unitario": 4500,
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA RECARGABLE",
+     "c": 1425,
+     "unitario": 1425,
      "por": 1,
-     "min": 1,
-     "url": "dropi:8531",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/8531/1706560295D_NQ_NP_2X_914251-CBT46498623709_062021-F.webp",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234267",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi62109.webp",
      "pts": 1.2,
-     "stock": 113
+     "x": "linterna recargable color celeste."
     },
     {
-     "de": "Dropi",
-     "n": "LINTERNA TACTICA",
-     "c": 4500,
-     "unitario": 4500,
+     "de": "barriomeiggspormayor.cl",
+     "n": "linterna recargable",
+     "c": 1650,
+     "unitario": 1650,
      "por": 1,
-     "min": 1,
-     "url": "dropi:18492",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/18492/17114010631706560510540.webp",
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234268",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi46386.webp",
      "pts": 1.2,
-     "stock": 317
+     "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
    "cruzado": "2026-12-29",
@@ -14575,10 +14771,25 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 7990,
    "techo": 2471,
-   "techo_sin_factura": 2076
+   "techo_sin_factura": 2076,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA LED MINI",
+     "c": 825,
+     "unitario": 825,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234263",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternaledmini_electronicachilepormayorspa_csi53496.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) mini linternas llavero LED"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC53757745",
@@ -14605,11 +14816,24 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 27252,
    "techo": 9677,
    "techo_sin_factura": 8132,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "FOCO LED",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM233460",
+     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
+     "pts": 1.2,
+     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco recargable",
@@ -14650,7 +14874,57 @@
     "v": 100,
     "origen": "CHILE"
    },
-   "prov": []
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA CON LUZ LED",
+     "c": 675,
+     "unitario": 675,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234262",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternaconluzled_electronicachilepormayorspa_csi7132.webp",
+     "pts": 1.3,
+     "x": "lavero linterna LED"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA LED MINI",
+     "c": 825,
+     "unitario": 825,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234263",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternaledmini_electronicachilepormayorspa_csi53496.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) mini linternas llavero LED"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "LINTERNA RECARGABLE",
+     "c": 1425,
+     "unitario": 1425,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234267",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi62109.webp",
+     "pts": 1.2,
+     "x": "linterna recargable color celeste."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "linterna recargable",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM234268",
+     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi46386.webp",
+     "pts": 1.2,
+     "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
+    }
+   ],
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC75480736",
@@ -14686,20 +14960,7 @@
    "venta": 4687,
    "techo": 127,
    "techo_sin_factura": 107,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "PIE DE METRO",
-     "c": 900,
-     "unitario": 900,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM142470",
-     "img": "https://barriomeiggspormayor.cl/images/product/Screenshot_318815.png",
-     "pts": 1.2,
-     "x": "Pie de metro 6 pulgadas plástico TORO NEGRO TN0719"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA142470": "PIE DE METRO: el del mayorista es de plástico (TORO NEGRO TN0719) y análogo; el de MercadoLibre es digital de acero"
@@ -15562,11 +15823,48 @@
    "cat": "MLC175991",
    "com": 17.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 12345,
    "techo": 4544,
    "techo_sin_factura": 3818,
-   "prov": [],
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM274135",
+     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom4895_0.webp",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM274136",
+     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom74010_0.webp",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para Mascotas es una solución práctica y funcional para mantener el hogar más limpio, colores surtidos."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Tapete Antideslizante",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM274140",
+     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom89004_0.webp",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para Mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
+    }
+   ],
    "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA287752": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
@@ -15714,6 +16012,18 @@
    "techo_sin_factura": 4840,
    "prov": [
     {
+     "de": "comprasaqui.cl",
+     "n": "SET PARA HACER PULSERAS",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/set-para-hacer-pulseras-150762",
+     "img": "",
+     "pts": 1.2,
+     "x": "1 SET · se vende en paquete de 12 a $24,960"
+    },
+    {
      "de": "barriomeiggspormayor.cl",
      "n": "PULSERA DE NIÑA",
      "c": 1950,
@@ -15774,6 +16084,30 @@
    "techo_sin_factura": 6846,
    "prov": [
     {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Pintura de Diamantes para Niñas",
+     "c": 2160,
+     "unitario": 2160,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM285971",
+     "img": "https://barriomeiggspormayor.cl/images/product/148853_1.webp",
+     "pts": 1.3,
+     "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Pintura de Diamantes para Niñas",
+     "c": 2160,
+     "unitario": 2160,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM286031",
+     "img": "https://barriomeiggspormayor.cl/images/product/148853_0_0.webp",
+     "pts": 1.3,
+     "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
+    },
+    {
      "de": "chilemayoristas.cl",
      "n": "Pintura de Diamantes para Niñas",
      "c": 2172,
@@ -15824,8 +16158,8 @@
   "con_piso": 49,
   "piso_confirmado": 25,
   "en_duda": 21,
-  "pistas_abiertas": 19,
-  "para_buscar_afuera": 4,
+  "pistas_abiertas": 27,
+  "para_buscar_afuera": 2,
   "cerrados": 124,
   "a_la_mira": 0,
   "fuera_por_palabra": 132

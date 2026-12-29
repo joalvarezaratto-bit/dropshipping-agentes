@@ -1117,7 +1117,9 @@ def parecidos(p, indice, techo):
     S, numsT, out, nml, no = set(T), {w for w in T if w[0].isdigit()}, [], unidades(p["t"]), p.get("prov_no") or {}
     for k, w in enumerate(T[:3]):                # el nombre del proveedor tiene que partir con una de las 3 primeras palabras del título
         for s in indice.get(w, ()):
-            if prohibido(s["n"], p.get("rep")) or s["url"] in no:
+            # Barrio Meiggs y Chilemayoristas comparten catálogo: mismo número y mismo nombre es lo mismo que ya se miró
+            gemela = no.get(s["url"].replace("https://barriomeiggspormayor.cl/#BM", "https://chilemayoristas.cl/#CMA"), "")
+            if prohibido(s["n"], p.get("rep")) or s["url"] in no or s["n"].lower() in gemela.lower() and gemela:
                 continue
             N = s["tok"]
             com = [x for x in N if x in S]
