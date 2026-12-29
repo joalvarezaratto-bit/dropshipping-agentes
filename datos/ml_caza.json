@@ -1044,7 +1044,12 @@
   "MLC440340": {
    "n": "Herramientas > Herramientas Manuales > Alicates",
    "nivel": 3,
-   "total": 243242
+   "total": 243242,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 15,
+   "fuera_por_precio": 4,
+   "utiles": 8
   },
   "MLC455249": {
    "n": "Herramientas > Herramientas Manuales > Corte y Desbaste",
@@ -1094,7 +1099,12 @@
   "MLC440150": {
    "n": "Herramientas > Herramientas Manuales > Sets de Herramientas",
    "nivel": 3,
-   "total": 329786
+   "total": 329786,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 19,
+   "fuera_por_precio": 6,
+   "utiles": 9
   },
   "MLC430445": {
    "n": "Herramientas > Herramientas Manuales > Sopapas Ventosas",
@@ -4278,7 +4288,12 @@
   "MLC174336": {
    "n": "Electrónica, Audio y Video > Componentes Electrónicos > Conectores",
    "nivel": 3,
-   "total": 133103
+   "total": 133103,
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 20,
+   "fuera_por_precio": 9,
+   "utiles": 10
   },
   "MLC174319": {
    "n": "Electrónica, Audio y Video > Componentes Electrónicos > Conversores de Corriente",
@@ -7776,7 +7791,11 @@
    "leida": "2026-12-27",
    "leidos": 17,
    "fuera_por_precio": 6,
-   "utiles": 9
+   "utiles": 9,
+   "primero": {
+    "f": "2026-12-29",
+    "por": "Para Jugueras (MLC389246) no muestra lista de más vendidos el 2026-12-29: página no existe"
+   }
   },
   "MLC455156": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Cafeteras > Bombas",
@@ -7877,10 +7896,11 @@
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Jugueras",
    "nivel": 5,
    "total": 3547,
-   "primero": {
-    "f": "2026-12-23",
-    "por": "rama de repuestos de electrodomésticos chicos: en los de aspiradora el costo afuera fue 1/3 del precio visto (2026-12-23); aquí falta medirlo"
-   }
+   "ofrecida": "2026-12-29",
+   "leida": "2026-12-29",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC440048": {
    "n": "Electrodomésticos > Pequeños Electrodomésticos > Para Cocina > Repuestos y Accesorios > Para Licuadoras",
@@ -8179,7 +8199,7 @@
      "stock": 200
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC49926205",
@@ -8314,7 +8334,7 @@
      "x": "24 CM"
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -9142,7 +9162,7 @@
      "stock": 498
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9443,7 +9463,7 @@
      "stock": 4763
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9749,7 +9769,7 @@
      "stock": 1049
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
@@ -9802,7 +9822,7 @@
      "stock": 1
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10114,7 +10134,7 @@
      "stock": 231
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10298,7 +10318,7 @@
      "visto_nota": "set de tubos con manillas, tobilleras y ancla de puerta, igual que la foto del más vendido; material sin confirmar"
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "distinto": {
     "p": 2264,
     "t": "Kit de Bandas Elásticas de Resistencia para Ejercicios Fitness – 5 Niveles",
@@ -10628,7 +10648,7 @@
    "pos": 4,
    "cat": "MLC162494",
    "com": 12.0,
-   "f": "2026-12-23",
+   "f": "2026-12-29",
    "estado": "cerrado",
    "venta": 17990,
    "techo": 7196,
@@ -10679,7 +10699,7 @@
    "pos": 9,
    "cat": "MLC162494",
    "com": 12.0,
-   "f": "2026-12-23",
+   "f": "2026-12-29",
    "estado": "cerrado",
    "venta": 61735,
    "techo": 24694,
@@ -10721,7 +10741,7 @@
    "pos": 14,
    "cat": "MLC162494",
    "com": 12.0,
-   "f": "2026-12-23",
+   "f": "2026-12-29",
    "estado": "cerrado",
    "venta": 13950,
    "techo": 5580,
@@ -10831,7 +10851,7 @@
      "stock": 198
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -12082,41 +12102,20 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 2084,
-     "unitario": 2084,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209046",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de plástico de 20x25cm"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Marco de fotos",
-     "c": 2257,
-     "unitario": 2257,
-     "por": 1,
-     "min": 4,
-     "url": "https://chilemayoristas.cl/#CMA209020",
-     "img": "",
-     "pts": 1.1,
-     "x": "Marco de fotos de madera de 21 x 29.7 cm"
-    }
-   ],
-   "cruzado": "2026-12-28",
+   "prov": [],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
     "https://chilemayoristas.cl/#CMA209041": "Marco de fotos: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más",
-    "https://chilemayoristas.cl/#CMA300110": "MARCO DE FOTOS: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más"
+    "https://chilemayoristas.cl/#CMA300110": "MARCO DE FOTOS: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más",
+    "https://chilemayoristas.cl/#CMA209046": "Marco de fotos: el proveedor vende 1 marco suelto (20x25, 21x29,7 o 31x46 cm); el de MercadoLibre es un set de 12 marcos",
+    "https://chilemayoristas.cl/#CMA209025": "Marco de fotos: el proveedor vende 1 marco suelto (20x25, 21x29,7 o 31x46 cm); el de MercadoLibre es un set de 12 marcos",
+    "https://chilemayoristas.cl/#CMA300108": "MARCO DE FOTOS: el proveedor vende 1 marco suelto; el de MercadoLibre es un set de 12 marcos",
+    "https://chilemayoristas.cl/#CMA209020": "Marco de fotos: el proveedor vende 1 marco suelto; el de MercadoLibre es un set de 12 marcos"
    },
    "distinto": {
     "p": 8990,
@@ -12212,7 +12211,7 @@
      "x": "Marco de fotos de madera de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLCU4222773153",
@@ -12278,7 +12277,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLCU5634298159",
@@ -13286,7 +13285,7 @@
      "x": "Color: Azul"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLCU4259936437",
@@ -13352,7 +13351,7 @@
      "x": "Color: Café"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLCU3951795262",
@@ -13418,7 +13417,7 @@
      "x": "Color: Azul"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29"
   },
   {
    "id": "MLC28648340",
@@ -13484,7 +13483,7 @@
      "x": "Color: Azul"
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar"
    }
@@ -13543,10 +13542,10 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
-   "venta": 18990,
-   "techo": 7596,
-   "techo_sin_factura": 6602,
+   "estado": "duda",
+   "venta": 6690,
+   "techo": 1447,
+   "techo_sin_factura": 1216,
    "prov": [
     {
      "de": "chilemayoristas.cl",
@@ -13597,7 +13596,18 @@
      "x": "Color: Café"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29",
+   "piso": 6690,
+   "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
+   "piso_fecha": "2026-12-29",
+   "igual": "duda",
+   "igual_nota": "mismo vendedor (Irish Home) y mismo título, otro código (Med-101327); sin abrir fichas no se sabe medida ni relleno. Además el A2503-031 está a $9.990 con 500+",
+   "rival": {
+    "id": "MLC75491458",
+    "t": "Cojin Corrector Espalda Lumbar Silla Oficina Ergonomico Auto Negro Med-101327 Irish Home",
+    "v": 100,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC39013152",
@@ -13624,10 +13634,10 @@
    "cat": "MLC1642",
    "com": 16.0,
    "f": "2026-12-27",
-   "estado": "pista",
-   "venta": 9990,
-   "techo": 3566,
-   "techo_sin_factura": 2997,
+   "estado": "duda",
+   "venta": 6690,
+   "techo": 1447,
+   "techo_sin_factura": 1216,
    "prov": [
     {
      "de": "chilemayoristas.cl",
@@ -13654,7 +13664,18 @@
      "x": "Color: Beige"
     }
    ],
-   "cruzado": "2026-12-28"
+   "cruzado": "2026-12-29",
+   "piso": 6690,
+   "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
+   "piso_fecha": "2026-12-29",
+   "igual": "duda",
+   "igual_nota": "mismo vendedor (Irish Home) y mismo título, otro código (Med-101327 contra A2503-031); sin abrir fichas no se sabe medida ni relleno",
+   "rival": {
+    "id": "MLC75491458",
+    "t": "Cojin Corrector Espalda Lumbar Silla Oficina Ergonomico Auto Negro Med-101327 Irish Home",
+    "v": 100,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLCU3792150079",
@@ -13989,49 +14010,28 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 10352,
    "techo": 3864,
    "techo_sin_factura": 3247,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "FOCO LED",
-     "c": 3020,
-     "unitario": 3020,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA246632",
-     "img": "",
-     "pts": 1.2,
-     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Foco led",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA194160",
-     "img": "",
-     "pts": 1.2,
-     "x": "Foco led solar de 20 led con sensor movimiento exterior."
-    },
-    {
-     "de": "comprasaqui.cl",
-     "n": "LINTERNA RECARGABLE MULTIFUNCIONAL",
-     "c": 2850,
-     "unitario": 2850,
-     "por": 1,
-     "min": 4,
-     "url": "https://comprasaqui.cl/linterna-recargable-multifuncional-124122",
-     "img": "",
-     "pts": 1.1,
-     "x": "17 X 5 CM"
-    }
-   ],
-   "cruzado": "2026-12-28"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "piso": 10352,
+   "piso_url": "https://listado.mercadolibre.cl/foco-linterna-led-recargable-tripode",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "no hay otro igual con 100+ vendidos más barato: lo de $5.391–9.430 son linternas tácticas sin trípode; la otra con trípode está a $11.990",
+   "rival": {
+    "id": "MLC22774868",
+    "t": "Foco Linterna Led Usb Recargable + Tripode Largo Alcance Color de la linterna Negro Color de la luz Frío",
+    "v": 5000,
+    "origen": "CHILE"
+   },
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco con trípode",
+    "https://comprasaqui.cl/linterna-recargable-multifuncional-124122": "LINTERNA RECARGABLE MULTIFUNCIONAL: comprasaqui (foto vista 2026-12-29): linterna de mano de 17x5 cm con luz lateral, sin trípode; el otro es un foco solar de 2",
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: comprasaqui (foto vista 2026-12-29): linterna de mano de 17x5 cm con luz lateral, sin trípode; el otro es un foco solar de 20 led con sensor. El de Me"
+   }
   },
   {
    "id": "MLC34006644",
@@ -14112,7 +14112,7 @@
      "stock": 51
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "prov_no": {
     "dropi:18678": "LINTERNA RECARGABLE LARGO ALCANCE: Dropi 18678 es una linterna plástica de 4 LED con luz lateral COB; la de MercadoLibre es táctica de aluminio con zoom y láser",
     "https://comprasaqui.cl/linterna-recargable-multifuncional-124122": "LINTERNA RECARGABLE MULTIFUNCIONAL: Dropi 21890 es una mini linterna con mosquetón y luz lateral; no es la táctica de aluminio con zoom de 17,4 cm"
@@ -14193,7 +14193,7 @@
      "stock": 317
     }
    ],
-   "cruzado": "2026-12-28",
+   "cruzado": "2026-12-29",
    "prov_no": {
     "dropi:21890": "Linterna Láser Táctica Recargable LED: Dropi 21890 es una mini linterna con mosquetón; no es una táctica con zoom"
    },
@@ -14249,28 +14249,16 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 27252,
    "techo": 9677,
    "techo_sin_factura": 8132,
-   "prov": [
-    {
-     "de": "chilemayoristas.cl",
-     "n": "Foco led",
-     "c": 3126,
-     "unitario": 3126,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA194160",
-     "img": "",
-     "pts": 1.2,
-     "x": "Foco led solar de 20 led con sensor movimiento exterior."
-    }
-   ],
-   "cruzado": "2026-12-28",
+   "prov": [],
+   "cruzado": "2026-12-29",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco recargable",
-    "https://comprasaqui.cl/foco-led-solar-recargable-108858": "FOCO LED SOLAR-RECARGABLE: es un foco solar de 20 led con sensor para muro, no un foco portátil de 1800W"
+    "https://comprasaqui.cl/foco-led-solar-recargable-108858": "FOCO LED SOLAR-RECARGABLE: es un foco solar de 20 led con sensor para muro, no un foco portátil de 1800W",
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: el proveedor dice foco solar de 20 led con sensor de movimiento para exterior; el de MercadoLibre es foco recargable L-056 con USB y regulador"
    },
    "distinto": {
     "p": 4890,
@@ -14318,25 +14306,15 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 34190,
    "techo": 13065,
    "techo_sin_factura": 10979,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "Led camping",
-     "c": 4990,
-     "unitario": 4990,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:30226",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/30226/1724296957Imagen%20de%20WhatsApp%202024-08-18%20a%20las%2018.14.05_335d6bed.jpg",
-     "pts": 1.1,
-     "stock": 96
-    }
-   ],
-   "cruzado": "2026-12-28"
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "dropi:30226": "Led camping: Dropi 30226: linterna de mano chica de 4 led con luz lateral y cable USB; el de MercadoLibre es un foco de caza de largo alcance 2800w. Foto vista "
+   }
   },
   {
    "id": "MLC35558941",
@@ -14368,21 +14346,427 @@
     "v": 1000,
     "origen": "CHILE"
    }
+  },
+  {
+   "id": "MLC25289764",
+   "t": "Set Jardineria Herramientas Rastrillo Pasto Tijera De Poda magicstore",
+   "p": 9466,
+   "v": 5000,
+   "nota": 4.7,
+   "pos": 3,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9466,
+   "techo": 3786,
+   "techo_sin_factura": 3261,
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://comprasaqui.cl/set-herramientas-jardineria-103641": "SET HERRAMIENTAS JARDINERIA: comprasaqui: 3 herramientas mini de mango de madera (2 palas y rastrillo) para maceteros; el de MercadoLibre trae rastrillo de past"
+   }
+  },
+  {
+   "id": "MLC42627375",
+   "t": "20 Piezas Juego De Datos Llaves Vaso 1/2 Mecanica Tubo Vida Buenas",
+   "p": 11590,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 12,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11590,
+   "techo": 4636,
+   "techo_sin_factura": 4103
+  },
+  {
+   "id": "MLC27811930",
+   "t": "Set Destornillador De Precision Brooklyn Juego 143 Piezas",
+   "p": 18990,
+   "v": 5000,
+   "nota": 4.9,
+   "pos": 13,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 18990,
+   "techo": 7596,
+   "techo_sin_factura": 7361
+  },
+  {
+   "id": "MLC54317125",
+   "t": "Juego Destornilladores Golpe 12 Piezas Plana Cruz Magneticos Crownman",
+   "p": 9490,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 14,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9490,
+   "techo": 3796,
+   "techo_sin_factura": 3276,
+   "prov": [],
+   "cruzado": "2026-12-29",
+   "prov_no": {
+    "https://chilemayoristas.cl/#CMA332948": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
+    "https://chilemayoristas.cl/#CMA332950": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
+    "https://chilemayoristas.cl/#CMA332951": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
+    "https://chilemayoristas.cl/#CMA332949": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe"
+   }
+  },
+  {
+   "id": "MLC36030713",
+   "t": "Set De 3 Alicates Universal Combinado Total Tools Tht1k0301",
+   "p": 9090,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 15,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9090,
+   "techo": 3594,
+   "techo_sin_factura": 3020
+  },
+  {
+   "id": "MLC34802459",
+   "t": "Set Destornilladores Electricos Aislado 9pcs Total Thtis596",
+   "p": 11200,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 16,
+   "cat": "MLC440150",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11200,
+   "techo": 4480,
+   "techo_sin_factura": 3931
+  },
+  {
+   "id": "MLC-3725683792",
+   "t": "Multitool Crimper With Wire Stripping Pliers 1200 Terminals",
+   "p": 13786,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 3,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 13786,
+   "techo": 5514,
+   "techo_sin_factura": 5070
+  },
+  {
+   "id": "MLCU3416142714",
+   "t": "Alicate Crimpeadora Prensa Trinquete + Set 1200 Terminales",
+   "p": 8635,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 4,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "afuera",
+   "venta": 7890,
+   "techo": 2680,
+   "techo_sin_factura": 2252,
+   "piso": 7890,
+   "piso_url": "https://listado.mercadolibre.cl/alicate-crimpeadora-1200-terminales",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "los dos: alicate crimpeador de trinquete + caja de 1200 terminales tubulares; títulos no dicen material (sin abrir fichas)",
+   "rival": {
+    "id": "MLC46821478",
+    "t": "Alicate Crimpeadora HSC8 6-4A + 1200 Terminales",
+    "v": 5000,
+    "origen": "CHILE"
+   },
+   "prov": []
+  },
+  {
+   "id": "MLCU3400301328",
+   "t": "Pack De 300 Clips Fijaciones Montaje Panel Metal",
+   "p": 8990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 9,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8990,
+   "techo": 3518,
+   "techo_sin_factura": 2956
+  },
+  {
+   "id": "MLCU4155546841",
+   "t": "Pelacables Manual Alta Eficiencia Portátil Uso Doméstico",
+   "p": 18980,
+   "v": 100,
+   "nota": null,
+   "pos": 11,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 18980,
+   "techo": 7592,
+   "techo_sin_factura": 7357
+  },
+  {
+   "id": "MLCU4124142134",
+   "t": "Kit 3 Alicates Universales Multifunción 9 En 1 Negro",
+   "p": 14980,
+   "v": 100,
+   "nota": null,
+   "pos": 12,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 14980,
+   "techo": 5992,
+   "techo_sin_factura": 5596
+  },
+  {
+   "id": "MLC28013131",
+   "t": "Alicate Aprieta Terminales Prensa Hidraulico 10 Tn 9 Dies",
+   "p": 26326,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 13,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 26326,
+   "techo": 10165,
+   "techo_sin_factura": 8542
+  },
+  {
+   "id": "MLCU3831443789",
+   "t": "Juego De Pinzas Para Seguros De Anillo 4pz Herramienta",
+   "p": 8860,
+   "v": 100,
+   "nota": null,
+   "pos": 15,
+   "cat": "MLC440340",
+   "com": 12.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 8860,
+   "techo": 3419,
+   "techo_sin_factura": 2873
+  },
+  {
+   "id": "MLCU3643470711",
+   "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+   "p": 10530,
+   "v": 1000,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "cerrado",
+   "venta": 10530,
+   "techo": 3826,
+   "techo_sin_factura": 3215,
+   "piso": 10530,
+   "piso_url": "https://listado.mercadolibre.cl/100-conectores-wago-3-entradas",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "no hay otro igual con 100+ vendidos: los más baratos son packs de 10 ($5.990–7.140) o 100 del tipo 1-1 entrada ($9.552), otro conector; el set de 100 de 3 entradas está a $10.530",
+   "rival": {
+    "id": "MLC3378137010",
+    "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "afuera_costo": {
+    "c": 6307,
+    "url": "https://www.alibaba.com/product-detail/SUDA-PCT-213-3-Conductor-Lever_1602025566073.html",
+    "nota": "Alibaba, fábrica Suda: conector PCT-213 de 3 entradas, cobre y nylon, 32A 250V, $53 c/u comprando 10 a 19.999 (leído 2026-12-29); 100 = $5.300 + IVA = $6.307 SIN el envío (la ficha dice 'tarifa de env",
+    "f": "2026-12-29",
+    "calidad": "sin confirmar: falta la nota, cuántas reseñas tiene, cuántos vendió, la queja que más se repite en las reseñas de 1 a 3 estrellas"
+   },
+   "cerrado": "2026-12-29",
+   "resultado": "nada: traerlo de afuera cuesta $6.307 por unidad puesto en Chile (Alibaba, fábrica Suda: conector PCT-213 de 3 entradas, cobre y nylon, 32A 250V, $53 c/u co) y a $10.530, que es a lo que ya se vende, podría costar hasta $3.215",
+   "costo_visto": 6307
+  },
+  {
+   "id": "MLCU5824860136",
+   "t": "100pcs Conectores Cable Rapido Wago Entrada Para 1-1 Entrada",
+   "p": 9900,
+   "v": 100,
+   "nota": null,
+   "pos": 5,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9900,
+   "techo": 3740,
+   "techo_sin_factura": 3143
+  },
+  {
+   "id": "MLCU4281748508",
+   "t": "Kit Terminales De Cables Conectores Electricos Cable 1260pcs",
+   "p": 9668,
+   "v": 100,
+   "nota": null,
+   "pos": 6,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9668,
+   "techo": 3574,
+   "techo_sin_factura": 3004
+  },
+  {
+   "id": "MLCU3294215597",
+   "t": "Pack 50 Conector Eléctrico Rápido Wago 2 Entradas 2 Salidas",
+   "p": 9590,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 7,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9590,
+   "techo": 3519,
+   "techo_sin_factura": 2957
+  },
+  {
+   "id": "MLC74872065",
+   "t": "Pack 678 Pcs Tubos Termocontraible Retráctil Colores Mixtos Azul",
+   "p": 10490,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 9,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "cerrado",
+   "venta": 7890,
+   "techo": 2304,
+   "techo_sin_factura": 1936,
+   "piso": 7890,
+   "piso_url": "https://listado.mercadolibre.cl/tubos-termocontraible-678",
+   "piso_fecha": "2026-12-29",
+   "igual": "si",
+   "igual_nota": "mismo pack de 678 tubos de colores mixtos; ojo: kits de 530 a $3.590 y 580 a $5.150 con 1000+ vendidos, menos piezas",
+   "rival": {
+    "id": "MLC1953783189",
+    "t": "Pack 678 Pcs Tubos Termocontraible Retráctil Colores Mixtos",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "cerrado": "2026-12-29",
+   "prov": [],
+   "resultado": "nada: en MercadoLibre el mismo producto más barato que ya vende está a $7.890 (Pack 678 Pcs Tubos Termocontraible Retráctil Color); a ese precio puede costar hasta $2.304"
+  },
+  {
+   "id": "MLCU4009437456",
+   "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+   "p": 11590,
+   "v": 100,
+   "nota": null,
+   "pos": 10,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 11590,
+   "techo": 4331,
+   "techo_sin_factura": 3639
+  },
+  {
+   "id": "MLCU3885643542",
+   "t": "540 Terminales Conector De Cable Eléctrico Aislado Con Caja",
+   "p": 13919,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 12,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 13919,
+   "techo": 5441,
+   "techo_sin_factura": 4572
+  },
+  {
+   "id": "MLCU3896945940",
+   "t": "100pcs Conectores Cable Rapido Wago Entrada Para 1-1 Entrada",
+   "p": 9552,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 14,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 9552,
+   "techo": 3491,
+   "techo_sin_factura": 2934
+  },
+  {
+   "id": "MLCU3877089192",
+   "t": "Pack 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+   "p": 10580,
+   "v": 100,
+   "nota": null,
+   "pos": 16,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 10580,
+   "techo": 3850,
+   "techo_sin_factura": 3235
+  },
+  {
+   "id": "MLCU2736245921",
+   "t": "Kit 100 Terminales Ojo Batería Cable Sc Con Caja",
+   "p": 12986,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 19,
+   "cat": "MLC174336",
+   "com": 16.0,
+   "f": "2026-12-29",
+   "estado": "visto",
+   "venta": 12986,
+   "techo": 4996,
+   "techo_sin_factura": 4198
   }
  ],
  "resumen": {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "categorias": 1566,
-  "categorias_leidas": 61,
-  "productos_guardados": 245,
-  "con_piso": 40,
-  "piso_confirmado": 18,
-  "en_duda": 19,
-  "pistas_abiertas": 15,
-  "para_buscar_afuera": 0,
-  "cerrados": 121,
+  "categorias_leidas": 65,
+  "productos_guardados": 268,
+  "con_piso": 46,
+  "piso_confirmado": 22,
+  "en_duda": 21,
+  "pistas_abiertas": 9,
+  "para_buscar_afuera": 2,
+  "cerrados": 123,
   "a_la_mira": 0,
-  "fuera_por_palabra": 128
+  "fuera_por_palabra": 130
  },
  "uso": {
   "2026-12-23": {
@@ -14426,6 +14810,10 @@
   "2026-12-28": {
    "paginas": 8,
    "busquedas": 20
+  },
+  "2026-12-29": {
+   "paginas": 4,
+   "busquedas": 10
   }
  },
  "fuera": [
@@ -14974,14 +15362,6 @@
    "f": "2026-12-23"
   },
   {
-   "id": "MLC27397349",
-   "t": "Kit de puntas y Dados para atornillar Bosch con 26 und",
-   "p": 16990,
-   "v": 1000,
-   "por": "marca conocida («Bosch»)",
-   "f": "2026-12-23"
-  },
-  {
    "id": "MLC30395039",
    "t": "Sandwichera Electrica Oster 750w Compacta Ckstsm400",
    "p": 16000,
@@ -15452,6 +15832,30 @@
    "v": 1000,
    "por": "marca conocida («Dewalt»)",
    "f": "2026-12-28"
+  },
+  {
+   "id": "MLC27397349",
+   "t": "Kit de puntas y Dados para atornillar Bosch con 26 und",
+   "p": 16990,
+   "v": 1000,
+   "por": "marca conocida («Bosch»)",
+   "f": "2026-12-29"
+  },
+  {
+   "id": "MLC26893105",
+   "t": "Pinza Multi Herramienta 10 En 1 999multitool Makita",
+   "p": 10290,
+   "v": 1000,
+   "por": "marca conocida («Makita»)",
+   "f": "2026-12-29"
+  },
+  {
+   "id": "MLC24628936",
+   "t": "Alicate Sacabocados 9'' Truper",
+   "p": 11488,
+   "v": 1000,
+   "por": "marca conocida («Truper»)",
+   "f": "2026-12-29"
   }
  ]
 }

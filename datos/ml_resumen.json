@@ -1,19 +1,19 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "categorias": 1566,
- "categorias_leidas": 61,
- "productos_guardados": 245,
- "con_piso": 40,
- "piso_confirmado": 18,
- "en_duda": 19,
- "pistas_abiertas": 15,
- "para_buscar_afuera": 0,
- "cerrados": 121,
+ "categorias_leidas": 65,
+ "productos_guardados": 268,
+ "con_piso": 46,
+ "piso_confirmado": 22,
+ "en_duda": 21,
+ "pistas_abiertas": 9,
+ "para_buscar_afuera": 2,
+ "cerrados": 123,
  "a_la_mira": 0,
- "fuera_por_palabra": 128,
+ "fuera_por_palabra": 130,
  "uso_hoy": {
-  "paginas": 8,
-  "busquedas": 20
+  "paginas": 4,
+  "busquedas": 10
  },
  "tope_dia": {
   "paginas": 10,
@@ -51,11 +51,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 68,
+  "productos_medidos": 69,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 20,
+   "pocos datos": 21,
    "fria": 6
   },
   "duermen": 17,
@@ -204,13 +204,13 @@
     "falta": false
    },
    {
-    "n": "Arte, Librería y Cordonería > Artículos de Cordonería",
+    "n": "Componentes Electrónicos > Conectores",
     "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 2.04,
-    "t": "Cepillo Quita Pelos ZeroPelo TwoBrothers",
-    "costo": 7378,
-    "tope": 3619,
+    "medidos": 1,
+    "veces": 1.96,
+    "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+    "costo": 6307,
+    "tope": 3215,
     "clase": "igual",
     "falta": false
    }
@@ -276,7 +276,7 @@
   "n": 2,
   "cuales": [
    "Repuestos y Accesorios > Para Aspiradoras",
-   "Repuestos y Accesorios > Para Jugueras"
+   "Repuestos y Accesorios > Para Cafeteras"
   ],
   "por": "2026-12-25 09:35: Para Aspiradoras sí tiene más vendidos (12, 11 guardables); Prensatelas (MLC440055) no tiene página ('Parece que esta página no existe'), igual que Cepillos y Otros"
  },
@@ -377,6 +377,24 @@
    "por_que": "el zapatero plegable de 6 niveles se vende desde $13.880 (+100) y $14.098 (+1.000); tendría que costar $5.552 o menos. En Dropi, con stock, cuesta $7.990 (pack de 6 cajas) y $8.450 (6 niveles plegable); el de $6.000 tiene solo 6 unidades. Afuera cuesta $20.000 o más (AliExpress, precio de portada, 2026-12-23). Además es voluminoso",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC40866292"
+  },
+  {
+   "id": "MLCU3643470711",
+   "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+   "lista": 10530,
+   "piso": 10530,
+   "v": 1000,
+   "techo": 3826,
+   "costo": 6307,
+   "pista": null,
+   "rival": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
+   "igual": "si",
+   "por": null,
+   "rival_p": null,
+   "distinto": null,
+   "por_que": "traerlo de afuera cuesta $6.307 por unidad puesto en Chile (Alibaba, fábrica Suda: conector PCT-213 de 3 entradas, cobre y nylon, 32A 250V, $53 c/u co) y a $10.530, que es a lo que ya se vende, podría costar hasta $3.215",
+   "f": "2026-12-29",
+   "url": "https://www.mercadolibre.cl/up/MLCU3643470711"
   },
   {
    "id": "MLCU4551858779",
@@ -635,24 +653,6 @@
    "por_que": "la pelota de 75 cm con inflador se vende desde $5.990 (+100) y $6.590 (+1.000): a ese precio tendría que costar $1.018 o menos. Las del mayorista son de 45 y 55 cm; la de $1.812 no dice medida",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC52634158"
-  },
-  {
-   "id": "MLC52295971",
-   "t": "Pack 8 Prensas Esquinera Escuadra Para Unir Madera Serigrafi",
-   "lista": 12987,
-   "piso": 7980,
-   "v": 5000,
-   "techo": 2748,
-   "costo": null,
-   "pista": null,
-   "rival": "Pack 4 Prensas Esquinera Escuadra Sargento Para Unir Madera",
-   "igual": "si",
-   "por": 2,
-   "rival_p": 3990,
-   "distinto": null,
-   "por_que": "las mismas prensas se venden en pack de 4 a $3.990 (+1.000): dos packs salen $7.980. A ese precio tendría que costar $2.748 o menos el pack de 8 y ningún proveedor guardado lo tiene",
-   "f": "2026-12-23",
-   "url": "https://www.mercadolibre.cl/p/MLC52295971"
   }
  ]
 }
