@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T06:32:21Z",
@@ -337,8 +337,8 @@
   },
   {
    "inicio": "2026-12-29T15:32:36Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-29T15:37:49Z",
+   "resumen": "Sin candidatos: 9 productos de anuncios revisados y cerrados (Haussen es marca propia y cara; el limpiador a vapor está a $17.596 en MercadoLibre). Alibaba pidió captcha y se dejó.",
    "pasos": [
     {
      "hora": "2026-12-29T15:32:36Z",
@@ -351,6 +351,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta",
- "actualizado": "2026-12-29T15:32:46Z"
+ "haciendo": "Sin candidatos: 9 productos de anuncios revisados y cerrados (Haussen es marca propia y cara; el limpiador a vapor está a $17.596 en MercadoLibre). Alibaba pidió captcha y se dejó.",
+ "actualizado": "2026-12-29T15:37:49Z"
 }
