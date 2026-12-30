@@ -48,7 +48,12 @@ FRASES = ["cansado de envío gratis chile", "olvídate de envío gratis", "\"dej
           "dolor de espalda alivio en casa envío gratis", "tu celular sin batería envío gratis", "duerme mejor envío gratis pagas al recibir",
           "camping sin luz envío gratis", "malos olores envío gratis pagas al recibir", "se te pierde envío gratis pagas al recibir",
           "estacionar sin miedo cámara envío gratis", "regar plantas vacaciones envío gratis", "hongos humedad en casa envío gratis",
-          "kit completo herramientas envío gratis pagas al recibir"]
+          "kit completo herramientas envío gratis pagas al recibir",
+          # agregadas el 2026-12-29 (21:30): la lista volvió a quedar sin direcciones
+          "taladro inalámbrico maletín envío gratis pagas al recibir", "hidrolavadora inalámbrica envío gratis", "proyector portátil envío gratis pagas al recibir",
+          "aspiradora inalámbrica auto envío gratis pagas al recibir", "foco solar sensor movimiento envío gratis pagas al recibir", "organizador cocina envío gratis pagas al recibir",
+          "bebedero fuente gato envío gratis", "compresor de aire portátil envío gratis", "masajeador calor cuello envío gratis pagas al recibir",
+          "parlante bluetooth karaoke envío gratis pagas al recibir"]
 
 
 def cargar():

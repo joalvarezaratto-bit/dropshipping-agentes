@@ -934,28 +934,6 @@
    ]
   },
   {
-   "nombre": "Masajeador de cuello y hombros con calor (pack x2)",
-   "fecha": "2026-12-23",
-   "nuestro_precio": 59990,
-   "unidades": 2,
-   "resultado": "NO",
-   "rival_equivalente_clp": 24000,
-   "rival": {
-    "mismo_modelo": "si",
-    "precio": 12000,
-    "unidades": 1,
-    "url": "https://articulo.mercadolibre.cl/MLC-65730797"
-   },
-   "ml": [
-    {
-     "mismo_modelo": "si",
-     "precio": 12000,
-     "unidades": 1,
-     "url": "https://articulo.mercadolibre.cl/MLC-65730797"
-    }
-   ]
-  },
-  {
    "nombre": "Caja organizadora de ropa con marco (pack x3 de 4 cajas)",
    "fecha": "2026-12-23",
    "nuestro_precio": 49990,
@@ -1891,6 +1869,40 @@
     }
    ],
    "excepcion": "tienda comprobada: Haussen"
+  },
+  {
+   "nombre": "Masajeador de cuello y hombros con calor (pack x2)",
+   "fecha": "2026-12-29",
+   "nuestro_precio": 59990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 24000,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 12000,
+    "unidades": 1,
+    "url": "https://articulo.mercadolibre.cl/MLC-65730797"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 12000,
+     "unidades": 1,
+     "url": "https://articulo.mercadolibre.cl/MLC-65730797"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Pulpería Urbana (página Casa practica chile)",
+     "precio": 37990,
+     "unidades": 1,
+     "desde": "2026-09-12",
+     "anuncios": 5,
+     "url": "https://pulperiaurbana.cl/products/masajeador-de-cuello-y-hombros-con-calor",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Pulpería Urbana (página Casa practica chile)"
   }
  ]
 }
