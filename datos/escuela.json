@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-29",
+ "ultima_fecha": "2026-12-30",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -412,6 +412,23 @@
    "fuentes_de_ganadores": [],
    "cambia_regla": [],
    "resumen": "Pocas lecciones sólidas (fetch falló): sumar cuántos avisos compiten al piso, evitar licencias de Navidad, priorizar productos de todo el año."
+  },
+  {
+   "fecha": "2026-12-30",
+   "tema": "Contra entrega y dropshipping en Latinoamérica",
+   "lecciones": [
+    "Cambio de tarifas de envío de MercadoLibre Chile desde 2026-12-28: productos con algún lado sobre 200 cm pasan a 'pesados y voluminosos' y ya no ofrecen envío gratis; el monto de Flex lejano (de $3.090 a $3.290) no se pudo verificar. Antes de correr formula_ml.py mirar el costo de envío del panel de vendedor (opinión/blog, https://www.upseller.com/es/blog-article-1192, 2026-12-16)",
+    "Reputación de vendedor MercadoLibre Chile desde 2026-08-31: pesan reclamos, cancelaciones del vendedor y envíos incorrectos; vendedor nuevo no debe publicar más de lo que tiene en la casa (opinión/blog, https://www.upseller.com/es/blog-article-1192, 2026-08-31; resumen sin confirmar)",
+    "Comisión de MercadoLibre Chile entre 9% y 15% según rubro, coherente con ml_comisiones.json; sin tabla oficial 2026 nueva; releer la tabla si cambian tarifas por el ajuste del 28-dic (dato secundario, https://fen.uchile.cl/wp-content/uploads/2026/04/LUN-Eduardo-San-Martin.pdf, 2026-04)",
+    "Contra entrega en Chile: no hay cifra independiente de rechazo ni tarifa oficial de recaudo de Chilexpress, Starken o Blue Express; cobro = flete + comisión por recaudar, a veces tarifa fija. Pedir cotización escrita con comisión, plazo de liquidación y flete de devolución; simular rechazo 30–40% (opinión, https://www.andreybusiness.com/blog/chilexpress-dropshipping-contra-entrega-2026, 2026-12-30)",
+    "Devolución en contra entrega cuesta producto + envío ×2; entrega 50–60% sin proceso vs 65–78% con buena operación en Colombia; fuente con interés comercial, consistente con el escenario pesimista de 30% (opinión, https://www.andreybusiness.com/mexico/blog/dropshipping-contraentrega-colombia-2026, 2026-12-30)",
+    "8,1% de las compras online en Chile en el 3T 2026 fueron informales; compras informales cayeron 27% en monto tras el IVA a compras internacionales (dato, https://www.cnnchile.com/pais/compras-informales-por-internet-caen-27-en-monto-tras-cambios-en-el-iva-a-transacciones-internacionales/, 2026)"
+   ],
+   "fuentes_de_ganadores": [
+    "https://www.upseller.com/es/blog-article-1192"
+   ],
+   "cambia_regla": [],
+   "resumen": "Cambio de tarifas de envío de MercadoLibre desde el 28-dic puede mover la cuenta; poca cifra independiente de contra entrega en Chile."
   }
  ],
  "fuentes_de_ganadores": [
@@ -515,6 +532,10 @@
   {
    "nombre": "Nubimetrics Academia: elegir productos",
    "url": "https://academia.nubimetrics.com/elegir-productos-vender"
+  },
+  {
+   "url": "https://www.upseller.com/es/blog-article-1192",
+   "nota": "Pista MercadoLibre Chile 2026-12-30"
   }
  ],
  "propuestas": [
