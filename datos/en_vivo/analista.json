@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Reviso tareas pendientes y elijo productos para leer reseñas",
- "actualizado": "2026-12-30T01:13:12Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: no hay ganadores activos, candidatos nuevos ni tareas para el analista",
+ "actualizado": "2026-12-30T01:13:34Z",
  "corridas": [
   {
    "inicio": "2026-12-22T17:12:55Z",
@@ -198,8 +198,8 @@
   },
   {
    "inicio": "2026-12-30T01:13:12Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-30T01:13:34Z",
+   "resumen": "Sin pendientes: no hay ganadores activos, candidatos nuevos ni tareas para el analista",
    "pasos": [
     {
      "hora": "2026-12-30T01:13:12Z",
