@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T04:28:38Z",
@@ -213,8 +213,8 @@
   },
   {
    "inicio": "2026-12-30T08:28:43Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-30T08:29:05Z",
+   "resumen": "Sin pendientes: nada nuevo que revisar este turno",
    "pasos": [
     {
      "hora": "2026-12-30T08:28:43Z",
@@ -223,6 +223,6 @@
    ]
   }
  ],
- "haciendo": "Reviso candidatos, planes y fichas del turno",
- "actualizado": "2026-12-30T08:28:43Z"
+ "haciendo": "Sin pendientes: nada nuevo que revisar este turno",
+ "actualizado": "2026-12-30T08:29:05Z"
 }
