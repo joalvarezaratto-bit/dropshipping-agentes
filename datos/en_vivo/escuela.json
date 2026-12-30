@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -76,8 +76,8 @@
   },
   {
    "inicio": "2026-12-30T04:28:40Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-30T04:29:42Z",
+   "resumen": "Tarifas de envío de MercadoLibre cambian desde el 28-dic",
    "pasos": [
     {
      "hora": "2026-12-30T04:28:40Z",
@@ -86,6 +86,6 @@
    ]
   }
  ],
- "haciendo": "Contra entrega y dropshipping en Latinoamérica",
- "actualizado": "2026-12-30T04:28:40Z"
+ "haciendo": "Tarifas de envío de MercadoLibre cambian desde el 28-dic",
+ "actualizado": "2026-12-30T04:29:42Z"
 }
