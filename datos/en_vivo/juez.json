@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-26T16:28:43Z",
-   "fin": "2026-12-26T16:30:07Z",
-   "resumen": "Sin pendientes; G-045 defendido, sigue descartado",
-   "pasos": [
-    {
-     "hora": "2026-12-26T16:28:43Z",
-     "que": "Reviso planes, candidatos y fichas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-26T20:28:33Z",
    "fin": "2026-12-26T20:28:47Z",
@@ -221,8 +210,19 @@
      "que": "Turno: reviso candidatos y planes"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-30T00:28:47Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-30T00:28:47Z",
+     "que": "Turno: reviso candidatos, planes y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes: sin candidatos, planes ni fichas",
- "actualizado": "2026-12-29T20:28:55Z"
+ "haciendo": "Turno: reviso candidatos, planes y fichas",
+ "actualizado": "2026-12-30T00:28:47Z"
 }
