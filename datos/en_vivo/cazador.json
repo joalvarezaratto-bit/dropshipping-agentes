@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T15:32:19Z",
@@ -345,8 +345,8 @@
   },
   {
    "inicio": "2026-12-30T00:32:39Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-30T00:38:21Z",
+   "resumen": "Sin candidatos: 10 búsquedas en Meta, 1 producto fuerte (masajeador de cuello) que cae por costo; 3 de mayorista medidos y caídos",
    "pasos": [
     {
      "hora": "2026-12-30T00:32:39Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: reviso 3 productos de mayoristas",
- "actualizado": "2026-12-30T00:36:48Z"
+ "haciendo": "Sin candidatos: 10 búsquedas en Meta, 1 producto fuerte (masajeador de cuello) que cae por costo; 3 de mayorista medidos y caídos",
+ "actualizado": "2026-12-30T00:38:21Z"
 }
