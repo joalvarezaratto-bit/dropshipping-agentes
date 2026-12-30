@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-29T20:28:55Z",
+ "fecha": "2026-12-30T00:29:02Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 7,
+ "avisos": 6,
  "problemas": [
   {
    "nivel": "aviso",
@@ -19,19 +19,13 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "hoy se pasó el tope diario de páginas de MercadoLibre: 12 listas de más vendidos (tope 10)",
-   "arreglo": "no abrir más MercadoLibre hoy; mirar `ml_caza.py cupo` ANTES de abrir cada página y anotar con `conto` lo que se abra sin herramienta"
-  },
-  {
-   "nivel": "aviso",
-   "quien": "Cazador",
-   "que": "14 productos de MercadoLibre llevan más de 3 días con el precio en duda",
+   "que": "15 productos de MercadoLibre llevan más de 3 días con el precio en duda",
    "arreglo": "abrir las dos fichas y anotar `ml_caza.py piso … --igual si|no` (son 2 páginas por producto)"
   },
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "27 búsquedas seguidas sin candidatos",
+   "que": "28 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   },
   {
@@ -43,7 +37,7 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "1 tiendas seguidas sin revisar hace más de 10 días",
+   "que": "3 tiendas seguidas sin revisar hace más de 10 días",
    "arreglo": "paso 3c"
   }
  ],
@@ -52,10 +46,10 @@
   "ganadores": 45,
   "en_busca_proveedor": 0,
   "fichas_listas": 0,
-  "tiendas_seguidas": 47,
+  "tiendas_seguidas": 48,
   "tiendas_revisadas": 47,
   "senales_espia": 173,
-  "en_espera": 29,
+  "en_espera": 31,
   "packs_probados": 91,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
