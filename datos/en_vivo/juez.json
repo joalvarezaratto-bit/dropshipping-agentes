@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T12:28:43Z",
-   "fin": "2026-12-27T12:28:57Z",
-   "resumen": "Sin pendientes: nada que juzgar este turno",
-   "pasos": [
-    {
-     "hora": "2026-12-27T12:28:43Z",
-     "que": "Reviso candidatos, planes y fichas del turno"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T16:28:36Z",
    "fin": "2026-12-27T16:28:50Z",
@@ -221,8 +210,19 @@
      "que": "Turno: reviso candidatos y planes"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-30T20:28:34Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-30T20:28:34Z",
+     "que": "Turno: reviso candidatos, planes y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes: nada nuevo del Cazador (Mac sin buscar hace 16 h)",
- "actualizado": "2026-12-30T16:29:01Z"
+ "haciendo": "Turno: reviso candidatos, planes y fichas",
+ "actualizado": "2026-12-30T20:28:34Z"
 }
