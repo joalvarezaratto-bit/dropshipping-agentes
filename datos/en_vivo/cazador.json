@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T18:32:18Z",
-   "fin": "2026-12-27T18:38:07Z",
-   "resumen": "Sin candidatos: 2 productos cerrados por costo en AliExpress y 3 de mayoristas quedaron bajo su precio mínimo",
-   "pasos": [
-    {
-     "hora": "2026-12-27T18:32:18Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-27T18:32:32Z",
-     "que": "MercadoLibre sin cupo hoy: miro afuera (AliExpress) y parto de los mayoristas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-27T21:32:17Z",
    "fin": "2026-12-27T21:39:24Z",
@@ -357,8 +342,19 @@
      "que": "Confirmando precios en MercadoLibre (6 búsquedas)"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-31T12:48:10Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-31T12:48:10Z",
+     "que": "Ronda del Cazador: revisar qué tipo toca y cupos"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: 27 guardados, 6 cerrados, ningún producto a la mira",
- "actualizado": "2026-12-31T09:47:46Z"
+ "haciendo": "Ronda del Cazador: revisar qué tipo toca y cupos",
+ "actualizado": "2026-12-31T12:48:10Z"
 }
