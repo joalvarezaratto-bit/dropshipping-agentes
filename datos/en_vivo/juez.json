@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T20:28:35Z",
@@ -213,8 +213,8 @@
   },
   {
    "inicio": "2026-12-31T00:28:38Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T00:28:53Z",
+   "resumen": "Sin pendientes: nada nuevo del Cazador (lleva 24 h sin correr)",
    "pasos": [
     {
      "hora": "2026-12-31T00:28:38Z",
@@ -223,6 +223,6 @@
    ]
   }
  ],
- "haciendo": "Turno: reviso candidatos, planes y fichas",
- "actualizado": "2026-12-31T00:28:38Z"
+ "haciendo": "Sin pendientes: nada nuevo del Cazador (lleva 24 h sin correr)",
+ "actualizado": "2026-12-31T00:28:53Z"
 }
