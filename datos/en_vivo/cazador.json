@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-27T21:32:17Z",
-   "fin": "2026-12-27T21:39:24Z",
-   "resumen": "Sin candidatos: 11 productos de anuncios cerrados y 6 de MercadoLibre cerrados por costo. AliExpress pidió verificación: en pausa hasta el 30-dic",
-   "pasos": [
-    {
-     "hora": "2026-12-27T21:32:17Z",
-     "que": "Ronda del Cazador: viendo qué tipo toca y qué sitios están disponibles"
-    },
-    {
-     "hora": "2026-12-27T21:32:25Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta"
-    },
-    {
-     "hora": "2026-12-27T21:35:09Z",
-     "que": "MercadoLibre sin cupo hoy: mirando 4 productos en AliExpress, de a uno"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T00:32:18Z",
    "fin": "2026-12-28T00:36:25Z",
@@ -361,8 +342,19 @@
      "que": "Confirmando precios en MercadoLibre de lo que el vistazo no descartó"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-31T15:48:26Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-31T15:48:26Z",
+     "que": "Reviso qué ronda toca y parto la cacería"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: 18 más vendidos guardados, 5 cerrados, ninguno a la mira",
- "actualizado": "2026-12-31T13:43:53Z"
+ "haciendo": "Reviso qué ronda toca y parto la cacería",
+ "actualizado": "2026-12-31T15:48:26Z"
 }
