@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-30",
+ "ultima_fecha": "2026-12-31",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -429,6 +429,41 @@
    ],
    "cambia_regla": [],
    "resumen": "Cambio de tarifas de envío de MercadoLibre desde el 28-dic puede mover la cuenta; poca cifra independiente de contra entrega en Chile."
+  },
+  {
+   "fecha": "2026-12-31",
+   "tema": "Proveedores fuera de Dropi y cómo contactarlos",
+   "lecciones": [
+    "Verificar a un mayorista chileno gratis: sii.cl 'Situación tributaria de terceros' con el RUT (razón social, inicio de actividades, giros, documentos timbrados); no certifica que sea serio (dato, https://www.sii.cl/como_se_hace_para/situacion_trib_terceros.html, 2026-12-31)",
+    "Mercado Libre Negocios (B2B) abrió en Chile en sep-2025, ~77.000 productos mayoristas con precio por cantidad; requiere perfil corporativo con RUT; mínimos sin confirmar; mirar en el Mac, no activar nada sin el dueño (dato, https://portalinnova.cl/?p=181293, 2026-12-31)",
+    "Alibaba: MOQ 1 y flete DDP a Santiago existen, pero la ficha no garantiza stock ni precio puesto; cotizar por escrito; declarar el valor real (diferencias de factura van al SII); IVA al revender pendiente con contador (dato, https://www.aduana.cl/aduana/site/docs/20260108/20260108104353/oficio_circular__flujo__98_2026_00097_1.pdf, 2026-12-31)",
+    "CJ Dropshipping: sin bodega en Chile (EE.UU., Alemania, Tailandia, Indonesia, China); 15–45 días desde China; sirve para muestras/stock inicial, no para despachar en 24 h (cifras de blogs, sin confirmar) (opinión, https://www.edesk.com/es/blog/cj-dropshipping-everything-to-get-started, 2026-12-31)",
+    "Vía chilena: importadores de Santiago vía Zona Franca de Iquique y zonas Patronato/Meiggs; conviene 2–3 proveedores por producto; sin contactos nombrados (fuente comercial) (opinión, https://www.andreybusiness.com/chile/blog/guia-proveedores-dropshipping-chile-2026, 2026-12-31)"
+   ],
+   "fuentes_de_ganadores": [
+    {
+     "nombre": "Mercado Libre Negocios (catálogo mayorista Chile)",
+     "url": "https://www.mercadolibre.cl/ml/negocios",
+     "nota": "solo Mac. Requiere perfil corporativo con RUT; no activar sin el dueño."
+    },
+    {
+     "nombre": "MercadoLibre, listado 'por mayor'",
+     "url": "https://listado.mercadolibre.cl/por-mayor",
+     "nota": "solo Mac. Cuenta del cupo diario de ML."
+    },
+    {
+     "nombre": "SII, Situación tributaria de terceros",
+     "url": "https://www.sii.cl/como_se_hace_para/situacion_trib_terceros.html",
+     "nota": "Verificar RUT de mayoristas antes de dar su contacto al dueño."
+    },
+    {
+     "nombre": "Alibaba, resultados para Chile",
+     "url": "https://spanish.alibaba.com/f/alibaba-chile.html",
+     "nota": "solo Mac. Sirve para el vistazo de costo."
+    }
+   ],
+   "cambia_regla": [],
+   "resumen": "Verificar mayoristas con el SII, Mercado Libre Negocios como canal mayorista (RUT corporativo), CJ sin bodega en Chile."
   }
  ],
  "fuentes_de_ganadores": [
@@ -536,6 +571,26 @@
   {
    "url": "https://www.upseller.com/es/blog-article-1192",
    "nota": "Pista MercadoLibre Chile 2026-12-30"
+  },
+  {
+   "nombre": "Mercado Libre Negocios (catálogo mayorista Chile)",
+   "url": "https://www.mercadolibre.cl/ml/negocios",
+   "nota": "solo Mac. Requiere perfil corporativo con RUT; no activar sin el dueño."
+  },
+  {
+   "nombre": "MercadoLibre, listado 'por mayor'",
+   "url": "https://listado.mercadolibre.cl/por-mayor",
+   "nota": "solo Mac. Cuenta del cupo diario de ML."
+  },
+  {
+   "nombre": "SII, Situación tributaria de terceros",
+   "url": "https://www.sii.cl/como_se_hace_para/situacion_trib_terceros.html",
+   "nota": "Verificar RUT de mayoristas antes de dar su contacto al dueño."
+  },
+  {
+   "nombre": "Alibaba, resultados para Chile",
+   "url": "https://spanish.alibaba.com/f/alibaba-chile.html",
+   "nota": "solo Mac. Sirve para el vistazo de costo."
   }
  ],
  "propuestas": [
