@@ -1,19 +1,19 @@
 {
  "fecha": "2026-12-31",
  "categorias": 1566,
- "categorias_leidas": 75,
- "productos_guardados": 335,
- "con_piso": 54,
- "piso_confirmado": 29,
- "en_duda": 22,
+ "categorias_leidas": 79,
+ "productos_guardados": 353,
+ "con_piso": 56,
+ "piso_confirmado": 30,
+ "en_duda": 23,
  "pistas_abiertas": 32,
  "para_buscar_afuera": 2,
- "cerrados": 129,
+ "cerrados": 134,
  "a_la_mira": 0,
- "fuera_por_palabra": 134,
+ "fuera_por_palabra": 135,
  "uso_hoy": {
-  "paginas": 4,
-  "busquedas": 5
+  "paginas": 8,
+  "busquedas": 11
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 74,
+  "productos_medidos": 78,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 24,
+   "pocos datos": 28,
    "fria": 6
   },
   "duermen": 15,
@@ -133,6 +133,17 @@
     "falta": false
    },
    {
+    "n": "Herramientas Manuales > Fijación",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.4,
+    "t": "Kit Remachadora Perforadora con 160 Ojetillos de 3 y 5 mm pa",
+    "costo": 6426,
+    "tope": 4587,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
     "n": "Hogar y Muebles > Adornos y Decoración del Hogar",
     "estado": "pocos datos",
     "medidos": 1,
@@ -151,6 +162,17 @@
     "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
     "costo": 19635,
     "tope": 13359,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Herramientas Manuales > Sets de Herramientas",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.52,
+    "t": "Set Destornillador De Precision Brooklyn Juego 143 Piezas",
+    "costo": 11186,
+    "tope": 7361,
     "clase": "parecido",
     "falta": false
    },
@@ -184,28 +206,6 @@
     "t": "Marco Con Profundidad M-701 (30x30cm)",
     "costo": 4618,
     "tope": 2497,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Herramientas para Vehículos > Extractores de Polea",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.89,
-    "t": "Kit Herramientas Desmontaje Molduras Coche 19 Piezas Plástic",
-    "costo": 6181,
-    "tope": 3278,
-    "clase": "igual",
-    "falta": false
-   },
-   {
-    "n": "Cuidado del Hogar y Lavandería > Accesorios para Lavandería",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.89,
-    "t": "Tendedero Colgador De Ropa Retractil De Pared Que Se Esconde",
-    "costo": 14280,
-    "tope": 7551,
     "clase": "parecido",
     "falta": false
    }

@@ -1074,7 +1074,12 @@
   "MLC455259": {
    "n": "Herramientas > Herramientas Manuales > Elevación y Tracción",
    "nivel": 3,
-   "total": 34724
+   "total": 34724,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC371996": {
    "n": "Herramientas > Herramientas Manuales > Engrasadores",
@@ -1114,7 +1119,12 @@
   "MLC163311": {
    "n": "Herramientas > Herramientas Manuales > Martillos",
    "nivel": 3,
-   "total": 31515
+   "total": 31515,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 16,
+   "fuera_por_precio": 10,
+   "utiles": 5
   },
   "MLC162133": {
    "n": "Herramientas > Herramientas Manuales > Prensas Sargento",
@@ -1154,7 +1164,12 @@
   "MLC163316": {
    "n": "Herramientas > Herramientas Manuales > Tornillos Mecánicos",
    "nivel": 3,
-   "total": 19075
+   "total": 19075,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 11,
+   "fuera_por_precio": 1,
+   "utiles": 8
   },
   "MLC431037": {
    "n": "Herramientas > Herramientas Manuales > Yunques",
@@ -4646,7 +4661,12 @@
   "MLC430794": {
    "n": "Computación > Conectividad y Redes > Cables de Red y Accesorios",
    "nivel": 3,
-   "total": 129648
+   "total": 129648,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 14,
+   "fuera_por_precio": 8,
+   "utiles": 6
   },
   "MLC414121": {
    "n": "Computación > Conectividad y Redes > Fuentes Poe",
@@ -10912,7 +10932,7 @@
    "pos": 8,
    "cat": "MLC162494",
    "com": 12.0,
-   "f": "2026-12-23",
+   "f": "2026-12-31",
    "estado": "cerrado",
    "venta": 15190,
    "techo": 6076,
@@ -14626,10 +14646,19 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 19093,
    "techo": 7637,
-   "techo_sin_factura": 6834
+   "techo_sin_factura": 6834,
+   "afuera_parecido": {
+    "c": 23562,
+    "url": "https://es.aliexpress.com/item/1005013323118468.html",
+    "nota": "vistazo 2026-12-31: kit de lámpara solar colgante de 20 W con bombillas LED recargables, sin radio (menos que el de MercadoLibre), 2 vendidos; el kit con 3 bombillas y panel cuesta $28.679 con IVA (10",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $23.562 por unidad puesto en Chile (vistazo 2026-12-31: kit de lámpara solar colgante de 20 W con bombillas LED recargables, s) y al precio del más vendido ($19.093) podría costar hasta $6.834; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC45716610",
@@ -15064,10 +15093,19 @@
    "cat": "MLC440150",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 18990,
    "techo": 7596,
-   "techo_sin_factura": 7361
+   "techo_sin_factura": 7361,
+   "afuera_parecido": {
+    "c": 11186,
+    "url": "https://es.aliexpress.com/item/1005013302434880.html",
+    "nota": "vistazo 2026-12-31: juego de precisión 132 en 1 (menos que 143 piezas, el más parecido de la búsqueda), 349 vendidos; en MercadoLibre los 115 en 1 se venden desde $3.713 (+1000, MLC2064356165) y $4.36",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $11.186 por unidad puesto en Chile (vistazo 2026-12-31: juego de precisión 132 en 1 (menos que 143 piezas, el más parecido de ) y al precio del más vendido ($18.990) podría costar hasta $7.361; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC54317125",
@@ -15488,10 +15526,30 @@
    "cat": "MLC455252",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
-   "venta": 12790,
-   "techo": 5116,
-   "techo_sin_factura": 4631
+   "estado": "cerrado",
+   "venta": 12690,
+   "techo": 5076,
+   "techo_sin_factura": 4587,
+   "afuera_parecido": {
+    "c": 6426,
+    "url": "https://es.aliexpress.com/item/1005008163138559.html",
+    "nota": "a fondo 2026-12-31, opción 'Plier-Silvery': 1 alicate para ojetillos + 100 ojetillos de 4 mm (menos que el kit de MercadoLibre: perforadora + remachadora + 160), 600+ vendidos, nota 4,6, 105 valoracio",
+    "f": "2026-12-31"
+   },
+   "piso": 12690,
+   "piso_url": "https://listado.mercadolibre.cl/remachadora-perforadora-160-ojetillos",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "leído 2026-12-31: mismo kit según los títulos (alicate remachador + perforador con 160 ojetillos), +1000 vendidos; los de $5.500 son prensa manual de 63 piezas sin alicate (otro producto) y el de $8.599 son solo 900 ojetillos sin herramienta; material no dicho en los títulos",
+   "rival": {
+    "id": "MLC1411536364",
+    "t": "Set Alicates Remachador Ojetillos Kit Más 160 Ojetillos",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $6.426 por unidad puesto en Chile (a fondo 2026-12-31, opción 'Plier-Silvery': 1 alicate para ojetillos + 100 ojetillos de 4 ) y a $12.690, que es a lo que ya se vende, podría costar hasta $4.587; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3959242198",
@@ -15593,10 +15651,19 @@
    "cat": "MLC455249",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 25400,
    "techo": 9680,
-   "techo_sin_factura": 8134
+   "techo_sin_factura": 8134,
+   "afuera_parecido": {
+    "c": 15351,
+    "url": "https://es.aliexpress.com/item/1005010098816856.html",
+    "nota": "vistazo 2026-12-31: hacha de montaña chica para acampar (mucho más liviana que el hacha mazo de 5,5 lb), 19 vendidos; la otra hacha de la búsqueda $16.779 con IVA (1005012220294598); ninguna hacha tip",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $15.351 por unidad puesto en Chile (vistazo 2026-12-31: hacha de montaña chica para acampar (mucho más liviana que el hacha ma) y al precio del más vendido ($25.400) podría costar hasta $8.134; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC52247736",
@@ -16581,10 +16648,10 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "pista",
-   "venta": 10174,
-   "techo": 4069,
-   "techo_sin_factura": 3581,
+   "estado": "duda",
+   "venta": 8298,
+   "techo": 3089,
+   "techo_sin_factura": 2596,
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
@@ -16599,7 +16666,18 @@
      "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2026-12-31",
+   "piso": 8298,
+   "piso_url": "https://listado.mercadolibre.cl/tendedero-colgador-ropa-plegable",
+   "piso_fecha": "2026-12-31",
+   "igual": "duda",
+   "igual_nota": "leído 2026-12-31: el título del más vendido no dice cuántos niveles ni la medida; en la búsqueda hay de 3 niveles a $8.298 (+10000) y de 4 niveles a $8.405 (+10000, MLC24093838); falta abrir las fichas",
+   "rival": {
+    "id": "MLC35340507",
+    "t": "Tendedero De Ropa Perchero Colgador Plegable 3 Niveles Hogar",
+    "v": 10000,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC80800538",
@@ -16759,21 +16837,344 @@
    "venta": 16990,
    "techo": 6796,
    "techo_sin_factura": 6651
+  },
+  {
+   "id": "MLC61699700",
+   "t": "Kit Desabollador Martillo Set 7 Piezas Reparación Carrocería",
+   "p": 16590,
+   "v": 5000,
+   "nota": 4.6,
+   "pos": 2,
+   "cat": "MLC163311",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 16590,
+   "techo": 6636,
+   "techo_sin_factura": 6305
+  },
+  {
+   "id": "MLC43189948",
+   "t": "Combo Martillo Mazo 2000g Total",
+   "p": 10990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 5,
+   "cat": "MLC163311",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 10990,
+   "techo": 4396,
+   "techo_sin_factura": 3839
+  },
+  {
+   "id": "MLCU2247546693",
+   "t": "33*17cm /875g /amarillo /martillo Geologico,cabeza Plana",
+   "p": 11960,
+   "v": 100,
+   "nota": 4.4,
+   "pos": 12,
+   "cat": "MLC163311",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 11960,
+   "techo": 4784,
+   "techo_sin_factura": 4266
+  },
+  {
+   "id": "MLC42077525",
+   "t": "Martillo Uña 560g Industrial Antishock Total Thch61020l",
+   "p": 14752,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 14,
+   "cat": "MLC163311",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 14752,
+   "techo": 5900,
+   "techo_sin_factura": 5495
+  },
+  {
+   "id": "MLCU3707583624",
+   "t": "Letras Y Números Para Martillo De Golpe 36 Piezas 6mm",
+   "p": 9790,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 16,
+   "cat": "MLC163311",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 9790,
+   "techo": 3916,
+   "techo_sin_factura": 3468
+  },
+  {
+   "id": "MLCU3877099436",
+   "t": "Tornillo De Banco Mecánico 5 Pulgada 125mm Fuerza 900kg Azul",
+   "p": 24576,
+   "v": 100,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 24576,
+   "techo": 9248,
+   "techo_sin_factura": 7771
+  },
+  {
+   "id": "MLCU55798914",
+   "t": "Tornillo De Banco Joyeria Orfebreria 60 Mm Giratorio",
+   "p": 10950,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 10950,
+   "techo": 4380,
+   "techo_sin_factura": 3821
+  },
+  {
+   "id": "MLCU4975546404",
+   "t": "Tornillo De Banco Pesado 5 Pulgadas 125 Mm Mecánico Giratori",
+   "p": 24759,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 4,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 24759,
+   "techo": 9344,
+   "techo_sin_factura": 7852
+  },
+  {
+   "id": "MLC65590587",
+   "t": "Tornillo De Banco Mecánico 5pulgada 125mm Fuerza 900kg Gris",
+   "p": 26168,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 5,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 26168,
+   "techo": 10082,
+   "techo_sin_factura": 8472
+  },
+  {
+   "id": "MLCU5288607132",
+   "t": "Tornillo De Banco Pesado 8 Pulgadas 200 Mm Mecánico",
+   "p": 54312,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 6,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 54312,
+   "techo": 21724,
+   "techo_sin_factura": 20865
+  },
+  {
+   "id": "MLC44452131",
+   "t": "Tornillo De Banco Mecánico 5 Pulgadas Morsa",
+   "p": 25990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 8,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 25990,
+   "techo": 9989,
+   "techo_sin_factura": 8394
+  },
+  {
+   "id": "MLCU3548847102",
+   "t": "Tornillo De Banco De 6 Pulgadas Y 8.5kg Pesado Giratoria 360",
+   "p": 44619,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 11,
+   "cat": "MLC163316",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 44619,
+   "techo": 17847,
+   "techo_sin_factura": 16597
+  },
+  {
+   "id": "MLC48001144",
+   "t": "Cable De Red UTP Cat6 50 Metros Para Exterior",
+   "p": 14340,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 3,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 14340,
+   "techo": 5736,
+   "techo_sin_factura": 5171,
+   "no_calzan": [
+    "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
+   ],
+   "prov": [
+    {
+     "de": "solomayorista.cl",
+     "n": "Cable De Red Cat6 Lan 50 Metros Alta De Datos",
+     "c": 3890,
+     "unitario": 3890,
+     "por": 1,
+     "min": 15,
+     "url": "https://solomayorista.cl/catalogo/6003540",
+     "img": "https://res.cloudinary.com/s0hmmjm9/image/upload/f_auto,q_auto,w_1200,c_limit/v1791304524/catalogo/6003540_0.jpg",
+     "pts": 1.35,
+     "x": "Si necesita algún otro estilo, o cualquier otro color, puede ponerse en contacto conmigo en: whats+86 187 6855 3742. Debemos tener todo. El "
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Cable De Red",
+     "c": 3975,
+     "unitario": 3975,
+     "por": 1,
+     "min": 10,
+     "url": "https://barriomeiggspormayor.cl/#BM307432",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260408_121904_(300_x_300_pixel).jpg",
+     "pts": 1.2,
+     "x": "<p style="
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Cable De Red",
+     "c": 4602,
+     "unitario": 4602,
+     "por": 1,
+     "min": 10,
+     "url": "https://chilemayoristas.cl/#CMA227569",
+     "img": "",
+     "pts": 1.2,
+     "x": "<p style="
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLC27221551",
+   "t": "Cable De Red Cat7 - 15 Metros Flat - Vention Gigaethernet",
+   "p": 13671,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 8,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "cerrado",
+   "venta": 13671,
+   "techo": 5468,
+   "techo_sin_factura": 4883,
+   "no_calzan": [
+    "CABLE RED (chilemayoristas.cl, $1.625): 15 m ≠ 10 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 15 m ≠ 20 m",
+    "CABLE RED (chilemayoristas.cl, $3.078): 15 m ≠ 25 m"
+   ],
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "resultado": "nada: marca conocida (Vention). Leído 2026-12-31: cables de 15 m sin marca Cat6 desde $2.580 (+100) y $4.490 (+1000) en https://listado.mercadolibre.cl/cable-red-cat7-15-metros-plano",
+   "cerrado": "2026-12-31"
+  },
+  {
+   "id": "MLCU3387131998",
+   "t": "Canaleta Flexible Para Cables Pisos Paredes Adhesivo Oculto",
+   "p": 7990,
+   "v": 1000,
+   "nota": 4.5,
+   "pos": 9,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 7990,
+   "techo": 2661,
+   "techo_sin_factura": 2236
+  },
+  {
+   "id": "MLC27115242",
+   "t": "Cable de Red UTP Cat6 Ulink 305m Par Trenzado Aluminio-Cobre PVC para Interior Bobina",
+   "p": 50990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 50990,
+   "techo": 20396,
+   "techo_sin_factura": 18892
+  },
+  {
+   "id": "MLC29487359",
+   "t": "Cable UTP Cat6 100m 23AWG CCA Gris Para Interior Sin Conectores Ulink",
+   "p": 21990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 12,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 21990,
+   "techo": 7631,
+   "techo_sin_factura": 6413
+  },
+  {
+   "id": "MLC-1517294341",
+   "t": "Organizador Escritorio Bandeja Rejilla Gestión Soporte 40 Cm",
+   "p": 11899,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 14,
+   "cat": "MLC430794",
+   "com": 13.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 11899,
+   "techo": 4759,
+   "techo_sin_factura": 4120
   }
  ],
  "resumen": {
   "fecha": "2026-12-31",
   "categorias": 1566,
-  "categorias_leidas": 75,
-  "productos_guardados": 335,
-  "con_piso": 54,
-  "piso_confirmado": 29,
-  "en_duda": 22,
+  "categorias_leidas": 79,
+  "productos_guardados": 353,
+  "con_piso": 56,
+  "piso_confirmado": 30,
+  "en_duda": 23,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 2,
-  "cerrados": 129,
+  "cerrados": 134,
   "a_la_mira": 0,
-  "fuera_por_palabra": 134
+  "fuera_por_palabra": 135
  },
  "uso": {
   "2026-12-23": {
@@ -16823,8 +17224,8 @@
    "busquedas": 20
   },
   "2026-12-31": {
-   "paginas": 4,
-   "busquedas": 5
+   "paginas": 8,
+   "busquedas": 11
   }
  },
  "fuera": [
@@ -17898,6 +18299,14 @@
    "p": 73511,
    "v": 1000,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «vibrador» del título)",
+   "f": "2026-12-31"
+  },
+  {
+   "id": "MLC28681007",
+   "t": "Dewalt Martillo De Carpintero De 22 Onzas Dwht51005 Cara fresada",
+   "p": 40449,
+   "v": 1000,
+   "por": "marca conocida («Dewalt»)",
    "f": "2026-12-31"
   }
  ]
