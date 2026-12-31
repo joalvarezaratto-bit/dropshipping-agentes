@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T00:32:18Z",
-   "fin": "2026-12-28T00:36:25Z",
-   "resumen": "Sin candidatos: Meta sin productos nuevos y 4 tipos de mayorista medidos, ninguno da",
-   "pasos": [
-    {
-     "hora": "2026-12-28T00:32:18Z",
-     "que": "Ronda del Cazador: reviso qué toca y las pausas"
-    },
-    {
-     "hora": "2026-12-28T00:32:30Z",
-     "que": "Cacería por anunciantes en la Biblioteca de Meta"
-    },
-    {
-     "hora": "2026-12-28T00:36:21Z",
-     "que": "Anoto la ronda y la subo"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T03:32:18Z",
    "fin": "2026-12-28T03:37:16Z",
@@ -357,8 +338,19 @@
      "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta"
     }
    ]
+  },
+  {
+   "inicio": "2026-12-31T18:36:25Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2026-12-31T18:36:25Z",
+     "que": "Reviso qué ronda toca y los cupos de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: otoscopio con cámara a la lista de espera (falta proveedor más barato). Chrome falló y la ronda quedó a medias",
- "actualizado": "2026-12-31T18:09:05Z"
+ "haciendo": "Reviso qué ronda toca y los cupos de MercadoLibre y AliExpress",
+ "actualizado": "2026-12-31T18:36:25Z"
 }
