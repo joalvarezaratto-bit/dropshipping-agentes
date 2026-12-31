@@ -9048,37 +9048,16 @@
    "cat": "MLC1631",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Árboles Artificiales",
-     "c": 5040,
-     "unitario": 5040,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM286472",
-     "img": "https://barriomeiggspormayor.cl/images/product/1088114_0.webp",
-     "pts": 1.2,
-     "x": "(precio por Set) Árboles artificiales tipo bonsái, cuentan con macetas decorativas que imitan la textura de la piedra."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Árboles Artificiales",
-     "c": 5400,
-     "unitario": 5400,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM286469",
-     "img": "https://barriomeiggspormayor.cl/images/product/178834_0.webp",
-     "pts": 1.2,
-     "x": "(precio por Set) Pequeños árboles artificiales ideales para decorar espacios interiores como hogares u oficinas."
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM286472": "Árboles Artificiales: arbolitos tipo bonsái con macetero, no un árbol de Navidad de 180 cm",
+    "https://barriomeiggspormayor.cl/#BM286469": "Árboles Artificiales: arbolitos artificiales chicos de interior, no un árbol de Navidad de 180 cm"
+   }
   },
   {
    "id": "MLC54515364",
@@ -9899,24 +9878,11 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 9866,
    "techo": 3946,
    "techo_sin_factura": 3320,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERIA",
-     "c": 3015,
-     "unitario": 3015,
-     "por": 1,
-     "min": 12,
-     "url": "https://barriomeiggspormayor.cl/#BM295257",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
-     "pts": 1.2,
-     "x": "CARGADOR DE BATERIA DE 9*4CM"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "reabierto": {
     "f": "2026-12-23",
@@ -9931,7 +9897,8 @@
     "https://chilemayoristas.cl/#CMA133257": "CARGADOR DE BATERÍA: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bater",
     "https://chilemayoristas.cl/#CMA133241": "CARGADOR DE BATERÍA: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bater",
     "https://comprasaqui.cl/cargador-de-baterias-165880": "CARGADOR DE BATERIAS: fichas y fotos vistas el 2026-12-23: los 4 son cargadores de pilas AA/AAA (categoría Pilas; uno es Vstar AA/AAA/9V), no cargadores de bate",
-    "dropi:174188": "cargador de bateria para coche 12v: foto de Dropi 174188: cargador inteligente chico de 12 V (el mismo tipo que en MercadoLibre está a $8.305); el más vendido e"
+    "dropi:174188": "cargador de bateria para coche 12v: foto de Dropi 174188: cargador inteligente chico de 12 V (el mismo tipo que en MercadoLibre está a $8.305); el más vendido e",
+    "https://barriomeiggspormayor.cl/#BM295257": "CARGADOR DE BATERIA: cargador de 9x4 cm, no un cargador de batería de auto 12/24 V"
    },
    "distinto": {
     "p": 8305,
@@ -10194,61 +10161,26 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
-   "venta": 12120,
-   "techo": 4848,
-   "techo_sin_factura": 4094,
-   "prov": [
-    {
-     "de": "comprasaqui.cl",
-     "n": "CARGADOR PARA AUTO PD",
-     "c": 2080,
-     "unitario": 2080,
-     "por": 1,
-     "min": 12,
-     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
-     "img": "",
-     "pts": 1.2,
-     "x": "20W · se vende en paquete de 12 a $24,960"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERIA",
-     "c": 3015,
-     "unitario": 3015,
-     "por": 1,
-     "min": 12,
-     "url": "https://barriomeiggspormayor.cl/#BM295257",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
-     "pts": 1.2,
-     "x": "CARGADOR DE BATERIA DE 9*4CM"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4200,
-     "unitario": 4200,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133253",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 94.5mm X 42mm"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "CARGADOR DE BATERÍA",
-     "c": 4500,
-     "unitario": 4500,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM133256",
-     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
-     "pts": 1.2,
-     "x": "MEDIDAS: 95mm X 61mm"
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "estado": "afuera",
+   "venta": 8419,
+   "techo": 2882,
+   "techo_sin_factura": 2422,
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "piso": 8419,
+   "piso_url": "https://listado.mercadolibre.cl/cargador-inteligente-baterias-12v",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos son cargadores inteligentes de 12 V y 6 A con pantalla para auto y moto (títulos); hay 8 avisos más entre $8.744 y $9.690 con 500 a 10.000 vendidos. Eléctrico: SEC. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC46003527",
+    "t": "Cargador de Batería Inteligente Valerius 12V 6A Pantalla LCD Auto Moto",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "prov_no": {
+    "https://comprasaqui.cl/cargador-para-auto-pd-41297": "CARGADOR PARA AUTO PD: es un cargador de celular para el encendedor del auto (PD 20 W), no un cargador de baterías de 12 V"
+   }
   },
   {
    "id": "MLC63898766",
@@ -12452,60 +12384,11 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "MARCO DE FOTOS",
-     "c": 2100,
-     "unitario": 2100,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288251",
-     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod91665.webp",
-     "pts": 1.1,
-     "x": "MARCO PARA DOCUMENTOS 21.6*28 Marco para tarjeta de identificación (8.5*11)"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "MARCO DE FOTOS",
-     "c": 2250,
-     "unitario": 2250,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288249",
-     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod34939.webp",
-     "pts": 1.1,
-     "x": "MARCO DE FOTOS 31*46CM Borde Negro"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "MARCO DE FOTOS",
-     "c": 2625,
-     "unitario": 2625,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288252",
-     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_universochinochilepormayorspa_yod81800.webp",
-     "pts": 1.1,
-     "x": "MARCO DE FOTOS 30x40CM"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Marco de fotos",
-     "c": 2700,
-     "unitario": 2700,
-     "por": 1,
-     "min": 4,
-     "url": "https://barriomeiggspormayor.cl/#BM209042",
-     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip30134.png",
-     "pts": 1.1,
-     "x": "Marco de fotos de plástico"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
@@ -12518,7 +12401,11 @@
     "https://chilemayoristas.cl/#CMA209021": "Marco de fotos: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
     "https://chilemayoristas.cl/#CMA300107": "MARCO DE FOTOS: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
     "https://chilemayoristas.cl/#CMA300111": "MARCO DE FOTOS: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
-    "https://chilemayoristas.cl/#CMA209033": "Marco de fotos: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000"
+    "https://chilemayoristas.cl/#CMA209033": "Marco de fotos: es UN marco de madera suelto (24x30, 30x40 o 40x50 cm según su descripción), no un set de 12 marcos; 12 sueltos costarían más de $31.000",
+    "https://barriomeiggspormayor.cl/#BM209042": "Marco de fotos: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
+    "https://barriomeiggspormayor.cl/#BM288252": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
+    "https://barriomeiggspormayor.cl/#BM288249": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
+    "https://barriomeiggspormayor.cl/#BM288251": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared"
    },
    "distinto": {
     "p": 8990,
@@ -14576,60 +14463,11 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 10352,
    "techo": 3864,
    "techo_sin_factura": 3247,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "FOCO LED",
-     "c": 3000,
-     "unitario": 3000,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM233460",
-     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
-     "pts": 1.2,
-     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "LINTERNA RECARGABLE",
-     "c": 1425,
-     "unitario": 1425,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM234267",
-     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi62109.webp",
-     "pts": 1.1,
-     "x": "linterna recargable color celeste."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "linterna recargable",
-     "c": 1650,
-     "unitario": 1650,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM234268",
-     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi46386.webp",
-     "pts": 1.1,
-     "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "linterna recargable",
-     "c": 3300,
-     "unitario": 3300,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM234271",
-     "img": "https://barriomeiggspormayor.cl/images/product/linternarecargable_electronicachilepormayorspa_csi66071.webp",
-     "pts": 1.1,
-     "x": "linterna multifuncional tipo martillo"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "piso": 10352,
    "piso_url": "https://listado.mercadolibre.cl/foco-linterna-led-recargable-tripode",
@@ -14645,7 +14483,11 @@
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco con trípode",
     "https://comprasaqui.cl/linterna-recargable-multifuncional-124122": "LINTERNA RECARGABLE MULTIFUNCIONAL: comprasaqui (foto vista 2026-12-29): linterna de mano de 17x5 cm con luz lateral, sin trípode; el otro es un foco solar de 2",
-    "https://chilemayoristas.cl/#CMA194160": "Foco led: comprasaqui (foto vista 2026-12-29): linterna de mano de 17x5 cm con luz lateral, sin trípode; el otro es un foco solar de 20 led con sensor. El de Me"
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: comprasaqui (foto vista 2026-12-29): linterna de mano de 17x5 cm con luz lateral, sin trípode; el otro es un foco solar de 20 led con sensor. El de Me",
+    "https://barriomeiggspormayor.cl/#BM233460": "FOCO LED: es una ampolleta LED RGB con parlante, no un foco linterna con trípode (descripción del mayorista, 31-dic)",
+    "https://barriomeiggspormayor.cl/#BM234268": "linterna recargable: foto 31-dic: linterna de mano celeste, sin trípode ni foco",
+    "https://barriomeiggspormayor.cl/#BM234271": "linterna recargable: fotos 31-dic: linternas de mano (roja y negra; tipo martillo), sin trípode ni foco",
+    "https://barriomeiggspormayor.cl/#BM234267": "LINTERNA RECARGABLE: fotos 31-dic: linternas de mano (roja y negra; tipo martillo), sin trípode ni foco"
    }
   },
   {
@@ -14843,24 +14685,11 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 7990,
    "techo": 2471,
    "techo_sin_factura": 2076,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "LINTERNA LED MINI",
-     "c": 825,
-     "unitario": 825,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM234263",
-     "img": "https://barriomeiggspormayor.cl/images/product/linternaledmini_electronicachilepormayorspa_csi53496.webp",
-     "pts": 1.2,
-     "x": "(precio por Set) mini linternas llavero LED"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "piso": 7990,
    "piso_url": "https://listado.mercadolibre.cl/linterna-frontal-minera-816",
@@ -14872,6 +14701,9 @@
     "t": "Linterna Frontal Minera Hx-816 Alta Potencia Led Recargable",
     "v": 100,
     "origen": "CHILE"
+   },
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM234263": "LINTERNA LED MINI: set de mini linternas llavero, no una linterna frontal HX-816"
    }
   },
   {
@@ -14899,29 +14731,17 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 27252,
    "techo": 9677,
    "techo_sin_factura": 8132,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "FOCO LED",
-     "c": 3000,
-     "unitario": 3000,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM233460",
-     "img": "https://barriomeiggspormayor.cl/images/product/focoled_electronicachilepormayorspa_csi39783.webp",
-     "pts": 1.2,
-     "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco recargable",
     "https://comprasaqui.cl/foco-led-solar-recargable-108858": "FOCO LED SOLAR-RECARGABLE: es un foco solar de 20 led con sensor para muro, no un foco portátil de 1800W",
-    "https://chilemayoristas.cl/#CMA194160": "Foco led: el proveedor dice foco solar de 20 led con sensor de movimiento para exterior; el de MercadoLibre es foco recargable L-056 con USB y regulador"
+    "https://chilemayoristas.cl/#CMA194160": "Foco led: el proveedor dice foco solar de 20 led con sensor de movimiento para exterior; el de MercadoLibre es foco recargable L-056 con USB y regulador",
+    "https://barriomeiggspormayor.cl/#BM233460": "FOCO LED: ampolleta LED RGB con parlante, no un foco recargable L-056"
    },
    "distinto": {
     "p": 4890,
@@ -15129,42 +14949,19 @@
    "cat": "MLC440150",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 9490,
    "techo": 3796,
    "techo_sin_factura": 3276,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "DESTORNILLADOR PLANA",
-     "c": 1020,
-     "unitario": 1020,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM325289",
-     "img": "https://barriomeiggspormayor.cl/images/product/destornilladorplana_electroferreterochilepormayorspa_bri61310.webp",
-     "pts": 1.2,
-     "x": "DESTORNILLADOR PLANA 5*100MM"
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "DESTORNILLADOR PLANA",
-     "c": 1155,
-     "unitario": 1155,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM325290",
-     "img": "https://barriomeiggspormayor.cl/images/product/destornilladorplana_electroferreterochilepormayorspa_bri30399.webp",
-     "pts": 1.2,
-     "x": "DESTORNILLADOR PLANA 5*150MM"
-    }
-   ],
+   "prov": [],
    "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA332948": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
     "https://chilemayoristas.cl/#CMA332950": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
     "https://chilemayoristas.cl/#CMA332951": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
-    "https://chilemayoristas.cl/#CMA332949": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe"
+    "https://chilemayoristas.cl/#CMA332949": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
+    "https://barriomeiggspormayor.cl/#BM325289": "DESTORNILLADOR PLANA: es 1 destornillador plano suelto de 5x100 mm, no un juego de 12 de golpe",
+    "https://barriomeiggspormayor.cl/#BM325290": "DESTORNILLADOR PLANA: es 1 destornillador plano suelto de 5x150 mm, no un juego de 12 de golpe"
    },
    "piso": 9490,
    "piso_url": "https://listado.mercadolibre.cl/destornilladores-golpe-12-plana",
@@ -15924,10 +15721,19 @@
    "cat": "MLC175991",
    "com": 17.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 19980,
    "techo": 7992,
-   "techo_sin_factura": 6798
+   "techo_sin_factura": 6798,
+   "afuera_parecido": {
+    "c": 10234,
+    "url": "https://es.aliexpress.com/item/1005011741380979.html",
+    "nota": "vistazo 31-dic 19:25: el aviso más barato de mesa de rompecabezas de fieltro con 6 cajones y soporte, $10.234 con IVA, sin ventas a la vista (precio de lista, sin sumar envío de un bulto de 77x54 cm);",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.234 por unidad puesto en Chile (vistazo 31-dic 19:25: el aviso más barato de mesa de rompecabezas de fieltro con 6 cajones) y al precio del más vendido ($19.980) podría costar hasta $6.798; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC46279425",
@@ -15984,54 +15790,36 @@
    "cat": "MLC175991",
    "com": 17.0,
    "f": "2026-12-29",
-   "estado": "pista",
-   "venta": 12345,
-   "techo": 4544,
-   "techo_sin_factura": 3818,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Tapete Antideslizante",
-     "c": 1800,
-     "unitario": 1800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM274135",
-     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom4895_0.webp",
-     "pts": 1.2,
-     "x": "El Tapete Antideslizante para mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Tapete Antideslizante",
-     "c": 1800,
-     "unitario": 1800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM274136",
-     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom74010_0.webp",
-     "pts": 1.2,
-     "x": "El Tapete Antideslizante para Mascotas es una solución práctica y funcional para mantener el hogar más limpio, colores surtidos."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Tapete Antideslizante",
-     "c": 3000,
-     "unitario": 3000,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM274140",
-     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom89004_0.webp",
-     "pts": 1.2,
-     "x": "El Tapete Antideslizante para Mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
-    }
-   ],
+   "estado": "cerrado",
+   "venta": 10620,
+   "techo": 3742,
+   "techo_sin_factura": 3145,
+   "prov": [],
    "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA287752": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
     "https://chilemayoristas.cl/#CMA287748": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
     "https://chilemayoristas.cl/#CMA287747": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles"
-   }
+   },
+   "piso": 10620,
+   "piso_url": "https://listado.mercadolibre.cl/tapete-rompecabezas-113x-80cm",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos son tapetes enrollables para guardar rompecabezas de 2000 piezas (el título del barato no dice la medida; el nuestro 113x80 cm). Hay uno internacional a $10.052 (+500, MLC2060245778, INT) que no dice piezas. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC2071890577",
+    "t": "Puzzle Mat Alfombra Almacenamiento Rompecabezas 2000 Piezas",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "afuera_parecido": {
+    "c": 12257,
+    "url": "https://es.aliexpress.com/item/1005007025174839.html",
+    "nota": "visto 31-dic 19:25 en la búsqueda de tablas de rompecabezas: estera enrollable MaxRenard para hasta 1500 piezas (menos que 2000), $10.300 + IVA = $12.257, 957 vendidos, nota 4,6 con 95 reseñas; es el ",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $12.257 por unidad puesto en Chile (visto 31-dic 19:25 en la búsqueda de tablas de rompecabezas: estera enrollable MaxRenard p) y a $10.620, que es a lo que ya se vende, podría costar hasta $3.145; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC69342367",
@@ -16305,10 +16093,19 @@
    "cat": "MLC455516",
    "com": 16.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 12490,
    "techo": 4760,
-   "techo_sin_factura": 4000
+   "techo_sin_factura": 4000,
+   "afuera_parecido": {
+    "c": 7140,
+    "url": "https://es.aliexpress.com/item/1005010248197235.html",
+    "nota": "vistazo 31-dic 19:20: juego de solo 4 posavasos de pintura de diamantes a $7.140 con IVA (5 vendidos); el de 8 con soporte $6.902 (1005009655908758, 33 vendidos); los de 10 de madera parten en $8.568 ",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.140 por unidad puesto en Chile (vistazo 31-dic 19:20: juego de solo 4 posavasos de pintura de diamantes a $7.140 con IVA () y al precio del más vendido ($12.490) podría costar hasta $4.000; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC-3336955822",
@@ -16431,25 +16228,26 @@
    "cat": "MLC430445",
    "com": 12.0,
    "f": "2026-12-31",
-   "estado": "pista",
-   "venta": 22950,
-   "techo": 8396,
-   "techo_sin_factura": 7055,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "KIT DESABOLLADOR PROFESIONAL AUTO",
-     "c": 6500,
-     "unitario": 6500,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:51636",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/51636/1740411548Captura%20de%20pantalla%202025-02-24%20120900.png",
-     "pts": 1.2,
-     "stock": 11
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "estado": "afuera",
+   "venta": 22930,
+   "techo": 8385,
+   "techo_sin_factura": 7046,
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "piso": 22930,
+   "piso_url": "https://listado.mercadolibre.cl/desabollador-auto-ventosa-reparacion",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos son kits desabolladores de 77 piezas (títulos); los kits más baratos de la búsqueda ($8.720 +1000, $17.900 +100, $19.500 +100) no dicen cuántas piezas traen. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC2873723778",
+    "t": "Kit Ventosas Saca Golpes Repara Abolladuras Auto 77pcs",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "prov_no": {
+    "dropi:51636": "KIT DESABOLLADOR PROFESIONAL AUTO: foto de Dropi 51636 (31-dic): varilla en T con unas 18 ventosas azules de pegar, sin puente, martillo deslizante ni pistola d"
+   }
   },
   {
    "id": "MLCU3126924893",
@@ -16581,25 +16379,26 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "pista",
-   "venta": 9680,
-   "techo": 3872,
-   "techo_sin_factura": 3495,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "COLGADOR DE ROPA",
-     "c": 1800,
-     "unitario": 1800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288177",
-     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
-     "pts": 1.1,
-     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "estado": "duda",
+   "venta": 8298,
+   "techo": 3089,
+   "techo_sin_factura": 2596,
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM288177": "COLGADOR DE ROPA: set de perchas (10 por tarjeta), no un tendedero plegable"
+   },
+   "piso": 8298,
+   "piso_url": "https://listado.mercadolibre.cl/tendedero-colgador-secador-ropa",
+   "piso_fecha": "2026-12-31",
+   "igual": "duda",
+   "igual_nota": "el título del más vendido (Jby. Topy) no dice cuántos niveles ni la medida; lo más barato de la búsqueda con 100+ vendidos que parece tendedero de piso es el de 3 niveles a $8.298 (+10000) y uno plegable de balcón a $7.990 (+500, MLC29791853). Falta abrir la ficha. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC35340507",
+    "t": "Tendedero De Ropa Perchero Colgador Plegable 3 Niveles Hogar",
+    "v": 10000,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC54123634",
@@ -16641,25 +16440,24 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "pista",
-   "venta": 14441,
-   "techo": 5776,
-   "techo_sin_factura": 5503,
-   "prov": [
-    {
-     "de": "Dropi",
-     "n": "Organizador de Ropa Pequeña",
-     "c": 4000,
-     "unitario": 4000,
-     "por": 1,
-     "min": 1,
-     "url": "dropi:158810",
-     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/158810/d1e1e09b-7d4b-40d4-b267-ed4462936830.png",
-     "pts": 1.1,
-     "stock": 200
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "estado": "afuera",
+   "venta": 8298,
+   "techo": 3089,
+   "techo_sin_factura": 2596,
+   "prov": [],
+   "cruzado": "2026-12-31",
+   "piso": 8298,
+   "piso_url": "https://listado.mercadolibre.cl/tendedero-colgador-secador-ropa",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos son tendederos plegables de 3 niveles (títulos; medida y material sin abrir las fichas); leído 2026-12-31 en la búsqueda del tendedero colgador",
+   "rival": {
+    "id": "MLC35340507",
+    "t": "Tendedero De Ropa Perchero Colgador Plegable 3 Niveles Hogar",
+    "v": 10000,
+    "origen": "CHILE"
+   },
+   "local": "la pista de proveedor más barata cuesta $4.000"
   },
   {
    "id": "MLC31975815",
@@ -16782,9 +16580,9 @@
    "com": 11.0,
    "f": "2026-12-31",
    "estado": "pista",
-   "venta": 13471,
-   "techo": 5388,
-   "techo_sin_factura": 5066,
+   "venta": 8066,
+   "techo": 2910,
+   "techo_sin_factura": 2445,
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
@@ -16799,7 +16597,18 @@
      "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2026-12-31",
+   "piso": 8066,
+   "piso_url": "https://listado.mercadolibre.cl/colgador-retractil-ropa-vida",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos son tendederos retráctiles de pared de 4,2 m con cable de acero inoxidable (títulos); el barato es un aviso INTERNACIONAL (llega en semanas). En Chile, el mismo de 4,2 m negro a $8.970 (+100, MLC4135026394). Uno a $5.225 (+100) no dice el largo. Leído 2026-12-31",
+   "rival": {
+    "id": "MLCU4970323291",
+    "t": "Tendedero Retráctil Invisible 4.2 M Acero Inox",
+    "v": 100,
+    "origen": "INT"
+   }
   },
   {
    "id": "MLC-3989946344",
@@ -17290,7 +17099,7 @@
    "cat": "MLC455449",
    "com": 15.0,
    "f": "2026-12-31",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7198,
@@ -17305,7 +17114,15 @@
     "v": 500,
     "origen": "CHILE"
    },
-   "prov": []
+   "prov": [],
+   "afuera_parecido": {
+    "c": 26010,
+    "url": "https://es.aliexpress.com/item/1005013014813335.html",
+    "nota": "vistazo 31-dic 19:15: no hay pack de 10 cables armados con soquete E27; el más barato parecido es 1 portalámparas E27 con cable a $2.601 con IVA (81 vendidos, sin nota), 10 de esos = $26.010; un aviso",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $26.010 por unidad puesto en Chile (vistazo 31-dic 19:15: no hay pack de 10 cables armados con soquete E27; el más barato pare) y a $19.980, que es a lo que ya se vende, podría costar hasta $7.198; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC36322171",
@@ -17317,10 +17134,19 @@
    "cat": "MLC455449",
    "com": 15.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11309,
    "techo": 4332,
-   "techo_sin_factura": 3640
+   "techo_sin_factura": 3640,
+   "afuera_parecido": {
+    "c": 7140,
+    "url": "https://es.aliexpress.com/item/1005006336616094.html",
+    "nota": "31-dic 19:40: mismo tipo (base blanca de techo, rosca E27) pero solo 6 piezas: $6.000 + IVA = $7.140; 68 vendidos, nota 3,0 con 3 valoraciones (una queja: las abrazaderas del cable son malas y el cabl",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.140 por unidad puesto en Chile (31-dic 19:40: mismo tipo (base blanca de techo, rosca E27) pero solo 6 piezas: $6.000 + IV) y al precio del más vendido ($11.309) podría costar hasta $3.640; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC-1641575239",
@@ -17394,12 +17220,12 @@
   "categorias": 1566,
   "categorias_leidas": 81,
   "productos_guardados": 361,
-  "con_piso": 57,
-  "piso_confirmado": 31,
-  "en_duda": 23,
-  "pistas_abiertas": 33,
-  "para_buscar_afuera": 1,
-  "cerrados": 140,
+  "con_piso": 63,
+  "piso_confirmado": 36,
+  "en_duda": 24,
+  "pistas_abiertas": 21,
+  "para_buscar_afuera": 7,
+  "cerrados": 145,
   "a_la_mira": 0,
   "fuera_por_palabra": 135
  },
@@ -17452,7 +17278,7 @@
   },
   "2026-12-31": {
    "paginas": 10,
-   "busquedas": 15
+   "busquedas": 20
   }
  },
  "fuera": [

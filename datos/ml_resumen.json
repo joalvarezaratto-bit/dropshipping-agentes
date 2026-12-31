@@ -3,17 +3,17 @@
  "categorias": 1566,
  "categorias_leidas": 81,
  "productos_guardados": 361,
- "con_piso": 57,
- "piso_confirmado": 31,
- "en_duda": 23,
- "pistas_abiertas": 33,
- "para_buscar_afuera": 1,
- "cerrados": 140,
+ "con_piso": 63,
+ "piso_confirmado": 36,
+ "en_duda": 24,
+ "pistas_abiertas": 21,
+ "para_buscar_afuera": 7,
+ "cerrados": 145,
  "a_la_mira": 0,
  "fuera_por_palabra": 135,
  "uso_hoy": {
   "paginas": 10,
-  "busquedas": 15
+  "busquedas": 20
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 81,
+  "productos_medidos": 86,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 31,
+   "pocos datos": 34,
    "fria": 6
   },
   "duermen": 15,
@@ -166,6 +166,17 @@
     "falta": false
    },
    {
+    "n": "Juegos de Mesa y Cartas > Puzzles y Rompecabezas",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.51,
+    "t": "Tabla De Rompecabezas Inclinable Con Soporte Y 6 Cajone",
+    "costo": 10234,
+    "tope": 6798,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
     "n": "Herramientas Manuales > Sets de Herramientas",
     "estado": "pocos datos",
     "medidos": 1,
@@ -188,24 +199,13 @@
     "falta": false
    },
    {
-    "n": "Deportes y Fitness > Fitness y Musculación",
+    "n": "Arte y Manualidades > Kits de Pintura por Diamantes",
     "estado": "pocos datos",
-    "medidos": 7,
-    "veces": 1.85,
-    "t": "Set Mancuerna Ajustable 20kg Pesa Rusa, Barra Extensión Marc",
-    "costo": 15946,
-    "tope": 8641,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Adornos y Decoración del Hogar > Marcos para Fotos",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.85,
-    "t": "Marco Con Profundidad M-701 (30x30cm)",
-    "costo": 4618,
-    "tope": 2497,
+    "medidos": 1,
+    "veces": 1.78,
+    "t": "Kit 10pcs 5d Pintura Diamante Posavasos Estilo Mandala 10cm",
+    "costo": 7140,
+    "tope": 4000,
     "clase": "parecido",
     "falta": false
    }
@@ -305,15 +305,6 @@
    "url": "https://www.mercadolibre.cl/p/MLC53265618"
   },
   {
-   "id": "MLC41990441",
-   "t": "Árbol De Navidad Artificial Para Decoración 180cm Verde",
-   "p": 19980,
-   "piso": null,
-   "v": 5000,
-   "estado": "pista",
-   "url": "https://www.mercadolibre.cl/p/MLC41990441"
-  },
-  {
    "id": "MLC45499727",
    "t": "Foco LED Solar 400 W EOLAND Exterior con Sensor Movimiento y Control Remoto",
    "p": 12590,
@@ -348,6 +339,15 @@
    "v": 1000,
    "estado": "duda",
    "url": "https://www.mercadolibre.cl/up/MLCU3375800103"
+  },
+  {
+   "id": "MLCU3280452240",
+   "t": "Foco Solar Exterior 800w Sensor Movimiento+soporte Con Mando",
+   "p": 15015,
+   "piso": 4990,
+   "v": 5000,
+   "estado": "duda",
+   "url": "https://www.mercadolibre.cl/up/MLCU3280452240"
   }
  ],
  "ultimos": [
