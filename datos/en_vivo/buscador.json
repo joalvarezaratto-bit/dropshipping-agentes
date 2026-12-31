@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Reviso tareas pendientes y candidatos sin precio de Chile",
- "actualizado": "2026-12-31T22:12:10Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: ningún producto espera proveedor, no hay candidatos nuevos ni tareas asignadas",
+ "actualizado": "2026-12-31T22:12:25Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -229,8 +229,8 @@
   },
   {
    "inicio": "2026-12-31T22:12:10Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T22:12:25Z",
+   "resumen": "Sin pendientes: ningún producto espera proveedor, no hay candidatos nuevos ni tareas asignadas",
    "pasos": [
     {
      "hora": "2026-12-31T22:12:10Z",
