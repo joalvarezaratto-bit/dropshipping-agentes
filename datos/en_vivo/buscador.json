@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Reviso tareas pendientes y candidatos sin proveedor",
- "actualizado": "2026-12-31T14:31:28Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: ningún producto espera proveedor, los 44 candidatos ya están juzgados y no hay tareas asignadas",
+ "actualizado": "2026-12-31T14:31:43Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -218,8 +218,8 @@
   },
   {
    "inicio": "2026-12-31T14:31:28Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T14:31:43Z",
+   "resumen": "Sin pendientes: ningún producto espera proveedor, los 44 candidatos ya están juzgados y no hay tareas asignadas",
    "pasos": [
     {
      "hora": "2026-12-31T14:31:28Z",
