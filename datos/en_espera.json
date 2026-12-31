@@ -731,7 +731,7 @@
    "id": "E-041",
    "nombre": "Rasuradora facial de bolsillo doble lámina (tipo Daily Shaver, My cocos)",
    "anotado": "2026-12-25",
-   "revisar": "2026-12-31",
+   "revisar": "2027-01-14",
    "motivo": "falta que My cocos cumpla 60 días de anuncios (23+ desde 2026-10-28, $49.990) para la excepción 'tienda comprobada' y un aviso de afuera del mismo modelo con ventas: en AliExpress las mini de doble cabezal van de $7.735 a $12.971 con IVA y la única con ventas (466, nota 4,9) cuesta $11.662 (https://es.aliexpress.com/item/1005010285347958.html, 2026-12-25) contra tope $8.800. MercadoLibre: parecidas $2.625-10.967 (RIESGO, 2026-12-23)",
    "buscar": "mycocos.cl",
    "pais": "CL",
@@ -741,6 +741,10 @@
     {
      "fecha": "2026-12-28",
      "resultado": "otra vez 2026-12-31: My cocos ya cumple la excepción de tienda comprobada (21+ anuncios de la Daily Shaver, el más antiguo del 2026-10-28 = 61 días; precio hoy $53.990, https://mycocos.cl/products/rasuradora-facial-daily-shaver, leído 2026-12-28). Sigue faltando un aviso de afuera del mismo modelo con ventas a $8.800 o menos: AliExpress en pausa hasta 30-dic, Alibaba pidió verificación, Dropi y mayoristas no la tienen"
+    },
+    {
+     "fecha": "2026-12-31",
+     "resultado": "otra vez 2027-01-14: My cocos ya cumple 60+ días (7+ anuncios de la Daily Shaver desde 2026-08-14, leído 2026-12-31 en la Biblioteca de Meta CL), pero sigue faltando un aviso de afuera del mismo modelo con ventas a ≤ $8.800 (el 25-dic costaba $11.662); no se volvió a mirar AliExpress hoy"
     }
    ]
   },
@@ -1057,6 +1061,18 @@
    "buscar": "shopytic.org",
    "pais": "CL",
    "url": "https://shopytic.org/products/guardabarro",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-063",
+   "nombre": "Limpiador de oídos con cámara WiFi (otoscopio), pack x2 (anunciantes 206)",
+   "anotado": "2026-12-31",
+   "revisar": "2027-01-14",
+   "motivo": "falta proveedor a ≤ $5.900 c/u. Chile TendFlux lo vende a $29.990 con 5+ anuncios desde 2026-10-09 (https://tendflux.store/products/otoscopio-limpiador-oidos-luz-camara-hd). Costos leídos el 2026-12-31: Dropi $7.990 (ids 48269 y 34665); AliExpress con ventas $6.426 con IVA (117 vendidos, nota 4,9, https://es.aliexpress.com/item/1005008805697748.html) y $6.545 (nota 4,6, 515 reseñas, https://es.aliexpress.com/item/1005008853247744.html). Pack x2 a $53.990 con $6.426 c/u: gana 25% en el escenario medio pero pierde $3.853 en el malo (límite $3.000). MercadoLibre: el mismo tipo desde $5.650 con 100+ vendidos (https://listado.mercadolibre.cl/otoscopio-limpiador-oidos-camara): RIESGO por excepción tienda comprobada. No se compararon fotos ni piezas del modelo de TendFlux con los de afuera",
+   "buscar": "tendflux.store",
+   "pais": "CL",
+   "url": "https://tendflux.store/products/otoscopio-limpiador-oidos-luz-camara-hd",
    "estado": "esperando",
    "historial": []
   }

@@ -1903,6 +1903,46 @@
     }
    ],
    "excepcion": "tienda comprobada: Pulpería Urbana (página Casa practica chile)"
+  },
+  {
+   "nombre": "Limpiador de oídos con cámara (otoscopio WiFi)",
+   "fecha": "2026-12-31",
+   "nuestro_precio": 29990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 5650,
+   "rival": {
+    "mismo_modelo": "si",
+    "precio": 5650,
+    "unidades": 1,
+    "url": "https://listado.mercadolibre.cl/otoscopio-limpiador-oidos-camara"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "si",
+     "precio": 5650,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/otoscopio-limpiador-oidos-camara"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 6690,
+     "unidades": 1,
+     "url": "https://listado.mercadolibre.cl/otoscopio-limpiador-oidos-camara"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Chile TendFlux",
+     "precio": 29990,
+     "unidades": 1,
+     "desde": "2026-10-09",
+     "anuncios": 5,
+     "url": "https://tendflux.store/products/otoscopio-limpiador-oidos-luz-camara-hd",
+     "falta": []
+    }
+   ],
+   "excepcion": "tienda comprobada: Chile TendFlux"
   }
  ]
 }
