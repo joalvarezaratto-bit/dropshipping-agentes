@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-27T21:32:17Z",
@@ -345,8 +345,8 @@
   },
   {
    "inicio": "2026-12-31T12:48:10Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T13:43:53Z",
+   "resumen": "Ronda de MercadoLibre: 18 más vendidos guardados, 5 cerrados, ninguno a la mira",
    "pasos": [
     {
      "hora": "2026-12-31T12:48:10Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "Confirmando precios en MercadoLibre de lo que el vistazo no descartó",
- "actualizado": "2026-12-31T13:22:55Z"
+ "haciendo": "Ronda de MercadoLibre: 18 más vendidos guardados, 5 cerrados, ninguno a la mira",
+ "actualizado": "2026-12-31T13:43:53Z"
 }
