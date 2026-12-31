@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T00:32:18Z",
@@ -345,8 +345,8 @@
   },
   {
    "inicio": "2026-12-31T15:48:26Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T18:09:05Z",
+   "resumen": "Sin candidatos: otoscopio con cámara a la lista de espera (falta proveedor más barato). Chrome falló y la ronda quedó a medias",
    "pasos": [
     {
      "hora": "2026-12-31T15:48:26Z",
@@ -359,6 +359,6 @@
    ]
   }
  ],
- "haciendo": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios de Meta",
- "actualizado": "2026-12-31T15:48:36Z"
+ "haciendo": "Sin candidatos: otoscopio con cámara a la lista de espera (falta proveedor más barato). Chrome falló y la ronda quedó a medias",
+ "actualizado": "2026-12-31T18:09:05Z"
 }
