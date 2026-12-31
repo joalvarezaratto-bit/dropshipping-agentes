@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T06:53:15Z",
@@ -341,8 +341,8 @@
   },
   {
    "inicio": "2026-12-31T21:53:49Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2026-12-31T23:19:21Z",
+   "resumen": "Ronda de MercadoLibre: 5 productos cerrados por costo afuera, 5 pisos confirmados, ninguno a la mira",
    "pasos": [
     {
      "hora": "2026-12-31T21:53:49Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: parto del mayorista y busco a cuánto se vende",
- "actualizado": "2026-12-31T23:04:00Z"
+ "haciendo": "Ronda de MercadoLibre: 5 productos cerrados por costo afuera, 5 pisos confirmados, ninguno a la mira",
+ "actualizado": "2026-12-31T23:19:21Z"
 }
