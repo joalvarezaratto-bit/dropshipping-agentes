@@ -1,19 +1,19 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-31",
  "categorias": 1566,
- "categorias_leidas": 71,
- "productos_guardados": 308,
- "con_piso": 49,
- "piso_confirmado": 25,
- "en_duda": 21,
- "pistas_abiertas": 27,
+ "categorias_leidas": 75,
+ "productos_guardados": 335,
+ "con_piso": 54,
+ "piso_confirmado": 29,
+ "en_duda": 22,
+ "pistas_abiertas": 32,
  "para_buscar_afuera": 2,
- "cerrados": 124,
+ "cerrados": 129,
  "a_la_mira": 0,
- "fuera_por_palabra": 132,
+ "fuera_por_palabra": 134,
  "uso_hoy": {
-  "paginas": 12,
-  "busquedas": 20
+  "paginas": 4,
+  "busquedas": 5
  },
  "tope_dia": {
   "paginas": 10,
@@ -35,12 +35,7 @@
   }
  },
  "freno_ali": {
-  "pausa": {
-   "desde": "2026-12-27T18:39",
-   "hasta": "2026-12-30T18:39",
-   "que": "ventana «Arrastra el deslizador para verificar» al abrir el aviso 1005012378522524 (extractor de rodamientos), a las 18:50 del 27-dic, después de 4 búsquedas y ",
-   "horas": 72
-  },
+  "pausa": null,
   "ultima": {
    "desde": "2026-12-27T18:39",
    "hasta": "2026-12-30T18:39",
@@ -51,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 70,
+  "productos_medidos": 74,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 21,
+   "pocos datos": 24,
    "fria": 6
   },
   "duermen": 15,
@@ -112,6 +107,17 @@
     "t": "Vinilo Para Vidrio Films Empavonado Autoadhesivo Ventana 3m",
     "costo": 3464,
     "tope": 2534,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Herramientas Manuales > Extracción",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.39,
+    "t": "Kit Extractor Rotulas Y Terminales De Direccion 5 Pcs",
+    "costo": 12614,
+    "tope": 9098,
     "clase": "parecido",
     "falta": false
    },
@@ -193,25 +199,14 @@
     "falta": false
    },
    {
-    "n": "Hogar y Muebles > Cocina y Menaje",
-    "estado": "pocos datos",
-    "medidos": 3,
-    "veces": 1.94,
-    "t": "Juego Bateria Cocina Granito Antiadherente Olla Sarten 10pcs",
-    "costo": 39151,
-    "tope": 20186,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Componentes Electrónicos > Conectores",
+    "n": "Cuidado del Hogar y Lavandería > Accesorios para Lavandería",
     "estado": "pocos datos",
     "medidos": 1,
-    "veces": 1.96,
-    "t": "Set 100 Conectores Eléctrico Rápido Tipo Wago 3 Entradas",
-    "costo": 6307,
-    "tope": 3215,
-    "clase": "igual",
+    "veces": 1.89,
+    "t": "Tendedero Colgador De Ropa Retractil De Pared Que Se Esconde",
+    "costo": 14280,
+    "tope": 7551,
+    "clase": "parecido",
     "falta": false
    }
   ]

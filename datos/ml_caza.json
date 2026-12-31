@@ -325,7 +325,12 @@
   "MLC436100": {
    "n": "Hogar y Muebles > Cuidado del Hogar y Lavandería > Accesorios para Lavandería",
    "nivel": 3,
-   "total": 131411
+   "total": 131411,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 18,
+   "fuera_por_precio": 1,
+   "utiles": 17
   },
   "MLC436108": {
    "n": "Hogar y Muebles > Cuidado del Hogar y Lavandería > Control de Plagas",
@@ -1039,7 +1044,12 @@
   "MLC455257": {
    "n": "Herramientas > Herramientas Manuales > Albañilería",
    "nivel": 3,
-   "total": 71413
+   "total": 71413,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 15,
+   "fuera_por_precio": 13,
+   "utiles": 2
   },
   "MLC440340": {
    "n": "Herramientas > Herramientas Manuales > Alicates",
@@ -1109,7 +1119,12 @@
   "MLC162133": {
    "n": "Herramientas > Herramientas Manuales > Prensas Sargento",
    "nivel": 3,
-   "total": 55604
+   "total": 55604,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 15,
+   "fuera_por_precio": 12,
+   "utiles": 3
   },
   "MLC440150": {
    "n": "Herramientas > Herramientas Manuales > Sets de Herramientas",
@@ -1124,7 +1139,12 @@
   "MLC430445": {
    "n": "Herramientas > Herramientas Manuales > Sopapas Ventosas",
    "nivel": 3,
-   "total": 37220
+   "total": 37220,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 13,
+   "fuera_por_precio": 5,
+   "utiles": 5
   },
   "MLC162127": {
    "n": "Herramientas > Herramientas Manuales > Sopletes",
@@ -8352,7 +8372,7 @@
      "x": "Espejo maquillaje aumento"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -8630,7 +8650,7 @@
     "f": "2026-12-23",
     "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
    },
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246809": "estante organizador: ficha y foto vistas el 2026-12-23: es un organizador de ropa colgante de tela con cierre, 6 niveles, 120x30x30 cm; no una repisa extensible"
    }
@@ -8790,7 +8810,7 @@
      "x": "Toalla de baño gris claro de 70x140cm"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque unas toallas del mayorista eran de microfibra y más chicas; las de algodón de 500 g nunca se revisaron (la de 70×140 que queda como pista no dice material ni gramaje)"
@@ -9028,7 +9048,7 @@
      "x": "(precio por Set) Pequeños árboles artificiales ideales para decorar espacios interiores como hogares u oficinas."
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC54515364",
@@ -9234,7 +9254,7 @@
      "stock": 319
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9299,7 +9319,7 @@
      "x": "<span style="
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado eran luces de 30 LED; la cinta RGB con wifi de 10 metros nunca se revisó"
@@ -9458,7 +9478,7 @@
      "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 9980,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9561,7 +9581,7 @@
      "stock": 4763
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9867,7 +9887,7 @@
      "x": "CARGADOR DE BATERIA DE 9*4CM"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado era un cargador chico de 9 cm; el cargador de batería de auto nunca se revisó (ojo: enchufe de 220 V, pide certificado SEC)"
@@ -9932,7 +9952,7 @@
      "stock": 1
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -9993,10 +10013,10 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
-   "venta": 12990,
-   "techo": 5196,
-   "techo_sin_factura": 4460,
+   "estado": "duda",
+   "venta": 8419,
+   "techo": 2882,
+   "techo_sin_factura": 2422,
    "prov": [
     {
      "de": "comprasaqui.cl",
@@ -10047,9 +10067,20 @@
      "x": "MEDIDAS: 79mm X 64mm"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133253": "CARGADOR DE BATERÍA: ficha y foto vistas el 2026-12-23: cargador de pilas AA/AAA de 94x42 mm, no un cargador de batería de auto"
+   },
+   "piso": 8419,
+   "piso_url": "https://listado.mercadolibre.cl/cargador-bateria-12v-6a",
+   "piso_fecha": "2026-12-31",
+   "igual": "duda",
+   "igual_nota": "los dos son cargadores inteligentes de 12 V y 6 A para auto y moto; el más vendido dice 'reparación por pulso' y el barato no lo dice en el título: falta abrir las dos fichas. Otros 12V 6A con +1000: $8.744, $9.020, $9.690. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC46003527",
+    "t": "Cargador de Batería Inteligente Valerius 12V 6A Pantalla LCD Auto Moto",
+    "v": 1000,
+    "origen": "CHILE"
    }
   },
   {
@@ -10187,7 +10218,7 @@
      "x": "MEDIDAS: 95mm X 61mm"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC63898766",
@@ -10344,7 +10375,7 @@
      "stock": 231
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -11060,7 +11091,7 @@
      "stock": 198
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -11570,7 +11601,7 @@
      "x": "CORTINA ROLLER DUO BLACK-OUT BEIGE OSCURO"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC25823931",
@@ -11945,7 +11976,7 @@
      "x": "1 SET · se vende en paquete de 12 a $24,960"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLCU3677294596",
@@ -11975,7 +12006,7 @@
      "x": "SE ENVIAN COLORES SURTIDOS"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://comprasaqui.cl/caja-organizadora-153698": "CAJA ORGANIZADORA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
     "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
@@ -12055,7 +12086,7 @@
      "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC78732501",
@@ -12443,7 +12474,7 @@
      "x": "Marco de fotos de plástico"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
     "https://chilemayoristas.cl/#CMA209041": "Marco de fotos: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más",
@@ -12592,7 +12623,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLCU4222773153",
@@ -12658,7 +12689,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLCU5634298159",
@@ -13259,7 +13290,7 @@
      "x": "(precio por Set) MEDIDAS: 12cm X 7cm"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
     "https://chilemayoristas.cl/#CMA133218": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
@@ -13715,7 +13746,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13787,7 +13818,7 @@
      "x": "Color: Gris Oscuro"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206952": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13859,7 +13890,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13931,7 +13962,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar",
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -14048,7 +14079,7 @@
      "x": "Color: Gris Claro"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 6690,
    "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
    "piso_fecha": "2026-12-29",
@@ -14140,7 +14171,7 @@
      "x": "Color: Beige"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 6690,
    "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
    "piso_fecha": "2026-12-29",
@@ -14208,7 +14239,7 @@
      "x": "Color: Beige"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC25874741",
@@ -14567,7 +14598,7 @@
      "x": "linterna multifuncional tipo martillo"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "piso": 10352,
    "piso_url": "https://listado.mercadolibre.cl/foco-linterna-led-recargable-tripode",
    "piso_fecha": "2026-12-29",
@@ -14664,7 +14695,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "dropi:18678": "LINTERNA RECARGABLE LARGO ALCANCE: Dropi 18678 es una linterna plástica de 4 LED con luz lateral COB; la de MercadoLibre es táctica de aluminio con zoom y láser",
     "https://comprasaqui.cl/linterna-recargable-multifuncional-124122": "LINTERNA RECARGABLE MULTIFUNCIONAL: Dropi 21890 es una mini linterna con mosquetón y luz lateral; no es la táctica de aluminio con zoom de 17,4 cm"
@@ -14745,7 +14776,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "dropi:21890": "Linterna Láser Táctica Recargable LED: Dropi 21890 es una mini linterna con mosquetón; no es una táctica con zoom"
    },
@@ -14789,7 +14820,18 @@
      "x": "(precio por Set) mini linternas llavero LED"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31",
+   "piso": 7990,
+   "piso_url": "https://listado.mercadolibre.cl/linterna-frontal-minera-816",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "mismo modelo HX-816 en los tres avisos, todos a $7.990; las de $2.950 a $5.980 son otros modelos (8 leds, cintillo simple, sensor). Leído 2026-12-31",
+   "rival": {
+    "id": "MLC4587010144",
+    "t": "Linterna Frontal Minera Hx-816 Alta Potencia Led Recargable",
+    "v": 100,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC53757745",
@@ -14834,7 +14876,7 @@
      "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA246632": "FOCO LED: es una ampolleta RGB con parlante, no un foco recargable",
     "https://comprasaqui.cl/foco-led-solar-recargable-108858": "FOCO LED SOLAR-RECARGABLE: es un foco solar de 20 led con sensor para muro, no un foco portátil de 1800W",
@@ -14924,7 +14966,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC75480736",
@@ -15067,12 +15109,23 @@
      "x": "DESTORNILLADOR PLANA 5*150MM"
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA332948": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
     "https://chilemayoristas.cl/#CMA332950": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
     "https://chilemayoristas.cl/#CMA332951": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe",
     "https://chilemayoristas.cl/#CMA332949": "DESTORNILLADOR PLANA: el proveedor vende 1 destornillador plano suelto; el de MercadoLibre es un juego de 12 de golpe"
+   },
+   "piso": 9490,
+   "piso_url": "https://listado.mercadolibre.cl/destornilladores-golpe-12-plana",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos: juego de 12 destornilladores de golpe, cruz y paleta, imantados; títulos no dicen el acero (fichas sin abrir). Los más baratos son de 4 y 6 piezas ($4.383, $5.490, $6.950): traen menos. Leído 2026-12-31",
+   "rival": {
+    "id": "MLCU3915746807",
+    "t": "Set 12 Destornillador De Golpe Impacto Imantados Cruz Paleta",
+    "v": 100,
+    "origen": "CHILE"
    }
   },
   {
@@ -15130,7 +15183,7 @@
    "cat": "MLC440340",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 7890,
    "techo": 2680,
    "techo_sin_factura": 2252,
@@ -15145,7 +15198,15 @@
     "v": 5000,
     "origen": "CHILE"
    },
-   "prov": []
+   "prov": [],
+   "afuera_parecido": {
+    "c": 7021,
+    "url": "https://es.aliexpress.com/item/1005012849869986.html",
+    "nota": "solo el alicate HSC8 6-4 de trinquete, SIN las 1200 terminales (trae menos), nota 4,9 con 322 reseñas; el juego HSC8 con 1200 terminales cuesta $17.255 con IVA (1005005628747818, 224 vendidos, 4,8); l",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.021 por unidad puesto en Chile (solo el alicate HSC8 6-4 de trinquete, SIN las 1200 terminales (trae menos), nota 4,9 con ) y a $7.890, que es a lo que ya se vende, podría costar hasta $2.252; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3400301328",
@@ -15202,10 +15263,19 @@
    "cat": "MLC440340",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 26326,
    "techo": 10165,
-   "techo_sin_factura": 8542
+   "techo_sin_factura": 8542,
+   "afuera_parecido": {
+    "c": 18921,
+    "url": "https://es.aliexpress.com/item/1005006826447923.html",
+    "nota": "alicate hidráulico YQK-70 de 10 T, 4-70 mm2 (el mismo tipo), 49 vendidos, nota 4,5; los demás YQK-70 de $22.134 a $31.297 con IVA; leído 2026-12-31",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $18.921 por unidad puesto en Chile (alicate hidráulico YQK-70 de 10 T, 4-70 mm2 (el mismo tipo), 49 vendidos, nota 4,5; los de) y al precio del más vendido ($26.326) podría costar hasta $8.542; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3831443789",
@@ -15631,7 +15701,7 @@
      "x": "(precio por Set) extractor de tornillos ,Cada set de 5 unidad -"
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC25906743",
@@ -15658,10 +15728,19 @@
    "cat": "MLC455260",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 27590,
    "techo": 10827,
-   "techo_sin_factura": 9098
+   "techo_sin_factura": 9098,
+   "afuera_parecido": {
+    "c": 12614,
+    "url": "https://es.aliexpress.com/item/1005007902328184.html",
+    "nota": "juego de 5 separadores de rótula tipo horquilla (la versión más simple del kit de 5), 35 vendidos; los kits de 5 con extractores van de $21.777 a $34.986 con IVA; leído 2026-12-31",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $12.614 por unidad puesto en Chile (juego de 5 separadores de rótula tipo horquilla (la versión más simple del kit de 5), 35 v) y al precio del más vendido ($27.590) podría costar hasta $9.098; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3750768545",
@@ -15865,7 +15944,7 @@
      "x": "El Tapete Antideslizante para Mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
     }
    ],
-   "cruzado": "2026-12-29",
+   "cruzado": "2026-12-31",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA287752": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
     "https://chilemayoristas.cl/#CMA287748": "Tapete Antideslizante: es un tapete antideslizante para mascotas (lo dice su descripción), no un tapete enrollable de 113x80 cm para armar puzzles",
@@ -16036,7 +16115,7 @@
      "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLC38940771",
@@ -16132,7 +16211,7 @@
      "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
     }
    ],
-   "cruzado": "2026-12-29"
+   "cruzado": "2026-12-31"
   },
   {
    "id": "MLCU53839771",
@@ -16148,21 +16227,553 @@
    "venta": 12490,
    "techo": 4760,
    "techo_sin_factura": 4000
+  },
+  {
+   "id": "MLC-3336955822",
+   "t": "Llana De Enlucido De Acero Inoxidable Curva Apoyo Hormigon",
+   "p": 8203,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 10,
+   "cat": "MLC455257",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 8203,
+   "techo": 2918,
+   "techo_sin_factura": 2452
+  },
+  {
+   "id": "MLC54075334",
+   "t": "Kit Nivelador Cerámicos / 100 Cuñas + 100 Clips 3mm + Alicat",
+   "p": 8599,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 12,
+   "cat": "MLC455257",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "cerrado",
+   "venta": 7219,
+   "techo": 2168,
+   "techo_sin_factura": 1822,
+   "piso": 7219,
+   "piso_url": "https://listado.mercadolibre.cl/kit-nivelador-ceramicos-100-cuñas-100-clips",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "los dos: 100 cuñas + clips + alicate; el barato no dice cuántos clips en el título (ficha sin abrir). El de $6.990 trae 100 cuñas + 100 clips SIN alicate (menos). Leído 2026-12-31",
+   "rival": {
+    "id": "MLCU3036252086",
+    "t": "Kit Niveladores De Cerámico Piso 100 Cuñas + Clips + Alicate",
+    "v": 1000,
+    "origen": "CHILE"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: en MercadoLibre el mismo producto más barato que ya vende está a $7.219 (Kit Niveladores De Cerámico Piso 100 Cuñas + Clips); a ese precio puede costar hasta $2.168"
+  },
+  {
+   "id": "MLCU13626599",
+   "t": "Pack 2 Prensas Rápidas Para Madera 12 Pulgadas (30 Cms)",
+   "p": 7999,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 2,
+   "cat": "MLC162133",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "afuera",
+   "venta": 7999,
+   "techo": 2763,
+   "techo_sin_factura": 2322,
+   "piso": 7999,
+   "piso_url": "https://listado.mercadolibre.cl/pack-2-prensas-rapidas-madera-12-pulgadas",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "misma prensa rápida de 12 pulgadas (30 cm) vendida de a 1 a $4.493: dos cuestan $8.986, más que el pack de 2 a $7.999; material no dicho en los títulos. Leído 2026-12-31",
+   "rival": {
+    "id": "MLC52237723",
+    "t": "Prensa Rápida Para Madera 12 Pulgadas (30 Cms)",
+    "v": 100,
+    "origen": "CHILE",
+    "p": 4493,
+    "por": 2
+   },
+   "prov": []
+  },
+  {
+   "id": "MLCU423877145",
+   "t": "Set De 4 Prensas Sargento De Tubo De 3/4",
+   "p": 34990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 13,
+   "cat": "MLC162133",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 34990,
+   "techo": 13996,
+   "techo_sin_factura": 12357
+  },
+  {
+   "id": "MLC63230051",
+   "t": "Pack de 2 Soportes Telescópicos Ajustables para Armario, de 30 a 59 cm",
+   "p": 23740,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 15,
+   "cat": "MLC162133",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 23740,
+   "techo": 8810,
+   "techo_sin_factura": 7403
+  },
+  {
+   "id": "MLC53223779",
+   "t": "Kit Desabollador Auto P/ventosa Reparación Abolladuras 77pcs",
+   "p": 22950,
+   "v": 500,
+   "nota": 4.6,
+   "pos": 2,
+   "cat": "MLC430445",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 22950,
+   "techo": 8396,
+   "techo_sin_factura": 7055,
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "KIT DESABOLLADOR PROFESIONAL AUTO",
+     "c": 6500,
+     "unitario": 6500,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:51636",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/51636/1740411548Captura%20de%20pantalla%202025-02-24%20120900.png",
+     "pts": 1.2,
+     "stock": 11
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLCU3126924893",
+   "t": "Kit Ventosas Saca Golpes Repara Abolladuras Auto 77pcs",
+   "p": 22930,
+   "v": 100,
+   "nota": 4.5,
+   "pos": 5,
+   "cat": "MLC430445",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 22930,
+   "techo": 8385,
+   "techo_sin_factura": 7046
+  },
+  {
+   "id": "MLC46087400",
+   "t": "Ventosa Sopapa Doble Inomax Para Vidrios Ceramicos Porcelanatos 2 Bocas Carga 85 Kg",
+   "p": 8477,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 8,
+   "cat": "MLC430445",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 8477,
+   "techo": 3127,
+   "techo_sin_factura": 2628
+  },
+  {
+   "id": "MLC74068171",
+   "t": "Pack 2 Ventosas, Succionador Para Vidrio De 3 Chupones 155kg",
+   "p": 18899,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC430445",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 18899,
+   "techo": 7559,
+   "techo_sin_factura": 7321
+  },
+  {
+   "id": "MLC73615748",
+   "t": "Kit Quita Abolladuras Lullaby de 78 Piezas para Auto y Superficies Metálicas",
+   "p": 28990,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 13,
+   "cat": "MLC430445",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 28990,
+   "techo": 11561,
+   "techo_sin_factura": 9715
+  },
+  {
+   "id": "MLC35340507",
+   "t": "Tendedero De Ropa Perchero Colgador Plegable 3 Niveles Hogar",
+   "p": 8298,
+   "v": 10000,
+   "nota": 4.3,
+   "pos": 1,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 8298,
+   "techo": 3089,
+   "techo_sin_factura": 2596
+  },
+  {
+   "id": "MLC63342115",
+   "t": "Tendedero EOLAND Plegable y Extensible de Metal con Alas para Ropa",
+   "p": 35990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 35990,
+   "techo": 14396,
+   "techo_sin_factura": 13157
+  },
+  {
+   "id": "MLC75630538",
+   "t": "Tendedero Ropa Perchero Plegable Colgador De 3 Niveles Secar Blanco y azul",
+   "p": 11306,
+   "v": 1000,
+   "nota": 4.5,
+   "pos": 3,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 11306,
+   "techo": 4522,
+   "techo_sin_factura": 4091
+  },
+  {
+   "id": "MLC51530982",
+   "t": "Tendedero de ropa Haiton TB-019 de pie",
+   "p": 12295,
+   "v": 1000,
+   "nota": 4.0,
+   "pos": 4,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 12295,
+   "techo": 4918,
+   "techo_sin_factura": 4536
+  },
+  {
+   "id": "MLC23568910",
+   "t": "Tendedero Colgador Secador De Ropa Plegable Jby. Topy",
+   "p": 9680,
+   "v": 10000,
+   "nota": 4.3,
+   "pos": 5,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 9680,
+   "techo": 3872,
+   "techo_sin_factura": 3495,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "COLGADOR DE ROPA",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288177",
+     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
+     "pts": 1.1,
+     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLC54123634",
+   "t": "Tendedero Plegable Beiti Acero Inoxidable Premium 170cm Gris Oscuro 50kg",
+   "p": 37960,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 6,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 37960,
+   "techo": 15184,
+   "techo_sin_factura": 14044
+  },
+  {
+   "id": "MLC38710436",
+   "t": "Tabla De Planchar Básica Hojas 106x30 Cm Color Verde",
+   "p": 21990,
+   "v": 1000,
+   "nota": 4.5,
+   "pos": 7,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 21990,
+   "techo": 8154,
+   "techo_sin_factura": 6852
+  },
+  {
+   "id": "MLCU3527629779",
+   "t": "Tendedero Organizador 3 Niveles Colgador Ropa Plegable",
+   "p": 14441,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 8,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 14441,
+   "techo": 5776,
+   "techo_sin_factura": 5503,
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Organizador de Ropa Pequeña",
+     "c": 4000,
+     "unitario": 4000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:158810",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/158810/d1e1e09b-7d4b-40d4-b267-ed4462936830.png",
+     "pts": 1.1,
+     "stock": 200
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLC31975815",
+   "t": "Tendedero Colgador De Ropa Plegable Resistente Azul",
+   "p": 10174,
+   "v": 10000,
+   "nota": 3.9,
+   "pos": 9,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 10174,
+   "techo": 4069,
+   "techo_sin_factura": 3581,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "COLGADOR DE ROPA",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288177",
+     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
+     "pts": 1.1,
+     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLC80800538",
+   "t": "Tendedero Ropa Retráctil Plegable Pared TIVASA 80cm Negro 5 Barras Colgador Mural Extensib",
+   "p": 16990,
+   "v": 100,
+   "nota": 4.5,
+   "pos": 10,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 16990,
+   "techo": 6796,
+   "techo_sin_factura": 6651
+  },
+  {
+   "id": "MLC66113012",
+   "t": "Tendedero De Ropa Plegable Retráctil De Pared 80cm Plateado",
+   "p": 14510,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 11,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 14510,
+   "techo": 5804,
+   "techo_sin_factura": 5534
+  },
+  {
+   "id": "MLC50597480",
+   "t": "Tendedero Colgador De Ropa Retractil De Pared Que Se Esconde Color Blanco",
+   "p": 18990,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 12,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "cerrado",
+   "venta": 18990,
+   "techo": 7596,
+   "techo_sin_factura": 7551,
+   "afuera_parecido": {
+    "c": 14280,
+    "url": "https://es.aliexpress.com/item/1005013307499734.html",
+    "nota": "tendedero retráctil invisible de pared de una sola cuerda (la forma más simple), 1 vendido; el siguiente igual cuesta $15.589 con IVA (1005009288791936, nota 4,6, 192 reseñas); el de $4.552 es una cue",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $14.280 por unidad puesto en Chile (tendedero retráctil invisible de pared de una sola cuerda (la forma más simple), 1 vendido) y al precio del más vendido ($18.990) podría costar hasta $7.551; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLC-2660917684",
+   "t": "Tendedero Ropa Plegable Abatible Retractil Plegable Economic",
+   "p": 17497,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 13,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 17497,
+   "techo": 6998,
+   "techo_sin_factura": 6879
+  },
+  {
+   "id": "MLC47620977",
+   "t": "Colgador Retráctil Ropa Vida Buenas Acero Inoxidable 4.2m Negro",
+   "p": 13471,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 14,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 13471,
+   "techo": 5388,
+   "techo_sin_factura": 5066,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "COLGADOR DE ROPA",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288177",
+     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
+     "pts": 1.2,
+     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLC-3989946344",
+   "t": "Tendedero Ropa Plegable Abatible Retractil Plegable Economic",
+   "p": 16822,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 15,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 16822,
+   "techo": 6728,
+   "techo_sin_factura": 6575
+  },
+  {
+   "id": "MLC26363905",
+   "t": "Tendedero Retractil Colgador Ropa Pared Casatua Doble Linea Blanco",
+   "p": 12490,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 17,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 12490,
+   "techo": 4996,
+   "techo_sin_factura": 4624,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "COLGADOR DE ROPA",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM288177",
+     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
+     "pts": 1.0,
+     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
+    }
+   ],
+   "cruzado": "2026-12-31"
+  },
+  {
+   "id": "MLCU4191081640",
+   "t": "Tendedero Metálico Plegable De 2 Niveles (fácil De Guardar)",
+   "p": 16990,
+   "v": 100,
+   "nota": 4.3,
+   "pos": 18,
+   "cat": "MLC436100",
+   "com": 11.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 16990,
+   "techo": 6796,
+   "techo_sin_factura": 6651
   }
  ],
  "resumen": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-31",
   "categorias": 1566,
-  "categorias_leidas": 71,
-  "productos_guardados": 308,
-  "con_piso": 49,
-  "piso_confirmado": 25,
-  "en_duda": 21,
-  "pistas_abiertas": 27,
+  "categorias_leidas": 75,
+  "productos_guardados": 335,
+  "con_piso": 54,
+  "piso_confirmado": 29,
+  "en_duda": 22,
+  "pistas_abiertas": 32,
   "para_buscar_afuera": 2,
-  "cerrados": 124,
+  "cerrados": 129,
   "a_la_mira": 0,
-  "fuera_por_palabra": 132
+  "fuera_por_palabra": 134
  },
  "uso": {
   "2026-12-23": {
@@ -16210,6 +16821,10 @@
   "2026-12-29": {
    "paginas": 12,
    "busquedas": 20
+  },
+  "2026-12-31": {
+   "paginas": 4,
+   "busquedas": 5
   }
  },
  "fuera": [
@@ -17268,6 +17883,22 @@
    "v": 100,
    "por": "marca conocida («Pokemon»)",
    "f": "2026-12-29"
+  },
+  {
+   "id": "MLC62682712",
+   "t": "Ventosa Vibradora Para Baldosas Ceramica Porcelana 20v Total",
+   "p": 40445,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «vibrador» del título)",
+   "f": "2026-12-31"
+  },
+  {
+   "id": "MLC53772996",
+   "t": "Ventosa Vibradora Total 20v Para Cerámicas, 60kg - Con 1 Batería 2.0ah Litio-ion",
+   "p": 73511,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «vibrador» del título)",
+   "f": "2026-12-31"
   }
  ]
 }
