@@ -364,7 +364,12 @@
   "MLC455449": {
    "n": "Hogar y Muebles > Iluminación para el Hogar > Accesorios",
    "nivel": 3,
-   "total": 123827
+   "total": 123827,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 20,
+   "fuera_por_precio": 14,
+   "utiles": 5
   },
   "MLC163740": {
    "n": "Hogar y Muebles > Iluminación para el Hogar > Ampolletas",
@@ -1084,7 +1089,12 @@
   "MLC371996": {
    "n": "Herramientas > Herramientas Manuales > Engrasadores",
    "nivel": 3,
-   "total": 17906
+   "total": 17906,
+   "ofrecida": "2026-12-31",
+   "leida": "2026-12-31",
+   "leidos": 5,
+   "fuera_por_precio": 1,
+   "utiles": 3
   },
   "MLC431197": {
    "n": "Herramientas > Herramientas Manuales > Espejos de Inspección",
@@ -12043,15 +12053,15 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 11609,
    "techo": 4616,
    "techo_sin_factura": 3879,
    "afuera_parecido": {
-    "c": 7259,
-    "url": "https://es.aliexpress.com/item/1005008042387937.html",
-    "nota": "juego de cuentas de arcilla en caja de 15 a 24 rejillas (el precio de lista es el de la opción más chica, 15), 751 vendidos, nota 4,6 con 73 reseñas; las cajas de 24 compartimentos de la misma búsqued",
-    "f": "2026-12-27"
+    "c": 7616,
+    "url": "https://es.aliexpress.com/item/1005006788036947.html",
+    "nota": "vistazo 2026-12-31: caja de 24 compartimentos con 'más de 4000' cuentas de arcilla y espaciadores (menos que las ~5.520 cuentas + 550 dijes del de MercadoLibre), 27 vendidos, sin nota; precio de lista",
+    "f": "2026-12-31"
    },
    "prov": [],
    "piso": 11609,
@@ -12064,7 +12074,9 @@
     "t": "Set Mostacillas Arcilla 24 Color Pulseras Collares Bisuteria",
     "v": 1000,
     "origen": "CHILE"
-   }
+   },
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.616 por unidad puesto en Chile (vistazo 2026-12-31: caja de 24 compartimentos con 'más de 4000' cuentas de arcilla y espac) y a $11.609, que es a lo que ya se vende, podría costar hasta $3.879; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC84650681",
@@ -15894,10 +15906,13 @@
    "cat": "MLC175991",
    "com": 17.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11990,
    "techo": 4379,
-   "techo_sin_factura": 3680
+   "techo_sin_factura": 3680,
+   "resultado": "nada: marca conocida (Rokr Robotime)",
+   "cerrado": "2026-12-31",
+   "prov": []
   },
   {
    "id": "MLC65092783",
@@ -16349,7 +16364,7 @@
    "cat": "MLC162133",
    "com": 12.0,
    "f": "2026-12-31",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 7999,
    "techo": 2763,
    "techo_sin_factura": 2322,
@@ -16366,7 +16381,15 @@
     "p": 4493,
     "por": 2
    },
-   "prov": []
+   "prov": [],
+   "afuera_parecido": {
+    "c": 4540,
+    "url": "https://es.aliexpress.com/item/1005013761676265.html",
+    "nota": "vistazo 2026-12-31: UNA sola abrazadera de barra tipo F de liberación rápida (el de MercadoLibre es pack de 2 de 12 pulgadas), sin ventas ni nota a la vista, precio de lista (opción más chica). La sig",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.540 por unidad puesto en Chile (vistazo 2026-12-31: UNA sola abrazadera de barra tipo F de liberación rápida (el de Mercad) y a $7.999, que es a lo que ya se vende, podría costar hasta $2.322; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU423877145",
@@ -16848,10 +16871,19 @@
    "cat": "MLC163311",
    "com": 12.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 16590,
    "techo": 6636,
-   "techo_sin_factura": 6305
+   "techo_sin_factura": 6305,
+   "afuera_parecido": {
+    "c": 20706,
+    "url": "https://es.aliexpress.com/item/1005008057822157.html",
+    "nota": "vistazo 2026-12-31: set de 7 piezas martillos y tases para carrocería en caja de plástico (lo mismo que dice el título de MercadoLibre), 19 vendidos, sin nota, precio de lista; otros iguales .967 (21 ",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $20.706 por unidad puesto en Chile (vistazo 2026-12-31: set de 7 piezas martillos y tases para carrocería en caja de plástico ) y al precio del más vendido ($16.590) podría costar hasta $6.305; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC43189948",
@@ -17032,11 +17064,6 @@
    "venta": 14340,
    "techo": 5736,
    "techo_sin_factura": 5171,
-   "no_calzan": [
-    "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
-    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
-    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
-   ],
    "prov": [
     {
      "de": "solomayorista.cl",
@@ -17075,7 +17102,12 @@
      "x": "<p style="
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2026-12-31",
+   "no_calzan": [
+    "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
+   ]
   },
   {
    "id": "MLC27221551",
@@ -17141,10 +17173,19 @@
    "cat": "MLC430794",
    "com": 13.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 21990,
    "techo": 7631,
-   "techo_sin_factura": 6413
+   "techo_sin_factura": 6413,
+   "afuera_parecido": {
+    "c": 59976,
+    "url": "https://es.aliexpress.com/item/1005007669082240.html",
+    "nota": "2026-12-31, opciones leídas: cable de red Cat6 UTP armado de 50 m (la mitad de los 100 m del de MercadoLibre) .400 + IVA; el de 100 m .950 con IVA; 161 vendidos, nota 5,0 con 9 valoraciones. Rollos de",
+    "f": "2026-12-31"
+   },
+   "cerrado": "2026-12-31",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $59.976 por unidad puesto en Chile (2026-12-31, opciones leídas: cable de red Cat6 UTP armado de 50 m (la mitad de los 100 m d) y al precio del más vendido ($21.990) podría costar hasta $6.413; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC-1517294341",
@@ -17160,19 +17201,205 @@
    "venta": 11899,
    "techo": 4759,
    "techo_sin_factura": 4120
+  },
+  {
+   "id": "MLC23900747",
+   "t": "Engrasadora Grasera Manual Industrial 400cc Total",
+   "p": 13800,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 2,
+   "cat": "MLC371996",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "cerrado",
+   "venta": 13800,
+   "techo": 5520,
+   "techo_sin_factura": 5076,
+   "resultado": "nada: marca conocida (Total)",
+   "cerrado": "2026-12-31",
+   "prov": []
+  },
+  {
+   "id": "MLCU3759873195",
+   "t": "Juego 30 Boquilla Engrasadora Alta Presión Y Autoblocante",
+   "p": 28990,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC371996",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 28990,
+   "techo": 11561,
+   "techo_sin_factura": 9715
+  },
+  {
+   "id": "MLC49612981",
+   "t": "Grasera Pato Engrasadora Manual 5 Litros Ferrawyy",
+   "p": 37990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 4,
+   "cat": "MLC371996",
+   "com": 12.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 37990,
+   "techo": 15196,
+   "techo_sin_factura": 13678
+  },
+  {
+   "id": "MLCU1180405018",
+   "t": "Packx4 Soquete Vintage E27 Lampara Colgante Rustica Techo",
+   "p": 10990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 5,
+   "cat": "MLC455449",
+   "com": 15.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 10990,
+   "techo": 4176,
+   "techo_sin_factura": 3509
+  },
+  {
+   "id": "MLCU4400549434",
+   "t": "2pcs Soquete Enchufe Adaptador De Ampolleta E27",
+   "p": 9480,
+   "v": 100,
+   "nota": null,
+   "pos": 8,
+   "cat": "MLC455449",
+   "com": 15.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 9480,
+   "techo": 3553,
+   "techo_sin_factura": 2985
+  },
+  {
+   "id": "MLCU50131301",
+   "t": "Cable Armado Pack 10 Unidad Para Lampara Soquete E27 Negro",
+   "p": 19980,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 9,
+   "cat": "MLC455449",
+   "com": 15.0,
+   "f": "2026-12-31",
+   "estado": "afuera",
+   "venta": 19980,
+   "techo": 7992,
+   "techo_sin_factura": 7198,
+   "piso": 19980,
+   "piso_url": "https://listado.mercadolibre.cl/cable-10-lampara-soquete",
+   "piso_fecha": "2026-12-31",
+   "igual": "si",
+   "igual_nota": "no hay otro igual con 100+ vendidos (leído 2026-12-31): en la búsqueda no salió ningún pack de 10 cables armados; lo más barato es de a 1 y otro producto: soquete E27 con interruptor, cable de 5 m y enchufe a $2.290 (+5000, MLC21293283) y pack de 3 soquetes vintage $5.480 (+5000). Diez de esos sueltos costarían más ($22.900). El precio y las ventas del propio salen de la lista de más vendidos. Es eléctrico: SEC",
+   "rival": {
+    "id": "MLCU50131301",
+    "t": "Cable Armado Pack 10 Unidad Para Lampara Soquete E27 Negro",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "prov": []
+  },
+  {
+   "id": "MLC36322171",
+   "t": "Pack 10 Unidades Portalampara E27 Plastico Base Recta Blanco",
+   "p": 11309,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 11,
+   "cat": "MLC455449",
+   "com": 15.0,
+   "f": "2026-12-31",
+   "estado": "visto",
+   "venta": 11309,
+   "techo": 4332,
+   "techo_sin_factura": 3640
+  },
+  {
+   "id": "MLC-1641575239",
+   "t": "Pack 4 Soquete Negro Porta Lampara E27 Argolla Techo",
+   "p": 9999,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 19,
+   "cat": "MLC455449",
+   "com": 15.0,
+   "f": "2026-12-31",
+   "estado": "pista",
+   "venta": 9999,
+   "techo": 3692,
+   "techo_sin_factura": 3102,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "PORTA LÁMPARA",
+     "c": 2400,
+     "unitario": 600,
+     "por": 4.0,
+     "min": 6,
+     "url": "https://barriomeiggspormayor.cl/#BM133832",
+     "img": "https://barriomeiggspormayor.cl/images/product/portalampara_electronicachilemayoristasspa_man78977.jpg",
+     "pts": 1.0,
+     "x": "PORTA LÁMPARA"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "PORTA LÁMPARAS",
+     "c": 2400,
+     "unitario": 600,
+     "por": 4.0,
+     "min": 6,
+     "url": "https://barriomeiggspormayor.cl/#BM133834",
+     "img": "https://barriomeiggspormayor.cl/images/product/portalamparas_electronicachilemayoristasspa_man81884.jpg",
+     "pts": 1.0,
+     "x": "PORTA LÁMPARAS"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "PORTA LÁMPARA",
+     "c": 2780,
+     "unitario": 695,
+     "por": 4.0,
+     "min": 6,
+     "url": "https://chilemayoristas.cl/#CMA133832",
+     "img": "",
+     "pts": 1.0,
+     "x": "PORTA LÁMPARA"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "PORTA LÁMPARAS",
+     "c": 2780,
+     "unitario": 695,
+     "por": 4.0,
+     "min": 6,
+     "url": "https://chilemayoristas.cl/#CMA133834",
+     "img": "",
+     "pts": 1.0,
+     "x": "PORTA LÁMPARAS"
+    }
+   ],
+   "cruzado": "2026-12-31"
   }
  ],
  "resumen": {
   "fecha": "2026-12-31",
   "categorias": 1566,
-  "categorias_leidas": 79,
-  "productos_guardados": 353,
-  "con_piso": 56,
-  "piso_confirmado": 30,
+  "categorias_leidas": 81,
+  "productos_guardados": 361,
+  "con_piso": 57,
+  "piso_confirmado": 31,
   "en_duda": 23,
-  "pistas_abiertas": 32,
-  "para_buscar_afuera": 2,
-  "cerrados": 134,
+  "pistas_abiertas": 33,
+  "para_buscar_afuera": 1,
+  "cerrados": 140,
   "a_la_mira": 0,
   "fuera_por_palabra": 135
  },
@@ -17224,8 +17451,8 @@
    "busquedas": 20
   },
   "2026-12-31": {
-   "paginas": 8,
-   "busquedas": 11
+   "paginas": 10,
+   "busquedas": 15
   }
  },
  "fuera": [

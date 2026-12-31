@@ -1,19 +1,19 @@
 {
  "fecha": "2026-12-31",
  "categorias": 1566,
- "categorias_leidas": 79,
- "productos_guardados": 353,
- "con_piso": 56,
- "piso_confirmado": 30,
+ "categorias_leidas": 81,
+ "productos_guardados": 361,
+ "con_piso": 57,
+ "piso_confirmado": 31,
  "en_duda": 23,
- "pistas_abiertas": 32,
- "para_buscar_afuera": 2,
- "cerrados": 134,
+ "pistas_abiertas": 33,
+ "para_buscar_afuera": 1,
+ "cerrados": 140,
  "a_la_mira": 0,
  "fuera_por_palabra": 135,
  "uso_hoy": {
-  "paginas": 8,
-  "busquedas": 11
+  "paginas": 10,
+  "busquedas": 15
  },
  "tope_dia": {
   "paginas": 10,
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 78,
+  "productos_medidos": 81,
   "estados": {
    "caliente": 0,
    "tibia": 1,
-   "pocos datos": 28,
+   "pocos datos": 31,
    "fria": 6
   },
   "duermen": 15,
