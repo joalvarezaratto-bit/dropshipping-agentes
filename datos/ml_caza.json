@@ -14529,7 +14529,7 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 10352,
    "techo": 3864,
    "techo_sin_factura": 3247,
@@ -14554,7 +14554,15 @@
     "https://barriomeiggspormayor.cl/#BM234268": "linterna recargable: foto 31-dic: linterna de mano celeste, sin trípode ni foco",
     "https://barriomeiggspormayor.cl/#BM234271": "linterna recargable: fotos 31-dic: linternas de mano (roja y negra; tipo martillo), sin trípode ni foco",
     "https://barriomeiggspormayor.cl/#BM234267": "LINTERNA RECARGABLE: fotos 31-dic: linternas de mano (roja y negra; tipo martillo), sin trípode ni foco"
-   }
+   },
+   "afuera_parecido": {
+    "c": 4671,
+    "url": "https://es.aliexpress.com/item/1005013196387571.html",
+    "nota": "vistazo 2027-01-01: linterna LED de camping extensible con trípode y batería de 1.800 mAh (1 vendido) a $4.671 con IVA; la 'linterna de mano portátil con trípode recargable' (1005007453404463, 19 vend",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.671 por unidad puesto en Chile (vistazo 2027-01-01: linterna LED de camping extensible con trípode y batería de 1.800 mAh ) y a $10.352, que es a lo que ya se vende, podría costar hasta $3.247; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC34006644",
@@ -16514,7 +16522,7 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 8298,
    "techo": 3089,
    "techo_sin_factura": 2596,
@@ -16531,7 +16539,15 @@
     "v": 10000,
     "origen": "CHILE"
    },
-   "local": "la pista de proveedor más barata cuesta $4.000"
+   "local": "la pista de proveedor más barata cuesta $4.000",
+   "afuera_parecido": {
+    "c": 7259,
+    "url": "https://es.aliexpress.com/item/1005012395259625.html",
+    "nota": "vistazo 2027-01-01: lo más simple de la búsqueda, una red de malla plegable para secar (opción de 1 capa, 1 vendido), cuesta $7.259 con IVA; los tendederos de 3 niveles van de $9.282 a $15.946",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.259 por unidad puesto en Chile (vistazo 2027-01-01: lo más simple de la búsqueda, una red de malla plegable para secar (op) y a $8.298, que es a lo que ya se vende, podría costar hasta $2.596; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC31975815",
@@ -16653,7 +16669,7 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 8066,
    "techo": 2910,
    "techo_sin_factura": 2445,
@@ -16672,7 +16688,15 @@
    },
    "prov_no": {
     "https://barriomeiggspormayor.cl/#BM288177": "COLGADOR DE ROPA: son perchas (10 por tarjeta), no un tendedero retráctil de acero de 4,2 m"
-   }
+   },
+   "afuera_parecido": {
+    "c": 10948,
+    "url": "https://es.aliexpress.com/item/1005009347944614.html",
+    "nota": "vistazo 2027-01-01: tendedero invisible retráctil de alambre de acero inoxidable (largo sin confirmar, 44 vendidos) a $10.948 con IVA; el que dice 4,2 m cuesta $13.447 (1005012756131814); solo un toal",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.948 por unidad puesto en Chile (vistazo 2027-01-01: tendedero invisible retráctil de alambre de acero inoxidable (largo si) y a $8.066, que es a lo que ya se vende, podría costar hasta $2.445; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC-3989946344",
@@ -18729,8 +18753,8 @@
   "piso_confirmado": 38,
   "en_duda": 24,
   "pistas_abiertas": 35,
-  "para_buscar_afuera": 7,
-  "cerrados": 150,
+  "para_buscar_afuera": 4,
+  "cerrados": 153,
   "a_la_mira": 0,
   "fuera_por_palabra": 147
  },
@@ -18787,7 +18811,7 @@
   },
   "2027-01-01": {
    "paginas": 11,
-   "busquedas": 22
+   "busquedas": 36
   }
  },
  "fuera": [

@@ -7295,6 +7295,81 @@
    "debiles": [],
    "chrome": "se colgó una vez (15 minutos) y una búsqueda de MercadoLibre cargó en blanco; sin verificaciones en MercadoLibre ni en AliExpress. De las páginas de Herramientas e Interruptores de Red se perdieron 3 líneas del final por el corte de texto del lector",
    "resumen": "4 páginas de más vendidos en redes y baterías de auto: 31 guardados, pero Tarjetas de Red e Interruptores son casi todo TP-Link (11 botados por marca; cerrados además Intel y Mercusys; Archer TX55E y Dahua siguen en la fila y también son de marca). 4 vistazos en AliExpress: crimpeadora EZ con 50 conectores cerrada ($3.914 solo los conectores contra $2.866), kit de herramientas de red cerrado ($9.639 contra $4.418), soplete de gásfiter sin descartar ($6.307 contra $6.129, poco concluyente) y licuadora de 2 L cerrada (E-064: $19.992 contra $8.800). Mini taca taca cerrado (E-065): MercadoLibre lo tiene a $8.093 y el pack x2 no tiene sentido. Al revés: borde de jardín no pasa ($7.590 en MercadoLibre, pasa desde $13.890); la lámpara solar girasol de 3 cabezas no tiene un igual con 100+ vendidos, sin medir. Quedan 13 vencidos de la lista de espera sin revisar. Ningún producto a la mira."
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "06:38",
+   "tipo": "barrido",
+   "fuentes": [
+    "espia",
+    "meta_banco",
+    "espera",
+    "ml_piso",
+    "aliexpress_vistazo"
+   ],
+   "paises": [
+    "CL",
+    "MX",
+    "PE"
+   ],
+   "leidos": 446,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [
+    "zigmaplace.cl",
+    "buenacompraonline.com",
+    "eldecoro.com"
+   ],
+   "senales": {
+    "ESTABLE": 15,
+    "SUBE": 0,
+    "NUEVO": 4,
+    "SACADO": 0
+   },
+   "banco": [
+    "lámpara de escritorio led CL",
+    "set de cuchillos CL",
+    "pistola de calor CL",
+    "bandas elásticas CL",
+    "molinillo eléctrico MX",
+    "motosierra inalámbrica MX",
+    "organizador de zapatos MX",
+    "cortapelo para mascotas MX"
+   ],
+   "packs": [],
+   "espera": [
+    "E-002",
+    "E-007",
+    "E-010",
+    "E-048",
+    "E-054",
+    "E-059",
+    "E-060",
+    "E-062"
+   ],
+   "filtro_ml": {
+    "revisados": 8,
+    "NO": 8
+   },
+   "ml_piso": [
+    "atornillador eléctrico",
+    "cámara de retroceso",
+    "picadora eléctrica"
+   ],
+   "dropi": [],
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 3,
+    "a_la_mira": []
+   },
+   "candidatos": [],
+   "debiles": [
+    "Fuente de agua para gatos de acero inoxidable 2,2 L (BioPetsco): 38+ anuncios en CL y 25+ en MX desde 2026-11-23, $39.990; MercadoLibre tiene parecidas desde $15.990 y le faltan 60 días de anuncios para la excepción (2027-01-22); sin proveedor: sigue en espera E-007"
+   ],
+   "sin_hacer": "packs pendientes, Dropi, fuente B, Dropdata y mayoristas (los diarios tocan después de las 9:00); 5 vencidos de la lista de espera (E-032, E-043, E-056, E-058, E-061) porque AliExpress va con 4 vistazos por ronda; el espía se leyó con las mismas direcciones públicas desde Python porque Chrome corta los textos largos",
+   "resumen": "Ronda de barrido sin candidatos. 8 productos con anuncios fuertes pasaron por MercadoLibre y los 8 cayeron: ahí cuestan entre 9% y 50% de lo que cobra la tienda (cubiertos dorados $10.680 contra $39.990; lámpara 3D $2.990 contra $33.990 por 2). Barrido de MercadoLibre a $50–80 mil: casi todo es de marca; la cámara de auto de 4 canales cuesta $29.155 afuera y aguanta $9.300. Tres vistazos de la fila de MercadoLibre cerraron por costo."
   }
  ],
  "candidatos": [
@@ -10584,15 +10659,15 @@
    "nombre": "Compra Ideal",
    "url": "https://buenacompraonline.com",
    "desde": "2026-11-21",
-   "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
+   "revisada": "2027-01-01",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (Meta: página Compra Ideal → buenacompraonline.com; 53 productos guardados; top: taladro 2 bat $41.990, plancha coreana $37.990, ducha portátil $36.990, podadora inalámbrica con ruedas PowerBlade $54.990 puesto 5 desde 2026-10-01, escurridor sobre lavaplatos $49.990 puesto 8; muchos nuevos de oct–dic) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos; las señales SUBE de hoy son falsas: los puestos anteriores estaban corridos por nombres de imágenes · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990) · 2027-01-01: espiada, 37 productos, 0 señales"
   },
   {
    "nombre": "El Decoro",
    "url": "https://eldecoro.com",
    "desde": "",
-   "revisada": "2026-12-22",
-   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990)"
+   "revisada": "2027-01-01",
+   "nota": "semilla 2026-12-17 desde la evidencia de caza.json · espiada 2026-12-18 (todo ESTABLE a $19.990: alfombras, rack, ganchos, LAVIX) · 2026-12-22 00:40: espiada (mismas URLs públicas de espia_tienda.js en Python), sin candidatos nuevos · 2026-12-22 18:40: espiada otra vez, sin candidatos (solo productos de $19.990 y un NUEVO en Faro Express: bolsa para lavar zapatillas $29.990) · 2027-01-01: espiada, todo sigue a $19.990; 4 NUEVO para vigilar (lápices para cortar hojas, vaso batidor, malla de sombra 2x1 $29.990, cepillo secador para mascotas $24.990)"
   },
   {
    "nombre": "Mega Mercado",
@@ -10871,8 +10946,8 @@
    "nombre": "Zigma Place",
    "url": "https://zigmaplace.cl",
    "desde": "2026-05-18",
-   "revisada": "",
-   "nota": "agregada 2026-12-29 desde la ronda de anunciantes: 83 anuncios activos; almohadas x2 $29.990 (13+ anuncios desde 2026-06-04), pack baño con 2 cabezales de ducha $29.990 (10+ desde 2026-05-18), kit de riego $34.990 (9+ desde 2026-11-28). Vende productos de Dropi (la ficha de las almohadas copia el texto de un proveedor de Dropi)"
+   "revisada": "2027-01-01",
+   "nota": "agregada 2026-12-29 desde la ronda de anunciantes: 83 anuncios activos; almohadas x2 $29.990 (13+ anuncios desde 2026-06-04), pack baño con 2 cabezales de ducha $29.990 (10+ desde 2026-05-18), kit de riego $34.990 (9+ desde 2026-11-28). Vende productos de Dropi (la ficha de las almohadas copia el texto de un proveedor de Dropi) · 2027-01-01: espiada por primera vez (110 productos): 8 ESTABLE, todos de $22.990–31.990 y comunes en MercadoLibre (cortina magnética antimosquitos, máquina de sushi, almohadas x2, pack de ducha) o prohibidos (shampoo, perfume, jabón, carillas); sin candidatos"
   }
  ]
 }

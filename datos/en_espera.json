@@ -22,13 +22,18 @@
    "buscar": "soldadora MMA",
    "pais": "PE",
    "url": null,
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2026-12-28",
      "resultado": "otra vez 2026-12-31: la prueba de venta en Perú ya cumple (Biblioteca de Meta PE 2026-12-28, 'soldadora MMA': 11 tiendas, PURA Herramienta PERÚ desde 2026-08-06, Herramientas Perú desde 2026-09-01, Rumperu desde 2026-03-17); falta el filtro de MercadoLibre (sin cupo hoy), el costo (AliExpress en pausa hasta 30-dic, Alibaba pidió verificación, Dropi y mayoristas no la tienen) y el peso (si pasa de 3 kg no sirve)"
+    },
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: en Perú ya no la anuncian tiendas de venta directa (2027-01-01: 33 anuncios leídos de 'soldadora MMA', solo Herramientas Perú con 1 anuncio de una multiproceso 4 en 1 desde 2026-09-01 y Alibaba); pesa cerca de 3 kg y lleva SEC"
     }
-   ]
+   ],
+   "resultado": "nada: en Perú ya no la anuncian tiendas de venta directa (2027-01-01: 33 anuncios leídos de 'soldadora MMA', solo Herramientas Perú con 1 anuncio de una multiproceso 4 en 1 desde 2026-09-01 y Alibaba); pesa cerca de 3 kg y lleva SEC"
   },
   {
    "id": "E-003",
@@ -88,7 +93,7 @@
    "id": "E-007",
    "nombre": "Fuente de agua con filtro para mascotas (bebedero eléctrico)",
    "anotado": "2026-12-20",
-   "revisar": "2026-12-31",
+   "revisar": "2027-01-23",
    "motivo": "CL: Pulpería Urbana x6 y Mundo Patitas x5 empezaron 19–20 dic, AuroClara 29-nov a $24.990, PodGats 21-oct (otro modelo vidrio/cobre); MX: BioPetsco x34 + red de páginas 'doctor' desde 23-nov (27 días). Falta 30 días y precio bajo rango (pack x2 o set con filtros)",
    "buscar": "fuente de agua para gatos",
    "pais": "MX",
@@ -98,6 +103,10 @@
     {
      "fecha": "2026-12-28",
      "resultado": "otra vez 2026-12-31: BioPetsco anuncia la fuente de acero inoxidable 304 de 2,2 L en CL (62+ anuncios) y MX (80+) desde 2026-11-23 (35 días), a $39.990 (https://biopetsco.com/products/fuente-gatos-acero-inoxidable, leído 2026-12-28): bajo el mínimo de $45.000 y es una sola tienda. MercadoLibre RIESGO: fuentes parecidas $15.990 (1,6 L), $17.611 (2,2 L internacional) y $19.490 (2,4 L, +1.000 vendidos). Dropi tiene 3 fuentes ($6.290-7.990) pero las 3 son de plástico (foto vista). Falta costo de la de acero afuera y ver si un set con filtros llega a $45.000"
+    },
+    {
+     "fecha": "2027-01-01",
+     "resultado": "otra vez 2027-01-23: BioPetsco sigue con 38+ anuncios en Chile y 25+ en México desde 2026-11-23 (39 días) a $39.990; MercadoLibre tiene parecidas de acero desde $15.990 (RIESGO, 2026-12-28) y la excepción de tienda comprobada pide 60 días, que se cumplen el 2027-01-22; sin proveedor en Dropi y el mayorista vidabuenas.cl cobra $33.970 por una de 4 L"
     }
    ]
   },
@@ -134,8 +143,14 @@
    "buscar": "AstroGlow",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: MercadoLibre vende la misma lámpara de bola de cristal 3D a $2.990 con +5.000 vendidos (https://listado.mercadolibre.cl/lampara-bola-cristal-3d-planeta, 2027-01-01); G & G Co. cobra $33.990 por 2 (15 anuncios desde 2026-11-30)"
+    }
+   ],
+   "resultado": "nada: MercadoLibre vende la misma lámpara de bola de cristal 3D a $2.990 con +5.000 vendidos (https://listado.mercadolibre.cl/lampara-bola-cristal-3d-planeta, 2027-01-01); G & G Co. cobra $33.990 por 2 (15 anuncios desde 2026-11-30)"
   },
   {
    "id": "E-011",
@@ -869,13 +884,18 @@
    "buscar": "gel antimoho",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2026-12-28",
      "resultado": "otra vez 2026-12-31: filtro de MercadoLibre RIESGO (2026-12-28): quitamoho en spray de marca a $5.731 y $5.980 la unidad (https://listado.mercadolibre.cl/gel-antimoho) contra 2 por $29.990 de Topicks; ninguno es gel. Falta el costo afuera (AliExpress en pausa hasta 30-dic) y 2 por $29.990 queda bajo el mínimo de $45.000 del camino de anuncios: habría que armar pack de 3 o 4"
+    },
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: en MercadoLibre los limpiadores de moho están a $4.984–5.939 con +500 a +10.000 vendidos (https://listado.mercadolibre.cl/gel-antimoho, 2027-01-01) contra $29.990 por 2 de Topicks; además es un químico"
     }
-   ]
+   ],
+   "resultado": "nada: en MercadoLibre los limpiadores de moho están a $4.984–5.939 con +500 a +10.000 vendidos (https://listado.mercadolibre.cl/gel-antimoho, 2027-01-01) contra $29.990 por 2 de Topicks; además es un químico"
   },
   {
    "id": "E-049",
@@ -964,8 +984,14 @@
    "buscar": "recortadora patas mascota",
    "pais": "CL",
    "url": "https://petimperial.cl/products/recortadora-imperial-pro",
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: recortadoras de patas para mascotas desde $4.980 (+100) y $5.047 (+500) en MercadoLibre, con LED $8.286 (https://listado.mercadolibre.cl/recortadora-patas-mascota-luz-led, 2027-01-01) contra $27.990 de Pet Imperial"
+    }
+   ],
+   "resultado": "nada: recortadoras de patas para mascotas desde $4.980 (+100) y $5.047 (+500) en MercadoLibre, con LED $8.286 (https://listado.mercadolibre.cl/recortadora-patas-mascota-luz-led, 2027-01-01) contra $27.990 de Pet Imperial"
   },
   {
    "id": "E-055",
@@ -1036,8 +1062,14 @@
    "buscar": "batería externa magnética",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: baterías magnéticas inalámbricas a $6.990 (+100), $8.783 de 15.000 mAh (+1.000) y $14.990 (+1.000) en MercadoLibre (https://listado.mercadolibre.cl/bateria-externa-magnetica-inalambrica-10000, 2027-01-01); Dropi cobra $6.000 y Pulpería Urbana $29.990"
+    }
+   ],
+   "resultado": "nada: baterías magnéticas inalámbricas a $6.990 (+100), $8.783 de 15.000 mAh (+1.000) y $14.990 (+1.000) en MercadoLibre (https://listado.mercadolibre.cl/bateria-externa-magnetica-inalambrica-10000, 2027-01-01); Dropi cobra $6.000 y Pulpería Urbana $29.990"
   },
   {
    "id": "E-060",
@@ -1048,8 +1080,14 @@
    "buscar": "localizador tag iphone android",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: localizadores tipo tag a $6.399–6.990 (+500) y uno para Android con Google Find Hub a $16.990 (+100) en MercadoLibre (https://listado.mercadolibre.cl/localizador-tag-android-ios-dual, 2027-01-01) contra $24.990 de Mynova; sin proveedor del modelo dual"
+    }
+   ],
+   "resultado": "nada: localizadores tipo tag a $6.399–6.990 (+500) y uno para Android con Google Find Hub a $16.990 (+100) en MercadoLibre (https://listado.mercadolibre.cl/localizador-tag-android-ios-dual, 2027-01-01) contra $24.990 de Mynova; sin proveedor del modelo dual"
   },
   {
    "id": "E-061",
@@ -1072,8 +1110,14 @@
    "buscar": "shopytic.org",
    "pais": "CL",
    "url": "https://shopytic.org/products/guardabarro",
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: el kit de 4 guardabarros universales está a $8.540 (+100) y $9.950 (+500) en MercadoLibre (https://listado.mercadolibre.cl/guardabarros-universal-auto-4-piezas, 2027-01-01) contra $34.990 de la tienda"
+    }
+   ],
+   "resultado": "nada: el kit de 4 guardabarros universales está a $8.540 (+100) y $9.950 (+500) en MercadoLibre (https://listado.mercadolibre.cl/guardabarros-universal-auto-4-piezas, 2027-01-01) contra $34.990 de la tienda"
   },
   {
    "id": "E-063",

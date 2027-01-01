@@ -7,13 +7,13 @@
  "piso_confirmado": 38,
  "en_duda": 24,
  "pistas_abiertas": 35,
- "para_buscar_afuera": 7,
- "cerrados": 150,
+ "para_buscar_afuera": 4,
+ "cerrados": 153,
  "a_la_mira": 0,
  "fuera_por_palabra": 147,
  "uso_hoy": {
   "paginas": 11,
-  "busquedas": 22
+  "busquedas": 36
  },
  "tope_dia": {
   "paginas": 20,
@@ -46,7 +46,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 91,
+  "productos_medidos": 94,
   "estados": {
    "caliente": 1,
    "tibia": 1,
@@ -188,6 +188,17 @@
     "falta": false
    },
    {
+    "n": "Camping, Caza y Pesca > Linternas y Faroles",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.44,
+    "t": "Foco Linterna Led Usb Recargable + Tripode Largo Alcance Col",
+    "costo": 4671,
+    "tope": 3247,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
     "n": "Camping, Caza y Pesca > Equipamiento para Camping",
     "estado": "pocos datos",
     "medidos": 3,
@@ -195,17 +206,6 @@
     "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
     "costo": 19635,
     "tope": 13359,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Juegos de Mesa y Cartas > Puzzles y Rompecabezas",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.51,
-    "t": "Tabla De Rompecabezas Inclinable Con Soporte Y 6 Cajone",
-    "costo": 10234,
-    "tope": 6798,
     "clase": "parecido",
     "falta": false
    }

@@ -367,20 +367,22 @@
    "rapido": true
   },
   "camara de retroceso": {
-   "fecha": "2026-12-23",
-   "leidos_A": 67,
-   "leidos_B": 66,
-   "barato": 0,
-   "abierto": 0,
-   "rapido": true
+   "fecha": "2027-01-01",
+   "leidos_A": 62,
+   "leidos_B": 63,
+   "barato": 1,
+   "abierto": 1,
+   "rapido": true,
+   "contada": true
   },
   "atornillador electrico": {
-   "fecha": "2026-12-23",
-   "leidos_A": 65,
-   "leidos_B": 65,
-   "barato": 3,
+   "fecha": "2027-01-01",
+   "leidos_A": 60,
+   "leidos_B": 64,
+   "barato": 4,
    "abierto": 0,
-   "rapido": true
+   "rapido": true,
+   "contada": true
   },
   "mascara de soldar automatica": {
    "fecha": "2026-12-23",
@@ -415,12 +417,13 @@
    "rapido": true
   },
   "picadora electrica": {
-   "fecha": "2026-12-23",
-   "leidos_A": 61,
+   "fecha": "2027-01-01",
+   "leidos_A": 62,
    "leidos_B": 63,
-   "barato": 3,
-   "abierto": 3,
-   "rapido": true
+   "barato": 2,
+   "abierto": 1,
+   "rapido": true,
+   "contada": true
   },
   "mochila maternal": {
    "fecha": "2026-12-22",
@@ -1931,6 +1934,34 @@
    "venderlo_a": 52490,
    "costo_max": 10800,
    "estado": "abierto"
+  },
+  {
+   "vendidos": 1000,
+   "nota": 4.5,
+   "precio": 50605,
+   "id": "MLC2069838458",
+   "titulo": "Cámara De Salpicadero 4 Canales Dvr Para Coche 32gb 24/7",
+   "busqueda": "camara de retroceso",
+   "fecha": "2027-01-01",
+   "venderlo_a": 50605,
+   "costo_max": 9300,
+   "estado": "cerrado",
+   "resultado": "nada: en AliExpress la cámara de 4 canales más barata cuesta $29.155 con IVA (https://es.aliexpress.com/item/1005013759033930.html, 1 vendido) y la con ventas $34.629 (https://es.aliexpress.com/item/1005012588649954.html, 894 vendidos, nota 4,9); aguanta $9.300. Visto 2027-01-01",
+   "cerrado": "2027-01-01"
+  },
+  {
+   "vendidos": 10000,
+   "nota": 4.7,
+   "precio": 64990,
+   "id": "MLC23956750",
+   "titulo": "Picadora 1,2,3 Moulinex Color Blanco",
+   "busqueda": "picadora electrica",
+   "fecha": "2027-01-01",
+   "venderlo_a": 51990,
+   "costo_max": 10400,
+   "estado": "cerrado",
+   "resultado": "nada: marca conocida (Moulinex): se vende por la marca y no se consigue afuera",
+   "cerrado": "2027-01-01"
   }
  ]
 }
