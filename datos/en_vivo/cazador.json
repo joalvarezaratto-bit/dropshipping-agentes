@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T16:33:38Z",
@@ -357,8 +357,8 @@
   },
   {
    "inicio": "2027-01-01T06:41:15Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T08:21:43Z",
+   "resumen": "4 categorías leídas, 31 guardados, 4 vistazos afuera y 2 de la lista de espera cerrados; ningún producto pasa hoy",
    "pasos": [
     {
      "hora": "2027-01-01T06:41:15Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Leí 4 categorías de más vendidos; ahora comparo con proveedores y miro afuera",
- "actualizado": "2027-01-01T06:58:30Z"
+ "haciendo": "4 categorías leídas, 31 guardados, 4 vistazos afuera y 2 de la lista de espera cerrados; ningún producto pasa hoy",
+ "actualizado": "2027-01-01T08:21:43Z"
 }
