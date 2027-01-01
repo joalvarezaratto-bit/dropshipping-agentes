@@ -7161,6 +7161,58 @@
     "corredera telescópica cajones: NO"
    ],
    "resumen": "Sin páginas de más vendidos (tope del día ya usado). 4 vistazos y 2 avisos abiertos en AliExpress, sin verificaciones: cerrados por costo el pack de 10 cables con soquete E27 ($26.010 contra $7.198), los posavasos de pintura diamante ($7.140 por solo 4 contra $4.000; cierra E-057), la tabla de rompecabezas con 6 cajones ($10.234 contra $6.798) y el pack de 10 portalámparas ($7.140 por 6 contra $3.640); el tapete de rompecabezas también ($12.257 contra $3.145). Las últimas 5 búsquedas de MercadoLibre del día: pisos del tendedero de 3 niveles ($8.298), tapete de rompecabezas ($10.620), kit desabollador de 77 piezas ($22.930), cargador de baterías 12 V 6 A ($8.419) y colgador retráctil de 4,2 m ($8.066, aviso internacional); el tendedero Jby quedó en duda. 22 pistas de mayorista y Dropi botadas por ser otro producto (el kit desabollador de Dropi a $6.500 es una varilla en T con 18 ventosas, no el de 77 piezas). Al revés: lirios solares y correderas de cajón no pasan (Falabella $9.342 y $7.990). Chrome dejó de responder dos veces (unos 30 minutos perdidos). Ningún producto a la mira."
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "22:03",
+   "tipo": "anunciantes",
+   "mercadolibre": "sin cupo del día",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 0,
+    "a_la_mira": []
+   },
+   "anunciantes": [
+    207,
+    211,
+    212,
+    208,
+    209
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "dropi_catalogo",
+    "mayoristas"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 75,
+   "fuera_por_precio": 1,
+   "tiendas_espiadas": [],
+   "senales": {},
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-064",
+    "E-065"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [
+    "Licuadora profesional 2 L (Pulpería Urbana, 87+ anuncios, 100 días, $49.990): falta filtro de MercadoLibre y costo ≤ $8.800 (E-064)",
+    "Mini taca taca de mesa (Pulpería Urbana, 12+ anuncios, 68 días, $29.990): falta filtro de MercadoLibre; Dropi $5.990 contra tope $5.900 (E-065)"
+   ],
+   "chrome": "la extensión se desconectó varias veces y no volvió; la pestaña propia pudo quedar abierta",
+   "resumen": "Ronda de anunciantes con Chrome fallando: 10 búsquedas de la Biblioteca de Meta CL, 75 grupos, 11 productos nuevos con señal y ningún candidato. MercadoLibre sin cupo del día, así que nada pasó su filtro: licuadora de 2 L y mini taca taca quedan en espera (E-064, E-065); cargador de baterías, picadora de 2 L y sopapo a presión cerrados con precios. No se alcanzó a mirar AliExpress (se abrió una búsqueda y Chrome se desconectó antes de leerla; no se anotó nada) ni los 13 vencidos de la lista de espera."
   }
  ],
  "candidatos": [
