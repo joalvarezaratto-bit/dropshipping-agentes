@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T12:55:35Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-01T04:19:14Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T05:46:55Z",
+   "resumen": "Sin productos a la mira. Un cable de red de 50 m pasa la cuenta y queda en espera hasta confirmar su calidad",
    "pasos": [
     {
      "hora": "2027-01-01T04:19:14Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Miro 4 productos en AliExpress, de a uno",
- "actualizado": "2027-01-01T05:12:40Z"
+ "haciendo": "Sin productos a la mira. Un cable de red de 50 m pasa la cuenta y queda en espera hasta confirmar su calidad",
+ "actualizado": "2027-01-01T05:46:55Z"
 }
