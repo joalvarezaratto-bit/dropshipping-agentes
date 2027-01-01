@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T00:32:32Z",
-   "fin": "2026-12-29T00:36:11Z",
-   "resumen": "Sin candidatos: 2 búsquedas de Meta sin productos nuevos y 3 tipos de mayorista medidos en otras tiendas, ninguno llega al precio",
-   "pasos": [
-    {
-     "hora": "2026-12-29T00:32:32Z",
-     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
-    },
-    {
-     "hora": "2026-12-29T00:32:48Z",
-     "que": "Leo 2 búsquedas de la Biblioteca de anuncios de Meta (Chile)"
-    },
-    {
-     "hora": "2026-12-29T00:34:29Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T03:32:32Z",
    "fin": "2026-12-29T03:39:14Z",
@@ -373,8 +354,19 @@
      "que": "Cacería al revés: del mayorista al precio en tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T18:54:54Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T18:54:54Z",
+     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios y 5 productos a fondo"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos nuevos: 5 cerrados por costo afuera; el cable de red Cat6 sigue siendo el único que pasa la cuenta",
- "actualizado": "2027-01-01T16:18:24Z"
+ "haciendo": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios y 5 productos a fondo",
+ "actualizado": "2027-01-01T18:54:54Z"
 }
