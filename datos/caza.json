@@ -7370,6 +7370,42 @@
    ],
    "sin_hacer": "packs pendientes, Dropi, fuente B, Dropdata y mayoristas (los diarios tocan después de las 9:00); 5 vencidos de la lista de espera (E-032, E-043, E-056, E-058, E-061) porque AliExpress va con 4 vistazos por ronda; el espía se leyó con las mismas direcciones públicas desde Python porque Chrome corta los textos largos",
    "resumen": "Ronda de barrido sin candidatos. 8 productos con anuncios fuertes pasaron por MercadoLibre y los 8 cayeron: ahí cuestan entre 9% y 50% de lo que cobra la tienda (cubiertos dorados $10.680 contra $39.990; lámpara 3D $2.990 contra $33.990 por 2). Barrido de MercadoLibre a $50–80 mil: casi todo es de marca; la cámara de auto de 4 canales cuesta $29.155 afuera y aguanta $9.300. Tres vistazos de la fila de MercadoLibre cerraron por costo."
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "09:40",
+   "tipo": "mercadolibre",
+   "mercadolibre": {
+    "categorias": [
+     "MLC430901",
+     "MLC414121",
+     "MLC417608",
+     "MLC435371"
+    ],
+    "guardados": 10,
+    "pistas": 0,
+    "pisos": 4,
+    "afuera": 4,
+    "a_la_mira": []
+   },
+   "fuentes": [
+    "mercadolibre_mas_vendidos",
+    "aliexpress_vistazo",
+    "mayorista_al_reves"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 20,
+   "fuera_por_precio": 1,
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "espera": [],
+   "candidatos": [],
+   "debiles": [],
+   "resumen": "Ronda de MercadoLibre sin productos a la mira. De 4 páginas de más vendidos solo Routers tiene lista (Fuentes PoE, Racks y Paneles para fiestas no existen): 10 guardados y 9 botados por marca (TP-Link, Huawei); Mercusys y Hikvision también son marca y siguen en la fila. 4 vistazos en AliExpress cerraron 3: cargador 12/24 V ($9.282 afuera, aguanta $3.320), cargador 12 V 6 A ($6.188, aguanta $2.422) y linterna frontal HX-816 ($6.426, aguanta $2.076); el kit desabollador de 77 piezas queda abierto (el kit de afuera a $13.566 no dice cuántas piezas trae; aguanta $7.046). 4 búsquedas de MercadoLibre (tope del día alcanzado): adaptador USB-C + USB 3 a RJ45 sin otro igual entre los baratos, tester con rastreador y alfombra de diatomita en duda, repetidor de 4 antenas cerrado por poca venta. Al revés: billetera de Colorina, pista débil ($4.790 en Falabella, pasa desde $8.290). El cable de red Cat6 de 50 m sigue siendo el único que pasa la cuenta y le falta la calidad del proveedor. El aviso en vivo quedó pegado 17 minutos subiendo a GitHub al inicio."
   }
  ],
  "candidatos": [

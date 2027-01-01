@@ -4701,7 +4701,12 @@
   "MLC414121": {
    "n": "Computación > Conectividad y Redes > Fuentes Poe",
    "nivel": 3,
-   "total": 7471
+   "total": 7471,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC414207": {
    "n": "Computación > Conectividad y Redes > Herramientas",
@@ -4741,12 +4746,22 @@
   "MLC417608": {
    "n": "Computación > Conectividad y Redes > Racks para Servidores",
    "nivel": 3,
-   "total": 6345
+   "total": 6345,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC430901": {
    "n": "Computación > Conectividad y Redes > Routers",
    "nivel": 3,
-   "total": 12314
+   "total": 12314,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 20,
+   "fuera_por_precio": 1,
+   "utiles": 10
   },
   "MLC1706": {
    "n": "Computación > Conectividad y Redes > Tarjetas de Red",
@@ -6985,7 +7000,12 @@
   "MLC435371": {
    "n": "Souvenirs, Cotillón y Fiestas > Decoración para Fiestas > Paneles para Fiestas",
    "nivel": 3,
-   "total": 115755
+   "total": 115755,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC174641": {
    "n": "Souvenirs, Cotillón y Fiestas > Decoración para Fiestas > Piñatas",
@@ -9894,7 +9914,7 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2027-01-01",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 9866,
    "techo": 3946,
    "techo_sin_factura": 3320,
@@ -9935,7 +9955,15 @@
     "v": 100,
     "origen": "CHILE"
    },
-   "local": "la pista de proveedor más barata cuesta $7.500"
+   "local": "la pista de proveedor más barata cuesta $7.500",
+   "afuera_parecido": {
+    "c": 9282,
+    "url": "https://es.aliexpress.com/item/1005006159889768.html",
+    "nota": "vistazo 2027-01-01: cargador de batería de auto 12V/24V con reparación por pulsos, el más barato de 60 avisos ($7.800 + IVA, 8 vendidos); el siguiente con ventas es 12V 10A / 24V 5A a $9.639 (582 vend",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.282 por unidad puesto en Chile (vistazo 2027-01-01: cargador de batería de auto 12V/24V con reparación por pulsos, el más ) y a $9.866, que es a lo que ya se vende, podría costar hasta $3.320; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC46418020",
@@ -10177,7 +10205,7 @@
    "cat": "MLC176986",
    "com": 14.0,
    "f": "2027-01-01",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 8419,
    "techo": 2882,
    "techo_sin_factura": 2422,
@@ -10196,7 +10224,15 @@
    },
    "prov_no": {
     "https://comprasaqui.cl/cargador-para-auto-pd-41297": "CARGADOR PARA AUTO PD: es un cargador de celular para el encendedor del auto (PD 20 W), no un cargador de baterías de 12 V"
-   }
+   },
+   "afuera_parecido": {
+    "c": 6188,
+    "url": "https://es.aliexpress.com/item/1005013478094515.html",
+    "nota": "vistazo 2027-01-01: cargador de batería de plomo-ácido para auto y moto, el más barato de 56 avisos ($5.200 + IVA, 23 vendidos; el título no dice amperes); el primero que dice 12V 6A con pantalla cues",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $6.188 por unidad puesto en Chile (vistazo 2027-01-01: cargador de batería de plomo-ácido para auto y moto, el más barato de ) y a $8.419, que es a lo que ya se vende, podría costar hasta $2.422; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC63898766",
@@ -14759,7 +14795,7 @@
    "cat": "MLC6040",
    "com": 15.0,
    "f": "2026-12-28",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 7990,
    "techo": 2471,
    "techo_sin_factura": 2076,
@@ -14778,7 +14814,15 @@
    },
    "prov_no": {
     "https://barriomeiggspormayor.cl/#BM234263": "LINTERNA LED MINI: set de mini linternas llavero, no una linterna frontal HX-816"
-   }
+   },
+   "afuera_parecido": {
+    "c": 6426,
+    "url": "https://es.aliexpress.com/item/1005010663844044.html",
+    "nota": "vistazo 2027-01-01: linterna frontal LED COB recargable por USB, la más barata de su tipo ($5.400 + IVA, 40 vendidos, nota 4,7); el mismo modelo HX-816 sale a $7.497 con IVA (https://es.aliexpress.com",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $6.426 por unidad puesto en Chile (vistazo 2027-01-01: linterna frontal LED COB recargable por USB, la más barata de su tipo ) y a $7.990, que es a lo que ya se vende, podría costar hasta $2.076; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC53757745",
@@ -16329,6 +16373,12 @@
    },
    "prov_no": {
     "dropi:51636": "KIT DESABOLLADOR PROFESIONAL AUTO: foto de Dropi 51636 (31-dic): varilla en T con unas 18 ventosas azules de pegar, sin puente, martillo deslizante ni pistola d"
+   },
+   "afuera_parecido": {
+    "c": 7497,
+    "url": "https://es.aliexpress.com/item/1005008813817717.html",
+    "nota": "vistazo 2027-01-01: solo 18 pestañas de pegamento PDR ($6.300 + IVA, 98 vendidos), mucho menos que el kit de 77; el primer kit completo de la búsqueda cuesta $13.566 con IVA (1005012686698670, 11 vend",
+    "f": "2027-01-01"
    }
   },
   {
@@ -17394,10 +17444,10 @@
    "cat": "MLC175577",
    "com": 14.0,
    "f": "2027-01-01",
-   "estado": "pista",
-   "venta": 14490,
-   "techo": 5796,
-   "techo_sin_factura": 5090,
+   "estado": "duda",
+   "venta": 4950,
+   "techo": 322,
+   "techo_sin_factura": 270,
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
@@ -17451,6 +17501,17 @@
    "cruzado": "2027-01-01",
    "prov_no": {
     "dropi:15050": "Alfombra secado rapido para baño: foto de Dropi 15050 vista 2027-01-01: alfombra ovalada blanda de tela y goma, no una placa rígida de piedra diatomita"
+   },
+   "piso": 4950,
+   "piso_url": "https://listado.mercadolibre.cl/alfombra-bano-piedra-diatomita",
+   "piso_fecha": "2027-01-01",
+   "igual": "duda",
+   "igual_nota": "leído 2027-01-01: el de 4.950 (+1000) es un piso de baño absorbente de 60x40 pero el título no dice si es piedra de diatomita o goma; el primero que sí dice piedra de diatomeas 40x60 cuesta 8.080 (+100, MLCU3355720831); el más vendido no dice la medida en el título. Hay avisos internacionales de alfombras absorbentes de tela a 3.834 y 4.639 (otro material)",
+   "rival": {
+    "id": "MLCU3075354513",
+    "t": "Piso Baño Ducha Secado Ultra Rápido Absorbente 60 X 40 Cm",
+    "v": 1000,
+    "origen": "CHILE"
    }
   },
   {
@@ -17877,10 +17938,10 @@
    "cat": "MLC414207",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "pista",
-   "venta": 12420,
-   "techo": 4968,
-   "techo_sin_factura": 4344,
+   "estado": "duda",
+   "venta": 10990,
+   "techo": 4396,
+   "techo_sin_factura": 3729,
    "prov": [
     {
      "de": "barriomeiggspormayor.cl",
@@ -17895,7 +17956,18 @@
      "x": "es un probador de cables de red utilizado para verificar la conectividad y continuidad de cables RJ45 y RJ11."
     }
    ],
-   "cruzado": "2027-01-01"
+   "cruzado": "2027-01-01",
+   "piso": 10990,
+   "piso_url": "https://listado.mercadolibre.cl/probador-cable-red-tester-rj45-rj11",
+   "piso_fecha": "2027-01-01",
+   "igual": "duda",
+   "igual_nota": "leído 2027-01-01: el más vendido es un rastreador de cables (wire tracker) con tester RJ45/RJ11; los testers simples cuestan 3.500 a 6.900 (+100 a +1000) y son otro producto; el de 10.990 dice multifuncional pero el título no dice si rastrea",
+   "rival": {
+    "id": "MLC1587838457",
+    "t": "Probador De Cables De Red Probador Multifuncional",
+    "v": 100,
+    "origen": "CHILE"
+   }
   },
   {
    "id": "MLC74344770",
@@ -17992,37 +18064,24 @@
    "cat": "MLC1706",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 8990,
    "techo": 3411,
    "techo_sin_factura": 2866,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "ADAPTADOR USB A USB TIPO C",
-     "c": 2235,
-     "unitario": 2235,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM92479",
-     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusbausbtipoc_electronicachilemayoristasspa_lup71837.png",
-     "pts": 1.2,
-     "x": "USB 3.0 - Alta velocidad."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "ADAPTADOR USB A USB TIPO C",
-     "c": 2588,
-     "unitario": 2588,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA92479",
-     "img": "",
-     "pts": 1.2,
-     "x": "USB 3.0 - Alta velocidad."
-    }
-   ],
-   "cruzado": "2027-01-01"
+   "prov": [],
+   "cruzado": "2027-01-01",
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptador de USB a USB tipo C, sin puerto de red RJ45",
+    "https://chilemayoristas.cl/#CMA92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptador de USB a USB tipo C, sin puerto de red RJ45"
+   },
+   "distinto": {
+    "p": 6990,
+    "t": "Adaptador Usb 3 A Rj45 Lan Gigabit Ethernet 10/100/1000 Mbps",
+    "id": "MLC554698754",
+    "nota": "leído 2027-01-01: el barato es gigabit pero solo con conector USB-A; el más vendido trae los dos conectores (USB-C y USB 3) en uno. Los otros con 100+ vendidos son de 100 Mbps (4.470 a 5.990) o solo tipo C gigabit (Onten, 5.990). En los 9 más baratos no salió otro 2 en 1 gigabit",
+    "url": "https://listado.mercadolibre.cl/adaptador-usb-c-rj45-gigabit",
+    "f": "2027-01-01"
+   }
   },
   {
    "id": "MLC21970193",
@@ -18148,60 +18207,11 @@
    "cat": "MLC1706",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 14000,
    "techo": 5600,
    "techo_sin_factura": 5024,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "ADAPTADOR 2 USB",
-     "c": 2550,
-     "unitario": 2550,
-     "por": 1,
-     "min": 4,
-     "url": "https://barriomeiggspormayor.cl/#BM265325",
-     "img": "https://barriomeiggspormayor.cl/images/product/adaptador2usb_electronicachilepormayorspa_gma69900_0.webp",
-     "pts": 1.2,
-     "x": "Cargador COYE de carga superrápida con 2 puertos USB y 2 puertos Tipo-C."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "ADAPTADOR USB A USB TIPO C",
-     "c": 2235,
-     "unitario": 2235,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM92479",
-     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusbausbtipoc_electronicachilemayoristasspa_lup71837.png",
-     "pts": 1.1,
-     "x": "USB 3.0 - Alta velocidad."
-    },
-    {
-     "de": "chilemayoristas.cl",
-     "n": "ADAPTADOR USB A USB TIPO C",
-     "c": 2588,
-     "unitario": 2588,
-     "por": 1,
-     "min": 3,
-     "url": "https://chilemayoristas.cl/#CMA92479",
-     "img": "",
-     "pts": 1.1,
-     "x": "USB 3.0 - Alta velocidad."
-    },
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "ADAPTADOR USB",
-     "c": 3900,
-     "unitario": 3900,
-     "por": 1,
-     "min": 4,
-     "url": "https://barriomeiggspormayor.cl/#BM265324",
-     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusb_electronicachilepormayorspa_gma2574_0.webp",
-     "pts": 1.1,
-     "x": "cargador de pared ofrece carga rápida de 20W a través de puertos USB y Type-C."
-    }
-   ],
+   "prov": [],
    "cruzado": "2027-01-01",
    "distinto": {
     "p": 4989,
@@ -18210,6 +18220,12 @@
     "nota": "el barato es de 600 Mbps; el más vendido es USB 3.0 de 1300 Mbps. Los 9 más baratos con 100+ vendidos (2.910 a 5.200) son todos de 150 a 600 Mbps. Leído 2027-01-01",
     "url": "https://listado.mercadolibre.cl/antena-adaptador-wifi-usb",
     "f": "2027-01-01"
+   },
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM265325": "ADAPTADOR 2 USB: por el nombre y la descripción del mayorista (2027-01-01): adaptador o cargador USB / USB-C, no es una antena wifi USB de 1300 Mbps",
+    "https://chilemayoristas.cl/#CMA92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptador o cargador USB / USB-C, no es una antena wifi USB de 1300 Mbps",
+    "https://barriomeiggspormayor.cl/#BM265324": "ADAPTADOR USB: por el nombre y la descripción del mayorista (2027-01-01): adaptadores o cargadores USB / USB-C, no es una antena wifi USB de 1300 Mbps",
+    "https://barriomeiggspormayor.cl/#BM92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptadores o cargadores USB / USB-C, no es una antena wifi USB de 1300 M"
    }
   },
   {
@@ -18429,18 +18445,6 @@
    "techo_sin_factura": 2714,
    "prov": [
     {
-     "de": "comprasaqui.cl",
-     "n": "CARGADOR PARA AUTO PD",
-     "c": 2080,
-     "unitario": 2080,
-     "por": 1,
-     "min": 12,
-     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
-     "img": "",
-     "pts": 1.2,
-     "x": "20W · se vende en paquete de 12 a $24,960"
-    },
-    {
      "de": "barriomeiggspormayor.cl",
      "n": "CARGADOR DE BATERIA",
      "c": 3015,
@@ -18453,7 +18457,10 @@
      "x": "CARGADOR DE BATERIA DE 9*4CM"
     }
    ],
-   "cruzado": "2027-01-01"
+   "cruzado": "2027-01-01",
+   "prov_no": {
+    "https://comprasaqui.cl/cargador-para-auto-pd-41297": "CARGADOR PARA AUTO PD: por la ficha del mayorista (2027-01-01): es un cargador USB PD de 20 W para el encendedor del auto, no un cargador de baterías de 12 V"
+   }
   },
   {
    "id": "MLC79400870",
@@ -18742,21 +18749,200 @@
    "venta": 35147,
    "techo": 13951,
    "techo_sin_factura": 11723
+  },
+  {
+   "id": "MLCU5672582787",
+   "t": "Repetidor Wifi 300 Mbps 2.4 Ghz Router Ap 3 En 1 4 Antenas",
+   "p": 13990,
+   "v": 100,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 11951,
+   "techo": 4780,
+   "techo_sin_factura": 4142,
+   "piso": 11951,
+   "piso_url": "https://listado.mercadolibre.cl/repetidor-wifi-300mbps-4-antenas",
+   "piso_fecha": "2027-01-01",
+   "igual": "duda",
+   "igual_nota": "leído 2027-01-01: los dos son repetidores de 300 Mbps, 2,4 GHz y 4 antenas; falta ver en la ficha si el barato también hace de router y punto de acceso (3 en 1). Los de 6.490 a 6.710 (+1000) son de 300 Mbps sin las 4 antenas: otro modelo",
+   "rival": {
+    "id": "MLC54693708",
+    "t": "Repetidor WiFi Inalámbrico 2.4GHz Wifirepeater 4 Antenas 300Mbps Blanco",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "cerrado": "2027-01-01",
+   "prov": [],
+   "resultado": "nada: vende poco (+100) y ningún proveedor guardado lo tiene bajo $5.596, que es lo que podría costar vendiéndolo al precio del más vendido. El parecido más barato está a $11.951 (Repetidor WiFi Inalámbrico 2.4GHz Wifirepeater 4 A), sin confirmar que sea el mismo"
+  },
+  {
+   "id": "MLCU5731195432",
+   "t": "Repetidor Wifi 300 Mbps 2.4 Ghz Amplificador Router Ap",
+   "p": 12290,
+   "v": 100,
+   "nota": null,
+   "pos": 3,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 12290,
+   "techo": 4916,
+   "techo_sin_factura": 4288
+  },
+  {
+   "id": "MLC52116092",
+   "t": "Router Wi-fi 4g Lte Hikvision N300 Ds-3wr4g3n - Chip Nano 4g",
+   "p": 40583,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 6,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 40583,
+   "techo": 16233,
+   "techo_sin_factura": 14414
+  },
+  {
+   "id": "MLCU3186767183",
+   "t": "Repetidor Wifi 5g 2.4g Fácil Instalación Compatibilidad 100",
+   "p": 16988,
+   "v": 500,
+   "nota": 4.5,
+   "pos": 8,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 16988,
+   "techo": 6795,
+   "techo_sin_factura": 6310
+  },
+  {
+   "id": "MLC38712961",
+   "t": "Mercusys Router MB110 300mbps Wireless 4g Lte",
+   "p": 47990,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 10,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 47990,
+   "techo": 19196,
+   "techo_sin_factura": 17601
+  },
+  {
+   "id": "MLCU3415075748",
+   "t": "Bam Router Wi-fi Mercusys Mb110-4g Inalámbrico Lte Liberado",
+   "p": 40590,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 11,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 40590,
+   "techo": 16236,
+   "techo_sin_factura": 14417
+  },
+  {
+   "id": "MLC25045768",
+   "t": "Mercusys Mb110-4g Router para SIM 4G LTE Cat4 WiFI N 300mbps Color Blanco",
+   "p": 49790,
+   "v": 5000,
+   "nota": 4.7,
+   "pos": 13,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 49790,
+   "techo": 19916,
+   "techo_sin_factura": 18376
+  },
+  {
+   "id": "MLC75223834",
+   "t": "Router WiFi AX3000 de 6 Mesh 3+, 1 unidad, 2 antenas internas de doble banda, blanco, Huaw",
+   "p": 36990,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 16,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 36990,
+   "techo": 14796,
+   "techo_sin_factura": 12868
+  },
+  {
+   "id": "MLCU3693243815",
+   "t": "Router 4g Lte Wifi Liberado Clm920 Xunyou-link",
+   "p": 58136,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 17,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 58136,
+   "techo": 23254,
+   "techo_sin_factura": 21968
+  },
+  {
+   "id": "MLCU2897890430",
+   "t": "Repetidor Wifi 5g/2.4g Extensor De Señal 1200m",
+   "p": 18950,
+   "v": 500,
+   "nota": 4.2,
+   "pos": 18,
+   "cat": "MLC430901",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 18950,
+   "techo": 7580,
+   "techo_sin_factura": 7154,
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "MC - Repetidor de señal Wi-FI",
+     "c": 4900,
+     "unitario": 4900,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:59050",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/59050/17484901966321799e005a1_repetidorjpg.jpg",
+     "pts": 1.2,
+     "stock": 1004
+    }
+   ],
+   "cruzado": "2027-01-01"
   }
  ],
  "resumen": {
   "fecha": "2027-01-01",
   "categorias": 1566,
-  "categorias_leidas": 89,
-  "productos_guardados": 405,
-  "con_piso": 66,
+  "categorias_leidas": 93,
+  "productos_guardados": 415,
+  "con_piso": 69,
   "piso_confirmado": 38,
-  "en_duda": 24,
-  "pistas_abiertas": 35,
-  "para_buscar_afuera": 4,
-  "cerrados": 153,
+  "en_duda": 26,
+  "pistas_abiertas": 32,
+  "para_buscar_afuera": 1,
+  "cerrados": 157,
   "a_la_mira": 0,
-  "fuera_por_palabra": 147
+  "fuera_por_palabra": 156
  },
  "uso": {
   "2026-12-23": {
@@ -18810,8 +18996,8 @@
    "busquedas": 20
   },
   "2027-01-01": {
-   "paginas": 11,
-   "busquedas": 36
+   "paginas": 16,
+   "busquedas": 40
   }
  },
  "fuera": [
@@ -19989,6 +20175,78 @@
    "p": 55742,
    "v": 1000,
    "por": "marca conocida («Gooloo»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC60054739",
+   "t": "Router Huawei BE3 Banda Doble con Wi-Fi 7 y Puerto 2.5G, con Control Parental",
+   "p": 39990,
+   "v": 1000,
+   "por": "marca conocida («Huawei»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC62252847",
+   "t": "Repetidor de doble banda TP-Link Ac1200 Wi-Fi Mesh",
+   "p": 35090,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC24963310",
+   "t": "Repetidor de señal Wi-Fi TP-Link Re200 Ac750 de doble banda, 2,4/5 GHz, color bl",
+   "p": 27980,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC69561517",
+   "t": "Amplificador repetidor de señal Wi-Fi TP-Link WA850re",
+   "p": 18590,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC15314118",
+   "t": "TP-Link TL-WR840N Router Wifi N 2.4GHZ 300Mbps 4 puertos 10/100 Color Blanco",
+   "p": 18837,
+   "v": 10000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC18374042",
+   "t": "Router, Access point, Extensor de alcance, WISP, WMM TP-Link TL-WR V2 blanco",
+   "p": 16577,
+   "v": 5000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC21717211",
+   "t": "TP-Link Omada EAP225-Outdoor Punto de acceso WiFi",
+   "p": 61636,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC35435396",
+   "t": "Amplificador de señal WiFi TP-Link N300 de 300 Mbps TL-WA850re, color blanco",
+   "p": 24206,
+   "v": 5000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC47113521",
+   "t": "Re315 Extensor De Rango Wi-fi En Malla Ac1200 Tp-link",
+   "p": 36990,
+   "v": 100,
+   "por": "marca conocida («Tp-link»)",
    "f": "2027-01-01"
   }
  ]

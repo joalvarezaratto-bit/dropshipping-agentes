@@ -1,19 +1,19 @@
 {
  "fecha": "2027-01-01",
  "categorias": 1566,
- "categorias_leidas": 89,
- "productos_guardados": 405,
- "con_piso": 66,
+ "categorias_leidas": 93,
+ "productos_guardados": 415,
+ "con_piso": 69,
  "piso_confirmado": 38,
- "en_duda": 24,
- "pistas_abiertas": 35,
- "para_buscar_afuera": 4,
- "cerrados": 153,
+ "en_duda": 26,
+ "pistas_abiertas": 32,
+ "para_buscar_afuera": 1,
+ "cerrados": 157,
  "a_la_mira": 0,
- "fuera_por_palabra": 147,
+ "fuera_por_palabra": 156,
  "uso_hoy": {
-  "paginas": 11,
-  "busquedas": 36
+  "paginas": 16,
+  "busquedas": 40
  },
  "tope_dia": {
   "paginas": 20,
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 94,
+  "productos_medidos": 98,
   "estados": {
    "caliente": 1,
    "tibia": 1,
-   "pocos datos": 35,
+   "pocos datos": 36,
    "fria": 6
   },
   "duermen": 16,
@@ -96,6 +96,17 @@
     "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
     "costo": 6307,
     "tope": 6129,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Herramientas Manuales > Sopapas Ventosas",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.06,
+    "t": "Kit Desabollador Auto P/ventosa Reparación Abolladuras 77pcs",
+    "costo": 7497,
+    "tope": 7046,
     "clase": "parecido",
     "falta": true
    },
@@ -190,22 +201,11 @@
    {
     "n": "Camping, Caza y Pesca > Linternas y Faroles",
     "estado": "pocos datos",
-    "medidos": 2,
+    "medidos": 3,
     "veces": 1.44,
     "t": "Foco Linterna Led Usb Recargable + Tripode Largo Alcance Col",
     "costo": 4671,
     "tope": 3247,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Camping, Caza y Pesca > Equipamiento para Camping",
-    "estado": "pocos datos",
-    "medidos": 3,
-    "veces": 1.47,
-    "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
-    "costo": 19635,
-    "tope": 13359,
     "clase": "parecido",
     "falta": false
    }
