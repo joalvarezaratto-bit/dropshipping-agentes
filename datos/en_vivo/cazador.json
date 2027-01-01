@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T06:53:15Z",
-   "fin": "2026-12-28T08:00:03Z",
-   "resumen": "Sin candidatos: 4 páginas y 5 búsquedas en MercadoLibre, nada pasa; AliExpress sigue en pausa",
-   "pasos": [
-    {
-     "hora": "2026-12-28T06:53:15Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-28T07:25:52Z",
-     "que": "Leídas 4 páginas de más vendidos en MercadoLibre; ahora precios de lo guardado"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T09:31:26Z",
    "fin": "2026-12-28T10:07:32Z",
@@ -361,8 +346,19 @@
      "que": "Cacería al revés: parto del mayorista y busco a cuánto se vende"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T01:03:57Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T01:03:57Z",
+     "que": "Ronda del Cazador: ver qué tipo toca y cupos"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre: 5 productos cerrados por costo afuera, 5 pisos confirmados, ninguno a la mira",
- "actualizado": "2026-12-31T23:19:21Z"
+ "haciendo": "Ronda del Cazador: ver qué tipo toca y cupos",
+ "actualizado": "2027-01-01T01:03:57Z"
 }
