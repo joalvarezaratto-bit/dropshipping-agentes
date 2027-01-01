@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T12:55:35Z",
-   "fin": "2026-12-28T13:49:34Z",
-   "resumen": "Sin candidatos: 3 búsquedas en la Biblioteca, nada con señal fuerte; 1 producto a la lista de espera",
-   "pasos": [
-    {
-     "hora": "2026-12-28T12:55:35Z",
-     "que": "Ronda de anunciantes: 10 búsquedas en la Biblioteca de anuncios y 5 productos a fondo"
-    },
-    {
-     "hora": "2026-12-28T13:31:47Z",
-     "que": "Biblioteca leída: nada nuevo con señal fuerte; ahora cacería al revés desde mayoristas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T16:33:38Z",
    "fin": "2026-12-28T16:37:04Z",
@@ -369,8 +354,19 @@
      "que": "Miro 4 productos en AliExpress, de a uno"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T06:41:15Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T06:41:15Z",
+     "que": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos a la mira. Un cable de red de 50 m pasa la cuenta y queda en espera hasta confirmar su calidad",
- "actualizado": "2027-01-01T05:46:55Z"
+ "haciendo": "Reviso qué ronda toca y si MercadoLibre y AliExpress están disponibles",
+ "actualizado": "2027-01-01T06:41:15Z"
 }
