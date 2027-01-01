@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T16:33:38Z",
-   "fin": "2026-12-28T16:37:04Z",
-   "resumen": "Sin candidatos: 96 anuncios leídos en Chile, nada nuevo con señal; MercadoLibre sin cupo y AliExpress en pausa",
-   "pasos": [
-    {
-     "hora": "2026-12-28T16:33:38Z",
-     "que": "Reviso qué ronda toca y cuánto cupo queda"
-    },
-    {
-     "hora": "2026-12-28T16:33:49Z",
-     "que": "Leo la Biblioteca de anuncios de Meta (Chile)"
-    },
-    {
-     "hora": "2026-12-28T16:35:22Z",
-     "que": "Espío 3 tiendas chilenas que pagan anuncios"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T18:32:32Z",
    "fin": "2026-12-28T18:35:55Z",
@@ -369,8 +350,19 @@
      "que": "Leí 4 categorías de más vendidos; ahora comparo con proveedores y miro afuera"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T09:38:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T09:38:35Z",
+     "que": "Reviso qué ronda toca y busco productos que ya se venden"
+    }
+   ]
   }
  ],
- "haciendo": "4 categorías leídas, 31 guardados, 4 vistazos afuera y 2 de la lista de espera cerrados; ningún producto pasa hoy",
- "actualizado": "2027-01-01T08:21:43Z"
+ "haciendo": "Reviso qué ronda toca y busco productos que ya se venden",
+ "actualizado": "2027-01-01T09:38:35Z"
 }
