@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -98,8 +98,8 @@
   },
   {
    "inicio": "2027-01-01T04:28:35Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T04:30:08Z",
+   "resumen": "Importar a Chile: IVA sin cambios; novedades SEC",
    "pasos": [
     {
      "hora": "2027-01-01T04:28:35Z",
@@ -108,6 +108,6 @@
    ]
   }
  ],
- "haciendo": "Casos reales de tiendas chilenas?",
- "actualizado": "2027-01-01T04:28:35Z"
+ "haciendo": "Importar a Chile: IVA sin cambios; novedades SEC",
+ "actualizado": "2027-01-01T04:30:08Z"
 }
