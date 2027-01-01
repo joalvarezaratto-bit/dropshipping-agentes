@@ -17878,9 +17878,9 @@
    "techo": 6476,
    "techo_sin_factura": 6129,
    "afuera_parecido": {
-    "c": 6307,
-    "url": "https://es.aliexpress.com/item/1005012385614608.html",
-    "nota": "vistazo 2027-01-01, poco concluyente: antorcha de butano portátil de cobre para soldar (11 vendidos, sin nota), precio de lista con IVA; el resto de la búsqueda son encendedores. Falta abrir la ficha ",
+    "c": 4499,
+    "url": "https://es.aliexpress.com/item/1005013362396111.html",
+    "nota": "vistazo 2027-01-01 (segunda búsqueda): cabeza de soplete a gas butano para cartucho, 900+ vendidos, nota 4,9 en 84 valoraciones, $3.781 + IVA, una sola opción; una reseña dice que no es de latón sino ",
     "f": "2027-01-01"
    }
   },
@@ -18298,10 +18298,19 @@
    "cat": "MLC440652",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 12369,
    "techo": 4947,
-   "techo_sin_factura": 4322
+   "techo_sin_factura": 4322,
+   "afuera_parecido": {
+    "c": 17136,
+    "url": "https://es.aliexpress.com/item/1000006969204.html",
+    "nota": "vistazo 2027-01-01: switch de 6 puertos 10/100 (4 PoE 802.3af/at 48 V + 2 uplink), 331 vendidos, $14.400 + IVA; lo más barato de la búsqueda con PoE es un extensor de 2 puertos a $9.520 con IVA, que t",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $17.136 por unidad puesto en Chile (vistazo 2027-01-01: switch de 6 puertos 10/100 (4 PoE 802.3af/at 48 V + 2 uplink), 331 ven) y al precio del más vendido ($12.369) podría costar hasta $4.322; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC15393940",
@@ -18778,10 +18787,19 @@
    "cat": "MLC455304",
    "com": 14.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 30923,
    "techo": 11838,
-   "techo_sin_factura": 9948
+   "techo_sin_factura": 9948,
+   "afuera_parecido": {
+    "c": 6664,
+    "url": "https://es.aliexpress.com/item/1005009358193360.html",
+    "nota": "vistazo 2027-01-01: arrancador de batería portátil (título no dice amperes), 134 vendidos, nota 3,6: precio de portada, falta leer opciones; los siguientes con nota 4,8+ parten en $21.875 con IVA",
+    "f": "2027-01-01"
+   },
+   "resultado": "nada: afuera el único arrancador bajo lo que aguanta ($9.948 al precio del más vendido, $30.923) es https://es.aliexpress.com/item/1005009358193360.html a $6.664 con IVA (600 A pico, 2.000–3.000 mAh, 134 vendidos) y tiene nota 3,6 en 25 valoraciones: no cumple la calidad mínima (4,5). Los que sí la cumplen parten en $21.875 con IVA (https://es.aliexpress.com/item/1005009249650734.html, nota 4,8, 99 vendidos) y $22.479 (https://es.aliexpress.com/item/1005010578972655.html, nota 4,9, 654 vendidos): 2,2 veces. Visto 2027-01-01. Además trae batería de litio (SEC y transporte por confirmar)",
+   "cerrado": "2027-01-01",
+   "prov": []
   },
   {
    "id": "MLCU4144495273",
@@ -18945,7 +18963,13 @@
    "estado": "visto",
    "venta": 58136,
    "techo": 23254,
-   "techo_sin_factura": 21968
+   "techo_sin_factura": 21968,
+   "afuera_parecido": {
+    "c": 22848,
+    "url": "https://es.aliexpress.com/item/1005013599256023.html",
+    "nota": "vistazo 2027-01-01: router CPE 4G LTE con SIM 'Dh828max' 300 Mbps, sin ventas a la vista ($19.200 + IVA). De la misma marca XUNYOU-LINK lo más barato es $33.796 con IVA (https://es.aliexpress.com/item",
+    "f": "2027-01-01"
+   }
   },
   {
    "id": "MLCU2897890430",
@@ -19013,7 +19037,7 @@
   "en_duda": 26,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 162,
+  "cerrados": 164,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },

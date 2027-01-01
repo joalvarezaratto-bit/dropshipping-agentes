@@ -1227,6 +1227,30 @@
    "url": "https://listado.mercadolibre.cl/foco-solar-tipo-camara",
    "estado": "esperando",
    "historial": []
+  },
+  {
+   "id": "E-069",
+   "nombre": "Soplete gasfiter encendido eléctrico 190 g (MLCU3906750034)",
+   "anotado": "2027-01-01",
+   "revisar": "2027-01-02",
+   "motivo": "falta el piso y la ficha de MercadoLibre (tipo de cartucho, si trae encendido, material); afuera se vio: cabeza de soplete $4.499 con IVA https://es.aliexpress.com/item/1005013362396111.html (nota 4,9, 900+ vendidos), aguanta $6.129 al precio del más vendido y $4.917 con el piso típico",
+   "buscar": "MLCU3906750034",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-070",
+   "nombre": "Router 4G LTE CLM920 Xunyou-link (MLCU3693243815)",
+   "anotado": "2027-01-01",
+   "revisar": "2027-01-02",
+   "motivo": "falta el modelo exacto de la ficha de MercadoLibre y su piso; afuera se vio: CPE 4G sin ventas $22.848 con IVA https://es.aliexpress.com/item/1005013599256023.html y misma marca $33.796 https://es.aliexpress.com/item/1005009885345522.html; aguanta $21.968 al precio del más vendido",
+   "buscar": "MLCU3693243815",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
   }
  ]
 }

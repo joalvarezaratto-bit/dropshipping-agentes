@@ -8,7 +8,7 @@
  "en_duda": 26,
  "pistas_abiertas": 32,
  "para_buscar_afuera": 0,
- "cerrados": 162,
+ "cerrados": 164,
  "a_la_mira": 0,
  "fuera_por_palabra": 166,
  "uso_hoy": {
@@ -46,15 +46,37 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 101,
+  "productos_medidos": 104,
   "estados": {
    "caliente": 1,
    "tibia": 1,
-   "pocos datos": 38,
+   "pocos datos": 41,
    "fria": 6
   },
   "duermen": 16,
   "cats": [
+   {
+    "n": "Herramientas para Vehículos > Herramientas para Baterías",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 0.67,
+    "t": "Partidor Bateria Auto Portatil 300a Jump Starter 6v 12v Funl",
+    "costo": 6664,
+    "tope": 9948,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Herramientas Manuales > Sopletes",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 0.73,
+    "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
+    "costo": 4499,
+    "tope": 6129,
+    "clase": "parecido",
+    "falta": true
+   },
    {
     "n": "Para Aspiradoras > Filtros",
     "estado": "pocos datos",
@@ -89,13 +111,13 @@
     "falta": true
    },
    {
-    "n": "Herramientas Manuales > Sopletes",
+    "n": "Conectividad y Redes > Routers",
     "estado": "pocos datos",
     "medidos": 1,
-    "veces": 1.03,
-    "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
-    "costo": 6307,
-    "tope": 6129,
+    "veces": 1.04,
+    "t": "Router 4g Lte Wifi Liberado Clm920 Xunyou-link",
+    "costo": 22848,
+    "tope": 21968,
     "clase": "parecido",
     "falta": true
    },
@@ -184,28 +206,6 @@
     "t": "Cortina Lino Con Blackout 100% Térmica Engomada 2 Paños Crud",
     "costo": 10558,
     "tope": 7398,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Camping, Caza y Pesca > Linternas y Faroles",
-    "estado": "pocos datos",
-    "medidos": 3,
-    "veces": 1.44,
-    "t": "Foco Linterna Led Usb Recargable + Tripode Largo Alcance Col",
-    "costo": 4671,
-    "tope": 3247,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Camping, Caza y Pesca > Equipamiento para Camping",
-    "estado": "pocos datos",
-    "medidos": 3,
-    "veces": 1.47,
-    "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
-    "costo": 19635,
-    "tope": 13359,
     "clase": "parecido",
     "falta": false
    }
