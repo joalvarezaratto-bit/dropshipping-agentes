@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T18:32:32Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-01T09:38:35Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T09:49:02Z",
+   "resumen": "Ronda de barrido sin candidatos: 8 productos con anuncios fuertes cayeron por precio en MercadoLibre y 4 por costo en AliExpress",
    "pasos": [
     {
      "hora": "2027-01-01T09:38:35Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Miro en AliExpress cuánto cuestan 4 productos muy vendidos",
- "actualizado": "2027-01-01T09:46:40Z"
+ "haciendo": "Ronda de barrido sin candidatos: 8 productos con anuncios fuertes cayeron por precio en MercadoLibre y 4 por costo en AliExpress",
+ "actualizado": "2027-01-01T09:49:02Z"
 }
