@@ -1,8 +1,8 @@
 {
- "fecha": "2027-01-01T04:30:16Z",
+ "fecha": "2027-01-01T08:28:50Z",
  "estado": "ojo",
  "graves": 0,
- "avisos": 4,
+ "avisos": 5,
  "problemas": [
   {
    "nivel": "aviso",
@@ -19,8 +19,14 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "35 búsquedas seguidas sin candidatos",
+   "que": "37 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
+  },
+  {
+   "nivel": "aviso",
+   "quien": "Turno (nube)",
+   "que": "5 tropiezos en los últimos 6 turnos",
+   "arreglo": "mirar registro.json → fallas"
   },
   {
    "nivel": "aviso",
@@ -37,8 +43,8 @@
   "tiendas_seguidas": 48,
   "tiendas_revisadas": 47,
   "senales_espia": 173,
-  "en_espera": 31,
-  "packs_probados": 91,
+  "en_espera": 30,
+  "packs_probados": 92,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
  }
