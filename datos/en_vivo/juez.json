@@ -1,6 +1,6 @@
 {
  "agente": "juez",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T00:28:40Z",
@@ -213,8 +213,8 @@
   },
   {
    "inicio": "2027-01-01T04:28:30Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T04:30:10Z",
+   "resumen": "Sin pendientes; Escuela dada",
    "pasos": [
     {
      "hora": "2027-01-01T04:28:30Z",
@@ -227,6 +227,6 @@
    ]
   }
  ],
- "haciendo": "Espero la clase de la Escuela; no hay candidatos ni planes pendientes",
- "actualizado": "2027-01-01T04:28:46Z"
+ "haciendo": "Sin pendientes; Escuela dada",
+ "actualizado": "2027-01-01T04:30:10Z"
 }
