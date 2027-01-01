@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T06:32:35Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-01T21:55:36Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T22:31:28Z",
+   "resumen": "Sin productos a la mira: 4 mirados afuera, 2 cerrados por costo o calidad y 2 esperan la ficha de MercadoLibre",
    "pasos": [
     {
      "hora": "2027-01-01T21:55:36Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: precios de productos de mayoristas",
- "actualizado": "2027-01-01T22:14:19Z"
+ "haciendo": "Sin productos a la mira: 4 mirados afuera, 2 cerrados por costo o calidad y 2 esperan la ficha de MercadoLibre",
+ "actualizado": "2027-01-01T22:31:28Z"
 }
