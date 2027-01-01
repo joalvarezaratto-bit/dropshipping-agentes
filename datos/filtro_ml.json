@@ -1943,6 +1943,84 @@
     }
    ],
    "excepcion": "tienda comprobada: Chile TendFlux"
+  },
+  {
+   "nombre": "Licuadora profesional 2 litros",
+   "fecha": "2027-01-01",
+   "nuestro_precio": 49990,
+   "unidades": 1,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 19860,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 19860,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC67919137"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 19860,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC67919137"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 25980,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC41104871"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Pulpería Urbana",
+     "precio": 49990,
+     "unidades": 1,
+     "desde": "2026-09-22",
+     "anuncios": 87,
+     "url": "https://pulperiaurbana.cl/products/x-licuadora-2litros-profesional",
+     "falta": []
+    }
+   ]
+  },
+  {
+   "nombre": "Mini taca taca de mesa",
+   "fecha": "2027-01-01",
+   "nuestro_precio": 53990,
+   "unidades": 2,
+   "resultado": "RIESGO",
+   "rival_equivalente_clp": 16186,
+   "rival": {
+    "mismo_modelo": "parecido",
+    "precio": 8093,
+    "unidades": 1,
+    "url": "https://www.mercadolibre.cl/p/MLC28907998"
+   },
+   "ml": [
+    {
+     "mismo_modelo": "parecido",
+     "precio": 8093,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC28907998"
+    },
+    {
+     "mismo_modelo": "parecido",
+     "precio": 11540,
+     "unidades": 1,
+     "url": "https://www.mercadolibre.cl/p/MLC4006706052"
+    }
+   ],
+   "tiendas": [
+    {
+     "tienda": "Pulpería Urbana",
+     "precio": 29990,
+     "unidades": 1,
+     "desde": "2026-10-24",
+     "anuncios": 12,
+     "url": "https://pulperiaurbana.cl/products/futbol-mini-taca-taca-de-mesa-pequeno-1",
+     "falta": []
+    }
+   ]
   }
  ]
 }

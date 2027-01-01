@@ -1,19 +1,19 @@
 {
  "fecha": "2027-01-01",
  "categorias": 1566,
- "categorias_leidas": 85,
- "productos_guardados": 374,
- "con_piso": 64,
- "piso_confirmado": 37,
+ "categorias_leidas": 89,
+ "productos_guardados": 405,
+ "con_piso": 66,
+ "piso_confirmado": 38,
  "en_duda": 24,
- "pistas_abiertas": 24,
+ "pistas_abiertas": 35,
  "para_buscar_afuera": 7,
- "cerrados": 146,
+ "cerrados": 150,
  "a_la_mira": 0,
- "fuera_por_palabra": 137,
+ "fuera_por_palabra": 147,
  "uso_hoy": {
-  "paginas": 7,
-  "busquedas": 7
+  "paginas": 11,
+  "busquedas": 22
  },
  "tope_dia": {
   "paginas": 20,
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 88,
+  "productos_medidos": 91,
   "estados": {
    "caliente": 1,
    "tibia": 1,
-   "pocos datos": 33,
+   "pocos datos": 35,
    "fria": 6
   },
   "duermen": 16,
@@ -89,6 +89,17 @@
     "falta": true
    },
    {
+    "n": "Herramientas Manuales > Sopletes",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 1.03,
+    "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
+    "costo": 6307,
+    "tope": 6129,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
     "n": "Herramientas > Herramientas Manuales",
     "estado": "tibia",
     "medidos": 4,
@@ -118,6 +129,17 @@
     "t": "Vinilo Para Vidrio Films Empavonado Autoadhesivo Ventana 3m",
     "costo": 3464,
     "tope": 2534,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Conectividad y Redes > Herramientas",
+    "estado": "pocos datos",
+    "medidos": 2,
+    "veces": 1.37,
+    "t": "Crimpeadora Ez Rj45 +50 Conector Cat6 Prensa Anticorte",
+    "costo": 3914,
+    "tope": 2866,
     "clase": "parecido",
     "falta": false
    },
@@ -184,28 +206,6 @@
     "t": "Tabla De Rompecabezas Inclinable Con Soporte Y 6 Cajone",
     "costo": 10234,
     "tope": 6798,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Herramientas Manuales > Sets de Herramientas",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.52,
-    "t": "Set Destornillador De Precision Brooklyn Juego 143 Piezas",
-    "costo": 11186,
-    "tope": 7361,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Hogar y Muebles > Jardín y Aire Libre",
-    "estado": "pocos datos",
-    "medidos": 2,
-    "veces": 1.75,
-    "t": "Malla Rectangular Toldo Vela Sombra 3x5 Terraza Carpa Vela B",
-    "costo": 11186,
-    "tope": 6381,
     "clase": "parecido",
     "falta": false
    }

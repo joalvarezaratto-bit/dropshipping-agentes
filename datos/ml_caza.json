@@ -1452,7 +1452,12 @@
   "MLC455304": {
    "n": "Accesorios para Vehículos > Herramientas para Vehículos > Herramientas para Baterías",
    "nivel": 3,
-   "total": 120574
+   "total": 120574,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 20,
+   "fuera_por_precio": 0,
+   "utiles": 19
   },
   "MLC437233": {
    "n": "Accesorios para Vehículos > Herramientas para Vehículos > Infladores",
@@ -4701,7 +4706,12 @@
   "MLC414207": {
    "n": "Computación > Conectividad y Redes > Herramientas",
    "nivel": 3,
-   "total": 53965
+   "total": 53965,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 17,
+   "fuera_por_precio": 4,
+   "utiles": 8
   },
   "MLC440653": {
    "n": "Computación > Conectividad y Redes > Hubs",
@@ -4711,7 +4721,12 @@
   "MLC440652": {
    "n": "Computación > Conectividad y Redes > Interruptores de Red",
    "nivel": 3,
-   "total": 15081
+   "total": 15081,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 13,
+   "fuera_por_precio": 0,
+   "utiles": 4
   },
   "MLC1701": {
    "n": "Computación > Conectividad y Redes > Modems",
@@ -4736,7 +4751,12 @@
   "MLC1706": {
    "n": "Computación > Conectividad y Redes > Tarjetas de Red",
    "nivel": 3,
-   "total": 15384
+   "total": 15384,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 15,
+   "fuera_por_precio": 5,
+   "utiles": 7
   },
   "MLC9810": {
    "n": "Computación > Conectividad y Redes > Teléfonos VoIP",
@@ -9873,7 +9893,7 @@
    "pos": 3,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "afuera",
    "venta": 9866,
    "techo": 3946,
@@ -10005,7 +10025,7 @@
    "pos": 9,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "duda",
    "venta": 8419,
    "techo": 2882,
@@ -10079,13 +10099,13 @@
   {
    "id": "MLC65669541",
    "t": "Partidor Cargador Powerbank Tasbel Portátil para Auto y Camioneta",
-   "p": 26793,
+   "p": 29793,
    "v": 1000,
    "nota": 4.6,
    "pos": 10,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "cerrado",
    "venta": 26793,
    "techo": 9772,
@@ -10131,7 +10151,7 @@
    "pos": 12,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "cerrado",
    "venta": 29315,
    "techo": 11033,
@@ -10156,7 +10176,7 @@
    "pos": 13,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "afuera",
    "venta": 8419,
    "techo": 2882,
@@ -10201,17 +10221,17 @@
   {
    "id": "MLC46012535",
    "t": "Arrancador de batería Vtoman X1 portátil compresor inflador color gris",
-   "p": 77873,
+   "p": 77141,
    "v": 1000,
    "nota": 4.9,
    "pos": 15,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "visto",
-   "venta": 77873,
-   "techo": 31149,
-   "techo_sin_factura": 29682
+   "venta": 77141,
+   "techo": 30856,
+   "techo_sin_factura": 29375
   },
   {
    "id": "MLC54179538",
@@ -10358,7 +10378,7 @@
    "pos": 20,
    "cat": "MLC176986",
    "com": 14.0,
-   "f": "2026-12-23",
+   "f": "2027-01-01",
    "estado": "visto",
    "venta": 38970,
    "techo": 15588,
@@ -12420,6 +12440,18 @@
      "img": "",
      "pts": 1.1,
      "x": "Marco de fotos de plástico"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3473,
+     "unitario": 3473,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209034",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera"
     }
    ],
    "cruzado": "2027-01-01",
@@ -16936,11 +16968,6 @@
     }
    ],
    "cruzado": "2027-01-01",
-   "no_calzan": [
-    "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
-    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
-    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
-   ],
    "piso": 12867,
    "piso_url": "https://listado.mercadolibre.cl/cable-red-cat6-exterior-50-metros",
    "piso_fecha": "2027-01-01",
@@ -16959,7 +16986,12 @@
     "f": "2027-01-01",
     "unidades": 15,
     "calidad": "sin confirmar: falta la nota, cuántas reseñas tiene, cuántos vendió, la queja que más se repite en las reseñas de 1 a 3 estrellas"
-   }
+   },
+   "no_calzan": [
+    "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
+    "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
+   ]
   },
   {
    "id": "MLC27221551",
@@ -17271,11 +17303,6 @@
    "venta": 14990,
    "techo": 5996,
    "techo_sin_factura": 5300,
-   "no_calzan": [
-    "Alfombra azul para el baño (chilemayoristas.cl, $4.025): 60x40 ≠ 75x45",
-    "ALFOMBRA DE PISO (comprasaqui.cl, $2.550): 60x40 ≠ 58x38",
-    "Alfombra azul para el baño (barriomeiggspormayor.cl, $4.000): 60x40 ≠ 75x45"
-   ],
    "prov": [
     {
      "de": "Dropi",
@@ -17326,7 +17353,12 @@
      "x": "Colores Surtidos"
     }
    ],
-   "cruzado": "2027-01-01"
+   "cruzado": "2027-01-01",
+   "no_calzan": [
+    "Alfombra azul para el baño (chilemayoristas.cl, $4.025): 60x40 ≠ 75x45",
+    "ALFOMBRA DE PISO (comprasaqui.cl, $2.550): 60x40 ≠ 58x38",
+    "Alfombra azul para el baño (barriomeiggspormayor.cl, $4.000): 60x40 ≠ 75x45"
+   ]
   },
   {
    "id": "MLC82452521",
@@ -17378,6 +17410,18 @@
      "img": "",
      "pts": 1.1,
      "x": "58 X 38 CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombras para Baño",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207225",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260318_113308_(300_x_300_pixel).jpg",
+     "pts": 1.1,
+     "x": "Colores Surtidos"
     }
    ],
    "cruzado": "2027-01-01",
@@ -17516,6 +17560,18 @@
      "img": "",
      "pts": 1.2,
      "x": "58 X 38 CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombras para Baño",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207225",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260318_113308_(300_x_300_pixel).jpg",
+     "pts": 1.2,
+     "x": "Colores Surtidos"
     }
    ],
    "cruzado": "2027-01-01",
@@ -17704,7 +17760,13 @@
    "estado": "visto",
    "venta": 16191,
    "techo": 6476,
-   "techo_sin_factura": 6129
+   "techo_sin_factura": 6129,
+   "afuera_parecido": {
+    "c": 6307,
+    "url": "https://es.aliexpress.com/item/1005012385614608.html",
+    "nota": "vistazo 2027-01-01, poco concluyente: antorcha de butano portátil de cobre para soldar (11 vendidos, sin nota), precio de lista con IVA; el resto de la búsqueda son encendedores. Falta abrir la ficha ",
+    "f": "2027-01-01"
+   }
   },
   {
    "id": "MLCU55946594",
@@ -17720,21 +17782,957 @@
    "venta": 32950,
    "techo": 13180,
    "techo_sin_factura": 11459
+  },
+  {
+   "id": "MLCU3025031441",
+   "t": "Kit Herramientas Crimpeadora Rj45 Y Pelacables Para Redes",
+   "p": 12490,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 3,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 12490,
+   "techo": 4996,
+   "techo_sin_factura": 4374
+  },
+  {
+   "id": "MLC40687002",
+   "t": "Maletín De 246 Puntas De Taladro, Brocas Y Dados",
+   "p": 31216,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 4,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 31216,
+   "techo": 12356,
+   "techo_sin_factura": 10383
+  },
+  {
+   "id": "MLC38031758",
+   "t": "Juego De Dados Yato 216 Pcs Yt-38841 Kit De Herramientas Color Negro",
+   "p": 176990,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 5,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 176990,
+   "techo": 70796,
+   "techo_sin_factura": 70796
+  },
+  {
+   "id": "MLCU3959351636",
+   "t": "Crimpeadora Rj45 Cat6 Anticorte Profesional Cable De Red",
+   "p": 17139,
+   "v": 100,
+   "nota": null,
+   "pos": 6,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 17139,
+   "techo": 6855,
+   "techo_sin_factura": 6375
+  },
+  {
+   "id": "MLCU366312279",
+   "t": "Probador De Red Tester Lan Rj45 Wire Tracker Cable Rj11 Cat6",
+   "p": 12420,
+   "v": 1000,
+   "nota": null,
+   "pos": 7,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 12420,
+   "techo": 4968,
+   "techo_sin_factura": 4344,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "TESTER DE CABLE DE RED NORMAL",
+     "c": 2550,
+     "unitario": 2550,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM270070",
+     "img": "https://barriomeiggspormayor.cl/images/product/testerdecablederednormal_electronicachilepormayorspa_dm18214_0.webp",
+     "pts": 0.85,
+     "x": "es un probador de cables de red utilizado para verificar la conectividad y continuidad de cables RJ45 y RJ11."
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC74344770",
+   "t": "131pcs Herramienta Reparación Rosca Insertos M5-M12",
+   "p": 21500,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 9,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 21500,
+   "techo": 7380,
+   "techo_sin_factura": 6202
+  },
+  {
+   "id": "MLCU387042737",
+   "t": "Crimpeadora Ez Rj45 +50 Conector Cat6 Prensa Anticorte",
+   "p": 8990,
+   "v": 500,
+   "nota": 4.9,
+   "pos": 10,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 8990,
+   "techo": 3411,
+   "techo_sin_factura": 2866,
+   "piso": 8990,
+   "piso_url": "https://listado.mercadolibre.cl/crimpeadora-ez-rj45-50-conectores",
+   "piso_fecha": "2027-01-01",
+   "igual": "si",
+   "igual_nota": "no hay otro igual con 100+ vendidos más barato: lo de menos precio son cables, conectores sueltos (100 por 4.990) y un alicate simple sin conectores (4.990); la misma crimpeadora EZ con 50 conectores sale también a 12.674 (+500). Leído 2027-01-01",
+   "rival": {
+    "id": "MLCU387042737",
+    "t": "Crimpeadora Ez Rj45 +50 Conector Cat6 Prensa Anticorte",
+    "v": 500,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "afuera_parecido": {
+    "c": 3914,
+    "url": "https://es.aliexpress.com/item/1005005973889401.html",
+    "nota": "vistazo 2027-01-01: solo los 50 conectores RJ45 Cat6 de paso (ZoeRax, 141 vendidos, nota 4,8), sin la crimpeadora; precio de lista con IVA, sin abrir el aviso. La búsqueda no trajo ninguna crimpeadora",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $3.914 por unidad puesto en Chile (vistazo 2027-01-01: solo los 50 conectores RJ45 Cat6 de paso (ZoeRax, 141 vendidos, nota 4) y a $8.990, que es a lo que ya se vende, podría costar hasta $2.866; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLC27258601",
+   "t": "Kit Herramientas Cableado Redes Utp Lan Probador Tester Rj45",
+   "p": 12591,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 12,
+   "cat": "MLC414207",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 12490,
+   "techo": 4996,
+   "techo_sin_factura": 4374,
+   "piso": 12490,
+   "piso_url": "https://listado.mercadolibre.cl/kit-crimpeadora-tester-pelacables-redes",
+   "piso_fecha": "2027-01-01",
+   "igual": "duda",
+   "igual_nota": "los dos son kits de crimpeadora RJ45 con pelacables; los títulos no dicen cuántas piezas ni si trae el probador. Otro kit a 13.900 (+1000, MLC44192484). Los probadores sueltos van de 3.334 a 3.990. Leído 2027-01-01",
+   "rival": {
+    "id": "MLCU3025031441",
+    "t": "Kit Herramientas Crimpeadora Rj45 Y Pelacables Para Redes",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "prov": [],
+   "afuera_parecido": {
+    "c": 9639,
+    "url": "https://es.aliexpress.com/item/1005002323764570.html",
+    "nota": "vistazo 2027-01-01: el kit más barato con probador de cable, crimpeadora, pelacables y destornillador (53 vendidos, sin nota a la vista); precio de lista con IVA. Los kits con 100+ vendidos parten en ",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $9.639 por unidad puesto en Chile (vistazo 2027-01-01: el kit más barato con probador de cable, crimpeadora, pelacables y des) y al precio del más vendido ($12.591) podría costar hasta $4.418; el mismo producto cuesta eso o más"
+  },
+  {
+   "id": "MLC25817751",
+   "t": "Adaptador Usb C+usb 3 A Rj45 2en1 Lan Ethernet Giga 1000mbps Linkon",
+   "p": 8990,
+   "v": 5000,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 8990,
+   "techo": 3411,
+   "techo_sin_factura": 2866,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2235,
+     "unitario": 2235,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM92479",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusbausbtipoc_electronicachilemayoristasspa_lup71837.png",
+     "pts": 1.2,
+     "x": "USB 3.0 - Alta velocidad."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2588,
+     "unitario": 2588,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA92479",
+     "img": "",
+     "pts": 1.2,
+     "x": "USB 3.0 - Alta velocidad."
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC21970193",
+   "t": "Tarjeta Pcie Archer Tx55e Adaptador Wifi 6 Con Bluetooth 5.2",
+   "p": 35330,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 3,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 35330,
+   "techo": 14132,
+   "techo_sin_factura": 12153
+  },
+  {
+   "id": "MLC32973620",
+   "t": "Intel AX210NGW Wi-Fi 6E Dual Band 2400Mbps M.2 Bluetooth 5.2 2.4/5/6 GHz",
+   "p": 23990,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 9,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 23990,
+   "techo": 8655,
+   "techo_sin_factura": 7273,
+   "resultado": "nada: marca conocida (Intel); tarjeta original Intel AX210, no se consigue afuera sin marca",
+   "cerrado": "2027-01-01",
+   "prov": []
+  },
+  {
+   "id": "MLC53950249",
+   "t": "Adaptador de Red Audeos USB Tipo C RJ45 Ethernet Gigabit 1000Mbps",
+   "p": 10990,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 11,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 10990,
+   "techo": 4396,
+   "techo_sin_factura": 3729,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2235,
+     "unitario": 2235,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM92479",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusbausbtipoc_electronicachilemayoristasspa_lup71837.png",
+     "pts": 1.2,
+     "x": "USB 3.0 - Alta velocidad."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2588,
+     "unitario": 2588,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA92479",
+     "img": "",
+     "pts": 1.2,
+     "x": "USB 3.0 - Alta velocidad."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB",
+     "c": 3900,
+     "unitario": 3900,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM265324",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusb_electronicachilepormayorspa_gma2574_0.webp",
+     "pts": 1.2,
+     "x": "cargador de pared ofrece carga rápida de 20W a través de puertos USB y Type-C."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB",
+     "c": 4050,
+     "unitario": 4050,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM265326",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusb_electronicachilepormayorspa_gma34035_0.webp",
+     "pts": 1.2,
+     "x": "adaptador de carga rápida con puertos USB-C y USB-A."
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLCU3444732198",
+   "t": "Tarjeta De Red Inalámbrica Ax1200 Wi-fi5 5g Hz Bluetoo 4.0",
+   "p": 14751,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 13,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 14751,
+   "techo": 5900,
+   "techo_sin_factura": 5347
+  },
+  {
+   "id": "MLC36485132",
+   "t": "Antena Adaptador Wifi Usb 3 Dual Band 2.4 Y 5 Ghz 1300mbs",
+   "p": 14000,
+   "v": 5000,
+   "nota": 4.6,
+   "pos": 14,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 14000,
+   "techo": 5600,
+   "techo_sin_factura": 5024,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR 2 USB",
+     "c": 2550,
+     "unitario": 2550,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM265325",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptador2usb_electronicachilepormayorspa_gma69900_0.webp",
+     "pts": 1.2,
+     "x": "Cargador COYE de carga superrápida con 2 puertos USB y 2 puertos Tipo-C."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2235,
+     "unitario": 2235,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM92479",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusbausbtipoc_electronicachilemayoristasspa_lup71837.png",
+     "pts": 1.1,
+     "x": "USB 3.0 - Alta velocidad."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "ADAPTADOR USB A USB TIPO C",
+     "c": 2588,
+     "unitario": 2588,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA92479",
+     "img": "",
+     "pts": 1.1,
+     "x": "USB 3.0 - Alta velocidad."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "ADAPTADOR USB",
+     "c": 3900,
+     "unitario": 3900,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM265324",
+     "img": "https://barriomeiggspormayor.cl/images/product/adaptadorusb_electronicachilepormayorspa_gma2574_0.webp",
+     "pts": 1.1,
+     "x": "cargador de pared ofrece carga rápida de 20W a través de puertos USB y Type-C."
+    }
+   ],
+   "cruzado": "2027-01-01",
+   "distinto": {
+    "p": 4989,
+    "t": "Adaptador Wifi Usb 5g Y 2.4g Con Antena Doble Banda 600mbps",
+    "id": "MLC65545818",
+    "nota": "el barato es de 600 Mbps; el más vendido es USB 3.0 de 1300 Mbps. Los 9 más baratos con 100+ vendidos (2.910 a 5.200) son todos de 150 a 600 Mbps. Leído 2027-01-01",
+    "url": "https://listado.mercadolibre.cl/antena-adaptador-wifi-usb",
+    "f": "2027-01-01"
+   }
+  },
+  {
+   "id": "MLCU3812875047",
+   "t": "Adaptador Pcie Tp Link Wi-fi 6 Tx55e Bl.5.2",
+   "p": 34990,
+   "v": 100,
+   "nota": 4.9,
+   "pos": 15,
+   "cat": "MLC1706",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 34990,
+   "techo": 13996,
+   "techo_sin_factura": 12007
+  },
+  {
+   "id": "MLC38481178",
+   "t": "Switch PoE 4 Puertos 10/100 Mbps Y 2 Uplink Para Cámaras IP",
+   "p": 12369,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 2,
+   "cat": "MLC440652",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 12369,
+   "techo": 4947,
+   "techo_sin_factura": 4322
+  },
+  {
+   "id": "MLC15393940",
+   "t": "Switch Mercusys MS105G serie Desktop",
+   "p": 12590,
+   "v": 1000,
+   "nota": 4.9,
+   "pos": 7,
+   "cat": "MLC440652",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 12590,
+   "techo": 5036,
+   "techo_sin_factura": 4417,
+   "resultado": "nada: marca conocida (Mercusys)",
+   "cerrado": "2027-01-01",
+   "prov": []
+  },
+  {
+   "id": "MLC75363375",
+   "t": "Switch PoE Imou SF110P de 10 Puertos para Seguridad IP con 8 Puertos PoE y Modo Extendido",
+   "p": 29990,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 9,
+   "cat": "MLC440652",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 29990,
+   "techo": 11728,
+   "techo_sin_factura": 9855
+  },
+  {
+   "id": "MLC22212152",
+   "t": "Switch PoE Dahua 6 Puertos 4 PoE",
+   "p": 34190,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 12,
+   "cat": "MLC440652",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 34190,
+   "techo": 13676,
+   "techo_sin_factura": 11663
+  },
+  {
+   "id": "MLC-1905697345",
+   "t": "Cargador Inteligente Batería Auto Moto Carga Rápida 12v 6a",
+   "p": 8744,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 1,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 8744,
+   "techo": 3122,
+   "techo_sin_factura": 2624,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
+     "pts": 1.2,
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC54942592",
+   "t": "Cargador Batería Auto Moto 12V 6A E-FAST Pantalla LED",
+   "p": 12675,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 5,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 12675,
+   "techo": 5070,
+   "techo_sin_factura": 4327,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
+     "pts": 1.2,
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLCU3955981260",
+   "t": "Partidor Bateria Auto Portatil 300a Jump Starter 6v 12v",
+   "p": 30438,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 8,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 30438,
+   "techo": 11595,
+   "techo_sin_factura": 9744
+  },
+  {
+   "id": "MLC46402849",
+   "t": "Cargador Auto Inteligente Batería 12v De Auto",
+   "p": 8890,
+   "v": 10000,
+   "nota": 4.8,
+   "pos": 10,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 8890,
+   "techo": 3230,
+   "techo_sin_factura": 2714,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
+     "pts": 1.2,
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC79400870",
+   "t": "Auto Batería Booster 12v Arrancador Cargador Power Bank Usb",
+   "p": 51999,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 12,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 51999,
+   "techo": 20799,
+   "techo_sin_factura": 18807
+  },
+  {
+   "id": "MLC-1587936375",
+   "t": "Cargador De Batería Automático Inteligente De 12 V/7 A",
+   "p": 13730,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 13,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 13730,
+   "techo": 5492,
+   "techo_sin_factura": 4771,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133252",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 79mm X 64mm"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC80343571",
+   "t": "Partidor Batería Auto Arrancador De Emergencia Autos",
+   "p": 28499,
+   "v": 500,
+   "nota": 4.7,
+   "pos": 14,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 28499,
+   "techo": 10625,
+   "techo_sin_factura": 8929
+  },
+  {
+   "id": "MLC-2104031897",
+   "t": "Cargador Batería 12v 6a Inteligente Lcd Reparación Auto Moto",
+   "p": 14112,
+   "v": 100,
+   "nota": 4.6,
+   "pos": 16,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 14112,
+   "techo": 5644,
+   "techo_sin_factura": 4931,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "CARGADOR PARA AUTO PD",
+     "c": 2080,
+     "unitario": 2080,
+     "por": 1,
+     "min": 12,
+     "url": "https://comprasaqui.cl/cargador-para-auto-pd-41297",
+     "img": "",
+     "pts": 1.2,
+     "x": "20W · se vende en paquete de 12 a $24,960"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC-1739061302",
+   "t": "Cargador De Batería Inteligente Y Rápido 12v 8a 24v",
+   "p": 24766,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 17,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 24766,
+   "techo": 8758,
+   "techo_sin_factura": 7360,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERIA",
+     "c": 3015,
+     "unitario": 3015,
+     "por": 1,
+     "min": 12,
+     "url": "https://barriomeiggspormayor.cl/#BM295257",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_clpexpresschilepormayorspa_nvo66267.webp",
+     "pts": 1.2,
+     "x": "CARGADOR DE BATERIA DE 9*4CM"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4200,
+     "unitario": 4200,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133253",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man60367.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 94.5mm X 42mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4500,
+     "unitario": 4500,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133256",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man77735.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 95mm X 61mm"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "CARGADOR DE BATERÍA",
+     "c": 4800,
+     "unitario": 4800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM133252",
+     "img": "https://barriomeiggspormayor.cl/images/product/cargadordebateria_electronicachilemayoristasspa_man97261.jpg",
+     "pts": 1.2,
+     "x": "MEDIDAS: 79mm X 64mm"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLCU5300638898",
+   "t": "Cargador De Arranque De Emergencia Portátil Para Coche",
+   "p": 25600,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 18,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 25600,
+   "techo": 9175,
+   "techo_sin_factura": 7710,
+   "prov": [
+    {
+     "de": "comprasaqui.cl",
+     "n": "Cargador de coche TC-TC",
+     "c": 4275,
+     "unitario": 4275,
+     "por": 1,
+     "min": 4,
+     "url": "https://comprasaqui.cl/cargador-de-coche-tc-tc-109304",
+     "img": "",
+     "pts": 1.2,
+     "x": "1PZA"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC72722591",
+   "t": "Partidor Bateria Auto Portatil 300a Jump Starter 6v 12v Funlife",
+   "p": 30923,
+   "v": 500,
+   "nota": 4.8,
+   "pos": 19,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 30923,
+   "techo": 11838,
+   "techo_sin_factura": 9948
+  },
+  {
+   "id": "MLCU4144495273",
+   "t": "Partidor Bateria Auto 6000mah 12v Arrancador Inflador",
+   "p": 35147,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 20,
+   "cat": "MLC455304",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 35147,
+   "techo": 13951,
+   "techo_sin_factura": 11723
   }
  ],
  "resumen": {
   "fecha": "2027-01-01",
   "categorias": 1566,
-  "categorias_leidas": 85,
-  "productos_guardados": 374,
-  "con_piso": 64,
-  "piso_confirmado": 37,
+  "categorias_leidas": 89,
+  "productos_guardados": 405,
+  "con_piso": 66,
+  "piso_confirmado": 38,
   "en_duda": 24,
-  "pistas_abiertas": 24,
+  "pistas_abiertas": 35,
   "para_buscar_afuera": 7,
-  "cerrados": 146,
+  "cerrados": 150,
   "a_la_mira": 0,
-  "fuera_por_palabra": 137
+  "fuera_por_palabra": 147
  },
  "uso": {
   "2026-12-23": {
@@ -17788,8 +18786,8 @@
    "busquedas": 20
   },
   "2027-01-01": {
-   "paginas": 7,
-   "busquedas": 7
+   "paginas": 11,
+   "busquedas": 22
   }
  },
  "fuera": [
@@ -17895,14 +18893,6 @@
    "p": 19980,
    "v": 1000,
    "por": "marca conocida («Grand Prix»)",
-   "f": "2026-12-23"
-  },
-  {
-   "id": "MLC52034100",
-   "t": "Arrancador de batería portátil Gooloo Ge1500 Power Bank Auto",
-   "p": 54608,
-   "v": 1000,
-   "por": "marca conocida («Gooloo»)",
    "f": "2026-12-23"
   },
   {
@@ -18887,6 +19877,94 @@
    "p": 30875,
    "v": 500,
    "por": "no permitido o no sirve para una prueba chica (por la palabra «recarga» del título)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC45613363",
+   "t": "Juego Dados C/chicharra Ingco 1/4 Dr Jgo 46 Pzs Color Amarillo",
+   "p": 27500,
+   "v": 500,
+   "por": "marca conocida («Ingco»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC22540133",
+   "t": "Adaptador Usb Inalámbrico Tp-link Archer T3uplus Dual Ac1300",
+   "p": 25170,
+   "v": 1000,
+   "por": "marca conocida («Tp-link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC28430159",
+   "t": "Adaptador Usb 3.0 A Rj45 Ethernet Lan Gigabit Tp-link Ue300",
+   "p": 12340,
+   "v": 5000,
+   "por": "marca conocida («Tp-link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC22256194",
+   "t": "Switch Ethernet Rj45 5 Puertos Gigabit Tp-link Litewave Ls10",
+   "p": 15990,
+   "v": 5000,
+   "por": "marca conocida («Tp-link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC15710408",
+   "t": "Switch 8 Puertos TP-Link Ls1008g",
+   "p": 18590,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC12474488",
+   "t": "Switch TP-Link TL-SG105 serie Gigabit",
+   "p": 24990,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC15543985",
+   "t": "Switch TP-Link LS1005 con 5 Puertos Ethernet",
+   "p": 9980,
+   "v": 5000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC15547014",
+   "t": "Switch de 8 puertos 10/100Mbps TP-Link LS1008 serie LiteWave",
+   "p": 8960,
+   "v": 1000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC13869203",
+   "t": "Switch TP-Link TL-SG108E",
+   "p": 35977,
+   "v": 500,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC12356467",
+   "t": "Switch TP-Link TL-SG1005D Soho serie Sg1005d",
+   "p": 11120,
+   "v": 5000,
+   "por": "marca conocida («TP-Link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC52034100",
+   "t": "Arrancador de batería portátil Gooloo Ge1500 Power Bank Auto",
+   "p": 55742,
+   "v": 1000,
+   "por": "marca conocida («Gooloo»)",
    "f": "2027-01-01"
   }
  ]

@@ -1096,8 +1096,14 @@
    "buscar": "licuadora 2 litros profesional",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: debe costar 8.800 o menos y en AliExpress (2027-01-01) la licuadora de 2 L más barata cuesta 19.992 con IVA (https://es.aliexpress.com/item/1005013273422317.html, 1 vendido); las con ventas, 38.794 o más. En MercadoLibre una 'profesional 2 L' está a 19.860 (+100, MLC67919137) y 25.980 (+1000, MLC41104871): el filtro dio RIESGO solo por la excepción de Pulpería Urbana (49.990, 87+ anuncios desde 2026-09-22). Además pesa más de 3 kg"
+    }
+   ],
+   "resultado": "nada: debe costar 8.800 o menos y en AliExpress (2027-01-01) la licuadora de 2 L más barata cuesta 19.992 con IVA (https://es.aliexpress.com/item/1005013273422317.html, 1 vendido); las con ventas, 38.794 o más. En MercadoLibre una 'profesional 2 L' está a 19.860 (+100, MLC67919137) y 25.980 (+1000, MLC41104871): el filtro dio RIESGO solo por la excepción de Pulpería Urbana (49.990, 87+ anuncios desde 2026-09-22). Además pesa más de 3 kg"
   },
   {
    "id": "E-065",
@@ -1108,8 +1114,14 @@
    "buscar": "taca taca mesa mini",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: Pulpería Urbana lo vende solo a 29.990 (bajo el mínimo de 45.000; en su tienda desde 2026-10-14, 42x21 cm, ABS, 6 pelotas) y el pack x2 no tiene sentido (una familia usa uno). En MercadoLibre (2027-01-01) el mismo tipo está a 8.093 (+500, https://www.mercadolibre.cl/p/MLC28907998, plástico, 39x26x24 cm) y 8.077 (+100, aviso internacional, 42x21x9 cm). El filtro dio RIESGO solo por la excepción de tienda comprobada. Costo: Dropi 37942 a 5.990; con eso el pack x2 a 53.990 daba 26,6% en el escenario medio y -2.981 en el malo"
+    }
+   ],
+   "resultado": "nada: Pulpería Urbana lo vende solo a 29.990 (bajo el mínimo de 45.000; en su tienda desde 2026-10-14, 42x21 cm, ABS, 6 pelotas) y el pack x2 no tiene sentido (una familia usa uno). En MercadoLibre (2027-01-01) el mismo tipo está a 8.093 (+500, https://www.mercadolibre.cl/p/MLC28907998, plástico, 39x26x24 cm) y 8.077 (+100, aviso internacional, 42x21x9 cm). El filtro dio RIESGO solo por la excepción de tienda comprobada. Costo: Dropi 37942 a 5.990; con eso el pack x2 a 53.990 daba 26,6% en el escenario medio y -2.981 en el malo"
   },
   {
    "id": "E-066",
