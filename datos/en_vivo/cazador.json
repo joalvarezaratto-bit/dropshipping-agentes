@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T21:32:32Z",
-   "fin": "2026-12-28T21:36:59Z",
-   "resumen": "Sin candidatos: 203 anuncios leídos y 3 productos de mayorista medidos; 1 espera su precio en MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-28T21:32:32Z",
-     "que": "Ver qué ronda toca y qué fuentes están disponibles"
-    },
-    {
-     "hora": "2026-12-28T21:32:45Z",
-     "que": "Leyendo 2 búsquedas de anuncios en la Biblioteca de Meta"
-    },
-    {
-     "hora": "2026-12-28T21:34:40Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T00:32:32Z",
    "fin": "2026-12-29T00:36:11Z",
@@ -369,8 +350,19 @@
      "que": "Miro afuera (AliExpress) 4 productos con precio confirmado"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T15:36:55Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T15:36:55Z",
+     "que": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de MercadoLibre sin productos a la mira: 10 guardados, 3 cerrados afuera, tope de búsquedas del día alcanzado",
- "actualizado": "2027-01-01T13:24:12Z"
+ "haciendo": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress",
+ "actualizado": "2027-01-01T15:36:55Z"
 }
