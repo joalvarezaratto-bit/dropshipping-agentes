@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T03:32:32Z",
@@ -357,8 +357,8 @@
   },
   {
    "inicio": "2027-01-01T18:54:54Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T20:14:59Z",
+   "resumen": "Ronda de anunciantes sin candidatos: 5 productos revisados, 3 cerrados y 2 en espera del precio de MercadoLibre",
    "pasos": [
     {
      "hora": "2027-01-01T18:54:54Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Ordenando 10 búsquedas de la Biblioteca de anuncios",
- "actualizado": "2027-01-01T20:10:12Z"
+ "haciendo": "Ronda de anunciantes sin candidatos: 5 productos revisados, 3 cerrados y 2 en espera del precio de MercadoLibre",
+ "actualizado": "2027-01-01T20:14:59Z"
 }
