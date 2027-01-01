@@ -177,7 +177,12 @@
   "MLC175577": {
    "n": "Hogar y Muebles > Baños > Alfombras de Baño",
    "nivel": 3,
-   "total": 123159
+   "total": 123159,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 20,
+   "fuera_por_precio": 11,
+   "utiles": 8
   },
   "MLC440088": {
    "n": "Hogar y Muebles > Baños > Barras y Cortinas de Baño",
@@ -1169,7 +1174,12 @@
   "MLC162127": {
    "n": "Herramientas > Herramientas Manuales > Sopletes",
    "nivel": 3,
-   "total": 9870
+   "total": 9870,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 12,
+   "fuera_por_precio": 5,
+   "utiles": 5
   },
   "MLC163316": {
    "n": "Herramientas > Herramientas Manuales > Tornillos Mecánicos",
@@ -1189,7 +1199,12 @@
   "MLC438635": {
    "n": "Herramientas > Herramientas Manuales > Zancos",
    "nivel": 3,
-   "total": 4877
+   "total": 4877,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC437789": {
    "n": "Herramientas > Herramientas Neumáticas",
@@ -7370,7 +7385,12 @@
   "MLC431292": {
    "n": "Herramientas > Herramientas Manuales > Aceiteras Manuales",
    "nivel": 3,
-   "total": 10383
+   "total": 10383,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC162497": {
    "n": "Herramientas > Herramientas de Medición",
@@ -8402,7 +8422,7 @@
      "x": "Espejo maquillaje aumento"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 4033,
    "piso_url": "https://listado.mercadolibre.cl/espejo-maquillaje-led-plegable",
    "piso_fecha": "2026-12-23",
@@ -8658,31 +8678,19 @@
    "cat": "MLC1592",
    "com": 14.0,
    "f": "2026-12-23",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 9990,
    "techo": 3804,
    "techo_sin_factura": 3197,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "estante organizador",
-     "c": 2625,
-     "unitario": 2625,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM233637",
-     "img": "https://barriomeiggspormayor.cl/images/product/estanteorganizador_electronicachilepormayorspa_csi31455.webp",
-     "pts": 1.2,
-     "x": "estante organizador con cremallera de 6 capas"
-    }
-   ],
+   "prov": [],
    "reabierto": {
     "f": "2026-12-23",
     "por": "lo había cerrado una palabra del filtro que no correspondía (\"comprimido\", \"microondas\"); el producto nunca se revisó"
    },
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
-    "https://chilemayoristas.cl/#CMA246809": "estante organizador: ficha y foto vistas el 2026-12-23: es un organizador de ropa colgante de tela con cierre, 6 niveles, 120x30x30 cm; no una repisa extensible"
+    "https://chilemayoristas.cl/#CMA246809": "estante organizador: ficha y foto vistas el 2026-12-23: es un organizador de ropa colgante de tela con cierre, 6 niveles, 120x30x30 cm; no una repisa extensible",
+    "https://barriomeiggspormayor.cl/#BM233637": "estante organizador: estante de tela con cremallera de 6 capas, no una repisa metálica extensible para microondas"
    }
   },
   {
@@ -8840,7 +8848,7 @@
      "x": "Toalla de baño gris claro de 70x140cm"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque unas toallas del mayorista eran de microfibra y más chicas; las de algodón de 500 g nunca se revisaron (la de 70×140 que queda como pista no dice material ni gramaje)"
@@ -9263,7 +9271,7 @@
      "stock": 319
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9310,31 +9318,19 @@
    "cat": "MLC1582",
    "com": 15.0,
    "f": "2026-12-23",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 10440,
    "techo": 3907,
    "techo_sin_factura": 3283,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "Luces De 30 LED T-10",
-     "c": 2175,
-     "unitario": 2175,
-     "por": 1,
-     "min": 10,
-     "url": "https://barriomeiggspormayor.cl/#BM306970",
-     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260330_111145_(300_x_300_pixel).jpg",
-     "pts": 0.95,
-     "x": "<span style="
-    }
-   ],
-   "cruzado": "2026-12-31",
+   "prov": [],
+   "cruzado": "2027-01-01",
    "reabierto": {
     "f": "2026-12-23",
     "por": "se cerró porque el proveedor guardado eran luces de 30 LED; la cinta RGB con wifi de 10 metros nunca se revisó"
    },
    "prov_no": {
-    "https://chilemayoristas.cl/#CMA227107": "Luces De 30 LED T-10: son luces de 30 LED, no una cinta RGB de 10 metros con wifi"
+    "https://chilemayoristas.cl/#CMA227107": "Luces De 30 LED T-10: son luces de 30 LED, no una cinta RGB de 10 metros con wifi",
+    "https://barriomeiggspormayor.cl/#BM306970": "Luces De 30 LED T-10: guirnalda de 30 luces LED T-10, no una cinta LED RGB Wi-Fi de 10 metros"
    }
   },
   {
@@ -9487,7 +9483,7 @@
      "x": "bombilla LED inteligente RGB con parlante Bluetooth y control remoto"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 9980,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9590,7 +9586,7 @@
      "stock": 4763
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 4990,
    "piso_url": "https://listado.mercadolibre.cl/foco-solar-sensor-movimiento-control",
    "piso_fecha": "2026-12-23",
@@ -9949,7 +9945,7 @@
      "stock": 1
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -10064,7 +10060,7 @@
      "x": "MEDIDAS: 79mm X 64mm"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133253": "CARGADOR DE BATERÍA: ficha y foto vistas el 2026-12-23: cargador de pilas AA/AAA de 94x42 mm, no un cargador de batería de auto"
    },
@@ -10337,7 +10333,7 @@
      "stock": 231
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 13990,
    "piso_url": "https://www.mercadolibre.cl/mas-vendidos/MLC176986",
    "piso_fecha": "2026-12-23",
@@ -11053,7 +11049,7 @@
      "stock": 198
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso_url": "https://listado.mercadolibre.cl/maquina-coser-portatil-12-puntadas",
    "igual": "duda",
    "igual_nota": "el de $26.400 (+5.000) no dice cuántas puntadas tiene; el que sí dice 505A está a $26.990 (+100). Las de Dropi y del mayorista ($4.990–9.190) son la mini de 2 velocidades, que es otra máquina",
@@ -11563,7 +11559,7 @@
      "x": "CORTINA ROLLER DUO BLACK-OUT BEIGE OSCURO"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC25823931",
@@ -11938,7 +11934,7 @@
      "x": "1 SET · se vende en paquete de 12 a $24,960"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLCU3677294596",
@@ -11968,7 +11964,7 @@
      "x": "SE ENVIAN COLORES SURTIDOS"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://comprasaqui.cl/caja-organizadora-153698": "CAJA ORGANIZADORA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
     "https://chilemayoristas.cl/#CMA334652": "CAJA ORGANIZADORA PEQUEÑA: es una caja organizadora vacía; el de MercadoLibre es un kit de mostacillas con su caja",
@@ -12050,7 +12046,7 @@
      "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC78732501",
@@ -12384,12 +12380,49 @@
    "cat": "MLC163539",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "visto",
+   "estado": "pista",
    "venta": 19980,
    "techo": 7992,
    "techo_sin_factura": 7398,
-   "prov": [],
-   "cruzado": "2026-12-31",
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Marco de fotos",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM209034",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip15436.png",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Marco de fotos",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 4,
+     "url": "https://barriomeiggspormayor.cl/#BM209038",
+     "img": "https://barriomeiggspormayor.cl/images/product/marcodefotos_clpexpresschilepormayorspa_hip12484.png",
+     "pts": 1.1,
+     "x": "Marco de fotos de madera de 30 x 40 cm"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Marco de fotos",
+     "c": 3126,
+     "unitario": 3126,
+     "por": 1,
+     "min": 4,
+     "url": "https://chilemayoristas.cl/#CMA209042",
+     "img": "",
+     "pts": 1.1,
+     "x": "Marco de fotos de plástico"
+    }
+   ],
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA209032": "Marco de fotos: es 1 marco suelto de 21x29,7 cm a $2.084; el más vendido es un set de 12 marcos (12 x $2.084 = $25.008, más que su precio)",
     "https://chilemayoristas.cl/#CMA209041": "Marco de fotos: es un marco suelto, no un set de 12; 12 sueltos costarían $25.000 o más",
@@ -12405,7 +12438,8 @@
     "https://barriomeiggspormayor.cl/#BM209042": "Marco de fotos: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
     "https://barriomeiggspormayor.cl/#BM288252": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
     "https://barriomeiggspormayor.cl/#BM288249": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
-    "https://barriomeiggspormayor.cl/#BM288251": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared"
+    "https://barriomeiggspormayor.cl/#BM288251": "MARCO DE FOTOS: es 1 marco para documentos tamaño carta, no un set de 12 marcos de pared",
+    "https://barriomeiggspormayor.cl/#BM288248": "MARCO DE FOTOS: un solo marco de 40x50 cm, no un set de 12 marcos"
    },
    "distinto": {
     "p": 8990,
@@ -12542,7 +12576,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLCU4222773153",
@@ -12608,7 +12642,7 @@
      "x": "Marco de fotos de plástico de 10x15cm"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLCU5634298159",
@@ -13209,7 +13243,7 @@
      "x": "(precio por Set) MEDIDAS: 12cm X 7cm"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA133228": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
     "https://chilemayoristas.cl/#CMA133218": "VASO DE VIDRIO: es un vaso para tomar; el más vendido es el jarro de vidrio completo de una juguera Oster",
@@ -13665,7 +13699,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13737,7 +13771,7 @@
      "x": "Color: Gris Oscuro"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206952": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13809,7 +13843,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
     "https://chilemayoristas.cl/#CMA297484": "Cojín de Asiento: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13881,7 +13915,7 @@
      "x": "Color: Marrón"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "https://comprasaqui.cl/cojin-gel-para-asiento-130092": "COJIN GEL PARA ASIENTO: cojín de gel de asiento, 1 pieza, a $6.776: cuesta más de lo que aguanta la cuenta ($5.801) y no dice lumbar",
     "https://chilemayoristas.cl/#CMA206973": "Cojín para Silla: Chilemayoristas «Cojín para Silla»: visto en su buscador (https://chilemayoristas.cl/buscador?s=cojin%20para%20silla, 2026-12-29) son almohado",
@@ -13998,7 +14032,7 @@
      "x": "Color: Gris Claro"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 6690,
    "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
    "piso_fecha": "2026-12-29",
@@ -14090,7 +14124,7 @@
      "x": "Color: Beige"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 6690,
    "piso_url": "https://listado.mercadolibre.cl/cojin-corrector-espalda-lumbar",
    "piso_fecha": "2026-12-29",
@@ -14158,7 +14192,7 @@
      "x": "Color: Beige"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC25874741",
@@ -14578,7 +14612,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "dropi:18678": "LINTERNA RECARGABLE LARGO ALCANCE: Dropi 18678 es una linterna plástica de 4 LED con luz lateral COB; la de MercadoLibre es táctica de aluminio con zoom y láser",
     "https://comprasaqui.cl/linterna-recargable-multifuncional-124122": "LINTERNA RECARGABLE MULTIFUNCIONAL: Dropi 21890 es una mini linterna con mosquetón y luz lateral; no es la táctica de aluminio con zoom de 17,4 cm"
@@ -14659,7 +14693,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "prov_no": {
     "dropi:21890": "Linterna Láser Táctica Recargable LED: Dropi 21890 es una mini linterna con mosquetón; no es una táctica con zoom"
    },
@@ -14827,7 +14861,7 @@
      "x": "linterna recargable portátil y ligero diseñado para uso doméstico"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC75480736",
@@ -14949,7 +14983,7 @@
    "cat": "MLC440150",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 9490,
    "techo": 3796,
    "techo_sin_factura": 3276,
@@ -14973,7 +15007,15 @@
     "t": "Set 12 Destornillador De Golpe Impacto Imantados Cruz Paleta",
     "v": 100,
     "origen": "CHILE"
-   }
+   },
+   "afuera_parecido": {
+    "c": 8925,
+    "url": "https://es.aliexpress.com/item/1005005033495392.html",
+    "nota": "vistazo 2027-01-01 (2 búsquedas): no salió ningún juego de 12 de golpe; lo más parecido que trae menos es un destornillador de golpe suelto de acero S2 (LUXIANZI, 78 vendidos, título cortado: cuántas ",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.925 por unidad puesto en Chile (vistazo 2027-01-01 (2 búsquedas): no salió ningún juego de 12 de golpe; lo más parecido qu) y a $9.490, que es a lo que ya se vende, podría costar hasta $3.276; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC36030713",
@@ -15577,7 +15619,7 @@
      "x": "(precio por Set) extractor de tornillos ,Cada set de 5 unidad -"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC25906743",
@@ -15985,7 +16027,7 @@
      "x": "Pulseras para niña, set x 4 unidades, colores surtidos."
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLC38940771",
@@ -16081,7 +16123,7 @@
      "x": "Kits de pintura de diamantes que incluyen un lienzo de 17x17 cm con diseños de muñecas estilo anime para decorar con cristales brillantes."
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
   },
   {
    "id": "MLCU53839771",
@@ -16487,7 +16529,7 @@
      "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "piso": 8298,
    "piso_url": "https://listado.mercadolibre.cl/tendedero-colgador-ropa-plegable",
    "piso_fecha": "2026-12-31",
@@ -16579,25 +16621,12 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "pista",
+   "estado": "afuera",
    "venta": 8066,
    "techo": 2910,
    "techo_sin_factura": 2445,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "COLGADOR DE ROPA",
-     "c": 1800,
-     "unitario": 1800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288177",
-     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
-     "pts": 1.2,
-     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
-    }
-   ],
-   "cruzado": "2026-12-31",
+   "prov": [],
+   "cruzado": "2027-01-01",
    "piso": 8066,
    "piso_url": "https://listado.mercadolibre.cl/colgador-retractil-ropa-vida",
    "piso_fecha": "2026-12-31",
@@ -16608,6 +16637,9 @@
     "t": "Tendedero Retráctil Invisible 4.2 M Acero Inox",
     "v": 100,
     "origen": "INT"
+   },
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM288177": "COLGADOR DE ROPA: son perchas (10 por tarjeta), no un tendedero retráctil de acero de 4,2 m"
    }
   },
   {
@@ -16635,25 +16667,15 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "pista",
+   "estado": "visto",
    "venta": 12490,
    "techo": 4996,
    "techo_sin_factura": 4624,
-   "prov": [
-    {
-     "de": "barriomeiggspormayor.cl",
-     "n": "COLGADOR DE ROPA",
-     "c": 1800,
-     "unitario": 1800,
-     "por": 1,
-     "min": 3,
-     "url": "https://barriomeiggspormayor.cl/#BM288177",
-     "img": "https://barriomeiggspormayor.cl/images/product/colgadorderopa_universochinochilepormayorspa_yod37601.webp",
-     "pts": 1.0,
-     "x": "(precio por Set) COLGADOR DE ROPA 0030 Perchas 10 por tarjeta"
-    }
-   ],
-   "cruzado": "2026-12-31"
+   "prov": [],
+   "cruzado": "2027-01-01",
+   "prov_no": {
+    "https://barriomeiggspormayor.cl/#BM288177": "COLGADOR DE ROPA: son perchas (10 por tarjeta), no un tendedero retráctil de pared de doble línea"
+   }
   },
   {
    "id": "MLCU4191081640",
@@ -16870,9 +16892,9 @@
    "com": 13.0,
    "f": "2026-12-31",
    "estado": "pista",
-   "venta": 14340,
-   "techo": 5736,
-   "techo_sin_factura": 5171,
+   "venta": 12867,
+   "techo": 5146,
+   "techo_sin_factura": 4537,
    "prov": [
     {
      "de": "solomayorista.cl",
@@ -16884,7 +16906,9 @@
      "url": "https://solomayorista.cl/catalogo/6003540",
      "img": "https://res.cloudinary.com/s0hmmjm9/image/upload/f_auto,q_auto,w_1200,c_limit/v1791304524/catalogo/6003540_0.jpg",
      "pts": 1.35,
-     "x": "Si necesita algún otro estilo, o cualquier otro color, puede ponerse en contacto conmigo en: whats+86 187 6855 3742. Debemos tener todo. El "
+     "x": "Si necesita algún otro estilo, o cualquier otro color, puede ponerse en contacto conmigo en: whats+86 187 6855 3742. Debemos tener todo. El ",
+     "visto": "igual",
+     "visto_nota": "ficha de solomayorista.cl vista 2027-01-01: cable UTP Cat6 de 50 m con conectores RJ45, PVC, para interior y exterior, cobre 24 AWG según la ficha (sin confirmar); 3.890 con IVA desde 15 unidades (58.350), 90 disponibles; el de MercadoLibre dice Cat6 50 m para exterior (ficha sin abrir: falta saber si es cobre o aluminio cobreado)"
     },
     {
      "de": "barriomeiggspormayor.cl",
@@ -16911,12 +16935,31 @@
      "x": "<p style="
     }
    ],
-   "cruzado": "2026-12-31",
+   "cruzado": "2027-01-01",
    "no_calzan": [
     "CABLE RED (chilemayoristas.cl, $1.625): 50 m ≠ 10 m",
     "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 20 m",
     "CABLE RED (chilemayoristas.cl, $1.710): 50 m ≠ 15 m"
-   ]
+   ],
+   "piso": 12867,
+   "piso_url": "https://listado.mercadolibre.cl/cable-red-cat6-exterior-50-metros",
+   "piso_fecha": "2027-01-01",
+   "igual": "si",
+   "igual_nota": "fichas abiertas 2027-01-01: el de 12.867 (+100) es Cat6 de 50 m, PVC blanco, cobre, con conectores RJ45, ambiente interior; el más vendido (13.990, +1000) es Cat6 de 50 m, PVC negro, aleación de cobre, con conectores, interior/exterior. Mismo largo, categoría y conectores; cambia el color y que el barato dice solo interior. Más baratos que no valen: 6.790 (MLC2066563695, +100) es CCA, sin conectores e interior; 9.990 (MLCU4267807386, +100) dice Cat 6 en el título pero su ficha dice Categoría 5e",
+   "rival": {
+    "id": "MLC2071220154",
+    "t": "Cable Cat6 Red Irm Rj45 50 Metros Cámaras Cftv Internet Lan",
+    "v": 100,
+    "origen": "CHILE"
+   },
+   "afuera_costo": {
+    "c": 4217,
+    "url": "https://solomayorista.cl/catalogo/6003540",
+    "nota": "mayorista de Chile, visto 2027-01-01: cable UTP Cat6 de 50 m con conectores RJ45, PVC; la ficha dice cobre 24 AWG, interior y exterior y color blanco, pero la foto es de catálogo y muestra uno azul (c",
+    "f": "2027-01-01",
+    "unidades": 15,
+    "calidad": "sin confirmar: falta la nota, cuántas reseñas tiene, cuántos vendió, la queja que más se repite en las reseñas de 1 a 3 estrellas"
+   }
   },
   {
    "id": "MLC27221551",
@@ -17212,22 +17255,486 @@
      "x": "PORTA LÁMPARAS"
     }
    ],
-   "cruzado": "2026-12-31"
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLCU5786527470",
+   "t": "Alfombra Piso Baño Diatomita Absorbente Secado Rápido 60x40",
+   "p": 14990,
+   "v": 100,
+   "nota": null,
+   "pos": 2,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 14990,
+   "techo": 5996,
+   "techo_sin_factura": 5300,
+   "no_calzan": [
+    "Alfombra azul para el baño (chilemayoristas.cl, $4.025): 60x40 ≠ 75x45",
+    "ALFOMBRA DE PISO (comprasaqui.cl, $2.550): 60x40 ≠ 58x38",
+    "Alfombra azul para el baño (barriomeiggspormayor.cl, $4.000): 60x40 ≠ 75x45"
+   ],
+   "prov": [
+    {
+     "de": "Dropi",
+     "n": "Alfombra secado rapido para baño",
+     "c": 4000,
+     "unitario": 4000,
+     "por": 1,
+     "min": 1,
+     "url": "dropi:15050",
+     "img": "https://d39ru7awumhhs2.cloudfront.net/chile/products/15050/1709234568alfombra%20baño.png",
+     "pts": 1.4,
+     "stock": 164
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombra de Baño",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207223",
+     "img": "https://barriomeiggspormayor.cl/images/product/alfombradebano_chileanstorechilepormayorspa_ctr23631.jpg",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombra de Baño",
+     "c": 1910,
+     "unitario": 1910,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207223",
+     "img": "",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombras para Baño",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207225",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260318_113308_(300_x_300_pixel).jpg",
+     "pts": 1.2,
+     "x": "Colores Surtidos"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC82452521",
+   "t": "Piso Alfombra De Baño Piedra Diatomita Secado Rápido Ducha accesorio de baño y ducha",
+   "p": 14490,
+   "v": 1000,
+   "nota": 4.3,
+   "pos": 4,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 14490,
+   "techo": 5796,
+   "techo_sin_factura": 5090,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombra de Baño",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207223",
+     "img": "https://barriomeiggspormayor.cl/images/product/alfombradebano_chileanstorechilepormayorspa_ctr23631.jpg",
+     "pts": 1.1,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombra de Baño",
+     "c": 1910,
+     "unitario": 1910,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207223",
+     "img": "",
+     "pts": 1.1,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "comprasaqui.cl",
+     "n": "ALFOMBRA DE PISO",
+     "c": 2550,
+     "unitario": 2550,
+     "por": 1,
+     "min": 4,
+     "url": "https://comprasaqui.cl/alfombra-de-piso-170552",
+     "img": "",
+     "pts": 1.1,
+     "x": "58 X 38 CM"
+    }
+   ],
+   "cruzado": "2027-01-01",
+   "prov_no": {
+    "dropi:15050": "Alfombra secado rapido para baño: foto de Dropi 15050 vista 2027-01-01: alfombra ovalada blanda de tela y goma, no una placa rígida de piedra diatomita"
+   }
+  },
+  {
+   "id": "MLCU5739363435",
+   "t": "Set 2 Alfombras De Cocina Baño Antideslizante-45x60/45x120cm",
+   "p": 8399,
+   "v": 100,
+   "nota": null,
+   "pos": 5,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 8399,
+   "techo": 2868,
+   "techo_sin_factura": 2410
+  },
+  {
+   "id": "MLCU75251487",
+   "t": "Set De Baño Juego De Baño Alfombras Baño Cubre Tapa Wc 3en1",
+   "p": 10490,
+   "v": 1000,
+   "nota": 4.8,
+   "pos": 6,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 10490,
+   "techo": 4057,
+   "techo_sin_factura": 3409,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombra de Baño",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207223",
+     "img": "https://barriomeiggspormayor.cl/images/product/alfombradebano_chileanstorechilepormayorspa_ctr23631.jpg",
+     "pts": 1.1,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombra de Baño",
+     "c": 1910,
+     "unitario": 1910,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207223",
+     "img": "",
+     "pts": 1.1,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombras para Baño",
+     "c": 3000,
+     "unitario": 3000,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207225",
+     "img": "https://barriomeiggspormayor.cl/images/product/IMG_20260318_113308_(300_x_300_pixel).jpg",
+     "pts": 1.1,
+     "x": "Colores Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombras para Baño",
+     "c": 3473,
+     "unitario": 3473,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207225",
+     "img": "",
+     "pts": 1.1,
+     "x": "Colores Surtidos"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC37447190",
+   "t": "Alfombra Piso Baño Diatomita Secado Ultra Rápido - Norplat Gris Claro Lisa",
+   "p": 11790,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 9,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 11790,
+   "techo": 4707,
+   "techo_sin_factura": 3955,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombra de Baño",
+     "c": 1650,
+     "unitario": 1650,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207223",
+     "img": "https://barriomeiggspormayor.cl/images/product/alfombradebano_chileanstorechilepormayorspa_ctr23631.jpg",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombra de Baño",
+     "c": 1910,
+     "unitario": 1910,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207223",
+     "img": "",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "comprasaqui.cl",
+     "n": "ALFOMBRA DE PISO",
+     "c": 2550,
+     "unitario": 2550,
+     "por": 1,
+     "min": 4,
+     "url": "https://comprasaqui.cl/alfombra-de-piso-170552",
+     "img": "",
+     "pts": 1.2,
+     "x": "58 X 38 CM"
+    }
+   ],
+   "cruzado": "2027-01-01",
+   "prov_no": {
+    "dropi:15050": "Alfombra secado rapido para baño: foto de Dropi 15050 vista 2027-01-01: alfombra ovalada blanda de tela y goma, no una placa rígida de piedra diatomita"
+   }
+  },
+  {
+   "id": "MLC74334022",
+   "t": "Salida De Baño Diatomita 40x60 cm Antideslizante Absorbente Secado Rapido Para Ducha Lavam",
+   "p": 18990,
+   "v": 100,
+   "nota": 4.7,
+   "pos": 17,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 18990,
+   "techo": 7596,
+   "techo_sin_factura": 6982
+  },
+  {
+   "id": "MLCU3954473977",
+   "t": "Tapete Baño Piedra Diatomeas Antideslizante Secado Rápido",
+   "p": 15579,
+   "v": 100,
+   "nota": 5.0,
+   "pos": 19,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 15579,
+   "techo": 6231,
+   "techo_sin_factura": 5548,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM274135",
+     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom4895_0.webp",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
+    },
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1800,
+     "unitario": 1800,
+     "por": 1,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM274136",
+     "img": "https://barriomeiggspormayor.cl/images/product/tapeteantideslizante_ahorropetchilepormayorspa_dom74010_0.webp",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para Mascotas es una solución práctica y funcional para mantener el hogar más limpio, colores surtidos."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1812,
+     "unitario": 1812,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA287747",
+     "img": "",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para mascotas es un accesorio práctico y funcional para mantener el hogar más limpio y ordenado, colores surtidos."
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Tapete Antideslizante",
+     "c": 1812,
+     "unitario": 1812,
+     "por": 1,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA287748",
+     "img": "",
+     "pts": 1.2,
+     "x": "El Tapete Antideslizante para Mascotas es una solución práctica y funcional para mantener el hogar más limpio, colores surtidos."
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC51349408",
+   "t": "Alfombra Para Cocina Piso Entrada Baño Antideslizante Juego2 Cf10",
+   "p": 11079,
+   "v": 1000,
+   "nota": 4.3,
+   "pos": 20,
+   "cat": "MLC175577",
+   "com": 14.0,
+   "f": "2027-01-01",
+   "estado": "pista",
+   "venta": 11079,
+   "techo": 4351,
+   "techo_sin_factura": 3656,
+   "prov": [
+    {
+     "de": "barriomeiggspormayor.cl",
+     "n": "Alfombra de Baño",
+     "c": 3300,
+     "unitario": 1650,
+     "por": 2.0,
+     "min": 3,
+     "url": "https://barriomeiggspormayor.cl/#BM207223",
+     "img": "https://barriomeiggspormayor.cl/images/product/alfombradebano_chileanstorechilepormayorspa_ctr23631.jpg",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    },
+    {
+     "de": "chilemayoristas.cl",
+     "n": "Alfombra de Baño",
+     "c": 3820,
+     "unitario": 1910,
+     "por": 2.0,
+     "min": 3,
+     "url": "https://chilemayoristas.cl/#CMA207223",
+     "img": "",
+     "pts": 1.2,
+     "x": "Diseños Surtidos"
+    }
+   ],
+   "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLCU63282267",
+   "t": "Soplete A Gas Para Soldar Con Cuatro Boquillas Sercogas",
+   "p": 38950,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 4,
+   "cat": "MLC162127",
+   "com": 12.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 38950,
+   "techo": 15580,
+   "techo_sin_factura": 14101
+  },
+  {
+   "id": "MLC24751528",
+   "t": "Soplete Yanes Plastico Model S/piezo 160 Plus",
+   "p": 11990,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 7,
+   "cat": "MLC162127",
+   "com": 12.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 11990,
+   "techo": 4796,
+   "techo_sin_factura": 4279
+  },
+  {
+   "id": "MLC62288813",
+   "t": "Soplete Soldar Copperway 3 Boquillas Gas Licuado Con Manguera Y Regulador",
+   "p": 31788,
+   "v": 100,
+   "nota": 4.8,
+   "pos": 9,
+   "cat": "MLC162127",
+   "com": 12.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 31788,
+   "techo": 12715,
+   "techo_sin_factura": 10947
+  },
+  {
+   "id": "MLCU3906750034",
+   "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
+   "p": 16191,
+   "v": 1000,
+   "nota": 4.7,
+   "pos": 11,
+   "cat": "MLC162127",
+   "com": 12.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 16191,
+   "techo": 6476,
+   "techo_sin_factura": 6129
+  },
+  {
+   "id": "MLCU55946594",
+   "t": "Soplete Soldar Gas Licuado Gasfitería Industrial",
+   "p": 32950,
+   "v": 1000,
+   "nota": null,
+   "pos": 12,
+   "cat": "MLC162127",
+   "com": 12.0,
+   "f": "2027-01-01",
+   "estado": "visto",
+   "venta": 32950,
+   "techo": 13180,
+   "techo_sin_factura": 11459
   }
  ],
  "resumen": {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "categorias": 1566,
-  "categorias_leidas": 81,
-  "productos_guardados": 361,
-  "con_piso": 63,
-  "piso_confirmado": 36,
+  "categorias_leidas": 85,
+  "productos_guardados": 374,
+  "con_piso": 64,
+  "piso_confirmado": 37,
   "en_duda": 24,
-  "pistas_abiertas": 21,
+  "pistas_abiertas": 24,
   "para_buscar_afuera": 7,
-  "cerrados": 145,
+  "cerrados": 146,
   "a_la_mira": 0,
-  "fuera_por_palabra": 135
+  "fuera_por_palabra": 137
  },
  "uso": {
   "2026-12-23": {
@@ -17279,6 +17786,10 @@
   "2026-12-31": {
    "paginas": 10,
    "busquedas": 20
+  },
+  "2027-01-01": {
+   "paginas": 7,
+   "busquedas": 7
   }
  },
  "fuera": [
@@ -18361,6 +18872,22 @@
    "v": 1000,
    "por": "marca conocida («Dewalt»)",
    "f": "2026-12-31"
+  },
+  {
+   "id": "MLC41994814",
+   "t": "Soplete Gas Butano Yanes M-160 Verde Portátil + 2 Cartuchos 190gr",
+   "p": 18000,
+   "v": 1000,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «cartucho» del título)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLCU3871727735",
+   "t": "Recarga Para Soplete (botella Amarilla) Pack 4 Unidades",
+   "p": 30875,
+   "v": 500,
+   "por": "no permitido o no sirve para una prueba chica (por la palabra «recarga» del título)",
+   "f": "2027-01-01"
   }
  ]
 }

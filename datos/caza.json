@@ -7213,6 +7213,45 @@
    ],
    "chrome": "la extensión se desconectó varias veces y no volvió; la pestaña propia pudo quedar abierta",
    "resumen": "Ronda de anunciantes con Chrome fallando: 10 búsquedas de la Biblioteca de Meta CL, 75 grupos, 11 productos nuevos con señal y ningún candidato. MercadoLibre sin cupo del día, así que nada pasó su filtro: licuadora de 2 L y mini taca taca quedan en espera (E-064, E-065); cargador de baterías, picadora de 2 L y sopapo a presión cerrados con precios. No se alcanzó a mirar AliExpress (se abrió una búsqueda y Chrome se desconectó antes de leerla; no se anotó nada) ni los 13 vencidos de la lista de espera."
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "02:55",
+   "tipo": "mercadolibre",
+   "mercadolibre": {
+    "categorias": [
+     "MLC431292",
+     "MLC162127",
+     "MLC438635",
+     "MLC175577"
+    ],
+    "guardados": 13,
+    "pistas": 8,
+    "pisos": 1,
+    "afuera": 1,
+    "a_la_mira": []
+   },
+   "fuentes": [
+    "mercadolibre_mas_vendidos",
+    "mayoristas_chile",
+    "aliexpress"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 32,
+   "fuera_por_precio": 16,
+   "espera": [
+    "E-066"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "candidatos": [],
+   "debiles": [],
+   "chrome": "se colgó 3 veces (15 minutos cada una): quedaron sin hacer 3 de los 4 vistazos de AliExpress, la cacería al revés y los 15 vencidos de la lista de espera",
+   "resumen": "4 páginas de más vendidos (Aceiteras y Zancos no tienen lista; Sopletes y Alfombras de baño sí): 13 guardados. Primer producto cuya cuenta pasa: cable de red Cat6 de 50 m con conectores, piso $12.867 en MercadoLibre y $4.217 puesto en Santiago con solomayorista.cl (15 unidades, $63.255): gana $2.834 por venta (22%). No va a la mira porque falta la calidad del proveedor (sin reseñas; color, cobre y peso sin confirmar): queda en espera E-066. Juego de 12 destornilladores de golpe cerrado por costo afuera."
   }
  ],
  "candidatos": [
