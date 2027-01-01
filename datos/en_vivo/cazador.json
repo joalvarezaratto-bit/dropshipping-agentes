@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-28T18:32:32Z",
-   "fin": "2026-12-28T18:35:55Z",
-   "resumen": "Sin candidatos: 205 anuncios leídos en Chile, ninguno abierto; 2 productos de mayorista medidos al revés, ninguno sigue",
-   "pasos": [
-    {
-     "hora": "2026-12-28T18:32:32Z",
-     "que": "Reviso qué ronda toca y qué fuentes están disponibles"
-    },
-    {
-     "hora": "2026-12-28T18:32:45Z",
-     "que": "Leo 2 búsquedas en la Biblioteca de anuncios de Meta (Chile)"
-    },
-    {
-     "hora": "2026-12-28T18:34:08Z",
-     "que": "Cacería al revés: parto del mayorista y busco a cuánto se vende en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-28T21:32:32Z",
    "fin": "2026-12-28T21:36:59Z",
@@ -369,8 +350,19 @@
      "que": "Miro en AliExpress cuánto cuestan 4 productos muy vendidos"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-01T12:44:07Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-01T12:44:07Z",
+     "que": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de barrido sin candidatos: 8 productos con anuncios fuertes cayeron por precio en MercadoLibre y 4 por costo en AliExpress",
- "actualizado": "2027-01-01T09:49:02Z"
+ "haciendo": "Reviso qué ronda toca y el cupo de MercadoLibre y AliExpress",
+ "actualizado": "2027-01-01T12:44:07Z"
 }
