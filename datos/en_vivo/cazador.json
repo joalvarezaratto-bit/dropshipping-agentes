@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T21:32:32Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-01T12:44:07Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T13:24:12Z",
+   "resumen": "Ronda de MercadoLibre sin productos a la mira: 10 guardados, 3 cerrados afuera, tope de búsquedas del día alcanzado",
    "pasos": [
     {
      "hora": "2027-01-01T12:44:07Z",
@@ -371,6 +371,6 @@
    ]
   }
  ],
- "haciendo": "Miro afuera (AliExpress) 4 productos con precio confirmado",
- "actualizado": "2027-01-01T13:20:03Z"
+ "haciendo": "Ronda de MercadoLibre sin productos a la mira: 10 guardados, 3 cerrados afuera, tope de búsquedas del día alcanzado",
+ "actualizado": "2027-01-01T13:24:12Z"
 }
