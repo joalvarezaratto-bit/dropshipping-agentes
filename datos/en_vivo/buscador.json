@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Reviso qué productos esperan proveedor",
- "actualizado": "2027-01-01T22:32:19Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: ningún producto espera proveedor, los 44 candidatos ya pasaron por el Juez y no hay tareas asignadas",
+ "actualizado": "2027-01-01T22:32:37Z",
  "corridas": [
   {
    "inicio": "2026-12-22T14:09:33Z",
@@ -251,8 +251,8 @@
   },
   {
    "inicio": "2027-01-01T22:32:19Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T22:32:37Z",
+   "resumen": "Sin pendientes: ningún producto espera proveedor, los 44 candidatos ya pasaron por el Juez y no hay tareas asignadas",
    "pasos": [
     {
      "hora": "2027-01-01T22:32:19Z",
