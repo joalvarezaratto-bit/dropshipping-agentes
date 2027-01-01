@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2026-12-31",
+ "ultima_fecha": "2027-01-01",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -464,6 +464,28 @@
    ],
    "cambia_regla": [],
    "resumen": "Verificar mayoristas con el SII, Mercado Libre Negocios como canal mayorista (RUT corporativo), CJ sin bodega en Chile."
+  },
+  {
+   "fecha": "2027-01-01",
+   "tema": "Importar a Chile: IVA, aduana, SEC",
+   "lecciones": [
+    "DATO (sin cambio 2026): régimen vigente desde 25-oct-2025: compras hasta US$500 pagan IVA 19% sin arancel; sobre US$500 o comerciales van como importación normal (arancel, el 6% es de 2024, sin confirmar) más IVA. Si un lote pasa de US$500 la cuenta de IVA fijo queda corta (dato, https://www.aduana.cl/compras-online-internacionales-iva-se-pagara-en-las-plataformas-y/aduana/2025-10-06/100335.html, 2025-10-06; solo resumen de búsqueda)",
+    "DATO: primer mes del IVA digital: 76,7% de 3,35 millones de envíos llegó con el IVA ya cobrado; el resto paga en la entrega. Pedir a plataformas inscritas evita el cobro sorpresa (dato, https://www.df.cl/economia-y-politica/df-tax/primer-mes-del-iva-a-importaciones-aduanas-reviso-3-7-millones-de, 2025-12; solo resumen)",
+    "DATO: Diario Oficial 20-feb-2026 regula la Autorización de Comercialización de eléctricos importados: sin organismo de certificación disponible, la SEC la pide con país de fabricación, declaración de ingreso, código arancelario y factura (consultas productos@sec.cl). Preguntar a la SEC antes de comprar un eléctrico (dato, https://www.diariooficial.interior.gob.cl/publicaciones/2026/02/20/44381/01/2769034.pdf, 2026-02-20; solo resumen)",
+    "DATO sin confirmar: Diario Oficial jul-2026 parece publicar el decreto 3A/2026 (Energía), reglamento nuevo de certificación de eléctricos; puede cambiar requisitos. Falta leer el texto (dato, https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/04/44491/01/2833246.pdf, 2026-07-04; solo resumen)",
+    "DATO: un certificado extranjero no vale solo en Chile; la SEC tramita el reconocimiento de certificación extranjera y es requisito previo al certificado chileno (dato, https://www.chileatiende.gob.cl/fichas/2704-reconocimiento-de-certificacion-extranjera-de-productos-electricos-a-gas-yo-combustibles-liquidos, 2026; solo resumen)",
+    "DATO sin fecha/modelo exactos: en 2026 la SEC prohibió transitoriamente algunos eléctricos (ej. un hervidor con defecto en la base). Revisar el listado de prohibiciones antes de cazar eléctricos de cocina (dato, https://www.chileatiende.gob.cl/fichas/24131-verificar-la-certificacion-de-productos-electricos-y-de-combustibles, 2026; solo resumen)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": [
+    {
+     "regla": "La cuenta usa IVA 19% fijo para importar",
+     "propuesta": "Mantener 19% solo hasta US$500 y plataforma inscrita en el SII; sobre eso agregar arancel (6%, sin confirmar) y marcar costo como estimado hasta consultar a un agente de aduana.",
+     "por_que": "Lotes de Alibaba/1688 pueden pasar US$500 y el IVA fijo subestimaría el costo.",
+     "fuente": "https://www.aduana.cl/compras-online-internacionales-iva-se-pagara-en-las-plataformas-y/aduana/2025-10-06/100335.html"
+    }
+   ],
+   "resumen": "Sin cambio 2026 en IVA ni límite US$500; novedades de la SEC (autorización feb-2026, reglamento 3A/2026 sin confirmar). Fuentes leídas solo por resumen."
   }
  ],
  "fuentes_de_ganadores": [
@@ -612,6 +634,13 @@
    "propuesta": "Antes de LISTO, chequeo de 3 puntos: fotos reales del producto, rotulado en español y garantía informados, plazo y stock confirmados por escrito por el proveedor.",
    "por_que": "Bohemea, Arcoíris y los reclamos de CyberDay fallaron en publicidad engañosa, SEC/rotulado y entregas, no en el margen.",
    "fuente": "https://sernac.cl/portal/604/w3-article-87098.html"
+  },
+  {
+   "regla": "La cuenta usa IVA 19% fijo para importar",
+   "propuesta": "Mantener 19% solo hasta US$500 y plataforma inscrita en el SII; sobre eso agregar arancel (6%, sin confirmar) y marcar costo como estimado hasta consultar a un agente de aduana.",
+   "por_que": "Lotes de Alibaba/1688 pueden pasar US$500 y el IVA fijo subestimaría el costo.",
+   "fuente": "https://www.aduana.cl/compras-online-internacionales-iva-se-pagara-en-las-plataformas-y/aduana/2025-10-06/100335.html",
+   "fecha": "2027-01-01"
   }
  ]
 }
