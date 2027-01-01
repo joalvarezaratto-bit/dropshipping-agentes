@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-28T09:31:26Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2027-01-01T01:03:57Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-01T02:52:17Z",
+   "resumen": "Sin candidatos: 11 productos con señal en Meta, 2 en espera por falta del precio de MercadoLibre; Chrome se desconectó",
    "pasos": [
     {
      "hora": "2027-01-01T01:03:57Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "Mirar afuera (AliExpress) 4 productos muy vendidos de MercadoLibre",
- "actualizado": "2027-01-01T02:20:18Z"
+ "haciendo": "Sin candidatos: 11 productos con señal en Meta, 2 en espera por falta del precio de MercadoLibre; Chrome se desconectó",
+ "actualizado": "2027-01-01T02:52:17Z"
 }
