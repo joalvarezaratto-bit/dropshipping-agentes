@@ -7443,6 +7443,47 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "Ronda de MercadoLibre sin productos a la mira. De 4 páginas de más vendidos solo Antenas Wireless tiene lista (Teléfonos VoIP, Patch Panels y Para Herramientas Rotativas no existen) y 10 de los 11 leídos son de marca (Starlink, TP-Link); de esa página se perdieron los puestos 12 a 16 porque Chrome dejó de responder y no se recargó. Con eso se acabó el cupo de MercadoLibre del día (0 búsquedas desde el inicio). En AliExpress, 4 búsquedas y 1 aviso abierto cerraron 5 productos por costo: kit desabollador de 77 piezas (17.612 o más afuera, aguanta 7.046), adaptador wifi USB 3.0 de 1300 Mbps (7.854; el de 4.771 es de 600 Mbps; aguanta 5.024) y su gemelo JS Logia, y cortador de botellas (8.449, aguanta 5.342); switch Dahua cerrado por marca. Una de las 4 búsquedas (remachadora de ojetillos) se abrió sin necesidad: ya estaba cerrada. No se hizo cacería al revés ni los vencidos E-032, E-043, E-056 y E-061. El cable de red Cat6 de 50 m sigue siendo el único que pasa la cuenta (E-066, revisar 2027-01-02)."
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "17:15",
+   "tipo": "anunciantes",
+   "mercadolibre": "sin cupo del día",
+   "anunciantes": [
+    219,
+    221,
+    222,
+    228,
+    229
+   ],
+   "fuentes": [
+    "meta_anunciantes",
+    "aliexpress_vistazo",
+    "buscador_web"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 904,
+   "fuera_por_precio": 0,
+   "espera": [
+    "E-032",
+    "E-043",
+    "E-056",
+    "E-061",
+    "E-067",
+    "E-068"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "candidatos": [],
+   "debiles": [
+    "Antena TV digital HD (Topicks, $29.990, 18+ anuncios desde 2026-10-23): falta filtro de MercadoLibre y costo (E-067)",
+    "Foco solar tipo cámara 77 LED (Trendo, $22.990, 12+ anuncios desde 2026-10-11): falta filtro de MercadoLibre (E-068)"
+   ],
+   "resumen": "Ronda de anunciantes sin candidatos. 10 búsquedas en la Biblioteca de Meta (5 frases y 5 tiendas), 19 productos abiertos y los 5 más fuertes revisados: ventosa saca golpes (pack sin sentido; pista de $3.990–4.990 en MercadoLibre), ácido para llantas (químico líquido) y climatizador de pared 2 en 1 ($17.493 en AliExpress contra un tope de $7.500; SEC) cerrados; antena de TV y foco solar tipo cámara quedan en espera porque MercadoLibre no tenía cupo (las pistas del buscador los muestran a $7.980 y $4.200–7.690). AliExpress: 4 vistazos y 1 aviso abierto; se cerró E-056 (kit de charms $13.566, aguanta $5.300) y el canasto parrillero E-032 quedó 5–12% sobre su tope ($9.282–9.877 contra $8.800). El computador se durmió dos veces durante la ronda y Chrome dejó de responder; se siguió cuando despertó."
   }
  ],
  "candidatos": [

@@ -574,7 +574,7 @@
    "id": "E-032",
    "nombre": "Canasto parrillero cilíndrico giratorio de acero inoxidable (tipo BRYN)",
    "anotado": "2026-12-24",
-   "revisar": "2026-12-30",
+   "revisar": "2027-01-03",
    "motivo": "falta costo al detalle (AliExpress en pausa hasta 25-dic 03:55; Alibaba pidió verificación) y filtro de MercadoLibre (en pausa). BRYN lo vende a $49.990 con 21 anuncios desde 2026-11-07 (única tienda). Debe costar ≤ $8.800. No está en Dropi ni mayoristas de Chile. Fábrica (Made-in-China, 2026-12-24): US$1,62–4,45, mínimo 50 unidades: la compra no cabe en la plata. Falta ver si trae mango de madera y gancho como el de BRYN",
    "buscar": "canasto parrillero",
    "pais": "CL",
@@ -592,6 +592,10 @@
     {
      "fecha": "2026-12-27",
      "resultado": "otra vez 2026-12-30: sigue sin costo al detalle del mismo modelo; filtro de MercadoLibre RIESGO (parecido a $6.990, 2026-12-26)"
+    },
+    {
+     "fecha": "2027-01-01",
+     "resultado": "otra vez 2027-01-03: costo visto en AliExpress el 2027-01-01, todavía sobre el tope de $8.800: cesta cilíndrica chica sin mango $9.282 con IVA (https://es.aliexpress.com/item/1005005886042770.html, 340 vendidos, nota 4,5, 42 valoraciones; oferta hasta el 7-ene; la grande cuesta más, precio sin leer) y una con mango de madera y gancho $9.877 (https://es.aliexpress.com/item/1005013857281351.html, 3 vendidos). Sigue faltando el filtro de MercadoLibre (sin cupo el 1-ene)"
     }
    ]
   },
@@ -789,13 +793,18 @@
    "id": "E-043",
    "nombre": "Set de cuentas para pulseras 1.870+ piezas (MLC-2685722004)",
    "anotado": "2026-12-26",
-   "revisar": "2026-12-30",
+   "revisar": "2027-01-02",
    "motivo": "falta un aviso de afuera del mismo kit con 100+ vendidos y nota 4,5+: el 26-dic el kit de arcilla 1005005495588448 (https://es.aliexpress.com/item/1005005495588448.html) cuesta $5.359 a $6.664 con IVA según la opción (10 opciones numeradas, sin decir cuántas piezas trae cada una), 33 vendidos y sin nota; al precio del más vendido ($15.677) aguanta $5.589. En MercadoLibre no salió otro kit igual con 100+ vendidos (26-dic)",
    "buscar": "MLC-2685722004",
    "pais": "CL",
    "url": null,
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "otra vez 2027-01-02: no se miró el 2027-01-01 (los 4 vistazos de AliExpress de la ronda se usaron en otros); sigue faltando un aviso de afuera del mismo kit con 100+ vendidos y nota 4,5+"
+    }
+   ]
   },
   {
    "id": "E-044",
@@ -1020,8 +1029,14 @@
    "buscar": "charm bracelet making kit 76 pcs",
    "pais": "CL",
    "url": "https://www.mercadolibre.cl/mas-vendidos/MLC418291",
-   "estado": "esperando",
-   "historial": []
+   "estado": "hecho",
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "nada: en AliExpress (2027-01-01) el kit de pulseras con dijes de 66 piezas en caja de regalo cuesta $13.566 con IVA (https://es.aliexpress.com/item/1005005240901756.html, 86 vendidos, nota 4,3); la cuenta aguanta ~$5.300. Lo más barato son dijes sueltos, no el kit"
+    }
+   ],
+   "resultado": "nada: en AliExpress (2027-01-01) el kit de pulseras con dijes de 66 piezas en caja de regalo cuesta $13.566 con IVA (https://es.aliexpress.com/item/1005005240901756.html, 86 vendidos, nota 4,3); la cuenta aguanta ~$5.300. Lo más barato son dijes sueltos, no el kit"
   },
   {
    "id": "E-057",
@@ -1098,13 +1113,18 @@
    "id": "E-061",
    "nombre": "Pack de almohadas blancas x2 (Zigma Place; en Dropi 'Almohadas winner Descanso Profundo x2')",
    "anotado": "2026-12-29",
-   "revisar": "2026-12-31",
+   "revisar": "2027-01-02",
    "motivo": "falta proveedor a ≤ $5.900 por pack de 2 (Dropi id 39675 cobra $7.990, stock 9.441, leído 2026-12-29) y falta el filtro de MercadoLibre (sin cupo hoy; pista de buscador: packs de 2 almohadas 50x70 a $9.000–17.000, sin confirmar). Zigma lo vende a $29.990 con 13+ anuncios desde 2026-06-04. Vendiendo 4 almohadas a $53.990 con costo $15.980: gana $10.991 (20,4%) en el escenario medio y pierde $6.981 en el malo (tope $3.000). Falta también el peso de 4 almohadas (voluminoso)",
    "buscar": "zigmaplace.cl",
    "pais": "CL",
    "url": "https://zigmaplace.cl/products/almohadas-winner-descanso-profundo-x2",
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-01",
+     "resultado": "otra vez 2027-01-02: MercadoLibre sin cupo el 2027-01-01; sigue faltando el filtro de MercadoLibre y un proveedor a ≤ $5.900 por pack de 2"
+    }
+   ]
   },
   {
    "id": "E-062",
@@ -1181,6 +1201,30 @@
    "buscar": "MLC48001144",
    "pais": "CL",
    "url": "https://solomayorista.cl/catalogo/6003540",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-067",
+   "nombre": "Antena TV digital HD interior plana (Topicks, [221])",
+   "anotado": "2027-01-01",
+   "revisar": "2027-01-02",
+   "motivo": "falta el filtro de MercadoLibre (sin cupo el 2027-01-01) y el costo afuera (≤ $5.900 c/u para pack x2 a $53.990). Topicks la vende a $29.990 con 18+ anuncios desde 2026-10-23 (https://topicks.cl/products/antena-tv-digital-hd-1). Pista de buscador sin confirmar: planas genéricas a $7.980–7.990 en MercadoLibre; si se confirma, solo sigue por la excepción tienda comprobada",
+   "buscar": "topicks.cl",
+   "pais": "CL",
+   "url": "https://listado.mercadolibre.cl/antena-tv-digital-hd-interior-plana",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-068",
+   "nombre": "Foco solar con sensor tipo cámara 77 LED (Trendo, [229])",
+   "anotado": "2027-01-01",
+   "revisar": "2027-01-02",
+   "motivo": "falta el filtro de MercadoLibre (sin cupo el 2027-01-01). Trendo lo vende a $22.990 con 12+ anuncios desde 2026-10-11 (https://trendochile.cl/products/foco-solar-con-sensor-de-movimiento-diseno-camara); pack x3 a $59.990 si cuesta ≤ $5.500 c/u. Pista de buscador sin confirmar: el mismo de 77 LED a $4.200–7.690 en MercadoLibre; si se confirma, solo sigue por la excepción tienda comprobada",
+   "buscar": "trendochile.cl",
+   "pais": "CL",
+   "url": "https://listado.mercadolibre.cl/foco-solar-tipo-camara",
    "estado": "esperando",
    "historial": []
   }
