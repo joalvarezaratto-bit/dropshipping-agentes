@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01T12:29:02Z",
+ "fecha": "2027-01-01T16:28:46Z",
  "estado": "ojo",
  "graves": 0,
  "avisos": 5,
@@ -19,13 +19,13 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "38 búsquedas seguidas sin candidatos",
+   "que": "40 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   },
   {
    "nivel": "aviso",
    "quien": "Turno (nube)",
-   "que": "7 tropiezos en los últimos 6 turnos",
+   "que": "9 tropiezos en los últimos 6 turnos",
    "arreglo": "mirar registro.json → fallas"
   },
   {
