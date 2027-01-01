@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01T16:28:46Z",
+ "fecha": "2027-01-01T20:28:56Z",
  "estado": "ojo",
  "graves": 0,
  "avisos": 5,
@@ -19,7 +19,7 @@
   {
    "nivel": "aviso",
    "quien": "Cazador",
-   "que": "40 búsquedas seguidas sin candidatos",
+   "que": "41 búsquedas seguidas sin candidatos",
    "arreglo": "cambiar de método (tiendas seguidas, pistas, otra categoría)"
   },
   {
@@ -43,7 +43,7 @@
   "tiendas_seguidas": 48,
   "tiendas_revisadas": 48,
   "senales_espia": 182,
-  "en_espera": 23,
+  "en_espera": 24,
   "packs_probados": 92,
   "packs_que_pasan": 2,
   "pistas_pendientes": 0
