@@ -750,7 +750,12 @@
   "MLC459715": {
    "n": "Herramientas > Accesorios para Herramientas > Para Herramientas Rotativas",
    "nivel": 3,
-   "total": 113292
+   "total": 113292,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC384754": {
    "n": "Herramientas > Accesorios para Herramientas > Poleas",
@@ -4686,7 +4691,12 @@
   "MLC17800": {
    "n": "Computación > Conectividad y Redes > Antenas Wireless",
    "nivel": 3,
-   "total": 6041
+   "total": 6041,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 11,
+   "fuera_por_precio": 0,
+   "utiles": 1
   },
   "MLC430794": {
    "n": "Computación > Conectividad y Redes > Cables de Red y Accesorios",
@@ -4741,7 +4751,12 @@
   "MLC440839": {
    "n": "Computación > Conectividad y Redes > Patch Panels",
    "nivel": 3,
-   "total": 3119
+   "total": 3119,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC417608": {
    "n": "Computación > Conectividad y Redes > Racks para Servidores",
@@ -4776,7 +4791,12 @@
   "MLC9810": {
    "n": "Computación > Conectividad y Redes > Teléfonos VoIP",
    "nivel": 3,
-   "total": 4946
+   "total": 4946,
+   "ofrecida": "2027-01-01",
+   "leida": "2027-01-01",
+   "leidos": 0,
+   "fuera_por_precio": 0,
+   "utiles": 0
   },
   "MLC432893": {
    "n": "Computación > Conectividad y Redes > Torres de Comunicación",
@@ -15556,10 +15576,19 @@
    "cat": "MLC455249",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 14403,
    "techo": 5761,
-   "techo_sin_factura": 5342
+   "techo_sin_factura": 5342,
+   "afuera_parecido": {
+    "c": 8449,
+    "url": "https://es.aliexpress.com/item/1005013033569723.html",
+    "nota": "vistazo 2027-01-01: cortador de botellas manual, el más barato de la búsqueda (9 vendidos, sin nota; no dice accesorios); el siguiente, kit ajustable a 8.568 con 128 vendidos y nota 4,9 (1005006727586",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $8.449 por unidad puesto en Chile (vistazo 2027-01-01: cortador de botellas manual, el más barato de la búsqueda (9 vendidos,) y al precio del más vendido ($14.403) podría costar hasta $5.342; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3164749233",
@@ -16354,7 +16383,7 @@
    "cat": "MLC430445",
    "com": 12.0,
    "f": "2026-12-31",
-   "estado": "afuera",
+   "estado": "cerrado",
    "venta": 22930,
    "techo": 8385,
    "techo_sin_factura": 7046,
@@ -16375,11 +16404,13 @@
     "dropi:51636": "KIT DESABOLLADOR PROFESIONAL AUTO: foto de Dropi 51636 (31-dic): varilla en T con unas 18 ventosas azules de pegar, sin puente, martillo deslizante ni pistola d"
    },
    "afuera_parecido": {
-    "c": 7497,
-    "url": "https://es.aliexpress.com/item/1005008813817717.html",
-    "nota": "vistazo 2027-01-01: solo 18 pestañas de pegamento PDR ($6.300 + IVA, 98 vendidos), mucho menos que el kit de 77; el primer kit completo de la búsqueda cuesta $13.566 con IVA (1005012686698670, 11 vend",
+    "c": 17612,
+    "url": "https://es.aliexpress.com/item/1005013082769343.html",
+    "nota": "vistazo 2027-01-01, búsqueda 'kit desabollador 77pcs': aviso con opciones de 77/37/17/10 piezas; 17.612 con IVA es el precio de lista, o sea el de su opción más barata (la de 77 cuesta eso o más); 11 ",
     "f": "2027-01-01"
-   }
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $17.612 por unidad puesto en Chile (vistazo 2027-01-01, búsqueda 'kit desabollador 77pcs': aviso con opciones de 77/37/17/10 p) y a $22.930, que es a lo que ya se vende, podría costar hasta $7.046; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3126924893",
@@ -18207,7 +18238,7 @@
    "cat": "MLC1706",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 14000,
    "techo": 5600,
    "techo_sin_factura": 5024,
@@ -18226,7 +18257,21 @@
     "https://chilemayoristas.cl/#CMA92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptador o cargador USB / USB-C, no es una antena wifi USB de 1300 Mbps",
     "https://barriomeiggspormayor.cl/#BM265324": "ADAPTADOR USB: por el nombre y la descripción del mayorista (2027-01-01): adaptadores o cargadores USB / USB-C, no es una antena wifi USB de 1300 Mbps",
     "https://barriomeiggspormayor.cl/#BM92479": "ADAPTADOR USB A USB TIPO C: por el nombre y la descripción del mayorista (2027-01-01): adaptadores o cargadores USB / USB-C, no es una antena wifi USB de 1300 M"
-   }
+   },
+   "afuera_costo": {
+    "c": 7854,
+    "url": "https://es.aliexpress.com/item/1005009402236793.html",
+    "nota": "aviso abierto 2027-01-01: opción '1300Mbps estilo 4' a 6.600 + IVA = 7.854 (estilo 2: 7.973); la de 4.771 es de 600 Mbps; envío gratis solo sobre 9.000; nota 4,4 (bajo 4,5). En la búsqueda los otros d",
+    "f": "2027-01-01",
+    "estrellas": 4.4,
+    "resenas": 36,
+    "vendidos": 338,
+    "quejas": "reseñas de 1 a 3 estrellas sin leer",
+    "calidad": "baja: nota 4,4 (se pide 4,5 o más): busca otro vendedor de afuera"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: traerlo de afuera cuesta $7.854 por unidad puesto en Chile (aviso abierto 2027-01-01: opción '1300Mbps estilo 4' a 6.600 + IVA = 7.854 (estilo 2: 7.97) y ni vendiéndolo al precio del más vendido ($14.000) da: podría costar hasta $5.024",
+   "costo_visto": 7854
   },
   {
    "id": "MLCU3812875047",
@@ -18301,10 +18346,13 @@
    "cat": "MLC440652",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 34190,
    "techo": 13676,
-   "techo_sin_factura": 11663
+   "techo_sin_factura": 11663,
+   "resultado": "nada: marca conocida (Dahua)",
+   "cerrado": "2027-01-01",
+   "prov": []
   },
   {
    "id": "MLC-1905697345",
@@ -18928,21 +18976,46 @@
     }
    ],
    "cruzado": "2027-01-01"
+  },
+  {
+   "id": "MLC39949821",
+   "t": "Adaptador Antena Wifi USB 3.0 JS Logia 1300 Mbps Dual Band Para PC y Portátil",
+   "p": 13430,
+   "v": 1000,
+   "nota": 4.6,
+   "pos": 7,
+   "cat": "MLC17800",
+   "com": 13.0,
+   "f": "2027-01-01",
+   "estado": "cerrado",
+   "venta": 13430,
+   "techo": 5372,
+   "techo_sin_factura": 4779,
+   "prov": [],
+   "cruzado": "2027-01-01",
+   "afuera_parecido": {
+    "c": 7854,
+    "url": "https://es.aliexpress.com/item/1005009402236793.html",
+    "nota": "mismo tipo (adaptador wifi USB 3.0 1300 Mbps doble banda con antena): opción de 1300 Mbps a 7.854 con IVA, aviso abierto 2027-01-01, 338 vendidos, nota 4,4",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.854 por unidad puesto en Chile (mismo tipo (adaptador wifi USB 3.0 1300 Mbps doble banda con antena): opción de 1300 Mbps ) y al precio del más vendido ($13.430) podría costar hasta $4.779; el mismo producto cuesta eso o más"
   }
  ],
  "resumen": {
   "fecha": "2027-01-01",
   "categorias": 1566,
-  "categorias_leidas": 93,
-  "productos_guardados": 415,
+  "categorias_leidas": 97,
+  "productos_guardados": 416,
   "con_piso": 69,
   "piso_confirmado": 38,
   "en_duda": 26,
   "pistas_abiertas": 32,
-  "para_buscar_afuera": 1,
-  "cerrados": 157,
+  "para_buscar_afuera": 0,
+  "cerrados": 162,
   "a_la_mira": 0,
-  "fuera_por_palabra": 156
+  "fuera_por_palabra": 166
  },
  "uso": {
   "2026-12-23": {
@@ -18996,7 +19069,7 @@
    "busquedas": 20
   },
   "2027-01-01": {
-   "paginas": 16,
+   "paginas": 20,
    "busquedas": 40
   }
  },
@@ -20247,6 +20320,86 @@
    "p": 36990,
    "v": 100,
    "por": "marca conocida («Tp-link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLCU5414177428",
+   "t": "Kit De Internet Satelital Starlink Mini X",
+   "p": 199990,
+   "v": 5000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC65276331",
+   "t": "Kit De Internet Vía Satélite Starlink Mini X",
+   "p": 110613,
+   "v": 5000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC38764114",
+   "t": "Starlink Kit Estandar 4 X",
+   "p": 314332,
+   "v": 10000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC58470501",
+   "t": "Soporte Antena Vida Buenas Starlink Gen 3 V3/V4 + Kit Instalación 29m Negra",
+   "p": 25610,
+   "v": 1000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLCU3314671557",
+   "t": "Soporte De Ventosa O Chupon Para Antena Starlink Mini",
+   "p": 25900,
+   "v": 500,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC40656539",
+   "t": "Kit De Internet Via Satélite Starlink Mini Blanco",
+   "p": 116904,
+   "v": 10000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC80529258",
+   "t": "Kit De Internet Satelital Starlink Mini X",
+   "p": 110023,
+   "v": 100,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLCU2894161077",
+   "t": "Soporte Estable Para Antena Starlink V4 + Kit De Instalación",
+   "p": 24900,
+   "v": 1000,
+   "por": "marca conocida («Starlink»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC31064940",
+   "t": "Adaptador Usb Bluetooth 5.3 Nano Tp-link Ub500",
+   "p": 9090,
+   "v": 5000,
+   "por": "marca conocida («Tp-link»)",
+   "f": "2027-01-01"
+  },
+  {
+   "id": "MLC69354324",
+   "t": "Soporte Mástil Para Antena Starlink V4/gen 3+kit Instalaci 7",
+   "p": 25670,
+   "v": 1000,
+   "por": "marca conocida («Starlink»)",
    "f": "2027-01-01"
   }
  ]

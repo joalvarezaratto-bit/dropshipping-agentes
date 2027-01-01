@@ -1,18 +1,18 @@
 {
  "fecha": "2027-01-01",
  "categorias": 1566,
- "categorias_leidas": 93,
- "productos_guardados": 415,
+ "categorias_leidas": 97,
+ "productos_guardados": 416,
  "con_piso": 69,
  "piso_confirmado": 38,
  "en_duda": 26,
  "pistas_abiertas": 32,
- "para_buscar_afuera": 1,
- "cerrados": 157,
+ "para_buscar_afuera": 0,
+ "cerrados": 162,
  "a_la_mira": 0,
- "fuera_por_palabra": 156,
+ "fuera_por_palabra": 166,
  "uso_hoy": {
-  "paginas": 16,
+  "paginas": 20,
   "busquedas": 40
  },
  "tope_dia": {
@@ -46,11 +46,11 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 98,
+  "productos_medidos": 101,
   "estados": {
    "caliente": 1,
    "tibia": 1,
-   "pocos datos": 36,
+   "pocos datos": 38,
    "fria": 6
   },
   "duermen": 16,
@@ -96,17 +96,6 @@
     "t": "Soplete Gafiter Portatil Encendido Eléctrico 190g",
     "costo": 6307,
     "tope": 6129,
-    "clase": "parecido",
-    "falta": true
-   },
-   {
-    "n": "Herramientas Manuales > Sopapas Ventosas",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.06,
-    "t": "Kit Desabollador Auto P/ventosa Reparación Abolladuras 77pcs",
-    "costo": 7497,
-    "tope": 7046,
     "clase": "parecido",
     "falta": true
    },
@@ -206,6 +195,17 @@
     "t": "Foco Linterna Led Usb Recargable + Tripode Largo Alcance Col",
     "costo": 4671,
     "tope": 3247,
+    "clase": "parecido",
+    "falta": false
+   },
+   {
+    "n": "Camping, Caza y Pesca > Equipamiento para Camping",
+    "estado": "pocos datos",
+    "medidos": 3,
+    "veces": 1.47,
+    "t": "Cama Portatil Plegable De Reforzado Con Colchon Desmontable",
+    "costo": 19635,
+    "tope": 13359,
     "clase": "parecido",
     "falta": false
    }
@@ -351,6 +351,28 @@
   }
  ],
  "ultimos": [
+  {
+   "id": "MLC36485132",
+   "t": "Antena Adaptador Wifi Usb 3 Dual Band 2.4 Y 5 Ghz 1300mbs",
+   "lista": 14000,
+   "piso": null,
+   "v": 5000,
+   "techo": 5600,
+   "costo": 7854,
+   "pista": null,
+   "rival": null,
+   "igual": null,
+   "por": null,
+   "rival_p": null,
+   "distinto": {
+    "p": 4989,
+    "t": "Adaptador Wifi Usb 5g Y 2.4g Con Antena Doble Banda 600mbps",
+    "nota": "el barato es de 600 Mbps; el más vendido es USB 3.0 de 1300 Mbps. Los 9 más baratos con 100+ vendidos (2.910 a 5.200) son todos de 150 a 600 Mbps. Leído 2027-01-01"
+   },
+   "por_que": "traerlo de afuera cuesta $7.854 por unidad puesto en Chile (aviso abierto 2027-01-01: opción '1300Mbps estilo 4' a 6.600 + IVA = 7.854 (estilo 2: 7.97) y ni vendiéndolo al precio del más vendido ($14.000) da: podría costar hasta $5.024",
+   "f": "2027-01-01",
+   "url": "https://www.mercadolibre.cl/p/MLC36485132"
+  },
   {
    "id": "MLC40866292",
    "t": "Organizador de Zapatos Gaccoa Blanco 6 Niveles Plegable Cajas",
@@ -634,24 +656,6 @@
    "por_que": "es de temporada (piscina) y tú prefieres productos de todo el año. Se vende entre $37.990 y $46.693; al precio más bajo tendría que costar $14.921 o menos puesto en Chile y ningún proveedor guardado lo tiene. Afuera no se buscó",
    "f": "2026-12-23",
    "url": "https://www.mercadolibre.cl/p/MLC26042770"
-  },
-  {
-   "id": "MLC49385987",
-   "t": "Pack 2 Lámparas de Sal del Himalaya con Luz Cálida y Base de Madera",
-   "lista": 18990,
-   "piso": 13578,
-   "v": 5000,
-   "techo": 5431,
-   "costo": null,
-   "pista": null,
-   "rival": "Lampara De Sal Del Himalaya Piedra De 2 A 3 Kg",
-   "igual": "si",
-   "por": 2,
-   "rival_p": 6789,
-   "distinto": null,
-   "por_que": "mirado afuera el 2026-12-23. AliExpress no tiene la lámpara de piedra de sal de 2-3 kg con base de madera (https://es.aliexpress.com/w/wholesale-himalayan-salt-lamp-wood-base.html?sortType=total_tranpro_desc): solo luces de pared chicas de sal a $19.400 y $21.100 la unidad, que son otro producto y ya cuestan más que el piso del pack ($13.578; puede costar hasta $4.571). El pack de 2 pesa 4 a 6 kg: traerlo por avión no da. Alibaba no se miró",
-   "f": "2026-12-23",
-   "url": "https://www.mercadolibre.cl/p/MLC49385987"
   }
  ]
 }

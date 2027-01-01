@@ -7406,6 +7406,43 @@
    "candidatos": [],
    "debiles": [],
    "resumen": "Ronda de MercadoLibre sin productos a la mira. De 4 páginas de más vendidos solo Routers tiene lista (Fuentes PoE, Racks y Paneles para fiestas no existen): 10 guardados y 9 botados por marca (TP-Link, Huawei); Mercusys y Hikvision también son marca y siguen en la fila. 4 vistazos en AliExpress cerraron 3: cargador 12/24 V ($9.282 afuera, aguanta $3.320), cargador 12 V 6 A ($6.188, aguanta $2.422) y linterna frontal HX-816 ($6.426, aguanta $2.076); el kit desabollador de 77 piezas queda abierto (el kit de afuera a $13.566 no dice cuántas piezas trae; aguanta $7.046). 4 búsquedas de MercadoLibre (tope del día alcanzado): adaptador USB-C + USB 3 a RJ45 sin otro igual entre los baratos, tester con rastreador y alfombra de diatomita en duda, repetidor de 4 antenas cerrado por poca venta. Al revés: billetera de Colorina, pista débil ($4.790 en Falabella, pasa desde $8.290). El cable de red Cat6 de 50 m sigue siendo el único que pasa la cuenta y le falta la calidad del proveedor. El aviso en vivo quedó pegado 17 minutos subiendo a GitHub al inicio."
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "12:37",
+   "tipo": "mercadolibre",
+   "mercadolibre": {
+    "categorias": [
+     "MLC17800",
+     "MLC9810",
+     "MLC440839",
+     "MLC459715"
+    ],
+    "guardados": 1,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 4,
+    "a_la_mira": []
+   },
+   "fuentes": [
+    "mercadolibre_mas_vendidos",
+    "aliexpress_vistazo"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 11,
+   "fuera_por_precio": 0,
+   "espera": [
+    "E-058"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "candidatos": [],
+   "debiles": [],
+   "resumen": "Ronda de MercadoLibre sin productos a la mira. De 4 páginas de más vendidos solo Antenas Wireless tiene lista (Teléfonos VoIP, Patch Panels y Para Herramientas Rotativas no existen) y 10 de los 11 leídos son de marca (Starlink, TP-Link); de esa página se perdieron los puestos 12 a 16 porque Chrome dejó de responder y no se recargó. Con eso se acabó el cupo de MercadoLibre del día (0 búsquedas desde el inicio). En AliExpress, 4 búsquedas y 1 aviso abierto cerraron 5 productos por costo: kit desabollador de 77 piezas (17.612 o más afuera, aguanta 7.046), adaptador wifi USB 3.0 de 1300 Mbps (7.854; el de 4.771 es de 600 Mbps; aguanta 5.024) y su gemelo JS Logia, y cortador de botellas (8.449, aguanta 5.342); switch Dahua cerrado por marca. Una de las 4 búsquedas (remachadora de ojetillos) se abrió sin necesidad: ya estaba cerrada. No se hizo cacería al revés ni los vencidos E-032, E-043, E-056 y E-061. El cable de red Cat6 de 50 m sigue siendo el único que pasa la cuenta (E-066, revisar 2027-01-02)."
   }
  ],
  "candidatos": [
