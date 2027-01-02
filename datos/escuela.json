@@ -1,5 +1,5 @@
 {
- "ultima_fecha": "2027-01-01",
+ "ultima_fecha": "2027-01-02",
  "temas": [
   "Productos ganadores: cómo los encuentran",
   "Contra entrega y dropshipping en Latinoamérica",
@@ -486,6 +486,27 @@
     }
    ],
    "resumen": "Sin cambio 2026 en IVA ni límite US$500; novedades de la SEC (autorización feb-2026, reglamento 3A/2026 sin confirmar). Fuentes leídas solo por resumen."
+  },
+  {
+   "fecha": "2027-01-02",
+   "tema": "Anuncios en Meta/TikTok: costo por pedido y creativos",
+   "lecciones": [
+    "DATO: Mercado Ads (Product Ads) existe solo en Brasil, México y Chile; el vendedor fija un ACOS objetivo y el sistema calcula el CPC máximo; no hay tarifa, CPC ni presupuesto mínimo confirmados para Chile (https://global-selling.mercadolibre.com/devsite/mercado-ads, https://sellers.mercadolibre.com/news/how-the-product-ads-bidding-system-works, 2027-01-02; solo resumen de búsqueda)",
+    "DATO: desde enero 2026 la documentación de Mercado Ads prioriza ROAS sobre ACOS; ROAS = 1/ACOS (https://developers.mercadolibre.cl/en_us/ads-bads, 2026-01; solo resumen)",
+    "DATO con reserva: requisitos de Product Ads (reputación amarilla o más, 15 días desde el registro, mínimo de ventas) vienen de páginas de otros países; una cuenta nueva quizá no pueda anunciar al inicio; confirmar en el panel (https://developers.mercadolibre.com.ar/pads-read, fecha sin confirmar; solo resumen)",
+    "OPINIÓN: un blog da 10–25% de ACOS objetivo típico en MercadoLibre; formula_ml.py estima 6% de publicidad, que no es la misma medida y para un aviso nuevo probablemente quede corto (https://base.com/es-MX/blog/?p=18603, fecha sin confirmar)",
+    "DATO con contradicción: no hay costo por pedido medido en Chile; benchmarks globales de Meta (costo por compra ~USD 30–50) contradicen los de LatAm (USD 3–8); el 1T suele ser el trimestre más barato; solo vale el costo medido (https://influee.co/mx/blog/facebook-ads-benchmarks, https://www.andreybusiness.com/chile/blog/facebook-ads-vs-google-ads-dropshipping-conversion-2026, 2026; solo resumen)"
+   ],
+   "fuentes_de_ganadores": [],
+   "cambia_regla": [
+    {
+     "regla": "formula_ml.py estima 6% de publicidad y 2% de devoluciones",
+     "propuesta": "Correr además una sensibilidad con 10% de publicidad para avisos nuevos, sin reemplazar la regla del dueño; tras la primera prueba usar el ACOS real del panel.",
+     "por_que": "Un blog da ACOS objetivo de 10–25% y no hay cifra oficial para Chile; el 6% es un estimado sin fuente.",
+     "fuente": "https://base.com/es-MX/blog/?p=18603 (opinión); https://developers.mercadolibre.cl/en_us/ads-bads (dato)"
+    }
+   ],
+   "resumen": "Sobre Mercado Ads solo hay documentación general, sin tarifa ni requisitos confirmados para Chile; las cifras de Meta se contradicen y nada está medido en Chile. Se propone una sensibilidad de 10% de publicidad."
   }
  ],
  "fuentes_de_ganadores": [
@@ -641,6 +662,13 @@
    "por_que": "Lotes de Alibaba/1688 pueden pasar US$500 y el IVA fijo subestimaría el costo.",
    "fuente": "https://www.aduana.cl/compras-online-internacionales-iva-se-pagara-en-las-plataformas-y/aduana/2025-10-06/100335.html",
    "fecha": "2027-01-01"
+  },
+  {
+   "regla": "formula_ml.py estima 6% de publicidad y 2% de devoluciones",
+   "propuesta": "Correr además una sensibilidad con 10% de publicidad para avisos nuevos, sin reemplazar la regla del dueño; tras la primera prueba usar el ACOS real del panel.",
+   "por_que": "Un blog da ACOS objetivo de 10–25% y no hay cifra oficial para Chile; el 6% es un estimado sin fuente.",
+   "fuente": "https://base.com/es-MX/blog/?p=18603 (opinión); https://developers.mercadolibre.cl/en_us/ads-bads (dato)",
+   "fecha": "2027-01-02"
   }
  ]
 }
