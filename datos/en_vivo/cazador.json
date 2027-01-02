@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-30T00:32:39Z",
-   "fin": "2026-12-30T00:38:21Z",
-   "resumen": "Sin candidatos: 10 búsquedas en Meta, 1 producto fuerte (masajeador de cuello) que cae por costo; 3 de mayorista medidos y caídos",
-   "pasos": [
-    {
-     "hora": "2026-12-30T00:32:39Z",
-     "que": "Reviso qué ronda toca y los cupos de MercadoLibre y AliExpress"
-    },
-    {
-     "hora": "2026-12-30T00:33:06Z",
-     "que": "Leo 10 búsquedas de la Biblioteca de anuncios de Meta (Chile)"
-    },
-    {
-     "hora": "2026-12-30T00:36:48Z",
-     "que": "Cacería al revés: reviso 3 productos de mayoristas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-31T09:42:34Z",
    "fin": "2026-12-31T09:47:46Z",
@@ -365,8 +346,19 @@
      "que": "MercadoLibre en pausa: mirando afuera (AliExpress, 4 vistazos) y cacería al revés desde mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T18:43:40Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T18:43:40Z",
+     "que": "Revisando qué ronda toca y el cupo de MercadoLibre y AliExpress"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: MercadoLibre en pausa; kit de crimpadora cerrado por costo y cinturón elástico de mayorista no pasa",
- "actualizado": "2027-01-02T16:05:39Z"
+ "haciendo": "Revisando qué ronda toca y el cupo de MercadoLibre y AliExpress",
+ "actualizado": "2027-01-02T18:43:40Z"
 }
