@@ -17147,10 +17147,19 @@
    "cat": "MLC430794",
    "com": 13.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 50990,
    "techo": 20396,
-   "techo_sin_factura": 18892
+   "techo_sin_factura": 18892,
+   "afuera_parecido": {
+    "c": 54383,
+    "url": "https://es.aliexpress.com/item/1005013829200176.html",
+    "nota": "vistazo 2027-01-01 (búsqueda cable utp cat6 305m): caja de cable Cat6 CCA 23AWG UTP de 305 m, sin ventas a la vista; es el aviso de 305 m más barato de 57; el siguiente cuesta 73.066",
+    "f": "2027-01-01"
+   },
+   "cerrado": "2027-01-01",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $54.383 por unidad puesto en Chile (vistazo 2027-01-01 (búsqueda cable utp cat6 305m): caja de cable Cat6 CCA 23AWG UTP de 305) y al precio del más vendido ($50.990) podría costar hasta $18.892; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC29487359",
@@ -17189,7 +17198,13 @@
    "estado": "visto",
    "venta": 11899,
    "techo": 4759,
-   "techo_sin_factura": 4120
+   "techo_sin_factura": 4120,
+   "afuera_parecido": {
+    "c": 4301,
+    "url": "https://es.aliexpress.com/item/1005012753683168.html",
+    "nota": "vistazo 2027-01-01 (búsqueda bandeja organizador cables bajo escritorio 40cm): bandeja de PVC autoadhesiva de 40 cm, sin ventas a la vista (material más simple); las de metal parten en 25.585 (1005006",
+    "f": "2027-01-01"
+   }
   },
   {
    "id": "MLC23900747",
@@ -19037,7 +19052,7 @@
   "en_duda": 26,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 164,
+  "cerrados": 165,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },
