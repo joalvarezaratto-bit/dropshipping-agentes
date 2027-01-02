@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T09:32:35Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-02T01:22:20Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T01:58:00Z",
+   "resumen": "Sin candidatos: 1 cerrado afuera (cable de red 305 m), 1 en espera (organizador de cables) y 2 tipos de mayorista medidos que no pasan",
    "pasos": [
     {
      "hora": "2027-01-02T01:22:20Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: productos de mayoristas comparados con otras tiendas",
- "actualizado": "2027-01-02T01:39:28Z"
+ "haciendo": "Sin candidatos: 1 cerrado afuera (cable de red 305 m), 1 en espera (organizador de cables) y 2 tipos de mayorista medidos que no pasan",
+ "actualizado": "2027-01-02T01:58:00Z"
 }
