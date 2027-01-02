@@ -1,6 +1,6 @@
 {
  "agente": "escuela",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
   {
    "inicio": "2026-12-23T04:28:38Z",
@@ -106,8 +106,19 @@
      "que": "Casos reales de tiendas chilenas?"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T04:28:35Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T04:28:35Z",
+     "que": "Anuncios en Meta/TikTok: costo por pedido y creativos"
+    }
+   ]
   }
  ],
- "haciendo": "Importar a Chile: IVA sin cambios; novedades SEC",
- "actualizado": "2027-01-01T04:30:08Z"
+ "haciendo": "Anuncios en Meta/TikTok: costo por pedido y creativos",
+ "actualizado": "2027-01-02T04:28:35Z"
 }
