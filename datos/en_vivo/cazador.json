@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T12:32:34Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2027-01-02T04:17:54Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T06:20:15Z",
+   "resumen": "Sin candidatos: MercadoLibre pidió verificación y quedó en pausa hasta el 3 de enero 01:18; 4 productos con anuncios en espera y 2 cerrados afuera",
    "pasos": [
     {
      "hora": "2027-01-02T04:17:54Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre pidió verificación: sigo con anuncios de Meta y AliExpress",
- "actualizado": "2027-01-02T04:18:44Z"
+ "haciendo": "Sin candidatos: MercadoLibre pidió verificación y quedó en pausa hasta el 3 de enero 01:18; 4 productos con anuncios en espera y 2 cerrados afuera",
+ "actualizado": "2027-01-02T06:20:15Z"
 }
