@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T06:32:35Z",
-   "fin": "2026-12-29T06:39:33Z",
-   "resumen": "Sin productos a la mira: 4 categorías leídas, 3 precios medidos y ninguno da; AliExpress sigue en pausa",
-   "pasos": [
-    {
-     "hora": "2026-12-29T06:32:35Z",
-     "que": "Ronda del Cazador: ver qué toca y revisar cupos"
-    },
-    {
-     "hora": "2026-12-29T06:32:43Z",
-     "que": "Leyendo los más vendidos de MercadoLibre"
-    },
-    {
-     "hora": "2026-12-29T06:37:59Z",
-     "que": "Cacería al revés: del mayorista al precio en tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T09:32:35Z",
    "fin": "2026-12-29T09:36:19Z",
@@ -369,8 +350,19 @@
      "que": "Cacería al revés: precios de productos de mayoristas"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T01:22:20Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T01:22:20Z",
+     "que": "MercadoLibre sin cupo hoy: mirar 4 productos afuera y cacería al revés en mayoristas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin productos a la mira: 4 mirados afuera, 2 cerrados por costo o calidad y 2 esperan la ficha de MercadoLibre",
- "actualizado": "2027-01-01T22:31:28Z"
+ "haciendo": "MercadoLibre sin cupo hoy: mirar 4 productos afuera y cacería al revés en mayoristas",
+ "actualizado": "2027-01-02T01:22:20Z"
 }
