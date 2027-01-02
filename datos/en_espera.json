@@ -1282,13 +1282,18 @@
    "buscar": "MLCU3693243815",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2027-01-02",
      "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    },
+    {
+     "fecha": "2027-01-02",
+     "resultado": "nada: cerrado el 2027-01-02 con el costo de afuera: el router 4G más barato de la marca XUNYOU-LINK cuesta $32.606 con IVA (https://es.aliexpress.com/item/1005007461615597.html) y la cuenta aguanta $21.968"
     }
-   ]
+   ],
+   "resultado": "nada: cerrado el 2027-01-02 con el costo de afuera: el router 4G más barato de la marca XUNYOU-LINK cuesta $32.606 con IVA (https://es.aliexpress.com/item/1005007461615597.html) y la cuenta aguanta $21.968"
   },
   {
    "id": "E-071",
@@ -1350,6 +1355,18 @@
    "revisar": "2027-01-03",
    "motivo": "falta el filtro de MercadoLibre (en pausa hasta 2027-01-03 01:18) y el costo (sin resultado en Dropi ni mayoristas guardados). A un Click vende las 6 a $32.990 con 3+ anuncios desde 2026-10-06 (https://tiendaaunclickchile.com/products/fundas-elasticas-para-sillas-de-comedor-x-6-unidades); pack de 12 a $59.990 si las 6 cuestan ≤ $8.300. Solo 3 anuncios: señal débil",
    "buscar": "tiendaaunclickchile.com",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-076",
+   "nombre": "Tendedero de ropa plegable abatible retráctil 'económico' (MLC-2660917684)",
+   "anotado": "2027-01-02",
+   "revisar": "2027-01-03",
+   "motivo": "falta tipo (pared o de pie), medida y material de la ficha de MercadoLibre (en pausa hasta 2027-01-03 01:18) y el piso; afuera se vio el 2027-01-02: de pared retráctil sin ventas $3.967 con IVA (https://es.aliexpress.com/item/1005012004901784.html, sin abrir), con ventosa $6.188, de aluminio desde $10.829 (https://es.aliexpress.com/item/1005013601715239.html); la cuenta aguanta $6.879 al precio del más vendido ($17.497). Si es de aluminio, se cierra",
+   "buscar": "MLC-2660917684",
    "pais": "CL",
    "url": null,
    "estado": "esperando",

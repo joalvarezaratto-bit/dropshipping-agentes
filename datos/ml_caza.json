@@ -15700,10 +15700,19 @@
    "cat": "MLC455260",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 17790,
    "techo": 7116,
-   "techo_sin_factura": 6833
+   "techo_sin_factura": 6833,
+   "afuera_parecido": {
+    "c": 10472,
+    "url": "https://es.aliexpress.com/item/1005005983864360.html",
+    "nota": "vistazo 2027-01-02 (búsqueda extractor rodamiento interno 21 en 1, 55 avisos): extractor de cojinetes internos con martillo deslizante 8-37 mm, 427 vendidos, nota 4,9 en 54; $8.800 + IVA es su opción ",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.472 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda extractor rodamiento interno 21 en 1, 55 avisos): extractor d) y al precio del más vendido ($17.790) podría costar hasta $6.833; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC74890900",
@@ -16697,10 +16706,19 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 14510,
    "techo": 5804,
-   "techo_sin_factura": 5534
+   "techo_sin_factura": 5534,
+   "afuera_parecido": {
+    "c": 10829,
+    "url": "https://es.aliexpress.com/item/1005013601715239.html",
+    "nota": "vistazo 2027-01-02 (búsqueda tendedero pared plegable retractil 80cm aluminio, 59 avisos): el tendedero plegable de pared de aluminio más barato, sin ventas a la vista, $9.100 + IVA (opción más chica)",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $10.829 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda tendedero pared plegable retractil 80cm aluminio, 59 avisos):) y al precio del más vendido ($14.510) podría costar hasta $5.534; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC50597480",
@@ -16739,7 +16757,13 @@
    "estado": "visto",
    "venta": 17497,
    "techo": 6998,
-   "techo_sin_factura": 6879
+   "techo_sin_factura": 6879,
+   "afuera_parecido": {
+    "c": 3967,
+    "url": "https://es.aliexpress.com/item/1005012004901784.html",
+    "nota": "vistazo 2027-01-02 (búsqueda tendedero ropa plegable pared retractil, 57 avisos): tendedero de pared retráctil y plegable, sin ventas a la vista y sin abrir el aviso ($3.334 + IVA); los dos siguientes",
+    "f": "2027-01-02"
+   }
   },
   {
    "id": "MLC47620977",
@@ -18985,16 +19009,19 @@
    "cat": "MLC430901",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 58136,
    "techo": 23254,
    "techo_sin_factura": 21968,
    "afuera_parecido": {
-    "c": 22848,
-    "url": "https://es.aliexpress.com/item/1005013599256023.html",
-    "nota": "vistazo 2027-01-01: router CPE 4G LTE con SIM 'Dh828max' 300 Mbps, sin ventas a la vista ($19.200 + IVA). De la misma marca XUNYOU-LINK lo más barato es $33.796 con IVA (https://es.aliexpress.com/item",
-    "f": "2027-01-01"
-   }
+    "c": 32606,
+    "url": "https://es.aliexpress.com/item/1005007461615597.html",
+    "nota": "2027-01-02 (búsqueda CLM920 router 4g lte wifi, 21 avisos): el router 4G con SIM más barato de la misma marca XUNYOU-LINK, WiFi 6 300 Mbps, $27.400 + IVA (nota 4,7 en 416 valoraciones); los otros de l",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $32.606 por unidad puesto en Chile (2027-01-02 (búsqueda CLM920 router 4g lte wifi, 21 avisos): el router 4G con SIM más barat) y al precio del más vendido ($58.136) podría costar hasta $21.968; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU2897890430",
@@ -19062,7 +19089,7 @@
   "en_duda": 25,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 167,
+  "cerrados": 170,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },

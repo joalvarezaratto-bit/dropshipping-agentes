@@ -8,7 +8,7 @@
  "en_duda": 25,
  "pistas_abiertas": 32,
  "para_buscar_afuera": 0,
- "cerrados": 167,
+ "cerrados": 170,
  "a_la_mira": 0,
  "fuera_por_palabra": 166,
  "uso_hoy": {
@@ -51,7 +51,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 109,
+  "productos_medidos": 112,
   "estados": {
    "caliente": 1,
    "tibia": 1,
@@ -68,6 +68,17 @@
     "t": "Filtros Reutilizables Para Cafetera Aeropress En Acero Inox",
     "costo": 3163,
     "tope": 6806,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Cuidado del Hogar y Lavandería > Accesorios para Lavandería",
+    "estado": "pocos datos",
+    "medidos": 5,
+    "veces": 0.58,
+    "t": "Tendedero Ropa Plegable Abatible Retractil Plegable Economic",
+    "costo": 3967,
+    "tope": 6879,
     "clase": "parecido",
     "falta": true
    },
@@ -138,17 +149,6 @@
     "falta": false
    },
    {
-    "n": "Conectividad y Redes > Routers",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.04,
-    "t": "Router 4g Lte Wifi Liberado Clm920 Xunyou-link",
-    "costo": 22848,
-    "tope": 21968,
-    "clase": "parecido",
-    "falta": true
-   },
-   {
     "n": "Herramientas > Herramientas Manuales",
     "estado": "tibia",
     "medidos": 4,
@@ -195,7 +195,7 @@
    {
     "n": "Herramientas Manuales > Extracción",
     "estado": "pocos datos",
-    "medidos": 1,
+    "medidos": 2,
     "veces": 1.39,
     "t": "Kit Extractor Rotulas Y Terminales De Direccion 5 Pcs",
     "costo": 12614,

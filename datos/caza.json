@@ -7632,6 +7632,57 @@
     "Fundas de sillas x6 (A un Click $32.990, solo 3 anuncios): falta MercadoLibre y costo"
    ],
    "resumen": "MercadoLibre pidió verificación (muro de seguridad) a la 01:25 en la primera búsqueda del día y quedó en pausa hasta el 03-01 01:18; no se resolvió ni se recargó. Ronda de anunciantes sin candidatos: 10 búsquedas en la Biblioteca de Meta (72 grupos, 19 abiertos); de los más fuertes, 3 son de marca (Ottocast), 2 son un químico en aerosol y 4 quedaron en espera por MercadoLibre (E-072 a E-075). Afuera, 4 vistazos en AliExpress sin verificación: canaleta flexible cerrada ($4.396 afuera, aguanta $2.236), kit de cuentas cerrado (no hay aviso igual con 100+ vendidos), filtro Aeropress ($3.163, aguanta $6.806) y pelacables ($4.927, aguanta $7.357) esperan la ficha de MercadoLibre. Chrome se desconectó dos veces durante la lectura de Meta."
+  },
+  {
+   "fecha": "2027-01-02",
+   "hora": "04:17",
+   "tipo": "mercadolibre",
+   "mercadolibre": "en pausa",
+   "mercadolibre_detalle": {
+    "categorias": [],
+    "guardados": 0,
+    "pistas": 0,
+    "pisos": 0,
+    "afuera": 4,
+    "a_la_mira": []
+   },
+   "anunciantes": [],
+   "fuentes": [
+    "aliexpress_vistazo",
+    "mayoristas_al_reves",
+    "falabella"
+   ],
+   "paises": [
+    "CL"
+   ],
+   "leidos": 4,
+   "fuera_por_precio": 0,
+   "tiendas_espiadas": [],
+   "senales": {
+    "ESTABLE": 0,
+    "SUBE": 0,
+    "NUEVO": 0,
+    "SACADO": 0
+   },
+   "banco": [],
+   "packs": [],
+   "espera": [
+    "E-070",
+    "E-076"
+   ],
+   "filtro_ml": {
+    "revisados": 0,
+    "NO": 0
+   },
+   "ml_piso": [],
+   "dropi": [],
+   "candidatos": [],
+   "debiles": [],
+   "al_reves": [
+    "luces solares led: NO",
+    "bolsito cruzado tela: NO"
+   ],
+   "resumen": "MercadoLibre sigue en pausa hasta el 03-01 01:18 (no se abrió). Se miraron afuera 4 más vendidos en AliExpress (4 búsquedas y 2 avisos, sin verificación): se cerraron el router 4G Xunyou-link ($32.606 afuera, aguanta $21.968), el extractor de rodamientos 21 en 1 ($10.472 el parecido con menos piezas, aguanta $6.833) y el tendedero de pared 80 cm plateado ($10.829 el de aluminio más barato, aguanta $5.534; se supuso aluminio por 'plateado'); el tendedero 'económico' quedó en espera (E-076) porque falta su ficha. Cacería al revés: estaca solar de 10 LED y bolsito cruzado de tela, los dos NO (Falabella $3.495 y $9.890; pasaban desde $14.590 y $15.590). Sin candidatos ni planes nuevos."
   }
  ],
  "candidatos": [
