@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T09:32:35Z",
-   "fin": "2026-12-29T09:36:19Z",
-   "resumen": "Sin candidatos: Meta sin novedades; cosmetiquero acolchado quedó en espera de su precio en MercadoLibre",
-   "pasos": [
-    {
-     "hora": "2026-12-29T09:32:35Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-29T09:32:42Z",
-     "que": "Ronda de anunciantes: tiendas que pagan anuncios por meses en la Biblioteca de Meta"
-    },
-    {
-     "hora": "2026-12-29T09:35:35Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T12:32:34Z",
    "fin": "2026-12-29T12:42:44Z",
@@ -365,8 +346,19 @@
      "que": "Cacería al revés: productos de mayoristas comparados con otras tiendas"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T04:17:54Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T04:17:54Z",
+     "que": "Ronda del Cazador: revisando qué toca y los cupos"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: 1 cerrado afuera (cable de red 305 m), 1 en espera (organizador de cables) y 2 tipos de mayorista medidos que no pasan",
- "actualizado": "2027-01-02T01:58:00Z"
+ "haciendo": "Ronda del Cazador: revisando qué toca y los cupos",
+ "actualizado": "2027-01-02T04:17:54Z"
 }
