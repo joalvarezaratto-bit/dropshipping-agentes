@@ -1,8 +1,8 @@
 {
  "agente": "buscador",
- "estado": "trabajando",
- "haciendo": "Sin ganadores pendientes: reviso precio de Chile y AliExpress de candidatos de la caza",
- "actualizado": "2027-01-02T14:41:08Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: ningún ganador espera proveedor, los 44 candidatos de la caza ya están revisados y no hay tareas asignadas",
+ "actualizado": "2027-01-02T14:41:27Z",
  "corridas": [
   {
    "inicio": "2026-12-22T22:09:54Z",
@@ -255,8 +255,8 @@
   },
   {
    "inicio": "2027-01-02T14:41:08Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T14:41:27Z",
+   "resumen": "Sin pendientes: ningún ganador espera proveedor, los 44 candidatos de la caza ya están revisados y no hay tareas asignadas",
    "pasos": [
     {
      "hora": "2027-01-02T14:41:08Z",
