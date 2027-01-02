@@ -15043,10 +15043,19 @@
    "cat": "MLC440150",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11590,
    "techo": 4636,
-   "techo_sin_factura": 4103
+   "techo_sin_factura": 4103,
+   "afuera_parecido": {
+    "c": 7616,
+    "url": "https://es.aliexpress.com/item/1005012810853373.html",
+    "nota": "vistazo 2027-01-02 (búsqueda juego dados llave vaso 1/2 20 piezas, 45 avisos): juego de 10 llaves de vaso de impacto de 1/2, la mitad de piezas, nota 4,5 en 616 valoraciones, 6.400 + IVA; los juegos d",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $7.616 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda juego dados llave vaso 1/2 20 piezas, 45 avisos): juego de 10) y al precio del más vendido ($11.590) podría costar hasta $4.103; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC27811930",
@@ -17251,10 +17260,10 @@
    "techo": 4759,
    "techo_sin_factura": 4120,
    "afuera_parecido": {
-    "c": 4301,
-    "url": "https://es.aliexpress.com/item/1005012753683168.html",
-    "nota": "vistazo 2027-01-01 (búsqueda bandeja organizador cables bajo escritorio 40cm): bandeja de PVC autoadhesiva de 40 cm, sin ventas a la vista (material más simple); las de metal parten en 25.585 (1005006",
-    "f": "2027-01-01"
+    "c": 3205,
+    "url": "https://es.aliexpress.com/item/1005013561066218.html",
+    "nota": "vistazo 2027-01-02 (segunda búsqueda: bandeja cables bajo escritorio metal rejilla 40cm, 45 avisos): canal organizador de cables de 40 cm con adhesivo, 10 vendidos, sin nota a la vista (2.693 + IVA). ",
+    "f": "2027-01-02"
    }
   },
   {
@@ -19112,7 +19121,7 @@
   "en_duda": 25,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 174,
+  "cerrados": 175,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },

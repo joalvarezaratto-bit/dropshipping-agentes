@@ -8,7 +8,7 @@
  "en_duda": 25,
  "pistas_abiertas": 32,
  "para_buscar_afuera": 0,
- "cerrados": 174,
+ "cerrados": 175,
  "a_la_mira": 0,
  "fuera_por_palabra": 166,
  "uso_hoy": {
@@ -51,7 +51,7 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 114,
+  "productos_medidos": 115,
   "estados": {
    "caliente": 1,
    "tibia": 1,
@@ -116,6 +116,17 @@
     "falta": true
    },
    {
+    "n": "Conectividad y Redes > Cables de Red y Accesorios",
+    "estado": "caliente",
+    "medidos": 5,
+    "veces": 0.78,
+    "t": "Organizador Escritorio Bandeja Rejilla Gestión Soporte 40 Cm",
+    "costo": 3205,
+    "tope": 4120,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
     "n": "Para Aspiradoras > Filtros",
     "estado": "pocos datos",
     "medidos": 3,
@@ -124,17 +135,6 @@
     "costo": 2223,
     "tope": 2597,
     "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Conectividad y Redes > Cables de Red y Accesorios",
-    "estado": "caliente",
-    "medidos": 5,
-    "veces": 0.93,
-    "t": "Cable De Red UTP Cat6 50 Metros Para Exterior",
-    "costo": 4217,
-    "tope": 4537,
-    "clase": "igual",
     "falta": false
    },
    {
