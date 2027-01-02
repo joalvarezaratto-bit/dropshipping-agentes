@@ -1,22 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T21:32:36Z",
-   "fin": "2026-12-29T21:37:01Z",
-   "resumen": "Sin candidatos: 4 productos revisados, 2 quedan en espera (almohadas x2 y kit de guardabarros)",
-   "pasos": [
-    {
-     "hora": "2026-12-29T21:32:36Z",
-     "que": "Reviso qué ronda toca y busco productos que ya se venden"
-    },
-    {
-     "hora": "2026-12-29T21:32:45Z",
-     "que": "Ronda de anunciantes: tiendas que pagan anuncios hace meses (MercadoLibre sin cupo hoy, AliExpress en pausa)"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-30T00:32:39Z",
    "fin": "2026-12-30T00:38:21Z",
@@ -365,8 +350,19 @@
      "que": "Cerrando los 5 más fuertes con precios"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T15:31:26Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T15:31:26Z",
+     "que": "Ronda del Cazador: revisando qué toca y qué fuentes están disponibles"
+    }
+   ]
   }
  ],
- "haciendo": "Ronda de anunciantes: 0 candidatos; 5 cerrados con precios y 2 a lista de espera; MercadoLibre sigue en pausa",
- "actualizado": "2027-01-02T13:45:05Z"
+ "haciendo": "Ronda del Cazador: revisando qué toca y qué fuentes están disponibles",
+ "actualizado": "2027-01-02T15:31:26Z"
 }
