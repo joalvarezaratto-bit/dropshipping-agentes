@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T21:32:36Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2027-01-02T12:37:34Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T13:45:05Z",
+   "resumen": "Ronda de anunciantes: 0 candidatos; 5 cerrados con precios y 2 a lista de espera; MercadoLibre sigue en pausa",
    "pasos": [
     {
      "hora": "2027-01-02T12:37:34Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "Cerrando los 5 más fuertes con precios",
- "actualizado": "2027-01-02T13:29:01Z"
+ "haciendo": "Ronda de anunciantes: 0 candidatos; 5 cerrados con precios y 2 a lista de espera; MercadoLibre sigue en pausa",
+ "actualizado": "2027-01-02T13:45:05Z"
 }
