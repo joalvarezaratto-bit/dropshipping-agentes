@@ -1,18 +1,7 @@
 {
  "agente": "juez",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-30T08:28:43Z",
-   "fin": "2026-12-30T08:29:05Z",
-   "resumen": "Sin pendientes: nada nuevo que revisar este turno",
-   "pasos": [
-    {
-     "hora": "2026-12-30T08:28:43Z",
-     "que": "Reviso candidatos, planes y fichas del turno"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-30T12:28:38Z",
    "fin": "2026-12-30T12:28:57Z",
@@ -225,8 +214,19 @@
      "que": "Reviso candidatos, planes y fichas"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T16:28:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T16:28:32Z",
+     "que": "Turno: reviso planes, candidatos y fichas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin pendientes: MercadoLibre en pausa, nada que juzgar",
- "actualizado": "2027-01-02T12:28:47Z"
+ "haciendo": "Turno: reviso planes, candidatos y fichas",
+ "actualizado": "2027-01-02T16:28:32Z"
 }
