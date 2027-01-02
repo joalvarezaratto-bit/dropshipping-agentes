@@ -1,8 +1,8 @@
 {
  "agente": "analista",
- "estado": "trabajando",
- "haciendo": "Elijo hasta 3 productos para leer reseñas y anuncios",
- "actualizado": "2027-01-02T01:22:15Z",
+ "estado": "listo",
+ "haciendo": "Sin pendientes: los 45 productos están descartados y no hay tareas ni candidatos nuevos que analizar",
+ "actualizado": "2027-01-02T01:22:32Z",
  "corridas": [
   {
    "inicio": "2026-12-23T01:13:15Z",
@@ -235,8 +235,8 @@
   },
   {
    "inicio": "2027-01-02T01:22:15Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T01:22:32Z",
+   "resumen": "Sin pendientes: los 45 productos están descartados y no hay tareas ni candidatos nuevos que analizar",
    "pasos": [
     {
      "hora": "2027-01-02T01:22:15Z",
