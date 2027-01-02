@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T12:32:34Z",
-   "fin": "2026-12-29T12:42:44Z",
-   "resumen": "Sin candidatos: 6 productos con anuncios revisados y ninguno pasa; la guirnalda solar quedó cerca pero otra tienda la vende a $15.990",
-   "pasos": [
-    {
-     "hora": "2026-12-29T12:32:34Z",
-     "que": "Ronda del Cazador: reviso qué toca y las pausas"
-    },
-    {
-     "hora": "2026-12-29T12:32:52Z",
-     "que": "Biblioteca de anuncios de Meta: tiendas y frases de problema"
-    },
-    {
-     "hora": "2026-12-29T12:40:59Z",
-     "que": "Cacería al revés: del mayorista al precio en otras tiendas"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T15:32:36Z",
    "fin": "2026-12-29T15:37:49Z",
@@ -365,8 +346,19 @@
      "que": "MercadoLibre pidió verificación: sigo con anuncios de Meta y AliExpress"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T06:41:32Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T06:41:32Z",
+     "que": "MercadoLibre en pausa: miro 4 productos afuera y cacería al revés desde mayoristas"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: MercadoLibre pidió verificación y quedó en pausa hasta el 3 de enero 01:18; 4 productos con anuncios en espera y 2 cerrados afuera",
- "actualizado": "2027-01-02T06:20:15Z"
+ "haciendo": "MercadoLibre en pausa: miro 4 productos afuera y cacería al revés desde mayoristas",
+ "actualizado": "2027-01-02T06:41:32Z"
 }
