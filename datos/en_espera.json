@@ -798,13 +798,18 @@
    "buscar": "MLC-2685722004",
    "pais": "CL",
    "url": null,
-   "estado": "esperando",
+   "estado": "hecho",
    "historial": [
     {
      "fecha": "2027-01-01",
      "resultado": "otra vez 2027-01-02: no se miró el 2027-01-01 (los 4 vistazos de AliExpress de la ronda se usaron en otros); sigue faltando un aviso de afuera del mismo kit con 100+ vendidos y nota 4,5+"
+    },
+    {
+     "fecha": "2027-01-02",
+     "resultado": "nada: segunda mirada afuera el 2027-01-02 sin un aviso del mismo kit con 100+ vendidos y nota 4,5+; set de 220 piezas con 102 vendidos a $6.783 (https://es.aliexpress.com/item/1005010596210985.html), aguanta $5.589"
     }
-   ]
+   ],
+   "resultado": "nada: segunda mirada afuera el 2027-01-02 sin un aviso del mismo kit con 100+ vendidos y nota 4,5+; set de 220 piezas con 102 vendidos a $6.783 (https://es.aliexpress.com/item/1005010596210985.html), aguanta $5.589"
   },
   {
    "id": "E-044",
@@ -1060,7 +1065,7 @@
    "id": "E-058",
    "nombre": "Remachadora de ojetillos y otros livianos por comparar afuera",
    "anotado": "2026-12-29",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "Después del 30-12 18:39, costo en AliExpress (entre paréntesis lo máximo que aguanta): remachadora ojetillos MLC45646638 $12.790 +1000 ($4.631); filtro Aeropress metálico MLC35956115 $19.500 ($6.806); pelacables MLCU4155546841 $18.980 ($7.357); cortador de botellas MLC-2404193144 $14.403 +1000 ($5.342); extractor de rótulas MLC47404854 $27.590 +1000 ($9.098).",
    "buscar": "eyelet plier kit",
    "pais": "CL",
@@ -1070,6 +1075,10 @@
     {
      "fecha": "2027-01-01",
      "resultado": "otra vez 2027-01-02: el 2027-01-01 el cortador de botellas se cerró por costo (afuera desde 8.449 con IVA, https://es.aliexpress.com/item/1005013033569723.html; aguanta 5.342); remachadora y extractor de rótulas ya estaban cerrados. Faltan en AliExpress: filtro Aeropress metálico MLC35956115 (aguanta 6.806) y pelacables MLCU4155546841 (aguanta 7.357)"
+    },
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: vistazos del 2027-01-02: filtro Aeropress 1 disco $3.163 con IVA (https://es.aliexpress.com/item/1005006585589019.html, 61 vendidos, nota 4,9) y pack de 2 $4.379 (1005011751634952), aguanta $6.806; pelacables: máquina manual $4.927 (https://es.aliexpress.com/item/1005012914346483.html, 10 vendidos), aguanta $7.357. Ninguno queda descartado: falta la ficha de MercadoLibre (cuántos filtros trae MLC35956115; qué tipo de pelacables es MLCU4155546841), en pausa hasta 2027-01-03 01:18"
     }
    ]
   },
@@ -1113,7 +1122,7 @@
    "id": "E-061",
    "nombre": "Pack de almohadas blancas x2 (Zigma Place; en Dropi 'Almohadas winner Descanso Profundo x2')",
    "anotado": "2026-12-29",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "falta proveedor a ≤ $5.900 por pack de 2 (Dropi id 39675 cobra $7.990, stock 9.441, leído 2026-12-29) y falta el filtro de MercadoLibre (sin cupo hoy; pista de buscador: packs de 2 almohadas 50x70 a $9.000–17.000, sin confirmar). Zigma lo vende a $29.990 con 13+ anuncios desde 2026-06-04. Vendiendo 4 almohadas a $53.990 con costo $15.980: gana $10.991 (20,4%) en el escenario medio y pierde $6.981 en el malo (tope $3.000). Falta también el peso de 4 almohadas (voluminoso)",
    "buscar": "zigmaplace.cl",
    "pais": "CL",
@@ -1123,6 +1132,10 @@
     {
      "fecha": "2027-01-01",
      "resultado": "otra vez 2027-01-02: MercadoLibre sin cupo el 2027-01-01; sigue faltando el filtro de MercadoLibre y un proveedor a ≤ $5.900 por pack de 2"
+    },
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
     }
    ]
   },
@@ -1196,69 +1209,147 @@
    "id": "E-066",
    "nombre": "Cable de red UTP Cat6 de 50 m con conectores (MLC48001144)",
    "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "La cuenta PASA y falta solo la calidad: piso en MercadoLibre 12.867 (MLC2071220154, +100 vendidos, Cat6 50 m PVC blanco, cobre, con conectores, interior; fichas abiertas 2027-01-01); el más vendido está a 13.990 (+1000). solomayorista.cl lo vende a 3.890 con IVA desde 15 unidades (58.350) + despacho 4.900 en la Región Metropolitana = 4.217 c/u, compra completa 63.255: gana 2.834 por venta sin factura (22%) y 1.327 en el escenario malo. No va a la mira porque el mayorista no tiene reseñas: falta confirmar con él color (ficha dice blanco, foto azul), si es cobre o aluminio cobreado, peso con caja, si da factura y el despacho si el dueño no está en Santiago; y leer las reseñas de 1 a 3 estrellas de MLC48001144 para saber qué falla. Otros proveedores sin revisar: barriomeiggspormayor.cl 3.975 mínimo 10 (#BM307432)",
    "buscar": "MLC48001144",
    "pais": "CL",
    "url": "https://solomayorista.cl/catalogo/6003540",
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
   },
   {
    "id": "E-067",
    "nombre": "Antena TV digital HD interior plana (Topicks, [221])",
    "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "falta el filtro de MercadoLibre (sin cupo el 2027-01-01) y el costo afuera (≤ $5.900 c/u para pack x2 a $53.990). Topicks la vende a $29.990 con 18+ anuncios desde 2026-10-23 (https://topicks.cl/products/antena-tv-digital-hd-1). Pista de buscador sin confirmar: planas genéricas a $7.980–7.990 en MercadoLibre; si se confirma, solo sigue por la excepción tienda comprobada",
    "buscar": "topicks.cl",
    "pais": "CL",
    "url": "https://listado.mercadolibre.cl/antena-tv-digital-hd-interior-plana",
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
   },
   {
    "id": "E-068",
    "nombre": "Foco solar con sensor tipo cámara 77 LED (Trendo, [229])",
    "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "falta el filtro de MercadoLibre (sin cupo el 2027-01-01). Trendo lo vende a $22.990 con 12+ anuncios desde 2026-10-11 (https://trendochile.cl/products/foco-solar-con-sensor-de-movimiento-diseno-camara); pack x3 a $59.990 si cuesta ≤ $5.500 c/u. Pista de buscador sin confirmar: el mismo de 77 LED a $4.200–7.690 en MercadoLibre; si se confirma, solo sigue por la excepción tienda comprobada",
    "buscar": "trendochile.cl",
    "pais": "CL",
    "url": "https://listado.mercadolibre.cl/foco-solar-tipo-camara",
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
   },
   {
    "id": "E-069",
    "nombre": "Soplete gasfiter encendido eléctrico 190 g (MLCU3906750034)",
    "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "falta el piso y la ficha de MercadoLibre (tipo de cartucho, si trae encendido, material); afuera se vio: cabeza de soplete $4.499 con IVA https://es.aliexpress.com/item/1005013362396111.html (nota 4,9, 900+ vendidos), aguanta $6.129 al precio del más vendido y $4.917 con el piso típico",
    "buscar": "MLCU3906750034",
    "pais": "CL",
    "url": null,
    "estado": "esperando",
-   "historial": []
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
   },
   {
    "id": "E-070",
    "nombre": "Router 4G LTE CLM920 Xunyou-link (MLCU3693243815)",
    "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
+   "revisar": "2027-01-03",
    "motivo": "falta el modelo exacto de la ficha de MercadoLibre y su piso; afuera se vio: CPE 4G sin ventas $22.848 con IVA https://es.aliexpress.com/item/1005013599256023.html y misma marca $33.796 https://es.aliexpress.com/item/1005009885345522.html; aguanta $21.968 al precio del más vendido",
    "buscar": "MLCU3693243815",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
+  },
+  {
+   "id": "E-071",
+   "nombre": "Organizador de cables bandeja rejilla 40 cm (MLC-1517294341)",
+   "anotado": "2027-01-01",
+   "revisar": "2027-01-03",
+   "motivo": "falta el material y el piso de la ficha de MercadoLibre (¿rejilla de metal o plástico?); afuera se vio: de PVC 40 cm $4.301 con IVA https://es.aliexpress.com/item/1005012753683168.html (sin ventas a la vista) y de metal desde $25.585 https://es.aliexpress.com/item/1005006689831477.html; aguanta $4.120 al precio del más vendido y $3.425 con el piso típico: si es de metal, se cierra",
+   "buscar": "MLC-1517294341",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": [
+    {
+     "fecha": "2027-01-02",
+     "resultado": "otra vez 2027-01-03: el 2027-01-02 a la 01:25 MercadoLibre pidió verificación en la primera búsqueda y quedó en pausa hasta 2027-01-03 01:18; no se pudo leer el piso ni la ficha"
+    }
+   ]
+  },
+  {
+   "id": "E-072",
+   "nombre": "Mini lavadora portátil (Pulpería Urbana, [213])",
+   "anotado": "2027-01-02",
+   "revisar": "2027-01-03",
+   "motivo": "falta el filtro de MercadoLibre (en pausa por verificación hasta 2027-01-03 01:18) y ver si es el mismo modelo que Dropi. Pulpería Urbana la vende a $34.990 con 5+ anuncios desde hace 40 días (https://pulperiaurbana.cl/products/mini-lavadora-portatil); pack x2 a $59.990 si cuesta ≤ $8.300 c/u. En Dropi hay 'mini lavadora portátil' a $4.000 (id 28449, USB), $5.800 (id 31919) y $6.500 (id 176499), leídos del catálogo guardado: falta comparar foto. SEC (se enchufa)",
+   "buscar": "pulperiaurbana.cl",
+   "pais": "CL",
+   "url": "https://listado.mercadolibre.cl/mini-lavadora-portatil-plegable",
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-073",
+   "nombre": "Ventilador portátil doble 'Brisa Doble Fresca 2.0' (Pulpería Urbana, [214])",
+   "anotado": "2027-01-02",
+   "revisar": "2027-01-03",
+   "motivo": "falta el filtro de MercadoLibre (en pausa hasta 2027-01-03 01:18) y el costo (≤ $4.800 c/u para pack x2 a $50.990; sin resultado en Dropi ni mayoristas guardados). Pulpería Urbana lo vende a $27.990 con 5+ anuncios desde hace 34 días (https://pulperiaurbana.cl/products/brisa-doble-fresca-2-0-ventilador-port). De temporada (verano). SEC (batería)",
+   "buscar": "pulperiaurbana.cl",
    "pais": "CL",
    "url": null,
    "estado": "esperando",
    "historial": []
   },
   {
-   "id": "E-071",
-   "nombre": "Organizador de cables bandeja rejilla 40 cm (MLC-1517294341)",
-   "anotado": "2027-01-01",
-   "revisar": "2027-01-02",
-   "motivo": "falta el material y el piso de la ficha de MercadoLibre (¿rejilla de metal o plástico?); afuera se vio: de PVC 40 cm $4.301 con IVA https://es.aliexpress.com/item/1005012753683168.html (sin ventas a la vista) y de metal desde $25.585 https://es.aliexpress.com/item/1005006689831477.html; aguanta $4.120 al precio del más vendido y $3.425 con el piso típico: si es de metal, se cierra",
-   "buscar": "MLC-1517294341",
+   "id": "E-074",
+   "nombre": "Lámpara solar portátil de camping 2x1 'LumiCamp Pro' (Tienda Nihuel, [231])",
+   "anotado": "2027-01-02",
+   "revisar": "2027-01-03",
+   "motivo": "falta el filtro de MercadoLibre (en pausa hasta 2027-01-03 01:18) y comparar foto con Dropi. Tienda Nihuel vende 2 por $27.990 (tachado $41.500; producto creado 2026-11-24; 5+ anuncios desde 2026-11-25, https://tiendanihuel.com/products/lumicamp-pro%E2%84%A2iluminacion-portatil-para-tu-hogar-y-aventuras-2x1); a ese precio no llega a $45.000: serviría solo en pack de 4 a $50.990 si cuesta ≤ $4.800 el par. En Dropi 'lámpara LED solar para camping' $5.900 c/u (id 157952, stock 150): con ese costo no da. SEC (batería)",
+   "buscar": "tiendanihuel.com",
+   "pais": "CL",
+   "url": null,
+   "estado": "esperando",
+   "historial": []
+  },
+  {
+   "id": "E-075",
+   "nombre": "Fundas elásticas para sillas de comedor x6 (A un Click, [235])",
+   "anotado": "2027-01-02",
+   "revisar": "2027-01-03",
+   "motivo": "falta el filtro de MercadoLibre (en pausa hasta 2027-01-03 01:18) y el costo (sin resultado en Dropi ni mayoristas guardados). A un Click vende las 6 a $32.990 con 3+ anuncios desde 2026-10-06 (https://tiendaaunclickchile.com/products/fundas-elasticas-para-sillas-de-comedor-x-6-unidades); pack de 12 a $59.990 si las 6 cuestan ≤ $8.300. Solo 3 anuncios: señal débil",
+   "buscar": "tiendaaunclickchile.com",
    "pais": "CL",
    "url": null,
    "estado": "esperando",

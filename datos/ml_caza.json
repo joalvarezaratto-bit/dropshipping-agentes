@@ -11967,7 +11967,7 @@
    "cat": "MLC436810",
    "com": 14.0,
    "f": "2026-12-25",
-   "estado": "duda",
+   "estado": "cerrado",
    "venta": 6990,
    "techo": 1828,
    "techo_sin_factura": 1536,
@@ -11996,21 +11996,10 @@
     "v": 100,
     "origen": "CHILE"
    },
-   "prov": [
-    {
-     "de": "comprasaqui.cl",
-     "n": "SET PARA HACER PULSERAS",
-     "c": 2080,
-     "unitario": 2080,
-     "por": 1,
-     "min": 12,
-     "url": "https://comprasaqui.cl/set-para-hacer-pulseras-150762",
-     "img": "",
-     "pts": 1.0,
-     "x": "1 SET · se vende en paquete de 12 a $24,960"
-    }
-   ],
-   "cruzado": "2027-01-01"
+   "prov": [],
+   "cruzado": "2027-01-01",
+   "resultado": "nada: en dos miradas afuera (26-dic y 2027-01-02, búsqueda kit cuentas arcilla pulseras caja letras, 49 avisos) no hay un kit igual con 100+ vendidos y nota 4,5+; el kit en caja 1005005495588448 cuesta $5.419 con IVA la opción más chica, 33 vendidos y sin nota; el único set con 100+ vendidos es de 220 piezas y cuesta $6.783 (https://es.aliexpress.com/item/1005010596210985.html); aguanta $5.589 con 1.870 piezas",
+   "cerrado": "2027-01-02"
   },
   {
    "id": "MLCU3677294596",
@@ -12388,7 +12377,13 @@
    "rep": true,
    "venta": 19500,
    "techo": 7800,
-   "techo_sin_factura": 6806
+   "techo_sin_factura": 6806,
+   "afuera_parecido": {
+    "c": 3163,
+    "url": "https://es.aliexpress.com/item/1005006585589019.html",
+    "nota": "vistazo 2027-01-02 (50 avisos): 1 disco ultrafino de acero inoxidable para Aeropress, 61 vendidos, nota 4,9 (9 reseñas); el pack de 2 discos cuesta .379 con IVA (1005011751634952, 79 vendidos); el de ",
+    "f": "2027-01-02"
+   }
   },
   {
    "id": "MLC68435968",
@@ -15229,7 +15224,13 @@
    "estado": "visto",
    "venta": 18980,
    "techo": 7592,
-   "techo_sin_factura": 7357
+   "techo_sin_factura": 7357,
+   "afuera_parecido": {
+    "c": 4927,
+    "url": "https://es.aliexpress.com/item/1005012914346483.html",
+    "nota": "vistazo 2027-01-02 (55 avisos): máquina manual para pelar cable de cobre, 10 vendidos, sin nota; pelacables de mano universal .307 (1005013209694980); alicates pelacables desde .516. El título de Merc",
+    "f": "2027-01-02"
+   }
   },
   {
    "id": "MLCU4124142134",
@@ -17132,10 +17133,19 @@
    "cat": "MLC430794",
    "com": 13.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 7990,
    "techo": 2661,
-   "techo_sin_factura": 2236
+   "techo_sin_factura": 2236,
+   "afuera_parecido": {
+    "c": 4396,
+    "url": "https://es.aliexpress.com/item/1005010511289256.html",
+    "nota": "vistazo 2027-01-02 (búsqueda canaleta flexible cables suelo adhesiva, 51 avisos): cubierta de cable de suelo de PVC autoadhesiva, la opción más chica del aviso, 63 vendidos, sin nota; las demás cubier",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $4.396 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda canaleta flexible cables suelo adhesiva, 51 avisos): cubierta) y al precio del más vendido ($7.990) podría costar hasta $2.236; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLC27115242",
@@ -19043,16 +19053,16 @@
   }
  ],
  "resumen": {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "categorias": 1566,
   "categorias_leidas": 97,
   "productos_guardados": 416,
   "con_piso": 69,
   "piso_confirmado": 38,
-  "en_duda": 26,
+  "en_duda": 25,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 165,
+  "cerrados": 167,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },
@@ -19110,6 +19120,16 @@
   "2027-01-01": {
    "paginas": 20,
    "busquedas": 40
+  },
+  "2027-01-02": {
+   "paginas": 0,
+   "busquedas": 0,
+   "pausa": {
+    "desde": "2027-01-02T01:18",
+    "hasta": "2027-01-03T01:18",
+    "que": "Muro de seguridad (captcha/wall/web-risk-verification, con sesión) al abrir la primera búsqueda del día: listado.mercadolibre.cl/antena-tv-digital-hd-interior, ",
+    "horas": 24
+   }
   }
  },
  "fuera": [

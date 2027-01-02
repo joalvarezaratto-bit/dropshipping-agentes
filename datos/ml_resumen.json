@@ -1,30 +1,35 @@
 {
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "categorias": 1566,
  "categorias_leidas": 97,
  "productos_guardados": 416,
  "con_piso": 69,
  "piso_confirmado": 38,
- "en_duda": 26,
+ "en_duda": 25,
  "pistas_abiertas": 32,
  "para_buscar_afuera": 0,
- "cerrados": 165,
+ "cerrados": 167,
  "a_la_mira": 0,
  "fuera_por_palabra": 166,
  "uso_hoy": {
-  "paginas": 20,
-  "busquedas": 40
+  "paginas": 0,
+  "busquedas": 0
  },
  "tope_dia": {
-  "paginas": 20,
-  "busquedas": 40
+  "paginas": 0,
+  "busquedas": 0
  },
  "freno": {
-  "pausa": null,
+  "pausa": {
+   "desde": "2027-01-02T01:18",
+   "hasta": "2027-01-03T01:18",
+   "que": "Muro de seguridad (captcha/wall/web-risk-verification, con sesión) al abrir la primera búsqueda del día: listado.mercadolibre.cl/antena-tv-digital-hd-interior, ",
+   "horas": 24
+  },
   "ultima": {
-   "desde": "2026-12-24T00:33",
-   "hasta": "2026-12-25T00:33",
-   "que": "pidió verificación (captcha) en la primera búsqueda; no se abrió más [ronda del Cazador de las 00:33]",
+   "desde": "2027-01-02T01:18",
+   "hasta": "2027-01-03T01:18",
+   "que": "Muro de seguridad (captcha/wall/web-risk-verification, con sesión) al abrir la primera búsqueda del día: listado.mercadolibre.cl/antena-tv-digital-hd-interior, ",
    "horas": 24
   },
   "lento": false,
@@ -46,15 +51,37 @@
   "vistazos": 8
  },
  "mapa": {
-  "productos_medidos": 106,
+  "productos_medidos": 109,
   "estados": {
    "caliente": 1,
    "tibia": 1,
-   "pocos datos": 41,
+   "pocos datos": 42,
    "fria": 6
   },
   "duermen": 16,
   "cats": [
+   {
+    "n": "Para Cafeteras > Filtros Reutilizables",
+    "estado": "pocos datos",
+    "medidos": 1,
+    "veces": 0.46,
+    "t": "Filtros Reutilizables Para Cafetera Aeropress En Acero Inox",
+    "costo": 3163,
+    "tope": 6806,
+    "clase": "parecido",
+    "falta": true
+   },
+   {
+    "n": "Herramientas Manuales > Alicates",
+    "estado": "pocos datos",
+    "medidos": 3,
+    "veces": 0.67,
+    "t": "Pelacables Manual Alta Eficiencia Portátil Uso Doméstico",
+    "costo": 4927,
+    "tope": 7357,
+    "clase": "parecido",
+    "falta": true
+   },
    {
     "n": "Herramientas para Vehículos > Herramientas para Baterías",
     "estado": "pocos datos",
@@ -91,7 +118,7 @@
    {
     "n": "Conectividad y Redes > Cables de Red y Accesorios",
     "estado": "caliente",
-    "medidos": 4,
+    "medidos": 5,
     "veces": 0.93,
     "t": "Cable De Red UTP Cat6 50 Metros Para Exterior",
     "costo": 4217,
@@ -108,7 +135,7 @@
     "costo": 5359,
     "tope": 5589,
     "clase": "parecido",
-    "falta": true
+    "falta": false
    },
    {
     "n": "Conectividad y Redes > Routers",
@@ -184,28 +211,6 @@
     "t": "De Tester Y Cautín Soldador Con Accesorios",
     "costo": 5950,
     "tope": 4249,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Herramientas Manuales > Fijación",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.4,
-    "t": "Kit Remachadora Perforadora con 160 Ojetillos de 3 y 5 mm pa",
-    "costo": 6426,
-    "tope": 4587,
-    "clase": "parecido",
-    "falta": false
-   },
-   {
-    "n": "Hogar y Muebles > Adornos y Decoración del Hogar",
-    "estado": "pocos datos",
-    "medidos": 1,
-    "veces": 1.43,
-    "t": "Cortina Lino Con Blackout 100% Térmica Engomada 2 Paños Crud",
-    "costo": 10558,
-    "tope": 7398,
     "clase": "parecido",
     "falta": false
    }
