@@ -15156,10 +15156,19 @@
    "cat": "MLC440340",
    "com": 12.0,
    "f": "2026-12-29",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 13786,
    "techo": 5514,
-   "techo_sin_factura": 5070
+   "techo_sin_factura": 5070,
+   "afuera_parecido": {
+    "c": 6902,
+    "url": "https://es.aliexpress.com/item/1005013230283698.html",
+    "nota": "vistazo 2027-01-02 (búsqueda crimpadora kit 1200 terminales, 54 avisos): juego de alicate crimpador 23-7 AWG con fundas 0,25-10 mm, opción más barata del aviso (cantidad de fundas sin ver; 8 vendidos)",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "prov": [],
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $6.902 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda crimpadora kit 1200 terminales, 54 avisos): juego de alicate ) y al precio del más vendido ($13.786) podría costar hasta $5.070; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU3416142714",
@@ -19103,7 +19112,7 @@
   "en_duda": 25,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 173,
+  "cerrados": 174,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },
