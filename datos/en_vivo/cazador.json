@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-31T09:42:34Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2027-01-02T18:43:40Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T19:47:24Z",
+   "resumen": "MercadoLibre en pausa: 1 producto cerrado afuera, 3 siguen en espera de su ficha, 3 tipos de mayorista medidos y caídos; sin candidatos",
    "pasos": [
     {
      "hora": "2027-01-02T18:43:40Z",
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre en pausa: mirar afuera (4 vistazos en AliExpress) y cacería al revés",
- "actualizado": "2027-01-02T18:43:49Z"
+ "haciendo": "MercadoLibre en pausa: 1 producto cerrado afuera, 3 siguen en espera de su ficha, 3 tipos de mayorista medidos y caídos; sin candidatos",
+ "actualizado": "2027-01-02T19:47:24Z"
 }
