@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T15:32:36Z",
@@ -349,8 +349,8 @@
   },
   {
    "inicio": "2027-01-02T06:41:32Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T07:17:16Z",
+   "resumen": "3 productos cerrados por costo afuera, 2 de mayorista no dan; sin candidatos. MercadoLibre sigue en pausa",
    "pasos": [
     {
      "hora": "2027-01-02T06:41:32Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "Cacería al revés: del mayorista al precio en otras tiendas",
- "actualizado": "2027-01-02T07:16:05Z"
+ "haciendo": "3 productos cerrados por costo afuera, 2 de mayorista no dan; sin candidatos. MercadoLibre sigue en pausa",
+ "actualizado": "2027-01-02T07:17:16Z"
 }
