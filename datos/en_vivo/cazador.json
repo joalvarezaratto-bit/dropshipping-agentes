@@ -1,26 +1,7 @@
 {
  "agente": "cazador",
- "estado": "listo",
+ "estado": "trabajando",
  "corridas": [
-  {
-   "inicio": "2026-12-29T18:32:35Z",
-   "fin": "2026-12-29T18:39:29Z",
-   "resumen": "Sin candidatos: 403 anuncios leídos, 8 productos revisados, 2 quedan en espera (batería magnética y localizador)",
-   "pasos": [
-    {
-     "hora": "2026-12-29T18:32:35Z",
-     "que": "Ronda del Cazador: reviso qué toca y busco productos con prueba"
-    },
-    {
-     "hora": "2026-12-29T18:32:56Z",
-     "que": "Busco anunciantes en la Biblioteca de Meta con 10 frases nuevas"
-    },
-    {
-     "hora": "2026-12-29T18:38:50Z",
-     "que": "Cacería al revés: parto del mayorista y miro a cuánto se vende"
-    }
-   ]
-  },
   {
    "inicio": "2026-12-29T21:32:36Z",
    "fin": "2026-12-29T21:37:01Z",
@@ -365,8 +346,19 @@
      "que": "MercadoLibre en pausa: mirando afuera (4 vistazos) y cacería al revés"
     }
    ]
+  },
+  {
+   "inicio": "2027-01-02T12:37:34Z",
+   "fin": null,
+   "resumen": "",
+   "pasos": [
+    {
+     "hora": "2027-01-02T12:37:34Z",
+     "que": "Ronda del Cazador: revisar qué toca y cupos"
+    }
+   ]
   }
  ],
- "haciendo": "Sin candidatos: MercadoLibre en pausa; 3 productos cerrados afuera y 1 tipo de mayorista medido (NO)",
- "actualizado": "2027-01-02T09:34:56Z"
+ "haciendo": "Ronda del Cazador: revisar qué toca y cupos",
+ "actualizado": "2027-01-02T12:37:34Z"
 }
