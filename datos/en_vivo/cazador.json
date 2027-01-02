@@ -1,6 +1,6 @@
 {
  "agente": "cazador",
- "estado": "trabajando",
+ "estado": "listo",
  "corridas": [
   {
    "inicio": "2026-12-29T18:32:35Z",
@@ -353,8 +353,8 @@
   },
   {
    "inicio": "2027-01-02T09:32:14Z",
-   "fin": null,
-   "resumen": "",
+   "fin": "2027-01-02T09:34:56Z",
+   "resumen": "Sin candidatos: MercadoLibre en pausa; 3 productos cerrados afuera y 1 tipo de mayorista medido (NO)",
    "pasos": [
     {
      "hora": "2027-01-02T09:32:14Z",
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "haciendo": "MercadoLibre en pausa: mirando afuera (4 vistazos) y cacería al revés",
- "actualizado": "2027-01-02T09:32:23Z"
+ "haciendo": "Sin candidatos: MercadoLibre en pausa; 3 productos cerrados afuera y 1 tipo de mayorista medido (NO)",
+ "actualizado": "2027-01-02T09:34:56Z"
 }
