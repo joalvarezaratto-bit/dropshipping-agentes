@@ -16829,7 +16829,7 @@
    "cat": "MLC436100",
    "com": 11.0,
    "f": "2026-12-31",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 12490,
    "techo": 4996,
    "techo_sin_factura": 4624,
@@ -16837,7 +16837,15 @@
    "cruzado": "2027-01-01",
    "prov_no": {
     "https://barriomeiggspormayor.cl/#BM288177": "COLGADOR DE ROPA: son perchas (10 por tarjeta), no un tendedero retráctil de pared de doble línea"
-   }
+   },
+   "afuera_parecido": {
+    "c": 12733,
+    "url": "https://es.aliexpress.com/item/1005012829337319.html",
+    "nota": "vistazo 2027-01-02 (búsqueda tendedero retractil pared doble linea, 57 avisos): tendedero retráctil de caja de acero inoxidable de UNA línea (menos que el de doble línea), 1 vendido, .700 + IVA; los o",
+    "f": "2027-01-02"
+   },
+   "cerrado": "2027-01-02",
+   "resultado": "nada: ni el parecido más barato de afuera da: cuesta $12.733 por unidad puesto en Chile (vistazo 2027-01-02 (búsqueda tendedero retractil pared doble linea, 57 avisos): tendedero ) y al precio del más vendido ($12.490) podría costar hasta $4.624; el mismo producto cuesta eso o más"
   },
   {
    "id": "MLCU4191081640",
@@ -17892,10 +17900,13 @@
    "cat": "MLC162127",
    "com": 12.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 11990,
    "techo": 4796,
-   "techo_sin_factura": 4279
+   "techo_sin_factura": 4279,
+   "resultado": "nada: marca conocida (Yanes, fabricante chileno de sopletes; el modelo 160 Plus es suyo y no se consigue afuera)",
+   "cerrado": "2027-01-02",
+   "prov": []
   },
   {
    "id": "MLC62288813",
@@ -18979,10 +18990,13 @@
    "cat": "MLC430901",
    "com": 13.0,
    "f": "2027-01-01",
-   "estado": "visto",
+   "estado": "cerrado",
    "venta": 49790,
    "techo": 19916,
-   "techo_sin_factura": 18376
+   "techo_sin_factura": 18376,
+   "resultado": "nada: marca conocida (Mercusys, de TP-Link; se vende por el modelo MB110-4G)",
+   "cerrado": "2027-01-02",
+   "prov": []
   },
   {
    "id": "MLC75223834",
@@ -19089,7 +19103,7 @@
   "en_duda": 25,
   "pistas_abiertas": 32,
   "para_buscar_afuera": 0,
-  "cerrados": 170,
+  "cerrados": 173,
   "a_la_mira": 0,
   "fuera_por_palabra": 166
  },
